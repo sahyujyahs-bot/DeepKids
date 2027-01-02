@@ -3,21 +3,22 @@
  "title": "Seeds that wait: how a dry seed stays alive for years",
  "level": 5,
  "summary": {
-  "text": "Dry moong seeds mostly sprout after a night in the freezer, but soaked seeds die. Why? In this lesson you will draw a chana waking up over four days, run the Freezer Test, and find out whether a seed that has begun to wake can be dried again.",
-  "art": "Two steel plates side by side on wet cloths: one with green moong seeds that all have white roots, one with dark, soft moong seeds and no roots, and a freezer door open behind them."
+  "text": "Put some dry moong in the freezer for a night, and some soaked moong next to them. Which of them will still sprout afterwards? You'll test it with 80 seeds, open a chana on four days to watch the young plant inside start growing, and find out if a seed that has begun to wake can be dried again.",
+  "art": "An open freezer with two steel bowls inside, one with dry moong and one with soaked moong, and a question mark above."
  },
  "intro": {
-  "hook": "A scientist in the United States worked on a lotus seed from a dry lake bed in China. The seed was about 1,300 years old. She filed a small cut in the hard coat and put the seed in water. Soon the seed had a green shoot. You could not live a week without water. How can a seed stay alive for 1,300 years, with nothing to eat or drink?",
+  "hook": "A scientist in the United States, Jane Shen-Miller, was studying old lotus seeds that had been dug out of a dry lake bed in China. A laboratory test showed that one of them was about 1,300 years old. She cut through the hard coat, put the seed in water, and within about four days a green shoot came out. But you couldn't live even a week without water. So how can a seed stay alive for 1,300 years, with nothing to eat or drink?",
   "again": "How can a seed stay alive for 1,300 years, with nothing to eat or drink?",
-  "answer": "A seed dries out on purpose while ripening, and a stored seed holds very little water. The embryo fills their cells with sugars and proteins that set hard like glass. In this glassy state the reactions of life almost stop, so the seed uses almost no food. When water comes back, the reactions start again. A lotus seed's coat keeps water out until the coat is cut.",
-  "text": "The scientist was Jane Shen-Miller, and she reported the lotus seed in 1995. When water reached the young plant inside, the seed germinated like a seed from last year. In this lesson you find out what keeps a dry seed alive. You put dry seeds and soaked seeds in the freezer. You dry seeds again after they have started to wake. Then you see how seed banks use the same science to keep seeds safe.",
-  "art": "A dark brown, oval lotus seed with a small filed cut in the coat, lying in a shallow dish of water with a short green shoot coming out."
+  "answer": "A seed dries out while still on the parent plant, until hardly any water is left inside. Before that, the cells fill up with sugars and proteins, and as the water goes, these set hard, a bit like sugar candy. Nothing much can move in there, so the seed uses almost no food and wears out very slowly. The lotus also has a hard coat that keeps water out. Once the coat was cut, water went in and the seed started growing.",
+  "text": "Jane Shen-Miller wrote about that lotus seed in 1995, and the seed had germinated just as last year's seeds do. In this lesson you'll find out what keeps a dry seed alive. You'll put dry seeds and soaked seeds in the freezer, and you'll dry some seeds again after they've started to wake. Then you'll see how seed banks use the same things you found out, to keep seeds safe for a hundred years.",
+  "art": "A dark brown, oval lotus seed with a small filed cut in the coat, lying in a shallow dish of water with a short green shoot coming out.",
+  "hook_art": "Three pictures in a row: a dark lotus seed lying in a dry lake bed, the same seed with a cut in the coat, and the seed in a dish of water with a green shoot."
  },
  "outcomes": [
   "I can name the parts of a seed and say, in order, what happens when a seed germinates.",
   "I can plan a fair germination test: what to change, what to measure and what to keep the same.",
   "I can turn a count into a germination percentage, and explain why a test needs many seeds and many days.",
-  "I can explain why a dry seed lives through freezing and a soaked seed does not.",
+  "I can explain why a dry seed lives through freezing and a soaked seed doesn't.",
   "I can explain why a seed can be dried again before the root comes out, but not after.",
   "I can explain what dormancy is, and give examples of seeds that waited for many years.",
   "I can describe how a seed bank keeps seeds alive, and why the bank must test and regrow them.",
@@ -27,104 +28,104 @@
  "terms": [
   {
    "term": "Germination",
-   "meaning": "The start of growth in a seed. The seed takes in water and swells, the seed coat splits, and the first root comes out.",
-   "example": "A moong seed on a wet cloth germinates in about a day. You can see a small white root.",
+   "meaning": "When a seed starts to grow. Water goes in, the seed swells, the coat splits and the first root comes out.",
+   "example": "Moong on a wet cloth germinate in about a day, and you can see it because each one has a little white root.",
    "art": "A green moong seed with a split coat and a short white root pointing down."
   },
   {
    "term": "Embryo",
-   "meaning": "The young plant inside a seed. The embryo has a tiny root, a tiny shoot and one or two seed leaves.",
-   "example": "Open a soaked chana. The small pointed bump at one end is the embryo's root.",
+   "meaning": "The young plant inside a seed, already made, with a tiny root, a tiny shoot and one or two seed leaves.",
+   "example": "Open a soaked chana and look at the pointed end. The little curved thing there is part of the embryo.",
    "art": "A chana opened in two halves, with an arrow pointing at the tiny plant at one end."
   },
   {
    "term": "Seed coat",
-   "meaning": "The skin around a seed. The seed coat protects the embryo and controls how fast water gets in.",
-   "example": "The green skin of a moong seed and the red skin of a rajma are seed coats.",
+   "meaning": "The skin around a seed. It protects the young plant and the food inside, and it decides how fast water gets in.",
+   "example": "The green skin of a moong and the red skin of a rajma are seed coats.",
    "art": "A soaked rajma with the red skin half peeled away from the pale inside."
   },
   {
    "term": "Food store (cotyledons)",
-   "meaning": "The food that the parent plant packed into the seed. In beans and dals, the food is in two thick seed leaves called cotyledons.",
-   "example": "The two halves of a chana are cotyledons. The embryo lives on this food until the first green leaves work.",
+   "meaning": "The food the parent plant packed into the seed for the young plant. In beans and dals the food is in two thick seed leaves, and these are called cotyledons.",
+   "example": "The two halves of a chana are cotyledons. The young plant lives on them until there are green leaves to make food.",
    "art": "The two fat halves of a bean, shaded to show they are full of food, joined to a tiny shoot and root."
   },
   {
    "term": "Radicle and plumule",
-   "meaning": "The radicle is the embryo's first root. The plumule is the embryo's first shoot. The radicle always comes out first.",
+   "meaning": "The radicle is the young plant's first root, and the plumule is the first shoot. In nearly all seeds the radicle comes out first.",
    "example": "The white tail on a moong sprout is the radicle. The plumule comes up a day or two later.",
    "art": "A sprouting bean with the root labelled radicle and the small folded shoot labelled plumule."
   },
   {
    "term": "Viable",
-   "meaning": "Alive and able to germinate. A viable seed may be dry and still for years.",
-   "example": "Dry moong in a jar are viable. Boiled moong look the same, but they are no longer viable.",
+   "meaning": "Alive and able to germinate. A viable seed can lie dry and still for years.",
+   "example": "The dry moong in your kitchen are viable. Moong that were boiled and dried again can look nearly the same, but they're dead, so they're not viable.",
    "art": "Two heaps of moong that look the same, one with a tick and one with a cross."
   },
   {
    "term": "Dormant",
-   "meaning": "Alive, but not germinating. Some seeds stay dormant even when they have water, warmth and air.",
-   "example": "A lotus seed can lie dormant in wet mud for hundreds of years, because water cannot pass the hard coat.",
+   "meaning": "Alive, but not germinating, even when there's water, warmth and air.",
+   "example": "A lotus seed can lie in wet mud for hundreds of years, because water can't get through the hard coat.",
    "art": "A hard brown lotus seed lying in wet mud with no shoot."
   },
   {
    "term": "Variable",
-   "meaning": "Anything in a test that can change. In a fair test you change one variable, measure one variable, and keep all the others the same.",
-   "example": "In the Freezer Test, one variable you change is whether the seeds go into the freezer.",
-   "art": "Three small labels on a notebook page: change, measure, keep the same."
+   "meaning": "Anything in a test that can change. In a fair test you change one variable, measure another, and keep all the rest the same.",
+   "example": "If you want to know whether moong need light, then light is the variable you change, and the number of seeds with a root is the one you measure.",
+   "art": "Three plates of moong that are the same except for one thing: one in light, one under a box."
   },
   {
    "term": "Control group",
-   "meaning": "The group in a test that gets the ordinary treatment. You compare every other group with the control.",
-   "example": "In the Freezer Test, the dry seeds kept on the shelf are the control group.",
+   "meaning": "The group that's kept in the ordinary way, so that you have something to compare the others with.",
+   "example": "If you're testing seeds in the dark, the control group is the same kind of seeds on the same wet cloth, but in the light.",
    "art": "Four plates of seeds with one plate marked with a star as the control."
   },
   {
    "term": "Germination percentage",
-   "meaning": "How many seeds out of every 100 germinate in a test.",
-   "example": "If 18 of 20 seeds germinate, that is 90 out of 100, or 90 percent.",
+   "meaning": "How many seeds would germinate out of every 100.",
+   "example": "If 18 of 20 seeds germinate, that's the same as 90 out of 100, so we say 90 percent.",
    "art": "A plate of 20 seeds, 18 with roots and 2 without, and the label 90%."
   },
   {
    "term": "Sample",
-   "meaning": "A small number of seeds taken from a big batch and tested, to find out about the whole batch.",
-   "example": "A seed bank tests a sample of 50 or 100 seeds. The rest of the seeds stay in the freezer.",
+   "meaning": "A few seeds taken from a big lot and tested, to find out about the whole lot.",
+   "example": "A seed bank tests a sample of 50 or 100 seeds, and the rest stay in the freezer.",
    "art": "A big sack of seeds with a small spoonful taken out and laid in rows."
   },
   {
    "term": "Moisture content",
    "meaning": "How much of a seed's weight is water.",
-   "example": "A dry moong seed is about one tenth water. A moong sprout is more than three quarters water.",
+   "example": "In 10 grams of dry moong, about 1 gram is water. In 10 grams of long moong sprouts it's about 9 grams.",
    "art": "A seed drawn as a bar with a small blue part for water, beside a sprout whose bar is mostly blue."
   },
   {
    "term": "Ice crystal",
-   "meaning": "A small, sharp-edged piece of ice that forms when water freezes.",
-   "example": "When a soaked seed freezes, ice crystals form inside the cells and tear them.",
-   "art": "A zoom-in on a plant cell with sharp ice crystals poking through the cell's thin skin."
+   "meaning": "A small, hard piece of ice with points and edges. Water turns into these when it freezes.",
+   "example": "The white frost on the wall of an old freezer is made of ice crystals.",
+   "art": "Pointed ice crystals growing on the wall of a freezer."
   },
   {
    "term": "Seed bank (gene bank)",
-   "meaning": "A place that keeps seeds of many kinds of plants alive for a long time. The seeds are dried, sealed and frozen.",
+   "meaning": "A place that keeps the seeds of many kinds of plants alive for a very long time.",
    "example": "India's National Genebank in New Delhi keeps more than 4 lakh seed samples in cold rooms.",
    "art": "Shelves of sealed silver packets in a cold room, with a worker in a thick jacket."
   },
   {
    "term": "Soil seed bank",
-   "meaning": "All the living seeds lying in the soil of a place, waiting to germinate.",
-   "example": "Weeds that come up in a pot where you sowed nothing grew from the soil seed bank.",
+   "meaning": "All the living seeds lying in the soil of a place.",
+   "example": "When weeds come up in a pot where you sowed nothing, they grew from the soil seed bank.",
    "art": "A cut-away view of soil with many tiny seeds scattered at different depths."
   },
   {
    "term": "Regrow (regenerate)",
-   "meaning": "To sow some stored seeds, grow the plants, and collect fresh seeds to put back in the bank.",
-   "example": "When fewer than 85 in 100 stored seeds germinate, a seed bank regrows the sample.",
+   "meaning": "To sow some of the stored seeds, grow the plants, and collect fresh seeds to store again.",
+   "example": "When fewer than 85 out of 100 stored seeds germinate, a seed bank regrows that kind.",
    "art": "A sealed seed packet with an arrow to a row of plants, and an arrow from the plants to a new packet."
   },
   {
    "term": "Rabi",
    "meaning": "A crop sown in the cool months after the monsoon and harvested in spring.",
-   "example": "Wheat, gram (chana) and mustard are rabi crops.",
+   "example": "Wheat, chana (also called gram) and mustard are rabi crops.",
    "art": "A field of golden wheat under a winter sun."
   },
   {
@@ -135,195 +136,318 @@
   },
   {
    "term": "Zaid",
-   "meaning": "A short crop grown in the hot months, before the monsoon rains.",
+   "meaning": "A quick crop grown in the hot months, before the monsoon rains.",
    "example": "Watermelon, cucumber and muskmelon are zaid crops.",
    "art": "A sandy riverbed with melon vines in the summer heat."
   }
  ],
  "explanations": [
   {
-   "concept": "Inside a seed, and the steps of germination",
+   "concept": "What is inside a seed",
    "status": "defined",
-   "definition": "A seed has three parts: a seed coat, an embryo and a food store. Germination is the start of growth, and its steps always come in the same order.",
-   "description": "The seed coat is the skin. The embryo is the young plant, with a first root called the radicle and a first shoot called the plumule. The food store feeds the embryo. In beans and dals the food is in two thick seed leaves called cotyledons. Germination has five steps. First, the seed takes in water and swells. Second, the seed coat splits. Third, the radicle grows out and turns downwards. Fourth, the plumule grows upwards. Fifth, the first green leaves open and start to make food. Until then the seedling lives only on the food store, so the cotyledons shrink as the seedling grows. This is why a seed can germinate in the dark.",
-   "examples": [
-    "Soak a chana overnight and open the two halves. The tiny pointed embryo sits at one end.",
-    "A moong seed on a wet cloth shows a split coat and a white radicle in about one day.",
-    "The two thick halves of a moong sprout shrivel after a week, because the food has been used."
+   "definition": "A seed has a young plant (the embryo), a store of food, and a coat around both.",
+   "description": "Soak a chana overnight, rub the skin off and pull the two halves apart with your thumbnail. At the pointed end you'll find something tiny, like a little curved tail, joined to one of the halves. That's a whole young plant, already made, and we call this young plant the embryo.",
+   "more": [
+    "The embryo has two ends. The end that points outwards, towards the beak of the chana, is the first root, and its name is the radicle. The other end is tucked in between the halves. It's the first shoot, called the plumule. (A shoot is the part of a plant that grows up and carries the leaves.)",
+    "And the two big halves? They're food. The parent plant packed them with starch and protein, for the embryo to use until there are green leaves to make food. They're called cotyledons, or seed leaves, because they really are the embryo's first leaves, only very fat ones. A moong, a rajma and a chana have two each. A grain of rice or wheat has only one thin cotyledon, and most of the food lies beside the embryo.",
+    "The skin you rubbed off is the seed coat. It protects everything inside, and it also decides how fast water can get in, which will matter a lot when we come to the lotus."
    ],
+   "examples": [],
    "perspectives": [],
-   "art": "Five small drawings in a row: a dry bean, a swollen bean, a bean with a split coat and a root, a bean with a root and a shoot, and a seedling with two green leaves.",
+   "art": "A bean seed opened into two halves, with the seed coat, cotyledon, radicle and plumule labelled.",
    "tier": "req"
   },
   {
-   "concept": "What a seed needs to germinate, and how a fair test shows it",
+   "concept": "From a dry seed to a seedling, step by step",
    "status": "defined",
-   "definition": "Most seeds need three things to germinate: water, oxygen from the air, and enough warmth. Most seeds do not need light or soil.",
-   "description": "Water softens the coat and starts the chemistry inside the embryo. Oxygen lets the embryo release energy from the food store. This is called respiration, and it is why seeds under deep water often fail. Warmth sets the speed. Moong germinate fastest at about 25 to 35 degrees Celsius, and hardly at all in a fridge. A fair test finds these needs one at a time. A variable is anything that can change in a test. You change one variable, such as water or no water. You measure one variable, such as how many seeds have a root. You keep every other variable the same: the kind of seed, the number, the cloth and the place. The group with the ordinary treatment is the control group. A few kinds of seed also need light. Lettuce seeds and many tiny weed seeds germinate only after light has reached them.",
-   "examples": [
-    "Dry moong on a dry cloth: none germinate. The same moong on a wet cloth: nearly all germinate.",
-    "Moong on a wet cloth in the fridge: very few germinate until the cup is moved to a shelf.",
-    "Moong in a dark cupboard germinate as well as moong by a window."
+   "definition": "Germination is the start of growth in a seed. Water goes in, the seed swells, the coat splits, the root comes out, then the shoot, and then the green leaves open.",
+   "description": "A dry moong can lie in a jar for years and look exactly the same. But once water reaches the seed, things begin to happen one after another, and the order is the same in nearly every kind of seed. We call this start of growth germination.",
+   "more": [
+    "First the seed drinks. Water goes in and the seed swells, often to double the size, and this pushes from inside until the seed coat splits. The radicle comes out through the split and turns downwards, whichever way the seed was lying. Then the plumule grows up. Last of all the first green leaves open and begin to make food, using sunlight, water and carbon dioxide, which is a gas in the air.",
+    "Why does the root come out first? Because water is what the young plant will run short of first, and the root is the part that can drink. It also holds the plant in place. A few kinds do it differently, though. Our lotus sends out a green shoot first, and so does rice when the grains sprout under water.",
+    "And what has the young plant been eating all this time? Only the food in the cotyledons. That's why a seed can germinate in a dark cupboard, and why the two halves get thinner and more wrinkled every day. If the food runs out before the leaves have reached the light, the seedling dies."
    ],
+   "examples": [],
    "perspectives": [],
-   "art": "Five labelled jars of seeds: dry, wet, wet in a fridge, wet in a dark box, and under water with a layer of oil.",
+   "art": "Five moong in a row: dry, swollen, with a split coat and a root, with a shoot too, and a seedling with two green leaves and shrunken cotyledons.",
    "tier": "req"
   },
   {
-   "concept": "Why a test needs many seeds, many days and a percentage",
+   "concept": "What does a seed need to germinate?",
    "status": "defined",
-   "definition": "A germination test uses a sample of many seeds and runs for several days. The result is given as a percentage, which is the number that germinate out of every 100.",
-   "description": "In any batch, a few seeds are dead or damaged before the test begins. With 2 seeds in a group, one dead seed changes the result from 100 percent to 50 percent. With 20 seeds, one dead seed changes the result by only 5 percent. So a bigger sample gives a steadier answer. Seeds also wake at different times, so a count on day 1 can miss seeds that wake on day 3. A test must run until no more seeds are waking. A percentage lets you compare groups of different sizes. For 18 of 20 seeds, each seed is worth 5 percent, so 18 seeds make 90 percent. A result that does not fit the pattern is called an odd result, or an anomalous result. Scientists write odd results down and repeat the test. They never rub them out.",
+   "definition": "Most seeds need three things together: water, oxygen from the air, and enough warmth. Most don't need light or soil.",
+   "description": "If the moong in the kitchen jar are alive, why don't they start growing in the jar? Because something is missing. Most seeds need three things at the same time: water, oxygen (a gas in the air) and enough warmth.",
+   "more": [
+    "Water comes first. In a dry seed nearly everything is standing still, and when water goes in, the coat becomes soft and the work inside the embryo starts up again.",
+    "Oxygen is for energy. The embryo has to break the stored food down to get energy out of it, and that needs oxygen, just as it does in you. This is called respiration. Now you can see why seeds lying deep under water often fail. There's very little oxygen in still water, so the food is there, but most embryos can't get enough energy out of it.",
+    "Warmth decides the speed. Moong are quickest at about 25 to 35 degrees Celsius, which is an ordinary warm day in most of India, and in a fridge at about 4 degrees hardly any germinate. Wheat and chana manage well in cooler soil than that warm day.",
+    "So what about soil and light? Most seeds need neither to germinate, because their food is packed inside. But some do wait for light. Lettuce seeds and many tiny weed seeds carry very little food, so if they woke deep in the soil, they'd use it up before reaching the top. For them, light is the sign that the surface is near."
+   ],
+   "examples": [],
+   "perspectives": [],
+   "art": "A moong seed in the middle with three things around: water drops, air with oxygen, and a thermometer.",
+   "tier": "req"
+  },
+  {
+   "concept": "How can a test show what a seed needs?",
+   "status": "defined",
+   "definition": "In a fair test you change one variable, measure one variable and keep all the others the same. The control group is kept in the ordinary way, and you compare the others with it.",
+   "description": "Suppose you put some moong on a wet cloth by the window, and some on a dry cloth in a cupboard, and only the first lot grow. Was it the water, or was it the light? You can't tell, because two things were different.",
+   "more": [
+    "So we change only one thing at a time. Anything in a test that can change is called a variable: how much water, how warm, how much light, how many seeds, which kind. In a fair test you choose one variable to change and one to measure (say, how many seeds have a root after three days), and you keep all the others the same.",
+    "You also need something to compare with. Moong on a wet cloth, on a shelf, in the light, is the ordinary way to sprout them, so that plate is called the control group. The next plate is just like the control but with a dry cloth, and another is just like the control but under a dark box. If a plate does as well as the control, then the thing you changed there doesn't matter to moong. If it does much worse, it does matter.",
+    "Now look at a plate in the fridge. The fridge is cold, but it's dark in there too, so two things have changed. If those seeds are slow, how would you find out whether it was the cold or the dark?"
+   ],
+   "examples": [],
+   "perspectives": [],
+   "art": "Three plates of moong: the control on a wet cloth in the light, one with a dry cloth, one under a dark box.",
+   "tier": "req",
+   "pics": [
+    {
+     "at": 2,
+     "art": "A plate of moong in a fridge, with two labels, cold and dark, and a question mark.",
+     "caption": "In a fridge two things change at once: it's cold, and it's dark."
+    }
+   ]
+  },
+  {
+   "concept": "Why test so many seeds, and what is a percentage?",
+   "status": "defined",
+   "definition": "The germination percentage is how many seeds germinate out of every 100. A bigger sample gives a steadier answer.",
+   "description": "Say you test two moong seeds and one of them doesn't grow. Is half the packet dead? Probably not. In any packet a few seeds are dead or damaged already, and you may just have picked one of those.",
+   "more": [
+    "With 2 seeds, one dead seed takes you from 2 out of 2 to 1 out of 2, and that's half gone. With 20 seeds, one dead seed takes you from 20 to 19, which is hardly any change. So the more seeds you test, the less one odd seed can fool you. The seeds you take out to test are called a sample, and they tell you about the whole packet.",
+    "But how do you compare a plate of 20 with a plate of 50? We work out what each would be out of 100, and that's called a percentage. There are five 20s in 100, so each seed on the plate of 20 counts as 5 percent. If 18 of them grow, that's 18 times 5, which is 90 percent. On the plate of 50 each seed counts as 2 percent, so 41 seeds make 82 percent. This number is called the germination percentage.",
+    "Seeds from the same packet don't all wake on the same day either. If you stop on day 1, you'll miss the ones who wake on day 3, so we go on counting until no more are waking.",
+    "And sometimes one plate gives a number that doesn't fit with the others at all. That's called an odd result, or an anomalous result. Scientists don't rub it out. They write it down and do the test again, because it could be a mistake, or it could be something nobody knew."
+   ],
+   "examples": [],
+   "perspectives": [],
+   "art": "Two cloths: one with 2 seeds, one dead, 50 percent; one with 20 seeds, one dead, 95 percent.",
+   "tier": "req",
+   "pics": [
+    {
+     "at": 2,
+     "art": "A cloth with 20 moong in four rows of five, 18 with roots.",
+     "caption": "Each seed is 5 percent here. Count the ones with a root: 18, so 90 percent."
+    }
+   ]
+  },
+  {
+   "concept": "How much water is in a dry seed?",
+   "status": "defined",
+   "definition": "About one tenth of a dry moong's weight is water. The seed dried out while still on the parent plant.",
+   "description": "Press a dry moong between your fingers, and it's as hard as a pebble. A sprout bends, and it's juicy. They're the same plant a few days apart, so what has changed? Mostly the water.",
+   "more": [
+    "If you have 10 grams of dry moong, only about 1 gram of that is water. In 10 grams of long moong sprouts, about 9 grams is water. And in you it's about 6 grams out of every 10. How much of something's weight is water is called the moisture content.",
+    "Who dried the seeds? The moong plant did. While they're growing in the pod, moong seeds are soft, green and full of water. Near the end the plant stops sending them water, and they dry out right there in the pod, before anyone picks them.",
+    "But a moong leaf that lost this much water would be dead, and so would you. So how does the embryo live through it? For that we have to look inside the cells."
+   ],
+   "examples": [],
+   "perspectives": [],
+   "art": "Three bars of ten blocks each, showing water in blue: dry moong 1 of 10, a person about 6 of 10, moong sprouts about 9 of 10.",
+   "tier": "req"
+  },
+  {
+   "concept": "What happens inside the cells as a seed dries?",
+   "status": "defined",
+   "definition": "As a seed dries, the sugars and proteins in the cells set hard. This is the glassy state. Almost nothing can move, so life almost stops and the seed lasts.",
+   "description": "Every part of a plant is made of cells, tiny living units far too small to see. An ordinary cell is mostly water, with molecules moving about in it all the time. (A molecule is a very tiny particle, of sugar or water for example.) When molecules meet, they can change each other, and that's called a reaction. Staying alive needs thousands of reactions going on all the time.",
+   "more": [
+    "Take the water away from a leaf cell, and the parts get squashed together and spoilt. An embryo's cells get ready before this happens. They fill up with sugars and with special protecting proteins, which go in between the other parts and hold them in their places.",
+    "Then, as the last water leaves, this mixture gets thicker and thicker and finally sets hard, a little like sugar syrup setting into hard candy. Scientists call this the glassy state. (It isn't real window glass. They use the word because glass, too, is hard without its particles being in neat rows.)",
+    "In the glassy state molecules can hardly move, so they can't meet, and the reactions almost stop. That means the embryo uses almost no food and wears out very, very slowly. When water comes back, the mixture turns soft within hours, the molecules start moving, and the reactions begin again.",
+    "Seeds aren't the only ones who can do this. Tardigrades are water animals about as big as a full stop. They can dry up into a tiny ball and, years later, start walking again once they're wet. Sanjeevani, a small relative of ferns that's sold dry in Indian markets, opens up and turns green in a bowl of water."
+   ],
+   "examples": [],
+   "perspectives": [],
+   "art": "Two cells side by side: a wet cell with parts moving freely in water, and a dry seed cell with the parts held still in a hard mixture.",
+   "tier": "req",
+   "fold": 4
+  },
+  {
+   "concept": "Why does freezing kill a soaked seed and not a dry one?",
+   "status": "defined",
+   "definition": "Ice crystals tear the cells of a soaked seed. A dry seed has too little free water to make ice, so the cold does no harm.",
+   "description": "Water takes up more room when it turns to ice, and that's why a full, closed bottle of water bulges or cracks in the freezer. The ice also grows as crystals, hard pieces with points and edges.",
+   "more": [
+    "A soaked moong is full of water, and most of it is inside the cells. In the freezer, ice crystals grow in there and tear the thin skin around each cell, which is called the membrane. While the seed is frozen you can't see anything wrong. But when the ice melts again, everything leaks out of the torn cells, and the embryo is dead.",
+    "A dry moong was in the same freezer, just as cold, so why is that one all right? There's very little water inside, and it's held tightly in the hard, candy-like mixture, so it can't gather together and make a crystal. With no crystals, nothing gets torn. The cold is even good for a dry seed, because the slow wearing out becomes slower still.",
+    "So what killed the soaked seeds, the cold or the water? It wasn't the cold by itself, because the dry seeds were just as cold. And it wasn't the water by itself, because soaked seeds on a shelf grow well. It needed both together."
+   ],
    "examples": [
-    "18 of 20 seeds is 90 percent. 41 of 50 seeds is 82 percent.",
-    "Seed labs test 100 seeds at a time, often four lots of 100.",
-    "Seed packets in India print the germination percentage and the date of the test."
+    "Frozen green peas from a shop never sprout, because they were full of water when they were frozen.",
+    "A palak leaf left in the freezer goes limp and dark when it thaws, because its cells have been torn too."
    ],
    "perspectives": [],
-   "art": "A cloth with 20 seeds in four neat rows of 5, most with roots, and a notebook showing 18 out of 20 equals 90 percent.",
+   "art": "Two cells in the freezer: a wet one with pointed ice crystals through the membrane, and a dry one with no ice and a whole membrane.",
+   "tier": "req"
+  },
+  {
+   "concept": "When is it too late to dry a seed again?",
+   "status": "defined",
+   "definition": "A soaked seed can be dried again safely in the first hours. Once the root has come out, drying kills the seedling.",
+   "description": "Many farmers soak their seeds overnight, let the outside dry, and then sow them. These seeds come up faster, because they've already had their first drink. It's called seed priming. So a seed can be wet, and then dry again, and still be fine. Is that always true?",
+   "more": [
+    "In the first hours, yes. The embryo's cells still have the sugars and proteins that protect them, so if the seed dries now, the hard, glassy state comes back and the seed can wait again.",
+    "Once the radicle has come out, it's no longer true. To grow that root, the cells have used up the protecting sugars or taken the proteins apart, and the new root cells are large, soft and full of water. If they dry now, they collapse, and the seedling dies. So there is a point of no return, and it comes at about the time you first see the root.",
+    "Now think of a field where one light shower wakes the seeds, and then there's no rain for three weeks. The ones with a root can't go back to being dry seeds, so they die in the dry soil, while any seed still waiting is safe. That's why it matters so much to a plant when the seeds wake."
+   ],
+   "examples": [],
+   "perspectives": [],
+   "art": "A line in time: a dry seed, a soaked seed with an arrow going back to dry, and a seed with a root after a red line marked too late.",
+   "tier": "req"
+  },
+  {
+   "concept": "Why do some seeds wait even when they have water?",
+   "status": "defined",
+   "definition": "A dormant seed is alive but doesn't germinate, even with water, warmth and air.",
+   "description": "Moong in a jar are only waiting for water. But take the seeds from an apple, put them on a wet cloth in a warm room, and most of them will just lie there for weeks, even though they're alive. We say they're dormant. Dormant means alive, but not germinating even when water, oxygen and warmth are all there.",
+   "more": [
+    "What's stopping them? In some seeds it's the coat. A lotus or tamarind seed has such a hard coat that water can't get in until the coat is worn thin, or until someone files through it. In other seeds water goes in, but natural chemicals inside keep the embryo from growing until a sign comes. For an apple seed the sign is some weeks of cold. For a lettuce seed it's light, and for some desert seeds it's rain heavy enough to wash those chemicals out.",
+    "But why would a seed wait, with water right there? Because waking can't be undone. Wild apple trees grow in mountains with freezing winters. If their seeds woke in autumn, the small seedlings would freeze. The seeds that didn't wake until the cold had passed were the ones who grew up and made more seeds, so today's apple seeds wait too.",
+    "This is how some seeds get so old. Our lotus seed from China lay with the coat closed for about 1,300 years. A date seed from Masada, a fort in the desert near the Dead Sea, waited about 2,000 years and germinated in 2005. That one was only waiting for water, in very dry air, so we'd call that seed resting and not dormant."
+   ],
+   "examples": [],
+   "perspectives": [],
+   "art": "Two lotus seeds in pond mud: one with a closed coat and water kept out, one with a cracked coat and a green shoot.",
+   "tier": "req"
+  },
+  {
+   "concept": "Who sowed the plants that nobody sowed?",
+   "status": "defined",
+   "definition": "All the living seeds in the soil of a place are called the soil seed bank.",
+   "description": "Fill a pot with soil from a garden, sow nothing, and keep it wet. In a week or two something green will probably come up. Who sowed it? Nobody did. The seeds were in the soil already.",
+   "more": [
+    "Plants drop seeds every year, and they get buried by wind, rain, ants and people digging. They don't all wake. Some are dormant, and some lie too deep for any light to reach them, so living seeds collect in the ground year after year. All the living seeds lying in the soil of a place are called its soil seed bank.",
+    "When a gardener digs, buried seeds come up into the light and the rain, and that's why weeds appear a few days later. (A weed is just a plant growing where somebody doesn't want one.) For the plants it's useful that some seeds stay behind. If a fire or a dry year kills all the grown plants, there are still living seeds in the ground."
+   ],
+   "examples": [],
+   "perspectives": [],
+   "art": "A cut through garden soil with seeds at many depths, and small seedlings only where the seeds are near the top.",
    "tier": "rec"
   },
   {
-   "concept": "A dry seed: alive, with almost no water",
+   "concept": "How does a seed bank keep seeds alive?",
    "status": "defined",
-   "definition": "A dry seed is alive, but nearly all activity inside has stopped. This is possible because the seed holds very little water.",
-   "description": "While a seed ripens on the parent plant, the seed dries out on purpose. A stored moong seed is only about one tenth water. Your body is more than half water, and a moong sprout is more than three quarters water. Before drying, the embryo fills their cells with sugars and protective proteins. As the last water leaves, this mixture sets hard, a little like hard-boiled sugar candy. Scientists call this the glassy state. In a glass, molecules can hardly move, so the chemical reactions of life almost stop. The embryo uses almost no food and wears out very slowly. When water comes back, the glass softens within hours, and the reactions start again. Tardigrades, which are tiny water animals, and some mosses and ferns can dry out and wait in the same way.",
-   "examples": [
-    "Dry moong, rajma and wheat in kitchen jars are alive and waiting.",
-    "Sanjeevani, a small fern relative sold dry in Indian markets, turns green again in a bowl of water.",
-    "A dried tardigrade can start moving again after years, once water returns."
+   "definition": "A seed bank dries seeds, seals them and freezes them at about minus 18 degrees Celsius.",
+   "description": "Suppose there's a kind of rice that only three families in one village still grow. If they stop, then in a few years there won't be a living grain of that rice left anywhere. A seed bank, also called a gene bank, is a place that keeps seeds alive so that this doesn't happen.",
+   "more": [
+    "You already know what a dry seed can live through, so how would you store them? First the bank collects the seeds and writes down where they came from and when. Then the seeds are cleaned, and a sample is tested to see how many are alive. After that they lie in a cool, dry room for some weeks, until only about one twentieth of their weight is water. That's even drier than the moong in your kitchen.",
+    "Next they're sealed in packets that no air or damp can get into, and the packets go into a cold room at about minus 18 degrees Celsius, as cold as the freezer at home. Drying has to come before freezing. If the seeds went in wet, ice would tear their cells.",
+    "Why seal them? Because dry seeds take in water from damp air, and then they age quickly. For the same reason, a cold packet stays shut until it's as warm as the room. Have you seen how a glass of cold water gets wet on the outside? That water came out of the air, and it would settle on cold seeds in the same way.",
+    "India's National Genebank in New Delhi keeps more than 4 lakh samples. The Svalbard Global Seed Vault in Norway, opened in 2008 and dug into a frozen mountain, keeps more than 13 lakh spare copies for seed banks all over the world. In 2015 some scientists used it for the first time. They'd had to leave their seed bank near Aleppo in Syria because of the war, so they took their copies back and grew them again."
    ],
+   "examples": [],
    "perspectives": [],
-   "art": "A zoom-in on a dry seed cell drawn as a solid, clear block with parts held still inside, beside a wet cell with parts moving about.",
+   "art": "Six numbered pictures: collect, clean and test, dry, seal, freeze, test again after some years.",
+   "tier": "req",
+   "fold": 4
+  },
+  {
+   "concept": "Why isn't a frozen seed safe for ever?",
+   "status": "defined",
+   "definition": "Even frozen seeds slowly get damaged and die, so a seed bank tests samples and regrows the seeds in time.",
+   "description": "Some kinds of seed live for a hundred years or more when they're dry and frozen. But it isn't for ever. Even in the glassy state, damage builds up little by little. The membranes around the cells get leaky, and the DNA, the long molecule that carries the instructions for building the plant, breaks in places.",
+   "more": [
+    "When a seed wakes, the embryo repairs this damage in the first hours after water goes in. But if there's more damage than the embryo can repair, the seed doesn't germinate any more, and from the outside nobody can see that anything is wrong.",
+    "So how does the bank know? By waking a few. Every five or ten years it takes out a sample, say 50 or 100 seeds, and counts how many germinate. If it's fewer than about 85 out of 100, some of the seeds are sown while most of them are still alive, and the fresh seeds from those plants are stored. This is called regrowing. It needs fields, money and people who know the plants, and it has to go on for as long as there is a bank.",
+    "Some seeds can't be kept in this way at all. Mango, jackfruit and cocoa seeds don't dry out on the tree, and if we dry them, they die. And if we freeze them with all that water inside, ice kills them. So these are kept as living trees."
+   ],
+   "examples": [],
+   "perspectives": [],
+   "art": "A circle of steps: stored packet, a sample tested, fewer than 85 of 100, sow, collect fresh seeds, store again.",
    "tier": "req"
   },
   {
-   "concept": "Why freezing kills a soaked seed and spares a dry seed",
-   "status": "defined",
-   "definition": "Freezing harms living cells when the water inside them turns to ice. A dry seed has too little free water to make ice, so cold does not harm them.",
-   "description": "Water grows bigger when it freezes, and it forms sharp crystals. A soaked seed is full of water. In a freezer, ice crystals form inside the cells. The crystals tear the thin skins, called membranes, around each cell and inside it. When the seed thaws, the cells leak and die. A dry seed holds only a little water, and that water is held tightly inside the glassy mixture. No ice crystals form, so nothing is torn. Cold then helps the seed, because cold slows the slow wearing out even more. So the result depends on two variables together. Cold alone does not kill the seed. Water alone does not kill the seed. Cold and water together do.",
-   "examples": [
-    "Dry wheat seeds in a seed bank stay alive at minus 18 degrees Celsius for many decades.",
-    "Frozen green peas from a shop do not grow, because they were wet when they were frozen.",
-    "A wet leaf of palak left in the freezer turns limp and dark when it thaws."
+   "concept": "Should old seeds be kept in freezers or in fields?",
+   "status": "debated",
+   "definition": "People agree that old crop varieties must be saved. They disagree about which matters more: frozen seed banks, or farmers who keep sowing the seeds.",
+   "description": "A variety is one kind of a crop, as basmati is one kind of rice. Everyone agrees that the old varieties should be saved, but not about the best way. Should they lie in frozen packets, or should farmers go on sowing them every year?",
+   "more": [
+    "A frozen seed is safe from floods, pests and war, but doesn't change at all. Meanwhile new pests arrive and the weather is changing. In a field, some plants do better than others each year and leave more seeds, so little by little the crop comes to suit the place. This is called adapting. But one bad season can destroy a whole field.",
+    "Farmers bred all our crops over thousands of years, and hardly any of their names were written down. Many do this work today. Rahibai Popere, a farmer in Maharashtra, has saved many old varieties by growing them and sharing the seeds. Women farmers of the Deccan Development Society in Telangana run village seed banks for millets, where you borrow seed and pay it back after the harvest. And after the tsunami of 2004, farmers in Nagapattinam in Tamil Nadu went back to old kinds of paddy that can grow in salty soil."
    ],
-   "perspectives": [],
-   "art": "Two zoom-in circles: a wet cell pierced by sharp ice crystals, and a dry cell with no crystals, both under a snowflake sign.",
-   "tier": "req"
-  },
-  {
-   "concept": "The point of no return: when a waking seed can no longer be dried",
-   "status": "defined",
-   "definition": "A seed can be soaked and dried again safely for the first few hours. Once the radicle has come out, drying kills the seedling.",
-   "description": "The embryo keeps their protection for the first hours of soaking. If the seed dries again in that time, the glassy state forms again and the seed waits. Farmers use this. Many soak seeds overnight, dry the surface and then sow, so the seeds come up faster. This is called seed priming. Once the radicle grows out, the embryo has changed. The new cells are large and full of water. The protective sugars and proteins have been used or taken apart. If these cells dry, they collapse and die. So germination has a point of no return, at about the time the root appears. A seed that wakes just before a long dry spell cannot go back to waiting. This is why the timing of waking matters so much to a plant.",
-   "examples": [
-    "Moong soaked for 6 hours and dried for 2 days usually germinate well when wetted again.",
-    "Moong with roots 1 centimetre long, dried for 2 days, usually do not grow again.",
-    "Seedlings that come up after one light shower often die if no more rain follows."
+   "examples": [],
+   "perspectives": [
+    {
+     "who": "Scientists who run frozen seed banks",
+     "explanation": "One small cold room can keep thousands of varieties for a hundred years, and it doesn't cost much. If a variety is lost from the fields, the bank can give it back. No village could go on growing that many kinds every year."
+    },
+    {
+     "who": "Farmers and scientists who keep seeds growing, such as the ecologist Debal Deb in Odisha",
+     "explanation": "A seed in a freezer stops adapting to new weather and new pests. A variety also needs people who know how to grow it, cook it and choose the best seed, and that gets forgotten if nobody sows it. So the seeds should be sown every year, in many fields."
+    },
+    {
+     "who": "Many people who do both",
+     "explanation": "Each way is weak where the other is strong. In the fields the seeds go on adapting, and if a field is lost, there's a frozen copy to start again from."
+    }
    ],
-   "perspectives": [],
-   "art": "A timeline arrow: a dry seed, a swollen seed marked 'can still be dried', then a seed with a root and a red line marked 'no way back'.",
+   "art": "On one side a cold room with sealed packets on shelves, on the other a field of millet with women farmers sharing seeds.",
    "tier": "rec"
   },
   {
-   "concept": "Dormancy: seeds that wait even when they have water",
+   "concept": "When do farmers in India sow which seeds?",
    "status": "defined",
-   "definition": "A dormant seed is alive but does not germinate, even with water, warmth and air. Dormancy keeps a seed from waking at a bad time.",
-   "description": "A dry seed in a jar waits because there is no water. Scientists call that resting. Dormancy is different, because a dormant seed waits even on wet soil. Some dormant seeds have a coat that water cannot pass, such as lotus and tamarind. Others hold chemical signals that stop the embryo until a sign arrives. The sign may be a cold season, light, or a heavy rain. Because germination cannot be undone, waiting for the right sign protects the seedling. Dormant seeds collect in the ground. All the living seeds in the soil of a place are called the soil seed bank. Some of them wait for one season, and some wait for many years.",
-   "examples": [
-    "A lotus seed's coat is so hard that the seed can lie in wet mud for centuries.",
-    "Apple seeds germinate only after some weeks of cold, which tells them winter has passed.",
-    "Dig up a patch of bare soil, and weeds soon appear from seeds that were buried there."
+   "definition": "Kharif crops are sown when the monsoon comes, rabi crops in the cool months after it, and zaid crops in the hot months before it.",
+   "description": "Water and warmth decide when a seed can wake, so each crop has to be sown when the weather suits those seeds. In most of India there are three sowing seasons, and each has a name.",
+   "more": [
+    "Kharif crops, such as rice, maize and soybean, are sown when the monsoon rains come, around June and July, and harvested in autumn. They need warm, wet soil. Rabi crops, such as wheat, chana (gram) and mustard, are sown after the monsoon, in the cool months from about October, and harvested in spring. Their seeds germinate well in cooler soil, and some water from the rains is still in the ground.",
+    "Zaid crops, such as watermelon, cucumber and muskmelon, are quick ones grown in the hot months before the monsoon, from about March to June. There's hardly any rain then, so they need water from a river, a canal or a pump. The months aren't the same everywhere, though. In Tamil Nadu much of the rain comes from October to December, so the main paddy season there is later than in Punjab."
    ],
+   "examples": [],
    "perspectives": [],
-   "art": "A cut-away of pond mud with a hard lotus seed lying still, and a second lotus seed with a cracked coat sending up a shoot.",
-   "tier": "rec"
+   "art": "A ring of twelve months with three coloured parts: kharif from June, rabi from October, zaid from March.",
+   "tier": "opt",
+   "quiz": [
+    13
+   ]
   },
   {
    "concept": "How long can a seed wait?",
    "status": "idea",
-   "description": "Nobody knows the longest time a seed can stay alive. The answer is different for every kind of seed, and for every place the seed is kept. In ordinary kitchen storage, onion seeds last a year or two, and moong lasts several years. The oldest seeds known to have germinated were kept dry or sealed by nature. A date palm seed about 2,000 years old, from the desert fortress of Masada, germinated in 2005. A lotus seed about 1,300 years old, from a dry lake bed in China, germinated in the 1990s. Seeds die in the end because damage slowly builds up, even in the glassy state. The instructions in their DNA break in places, and the cell membranes become leaky. A waking seed repairs this damage in the first hours. When there is too much damage to repair, the seed can no longer germinate.",
-   "examples": [
-    "Moth mullein seeds buried in a bottle in 1879 still germinated in 2021, after more than 140 years.",
-    "Lotus seedlings grown from very old seeds sometimes had odd leaves, a sign of old damage.",
-    "Mango and jackfruit seeds die quickly, because they cannot survive drying at all."
+   "description": "Onion seeds in a kitchen last a year or two, and moong for several years. The record so far is that date seed of about 2,000 years. Nobody knows how long the longest wait could be. So what makes the difference?",
+   "more": [
+    "Partly it's the place. The date seed lay in dry desert air, and no water could get into the lotus seed. Dry and cold make a seed last longer, damp and warm make the seed age faster. Partly it's the kind of seed. Seeds with a lot of oil often age faster, but that doesn't explain all the differences, and scientists are still working on it.",
+    "To find out properly, you'd have to wait longer than a person lives. In 1879 William Beal, a botanist in Michigan in the United States, buried 20 bottles of seeds to be dug up one by one. In 2021, after more than 140 years, some moth mullein seeds from one of his bottles still germinated.",
+    "Waiting does leave marks. Some of the seedlings from very old lotus seeds had odd leaves, which is a sign of damage that wasn't repaired."
    ],
+   "examples": [],
    "perspectives": [],
-   "art": "A long timeline with three seeds on it: a small mullein seed at about 140 years, a lotus seed at 1,300 years and a date seed at 2,000 years.",
+   "art": "A line from 0 to 2,000 years with three seeds on it: moth mullein at about 140, lotus at about 1,300 and date at about 2,000.",
    "tier": "opt"
-  },
-  {
-   "concept": "How a seed bank keeps seeds alive",
-   "status": "defined",
-   "definition": "A seed bank keeps seeds viable for a long time by keeping them very dry and very cold. Then it tests them and regrows them before they die.",
-   "description": "A seed bank follows six steps. First, the seeds are collected, with a note of the place and the date. Second, they are cleaned and a sample is tested for germination. Third, they are dried slowly in a cool, dry room for some weeks. By the end they are only about one twentieth water. Fourth, they are sealed in packets that no air or damp can enter. Fifth, they are stored at about minus 18 degrees Celsius, which is the cold of a home freezer. Sixth, a sample is taken out every five or ten years and tested. Before a packet is opened, it is left closed until it reaches room temperature. Otherwise damp from the air would settle on the cold seeds. If fewer than about 85 in 100 germinate, the bank sows the seeds. The plants are grown, and the fresh seeds are stored. A seed bank also sends copies to other banks. The Svalbard Global Seed Vault in Norway opened in 2008. More than 13 lakh copies from banks around the world are kept there.",
-   "examples": [
-    "India's National Genebank in New Delhi stores more than 4 lakh seed samples.",
-    "The Millennium Seed Bank in England stores seeds of more than 40,000 kinds of wild plants.",
-    "In 2015, scientists who had to leave Aleppo in Syria took back their copies from Svalbard and regrew them."
-   ],
-   "perspectives": [],
-   "art": "Six small pictures in a row: collecting seed heads, cleaning, a drying room, sealing a silver packet, a freezer room, and a germination test on paper.",
-   "tier": "rec"
-  },
-  {
-   "concept": "Frozen banks or living fields: two ways to save seeds",
-   "status": "debated",
-   "definition": "People agree that old crop varieties must be saved. They disagree about which matters more: frozen seed banks, or farmers who keep sowing the seeds.",
-   "description": "A frozen seed is safe from floods, pests and war, but the seed does not change. The world outside keeps changing: new pests arrive, and the weather shifts. A crop that farmers sow every year keeps adapting. Each year, the plants that do well leave the most seed. But a field can be lost in one bad season. Some seeds cannot be frozen at all, because they die when they are dried. Mango, jackfruit and cocoa are like this, and they are kept as living trees.",
-   "examples": [
-    "Rahibai Popere, a farmer in Maharashtra, has saved many old crop varieties by growing and sharing them.",
-    "Women farmers of the Deccan Development Society in Telangana run village seed banks of millets. Seed is lent, and paid back after harvest.",
-    "After the tsunami of 2004, farmers in Nagapattinam in Tamil Nadu went back to old paddy that can grow in salty soil.",
-    "Farmers sow each crop in its own season. Rabi crops, such as wheat and gram, are sown in the cool months after the monsoon. Kharif crops, such as rice and maize, are sown when the monsoon rains come. Zaid crops, such as watermelon and cucumber, are sown in the hot months before the monsoon."
-   ],
-   "perspectives": [
-    {
-     "who": "Scientists who run frozen seed banks",
-     "explanation": "A freezer keeps thousands of varieties in one small room for a hundred years, at low cost. When a variety is lost from the fields, the bank can give it back. No village could keep growing so many varieties every year."
-    },
-    {
-     "who": "Farmers and scientists who keep seeds growing, such as the ecologist Debal Deb in Odisha",
-     "explanation": "A seed in a freezer stops adapting to new weather and new pests. A variety also needs farmers who know how to grow, cook and choose that crop. So the seeds should be sown every year, in many fields."
-    },
-    {
-     "who": "Many people who work with both",
-     "explanation": "The two ways cover each other's risks. Fields keep seeds adapting, and frozen banks are the back-up when a field is lost."
-    }
-   ],
-   "art": "A split picture: a cold room with sealed packets on one side, and women farmers sorting seeds on a mat beside a millet field on the other.",
-   "tier": "rec"
   },
   {
    "concept": "Is a dry seed alive while nothing is happening inside?",
    "status": "debated",
-   "definition": "Scientists agree that a dry seed can live again. They disagree about what to call the seed while almost nothing is happening inside.",
-   "description": "In the driest, coldest seeds, scientists can find almost no activity at all. No growth, no feeding, and almost no respiration can be measured. Yet the seed germinates when water returns. The biologist David Keilin gave this state a name in 1959. He called it cryptobiosis, which means hidden life.",
-   "examples": [
-    "A dry tardigrade and a dry seed both show almost no activity, and both can become active again.",
-    "A boiled seed shows no activity either, but can never become active again."
+   "definition": "Scientists agree that a dry seed can grow again. They disagree about what to call the seed while almost nothing is happening inside.",
+   "description": "In the driest and coldest seeds, scientists find no growth, no feeding and almost no respiration that they can measure. But give the seed water, and a plant grows. So was the seed alive all that time?",
+   "more": [
+    "In 1959 the biologist David Keilin gave this state a name, cryptobiosis, which means hidden life. A dried tardigrade is in it too. A boiled seed also does nothing, but that seed will never do anything again, whatever you give it."
    ],
+   "examples": [],
    "perspectives": [
     {
      "who": "Biologists who say life is something a body does",
-     "explanation": "Living means taking in food, respiring and repairing. A seed that does none of these is not living at that time. The seed keeps the ability to live, and that ability is what a boiled seed has lost."
+     "explanation": "Living means taking in food, respiring and repairing. A seed doing none of these isn't living at that moment. The seed is still able to live, and that's what a boiled seed has lost."
     },
     {
      "who": "Biologists who say life is something a body keeps",
-     "explanation": "The seed keeps all the parts and all the order needed for life, and guards them. Keeping that order through 1,000 years is itself what the living seed is doing. So the seed is alive all the time."
+     "explanation": "All the parts a plant needs are still there in the dry seed, each in the right place, and they're being protected. Keeping them that way for 1,000 years is what the living seed is doing. So the seed is alive the whole time."
     }
    ],
-   "art": "A dry seed in the centre of a page with a question mark above, and a faint outline of a full-grown plant drawn around the seed.",
+   "art": "A dry seed and a boiled seed side by side, looking alike, with a question mark between them.",
    "tier": "opt"
   },
   {
-   "concept": "Seeds beyond the Earth",
+   "concept": "Can seeds live in space?",
    "status": "idea",
-   "description": "A dry seed can live through more than a freezer. From 2008 to 2009, scientists kept seeds of two small plants outside the International Space Station. The seeds stayed there for 18 months. The seeds had no air. They met strong ultraviolet light from the Sun, and they went from very hot to very cold on every orbit. Back on Earth, some of the seeds still germinated. The dark colours in the seed coat had shielded the embryo from the ultraviolet light. Some scientists ask whether dry seeds or spores could carry life from one planet to another. This is only an idea. Nobody has found any sign that it has happened.",
-   "examples": [
-    "Tobacco and thale cress seeds germinated after 18 months outside the space station.",
-    "Dry seeds have been flown to the Moon's orbit and grown afterwards on Earth."
+   "description": "From 2008 to 2009, scientists kept seeds of two small plants, tobacco and thale cress, on the outside of the International Space Station for 18 months. There's no air out there, the ultraviolet light from the Sun is very strong, and the seeds went from hot to very cold and back every time the station went round the Earth.",
+   "more": [
+    "When they were brought back and given water, some of them still germinated. (Ultraviolet is the part of sunlight that burns skin, and it can break DNA.) Dark colours in the seed coat had kept much of it away from the embryo.",
+    "So could seeds, or the tiny spores that moulds and ferns make, carry life from one planet to another? Some scientists ask this, but it's only an idea. Nobody has found any sign that it has happened."
    ],
+   "examples": [],
    "perspectives": [],
    "art": "A small tray of seeds fixed to the outside of a space station, with the Earth far below.",
    "tier": "opt"

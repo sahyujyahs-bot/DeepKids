@@ -1,446 +1,583 @@
 # Animals around us: what they eat, where they live, how they move
 `sci.animals.animals-around-us.L1`
 
-**Summary.** What do an ant, a crow and a gecko have in common with you? In this lesson you will hunt for the animals that share your home, test which of your teeth bite and which chew, and play a feeding card game.
+**Summary.** You don't live alone in your home. Ants, geckos and spiders live there too, and crows and pigeons come to the window. In this lesson you look for the animals who share your home, find out what they eat, where they live and how they move, and then test your own teeth on five foods.
 
-**Intro.** *Who lives in your home? Count everyone. Did you count the ants, the gecko and the spider?* Most families count only the people. But many other animals live in a flat too. Ants live in tiny cracks, a gecko hides behind a cupboard, and a spider sits in a corner. In this lesson we find the animals in our home, and then we look at our own teeth.
+**Intro.** *At night, when the tube light is on, a gecko sits on the wall right beside the light. In the kitchen a line of ants is walking along the floor, and in a corner that nobody sweeps there's a spider in a web. Nobody put them there. So why is each animal in that place, and not somewhere else in your home?* How many of you live in your home? You may have counted only the people. In this lesson we count everybody else too, and then we look inside our own mouths.
+
+**The big question, asked again at the end.** The gecko sits beside the light, the ants walk in the kitchen and the spider stays in a quiet corner. Why is each animal in that place?
+
+**The idea a true answer holds (only IAm sees this).** Every animal has to eat, and every animal needs a place to be safe. So animals live where they can get both. The gecko waits beside the light because moths and other insects come to the light, and a gecko eats insects. The ants live in a crack close to the crumbs and sugar in your kitchen. The spider made a web in a corner where insects fly in and nobody sweeps the web away.
 
 ## Learning outcomes
 0. By the end I can name animals who live in or near my home, and I know that humans are animals too.
 1. By the end I can say what some animals around me eat: an ant, a crow, a gecko, a cow and me.
-2. By the end I can say where some animals around me live, and why they choose those places.
+2. By the end I can say where some animals around me live, and why they live in those places.
 3. By the end I can show how some animals move: walk, hop, fly, crawl, slither and climb.
 4. By the end I can say which teeth I use to bite and which to chew, and why an animal's mouth fits their food.
 5. By the end I can guess, test, count and say what I found.
 
 ## Terms
-- **Animal**: An animal is a living being who has to eat food to live. Most animals can move about. *e.g.* An ant, a crow, a cow and you are all animals.
-- **Food**: Food is what a living being eats to live, grow and move. *e.g.* Rice and dal are food for you. Grass is food for a cow. A moth is food for a gecko.
-- **Home**: An animal's home is the place where they rest, hide and stay safe. *e.g.* Ants make their home in a crack in the wall. A pigeon rests on a window ledge.
-- **Teeth**: Teeth are the hard white parts in your mouth that bite and chew food. *e.g.* Your front teeth bite a piece off a carrot. Your back teeth chew it up.
-- **Beak**: A beak is a bird's hard mouth. Birds have no teeth, so the beak picks up and breaks the food. *e.g.* A pigeon picks up grains with her short beak.
+- **Animal**: An animal is a living being who has to eat to live. Most animals can move about. *e.g.* A cow is an animal, and so is an ant, and so are you.
+- **Food**: Food is what an animal eats to stay alive, to grow and to move. *e.g.* Rice and dal are food for you, grass is food for a cow, and a moth is food for a gecko.
+- **Home**: An animal's home is the place where they rest and hide, and where they are safe. *e.g.* Some ants have their home inside a crack in the wall. A pigeon may rest on the ledge under your window.
+- **Teeth**: Teeth are the hard white parts in your mouth. You use them when you eat. *e.g.* At about six years old, your first teeth start to fall out one by one, and bigger teeth grow in their place.
+- **Beak**: A beak is the hard mouth of a bird. Birds have no teeth, so they pick up their food with the beak, and some of them tear or break the food with it too. *e.g.* A crow's beak is long, black and strong.
 
 ## Explanations
-### Humans are animals too · *defined*
-**Definition:** An animal is a living being who has to eat food to live. Plants make their own food using light. Animals find their food.
+### What is an animal? · *defined*
+**Definition:** An animal is a living being who has to eat to live.
 
-An ant, a crow, a cow and a child are all animals. All of them eat food, breathe air and grow. Your body has bones, blood and a heart, like a cat's or a cow's. So when you count the animals in your home, count yourself too.
-- e.g. You eat, breathe, grow and move. So does the crow at the window.
-- e.g. A cat, a cow and a human mother all feed their babies milk.
-- e.g. An ant is much smaller than you, but an ant eats, breathes and moves too.
-### Every mouth fits a food · *defined*
-**Definition:** Animals eat many different foods. The shape of an animal's mouth fits the food they eat.
+Look at an ant and a cow. One is smaller than a grain of rice, and the other is bigger than your whole family put together, and still we call both of them animals. Why? Because both of them are alive, and both of them have to find food and eat.
 
-Ants eat sugar and crumbs. A gecko eats moths and mosquitoes. A cow eats grass, and a crow eats almost anything. Each mouth fits the food: a cow has wide, flat back teeth to grind grass, a gecko has tiny teeth to grip an insect, and a pigeon has a short beak to pick up grains. You have thin front teeth to bite and wide back teeth to chew, because you eat many kinds of food.
-- e.g. A cow has no front teeth on top, only a hard pad. She grips grass between her bottom teeth and that pad.
-- e.g. A butterfly has a long, thin tube for a mouth. She sips the sweet juice from flowers.
-- e.g. You bite a carrot with your front teeth and chew it with your back teeth.
-### Every animal has a home place · *defined*
-**Definition:** Animals live where they can find food and stay safe.
+Isn't a mango tree alive too? Yes, the tree is alive and grows, but a tree doesn't go looking for lunch. Plants make their own food in their leaves, using sunlight, water and air. An animal can't do that, so an animal has to eat plants, or eat other animals, or both.
 
-An animal's home is near their food and keeps them safe from danger, rain and heat. Ants live in cracks in the walls, close to the crumbs in the kitchen. A gecko hides behind a cupboard in the day and comes out near the lights at night, because insects fly to the light. A spider makes a web in a quiet corner, where insects fly in. So one flat is home to many animals.
-- e.g. Ants live inside a crack near the kitchen, close to the food.
-- e.g. A gecko waits near the tube light at night, where the moths come.
-- e.g. A squirrel makes a nest of grass high up in a tree, away from cats.
-### Animals move in many ways · *defined*
-**Definition:** Animals move to find food, to find a home and to get away from danger.
+And what about a fan? A fan moves, and a toy car moves too, but they don't eat, they don't grow and they were never alive. So they aren't animals. When you aren't sure about something, ask: is this somebody alive, who has to eat?
+- e.g. A pigeon eats grains, so a pigeon is an animal.
+- e.g. A moth is an animal, and so is the gecko who eats the moth.
+- e.g. A tulsi plant on the balcony is alive, but isn't an animal. The plant makes food from sunlight.
+### You are an animal too · *defined*
+**Definition:** Humans are animals. We eat, breathe and grow, like all the others.
 
-A pigeon walks, nodding her head with each step. A sparrow hops on both feet together. Ants walk fast on six legs. A gecko climbs straight up a wall, because the tiny hairs under each toe cling to the wall. A snake has no legs, and slides along on her belly scales. You walk and run on two legs.
-- e.g. A pigeon walks on the ledge. A sparrow hops.
-- e.g. A gecko runs up the wall and across the ceiling.
-- e.g. You walk on two legs, and a cat walks on four.
-### Do the animals around us choose? · *debated*
-A gecko waits by the tube light every night, because moths come there. A crow tries a new food, then comes back for more. An ant tastes a crumb and decides to carry the crumb home. Animals sense, choose and remember. A gecko learns where the moths come, and a crow learns which window has rice. Some scientists use a different word for this. They call it instinct, and say the animal is born knowing what to do.
-- e.g. A gecko comes back to the same tube light every night.
-- e.g. A crow learns which family puts out rice in the morning.
-- e.g. Ants find a sugar spill again the next day.
-- **Scientists who study animal minds:** Animals sense the world, choose what to do and remember what worked. A gecko chose a good place to wait for moths.
-- **Other scientists:** Much of what small animals do is instinct. They are born knowing how to do it, and they do it the same way each time.
+Are you alive? Do you have to eat? Then you are an animal. So is your mother, so is your teacher, and so is everybody you know. "Human" is the name for our kind of animal, just as "crow" is the name for another kind.
+
+But we wear clothes and go to school, and cows don't! That's true, humans do some things no other animal does. Crows do things we can't do either, like flying. Being different in some ways doesn't stop anybody from being an animal.
+
+Your body is also very much like a cat's. Put your hand on your chest and you may feel your heart beating. A cat has a heart too, and bones, and blood, and lungs to breathe with. When a cat has kittens she feeds them milk from her body, and human mothers can do that for their babies too.
+- e.g. You ate today, and so did the crow at the window.
+- e.g. You are growing, and so is a puppy in your street.
+- e.g. When you count the animals in your home, count yourself and your family too.
+### What do the animals around us eat? · *defined*
+**Definition:** Different animals eat different foods. Some eat plants, some eat other animals, and some eat both.
+
+All animals have to eat, but they don't all eat the same thing. If you gave your dal and rice to a gecko, the gecko would just walk away. So what does each one want?
+
+A cow eats grass and other plants. A pigeon eats mostly grains and seeds, like wheat and bajra. A gecko eats small insects, like moths and mosquitoes. (Insects are small animals with six legs. Flies, ants and beetles are insects too.)
+
+An ant likes sugar, crumbs and ripe fruit, and will also eat a dead insect. And a crow? A crow eats nearly everything: rice, fruit, insects, eggs, dead animals and the leftovers we throw away. That's one reason why there are so many crows where there are so many people.
+
+You eat many kinds of food too. Humans eat rice, wheat, dal, fruit, vegetables and milk, and in many families they also eat eggs, fish or meat.
+- e.g. Ants find a spoon of spilt sugar very quickly.
+- e.g. A squirrel eats seeds, nuts and fruit.
+- e.g. A gecko won't eat your rice, but will eat the moth who flew in at night.
+### The mouth fits the food · *defined*
+**Definition:** The shape of an animal's mouth helps them get and eat the food they live on.
+
+Try to think how you would pick up one grain of wheat from the floor with your mouth. Not easy, right? A pigeon does it all day long. That's because a pigeon has a small, pointed beak which can pick up one grain at a time.
+
+A pigeon has no teeth and swallows the grain whole. The grain is then crushed inside the pigeon's belly, in a strong bag of muscle which squeezes the grains together with tiny stones the pigeon has swallowed.
+
+A cow lives on grass, and grass is tough. So at the back of her mouth she has big, wide teeth that are flat on top, and she rubs the grass between them until it's crushed. We call that grinding.
+
+A gecko has a different problem. The moth is trying to get away! A gecko's mouth opens wide and has rows of very tiny, pointed teeth which hold the moth tight. Then the gecko swallows the moth without much chewing.
+
+An ant has two hard jaws that close from the sides, like a pair of tongs. With them the ant can cut a crumb, or carry it home.
+- e.g. A crow's beak is long and strong, so a crow can tear food into pieces.
+- e.g. A cat has sharp, pointed teeth for holding and cutting meat.
+- e.g. A goat eats leaves and grass, and has wide, flat back teeth like a cow's.
+### Your own teeth: some bite and some chew · *defined*
+**Definition:** Your front teeth are thin and bite pieces off. Your back teeth are wide and chew the pieces up.
+
+Now what about your mouth? You have two main kinds of teeth, and they do two different jobs.
+
+The teeth in front have a thin edge, like the edge of a spoon. When the top ones and the bottom ones meet, they cut, and a piece of your guava comes off. That is biting.
+
+The teeth at the back are wide and bumpy on top. Your tongue pushes the food there, and the back teeth crush it into small, wet bits. That is chewing. We do it so that the food is soft enough to swallow safely, and so that the belly can use it more easily.
+
+Between the front teeth and the back teeth there is one pointed tooth on each side. These help you hold and tear food, like a piece of chapati.
+
+Why do you need more than one kind? Because humans eat so many kinds of food, soft and hard, big and small. If you lived only on grass, like a cow, your teeth would probably be different.
+- e.g. You bite a guava with your front teeth and chew it with your back teeth.
+- e.g. If a front tooth has just fallen out, biting is harder for some weeks, until the new one grows.
+- e.g. Babies are usually born with no teeth showing, so they live on milk first.
+### More mouths: a tube, a pad and a soup drinker · *defined*
+**Definition:** Some animals eat without biting or chewing at all.
+
+A butterfly can't bite. Her mouth is a long, thin tube, like a straw, and when she isn't using it she keeps it rolled up under her head. She lands on a flower, unrolls the tube and sucks up the sweet juice inside, which is called nectar.
+
+A cow bites in an odd way. In front she has teeth only at the bottom. At the top there is a hard pad where you have front teeth. She wraps her tongue round the grass, holds it between the bottom teeth and the pad, and pulls it off.
+
+Later she brings the grass back up into her mouth and chews it again. Scientists who measured 300 cows found that they spent more than seven hours of the day on this second chewing.
+
+And a spider can't bite off bits of a fly and swallow them. The spider pours a juice on the fly, which turns the inside of the fly into something like soup, and then sucks the soup up.
+- e.g. A mosquito's mouth is a thin tube too. Only the female mosquitoes bite us, because they need blood to make their eggs.
+- e.g. A goat and a buffalo also have a hard pad in place of the top front teeth.
+### Where do they live, and why there? · *defined*
+**Definition:** Animals live where they can find food and where they are safe.
+
+If you were as small as an ant, where in your home would you want to live? You'd want to be near the food, because walking across the whole kitchen takes a long time on such tiny legs. And you'd want to be somewhere no foot can step on you.
+
+That's just what the ants have. Many of them live inside a crack in the wall or the floor, where nobody steps on them, and the crumbs and the sugar are close by.
+
+Spiders make their webs in quiet corners. The web is a net of very thin, sticky or tangled threads, and insects fly into it and get stuck. So the spider doesn't have to go and look for food, as long as nobody sweeps the corner!
+
+And the gecko? In the day, a house gecko stays behind a cupboard or a photo frame, where it's dark and where crows and cats can't reach. At night the gecko comes out and sits near the tube light. Moths and many other small insects come to lights at night, and the gecko eats them.
+
+So each one is there for two reasons: there is food, and it's safe.
+- e.g. A cockroach hides under the sink, where it's dark and damp and food falls down.
+- e.g. A pigeon rests on a ledge high up, where cats can't come.
+- e.g. A mosquito lays her eggs in still water, like the water left in a bucket, because her young live in water. So we empty the bucket.
+### How do the animals around us move? · *defined*
+**Definition:** Animals walk, hop, fly, crawl, climb and slither. They move to get food and to get away from danger.
+
+Why does an animal move at all? To get to the food, to get home, and to get away when somebody wants to eat them. But they don't all do it in the same way, because their bodies are different.
+
+You walk on two legs, putting one foot in front and then the other. A pigeon does that too, and nods her head at each step. A sparrow on the ground hops, which means jumping with both feet together.
+
+An ant crawls. That means moving along with the body close to the ground, and an ant does it on six legs. A gecko climbs, which means going up, and can go straight up a wall where you would fall off.
+
+Crows, moths and butterflies fly with their wings. And a snake has no legs at all, so a snake slithers: the long body bends and pushes against the ground, and the scales on the belly (small, hard plates of skin) grip the ground.
+
+Most animals can do more than one of these. A crow can fly, walk and hop, and you can do four of them. Which ones?
+- e.g. A cat walks on four legs, and can also climb and jump.
+- e.g. A lizard runs on four legs with the belly close to the ground.
+- e.g. A fish swims, with a tail that pushes the water.
+### Why doesn't the gecko fall off the wall? · *defined*
+**Definition:** A gecko's toes have millions of tiny hairs that hold on to the wall.
+
+If you try to climb a smooth wall, you slide down at once. A gecko runs up the same wall and even across the ceiling, upside down. Is there glue on the feet? No, a gecko's feet are dry.
+
+Under each toe there are soft folds of skin, and on the folds there are hairs so small that you can't see them with your eyes. There are millions of them. Each hair touches the wall and holds on, but only a tiny bit, far too little to hold up a gecko.
+
+All the hairs together hold so well that the gecko doesn't fall. And when the gecko wants to take a step, the toes curl up and peel off the wall, a bit like tape when you lift one end.
+- e.g. A gecko can hang from the ceiling and still run.
+- e.g. People have made sticky tape that copies a gecko's toes.
+### Why do moths come to the light? · *debated*
+We said the gecko waits by the light because the moths come there. But why do the moths come? They can't eat a tube light.
+
+For a long time people gave different answers, and scientists still don't agree about all of it. In 2024, a group of scientists filmed insects around lamps with very fast cameras and saw something surprising. The insects kept turning their backs to the lamp.
+
+Why would they do that? At night, outside, the sky is a little brighter than the ground. So an insect who keeps their back to the brighter side will fly the right way up. But near a lamp, the brightest thing isn't the sky any more. The insect turns their back to the lamp, tips over, and flies round and round.
+
+So perhaps the moth isn't in love with your tube light at all. The moth may be stuck there, and could fly away if we switched the light off.
+- e.g. If you switch off the balcony light when you don't need it, the moths can go on with their night.
+- e.g. Not every insect comes to lights. Some stay away from them.
+- **The scientists who filmed the insects in 2024:** Insects turn their backs to the brightest thing they see. A lamp near them mixes up their idea of which way is up, so they circle round it.
+- **Other scientists, before them:** Some thought that moths use the Moon to fly straight, and mistake a lamp for the Moon. Others thought that the bright light dazzles them.
+### Homes outside your window · *defined*
+**Definition:** Crows, squirrels and pigeons live near us too, and each of them needs a safe place for their young.
+
+The animals who come to your window have homes as well. A crow makes a nest of sticks high up in a tree, and in cities crows sometimes put pieces of wire in the nest too.
+
+The little squirrel with stripes on her back makes a round nest of grass, cotton and soft bits of cloth. She may put it in a tree, and sometimes in a gap in a building. High up, cats can't get to her babies so easily.
+
+A pigeon isn't so careful. She puts a few thin sticks on a window ledge or behind the box of an air conditioner, and lays her eggs there. Pigeons who lived wild, long ago, nested on rocky cliffs, and for a pigeon a tall building is quite like a cliff.
+- e.g. If you find a nest, look from far away and don't touch. The parents may be watching you.
+- e.g. A crow's nest is often used only while there are eggs and chicks. The rest of the year, many crows sleep together in big trees.
+### How can we find out for ourselves? · *defined*
+**Definition:** First guess, then test, then count, then say what you found.
+
+Somebody can tell you that one food needs more chewing than another. But how do they know? You can find out on your own, with your own teeth. You only need to do it carefully.
+
+First you guess, and you say why you think so. Then you test it: you really eat the foods. You count the chews while you do it, so that you don't have to trust your memory. And at the end you say what you found, even when your guess was wrong.
+
+But what if your piece of apple is big and your piece of pear is tiny? If you chew the apple more, is that because of the kind of food, or just because that piece was bigger? You can't tell! So we cut all the pieces the same size. Now only one thing is different, the kind of food, and we can trust the answer. We call this a fair test.
+- e.g. To find out which of two balls bounces higher, you drop both from the same height.
+- e.g. To see which bird comes most often, you make one mark for each bird who comes, and count the marks at the end.
+### Do the animals in your home choose? · *debated*
+The gecko comes to the same tube light night after night. Did the gecko decide to come back, because there were moths yesterday? Or does a gecko just do that, without deciding anything?
+
+We know that animals notice things and that many of them learn. A crow can learn which window has rice in the morning, and comes back to that one. Ants who find sugar leave a smell on the floor, and the other ants follow the smell.
+
+We also know that some things don't have to be learnt. Nobody teaches a spider to make a web. Being born knowing how to do something is called instinct. You had one too: when you were just born, you already knew how to suck milk.
+
+So how much does a gecko choose, and how much is instinct? Scientists still talk about this. What do you think?
+- e.g. Scientists found that crows in America remember the face of a person who was unkind to them, even years later.
+- e.g. A dog at a tea stall learns who gives out biscuits.
+- **Scientists who study how animals think:** Animals notice the world, remember what worked and choose what to do next. So a gecko may well have chosen that place by the light.
+- **Other scientists:** Much of what small animals do is instinct. They are born knowing it, and they do it in the same way each time without having to decide.
 
 ## Mostly agreed
-- Humans are animals. *How we know:* Humans eat, breathe and grow like other animals. Our bodies have bones, blood and a heart, like a cat's. Scientists have found that humans and all other animals came from the same ancestors, long ago.
-- An animal's mouth fits the food they eat. *How we know:* Animals that eat grass, like cows and goats, have wide, flat back teeth for grinding. Animals that hunt, like cats, have sharp, pointed teeth. Birds that crack seeds have short, thick beaks.
-- Many wild animals live in towns and cities, right next to us. *How we know:* Crows, pigeons, sparrows, squirrels, geckos, ants and spiders live in Indian cities. When people count the birds in a city, they find dozens of kinds.
+- Humans are animals. *How we know:* We eat, breathe and grow as other animals do, and our bodies have bones, blood and a heart, like a cat's. Scientists have found that if you go back far enough, humans and all the other animals come from the same family, which lived very long ago.
+- An animal's mouth fits the food they eat. *How we know:* Cows and goats eat grass and leaves, and they have wide, flat back teeth that grind. Cats hunt, and they have sharp, pointed teeth. Birds who crack hard seeds have short, thick beaks.
+- Many wild animals live in towns and cities, right next to us. *How we know:* Crows, pigeons, sparrows, squirrels, geckos, ants and spiders all live in Indian cities. When people go out and count the birds in one city, they find dozens of kinds.
 
 ## How we found out
-**Mary Anning, an English fossil hunter, with her brother Joseph; William Buckland, who named coprolites, The ichthyosaur skeleton about 1811 to 1812; coprolites named in 1829.** About 200 years ago, in Lyme Regis, a seaside town in England, a girl called Mary Anning hunted for fossils. Fossils are the remains of living beings from long ago, turned to stone. Mary's family was poor, and she sold fossils to visitors to earn money. Her brother Joseph dug up the skull of an ichthyosaur, and Mary found the rest of the skeleton. She grew up to be a famous fossil hunter. Ichthyosaurs were big sea animals with long jaws full of pointed teeth. Pointed teeth are good for gripping slippery fish. On the same beach, people found odd round stones. They called them bezoar stones, and nobody knew what they were. Mary noticed that these stones often lay inside the belly of an ichthyosaur skeleton. When she broke them open, she found tiny fish bones and fish scales inside. The stones were fossil poo! In 1829, the scientist William Buckland named them coprolites. Now people could see what ichthyosaurs ate: fish, just as their teeth suggested. Mary had noticed it first and worked it out. Even so, she was not allowed to join the Geological Society of London, because she was a woman.  
-*What people believed before:* People thought the 'bezoar stones' on the beach were just odd stones. Mary Anning found them inside ichthyosaur skeletons, broke them open and found fish bones and scales. They were fossil poo, which showed what ichthyosaurs ate.
+**Mary Anning, an English fossil hunter, with her brother Joseph; William Buckland, who named coprolites, The ichthyosaur skeleton about 1811 to 1812; coprolites named in 1829.** About 200 years ago, a girl called Mary Anning lived beside the sea in England, in a town called Lyme Regis. Her family was poor, so they looked for fossils on the beach and sold them to visitors. (Fossils are what is left of living beings from long ago, mostly turned into stone.) One day her brother Joseph found a huge skull with long jaws full of pointed teeth, and later Mary found the rest of the bones. This was an ichthyosaur, a big animal who lived in the sea. What did ichthyosaurs eat? The pointed teeth looked good for holding slippery fish, but nobody could be sure. On the same beach there were odd, round stones, and people called them bezoar stones. Mary noticed that these stones often lay inside the skeleton, just where the belly had been. So she broke some open, and inside she saw tiny fish bones and fish scales. The stones were poo which had turned into stone! And so people knew that ichthyosaurs really did eat fish. In 1829 a scientist named William Buckland wrote about these stones and gave them a name, coprolites. Mary Anning had noticed it first, but she could never join the club of scientists in London who studied rocks, because they didn't let women in.  
+*What people believed before:* People thought that the bezoar stones on the beach were just odd-looking stones.
 
 ## Challenging perspectives
 - **Humans are not animals.** (A very common idea, among children and grown-ups; *rejected*)  
-  For: Humans talk, cook, read and build cities. No other animal does all of these.  
-  Against: Humans eat, breathe, grow and have babies, like other animals. Our bodies have the same parts as other mammals. Every animal has their own special skills. A bat finds food with sound, and a human cooks.
+  For: Humans talk, cook, read and build cities, and no other animal does all of these.  
+  Against: Humans also eat, breathe, grow and have babies, like other animals, and our bodies have the same parts as a cat's or a cow's. And every animal can do something special. A bat finds insects in the dark by listening, and a human cooks.
 - **A house gecko is poisonous.** (A common belief in many Indian homes; *rejected*)  
-  For: Geckos look strange and move fast, and people fear a gecko falling into food.  
-  Against: The house geckos in Indian homes have no poison. They do not harm people. But throw away food if a gecko falls into the pot. A gecko's body can carry germs, like any animal's.
+  For: Geckos run fast and come out at night, and people are afraid that a gecko will fall into the food.  
+  Against: The house geckos in Indian homes have no poison, and they don't harm people. But if a gecko falls into the food, tell a grown-up and throw that food away. The gecko has walked on walls and floors, and can carry germs on the skin and in the droppings. (Germs are living beings too small to see, and some of them can make you ill.)
 - **Pigeons and crows are pests and do not belong in cities.** (Some people in cities; *debated*)  
-  For: Pigeon droppings make balconies dirty, and breathing in dust from old droppings can make some people ill. Crows sometimes snatch food.  
-  Against: Crows eat scraps and dead animals, which helps keep streets clean. Birds lived in these places before the buildings came. Many families share food with crows every day.
+  For: Pigeon droppings make balconies dirty, and when old droppings dry, the dust can make some people ill if they breathe it in. Crows sometimes snatch food.  
+  Against: Crows eat scraps and dead animals, and that helps to keep the streets clean. Birds were living in these places before the buildings came. Many families share their food with the crows every day.
 
 ## Roots
-We have found the animals in our home and tested our own teeth. Now we ask what our mouths tell us about ourselves and the other animals.
+You have found the animals in your home and tested your own teeth. What does a mouth tell you about the one who eats with it?
 
-**Deep truth.** In our chewing test, front teeth bit the food and back teeth ground it up. Curd needed almost no chewing, and carrot needed the most. Humans have both kinds of teeth because humans eat many kinds of food. So an animal's mouth shows what that animal eats.  
-*Habit it breaks:* We usually think teeth are just for eating, and the same in every animal. But each animal's mouth is shaped for their food, so looking in a mouth tells you how that animal lives.  
-*Evidence:* In the chewing test, thin front teeth bit the carrot and the chapati, and wide back teeth chewed every food except the curd. The hard carrot needed many more chews than the soft banana.
+**Deep truth.** In the chewing test your front teeth bit pieces off and your back teeth crushed them, and a hard food needed more chews than a soft one. You have both kinds of teeth because humans eat many kinds of food. So if you look into an animal's mouth, you can find out a lot about what that animal eats, and even about how they live.  
+*Habit it breaks:* We usually think that teeth are just for eating, and we don't look at them much. We may even think that every animal eats the way we do. But each animal's mouth fits their own food.  
+*Evidence:* You saw it in the mirror: the front teeth are thin and the back teeth are wide. Most people who do the test need many chews for the carrot and hardly any for the curd.
 
-- *who am i:* You are an animal with teeth for many foods. Your thin front teeth and wide back teeth show that humans eat many kinds of food.
-- *what is life:* Every animal must find food. The ant, the crow, the gecko and you each have a body that fits your own food.
-- *what is this world:* One flat is home to many animals. Each one lives where they find their food and a safe place.
+- *who am i:* You are an animal who can eat many foods. Your own mouth shows it, with thin teeth in front and wide teeth at the back.
+- *what is life:* Nobody in the animal family can make food from sunlight the way plants do. So the ant, the crow, the gecko and you all have to find something to eat, each with your own kind of body.
+- *what is this world:* Your home is a home for others too. They live there because they found food and a safe place in it, as you did.
 
-The ant, the crow, the gecko and you all need food. Each of you gets it with a different mouth: the ant has jaws, the crow has a beak, the gecko has tiny gripping teeth, and you have front and back teeth. So the animals in one small flat all need food. Each one gets it in their own way.
+The ant, the crow, the gecko and you were all hungry today, and each of you ate in a different way. The ant used jaws that close from the sides, the crow used a beak, the gecko used tiny, pointed teeth, and you used your front teeth and your back teeth. Is any of these the best way to eat? It depends on what you have to eat.
 
-- **Zhuangzi, chapter 2 (Discussion on Making All Things Equal):** “民食芻豢，麋鹿食薦，蝍蛆甘帶，鴟鴉嗜鼠，四者孰知正味？” Zhuangzi, a Chinese thinker, wrote that people eat the meat of farm animals, deer eat grass, centipedes eat snakes, and owls and crows eat mice. Then he asked: which of them knows the right taste? (The animals in our home show the same thing. Each animal eats a different food, and each mouth fits their own food. No one food is right for everyone.)
-- **Thirukkural 322, by Thiruvalluvar:** “பகுத்துண்டு பல்லுயிர் ஓம்புதல் நூலோர் / தொகுத்தவற்றுள் எல்லாந் தலை.” To share your food and to care for all living beings is the best of all the teachings. (Every animal in our home needs food, as we do. Many families share a little rice with the crows each day.)
-- Science (settled): An animal's teeth or beak fit the food they eat. Scientists can tell what a fossil animal ate by looking at their teeth.
-- Science (open): Animals sense, choose and remember. What eating feels like to a gecko or an ant, nobody knows.
-- Other view, Many biologists: Many biologists say a gecko waiting by the light is acting on instinct, set off by the light and the moving insects. They say the gecko is born knowing how to hunt, and they would not call it a choice.
-- Practice, One slow bite (3 min): Take one raisin or a small piece of fruit. Close your eyes. Bite it slowly with your front teeth. Feel your tongue move it to the back. Feel your back teeth chew. Before you swallow, think of the crow and the ant, who are eating somewhere too.
-- Ask: A crow has a beak and no teeth. A cow has wide, flat back teeth. Whose mouth is better for grass, and whose is better for picking up rice?
-- Ask: Why might one animal love a food that another animal leaves alone?
-- Ask: What do you think the crow at the window learns about you?
+- **Zhuangzi, chapter 2 (Discussion on Making All Things Equal):** “民食芻豢，麋鹿食薦，蝍蛆甘帶，鴟鴉嗜鼠，四者孰知正味？” Zhuangzi lived in China more than 2,000 years ago. He wrote that people eat meat, deer eat grass, centipedes like snakes, and owls and crows like mice. Then he asked: which of these four knows what really tastes good? (The gecko wants a moth and you want dosa. If each of you could talk, each would say that their own food is the tasty one.)
+- **Thirukkural 322, by Thiruvalluvar:** “பகுத்துண்டு பல்லுயிர் ஓம்புதல் நூலோர் / தொகுத்தவற்றுள் எல்லாந் தலை.” Share your food and look after all the many living beings. Of everything the wise have written down, this comes first. (All the animals in your home need food, just as you do. Many families in India put out a little rice for the crows before they eat.)
+- Science (settled): An animal's teeth or beak fit the food they eat. So scientists can look at the teeth of an animal who died long ago and work out what that animal ate.
+- Science (open): Many animals notice things, learn and remember. But what does eating feel like for a gecko or an ant? Nobody knows.
+- Other view, Many biologists: They say that a gecko by the light isn't really choosing. The gecko is born with a habit of going where small things move, and the light brings the moving insects. They call this instinct.
+- Practice, One slow bite (3 min): Sit down with one raisin or a small piece of soft fruit. Close your eyes. Bite it slowly with your front teeth. Notice how your tongue moves it to the back, and how your back teeth crush it. Chew until it's all soft, and then swallow. While you chew, think of the crow and the ant. They may be eating something right now too.
+- Ask: A crow has a beak and a cow has wide, flat teeth. Who could eat grass more easily, and who could pick up rice more easily?
+- Ask: Is there a food that you love and somebody in your family doesn't? Who is right?
+- Ask: What do you think the crow at the window has found out about you?
 
 ## Deep and big questions
-- *deep:* Why does a gecko live in our home, and not in the forest? (hint: Think about the lights, the insects that come to them, and the cracks behind the cupboards.)
-- *big:* Our flat is home to people, ants, a gecko and a spider. Whose home is it? (hint: Who was here first? Who pays the rent? Who needs the flat?)
-- *big:* If you were a different animal, what would you eat? Would your teeth have to change? (hint: Think about a cow's teeth, a gecko's teeth and your own.)
-- *big:* Do the ants, the gecko and the crow notice us the way we notice them? (hint: Think about what the ants do when you walk past, and what the crow does when you come to the window.)
+- *deep:* Why does a gecko live in your home, when there are forests to live in? (hint: What does a gecko eat, and where do those insects go at night? Where can a gecko hide in your home?)
+- *big:* People, ants, a gecko and a spider all live in one flat. Whose home is it? (hint: Who pays for it? Who was living on this land before the building came? Who needs it?)
+- *big:* If you were a different animal, what would you eat? Would your teeth have to change? (hint: Think about a cow's teeth, a gecko's teeth and your own. Which food would you miss?)
+- *big:* Do the ants, the gecko and the crow notice us, the way we notice them? (hint: Watch what the ants do when your foot comes near, and what the crow does when you come to the window.)
 
 ## Story: Only Four of Us
 *Ponni, Selvan, Amma and Paati are made up. Everything the animals do in the story is true of crows, ants, spiders and house geckos in Indian homes.*
 
-Ponni lived in a flat in Coimbatore, on the fourth floor. She was six. She lived with her mother, Amma, her grandmother, Paati, and her little brother Selvan.
+Ponni was six, and she lived on the fourth floor of a building in Coimbatore with her mother, whom she called Amma, her grandmother, whom she called Paati, and her little brother Selvan.
 
-One morning, Ponni drew a picture of her family. 'Only four of us live here,' she said.
+One morning Ponni drew a picture of her family. 'Only four of us live here,' she said.
 
-Amma smiled. 'Are you sure? Look around today, and count again.'
+Amma smiled. 'Are you sure? Look around today, and then count again.'
 
-Ponni went to the kitchen first. By the sugar dabba, she saw a thin black line. It was a line of tiny ants. One ant held a white grain of sugar in her jaws. Ponni bent down close. The ants walked fast on their six legs, all the way to a crack under the tiles. Then they went inside, one by one.
+So Ponni went to the kitchen first. Beside the sugar dabba she saw a thin black line on the floor, and when she bent down she saw that it was a line of tiny ants. One ant was holding a white grain of sugar in her jaws. Ponni followed the ants all the way to a crack under the tiles, where they went in, one behind the other.
 
-'They live in the wall,' said Ponni. 'And they eat our sugar.' She drew the ants on her picture.
+'They live in the wall,' said Ponni, 'and they eat our sugar!' She drew the ants on her picture.
 
-After lunch, Paati put a small ball of rice on the window ledge. 'Kaa, kaa,' called Paati. Soon a crow landed on the grill. She held the rice under one foot. She pecked it into pieces with her strong black beak. Then she flew away with a piece of rice, to the tall coconut tree across the road.
+After lunch Paati put a small ball of rice on the window ledge and called, 'Kaa, kaa.' Soon a crow landed on the grill. She held the rice under one foot and pecked it into pieces with her strong black beak. Then she took a piece and flew to the tall coconut tree across the road.
 
-'The crow lives in that tree,' said Paati. 'She comes here every day for her rice.' Ponni drew the crow too.
+'The crow often sits in that tree,' said Paati, 'and she comes here every day for her rice.' So Ponni drew the crow too.
 
-In the evening, Ponni went into the bathroom. High in the corner, there was a fine web. A brown spider sat in the middle, very still. A tiny fly was caught in the web. The spider walked over on long, thin legs.
+In the evening Ponni went to wash her hands, and high up in a corner of the bathroom she saw a fine web with a brown spider in the middle. The spider wasn't moving at all. Then a tiny fly got caught in the web, and the spider walked over to the fly on her long, thin legs.
 
-'Amma! The spider has caught her dinner,' said Ponni. She drew the spider and her web.
+'Amma! The spider has caught her dinner!' Ponni shouted, and she drew the spider and the web.
 
-That night, the tube light was on in the hall. Moths flew round and round the light. Selvan pointed up and squealed. A gecko was on the wall, right beside the light. The gecko stayed very still. Then, quick as a blink, the gecko ran forward and snapped up a moth.
+That night the tube light was on in the hall, and moths were flying round and round it. Selvan pointed up and squealed. There was a gecko on the wall, right beside the light. For a long time the gecko didn't move. Then, suddenly, the gecko ran forward and snapped up a moth.
 
 'Will the gecko bite us?' asked Selvan. 'Is the gecko poisonous?'
 
-'No,' said Amma. 'Our gecko has no poison. The gecko eats the moths and the mosquitoes. In the day, the gecko hides behind the cupboard, where it is dark and safe.'
+'No,' said Amma. 'This gecko has no poison, and wants moths and mosquitoes, not us. In the day the gecko hides behind the cupboard, where it's dark and safe.'
 
-'How does the gecko walk on the ceiling?' asked Ponni.
+'But how does the gecko walk on the ceiling without falling?' asked Ponni.
 
-'The gecko's toes have millions of tiny hairs,' said Amma. 'They cling to the wall, so the gecko does not fall.'
+'There are millions of tiny hairs under the gecko's toes,' said Amma, 'and they hold on to the wall.'
 
-Ponni drew the gecko next to the light. Then she looked at her picture. There were four people, a crow, a spider, a gecko and so many ants that she could not count them.
+Ponni drew the gecko next to the light and looked at her picture. Now there were four people, a crow, a spider, a gecko, and so many ants that she couldn't count them.
 
-At dinner, Paati made dosa, with a carrot salad on the side. Ponni bit a piece of carrot with her front teeth. Crunch. Then she chewed it with her back teeth, round and round.
+For dinner Paati had made dosa, with a carrot salad. Ponni bit off a piece of carrot with her front teeth, and then she noticed that she was chewing it with the teeth at the back.
 
-'Paati,' said Ponni, with her mouth full. 'I bite with my front teeth, the way the gecko snaps up a moth. And I chew with my back teeth. Which animal chews like me?'
+'Paati,' said Ponni, when her mouth was empty, 'I bite with the front ones and chew with the back ones. Does any other animal chew like me?'
 
-'A cow chews grass all day with her flat back teeth,' said Paati. 'Every animal has a mouth for their own food. The crow has a beak for rice, and you have teeth for dosa and carrots.'
+'A cow does,' said Paati. 'She chews grass for most of the day with her wide back teeth. The crow has no teeth, but she has a beak that can tear up a ball of rice. And you have teeth that can eat dosa and carrots.'
 
-Ponni put down her dosa. She picked up her pencil. In the middle of her picture, she wrote one more word next to her own face. The word was 'animal'.
+Ponni put down her dosa, wiped her hands and picked up her pencil. Next to her own face she wrote one more word: 'animal'.
 
-'Amma,' she said. 'Not only four of us live here. Lots of animals live here. And I am one of them.'
+'Amma,' she said, 'it isn't only four of us. Lots of animals live here, and I'm one of them!'
 
-**For the parent:** Ponni finds that her flat is home to many animals, each with their own food, home and way of moving, and that she is one of the animals too.
+**For the parent:** Ponni finds out that many animals live in her flat, each with their own food and their own place, and that she is an animal too.
 
-- Ask: Which animals did Ponni find in her flat? What did each one eat?
-- Ask: Why did Selvan ask if the gecko is poisonous? What did Amma say?
+- Ask: Which animals did Ponni find, and what did each of them eat?
+- Ask: Selvan was afraid of the gecko. What did Amma tell him?
 - Ask: Why did Ponni write 'animal' next to her own face?
 
 ## Games
 ### g1 · Feed Us! A feeding card game (15 min)
-- **rules:** Lay the 8 animal cards in a row, face up. Mix the 16 food cards and put them face down in a pile.; Take turns. Turn over the top food card and read the front aloud. A grown-up helps with reading.; Put the food card under an animal who you think eats that food. Say how that animal's mouth gets the food.; Turn the card over and read the back. If your animal is on the back, you score 1. Make a tally mark on paper.; If your animal is not on the back, move the card under one of the animals named on the back. Nobody scores.; When the pile is used up, add up the tally marks. The player with the most wins. If it is a tie, you both win. Then look at the row. Which animal got the most food cards?
-- **Printable cards: 8 animal cards to cut out and lay in a row:** Ant (back: Eats sugar, crumbs, sweet fruit and dead insects.) [picture]; Crow (back: Eats almost anything: rice, fruit, insects and scraps.) [picture]; Pigeon (back: Eats grains and seeds.) [picture]; Gecko (back: Eats moths, mosquitoes and other small insects.) [picture]; Cow (back: Eats grass, hay and vegetable peels.) [picture]; Butterfly (back: Sips sweet juice called nectar from flowers.) [picture]; Spider (back: Eats flies and other insects caught in the web.) [picture]; Me, a human (back: Eats many foods: rice, dal, fruit, vegetables, milk, and for many families, eggs, fish or meat.)
-- **Printable cards: 16 food cards to cut out:** A grain of sugar (back: Ant, crow, and you.); A ball of rice (back: Crow, pigeon, ant, and you.); A moth (back: Gecko, spider and crow.) [picture]; A mosquito (back: Gecko and spider.) [picture]; A bundle of grass (back: Cow.); A flower (back: Butterfly, who sips the nectar inside.); A fly (back: Spider, gecko and crow.) [picture]; Wheat and bajra grains (back: Pigeon. You eat them too, ground into flour.); A banana peel (back: Cow, crow and ants.); A biscuit crumb (back: Ant, crow, and you.); A cup of milk (back: You. A calf drinks milk from her mother.); A piece of mango (back: You, the crow and the ants.); A dead beetle (back: Ants and crows.); A plate of dosa (back: You and the crow.); Vegetable peels (back: Cow and crow.); A spoon of dal (back: You and the crow.)
+- **rules:** Put the 8 animal cards in a row, with the pictures up. Mix the 16 food cards and put them in a pile, with the pictures down.; Take turns. On your turn, take the top food card and look at the picture. A grown-up reads the name if you need help.; Put the card under an animal who you think eats that food. Say how that animal's mouth gets the food.; Now turn the food card over. The back tells you which of our animals often eat it. If your animal is there, you get 1 point, so make one line on a piece of paper.; If your animal isn't there, move the card under an animal whose name is on the back. You get no point this time. But if you have really seen your animal eat that food, tell the others about it and take the point.; When the pile is finished, count your lines. Whoever has the most wins, and if two players have the same, both of them win.
+- **Printable cards: 8 animal cards to cut out and lay in a row:** Ant (back: Eats sugar, crumbs, sweet fruit and dead insects.) [picture]; Crow (back: Eats nearly everything: rice, grains, fruit, insects and leftovers.) [picture]; Pigeon (back: Eats grains and seeds.) [picture]; Gecko (back: Eats moths, mosquitoes and other small insects.) [picture]; Cow (back: Eats grass, hay and vegetable peels.) [picture]; Butterfly (back: Sucks up nectar, the sweet juice inside flowers.) [picture]; Spider (back: Eats flies and other insects caught in the web.) [picture]; Me, a human (back: Eats many foods: rice, dal, fruit, vegetables, milk, and for many families, eggs, fish or meat.) [picture]
+- **Printable cards: 16 food cards to cut out:** A grain of sugar (back: Ant, crow, and you.) [picture]; A ball of rice (back: Crow, pigeon, ant, and you.) [picture]; A moth (back: Gecko, spider and crow.) [picture]; A mosquito (back: Gecko and spider.) [picture]; A bundle of grass (back: Cow.) [picture]; A flower (back: Butterfly. She sucks up the sweet juice inside, called nectar.) [picture]; A fly (back: Spider, gecko and crow.) [picture]; Wheat and bajra grains (back: Pigeon and crow. You eat them too, after they are ground into flour.) [picture]; A banana peel (back: Cow, crow and ants.) [picture]; A biscuit crumb (back: Ant, crow, and you.) [picture]; A cup of milk (back: You. A calf drinks milk too, from her mother.) [picture]; A piece of mango (back: You, the crow and the ants.) [picture]; A dead beetle (back: Ants and crows.) [picture]; A plate of dosa (back: You, the crow and the ants.) [picture]; Vegetable peels (back: Cow and crow.) [picture]; A spoon of dal (back: You, the crow and the ants.) [picture]
 - **s1 (3 min)**  
-  *Parent does:* 1. Cut out the 8 animal cards and 16 food cards. 2. Lay the animal cards in a row. 3. Mix the food cards and pile them face down.  
-  *Parent says:* Every animal here needs food. Your job is to give each food to an animal who eats that food.  
-  *Child mode:* Look at the animals in the row. Each one needs food.
+  *Parent does:* 1. Cut out the 8 animal cards and the 16 food cards. 2. Put the animal cards in a row, pictures up. 3. Mix the food cards and put them in a pile, pictures down.  
+  *Parent says:* All these animals are hungry. We have to give each food to somebody who eats it.  
+  *Child mode:* Put the 8 animal cards in a row, with the pictures up. Mix the 16 food cards and put them in a pile with the pictures down. Each of these animals is hungry, and in this game you find the right food for them.
 - **s2 (9 min)**  
-  *Parent does:* Take turns. Turn over a food card, put it under an animal, then read the back aloud. Score 1 for a right match.  
-  *Parent says:* Which animal eats this food? Tell me how that animal's mouth gets the food.  
-  *Child mode:* Turn over a food card. Put the card under the animal who you think eats that food.
-  - Ask: How does the gecko eat a moth? (good: The gecko snaps the moth up fast.; The gecko grips the moth with tiny teeth.)
-  - Ask: Why does the grass go to the cow? (good: The cow has flat teeth to chew grass.; Cows eat grass all day.)
+  *Parent does:* Read the back of each food card aloud. The back names the animals in the row who often eat that food. If your child has really seen another animal eat it, give the point for that too.  
+  *Parent says:* Who eats this? And how does that animal's mouth get it?  
+  *Child mode:* Take turns. Take the top food card and put it under an animal who you think eats that food. Say how the animal's mouth gets the food. Then turn the card over: if your animal is named on the back, you get 1 point. Make one line on a piece of paper for each point. If your animal isn't there, move the card under one who is.
+  - Ask: How does the gecko eat a moth? (good: The gecko runs forward and snaps the moth up.; The tiny teeth hold the moth.)
+  - Ask: Could the butterfly eat the grass? Why not? (good: No, she can't bite. Her mouth is a tube.; She can only suck up juice.)
 - **s3 (3 min)**  
-  *Parent does:* At the end, count the tally marks and look at the row together. Ask which animal got the most cards, and why.  
-  *Parent says:* Look at the row. Which animal got the fewest food cards? Why do you think so?  
-  *Child mode:* Count the food cards under each animal. Then answer the question.
-  - Note: If every card was matched right, the crow gets the most, 11 cards. The butterfly gets the fewest, only the flower. An animal that eats many kinds of food gets many cards.
-  - Check: Which animal got the most food cards? → **The crow**
+  *Parent does:* Count the points first. Then spread out the food cards with the backs up, and count how many name the crow, the cow and the butterfly.  
+  *Parent says:* Let's find out who eats the most kinds of food. On how many backs is the crow?  
+  *Child mode:* Count your points. Then turn all 16 food cards so that the backs are up. On how many cards can you find the crow? And the butterfly? A grown-up can help you read.
+  - Tried it? See why: An animal who eats many kinds of food can live in many places, because there is nearly always something to eat. That is one reason why you see crows in almost every town. A butterfly can live only where there are flowers.
+  - Note: The crow is on 12 backs, the cow on 3 (grass, banana peel, vegetable peels) and the butterfly on 1 (the flower).
+  - Check: Which of these animals is named on the most food cards? → **The crow**
 ### g2 · Where Do I Live? A hide-and-seek game (15 min)
-- **rules:** The grown-up hides the 10 cards around the home, each in a place where that animal might really live.; The child searches the home and finds the cards. If a card is hard to find, the grown-up gives a clue.; For each card found, the child says why that animal might live there.; The grown-up then reads aloud what the back of the card says after the word Why.; When all 10 cards are found, put each card back in the room where you found it. Then count them.
-- **Printable cards: 10 animal cards to cut out and hide:** Ant (back: Hide: near a kitchen corner or a crack in the floor. Why: Ants live in cracks, close to crumbs.) [picture]; Gecko (back: Hide: behind a photo frame or a cupboard. Why: Geckos hide in dark gaps in the day.) [picture]; Spider (back: Hide: in a corner of a room, where your child can reach. Why: Spiders make webs in quiet corners where insects fly in.) [picture]; Pigeon (back: Hide: on a low shelf near a window. Why: Pigeons rest on ledges and on air-conditioner boxes.); Mosquito (back: Hide: near a bucket or a plant pot saucer. Why: Mosquitoes lay eggs in still water.) [picture]; Cockroach (back: Hide: under the kitchen sink. Why: Cockroaches like dark, damp places near food.) [picture]; Crow (back: Hide: near the window that looks out at a tree. Why: Crows build nests high up in trees.) [picture]; Moth (back: Hide: near a light. Why: Many moths fly to lights at night.) [picture]; Squirrel (back: Hide: near a window with a tree outside. Why: Squirrels make nests of grass high in trees.) [picture]; Me, a human (back: Hide: on your bed. Why: You live here too!)
+- **rules:** A grown-up hides the 10 cards, each in a place where that animal might really live. You wait in another room and don't peek.; Now look for the cards. If one is hard to find, ask for a clue.; Each time you find a card, say why that animal might live in that place. Is there food near it? Is it safe?; Then the grown-up reads from the back of the card, starting at the word Why.; When you have found all 10 cards, you have won. Put each card back in the room where you found it, and count how many there are in each room.
+- **Printable cards: 10 animal cards to cut out and hide:** Ant (back: Hide: near a kitchen corner or a crack in the floor. Why: Many ants live in cracks, close to the crumbs.) [picture]; Gecko (back: Hide: behind a photo frame or a cupboard, where a hand can reach it. Why: In the day geckos hide in dark gaps.) [picture]; Spider (back: Hide: in a corner of a room, where your child can reach. Why: Insects fly into the web in the corner, and nobody sweeps it away.) [picture]; Pigeon (back: Hide: on a low shelf near a window. Why: Pigeons rest on ledges and on air-conditioner boxes.) [picture]; Mosquito (back: Hide: near an empty bucket or a plant pot. Why: Mosquitoes lay their eggs in still water. So we empty buckets and plant saucers.) [picture]; Cockroach (back: Hide: beside the kitchen sink. Why: Cockroaches like dark, damp places near food.) [picture]; Crow (back: Hide: near the window that looks out at a tree. Why: Crows build nests high up in trees.) [picture]; Moth (back: Hide: near a light. Why: Many moths fly to lights at night.) [picture]; Squirrel (back: Hide: near a window with a tree outside. Why: Squirrels make nests of grass high in trees.) [picture]; Me, a human (back: Hide: on your bed. Why: You live here too!) [picture]
 - **s1 (3 min)**  
   *Parent does:* 1. Cut out the 10 cards. 2. While your child waits in another room, hide each card in the place written after the word Hide on its back.  
-  *Parent says:* I have hidden 10 animals in our home. Each one is where that animal might really live.  
-  *Child mode:* Ten animals are hiding in your home. Can you find them?
-  - Note: Hide every card where your child can reach it. Never hide one on a window ledge outside the grill.
+  *Parent says:* I've hidden 10 animals in our home. Each one is in a place where that animal might really live.  
+  *Child mode:* Wait in another room while your grown-up hides 10 animal cards. Each card is in a place where that animal might really live. Don't peek!
+  - Note: Hide every card where your child can reach it from the floor, without climbing. Never use a window ledge outside the grill, a place near a plug point, or a cupboard with cleaning liquids.
 - **s2 (9 min)**  
-  *Parent does:* Your child searches. For each card found, ask why that animal might live there. Read the words after Why aloud.  
-  *Parent says:* You found a card! Which animal is this? Why might this animal live there?  
-  *Child mode:* Find a hidden card. Tell your grown-up why that animal lives in that place.
-  - Ask: Why does a gecko hide behind a photo frame? (good: It is dark and safe there.; The gecko can hide there in the day.)
+  *Parent does:* Your child looks for the cards. For each one, ask why the animal might live there, and then read aloud from the word Why on the back.  
+  *Parent says:* You found one! Who is it? Why might this animal live there?  
+  *Child mode:* Look for the 10 cards. When you find one, say why that animal might live in that place. Then your grown-up reads from the back of the card.
+  - Ask: Why would a gecko hide behind a photo frame? (good: It's dark and safe there.; Nobody can see the gecko there in the day.)
   - Ask: Why do ants live near the kitchen? (good: The food is there.; They eat our crumbs.)
 - **s3 (3 min)**  
   *Parent does:* Put each card back in the room where it was found. Then count the cards in each room.  
-  *Parent says:* Which room has the most animals? How many animals live here with us?  
-  *Child mode:* Put each card back in the room where you found it. Count the cards in each room.
-  - Note: You found all 10 cards, and you are one of them. A real home has even more animals, such as ants and spiders in places you have not looked.
-  - Check: Where does a gecko hide in the day? → **Behind a cupboard, in the dark**
+  *Parent says:* Which room has the most animals? And why do you think that is?  
+  *Child mode:* Put each card back in the room where you found it. Count the cards in each room. Which room has the most?
+  - Tried it? See why: Kitchens often have the most animals, because food and water are both there. Your real home probably has more animals than these ten, in places you haven't looked.
+  - Note: Don't forget the tenth card, the human. In many homes the kitchen gets the most cards, but it depends on where you hid them.
+  - Check: Where does a house gecko hide in the day? → **Behind a cupboard, in the dark**
 
 ## Experiments
 ### e1 · The Chewing Test: which teeth do you use for each food? (25 min)
-- **question:** Which teeth do you use to bite and to chew each food? Which food needs the most chews?
-- **predict:** Guess first. Which food will need the most chews? Which will need no chewing at all? Why do you think so?
-- **fair test:** Every solid piece is about the size of the top of your thumb. The curd is one small spoon. You chew in your usual way, and the grown-up counts every chew the same way. A grown-up does the same test, so we can compare.
-- **safety:** Sit down to eat, and stay with your child the whole time. Use small pieces and a thin carrot stick. Use only foods your child already eats, and wash hands first. A grown-up cuts the carrot.
-- **record:** Write the number of chews next to each food. Then show your front teeth and back teeth. Draw your mouth, or take a photo of your smile.
+- **question:** Which teeth do you use to bite each food, and which to chew it? Which food needs the most chews?
+- **predict:** Guess before you eat. Which food will need the most chews, and which will need the fewest? Why do you think so?
+- **fair test:** All the solid pieces are the same size, about as big as the top of your thumb. If one piece were bigger, you might chew it more only because it's bigger. The curd and the puffed rice can't be cut, so you take one small spoon of curd and one small pinch of puffed rice. Chew as you always do.
+- **safety:** Sit down to eat, and don't talk or laugh with food in your mouth, because food can go into the breathing pipe and block it. A grown-up cuts the carrot into thin sticks and stays with you the whole time. Use only foods you already eat. Wash your hands first.
+- **record:** Make one row for each food and write the number of chews. Then draw your open mouth, with the front teeth and the back teeth.
 - **results table:** Food | Which teeth bit it? | How many chews? | Which teeth chewed it?
 - **s1 (5 min)**  
-  *Parent does:* 1. Stand at a mirror together. 2. Smile wide. 3. Look at the front teeth, then open wide and look at the back teeth. 4. Touch them gently with a clean finger.  
-  *Parent says:* Look at your front teeth. Are they thin or wide? Now look right at the back. What shape are those teeth?  
-  *Child mode:* Smile at the mirror. Find your front teeth. Then open wide and find your back teeth.
-  - Ask: How are the front teeth and back teeth different? (good: The front ones are thin and flat, like a knife.; The back ones are big and wide and bumpy.)
-  - Note: Many six-year-olds have a gap where a milk tooth fell out. That is fine. A bigger tooth is coming. Ask your child to notice if biting is harder there.
+  *Parent does:* 1. Wash hands. 2. Stand at a mirror together. 3. Look at the front teeth, then open wide and look at the back teeth. 4. Touch one of each gently with a clean finger.  
+  *Parent says:* Look at your front teeth. Are they thin or wide? Now look at the ones right at the back. What shape are those?  
+  *Child mode:* Wash your hands and stand at a mirror. Smile, so that you can see your front teeth. Then open your mouth wide and look at the teeth far back. Touch a front tooth and a back tooth with a clean finger. How does each one feel?
+  - Ask: How are the front teeth and the back teeth different? (good: The front ones are thin and have an edge.; The back ones are wide and bumpy.)
+  - Note: Many six-year-olds have a gap where a first tooth has fallen out. That's fine, a bigger tooth is growing there. Biting may be harder on that side for now. If a tooth or the gum hurts, ask a dentist.
 - **s2 (3 min) · grown-up needed**  
-  *Parent does:* 1. Cut one piece each of banana, carrot and chapati, each about the size of the top of your thumb. 2. Put one spoon of curd and a small pinch of puffed rice on the plate. 3. Ask your child to guess, and to say why.  
-  *Parent says:* Here are five foods. Look at each one. Which one will need the most chewing?  
-  *Child mode:* Point to the food you think needs the most chews. Then point to the food that needs none.
-  - Ask: Why do you think so? (good: The carrot is hard, so it needs lots of chews.; Curd is soft, so I can just swallow it.)
-  - Note: Write down the guess. Don't say what will happen.
+  *Parent does:* 1. Cut one piece each of banana, carrot (a thin stick) and chapati, each about as long as the top of your child's thumb. 2. Add one spoon of curd and a small pinch of puffed rice. 3. Write down your child's guess.  
+  *Parent says:* Here are five foods. Which one do you think will need the most chews? And the fewest?  
+  *Child mode:* Your grown-up cuts a piece of banana, a piece of carrot and a piece of chapati, each as big as the top of your thumb, and puts them on a plate with one spoon of curd and a small pinch of puffed rice. Now guess, before you eat. Which food will need the most chews? Which will need the fewest?
+  - Ask: Why do you think so? (good: That one is hard.; That one is soft and wet.)
+  - Note: Write down the guess, and don't say if it's right. For a cucumber in place of the carrot, leave the skin on.
 - **s3 (10 min)**  
-  *Parent does:* 1. Your child eats one food at a time. 2. Count every chew aloud, and make a tally. 3. After each food, ask which teeth bit it and which teeth chewed it.  
-  *Parent says:* Take a bite. Now chew, and I will count your chews.  
-  *Child mode:* Bite the food and chew it. Notice which teeth bite and which teeth chew.
-  - Ask: Which teeth chewed the carrot? (good: My back teeth.; The big ones at the back.)
-  - Ask: Did you need to chew the curd? (good: No, I just swallowed it.; Only a little.)
-  - Note: Put a finger on your child's cheek near the back teeth while they chew. They can feel the jaw working. Most children find the curd needs almost no chewing and the carrot needs the most.
+  *Parent does:* 1. Your child eats one food at a time, sitting down. 2. Count every chew and make one line for each. 3. After each food, ask which teeth bit it and which teeth chewed it, and write that down too.  
+  *Parent says:* Take a bite and chew, and I'll count. Which teeth are working?  
+  *Child mode:* Eat one food at a time. Chew as you always do, until you want to swallow. Your grown-up counts each chew and makes one line for it on paper. After each food, say which teeth bit it and which teeth chewed it.
+  - Ask: Put a hand on your cheek while you chew. What do you feel? (good: My jaw goes up and down.; The side of my face gets hard.)
+  - Ask: Did the curd need any biting? (good: No, I just swallowed it.; No, it's too soft to bite.)
+  - Note: Most children need the most chews for the carrot and hardly any for the curd. If your child finds something else, write down what really happened.
 - **s4 (5 min)**  
-  *Parent does:* Now swap. A grown-up eats the same five foods. Your child counts the grown-up's chews.  
-  *Parent says:* Now it is my turn. You count my chews. Will I need more chews than you, or fewer?  
-  *Child mode:* Count your grown-up's chews out loud.
-  - Ask: Did the same food need the most chews for both of us? And the fewest? (good: Yes, curd was fewest and carrot was most.; You needed fewer chews, but the carrot still needed the most.)
-  - Note: A grown-up's chew counts are usually a little different, but the order of the foods is often the same. This shows that how much you chew depends on the food, not only on the person.
+  *Parent does:* Eat the same five foods, in pieces of the same size. Your child counts your chews and makes the lines.  
+  *Parent says:* My turn. Count my chews. Do you think I'll need more than you, or fewer?  
+  *Child mode:* Now your grown-up eats the same five foods, and you count. Make one line for each chew. Will a grown-up need more chews than you, or fewer?
+  - Ask: Which food needed the most chews for you, and which for your grown-up? (good: It was the same food for both of us.; It was a different food.)
+  - Tried it? See why: If the same food needed the most chews for both of you, then it was the food that made the difference, and not only the person who was eating.
+  - Note: Your numbers will be different from your child's. Look at which food comes first and which comes last: that is often the same for both of you.
 - **s5 (2 min)**  
-  *Parent does:* Look at the tally together. Ask your child to say what they found.  
-  *Parent says:* Look at our tally. What did we find out?  
-  *Child mode:* Point to the food with the most chews. Point to the food with the fewest.
-  - Ask: What do your front teeth do, and what do your back teeth do? (good: Front teeth bite pieces off.; Back teeth chew the food up small.)
-  - Note: Grass is tough, so a cow has to chew a lot. Her wide, flat back teeth grind it small. A good answer says that grass is hard to chew, like the carrot.
-  - Check: Which teeth bite a piece off a carrot? → **Front teeth**
-  - Think: The carrot needed many chews, because it is hard. Grass is tough too. Why might a cow need to chew so much?
+  *Parent does:* Look at the lines together. Ask your child to say what they found, in their own words.  
+  *Parent says:* Look at our lines. What did we find out?  
+  *Child mode:* Look at all the lines. Point to the food with the most chews, and then to the one with the fewest. Was your guess right?
+  - Ask: What do your front teeth do, and what do your back teeth do? (good: The front teeth bite pieces off.; The back teeth chew the food up small.)
+  - Tried it? See why: A hard food, like carrot, usually needs the most chews, because your back teeth have to crush it into small, soft bits before you can swallow it safely. Curd is soft and wet already, so there is hardly anything left to do.
+  - Note: A cow's back teeth are wide and flat, and she rubs the grass between them. A good answer says that they must be big or wide, or strong.
+  - Check: Which teeth bite a piece off a carrot? → **The front teeth**
+  - Think: Grass is tough, and a cow eats it all day. What do you think her back teeth are like?
 
 ## Activities
 ### a1 · Who Else Lives in Our Home? (10 min)
-- **record:** A list of every animal you found, with yourself added. You can add a drawing or a photo if you like.
+- **record:** Your list of animals, with your own name on it too. You can add a drawing or a photograph.
 - **s1 (6 min)**  
-  *Parent does:* Walk slowly round the home. Look in the kitchen corners, under the sink, by the lights, in high corners and out of the windows. Use the torch for dark places.  
-  *Parent says:* How many animals live with us? Let's find out. I will help you look.  
-  *Child mode:* Find every animal you can. Also find signs of animals, like a web or a line of ants.
-  - Ask: Where did you find your first animal? Why might it live there? (good: Near the kitchen, because the food is there.; In a crack in the wall.)
-  - Note: Ants, a spider web, a gecko or gecko droppings, a mosquito, a moth or a pigeon on a ledge are the usual finds. Don't touch the animals. Look only. Wash hands afterwards, and do not put a hand into dark gaps.
+  *Parent does:* Walk through the home together. Look in the kitchen corners, under the sink, by the lights, in high corners and out of the windows. Use the torch in dark places. Stay inside the window grill.  
+  *Parent says:* How many animals live here with us? Let's find out. I'll come with you.  
+  *Child mode:* Walk slowly through your home with a torch. Look in the kitchen corners, under the sink, near the lights, high up in the corners and out of the window. Find every animal you can. Look also for things animals leave behind, like a web, a feather or droppings. Only look, don't touch, and don't put your hand into a dark gap, because somebody in there may be frightened and bite.
+  - Ask: Where did you find your first animal? Why might they live there? (good: Near the kitchen, because the food is there.; In a crack, because nobody steps on them there.)
+  - Note: Most homes have ants, a web, a gecko or gecko droppings (small and dark, with a white tip), a mosquito, a moth, or a pigeon on a ledge. If you find a wasps' nest, a scorpion or a snake, keep away and call somebody who knows what to do. Wash hands afterwards.
 - **s2 (4 min)**  
-  *Parent does:* Make a list together. Your child says every animal found, and you write the names. Ask who they forgot. Then count the list.  
-  *Parent says:* Let's list everyone who lives here. Did we forget anyone? Count yourself too.  
-  *Child mode:* Tell your grown-up every animal you found. Add yourself to the list. Then count the list.
-  - Ask: Did you add yourself to the list? Why should you? (good: Because I am an animal too.; People are animals.)
+  *Parent does:* Write the animals your child names. If humans aren't on the list, ask, 'Is there anybody else who eats and sleeps here?' Then count the list.  
+  *Parent says:* Let's write down everybody who lives here. Have we forgotten anybody?  
+  *Child mode:* Now make a list. Say every animal you found, and your grown-up writes the names, or you write them. Then look at the list again. Did you forget anybody? Count how many kinds of animals there are.
+  - Ask: Who is the biggest animal on your list, and who is the smallest? (good: I think the biggest is Appa.; The smallest is an ant.)
+  - Tried it? See why: Did you write yourself on the list? You eat, breathe and grow, so you are an animal too, and so is everybody in your family.
 ### a2 · Gecko by the Light (if a gecko lives with you) (10 min)
-- **record:** Tell your family what the gecko did. Or draw the gecko, the light and any insect the gecko caught.
+- **record:** Tell your family what the gecko did, or draw the gecko, the light and any insect you saw.
 - **s1 (6 min)**  
-  *Parent does:* After dark, switch on the wall light. Sit quietly where you can see the wall near the light. Watch for the gecko and the insects.  
-  *Parent says:* Let's wait quietly. The gecko may take a while to come.  
-  *Child mode:* Sit very still. Find the gecko. What is the gecko doing?
-  - Ask: Why does the gecko wait near the light? (good: Because the moths come to the light.; To catch insects.)
-  - Note: Geckos often wait still for a long time, then dash. If no gecko comes tonight, try another night, or look for small black-and-white droppings near the light.
+  *Parent does:* After dark, switch on one wall light or tube light. Sit together where you can see the wall around it, and wait.  
+  *Parent says:* Let's sit quietly and watch the wall. It may take a while.  
+  *Child mode:* When it's dark outside, switch on one wall light or tube light and sit where you can see the wall around it. Sit still and keep quiet for about 5 minutes. Look at the wall, not straight into the light. Who comes? What do they do?
+  - Ask: Why do you think the gecko stays near the light? (good: There are moths near the light.; To catch insects.)
+  - Note: A gecko often sits still for a long time and then runs. If nobody comes tonight, try another night, or look for small dark droppings with a white tip near the light.
 - **s2 (4 min)**  
-  *Parent does:* Talk about what you saw. Watch how the gecko moves across the wall.  
-  *Parent says:* Look at the gecko's toes. How do you think the gecko stays on the wall without falling?  
-  *Child mode:* Tell your grown-up how the gecko moved.
-  - Ask: How does a gecko climb a wall? (good: Tiny hairs on the toes cling to the wall.; The toes have millions of tiny hairs that hold on.)
-  - Note: The gecko most likely learned this. On earlier nights, moths came to this light, and the gecko remembered. Any answer about learning or remembering is a good answer.
-  - Think: The gecko waits at the same light every night. How might the gecko know that moths come there?
+  *Parent does:* Watch how the gecko moves across the wall, and talk about what you see.  
+  *Parent says:* Look at the toes. How do you think the gecko stays on the wall?  
+  *Child mode:* Watch the gecko walk on the wall. Which foot moves first? What do the toes look like? Then tell your grown-up how you think the gecko stays up there without falling. Don't try to catch the gecko, who may get hurt or lose their tail.
+  - Ask: What did the gecko do when an insect came near? (good: The gecko ran and caught the insect.; The gecko didn't move.)
+  - Tried it? See why: Under the gecko's toes there are millions of tiny hairs. Each one holds on to the wall only a tiny bit, but together they hold so well that the gecko can even walk on the ceiling.
+  - Note: The gecko may remember the place from other nights, or may simply go where insects are moving. Nobody knows for sure how much a house gecko remembers, so any answer with a reason is good.
+  - Think: The gecko comes to the same light on many nights. How might the gecko know that there is food there?
 ### a3 · Walk or Hop? Watch a bird on the ledge (8 min)
-- **record:** Tell your family how the bird moved. Or draw the footprints: one-two-one-two for walking, or pairs side by side for hopping.
+- **record:** Tell your family how the bird moved, or draw the footprints.
 - **s1 (5 min)**  
-  *Parent does:* An hour before you watch, put a few rice grains on the ledge or the balcony floor. Then stand back from the window and wait quietly. Watch how the bird moves.  
-  *Parent says:* Stay quiet and watch. Look at how the bird's feet move.  
-  *Child mode:* Watch the bird's feet. One foot, then the other? Or both feet together?
-  - Ask: Did the bird walk or hop? (good: The pigeon walked, one foot then the other.; The sparrow hopped.)
-  - Note: Pigeons and mynas walk, one foot at a time. Pigeons nod their head with each step. Sparrows hop with both feet together. Crows walk and also hop. Stay behind the window grill and never lean out. Birds may not come in five minutes. If none comes, watch again later in the day, or on a short walk outside.
+  *Parent does:* Put out the rice an hour before you watch. Then stand back from the window together and wait. If no bird comes, look for one on a short walk.  
+  *Parent says:* Stand still and look only at the feet.  
+  *Child mode:* About an hour before you want to watch, put a few grains of rice on the ledge inside the grill or on the balcony floor. Then stand well back and keep still. When a bird comes, look only at the feet. Does one foot go in front of the other, or do both feet jump together? Stay behind the grill and never lean out, because you could fall.
+  - Ask: How did the bird's feet move? (good: One foot, then the other.; Both feet jumped together.)
+  - Note: Pigeons and mynas walk, one foot and then the other. Sparrows hop with both feet together. Crows do both. Give only a few grains, and sweep up what is left, so that the droppings don't pile up.
 - **s2 (3 min)**  
-  *Parent does:* Now your child tries it. Walk across the room like a pigeon, then hop like a sparrow.  
-  *Parent says:* Now you try. Be a pigeon, then be a sparrow.  
-  *Child mode:* Walk across the room like a pigeon. Then hop like a sparrow.
-  - Ask: Which was easier for you, walking or hopping? Why? (good: Walking, because my legs are long.; Hopping makes me tired fast.)
+  *Parent does:* Clear the floor so that nobody trips. Your child crosses the room twice, first walking and then hopping, and counts each time.  
+  *Parent says:* Now you're the bird. First walk, then hop.  
+  *Child mode:* Now you be the bird. First cross the room by walking, one foot and then the other. Then cross the same room by hopping, with both feet together. Count your steps, and then count your hops. Which was faster?
+  - Ask: Which was easier for you, walking or hopping? Why? (good: Walking, because hopping makes me tired.; Hopping, because I go further each time.)
+  - Tried it? See why: Birds who look for food on the ground, like pigeons and mynas, mostly walk. Many small birds hop, like the sparrow. Scientists think that with such short legs a bird gets further with a hop than with a step, and hopping is also a good way to get from one twig to the next.
 
 ## Projects
 ### p1 · Animal Puppet Show: eat, live, move (25 min, 2 days)
 - **record:** A photo or a drawing of your three puppets.
-- **schedule:** day 1: Choose three animals from your home. Make each one on cardboard by drawing it or sticking on a picture. Cut them out and tape them to sticks. (15 min); day 2: Put on the puppet show for your family. (10 min)
+- **schedule:** day 1: Choose three animals from your home. Draw each one on cardboard or stick on a picture, cut them out and tape them to sticks. (15 min); day 2: Put on the puppet show for your family. (10 min)
 - **s1 (15 min) · grown-up needed**  
-  *Parent does:* 1. Your child chooses three animals who live in or near your home. 2. They make each one on cardboard, about the size of a hand: they draw it, or stick on a picture cut from an old magazine. 3. A grown-up cuts out the shapes. 4. Tape each one to a stick.  
+  *Parent does:* 1. Your child draws three animals on cardboard, each about the size of a hand, or sticks on pictures. 2. A grown-up cuts them out, because cardboard is hard to cut. 3. Tape each one to a stick.  
   *Parent says:* Which three animals live with us? Let's make a puppet of each one.  
-  *Child mode:* Choose three animals from your home. Draw each one, or stick on a picture. Your grown-up cuts them out.
-  - Note: Good choices are animals your child has really seen: ants, a gecko, a crow, a pigeon or a spider.
+  *Child mode:* Choose three animals who live in or near your home. Draw each one on cardboard, about as big as your hand, or stick on a picture from an old magazine. Your grown-up cuts them out. Then tape each animal to a stick, so that you can hold it up.
+  - Note: Animals your child has really seen are the best ones, such as ants, a gecko, a crow, a pigeon or a spider. Look at the animal again before drawing: how many legs are there?
   - Wait: Come back tomorrow for the show.
 - **s2 (10 min)**  
   *Parent does:* Your child holds up each puppet and speaks for that animal. The family asks the puppet questions.  
   *Parent says:* Hello, gecko! What do you eat? Where do you live? How do you move?  
-  *Child mode:* Hold up a puppet. Talk like that animal. Say what you eat, where you live and how you move.
-  - Ask: Crow, what do you eat? (good: I eat rice, fruit, insects and scraps.; I eat almost anything.)
+  *Child mode:* Ask your family to sit down and watch. Hold up one puppet and talk as if you were that animal. Say what you eat, where you live and how you move. Then your family can ask the puppet questions.
+  - Ask: Crow, what do you eat? (good: I eat rice, fruit, insects and leftovers.; I eat nearly everything.)
 
 ## Challenges
 ### c1 · Invent an Animal Who Could Live in Our Flat (20 min)
-- **problem:** Invent an animal who could live in your flat without anyone feeding them. Decide what they eat, where they hide and how they move. Then make them out of dough or paper.
-- **your turn:** Now invent your own flat animal. Give your animal a name. Make them, and tell your family what they eat, where they hide and how they move.
-- **constraints:** The food must be something already in a flat, like crumbs, insects or dust.; The animal needs a safe hiding place in the flat.; The animal's mouth must fit their food, and their feet must fit the place where they move.
-- **general:** A gecko eats insects that come to the lights, hides behind cupboards, and climbs walls with clinging toes.; Ants eat crumbs, live in cracks and walk on six legs.; A spider eats insects caught in her web and lives in a quiet corner.
-- **creative:** An animal with a long, thin tongue for licking up spilt sugar from inside a dabba.; A flat animal who slides under doors and eats dust and dead skin.; An animal with sucker feet who lives on the bathroom tiles and eats the black mould in the grout.
+- **problem:** Invent an animal who could live in your home without anybody feeding them. Decide what they eat, where they hide and how they move. Then make your animal from dough or paper.
+- **your turn:** Now make your own animal and give them a name. Show your family what they eat, where they hide and how they move.
+- **constraints:** Your animal eats something that is in your home already, such as crumbs, insects or dust.; Your animal has a place in your home to hide and be safe.; The mouth must fit the food, and the legs or feet must fit the place. An animal who lives on a wall must be able to hold on to it.
+- **general:** A gecko eats insects who come to the light, hides behind a cupboard, and can hold on to a wall with the toes.; Ants eat crumbs, live in cracks and carry food in their jaws.; A spider eats insects who get stuck in the web, and lives in a corner.
+- **creative:** An animal with a long, thin tongue who licks up the sugar spilt around the dabba.; A very flat animal who slides under the doors and eats dust.; An animal with sucker feet who lives on the bathroom tiles and eats the black stuff that grows between them.
 - **s1 (5 min)**  
-  *Parent does:* Talk about the animals who already live in the flat. Ask what each one eats, where they hide and how they move.  
-  *Parent says:* The gecko, the ants and the spider all live here already. How do they manage it?  
-  *Child mode:* Say what the gecko eats and where the gecko hides.
+  *Parent does:* Talk about the animals who already live in your home: what each one eats, where they hide and how they move. Then help your child decide the same three things for the new animal.  
+  *Parent says:* The gecko, the ants and the spider all manage to live here. How do they do it?  
+  *Child mode:* Think about the animals who live in your home already. What does the gecko eat, and where does the gecko hide? What about the ants and the spider? Then decide three things for your new animal: what they eat, where they hide and how they move.
 - **s2 (10 min)**  
-  *Parent does:* Your child invents an animal and makes them from dough or paper. A drawing is also fine.  
-  *Parent says:* What will your animal eat? Where will they hide? How will they move around?  
-  *Child mode:* Make your animal. Give them a mouth that fits their food.
-  - Ask: Why does your animal have that mouth? (good: Because the mouth fits the food.; The long tongue gets the sugar out.)
+  *Parent does:* Your child makes the animal from dough, clay or paper. A drawing is fine too. Don't taste the dough, and throw it away afterwards.  
+  *Parent says:* What does your animal eat? So what kind of mouth do they need?  
+  *Child mode:* Make your animal from dough, clay or paper. Start with the mouth: what shape does it need for the food your animal eats? Then make the legs or feet, so that your animal can move in the place where they live. You can use rice grains for teeth and strips of paper for legs.
+  - Ask: Why does your animal have a mouth like that? (good: The long tongue gets the sugar out.; The mouth is flat so it can pick up dust.)
 - **s3 (5 min)**  
-  *Parent does:* Your child shows the family their animal and tells how the animal lives. The family asks one hard question.  
-  *Parent says:* Tell us about your animal. What happens to your animal if we sweep up every crumb?  
-  *Child mode:* Show your animal. Tell your family about them. Answer their question.
+  *Parent does:* Your child shows the animal, and the family asks one hard question.  
+  *Parent says:* Tell us about your animal. What happens to them if we sweep up every crumb?  
+  *Child mode:* Show your animal to your family. Say what they eat, where they hide and how they move. Then your family asks a hard question, like: what would your animal do if we swept up every crumb?
   - Think: Which real animal is most like the one you invented?
 
 ## Worksheets
 ### Animals Around Us (core) (core, 10 questions)
-1. (sort) Colour the animals green. Cross out the things that are not animals.  
-   **Answer:** crow → Animal; ant → Animal; a girl → Animal; a stone → Not an animal; a gecko → Animal; a spoon → Not an animal. *Why:* Crows, ants, geckos and girls are all animals. They eat, breathe and grow. A stone and a spoon were never alive.
+1. (sort) Look at the six pictures. Colour the animals green, and put a cross on the things that are not animals.  
+   **Answer:** crow → Animal; ant → Animal; a girl → Animal; a stone → Not an animal; a gecko → Animal; a spoon → Not an animal. *Why:* The crow, the ant, the gecko and the girl are alive and have to eat, so they are animals. The stone and the spoon were never alive.
 2. (match) Draw a line from each animal to the food they eat.  
-   **Answer:** Cow → Grass; Gecko → Moth; Pigeon → Grains; Butterfly → Flower. *Why:* A cow grinds grass, a gecko snaps up insects, a pigeon picks up grains and a butterfly sips nectar from flowers.
-3. (draw) Draw your mouth, open wide. Colour the front teeth that bite red. Colour the back teeth that chew blue.  
-   **Answer:** Thin front teeth coloured red, wide back teeth coloured blue.. *Why:* A strong drawing shows the front teeth thin and the back teeth wide, as the child saw in the mirror.
-4. (mcq) In the Chewing Test, you ate banana, carrot, chapati, curd and puffed rice. Which food needed almost no chewing?  
+   **Answer:** Cow → Grass; Gecko → Moth; Pigeon → Grains; Butterfly → Flower. *Why:* The cow grinds grass, the gecko catches moths, the pigeon picks up grains, and the butterfly sucks up the sweet juice in the flower.
+3. (draw) Here is an open mouth. Colour the teeth that bite red, and the wide teeth that chew blue.  
+   **Answer:** The thin teeth in front are red, and the wide teeth on both sides are blue.. *Why:* The thin teeth in front bite, and the wide teeth further back chew. The pointed teeth between them help to hold and tear, so they can stay white.
+4. (mcq) Think of the chewing test. Which needed the fewest chews: curd, carrot or chapati?  
    Options: Curd / Carrot / Chapati  
-   **Answer:** Curd. *Why:* Curd is soft, so it needs almost no chewing. Carrot and chapati are tougher, so the back teeth must chew them many times.
+   **Answer:** Curd. *Why:* Curd is soft and wet already, so you can nearly swallow it at once. Your back teeth have to crush the carrot and the chapati first.
 5. (match) Draw a line from each animal to their home.  
-   **Answer:** Ants → A crack in the wall; Spider → A web in a corner; Crow → A nest in a tall tree. *Why:* Ants live in cracks near food, spiders build webs where insects fly, and crows nest high in trees.
+   **Answer:** Ants → A crack in the wall; Spider → A web in a corner; Crow → A nest in a tall tree. *Why:* Many ants live in cracks near the food, a spider's web is where insects fly in, and a crow's nest is high up, where cats can't easily reach it.
 6. (truefalse) A crow has teeth.  
-   **Answer:** False. *Why:* False. A crow has a beak and no teeth. The beak picks up and breaks the food.
-7. (label) Say or write how each animal moves: walk, hop, climb or slither.  
-   **Answer:** ['pigeon: walk', 'sparrow: hop', 'gecko: climb', 'snake: slither']. *Why:* Pigeons walk one foot at a time, sparrows hop with both feet, geckos climb with clinging toes and snakes slither on their belly scales.
-8. (count) Count the animals in this picture of a kitchen: three ants, a gecko, a girl and a cup.  
-   **Answer:** 5. *Why:* Three ants, one gecko and one girl make 5 animals. The cup is not an animal. Did you remember to count the girl?
-9. (write) Say it to a grown-up, who writes it down: why does a gecko wait by the tube light at night?  
-   **Answer:** Moths and other insects fly to the light. The gecko waits there to catch them.. *Why:* A strong answer links the place (the light) to the food (the insects that come to it).
+   **Answer:** False. *Why:* False. No crow has teeth. A crow uses the beak to pick up food and tear it.
+7. (label) Look at the four animals. Say or write how each one moves here: walk, hop, climb or slither.  
+   **Answer:** ['pigeon: walk', 'sparrow: hop', 'gecko: climb', 'snake: slither']. *Why:* A pigeon walks, one foot and then the other. A sparrow hops with both feet together. A gecko climbs the wall, and a snake has no legs and slithers.
+8. (count) Look at the picture of a kitchen. How many animals can you count?  
+   **Answer:** 5. *Why:* There are three ants, one gecko and one girl, and that makes 5. The cup isn't an animal. Did you count the girl?
+9. (write) Why does a gecko wait beside the tube light at night? Say it to a grown-up, who writes it down for you.  
+   **Answer:** Moths and other insects come to the light, and the gecko eats them.. *Why:* A strong answer says what the gecko eats, and that this food comes to the light.
 10. (perspective) Two sisters in Chennai see a gecko on the kitchen wall.  
-   **Answer:** A strong answer picks a side and gives a reason, such as 'The second child, because the gecko eats mosquitoes that bite us.' Then the child is fair to the other side: The first child is right that a gecko should not walk on our food.. *Why:* Both sisters have a point. The gecko helps by eating insects and has no poison. But any animal walking on food can carry germs, so food is kept covered.
+   **Answer:** A strong answer picks one sister and gives a reason, such as 'The older sister, because the gecko eats the mosquitoes who bite us.' Then it's fair to the other one, such as 'The younger sister is right that a gecko shouldn't walk on our food.'. *Why:* Both of them are right about something. The gecko eats insects and has no poison. But any animal who walks on our food can leave germs there, so we keep food covered.
 ### Animals Around Us (stretch) (stretch, 10 questions)
-1. (mcq) A cow has wide, flat back teeth. What food are those teeth best for?  
-   Options: Catching moths / Sipping flower juice / Grinding grass  
-   **Answer:** Grinding grass. *Why:* Wide, flat back teeth grind tough grass. Catching moths needs speed and small gripping teeth. Sipping needs a tube.
-2. (odd) Which one is the odd one out? Think about what they eat.  
+1. (mcq) A cow has wide, flat back teeth. Which food are those teeth best for?  
+   Options: Moths / The sweet juice in flowers / Grass  
+   **Answer:** Grass. *Why:* Grass is tough, and wide, flat teeth can grind it. To hold a moth you need small, pointed teeth, and to suck up nectar you need a tube.
+2. (odd) Who is the odd one out? Think about what they eat.  
    Options: Gecko / Spider / Cow / Crow  
-   **Answer:** 2. *Why:* The gecko, the spider and the crow all eat insects. The cow eats grass and plants.
-3. (draw) Draw a bird's footprints for walking, and a bird's footprints for hopping.  
-   **Answer:** Walking: one-two-one-two, one foot ahead of the other. Hopping: two footprints side by side, in pairs.. *Why:* A strong drawing shows that a walking bird puts one foot ahead, and a hopping bird lands with both feet together.
+   **Answer:** 2. *Why:* The gecko, the spider and the crow all eat insects. The cow eats grass and other plants.
+3. (draw) Draw the footprints of a bird who walks. Under them, draw the footprints of a bird who hops.  
+   **Answer:** Walking: one foot in front, then the other. Hopping: two footprints side by side, then two more.. *Why:* When a bird walks, the feet take turns. When a bird hops, both feet land together.
 4. (order) Put the steps of the Chewing Test in the order you did them.  
-   **Answer:** ['Look at your teeth in a mirror', 'Guess which food needs the most chews', 'Take a bite', 'Count the chews']. *Why:* First we look, then we guess, then we bite, then we count.
-5. (write) Say it to a grown-up, who writes it down: a crow has no teeth. How does a crow eat a big ball of rice?  
-   **Answer:** The crow holds the rice under one foot and pecks it into small pieces with the beak.. *Why:* A strong answer says that the beak and the foot do the work that teeth do for us.
-6. (sort) Sort these animals: do they live inside our flat, or outside?  
-   **Answer:** ants → Often inside the flat; gecko → Often inside the flat; cow → Usually outside; squirrel → Usually outside; spider → Often inside the flat; crow → Usually outside. *Why:* Ants, geckos and spiders find food and hiding places inside. Cows, squirrels and crows need the street and the trees, but they visit our windows.
+   **Answer:** ['Look at your teeth in a mirror', 'Guess which food needs the most chews', 'Take a bite', 'Count the chews']. *Why:* You look at your teeth first. You have to guess before you eat, or it isn't a guess. Then you bite, and then you count the chews.
+5. (write) A crow has no teeth. How can a crow eat a big ball of rice? Say it to a grown-up, who writes it down for you.  
+   **Answer:** The crow holds the rice under one foot and pecks pieces off with the beak.. *Why:* A strong answer says how the beak does the work that your front teeth do.
+6. (sort) Who lives inside many homes, and who usually lives outside?  
+   **Answer:** ants → Often inside; gecko → Often inside; cow → Usually outside; squirrel → Usually outside; spider → Often inside; crow → Usually outside. *Why:* Ants, geckos and spiders can find food and a place to hide inside. Cows, squirrels and crows live outside, but a crow or a squirrel may visit your window.
 7. (truefalse) Every animal moves on legs.  
-   **Answer:** False. *Why:* False. A snake moves with no legs, using their body and belly scales. An earthworm stretches and squeezes. A fish swims with fins.
+   **Answer:** False. *Why:* False. A snake has no legs and slithers. A fish swims, and an earthworm stretches and squeezes along through the soil.
 8. (perspective) Three friends in Pune talk about who owns their building.  
-   **Answer:** Any side can be argued well. A strong answer gives a reason, such as 'Grace, because the ants and the gecko live here too and need the building.' Then it is fair to another friend, such as 'The first child is right that people built it.'. *Why:* This is a real question with no single answer. People built the building, other animals live in it too, and many animals lived on this land before.
+   **Answer:** You can choose any of them if you give a reason, such as 'The second friend, because the ants and the gecko live here too.' Then be fair to another friend, such as 'The first friend is right that people built it.'. *Why:* There isn't one right answer. People built the building, other animals live in it too, and animals were living on this land long before.
 9. (truefalse) A butterfly bites flowers with her teeth.  
-   **Answer:** False. *Why:* False. A butterfly has no teeth. She sips sweet nectar from flowers through a long, thin tube.
+   **Answer:** False. *Why:* False. A butterfly has no teeth. Her mouth is a long, thin tube, and she sucks up nectar through it.
 10. (mcq) Why do humans have thin front teeth and wide back teeth?  
-   Options: Humans eat many kinds of food / Humans only eat grass / Humans only eat insects  
-   **Answer:** Humans eat many kinds of food. *Why:* Front teeth bite pieces off and back teeth chew them up. Humans eat many kinds of food, so we need both.
+   Options: Because humans eat many kinds of food / Because humans eat only grass / Because humans eat only insects  
+   **Answer:** Because humans eat many kinds of food. *Why:* The front teeth bite pieces off and the back teeth crush them. With both kinds you can eat soft food and hard food, big pieces and small ones.
 
 ## Videos
 
 ## Quiz
 1. (mcq) Which of these is an animal?  
-   Options: A stone / A crow / A chair  
-   **Answer:** A crow. *Why:* A crow is an animal. A crow eats, breathes, grows and moves. A stone and a chair were never alive.
+   Options: A stone / A crow / A steel chair  
+   **Answer:** A crow. *Why:* A crow is alive and has to eat, so a crow is an animal. The stone and the steel chair were never alive.
 2. (mcq) Are humans animals?  
    Options: No, humans are not animals / Only grown-ups are animals / Yes, humans are animals  
-   **Answer:** Yes, humans are animals. *Why:* Humans are animals. We eat, breathe, grow and have babies like other animals.
+   **Answer:** Yes, humans are animals. *Why:* Humans are animals. We are alive, and we have to eat, breathe and grow as other animals do.
 3. (mcq) What does a gecko eat?  
    Options: Insects, like moths and mosquitoes / Grass / Rice  
-   **Answer:** Insects, like moths and mosquitoes. *Why:* A gecko eats insects. That is why a gecko waits near a light at night, where insects come.
+   **Answer:** Insects, like moths and mosquitoes. *Why:* A gecko eats insects. That's why you often see one near a light at night, where the insects come.
 4. (mcq) What does a pigeon mostly eat?  
    Options: Grass / Grains and seeds / Flies  
-   **Answer:** Grains and seeds. *Why:* A pigeon picks up grains and seeds with a short beak.
+   **Answer:** Grains and seeds. *Why:* A pigeon eats mostly grains and seeds, and picks them up one by one with a small beak.
 5. (mcq) Where do the ants in a kitchen usually live?  
    Options: On top of the fan / In tiny cracks in the walls and floor / Inside the tap  
-   **Answer:** In tiny cracks in the walls and floor. *Why:* Ants live in small cracks, close to the food in the kitchen.
+   **Answer:** In tiny cracks in the walls and floor. *Why:* Many ants live in small cracks, where nobody steps on them and the crumbs are close by.
 6. (mcq) Why does a spider build a web in a corner?  
-   Options: Insects fly there and get caught / Spiders like to look out of the window / The web keeps the spider warm  
-   **Answer:** Insects fly there and get caught. *Why:* A spider eats insects. The web catches the insects that fly into that corner.
+   Options: Insects fly there and get stuck in the web / Spiders like to look out of the window / The web is a blanket for the spider  
+   **Answer:** Insects fly there and get stuck in the web. *Why:* A spider eats insects. They fly into the web and get stuck, and nobody sweeps a quiet corner very often.
 7. (mcq) How does a sparrow move on the ground?  
    Options: The sparrow slithers / The sparrow hops with both feet together / The sparrow swims  
-   **Answer:** The sparrow hops with both feet together. *Why:* Sparrows hop with both feet together. Pigeons walk one foot at a time.
+   **Answer:** The sparrow hops with both feet together. *Why:* A sparrow on the ground hops, with both feet together. A pigeon walks, one foot and then the other.
 8. (mcq) How does a gecko climb up a wall?  
-   Options: Tiny hairs on the toes cling to the wall / The gecko flies / The gecko jumps from the floor  
-   **Answer:** Tiny hairs on the toes cling to the wall. *Why:* A gecko's toes have millions of tiny hairs that cling to the wall, so the gecko can climb and even walk on the ceiling.
-9. (mcq) In the chewing test, which teeth chewed the food up small?  
+   Options: Tiny hairs under the toes hold on to the wall / The gecko flies up / There is glue on the gecko's feet  
+   **Answer:** Tiny hairs under the toes hold on to the wall. *Why:* Under a gecko's toes there are millions of tiny hairs that hold on to the wall. The feet are dry, and there is no glue.
+9. (mcq) Which of your teeth crush the food into small bits?  
    Options: The front teeth / No teeth / The back teeth  
-   **Answer:** The back teeth. *Why:* Wide back teeth chew and grind the food. Thin front teeth bite pieces off.
-10. (mcq) Why did each piece of food in the chewing test have to be the same size?  
+   **Answer:** The back teeth. *Why:* The wide back teeth crush the food. The thin front teeth bite the pieces off.
+10. (mcq) In the chewing test, why were the solid pieces of food all the same size?  
    Options: To save food / So that only the kind of food was different / Because big pieces taste better  
-   **Answer:** So that only the kind of food was different. *Why:* If one piece were bigger, it might need more chews just because of its size. With the same size, only the kind of food is different.
+   **Answer:** So that only the kind of food was different. *Why:* A bigger piece might need more chews just because it's bigger. When all the pieces are the same size, only the kind of food is different, so it's a fair test.
 
 ## Applications
-- Doctors and dentists look at teeth to see how a child is growing.
-- Scientists look at the teeth of a fossil animal to find out what that animal ate long ago.
-- Families put rice out for crows and water out for birds in summer.
-- Knowing where mosquitoes lay their eggs helps families stop them breeding in still water.
+- A dentist looks at your teeth to see if they are healthy and how you are growing.
+- Scientists look at the teeth of animals who died long ago, and work out what they ate.
+- Many families put out water for the birds in summer, because in the city birds can't always find any.
+- Mosquitoes lay their eggs in still water. So when we empty buckets and plant saucers every week, fewer mosquitoes grow up in our homes.
 
 ## Spotted around us
-- A crow taking a ball of rice from a window ledge.
-- A cow on a city street, chewing slowly for a long time. Grass is tough, so a cow chews a lot.
-- Pigeons walking and nodding on the steps of a railway station.
+- A crow on a window ledge, taking a ball of rice.
+- A cow sitting by the road and chewing, even though there's no grass in front of her. She is chewing again the grass she ate before.
+- Pigeons on the steps of a railway station, nodding their heads as they walk.
 - A squirrel running along an electric wire.
-- A gecko on the wall beside a street lamp at a tea stall.
+- A gecko on the wall beside the lamp at a tea stall.
 
 ## Open questions
-- **What does a gecko feel when the gecko catches a moth?** Geckos sense, choose and learn. But nobody knows what being a gecko feels like from the inside.
-- **How many kinds of animals live in one city flat?** Scientists who search homes carefully find many tiny animals, like mites, that most people never see. Nobody has counted them for most Indian homes.
-- **Why have house sparrows become rare in some Indian cities?** Scientists have several ideas, such as fewer holes in new buildings for nests and fewer insects to feed the chicks. They still argue about which matter most.
+- **What does a gecko feel when they catch a moth?** We can watch what a gecko does, and scientists can study a gecko's brain. But nobody has found a way to know what being a gecko feels like.
+- **How many kinds of animals live in one city flat?** When scientists in America searched 50 houses very carefully, they found many more kinds of small animals than the families knew about. Nobody knows of a count like that for most homes in India.
+- **Why have house sparrows become rare in some Indian cities?** Scientists have several ideas. New buildings have fewer holes for nests, and there may be fewer insects to feed the chicks. They don't agree yet on which reason matters most.
 
 ## Questions to ask kids
-- Which animal did you see first today? What was the animal doing?
-- At dinner: which teeth are biting, and which teeth are chewing?
+- Which animal did you see first today, and what were they doing?
+- At dinner: which of your teeth are biting, and which are chewing?
 - On a walk: is that bird walking or hopping?
 - Where do you think the ants go when they leave the kitchen?
-- If a cow came to dinner, which food on the table would she eat?
+- If a cow came to dinner, what on our table would she eat?
 
 ## Jokes
-- Why did the gecko sit by the tube light? *For a quick moth-ful of dinner!*
-- Why do ants never get lost in the kitchen? *They always follow their noses... I mean their antennae!*
-- What did the cow say after a big lunch? *I'll chew on that for a while.*
-- Why did the sparrow never walk to school? *Because hopping is quicker!*
-- What is a spider's favourite place to learn? *The world wide web!*
+- Why did the gecko sit by the tube light? *Because that's where dinner flies in!*
+- What did the gecko on the ceiling say? *"Why is everybody in this house upside down?"*
+- What did the cow say after lunch? *"Now I'll have the same lunch again." (She really does chew it twice!)*
+- How does a sparrow go shopping? *Hop, hop, shop!*
+- Where does a spider look things up? *On the web!*
 - Knock knock. Who's there? Ant. Ant who? *Ant you going to share your sugar?*
 - Why was the crow so good at school? *She always gave the caw-rect answer!*
-- Why do ants never get sick? *Because they have little ant-ibodies!*
+- What do you call an ant who has come to stay for ever? *A perman-ant guest!*
 
 ## Connected maths
-- In the Chewing Test, a child chewed the carrot 24 times and the banana 6 times. Which food needed more chews? Why do you think so? **The carrot needed more chews.**. 24 is more than 6. The carrot is hard, so the back teeth must grind it many times. The banana is soft. (queues `math.number-sense.comparing-ordering.L1`)
-- 9 ants were climbing the kitchen wall. Then 4 ants went into a crack. How many ants are still on the wall? **5 ants are still on the wall.**. 9 take away 4 leaves 5. Counting back from 9: 8, 7, 6, 5. (queues `math.addition-subtraction.word-problems.L1`)
-- A child watched a window ledge for a few minutes and made a tally: pigeons ||||, sparrows ||, crows |. Which bird came most? How many birds came in all? **Pigeons came most, 4 times. 7 birds came in all.**. 4 tally marks for pigeons is the most. 4 and 2 and 1 make 7. (queues `math.data.sorting-and-tallies.L1`)
+- In the chewing test, one child chewed the carrot 24 times and the banana 6 times. Which food needed more chews? How many more? **The carrot needed 18 more chews.**. 24 take away 6 is 18. You can count back from 24, six times: 23, 22, 21, 20, 19, 18. A carrot is hard, so the back teeth have more work to do. (queues `math.number-sense.comparing-ordering.L1`)
+- 9 ants were climbing the kitchen wall. Then 4 ants went into a crack. How many ants are still on the wall? **5 ants are still on the wall.**. 9 take away 4 is 5. You can count back four times from 9: 8, 7, 6, 5. (queues `math.addition-subtraction.word-problems.L1`)
+- A child watched a window ledge and made one line for each bird who came: pigeons ||||, sparrows ||, crows |. Which bird came most often? How many birds came in all? **Pigeons came most often, 4 times. 7 birds came in all.**. There are 4 lines for pigeons, and that's the most. 4 and 2 and 1 make 7. (queues `math.data.sorting-and-tallies.L1`)
 
 ## Song
 Who Lives in Our Home? (sci.animals.L1): Topic-level song for Animals L1
@@ -452,19 +589,19 @@ Who Lives in Our Home? (sci.animals.L1): Topic-level song for Animals L1
 - Nehru Zoological Park · place · Hyderabad: A large zoo in Hyderabad where children can see many Indian animals.
 
 ## Things to buy
-- [A small hand mirror](https://www.amazon.in/s?k=small+hand+mirror) (material): Used in The Chewing Test: which teeth do you use for each food?. About ₹20 to ₹80. A shiny steel plate shows reflections too. Used in e1. Get it before The Chewing Test: which teeth do you use for each food?.
+- [A small hand mirror](https://www.amazon.in/s?k=small+hand+mirror) (material): Used in The Chewing Test: which teeth do you use for each food? About ₹20 to ₹80. A shiny steel plate shows reflections too. Used in e1. Get it before The Chewing Test: which teeth do you use for each food?
 - [Modelling clay or plasticine](https://www.amazon.in/s?k=modelling+clay+plasticine) (material): Used in Invent an Animal Who Could Live in Our Flat. About ₹40 to ₹120. Atta dough mixed with a little salt works. Used in c1. Get it before Invent an Animal Who Could Live in Our Flat.
 - [Chart paper or card (a few sheets)](https://www.amazon.in/s?k=chart+paper+sheets) (material): Used in Animal Puppet Show: eat, live, move. About ₹10 to ₹25 a sheet. Cut open an old cardboard box. Used in p1. Get it before Animal Puppet Show: eat, live, move.
 - [Wooden ice-cream sticks (a pack)](https://www.amazon.in/s?k=ice+cream+sticks+wooden+pack) (material): Used in Animal Puppet Show: eat, live, move. About ₹20 to ₹50 for about 50. Pencils or small twigs can stand in. Used in p1. Get it before Animal Puppet Show: eat, live, move.
 - [Printed pages for the game cards and the worksheets]() (material): The game pieces and the worksheets are meant to be printed. A copy shop charges about ₹1 to ₹2 a page. Plain paper is fine. Used in g1, g2, ws-core, ws-stretch. Print the game and the core worksheet before the first session.
 
 ## Warm-up
-- Are you an animal? → Yes. Humans are animals.
+- Are you an animal? → Yes. You are alive and you have to eat, so you are an animal.
 - What does a gecko eat? → Insects, like moths and mosquitoes.
-- Which teeth bite: front or back? → Front teeth bite. Back teeth chew.
-- Does a sparrow walk or hop? → A sparrow hops.
-- Where do kitchen ants live? → In tiny cracks in the walls and floor.
-- What does a cow eat? → Grass, and she chews it with flat back teeth.
+- Which teeth are wide and bumpy: the front ones or the back ones? → The back ones. They crush the food.
+- Does a sparrow walk or hop? → A sparrow hops, with both feet together.
+- Where do kitchen ants live? → Many live in tiny cracks in the wall or the floor.
+- What does a cow eat? → Grass and other plants.
 
 ## Plan
 - Start options: intro, a1, e1, story, g2, cards
@@ -484,3 +621,7 @@ Who Lives in Our Home? (sci.animals.L1): Topic-level song for Animals L1
 - Zhuangzi, chapter 2 (Qiwulun): the passage on people, deer, centipedes, and owls and crows, each liking a different food.
 - Thirukkural 322 (chapter 33, Not Killing).
 - Hypersensitivity pneumonitis from pigeon droppings (bird fancier's lung) is a recognised illness.
+- Insects at lamps: Fabian and others, 'Why flying insects gather at artificial light', Nature Communications 15, 689 (2024): insects turn their backs to the light.
+- Cows chew the cud for about 7 hours a day (441 minutes on average, 300 cows measured): 'Evaluation of eating and rumination behaviour in 300 cows', 2015, PMC4560880.
+- Spiders pour digestive juice on their prey and suck up the liquid: Burke Museum, 'Myth: spiders only suck juices of prey'.
+- Animals in houses: Bertone and others, 'Arthropods of the great indoors', PeerJ (2016), 50 houses in North Carolina.

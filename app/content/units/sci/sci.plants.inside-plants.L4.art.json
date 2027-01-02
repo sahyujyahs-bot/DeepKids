@@ -23,14 +23,7 @@
  },
  "expl.0.1": {
   "src": "media/img/sci.plants.inside-plants.L4/expl.0.1.webp",
-  "drawn": true,
-  "ar": 1.353,
-  "crop": [
-   0.0275,
-   0.0433,
-   0.9438,
-   0.93
-  ]
+  "credit": "loganrickert, CC BY 2.0, via Wikimedia Commons"
  },
  "expl.1": {
   "src": "media/img/sci.plants.inside-plants.L4/expl.1.webp",
@@ -462,14 +455,7 @@
  },
  "expl.4.1": {
   "src": "media/img/sci.plants.inside-plants.L4/expl.4.1.webp",
-  "drawn": true,
-  "ar": 1.254,
-  "crop": [
-   0.1338,
-   0.0967,
-   0.815,
-   0.8667
-  ]
+  "credit": "USDA NRCS Texas, Public domain, via Wikimedia Commons"
  },
  "expl.5": {
   "src": "media/img/sci.plants.inside-plants.L4/expl.5.webp",
