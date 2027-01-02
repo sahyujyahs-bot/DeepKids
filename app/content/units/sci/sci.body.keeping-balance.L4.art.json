@@ -493,7 +493,8 @@
  },
  "setup.a1.0": {
   "src": "media/img/sci.body.keeping-balance.L4/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a1.1": {
   "src": "media/img/sci.body.keeping-balance.L4/setup.a1.1.webp",
@@ -529,10 +530,6 @@
  },
  "setup.a2.0": {
   "src": "media/img/sci.body.keeping-balance.L4/setup.a2.0.webp",
-  "drawn": true
- },
- "setup.a2.1": {
-  "src": "media/img/sci.body.keeping-balance.L4/setup.a2.1.webp",
   "drawn": true,
   "ar": 1.333
  },
@@ -549,10 +546,6 @@
  },
  "setup.a2.2": {
   "src": "media/img/sci.body.keeping-balance.L4/setup.a2.2.webp",
-  "drawn": true
- },
- "setup.a2.3": {
-  "src": "media/img/sci.body.keeping-balance.L4/setup.a2.3.webp",
   "drawn": true,
   "ar": 1.266,
   "crop": [
@@ -608,10 +601,6 @@
  },
  "setup.a3.2": {
   "src": "media/img/sci.body.keeping-balance.L4/setup.a3.2.webp",
-  "drawn": true
- },
- "setup.a3.3": {
-  "src": "media/img/sci.body.keeping-balance.L4/setup.a3.3.webp",
   "drawn": true,
   "ar": 1.476,
   "crop": [
@@ -821,7 +810,8 @@
  },
  "setup.e2.0": {
   "src": "media/img/sci.body.keeping-balance.L4/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e2.1": {
   "src": "media/img/sci.body.keeping-balance.L4/setup.e2.1.webp",
@@ -840,10 +830,6 @@
  },
  "setup.e2.4": {
   "src": "media/img/sci.body.keeping-balance.L4/setup.e2.4.webp",
-  "drawn": true
- },
- "setup.e2.5": {
-  "src": "media/img/sci.body.keeping-balance.L4/setup.e2.5.webp",
   "drawn": true,
   "ar": 1.428,
   "crop": [
@@ -871,10 +857,6 @@
  },
  "setup.e3.0": {
   "src": "media/img/sci.body.keeping-balance.L4/setup.e3.0.webp",
-  "drawn": true
- },
- "setup.e3.1": {
-  "src": "media/img/sci.body.keeping-balance.L4/setup.e3.1.webp",
   "drawn": true,
   "ar": 1.282,
   "crop": [
@@ -902,15 +884,8 @@
  },
  "setup.e3.3": {
   "src": "media/img/sci.body.keeping-balance.L4/setup.e3.3.webp",
-  "drawn": true
- },
- "setup.e3.4": {
-  "src": "media/img/sci.body.keeping-balance.L4/setup.e3.4.webp",
-  "drawn": true
- },
- "setup.e3.5": {
-  "src": "media/img/sci.body.keeping-balance.L4/setup.e3.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e3.4": {
   "src": "media/img/sci.body.keeping-balance.L4/setup.e3.4.webp",

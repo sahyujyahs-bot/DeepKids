@@ -484,10 +484,6 @@
  },
  "setup.a4.0": {
   "src": "media/img/sci.plants.plant-variety.L3/setup.a4.0.webp",
-  "drawn": true
- },
- "setup.a4.1": {
-  "src": "media/img/sci.plants.plant-variety.L3/setup.a4.1.webp",
   "drawn": true,
   "ar": 1.333
  },
@@ -896,10 +892,6 @@
  },
  "setup.g2.2": {
   "src": "media/img/sci.plants.plant-variety.L3/setup.g2.2.webp",
-  "drawn": true
- },
- "setup.g2.3": {
-  "src": "media/img/sci.plants.plant-variety.L3/setup.g2.3.webp",
   "drawn": true,
   "ar": 1.257,
   "crop": [

@@ -39,42 +39,6 @@
  },
  "expl.10": {
   "src": "media/img/sci.body.body-parts.L3/expl.10.webp",
-  "drawn": true
- },
- "expl.10.0": {
-  "src": "media/img/sci.body.body-parts.L3/expl.10.0.webp",
-  "drawn": true
- },
- "expl.11": {
-  "src": "media/img/sci.body.body-parts.L3/expl.11.webp",
-  "drawn": true,
-  "ar": 1.017,
-  "crop": [
-   0.11,
-   0.0925,
-   0.81,
-   0.7962
-  ]
- },
- "expl.11.0": {
-  "src": "media/img/sci.body.body-parts.L3/expl.11.0.webp",
-  "drawn": true
- },
- "expl.12": {
-  "src": "media/img/sci.body.body-parts.L3/expl.12.webp",
-  "drawn": true
- },
- "expl.13": {
-  "src": "media/img/sci.body.body-parts.L3/expl.13.webp",
-  "drawn": true,
-  "ar": 1.0
- },
- "expl.14": {
-  "src": "media/img/sci.body.body-parts.L3/expl.14.webp",
-  "drawn": true
- },
- "expl.15": {
-  "src": "media/img/sci.body.body-parts.L3/expl.15.webp",
   "drawn": true,
   "ar": 1.691,
   "crop": [
@@ -546,10 +510,6 @@
  },
  "setup.a4.1": {
   "src": "media/img/sci.body.body-parts.L3/setup.a4.1.webp",
-  "drawn": true
- },
- "setup.a4.2": {
-  "src": "media/img/sci.body.body-parts.L3/setup.a4.2.webp",
   "drawn": true,
   "ar": 1.322,
   "crop": [
@@ -691,11 +651,8 @@
  },
  "setup.c2.2": {
   "src": "media/img/sci.body.body-parts.L3/setup.c2.2.webp",
-  "drawn": true
- },
- "setup.c2.3": {
-  "src": "media/img/sci.body.body-parts.L3/setup.c2.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.c2.3": {
   "src": "media/img/sci.body.body-parts.L3/setup.c2.3.webp",
@@ -710,10 +667,6 @@
  },
  "setup.e1.0": {
   "src": "media/img/sci.body.body-parts.L3/setup.e1.0.webp",
-  "drawn": true
- },
- "setup.e1.1": {
-  "src": "media/img/sci.body.body-parts.L3/setup.e1.1.webp",
   "drawn": true,
   "ar": 1.536,
   "crop": [
@@ -779,10 +732,6 @@
  },
  "setup.e2.0": {
   "src": "media/img/sci.body.body-parts.L3/setup.e2.0.webp",
-  "drawn": true
- },
- "setup.e2.1": {
-  "src": "media/img/sci.body.body-parts.L3/setup.e2.1.webp",
   "drawn": true,
   "ar": 1.646,
   "crop": [
@@ -908,10 +857,6 @@
  },
  "setup.g2.0": {
   "src": "media/img/sci.body.body-parts.L3/setup.g2.0.webp",
-  "drawn": true
- },
- "setup.g2.1": {
-  "src": "media/img/sci.body.body-parts.L3/setup.g2.1.webp",
   "drawn": true,
   "ar": 1.198,
   "crop": [

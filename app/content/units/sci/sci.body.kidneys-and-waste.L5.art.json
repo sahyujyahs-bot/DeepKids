@@ -218,11 +218,8 @@
  },
  "expl.8": {
   "src": "media/img/sci.body.kidneys-and-waste.L5/expl.8.webp",
-  "drawn": true
- },
- "expl.8.0": {
-  "src": "media/img/sci.body.kidneys-and-waste.L5/expl.8.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.8.0": {
   "src": "media/img/sci.body.kidneys-and-waste.L5/expl.8.0.webp",
@@ -231,11 +228,8 @@
  },
  "expl.9": {
   "src": "media/img/sci.body.kidneys-and-waste.L5/expl.9.webp",
-  "drawn": true
- },
- "expl.9.0": {
-  "src": "media/img/sci.body.kidneys-and-waste.L5/expl.9.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.9.0": {
   "src": "media/img/sci.body.kidneys-and-waste.L5/expl.9.0.webp",
@@ -244,7 +238,8 @@
  },
  "flow.a1": {
   "src": "media/img/sci.body.kidneys-and-waste.L5/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a2": {
   "src": "media/img/sci.body.kidneys-and-waste.L5/flow.a2.webp",
@@ -253,23 +248,28 @@
  },
  "flow.a3": {
   "src": "media/img/sci.body.kidneys-and-waste.L5/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a4": {
   "src": "media/img/sci.body.kidneys-and-waste.L5/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a5": {
   "src": "media/img/sci.body.kidneys-and-waste.L5/flow.a5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a6": {
   "src": "media/img/sci.body.kidneys-and-waste.L5/flow.a6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.c1": {
   "src": "media/img/sci.body.kidneys-and-waste.L5/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.c2": {
   "src": "media/img/sci.body.kidneys-and-waste.L5/flow.c2.webp",
@@ -278,11 +278,13 @@
  },
  "flow.e1": {
   "src": "media/img/sci.body.kidneys-and-waste.L5/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e2": {
   "src": "media/img/sci.body.kidneys-and-waste.L5/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.p1": {
   "src": "media/img/sci.body.kidneys-and-waste.L5/flow.p1.webp",

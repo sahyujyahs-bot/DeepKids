@@ -321,42 +321,6 @@
    0.8467
   ]
  },
- "expl.21": {
-  "src": "media/img/sci.body.bones-and-joints.L5/expl.21.webp",
-  "drawn": true
- },
- "expl.21.0": {
-  "src": "media/img/sci.body.bones-and-joints.L5/expl.21.0.webp",
-  "drawn": true
- },
- "expl.22": {
-  "src": "media/img/sci.body.bones-and-joints.L5/expl.22.webp",
-  "drawn": true
- },
- "expl.23": {
-  "src": "media/img/sci.body.bones-and-joints.L5/expl.23.webp",
-  "drawn": true
- },
- "expl.23.0": {
-  "src": "media/img/sci.body.bones-and-joints.L5/expl.23.0.webp",
-  "drawn": true
- },
- "expl.3": {
-  "src": "media/img/sci.body.bones-and-joints.L5/expl.3.webp",
-  "drawn": true
- },
- "expl.4": {
-  "src": "media/img/sci.body.bones-and-joints.L5/expl.4.webp",
-  "drawn": true
- },
- "expl.4.0": {
-  "src": "media/img/sci.body.bones-and-joints.L5/expl.4.0.webp",
-  "drawn": true
- },
- "expl.5": {
-  "src": "media/img/sci.body.bones-and-joints.L5/expl.5.webp",
-  "drawn": true
- },
  "expl.6": {
   "src": "media/img/sci.body.bones-and-joints.L5/expl.6.webp",
   "drawn": true,
@@ -419,39 +383,43 @@
  },
  "flow.a2": {
   "src": "media/img/sci.body.bones-and-joints.L5/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a3": {
   "src": "media/img/sci.body.bones-and-joints.L5/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a4": {
   "src": "media/img/sci.body.bones-and-joints.L5/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.ch1": {
   "src": "media/img/sci.body.bones-and-joints.L5/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.ch2": {
   "src": "media/img/sci.body.bones-and-joints.L5/flow.ch2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e1": {
   "src": "media/img/sci.body.bones-and-joints.L5/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e2": {
   "src": "media/img/sci.body.bones-and-joints.L5/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.p1": {
   "src": "media/img/sci.body.bones-and-joints.L5/flow.p1.webp",
-  "drawn": true
- },
- "hook": {
-  "src": "media/img/sci.body.bones-and-joints.L5/hook.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "hook": {
   "src": "media/img/sci.body.bones-and-joints.L5/hook.webp",
@@ -508,23 +476,8 @@
  },
  "setup.a2.1": {
   "src": "media/img/sci.body.bones-and-joints.L5/setup.a2.1.webp",
-  "drawn": true
- },
- "setup.a2.2": {
-  "src": "media/img/sci.body.bones-and-joints.L5/setup.a2.2.webp",
-  "drawn": true
- },
- "setup.a2.3": {
-  "src": "media/img/sci.body.bones-and-joints.L5/setup.a2.3.webp",
-  "drawn": true
- },
- "setup.a2.4": {
-  "src": "media/img/sci.body.bones-and-joints.L5/setup.a2.4.webp",
-  "drawn": true
- },
- "setup.a3.0": {
-  "src": "media/img/sci.body.bones-and-joints.L5/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a2.2": {
   "src": "media/img/sci.body.bones-and-joints.L5/setup.a2.2.webp",

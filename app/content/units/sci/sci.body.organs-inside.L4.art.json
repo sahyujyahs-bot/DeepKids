@@ -227,54 +227,6 @@
    0.91
   ]
  },
- "expl.3.0": {
-  "src": "media/img/sci.body.organs-inside.L4/expl.3.0.webp",
-  "drawn": true
- },
- "expl.3.1": {
-  "src": "media/img/sci.body.organs-inside.L4/expl.3.1.webp",
-  "drawn": true
- },
- "expl.4": {
-  "src": "media/img/sci.body.organs-inside.L4/expl.4.webp",
-  "drawn": true
- },
- "expl.4.0": {
-  "src": "media/img/sci.body.organs-inside.L4/expl.4.0.webp",
-  "drawn": true
- },
- "expl.5": {
-  "src": "media/img/sci.body.organs-inside.L4/expl.5.webp",
-  "drawn": true
- },
- "expl.5.0": {
-  "src": "media/img/sci.body.organs-inside.L4/expl.5.0.webp",
-  "drawn": true
- },
- "expl.6": {
-  "src": "media/img/sci.body.organs-inside.L4/expl.6.webp",
-  "drawn": true
- },
- "expl.6.0": {
-  "src": "media/img/sci.body.organs-inside.L4/expl.6.0.webp",
-  "drawn": true
- },
- "expl.7": {
-  "src": "media/img/sci.body.organs-inside.L4/expl.7.webp",
-  "drawn": true
- },
- "expl.8": {
-  "src": "media/img/sci.body.organs-inside.L4/expl.8.webp",
-  "drawn": true
- },
- "expl.9": {
-  "src": "media/img/sci.body.organs-inside.L4/expl.9.webp",
-  "drawn": true
- },
- "expl.9.0": {
-  "src": "media/img/sci.body.organs-inside.L4/expl.9.0.webp",
-  "drawn": true
- },
  "flow.a1": {
   "src": "media/img/sci.body.organs-inside.L4/flow.a1.webp",
   "drawn": true,
@@ -697,10 +649,6 @@
  },
  "setup.p1.0": {
   "src": "media/img/sci.body.organs-inside.L4/setup.p1.0.webp",
-  "drawn": true
- },
- "setup.p1.1": {
-  "src": "media/img/sci.body.organs-inside.L4/setup.p1.1.webp",
   "drawn": true,
   "ar": 1.236,
   "crop": [

@@ -371,10 +371,6 @@
  },
  "setup.a1.0": {
   "src": "media/img/sci.body.messages-in-the-body.L4/setup.a1.0.webp",
-  "drawn": true
- },
- "setup.a1.1": {
-  "src": "media/img/sci.body.messages-in-the-body.L4/setup.a1.1.webp",
   "drawn": true,
   "ar": 1.506,
   "crop": [
@@ -397,10 +393,6 @@
  },
  "setup.a1.2": {
   "src": "media/img/sci.body.messages-in-the-body.L4/setup.a1.2.webp",
-  "drawn": true
- },
- "setup.a1.3": {
-  "src": "media/img/sci.body.messages-in-the-body.L4/setup.a1.3.webp",
   "drawn": true,
   "ar": 0.752,
   "crop": [
@@ -423,14 +415,6 @@
  },
  "setup.a2.0": {
   "src": "media/img/sci.body.messages-in-the-body.L4/setup.a2.0.webp",
-  "drawn": true
- },
- "setup.a2.1": {
-  "src": "media/img/sci.body.messages-in-the-body.L4/setup.a2.1.webp",
-  "drawn": true
- },
- "setup.a2.2": {
-  "src": "media/img/sci.body.messages-in-the-body.L4/setup.a2.2.webp",
   "drawn": true,
   "ar": 1.41,
   "crop": [
@@ -519,10 +503,6 @@
  },
  "setup.a4.0": {
   "src": "media/img/sci.body.messages-in-the-body.L4/setup.a4.0.webp",
-  "drawn": true
- },
- "setup.a4.1": {
-  "src": "media/img/sci.body.messages-in-the-body.L4/setup.a4.1.webp",
   "drawn": true,
   "ar": 1.937,
   "crop": [
@@ -567,10 +547,6 @@
  },
  "setup.c1.0": {
   "src": "media/img/sci.body.messages-in-the-body.L4/setup.c1.0.webp",
-  "drawn": true
- },
- "setup.c1.1": {
-  "src": "media/img/sci.body.messages-in-the-body.L4/setup.c1.1.webp",
   "drawn": true,
   "ar": 1.62,
   "crop": [
@@ -675,10 +651,6 @@
  },
  "setup.e2.0": {
   "src": "media/img/sci.body.messages-in-the-body.L4/setup.e2.0.webp",
-  "drawn": true
- },
- "setup.e2.1": {
-  "src": "media/img/sci.body.messages-in-the-body.L4/setup.e2.1.webp",
   "drawn": true,
   "ar": 1.515,
   "crop": [

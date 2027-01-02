@@ -417,7 +417,8 @@
  },
  "flow.a3": {
   "src": "media/img/sci.body.messages-in-the-body.L5/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a4": {
   "src": "media/img/sci.body.messages-in-the-body.L5/flow.a4.webp",
@@ -426,7 +427,8 @@
  },
  "flow.c1": {
   "src": "media/img/sci.body.messages-in-the-body.L5/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.c2": {
   "src": "media/img/sci.body.messages-in-the-body.L5/flow.c2.webp",
@@ -435,23 +437,22 @@
  },
  "flow.e1": {
   "src": "media/img/sci.body.messages-in-the-body.L5/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e2": {
   "src": "media/img/sci.body.messages-in-the-body.L5/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e3": {
   "src": "media/img/sci.body.messages-in-the-body.L5/flow.e3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.p1": {
   "src": "media/img/sci.body.messages-in-the-body.L5/flow.p1.webp",
-  "drawn": true
- },
- "hook": {
-  "src": "media/img/sci.body.messages-in-the-body.L5/hook.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "drawn": true,
   "ar": 1.333
  },
  "hook": {
@@ -964,7 +965,8 @@
  },
  "story.3": {
   "src": "media/img/sci.body.messages-in-the-body.L5/story.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.4": {
   "src": "media/img/sci.body.messages-in-the-body.L5/story.4.webp",

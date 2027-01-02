@@ -224,7 +224,8 @@
  },
  "expl.20": {
   "src": "media/img/sci.plants.flower-parts-and-sexes.L5/expl.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.21": {
   "src": "media/img/sci.plants.flower-parts-and-sexes.L5/expl.21.webp",
@@ -331,11 +332,8 @@
  },
  "expl.6": {
   "src": "media/img/sci.plants.flower-parts-and-sexes.L5/expl.6.webp",
-  "drawn": true
- },
- "expl.6.0": {
-  "src": "media/img/sci.plants.flower-parts-and-sexes.L5/expl.6.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.6.0": {
   "src": "media/img/sci.plants.flower-parts-and-sexes.L5/expl.6.0.webp",
@@ -366,11 +364,8 @@
  },
  "expl.8": {
   "src": "media/img/sci.plants.flower-parts-and-sexes.L5/expl.8.webp",
-  "drawn": true
- },
- "expl.8.0": {
-  "src": "media/img/sci.plants.flower-parts-and-sexes.L5/expl.8.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.8.0": {
   "src": "media/img/sci.plants.flower-parts-and-sexes.L5/expl.8.0.webp",
@@ -410,7 +405,8 @@
  },
  "flow.ch1": {
   "src": "media/img/sci.plants.flower-parts-and-sexes.L5/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.ch2": {
   "src": "media/img/sci.plants.flower-parts-and-sexes.L5/flow.ch2.webp",
@@ -419,7 +415,8 @@
  },
  "flow.e1": {
   "src": "media/img/sci.plants.flower-parts-and-sexes.L5/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e2": {
   "src": "media/img/sci.plants.flower-parts-and-sexes.L5/flow.e2.webp",
@@ -428,11 +425,8 @@
  },
  "flow.p1": {
   "src": "media/img/sci.plants.flower-parts-and-sexes.L5/flow.p1.webp",
-  "drawn": true
- },
- "hook": {
-  "src": "media/img/sci.plants.flower-parts-and-sexes.L5/hook.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "hook": {
   "src": "media/img/sci.plants.flower-parts-and-sexes.L5/hook.webp",
@@ -644,7 +638,8 @@
  },
  "story.2": {
   "src": "media/img/sci.plants.flower-parts-and-sexes.L5/story.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.3": {
   "src": "media/img/sci.plants.flower-parts-and-sexes.L5/story.3.webp",

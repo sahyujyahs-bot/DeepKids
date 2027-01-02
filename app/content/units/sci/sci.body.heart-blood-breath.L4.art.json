@@ -244,82 +244,6 @@
   "drawn": true,
   "ar": 1.333
  },
- "expl.15.0": {
-  "src": "media/img/sci.body.heart-blood-breath.L4/expl.15.0.webp",
-  "drawn": true
- },
- "expl.16.0": {
-  "src": "media/img/sci.body.heart-blood-breath.L4/expl.16.0.webp",
-  "drawn": true
- },
- "expl.17.0": {
-  "src": "media/img/sci.body.heart-blood-breath.L4/expl.17.0.webp",
-  "drawn": true
- },
- "expl.2.0": {
-  "src": "media/img/sci.body.heart-blood-breath.L4/expl.2.0.webp",
-  "drawn": true
- },
- "expl.2.1": {
-  "src": "media/img/sci.body.heart-blood-breath.L4/expl.2.1.webp",
-  "drawn": true
- },
- "expl.3.0": {
-  "src": "media/img/sci.body.heart-blood-breath.L4/expl.3.0.webp",
-  "drawn": true
- },
- "expl.3.1": {
-  "src": "media/img/sci.body.heart-blood-breath.L4/expl.3.1.webp",
-  "drawn": true
- },
- "expl.4.0": {
-  "src": "media/img/sci.body.heart-blood-breath.L4/expl.4.0.webp",
-  "drawn": true
- },
- "expl.4.1": {
-  "src": "media/img/sci.body.heart-blood-breath.L4/expl.4.1.webp",
-  "drawn": true
- },
- "expl.5.0": {
-  "src": "media/img/sci.body.heart-blood-breath.L4/expl.5.0.webp",
-  "drawn": true
- },
- "expl.5.1": {
-  "src": "media/img/sci.body.heart-blood-breath.L4/expl.5.1.webp",
-  "drawn": true
- },
- "expl.6.0": {
-  "src": "media/img/sci.body.heart-blood-breath.L4/expl.6.0.webp",
-  "drawn": true
- },
- "expl.6.1": {
-  "src": "media/img/sci.body.heart-blood-breath.L4/expl.6.1.webp",
-  "drawn": true
- },
- "expl.7.0": {
-  "src": "media/img/sci.body.heart-blood-breath.L4/expl.7.0.webp",
-  "drawn": true
- },
- "expl.7.1": {
-  "src": "media/img/sci.body.heart-blood-breath.L4/expl.7.1.webp",
-  "drawn": true
- },
- "expl.7.2": {
-  "src": "media/img/sci.body.heart-blood-breath.L4/expl.7.2.webp",
-  "drawn": true
- },
- "expl.8.0": {
-  "src": "media/img/sci.body.heart-blood-breath.L4/expl.8.0.webp",
-  "drawn": true
- },
- "expl.8.1": {
-  "src": "media/img/sci.body.heart-blood-breath.L4/expl.8.1.webp",
-  "drawn": true
- },
- "expl.9.0": {
-  "src": "media/img/sci.body.heart-blood-breath.L4/expl.9.0.webp",
-  "drawn": true
- },
  "flow.a1": {
   "src": "media/img/sci.body.heart-blood-breath.L4/flow.a1.webp",
   "drawn": true,
@@ -496,10 +420,6 @@
  },
  "setup.a2.0": {
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.a2.0.webp",
-  "drawn": true
- },
- "setup.a2.1": {
-  "src": "media/img/sci.body.heart-blood-breath.L4/setup.a2.1.webp",
   "drawn": true,
   "ar": 1.333
  },
@@ -571,10 +491,6 @@
  },
  "setup.a4.0": {
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.a4.0.webp",
-  "drawn": true
- },
- "setup.a4.1": {
-  "src": "media/img/sci.body.heart-blood-breath.L4/setup.a4.1.webp",
   "drawn": true,
   "ar": 1.034,
   "crop": [
@@ -677,14 +593,6 @@
  },
  "setup.e1.0": {
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.e1.0.webp",
-  "drawn": true
- },
- "setup.e1.1": {
-  "src": "media/img/sci.body.heart-blood-breath.L4/setup.e1.1.webp",
-  "drawn": true
- },
- "setup.e1.2": {
-  "src": "media/img/sci.body.heart-blood-breath.L4/setup.e1.2.webp",
   "drawn": true,
   "ar": 1.333
  },
@@ -901,10 +809,6 @@
  },
  "setup.p1.0": {
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.p1.0.webp",
-  "drawn": true
- },
- "setup.p1.1": {
-  "src": "media/img/sci.body.heart-blood-breath.L4/setup.p1.1.webp",
   "drawn": true,
   "ar": 1.333
  },

@@ -250,7 +250,8 @@
  },
  "flow.a3": {
   "src": "media/img/sci.plants.plant-variety.L5/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a4": {
   "src": "media/img/sci.plants.plant-variety.L5/flow.a4.webp",
@@ -264,7 +265,8 @@
  },
  "flow.a6": {
   "src": "media/img/sci.plants.plant-variety.L5/flow.a6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a7": {
   "src": "media/img/sci.plants.plant-variety.L5/flow.a7.webp",
@@ -450,11 +452,8 @@
  },
  "setup.a5.1": {
   "src": "media/img/sci.plants.plant-variety.L5/setup.a5.1.webp",
-  "drawn": true
- },
- "setup.a5.2": {
-  "src": "media/img/sci.plants.plant-variety.L5/setup.a5.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a5.2": {
   "src": "media/img/sci.plants.plant-variety.L5/setup.a5.2.webp",

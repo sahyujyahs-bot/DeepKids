@@ -1,14 +1,6 @@
 {
  "expl.0": {
   "src": "media/img/sci.plants.photosynthesis.L3/expl.0.webp",
-  "drawn": true
- },
- "expl.0.0": {
-  "src": "media/img/sci.plants.photosynthesis.L3/expl.0.0.webp",
-  "drawn": true
- },
- "expl.1": {
-  "src": "media/img/sci.plants.photosynthesis.L3/expl.1.webp",
   "drawn": true,
   "ar": 1.124,
   "crop": [
@@ -608,10 +600,6 @@
  },
  "setup.c1.2": {
   "src": "media/img/sci.plants.photosynthesis.L3/setup.c1.2.webp",
-  "drawn": true
- },
- "setup.c1.3": {
-  "src": "media/img/sci.plants.photosynthesis.L3/setup.c1.3.webp",
   "drawn": true,
   "ar": 1.439,
   "crop": [
@@ -660,10 +648,6 @@
  },
  "setup.e1.0": {
   "src": "media/img/sci.plants.photosynthesis.L3/setup.e1.0.webp",
-  "drawn": true
- },
- "setup.e1.1": {
-  "src": "media/img/sci.plants.photosynthesis.L3/setup.e1.1.webp",
   "drawn": true,
   "ar": 1.333
  },
@@ -911,14 +895,6 @@
  },
  "setup.p1.2": {
   "src": "media/img/sci.plants.photosynthesis.L3/setup.p1.2.webp",
-  "drawn": true
- },
- "setup.p1.3": {
-  "src": "media/img/sci.plants.photosynthesis.L3/setup.p1.3.webp",
-  "drawn": true
- },
- "setup.p1.4": {
-  "src": "media/img/sci.plants.photosynthesis.L3/setup.p1.4.webp",
   "drawn": true,
   "ar": 1.333
  },

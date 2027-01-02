@@ -390,26 +390,6 @@
    0.915
   ]
  },
- "setup.a3.1": {
-  "src": "media/img/sci.body.kidneys-and-waste.L4/setup.a3.1.webp",
-  "drawn": true,
-  "ar": 1.173,
-  "crop": [
-   0.0,
-   0.1475,
-   1.0,
-   0.8525
-  ]
- },
- "setup.a3.2": {
-  "src": "media/img/sci.body.kidneys-and-waste.L4/setup.a3.2.webp",
-  "drawn": true,
-  "ar": 1.0
- },
- "setup.a3.3": {
-  "src": "media/img/sci.body.kidneys-and-waste.L4/setup.a3.3.webp",
-  "drawn": true
- },
  "setup.a4.0": {
   "src": "media/img/sci.body.kidneys-and-waste.L4/setup.a4.0.webp",
   "drawn": true,
@@ -477,11 +457,13 @@
  },
  "setup.e1.0": {
   "src": "media/img/sci.body.kidneys-and-waste.L4/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.1": {
   "src": "media/img/sci.body.kidneys-and-waste.L4/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.2": {
   "src": "media/img/sci.body.kidneys-and-waste.L4/setup.e1.2.webp",

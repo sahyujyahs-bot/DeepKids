@@ -377,7 +377,8 @@
  },
  "flow.c1": {
   "src": "media/img/sci.body.keeping-balance.L5/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.c2": {
   "src": "media/img/sci.body.keeping-balance.L5/flow.c2.webp",
@@ -926,7 +927,8 @@
  },
  "story.2": {
   "src": "media/img/sci.body.keeping-balance.L5/story.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.3": {
   "src": "media/img/sci.body.keeping-balance.L5/story.3.webp",
@@ -935,7 +937,8 @@
  },
  "story.4": {
   "src": "media/img/sci.body.keeping-balance.L5/story.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.5": {
   "src": "media/img/sci.body.keeping-balance.L5/story.5.webp",
@@ -944,7 +947,8 @@
  },
  "story.6": {
   "src": "media/img/sci.body.keeping-balance.L5/story.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "summary": {
   "src": "media/img/sci.body.keeping-balance.L5/summary.webp",

@@ -554,10 +554,6 @@
  },
  "setup.c1.2": {
   "src": "media/img/sci.plants.what-plants-need.L3/setup.c1.2.webp",
-  "drawn": true
- },
- "setup.c1.3": {
-  "src": "media/img/sci.plants.what-plants-need.L3/setup.c1.3.webp",
   "drawn": true,
   "ar": 1.219,
   "crop": [
@@ -574,10 +570,6 @@
  },
  "setup.c2.0": {
   "src": "media/img/sci.plants.what-plants-need.L3/setup.c2.0.webp",
-  "drawn": true
- },
- "setup.c2.1": {
-  "src": "media/img/sci.plants.what-plants-need.L3/setup.c2.1.webp",
   "drawn": true,
   "ar": 1.324,
   "crop": [
@@ -756,10 +748,6 @@
  },
  "setup.e3.0": {
   "src": "media/img/sci.plants.what-plants-need.L3/setup.e3.0.webp",
-  "drawn": true
- },
- "setup.e3.1": {
-  "src": "media/img/sci.plants.what-plants-need.L3/setup.e3.1.webp",
   "drawn": true,
   "ar": 1.333
  },

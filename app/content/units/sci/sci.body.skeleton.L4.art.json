@@ -357,7 +357,8 @@
  },
  "intro": {
   "src": "media/img/sci.body.skeleton.L4/intro.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.body.skeleton.L4/roots.0.webp",
@@ -555,7 +556,8 @@
  },
  "setup.e1.2": {
   "src": "media/img/sci.body.skeleton.L4/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.3": {
   "src": "media/img/sci.body.skeleton.L4/setup.e1.3.webp",

@@ -122,7 +122,8 @@
  },
  "expl.14": {
   "src": "media/img/sci.plants.new-plants-without-seeds.L5/expl.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.15": {
   "src": "media/img/sci.plants.new-plants-without-seeds.L5/expl.15.webp",
@@ -191,7 +192,8 @@
  },
  "expl.19": {
   "src": "media/img/sci.plants.new-plants-without-seeds.L5/expl.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.2": {
   "src": "media/img/sci.plants.new-plants-without-seeds.L5/expl.2.webp",
@@ -849,7 +851,8 @@
  },
  "setup.p1.0": {
   "src": "media/img/sci.plants.new-plants-without-seeds.L5/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.p1.1": {
   "src": "media/img/sci.plants.new-plants-without-seeds.L5/setup.p1.1.webp",
@@ -934,7 +937,8 @@
  },
  "story.3": {
   "src": "media/img/sci.plants.new-plants-without-seeds.L5/story.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "summary": {
   "src": "media/img/sci.plants.new-plants-without-seeds.L5/summary.webp",

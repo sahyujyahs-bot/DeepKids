@@ -551,7 +551,8 @@
  },
  "setup.e1.0": {
   "src": "media/img/sci.plants.colours-of-fruit-and-flowers.L4/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.1": {
   "src": "media/img/sci.plants.colours-of-fruit-and-flowers.L4/setup.e1.1.webp",
@@ -698,39 +699,13 @@
  },
  "setup.e3.1": {
   "src": "media/img/sci.plants.colours-of-fruit-and-flowers.L4/setup.e3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e3.2": {
   "src": "media/img/sci.plants.colours-of-fruit-and-flowers.L4/setup.e3.2.webp",
-  "drawn": true
- },
- "setup.e3.3": {
-  "src": "media/img/sci.plants.colours-of-fruit-and-flowers.L4/setup.e3.3.webp",
-  "drawn": true
- },
- "setup.g1.0": {
-  "src": "media/img/sci.plants.colours-of-fruit-and-flowers.L4/setup.g1.0.webp",
-  "drawn": true
- },
- "setup.g1.1": {
-  "src": "media/img/sci.plants.colours-of-fruit-and-flowers.L4/setup.g1.1.webp",
-  "drawn": true
- },
- "setup.g1.2": {
-  "src": "media/img/sci.plants.colours-of-fruit-and-flowers.L4/setup.g1.2.webp",
-  "drawn": true
- },
- "setup.g2.0": {
-  "src": "media/img/sci.plants.colours-of-fruit-and-flowers.L4/setup.g2.0.webp",
-  "drawn": true
- },
- "setup.g2.1": {
-  "src": "media/img/sci.plants.colours-of-fruit-and-flowers.L4/setup.g2.1.webp",
-  "drawn": true
- },
- "setup.g2.2": {
-  "src": "media/img/sci.plants.colours-of-fruit-and-flowers.L4/setup.g2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e3.3": {
   "src": "media/img/sci.plants.colours-of-fruit-and-flowers.L4/setup.e3.3.webp",
