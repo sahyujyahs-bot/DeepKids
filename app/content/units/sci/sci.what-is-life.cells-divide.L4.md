@@ -1,608 +1,815 @@
 # One cell, then two: how you grew and how your body stays new
 `sci.what-is-life.cells-divide.L4`
 
-**Summary.** You started as one cell smaller than a pencil dot, and now you have about 30 to 40 trillion. Where did they all come from? In this lesson you will cut the tip off a young root, fold paper to see how fast doubling grows, and catch some of your own skin cells.
+**Summary.** You were one single cell once, smaller than the full stop at the end of this line, and now you have about 17 lakh crore of them. Where did they all come from? You'll fold paper to see how fast doubling goes, lift flakes of your own skin with sticky tape, and snip the tip off a young root to see what she does next. On the way you'll watch a cell copy her instructions and share them out between two new cells.
 
-**Intro.** *Look at a young root of a moong sprout, about one finger-joint long. Tomorrow it will be much longer. Where does the new length come from? Does the whole root stretch like a rubber band, or does the root grow in one small place?* Think about your own skin as well. Every day, some of it rubs off on your clothes and in the bath. Yet your skin never wears thin. Something is making new skin as fast as the old skin leaves. In this lesson you find out where new cells come from, how one cell becomes two, and how that made you.
+**Intro.** *After a bath, when you rub yourself dry, tiny flakes of your skin come off on the towel. More of it comes off on your clothes and your bedsheet, and this has gone on every single day since you were born. A pencil that you sharpen every day is soon gone. So why hasn't your skin worn through by now?* Everybody alive that we know of is made of cells, and that means you, the crow on the wire and the mango tree too. A cell is a tiny living piece, much too small to see. If you could look at a bit of your skin very, very closely, you'd see hundreds of them side by side.
+
+In this lesson we'll find out how one cell becomes two. We'll see what she has to do before she splits, and why a mistake there matters so much. Then we'll use it to answer other things: how you got taller, how a scraped knee closes, and why a root finds her way down through hard soil.
+
+You can start today by putting some kala chana to soak. When the little roots are long enough, in about three days, you'll need them for the first experiment.
+
+**The big question, asked again at the end.** Your skin rubs off on towels and clothes every day of your life, and still it never wears through. Where does the new skin come from?
+
+**The idea a true answer holds (only IAm sees this).** At the bottom of your skin there are cells who keep dividing. Each of them copies her instructions, the DNA, and then splits into two cells with a full set each. New cells push the older ones up, and after about a month those come to the top, dry and dead, and rub off. They're made about as fast as they're lost, so your skin stays. And the very first cell of you divided in the same way until there was a whole child.
 
 ## Learning outcomes
-0. I can say that a cell makes a new cell by copying her instructions and splitting into two, and that this is how living things grow and mend.
-1. I can describe the order of cell division: copy the instructions, line up the copies, pull them apart, and pinch (or wall) the cell in two.
-2. I can use a fair test to show that a root grows at its tip, where cells divide, and explain what the result means.
-3. I can explain how one fertilised egg became a whole body, and why a skin cell and a muscle cell can come from the same first cell.
-4. I can give examples of cells that are replaced in days, weeks or months, and cells that last for most of a life.
-5. I can work out how many cells there are after a number of doublings, and say why doubling grows so fast.
-6. I can explain why a body is not the same stuff for ever, and give two views on what stays the same.
+0. I can say how one cell becomes two, and that this is how living beings grow and mend.
+1. I can tell the steps in order: the cell copies her DNA, lines up the copies, pulls them apart and splits in two.
+2. I can do a fair test to find out where a root gets longer, and say what the result means.
+3. I can explain how one fertilised egg became a whole body, and why a skin cell and a muscle cell are different though they have the same instructions.
+4. I can name some cells who last a few days, some who last months and some who last a whole life.
+5. I can work out how many cells there are after a number of doublings, and say why the number gets big so fast.
+6. I can say why my body isn't made of the same cells for ever, and tell two ways of thinking about what stays the same.
 
 ## Terms
-- **Cell division**: The way one cell becomes two. The cell copies her instructions, shares the copies out, and splits. *e.g.* A root grows longer because cells at the tip keep dividing.
-- **Daughter cells**: The two new cells made when one cell divides. The word daughter is used for both, whatever the sex of the body. *e.g.* One skin cell divides and makes two daughter skin cells.
-- **DNA**: The long instruction book inside a cell. It is written in four letters, A, T, C and G. It is copied each time the cell divides. *e.g.* A human cell holds about 6 billion DNA letters. Written out, they would fill thousands of thick books.
-- **Chromosome**: One long piece of DNA wound up tightly, like a thread on a reel. Chromosomes become easy to see when a cell is about to divide. *e.g.* A human cell has 46 chromosomes, which is 23 pairs.
-- **Gene**: One short stretch of DNA with the instructions for making one useful thing, such as a part of the body's machinery. *e.g.* One gene carries the instructions for the red substance that carries oxygen in blood.
-- **Mitosis**: The way a cell that has a nucleus gives each daughter cell one full set of chromosomes. The name comes from a Greek word for thread. *e.g.* Mitosis happens when a skin cell, a root-tip cell or a gut-lining cell divides.
-- **Cell cycle**: The repeating life of a dividing cell: grow, copy the instructions, check the copies, divide, and start again. *e.g.* A cell in a root tip may go once round the cycle in about a day.
-- **Fertilised egg**: The first cell of a new person or other animal. She forms when a sperm cell joins an egg cell, and she divides to make the whole body. *e.g.* Every person began as a fertilised egg about the size of a full stop.
-- **Embryo**: A very young body that has just started to divide. It is made of only a few cells, or a few thousand. *e.g.* After three rounds of division, an embryo has 8 cells.
-- **Specialised cell**: A cell that has taken on one job, such as carrying oxygen or making a muscle pull. She uses only the pages of the instruction book that job needs. *e.g.* A muscle cell and a skin cell hold the same instructions but use different pages.
-- **Stem cell**: A cell that can keep dividing, and can make daughter cells that become specialised for different jobs. *e.g.* Stem cells in your bone marrow make new blood cells every second.
-- **Meristem**: The growing region of a plant, such as the tip of a root or a shoot, where cells divide again and again. *e.g.* The pale tip of a moong root is a meristem.
-- **Binary fission**: The way a bacterium divides. She copies her one loop of DNA, grows longer, and pinches in the middle into two. *e.g.* A bacterium in warm milk can divide every 20 to 30 minutes.
-- **Budding**: The way a yeast cell often divides. A small bump grows on the side of the cell, takes a copy of the instructions, and breaks off. *e.g.* Yeast cells in dough make buds.
-- **Replacement**: Making new cells to take the place of old ones that have worn out or died. Scientists also call this cell turnover. *e.g.* The lining of your gut is replaced every few days.
-- **Wound healing**: How a body repairs a cut. Cells near the edges divide and move in, until the gap is closed. *e.g.* A scrape on a knee is usually closed in a week or two.
+- **Cell division**: One cell becoming two. She copies her instructions, shares the two sets out, and splits. *e.g.* Your skin makes new cells by cell division every day.
+- **Daughter cells**: The two new cells you get when one cell divides. They're called daughters in everybody's body, girl or boy or tree. *e.g.* One skin cell divides, and her two daughter cells are skin cells too.
+- **DNA**: The long, thin thread inside a cell that holds her instructions. The instructions are written with four letters, A, T, C and G, and what matters is their order. *e.g.* One human cell has about 600 crore letters of DNA.
+- **Chromosome**: One of the pieces that a cell's DNA comes in, wound up so that it takes little space. Say it: kro-mo-zome. *e.g.* Nearly every cell in you has 46 chromosomes.
+- **Gene**: A stretch of DNA that holds one instruction, mostly for building one useful part. *e.g.* One of your genes says how to build the red stuff in blood that carries oxygen.
+- **Mitosis**: The sharing out. A cell lines up her copied chromosomes and pulls the copies apart, so that each daughter cell gets one full set. Say it: my-toe-sis. *e.g.* There is mitosis going on at the bottom of your skin just now.
+- **Cell cycle**: Everything a dividing cell goes through from one split to the next: she grows, copies her DNA, checks the copy and divides. Then each daughter can start again. *e.g.* For many cells in your body one round takes about a day.
+- **Fertilised egg**: The very first cell of a new person or any other animal. An egg cell and a sperm cell join and become this one cell. *e.g.* You were a fertilised egg, about a tenth of a millimetre across.
+- **Embryo**: A very young body, in the first weeks after the first cell has started to divide. *e.g.* After three doublings an embryo has 8 cells.
+- **Specialised cell**: A cell who has taken up one kind of work and has the right shape for it. *e.g.* A muscle cell is long and can pull. A skin cell is flat and keeps water in.
+- **Stem cell**: A cell who can go on dividing, and whose daughters can take up different kinds of work. *e.g.* Stem cells inside your bones make new blood cells all day and all night.
+- **Meristem**: A place in a plant where small cells keep dividing, so that new ones come all the time. Say it: merry-stem. *e.g.* There's a meristem in the small bud at the very top of a tulsi stem.
+- **Binary fission**: The way a bacterium divides. She copies her one loop of DNA, grows longer and splits in the middle. Binary means of two, and fission means splitting. *e.g.* In warm milk, curd bacteria can do this in less than an hour.
+- **Budding**: The way most yeast cells divide. A small bump grows out of the cell, gets a full set of DNA, and breaks off as a new cell. *e.g.* Yeast cells in warm, sweet dough are budding.
+- **Replacement**: New cells taking the place of old ones who have worn out. Scientists also call it turnover. *e.g.* The cells lining your gut are replaced every few days.
+- **Wound healing**: How a cut closes. Cells at the edges divide and move in under the scab until they meet. *e.g.* A small scrape on the knee closes in a week or two.
+- **Nucleus**: The round bag inside a cell where most of her DNA is kept. Not every living being's cells have one: bacteria don't. *e.g.* Most cells in your body have one nucleus each.
 
 ## Explanations
-### A cell makes a new cell by splitting in two · *defined*
-**Definition:** Cell division is when one cell copies her instructions and then splits into two daughter cells, each with a full set of the instructions.
+### One cell becomes two · *defined*
+**Definition:** Cell division is one cell becoming two. Every new cell comes from a cell who was there before.
 
-Every cell comes from a cell that was there before. A cell cannot be made from nothing, and she cannot be sewn together from parts. She has to divide. One cell becomes two, two become four, and four become eight. That is how a seed grows into a plant and an egg grows into an animal, including a human. It is also how a cut heals. A cell that divides does not die and leave a body behind. She becomes the two daughters.
-- e.g. A bacterium in warm milk divides into two, then four, then eight.
-- e.g. A yeast cell grows a bud and the bud breaks off as a new cell.
-- e.g. A fertilised egg divides into 2 cells, then 4, then 8.
-### Copying the instructions first: DNA · *defined*
-**Definition:** DNA is the long molecule inside a cell that holds her instructions. Before a cell divides, she copies all of it.
+Rub your palms together hard for a little while. Some skin has just come off, in bits too small to notice, and tomorrow your palms will still be covered in skin. To find out where the new skin comes from, we have to know what skin is made of.
 
-DNA looks like a twisted ladder. Each rung joins two letters. A joins only with T, and C joins only with G. So each side of the ladder spells out the other. To copy it, the cell unzips the ladder down the middle. Then she builds a new matching side on each half. The result is two complete ladders, each with one old side and one new side. A human cell copies about 6 billion letters in a few hours, and only a handful of mistakes get through.
-- e.g. Unzip a zip fastener, and each half can be matched with a new half.
-- e.g. A line of letters ATTC pairs with TAAG on the other side.
-- e.g. Each new DNA ladder has one old side and one new side.
-### Chromosomes: the instruction book in 46 volumes · *defined*
-**Definition:** A chromosome is one long piece of DNA wound tightly around proteins. Humans have 46 chromosomes in most cells, which is 23 pairs.
+Your skin is made of cells. A cell is a tiny living piece, so small that about 50 skin cells in a row would only reach across one grain of rice. Every cell has a very thin skin of her own, with watery jelly inside, and most cells have a round bag in there called the nucleus. We'll soon see what she keeps in it.
 
-DNA is so long that it would not fit in the cell if it were loose. So it is wound up, like thread on a reel. Just before a cell divides, each chromosome has been copied, and the two copies stay joined in the middle so they look like an X. You get 23 chromosomes from your mother's egg and 23 from your father's sperm. Other living things have other numbers. A rice plant has 24, a dog has 78, and the Indian muntjac deer has just 6 in a female and 7 in a male.
-- e.g. A fruit fly has 8 chromosomes, a chimpanzee has 48, and a human has 46.
-- e.g. The Indian muntjac, a small deer of Indian forests, has the fewest known of any mammal.
-- e.g. More chromosomes does not mean a cleverer or bigger living being.
-### Mitosis: sharing the copies equally · *defined*
-**Definition:** Mitosis is how a cell with a nucleus shares her copied chromosomes so that each daughter cell gets exactly one full set.
+So where does a new cell come from? You might think the body builds one out of food and water, but nobody has ever seen that happen. Whenever people have watched, the new cell came out of a cell who was already there. She usually grows first, until she's about twice as big, and then she gets a waist in the middle and splits, and now there are two. This is called cell division, and we say that the cell divides.
 
-After the copying, the cell goes through four steps. First, the chromosomes wind up tight and the nucleus wall breaks down. Second, the chromosomes line up across the middle of the cell. Third, thin threads called spindle fibres pull each pair apart, so one copy goes to each end. Fourth, the cell pinches in the middle, and two new nuclei form. The pulling is the important part. If one daughter got two copies and the other got none, the daughters would not work properly.
-- e.g. It is like tugging a rope from both ends until it comes apart in the middle.
-- e.g. A dividing cell in an onion root tip shows the chromosomes lined up like a row of beads.
-- e.g. Mistakes in sharing are the cause of some illnesses that a person is born with.
-### How plant cells and animal cells finish dividing · *defined*
-**Definition:** An animal cell finishes by pinching in the middle. A plant cell finishes by building a new wall across the middle.
+And where has the first cell gone? She didn't die, because there's no dead cell lying there. Everything that was her is now in the two new ones, so you could say she has become both of them. Scientists call the two her daughter cells. (That's only a name. Cells in boys and in neem trees have daughter cells too.)
 
-An animal cell has a soft skin and no wall, so she can squeeze in around the middle, like a balloon pinched by a thread. A plant cell has a stiff wall outside the skin, so pinching is not possible. Instead, she builds a new wall from the middle outwards. The new wall is called a cell plate. This is part of why plants are stiff and why plant cells in a leaf look like boxes stacked neatly side by side.
-- e.g. An animal cell pinches like a water balloon squeezed in the middle.
-- e.g. A plant cell builds a dividing wall, like putting up a partition in a room.
-- e.g. Bacteria also pinch in two, but they do not use mitosis.
-### Why a root grows only at the tip · *defined*
-**Definition:** A root grows longer at its tip. Cells divide in a small zone at the very end, and the new cells stretch a little just behind it.
+The daughters can grow and divide as well, and then there are four, and then eight. This is how a small plant gets big and how you got taller, and when you scrape your knee it's how the gap closes.
+- e.g. A yeast cell in dosa batter divides, and by the next morning there are crores more of them.
+- e.g. A chick starts as one tiny cell on the yolk. She begins to divide while the egg is still inside the hen, and after 21 days of warmth a chick comes out.
+### Before she splits, a cell has to copy her instructions · *defined*
+**Definition:** The instructions of a cell are written in her DNA. Before a cell divides, she copies all of it.
 
-A few millimetres behind the tip, the cells of a root have stopped dividing. They are finished, and they only soak up water. So if you mark dots along a growing root, only the dots close to the tip move apart. The tip also has a thin cap that rubs through the soil and wears away, and it is replaced all the time. If you cut off the tip, the root usually stops lengthening. A root pushes down through the soil, but only the very end is doing the growing.
-- e.g. A moong sprout's root grows about a centimetre in a day, almost all of it at the tip.
-- e.g. The stems of tulsi and chilli grow at shoot tips. Pinch the tip and the plant grows side branches instead.
-- e.g. A banyan's hanging roots grow downward until their tips reach the soil.
-### From one cell to you: a fertilised egg divides · *defined*
-**Definition:** A new person starts as a fertilised egg, one cell. She divides many times, and the daughter cells take on different jobs.
+Imagine that you and a friend have one cookery book between you, and now you're moving to two different houses. If you tear the book down the middle, you get the dal and your friend gets the rice, and neither of you can cook a whole meal. So what would you do? You'd copy the book first, and then each of you could take a full one.
 
-The fertilised egg divides for the first time after about a day. Then 2 become 4, 4 become 8, and 8 become 16. After a few days the group is a hollow ball of cells. Over the weeks that follow the cells move, fold and take on different jobs. A baby is born after about nine months. A grown person has about 30 to 40 trillion cells. To reach that number from one cell takes at least 45 rounds of doubling, since 2 multiplied by itself 45 times is about 35 trillion. In real bodies it takes many more divisions than that, because cells also die and are replaced along the way.
-- e.g. Identical twins form when the early group of cells splits into two groups, and each group makes a baby.
-- e.g. Doubling 10 times gives 1,024 cells. Doubling 20 times gives over a million.
-- e.g. A grown person is bigger than a baby mostly because they have more cells, not bigger cells.
-### Same instructions, different jobs: specialised cells · *defined*
-**Definition:** Specialised cells use different parts of the same instructions. Nearly every cell in your body holds the full set.
+A cell has the same trouble, because she has instructions too. They say how to take in food, how to build a bit of skin or a bit of muscle, when to divide and when to stop. If she split without copying them, each daughter would be missing something that she needs to stay alive.
 
-A skin cell and a muscle cell are very different shapes. Yet each holds the same 46 chromosomes. They look different because they use different pages of the instruction book. A muscle cell uses pages that build the stretchy threads for pulling. A skin cell uses pages that build a tough, waterproof layer. Signals from the cells around her decide which pages a cell uses. In 1962 John Gurdon took the nucleus of a frog's gut cell. The nucleus is the part of a cell that holds the DNA. He put it into an egg whose own nucleus had been removed. The egg grew into a tadpole. So the gut cell had kept the whole book.
-- e.g. A red blood cell loses her nucleus when she is made, and so can never divide.
-- e.g. A neuron is long and thin and sends signals, though she has the same instructions as a bone cell.
-- e.g. A cut piece of a tulsi stem can grow roots and become a whole new plant, since the cells still hold the whole book.
-### Replacement: cells wear out and are rebuilt · *defined*
-**Definition:** Most cells wear out. New cells from dividing stem cells take the place of the old ones.
+Where does a cell keep her instructions? In the nucleus, in a very long and very thin thread called DNA. But how can a thread say anything? Think of a word. It's only a few letters in a certain order. DNA is made of small pieces joined in a line, and there are only four kinds of pieces, so we call them by four letters: A, T, C and G. One human cell has about 600 crore of these letters.
 
-Cells have different lifetimes. The lining of your gut is replaced in about 3 to 5 days, because food scrapes it all the time. The outer layer of skin is replaced in about a month. Red blood cells last about 4 months. A strand of hair stays for years. A few kinds are almost never replaced in a grown person. Most nerve cells in the thinking part of the brain and the cells in the lens of the eye are as old as you are, and heart muscle cells are replaced very slowly. The parts of the body that meet the world, like skin and the gut lining, are often replaced fastest. Scientists can tell how old a cell is. The bomb tests of the 1950s and 1960s put a kind of carbon called carbon-14 into the air. It went from the air into food, and from food into the DNA that was built when each cell was made. So the amount of carbon-14 in a cell's DNA tells scientists which year that cell was made. A cell made after the tests holds more carbon-14 than a cell made long before them.
-- e.g. Dust and flakes in a sunbeam include tiny pieces of dead skin.
-- e.g. Your red blood cells are made at a rate of about two million every second, in the soft middle of your bones, called marrow.
-- e.g. A scar remains after a deep cut because the repair is done with tough fibres, not new skin.
-### What happens when cells divide too much · *defined*
-**Definition:** Cancer is a disease in which some cells in a body ignore the stop signals and divide when they should not.
+What counts is the order. TAP and PAT have the same three letters, and they mean different things. It's the same with DNA, where one order of letters says one thing and another order says something else. A stretch of DNA that holds one instruction is called a gene.
 
-Cells do not divide all the time. They divide only when signals say so, and they stop when a gap is filled or when the copy has an error. Cancer begins when a cell gets damage in the instructions that control these signals. Then she divides again and again, and her daughters do too. The cluster can crowd out the cells next to it. Doctors can often treat cancer, especially when it is found early. A healthy body gets rid of most damaged cells before they cause trouble. Understanding how division is controlled is one of the biggest areas of research in medicine.
-- e.g. A body's cells stop dividing when a cut has closed.
-- e.g. Smoke and strong sunlight can damage the instructions in cells they touch.
-- e.g. Finding a lump early gives doctors more ways to help.
-### How many times can a cell divide? · *debated*
-**Definition:** Most normal human cells, grown in a dish, divide about 40 to 60 times and then stop. This is called the Hayflick limit.
+So a cell who is going to divide first copies everything, all 600 crore letters. In your cells this takes about eight hours. She starts to split only after there are two full sets.
+- e.g. One gene in you says how to build the red stuff in your blood that carries oxygen.
+- e.g. All the letters of one of your cells, printed like the letters in a school book, would fill thousands of thick books.
+### How one ladder of DNA becomes two · *defined*
+**Definition:** A always pairs with T and C always pairs with G, so each side of the DNA ladder shows how to build the other side.
 
-In 1961 Leonard Hayflick found that human cells in a dish do not divide for ever. The ends of chromosomes, called telomeres, get a little shorter each time the DNA is copied. When they are short enough, the cell stops dividing. Some cells, such as stem cells and cancer cells, switch on a repair machine called telomerase that rebuilds the ends. Whether the shortening is a main cause of ageing in a whole body, or only one part of it, is still argued about.
-- e.g. HeLa cells, taken from a cancer in 1951, keep dividing in dishes in labs all over the world.
-- e.g. Hydra, a tiny freshwater animal, seems to renew her cells without any sign of ageing.
-- e.g. A cell in a dish is in a very different place from a cell inside a body.
-- **Many cell biologists:** Short telomeres make cells stop dividing, and this limit protects the body from cells that divide too much. It is one cause of ageing.
-- **Other researchers:** Telomeres matter, but a body ages for many reasons together, such as damage to proteins and to DNA. Telomere length alone does not predict how long a person lives.
-- **The honest answer:** Nobody yet knows how much of ageing comes from the limit on division. Studies in animals and in people keep giving mixed results.
+How would you copy 600 crore letters without losing your place? A cell doesn't look at one page and write on another, as you do in school. The shape of DNA lets her do it in a different way, so let's look at the shape.
+
+DNA is really a ladder that has been twisted round and round. If we untwist it in a picture, we see two long sides and lots of steps going across (the steps of a ladder are called rungs). Each rung is made of two letters, one from each side, and they hold on to each other in the middle.
+
+Now look which letters are together. A is always with T, and C is always with G. Why doesn't A go with C? Because each letter has its own shape, and A and T fit each other, and so do C and G, a bit like two pieces of a jigsaw. The other pairs don't hold on. So if you know one side, you can work out the other. When one side says ATTC, the side facing it has to say TAAG.
+
+And this is how a cell copies DNA. She opens the ladder down the middle, the way you open a zip, and now there are two single sides with their letters sticking out. In the nucleus there are plenty of loose letters floating about. A loose T settles on every A and a loose G on every C, and the cell joins them up into a new side. In the end there are two ladders with the same letters in the same order, and each of them has one old side and one new one.
+
+Does she never make a mistake? She does, but she checks each letter while she's copying, and a wrong one is usually taken out and changed straight away. By the time she has copied all 600 crore letters, only a few mistakes are left.
+- e.g. If one side says GAT, the other says CTA.
+- e.g. In the activity Copy Machine you can rebuild a whole code from its other side.
+### DNA is wound up into 46 chromosomes · *defined*
+**Definition:** A chromosome is one piece of a cell's DNA, wound up. Nearly every human cell has 46 of them, in 23 pairs.
+
+If you took all the DNA out of just one of your cells and pulled all of her straight, she would be about 2 metres long, longer than most beds. And it's all inside a nucleus that you can't even see. How does it fit?
+
+She fits because she's so thin, and because she's wound up. You've seen sewing thread on a reel: there can be a hundred metres on it, and it takes up no more space than your thumb and doesn't get tangled. In a cell the DNA is wound around crores of tiny balls, and then that's coiled up again.
+
+DNA also isn't one single piece, 2 metres long. In your cells she comes in 46 pieces, and each piece, wound up like this, is called a chromosome. They're in pairs. You began when an egg cell and a sperm cell joined, and each of those two brought 23 chromosomes, so together that made 46.
+
+Most of the time the chromosomes are only loosely wound and lie all over the nucleus, so that the cell can get at her instructions. Then you can't tell one from the other, even with a microscope. When a cell is about to divide she winds them up tight, and now they're short and thick and can be moved around without getting tangled.
+
+By this time each of them has been copied, and the two copies are still held together at one place. That's why a chromosome in a book so often looks like the letter X. An X is two copies of the same chromosome, waiting to be pulled apart.
+- e.g. If a cell were as big as a football, the DNA in her nucleus would be more than 15 kilometres long, and thinner than a hair.
+### Who has how many chromosomes? · *defined*
+**Definition:** Every kind of living being has her own number of chromosomes, and the number doesn't say how big or how clever anyone is.
+
+You have 46 chromosomes in nearly every cell. Do you think a bigger animal has more, or a cleverer one?
+
+A dog has 78 and a chimpanzee has 48. A rice plant has 24, and the fruit fly who sits on your bananas has only 8. In the forests of India there's a small deer called the muntjac, or barking deer, and the females have 6 and the males 7. Nobody has found a mammal with fewer. (A mammal is an animal whose babies drink milk, like a dog, a deer or you.)
+
+So the number doesn't go by size, and not by cleverness either. It only says how many pieces the DNA is in. You could write the same story in one fat notebook or in ten thin ones. The muntjac has about as much DNA as other deer do, only hers is in a few very long pieces.
+- e.g. Two kinds of muntjac look much alike. The Indian one has 6 or 7 chromosomes, and the one from China, Reeves's muntjac, has 46, just like you.
+### How the copies are pulled apart · *defined*
+**Definition:** Mitosis is how a cell shares out her copied chromosomes, so that each daughter cell gets one full set.
+
+Now the cell has 46 chromosomes and a copy of each one, still stuck together as 46 X shapes. She has to share them so that each daughter gets one of every kind. If she just split anywhere, one daughter might get two copies of a chromosome and the other one none. So how does she make sure?
+
+We'll draw a cell with only four chromosomes, because 46 would be too many to follow. She has wound them up tight, and the skin around the nucleus has come apart, so they're out in the jelly.
+
+Then thin threads grow out from two ends of the cell. They're called spindle threads. A thread from this end catches one copy of an X, and a thread from that end catches the other copy, and both of them pull. Since an X is being pulled from two sides, it stays in the middle. After a while all the X shapes stand in one line across the cell.
+
+Only when every X is held from both sides do the copies let go of each other. Now the threads get shorter, and they pull one copy to this end and the other copy to that end. So at each end of the cell there's one of every kind, and that's a full set.
+
+A new nucleus forms around each set. Then the cell gets a waist, and the waist gets tighter and tighter until there are two cells. (A plant cell has a stiff wall around her and can't get a waist, so she builds a new wall across the middle.)
+
+All this winding up, lining up and pulling apart is called mitosis. In many of your cells it's over in about an hour. Mistakes are rare, but they happen, and a cell who gets one chromosome too many or too few often can't work well.
+- e.g. In the activity Paper Chromosomes you can do all of this with paper strips and two bowls.
+### How a plant cell finishes · *defined*
+**Definition:** An animal cell finishes dividing by getting a waist. A plant cell builds a new wall across the middle.
+
+Once the chromosomes are at the two ends, the cell still has to become two. Your cells are soft on the outside, so a ring just under the cell's skin gets smaller and smaller and pinches her in the middle, like a thread pulled tight around a balloon full of water.
+
+A plant cell can't do that. She has a stiff wall outside her skin, and a stiff box doesn't get a waist. So she does something else. In the middle, between the two new nuclei, she begins to build a wall, and it grows outwards until it meets the old wall on all sides. Now there are two rooms where there was one.
+
+You can still see this in a plant. If you put a bit of onion skin under a microscope, the cells lie next to each other like bricks, with straight walls between them, and every one of those walls was once built across the middle of a cell.
+- e.g. If you cut a stick of celery or a stem of spinach across, you go through lots of these walls at once. When you bite it, that's part of the crunch.
+### How a bacterium and a yeast cell divide · *defined*
+**Definition:** A bacterium splits in the middle after copying her one loop of DNA. A yeast cell grows a bud, and the bud breaks off.
+
+Not everybody has 46 chromosomes to share out. A bacterium is a living being who is just one cell, so small that hundreds of them would fit side by side on a full stop. She has no nucleus, and most bacteria have only one chromosome, which is a loop.
+
+So she has less to do. She copies the loop and grows longer, and the two loops move apart. Then she splits in the middle, and there are two bacteria. This is called binary fission. With food and warmth some bacteria can divide every 20 minutes. Curd bacteria are a bit slower than that, but in warm milk they can still divide in less than an hour, and that's why a spoonful of curd can turn a whole pot of milk into curd in one night.
+
+Yeast is one cell too, but a different kind, and she does have a nucleus. Most yeast cells don't split down the middle. A small bump grows out of one side, and we call it a bud. The cell copies her chromosomes, and one full set goes into the bud, which gets bigger and then breaks off. Now there's a new, small yeast cell, and she grows and makes buds of her own.
+- e.g. Yeast cells in dosa batter and bread dough make buds while the batter stands in a warm kitchen.
+### Where your new skin comes from · *defined*
+**Definition:** Cells at the bottom of your skin keep dividing. The new cells move up, die, and rub off about a month later.
+
+Now back to your skin. Look at the back of your hand. All that you can see and touch there is dead cells. They're flat and dry and lie on top of each other in about 20 layers, and all those layers together are still thinner than a page of your notebook. This is the part that comes off on the towel.
+
+Under them the cells are alive, and at the very bottom there's a layer where cells keep dividing. A cell who can go on dividing like this, and make the new cells that a body needs, is called a stem cell. Usually some of her daughters stay at the bottom and divide again, and the others are on their way up.
+
+Why do they go up? New cells keep coming in underneath them, so there's nowhere else to go. On the way, a cell fills up with a tough stuff, the same stuff that your nails are made of, and she gets flatter and flatter. Then she dies. When she comes to the top she's one of those dry, flat pieces, and after another two weeks or so she rubs off. From the bottom of the skin to your towel takes her about a month, or a little more.
+
+So your skin does wear away, all the time. It doesn't wear through because the cells at the bottom divide about as fast as the ones at the top come off. And if you rub one place a lot, for example where you hold a cricket bat every day, the cells there divide faster and the skin gets thicker.
+- e.g. When you look at dust in a beam of sunlight, some of those specks are bits of skin.
+- e.g. The dry skin on a heel is a very thick layer of these dead cells.
+### Why a root gets longer near her tip · *defined*
+**Definition:** A root grows near her tip. Cells divide there, and just behind them the new cells fill with water and get long.
+
+In a warm kitchen a kala chana root can get a centimetre or two longer in one day. You could think she stretches everywhere, like a rubber band. But she doesn't, and if we look at the end of a root from the inside, we can see why.
+
+At the very end there's a cap. The tip has to push her way between bits of soil, and the cap protects her. Cells rub off the outside of the cap all the time, and new ones come from inside.
+
+Just behind the cap is a small place full of tiny cells who divide again and again. It's called a meristem. A little further back are the cells who were made there some hours ago. They've mostly stopped dividing. Now they take in water and get long, often ten times as long as they were. And still further back the cells are finished: their walls have become stiff, and some have grown thin hairs that take in water from the soil.
+
+So where does the new length come from? From the cells who are getting long. They can't push the old part of the root up, because it's held fast by the soil and by all her hairs, so they push the tip down instead.
+
+But those cells will soon be long enough and stop, and then others have to take their place, and these can only come from the meristem. So a root needs both, the dividing and the getting long. If you cut the tip off, no new cells come, and after the last ones have stretched that root stops. The plant usually isn't dead. She grows new roots out of the side.
+- e.g. A tulsi stem gets taller near her top, where there's a meristem too.
+- e.g. The roots that hang down from a banyan grow at their lower ends until they reach the soil.
+### You began as one cell · *defined*
+**Definition:** A fertilised egg is the first cell of a new person. She divides many times, and her daughter cells build the whole body.
+
+There was a day when all of you was one single cell. An egg cell and a sperm cell had joined, and the two of them had become one cell with 46 chromosomes. She's called a fertilised egg. She was about a tenth of a millimetre across, so you could have put a few of her side by side on a full stop.
+
+After about a day she divided, and there were two. Two became four, and four became eight. A very young body like this is called an embryo. After five or six days there were about a hundred cells, in a little ball with water inside.
+
+But a big ball of cells isn't a baby. So the cells did other things too. Some moved, whole sheets of them folded, and little by little they took up different kinds of work, as skin or muscle or nerves. About nine months after that first cell, a baby was born.
+
+How often does a cell have to double to make a whole child? Let's count: 2, 4, 8, 16, and after 10 doublings there are 1,024 cells, about a thousand. After 20 there are about 10 lakh and after 30 more than 100 crore. Scientists have worked out that a ten-year-old has about 17 lakh crore cells (17 trillion is the same number), and you get there after 44 doublings. One more, the 45th, makes about 35 lakh crore, and that's about what a grown-up has.
+
+Did it really take only 44? No, it took many more than that. Cells die all along the way and have to be replaced, and they don't all divide at the same time. 44 is just the smallest number that could do it. And now you know how you get bigger as well. Your cells don't swell up like balloons, there are more and more of them.
+
+Sometimes, in the first days, the little group of cells comes apart into two groups, and each of them grows into a whole baby. Those two are identical twins, and they began as the same one cell.
+- e.g. A newborn baby already has more than a lakh crore cells.
+### Same instructions, different work · *defined*
+**Definition:** Nearly every cell in your body has the same DNA. Cells look different because they use different parts of it.
+
+If every cell in you came from one cell, and the DNA was copied each time, then a muscle cell in your arm has the same instructions as a skin cell on your elbow. So why don't they look the same?
+
+Think of the cookery book again. Thirty families can have the same book, and tonight one of them makes idli and another makes rajma, because they've opened it at different pages. Cells do this too. Their pages are the genes, and each gene is one instruction. A muscle cell uses the genes for threads that can pull. A skin cell hardly ever uses those. She uses the ones for the tough stuff that makes skin strong and keeps water in.
+
+Some pages are open in all of them, like the ones that say how to use food, because everybody has to eat.
+
+Who decides which pages a cell uses? Nobody is in charge of it. Cells send signals to each other, which means that one cell lets out a tiny bit of some stuff and another cell catches it. So it depends on where in the body a cell is, and on who her neighbours are. Once she has taken up her work she usually keeps to it, and we call her a specialised cell.
+
+A red blood cell goes further than that. She carries oxygen, and to have more room for it she throws out her nucleus before she starts. So she has no book at all any more, and she can never divide. New red blood cells come from stem cells inside your bones.
+- e.g. If you put a stem of money plant in water, cells in the stem start making roots. They had the instructions for roots all the time.
+### The tadpole from a gut cell · *defined*
+**Definition:** In 1962 John Gurdon showed that the nucleus of a gut cell still has all the instructions for a whole frog.
+
+How do we know that a cell still has all the pages, and hasn't thrown out the ones she doesn't use? Around 1960 that was a real question, and a young scientist in England called John Gurdon tried to find out with frogs.
+
+He took an egg cell from a frog and destroyed her own nucleus. Then he took the nucleus out of a cell from the gut of a tadpole and put that into the egg. Now this egg had only a gut cell's instructions. If the gut cell had lost everything except the gut pages, what could the egg become? Just gut, or nothing at all.
+
+Most of the eggs didn't grow. But some of them became tadpoles, with eyes and a tail and a heart. So the gut cell's nucleus still held the instructions for all of that.
+
+In 1996 a group in Scotland did the same kind of thing with a cell from the udder of a grown-up sheep, and a lamb was born, whom they called Dolly. Gurdon was given a Nobel Prize in 2012, fifty years after he told people about his tadpoles.
+- e.g. Dolly the sheep grew from the nucleus of an udder cell, and later she had lambs of her own.
+### Some cells last for days and some for your whole life · *defined*
+**Definition:** Different cells last for very different times. Some are replaced in days, some in months, and some never.
+
+A skin cell has about a month. Is it the same for all your cells?
+
+Not at all. Your gut is the long tube that food goes through, and the cells lining it last only 3 to 5 days. Food scrapes past them all day, and the juices that break down food are hard on them too. A red blood cell lasts about four months. New ones are made inside your bones, in a soft stuff called marrow, about 20 lakh of them every second.
+
+And some are never replaced. Behind the black hole in your eye there's a clear lens that light goes through, and the cells in the middle of it were already there before you were born. Nearly all the nerve cells in the thinking part of your brain are as old as you are. Each of those is joined to thousands of others, and a new cell wouldn't have those joins. That may be why they stay, but scientists are still finding out.
+
+Do you see what the quick ones have in common? Skin and the gut lining are where your body meets the outside, and they get rubbed and scraped. Cells who sit safely inside often last much longer. It doesn't work for everybody, though. Red blood cells never touch the outside, but they get squeezed through very thin tubes thousands of times, and that wears them out as well.
+
+You may hear people say that your whole body is new every seven years. That can't be right. Your gut lining has been replaced hundreds of times by then, and the middle of your lens not even once.
+- e.g. A hair on your head grows for 2 to 6 years before it falls out, and then a new one grows in the same place.
+- e.g. Nobody can feel their gut lining being replaced, and yet it's going on in you while you read this.
+### How can you tell how old a cell is? · *defined*
+**Definition:** The DNA of a cell keeps the carbon of the year she was made, and scientists can use that to find her age.
+
+Nobody has watched a nerve cell for eighty years. So how can anyone say that she's as old as the person she lives in? The answer has to do with bombs.
+
+All living bodies have carbon in them. Carbon is one of the basic stuffs that the world is made of, and coal is nearly pure carbon. Almost all carbon is the ordinary kind, but a very small part is a slightly heavier kind called carbon-14. Plants take carbon from the air, we eat plants (or animals who ate plants), and so the carbon from the air gets into us.
+
+In the 1950s and early 1960s some countries tested nuclear bombs out in the open, and these made a lot of extra carbon-14. In a few years there was nearly twice as much in the air as before. In 1963 three of them, the United States, the Soviet Union and Britain, agreed to stop testing in the air. After that the carbon-14 in the air went down a little every year, as it went into the sea and the plants.
+
+Most parts of a cell get changed again and again. But her DNA stays nearly as she was on the day the cell was made, with the carbon of that year in her. So if you measure the carbon-14 in the DNA of some cells, you can look on the curve and see in which year the air had just that much. From 2005 on, a group in Sweden led by Jonas Frisén did this for many parts of the body, and that's how we know about the nerve cells.
+- e.g. In the same way you could tell the age of a tooth: its hard top layer keeps the carbon of the years when it grew.
+### If your cells keep changing, are you still you? · *debated*
+**Definition:** Many of your cells are replaced, and some stay. What makes you the same person is a question people answer in different ways.
+
+Look at a photo of yourself from when you were three. All the skin that you can see in it is gone by now, and so is every drop of that blood. But you'd point at the photo and say: that's me. Are you right?
+
+People have been asking this for a very long time. In old Athens, in Greece, there was a famous ship that was kept for hundreds of years. Whenever a plank went rotten, it was taken out and a new one was put in its place, until there were hardly any old planks left. Some people said it was still the same ship, and others said it couldn't be.
+
+With you there's a bit more to think about than with the ship. Some of your cells have never been replaced. And when a new cell came, she got a copy of the same DNA that was in the first cell of you. You also remember things that happened to you last year, and a ship can't do that. So is it your DNA that makes you you, or your memories, or the shape that stays while the cells come and go? What do you think?
+- e.g. A river is always called by the same name, and the water in it is different every day.
+- **Nagasena, a Buddhist monk, in the old book Milinda's Questions:** He was asked if a grown man is the same one as the baby he once was. He spoke of a lamp that burns all night. The flame at midnight isn't the same flame as in the evening, and it isn't a different one either, because each moment of the flame comes out of the one before.
+- **John Locke, an English thinker, about 330 years ago:** He thought that memory makes the person. If you can remember doing something, then you're the same person who did it, whatever has happened to the stuff your body is made of.
+- **Many people who study living bodies:** They'd look at what goes on without a break. The cells come and go, but the body never stops working for a moment, and the DNA is copied from cell to cell the whole time.
+### How a cut closes, and how cells know when to stop · *defined*
+**Definition:** When skin is cut, cells at the edges divide and move in until they meet. Then they stop.
+
+You've scraped your knee. First it bleeds, and that helps, because the blood gets sticky and dries into a scab, which is like a lid on the gap.
+
+Under the lid, the skin cells at the edges of the cut notice that there's nobody next to them on one side. They start to creep into the gap, and the cells behind them divide to make more. They come from all the edges, and at some point they meet in the middle.
+
+And then they stop. How do they know? A cell can feel when there are other cells pressing on her from all sides, and she also catches signals that say grow or don't grow. When the gap is full, most of the signals say: don't grow. A small scrape is closed in a week or two. Then the scab falls off, and the new skin below is pink for a while.
+
+If a cut is deep, the body fills it in a hurry with tough fibres, and these stay. That's a scar. So wash a small cut under clean running water and cover it, and show a deep one, or one that won't stop bleeding, to a grown-up straight away.
+- e.g. On a knee that's healing you can sometimes see the new pink skin coming in from the edge.
+### When cells don't stop dividing · *defined*
+**Definition:** Cancer is an illness in which some cells go on dividing though the body doesn't need more of them.
+
+Cells don't divide whenever they like. They catch signals from the cells around them, and some signals say divide and others say stop. The instructions for listening to these signals are in the DNA.
+
+Now and then something in these instructions gets damaged. Sunlight that burns your skin can do it, and so can tobacco smoke, and sometimes it's only a copying mistake that nobody could have helped. Mostly nothing comes of it. The cell repairs the damage, or she dies, or the body finds her and gets rid of her.
+
+But once in a while a cell collects several of these mistakes, and she doesn't listen to stop any more. She divides, and her daughters, who have the same mistakes, divide too. They can crowd out the cells next to them and take their food, and some may travel to other parts of the body. This illness is called cancer.
+
+You can't catch cancer from somebody, so it's fine to sit close to a person who has it and hug them. It's nobody's fault either. Doctors can treat many kinds, and it works better when they start early. If you know someone who has cancer and you have questions, ask a grown-up you trust.
+- e.g. A wart isn't cancer. There a virus makes skin cells divide more than usual for a while, and mostly it goes away again.
+### Is there a limit to how often a cell can divide? · *debated*
+**Definition:** Most human cells in a dish divide about 40 to 60 times and then stop. This is called the Hayflick limit.
+
+In 1961 two scientists in America, Leonard Hayflick and Paul Moorhead, kept human cells in glass dishes with food and warmth, and the cells divided and divided. But after about 50 rounds they stopped, though there was still plenty of food.
+
+Why? It has to do with the ends of the chromosomes. When DNA is copied, a tiny bit at the very end can't be copied. So each chromosome has long ends with no instructions in them, only the same few letters again and again, and it's these that get shorter. The ends are called telomeres. (A shoelace has a plastic bit at the end that keeps it from fraying, and telomeres protect the chromosome a little like that.) When they're very short, the cell stops dividing.
+
+Some cells can build their telomeres up again. Stem cells do it a little, the cells who become eggs and sperm do it very well, and most cancer cells do it too, which is one reason why they can go on and on.
+
+So do we get old because our telomeres get short? People don't agree about that.
+- e.g. A hydra, a tiny animal who lives in ponds, renews her cells all the time and hardly seems to age.
+- **Scientists who study telomeres, like Elizabeth Blackburn, who shared a Nobel Prize for it:** Short telomeres make cells stop, and in old people many cells have short ones. So they're one of the things that make a body old.
+- **Scientists who look at ageing as many things together:** Damage collects in a body in many ways, and short telomeres are only one of them. If you measure somebody's telomeres, you still can't tell how long they'll live.
 
 ## Mostly agreed
-- Every cell comes from another cell that divided. *How we know:* Cells have been watched dividing under microscopes since the 1800s. No one has ever seen a cell form from non-living material in a lab or a body.
-- Before a cell divides, she copies all her DNA, and each daughter cell gets one full copy. *How we know:* In 1958 Matthew Meselson and Franklin Stahl used heavy nitrogen to label DNA. After one round of copying, each new DNA held one old side and one new side.
-- Humans have 46 chromosomes in most body cells. *How we know:* In 1956 Joe Hin Tjio and Albert Levan counted 46 in cells from the lungs of a human embryo. Counts of cells from many other people have given 46 since.
-- Nearly every cell in a body holds the same DNA, and specialised cells use different parts of it. *How we know:* In 1962 John Gurdon grew tadpoles from eggs given the nucleus of a gut cell. In 1996 a sheep, Dolly, was cloned from a cell taken from an adult sheep's udder.
-- Many kinds of cell in the body are replaced throughout life, but some are not. *How we know:* From 2005 on, teams led by Jonas Frisén, including Kirsten Spalding, Olaf Bergmann and Ratan Bhardwaj, used the carbon-14 left in the air by bomb tests to date human cells. About a tenth of fat cells were renewed each year. Heart muscle cells were renewed very slowly. Nerve cells in the thinking part of the brain were as old as the person.
-- Cell division in bacteria, yeast, plants and animals follows the same basic pattern: copy the instructions, share the copies, and split. *How we know:* The same kinds of molecules do the copying in all of them. Genes for the copying machinery are so alike that a human gene can sometimes work in a yeast cell.
+- Every cell comes from another cell who divided. *How we know:* About 160 years ago Louis Pasteur boiled broth so that everybody in it was dead and kept dust out. Nothing grew in it, even after months. When he let the dust in, it was soon full of living cells. So they had come from other cells in the dust.
+- The DNA ladder opens, and each half gets a new side. *How we know:* Meselson and Stahl let bacteria build their DNA with a heavier kind of nitrogen and then gave them ordinary food. After one round the DNA was in between, neither heavy nor light. After a second round half of it was in between and half was light, and that only fits if each ladder keeps one old side.
+- Most people have 46 chromosomes in nearly every cell. *How we know:* Joe Hin Tjio and Albert Levan counted 46 in cells from the lungs of human embryos and wrote about it in 1956. Hospitals have counted them for a great many people since then. Some people have one more or one fewer: most people with Down syndrome have 47.
+- A cell who has taken up one kind of work still has the instructions for all the others. *How we know:* Gardeners use this every day. A piece of a tulsi or a rose stem has no roots, but if you put it in wet soil it grows some. So the cells in the stem must have had the instructions for roots all along.
+- Some of your cells are replaced again and again and some hardly ever. *How we know:* The group of Jonas Frisén, with Kirsten Spalding, Olaf Bergmann, Ratan Bhardwaj and others, measured the carbon-14 in the DNA of human cells. In grown-ups about one fat cell in ten is replaced in a year. In the heart it's about one muscle cell in a hundred, and in the thinking part of the brain hardly any nerve cells.
+- Bacteria, yeast, plants and animals all copy their DNA before they divide. *How we know:* They use the same four letters and the same pairs. Some of the genes that control dividing are so much alike that in 1987 Paul Nurse and Melanie Lee could put a human one into a yeast cell whose own was broken, and she could divide again.
 
 ## How we found out
-**Joe Hin Tjio and Albert Levan in Sweden, using a method found by T. C. Hsu, 1952 to 1956.** For about thirty years, textbooks said that a human cell has 48 chromosomes. An American scientist, Theophilus Painter, counted 48 in the 1920s, and everyone trusted him. Counting is hard, because the chromosomes of a dividing cell lie piled on top of one another like a tangle of thread. In 1952, in Texas, a scientist named T. C. Hsu found that dividing cells soaked in weak salt water swell up, and their chromosomes spread out. The story goes that this began as a mistake in the lab. In 1955, in Sweden, Joe Hin Tjio, who was born in Java, tried this with Albert Levan on cells from human embryos. The chromosomes lay apart and could be counted clearly. There were 46, not 48. Other labs soon counted 46 as well.  
-*What people believed before:* For about thirty years scientists believed that humans have 48 chromosomes. Better preparation of the cells, so that the chromosomes spread apart, showed that the real number is 46.
+**Joe Hin Tjio and Albert Levan in Sweden, with a trick found by T. C. Hsu in Texas, 1952 to 1956.** Today every school book says that you have 46 chromosomes. But for about thirty years the books said 48. An American scientist, Theophilus Painter, had counted them in the 1920s, and 48 was what he got.
+
+It was very hard to count. Chromosomes can only be seen well while a cell is dividing, and then they lie in a heap, one on top of the other, like noodles on a plate. Where one ends and the next begins is hard to say. Others counted too, and some didn't get 48, but they thought that they must have made a mistake.
+
+Then in 1952 T. C. Hsu, who was born in China and worked in Texas, looked at some cells and couldn't believe it. All the chromosomes lay apart, so that he could see each one. It took him some months to find out why. The cells had been washed in salt water that wasn't salty enough, probably because somebody had made it up wrongly. So water had gone into the cells, they had swollen up, and the heap inside had come apart.
+
+In December 1955 in Sweden, Joe Hin Tjio used this trick, and made it better. He was born in Java, in Indonesia, and he was working late at night in the laboratory of Albert Levan. He counted one cell after another, and it was always 46. They wrote about it in 1956, and soon others counted again and got 46 too.  
+*What people believed before:* People who counted 46 or 47 before then thought they had counted badly, because the famous number was 48.
 
 ## Challenging perspectives
-- **Every cell in your body is replaced every seven years.** (Many popular articles and books.; *rejected*)  
-  For: Some cells really are replaced in days or weeks, so people guess that the whole body is renewed in a fixed time.  
-  Against: Different cells have very different lifetimes. Cells in the gut last days, but most cells in the thinking part of the brain and in the eye lens stay for life. There is no single number of years for the whole body.
-- **Once you are grown, your body stops making new cells.** (Many people, and some old textbooks.; *rejected*)  
-  For: A grown person does not get taller, so it seems that growing has stopped.  
-  Against: A grown body makes millions of new cells every second, in the marrow, skin and gut. What stops is growing bigger, and not the making of cells.
-- **Adult humans can grow new brain cells in the memory area of the brain.** (Some neuroscientists say this, and others disagree.; *debated*)  
-  For: In 2018 Maura Boldrini and colleagues found signs of young neurons in the memory area (the hippocampus) of people up to the age of 79.  
-  Against: Also in 2018, Shawn Sorrells and colleagues found almost none in people past childhood. The two groups used different ways of preserving and testing brains.
-- **Cells in a body are all copies, so there are no differences between them.** (A common misunderstanding.; *rejected*)  
-  For: All the cells start from one fertilised egg and share the same DNA.  
-  Against: The DNA is nearly the same, but cells use different parts of it, and so they look and work very differently. A few mistakes also creep in during copying, so older bodies carry small differences between their cells.
-- **A root stretches along its whole length as it grows.** (Many children and adults, before they test it.; *rejected*)  
-  For: A root clearly gets longer, and it seems natural that every part grows a little.  
-  Against: Dots marked along a growing root show that only the part within a few millimetres of the tip lengthens. The rest stays the same length.
+- **Your whole body is new every seven years.** (People who write popular articles and videos about the body; *rejected*)  
+  For: Lots of cells really are replaced, and if you take all the cells of a grown-up together, their average age comes out at about seven to ten years.  
+  Against: An average hides a lot. Gut cells last days, and most nerve cells in the thinking part of the brain and the cells in the middle of the lens stay for life. So there's never a day when all of you is new.
+- **When you're grown up, your body stops making new cells.** (Many people think so.; *rejected*)  
+  For: A grown-up doesn't get any taller, so it looks as if everything has stopped.  
+  Against: A grown-up makes more than 30 lakh new cells every second, mostly in the blood and the gut. They only take the place of old ones, so the body stays the same size.
+- **Grown-up people can make new nerve cells in the part of the brain that helps them remember.** (Some brain scientists say yes and others say no.; *debated*)  
+  For: In 2018 Maura Boldrini and her group found signs of young nerve cells in this part of the brain (it's called the hippocampus), even in people who were 79.  
+  Against: In the same year Shawn Sorrells and his group found almost none in anybody past childhood. The two groups had prepared the brains in different ways, and young nerve cells are hard to recognise, so it isn't settled.
+- **All the cells in one body are exactly the same.** (People who have heard that cells are copies.; *rejected*)  
+  For: They all come from one fertilised egg, and the DNA is copied each time.  
+  Against: They use different genes, so they look different and do different work. And a few copying mistakes stay in, so even the DNA isn't exactly the same in all of them.
+- **A root gets longer everywhere, like a rubber band.** (Many children and grown-ups, before they've tested it.; *rejected*)  
+  For: The whole root is longer the next day, so it's natural to think that every part has grown a bit.  
+  Against: If you put dots of ink on a root, only the dots near the tip move apart. Further back they stay just as they were.
 
 ## Roots
-In Cut the Tip, the roots with their tips cut off hardly grew, because a root grows at the tip, where cells divide. Now we ask what it means that a body is rebuilt all the time, and what stays the same when the cells change.
+You've seen that your body keeps making new cells. Here we think about what that means for who you are.
 
-**Deep truth.** Often, the parts of you that meet the world are rebuilt fastest. Your gut lining is replaced in days and your skin in weeks, but cells that are protected deep inside can last for years. A living body is not a finished thing that gets mended now and then. It is made new, all the time, wherever it touches the world.  
-*Habit it breaks:* We picture a body as a finished object that stays the same, and that is only mended when it is hurt. Cells show that rebuilding is the normal state, and that the busiest rebuilding happens at the edges.  
-*Evidence:* In Cut the Tip, the roots whose tips were cut off hardly grew. In Dots on a Root, the finished part behind the tip did not lengthen. Skin flakes, gut lining and the root cap are all replaced often, while the cells in the eye lens stay for life.
+**Deep truth.** A living body isn't finished one day and then only repaired now and then. It's being made all the time. Where it meets the outside, at the skin and in the gut, the cells are replaced in days or weeks, and deep inside some of them stay for a whole life.  
+*Habit it breaks:* We think of a body as a thing, like a chair, that stays as it is until something breaks. But a chair doesn't make itself new every month.  
+*Evidence:* You lifted flakes of finished skin with tape, and the skin under them was whole. In Cut the Tip you saw that a root needs her tip, where the new cells are made. And the cells in the middle of your lens are older than you are, if you count from your birthday.
 
-- *who am i:* You are not a thing that stays the same. Some parts of you are replaced every few days. Other parts, such as the middle of the lens in your eye, were made before you were born and are still with you.
-- *what is life:* A living being keeps making new cells so that she can keep going. Being alive means making and remaking the body all the time. A living body is not a fixed lump of material.
-- *what is this world:* The atoms in a new skin cell came from food, water and air. A few weeks later, those atoms leave your body as flakes of skin. So atoms are always moving between the world and every living body.
+- *who am i:* Some of you is only a few days old. Some of you was there before you were born. All of it is you, and all of it came from one single cell.
+- *what is life:* To stay alive, a living being has to keep making herself. She takes in food, makes new cells and lets the old ones go. When that stops, she dies.
+- *what is this world:* The stuff in your new skin was in your food last week, and before that in a rice plant, in rain and in the air. Next month it will be dust on the floor, and some of it will get back into the soil. So you and the world keep passing things to each other.
 
-A fertilised egg has no skin, no gut, no blood and no bones. All of them come from one cell that copied her instructions and divided. The atoms in each new cell come from the food you ate, and the food came from plants, soil, rain and sunlight. When old cells wear out, their atoms go back to the world, and may be in the next plant, the next bird, the next child. So your body is made of material from the world around you. That material stays for a while and then leaves. The instructions that arrange it are copied from one cell to the next, and one cell becomes many cells, again and again.
+The first cell of you had no skin, no gut and no bones. She only had her instructions, and she copied them and divided. To build each new cell, stuff from outside was needed, first from the body of the one who carried you and later from your food, and that food came from plants, soil, rain and sunlight. When your cells wear out, that stuff goes back, and it may be in a neem leaf next year or in a crow. So the stuff only stays with you for a while. What goes on is the copying, from one cell to the next, and it has never once stopped since that first day.
 
-- **Chandogya Upanishad 6.11:** “अस्य यदेकां शाखां जीवो जहात्यथ सा शुष्यति / द्वितीयां जहात्यथ सा शुष्यति / तृतीयां जहात्यथ सा शुष्यति / सर्वं जहाति सर्वः शुष्यति” Uddalaka teaches his son Shvetaketu about a great tree. If the life leaves one branch, that branch dries up. If it leaves the whole tree, the whole tree dries up. The same life is in all of it. (A root grows only at the tip, but the tip is fed by the whole tree. The growing tip and the older, finished part behind it belong to one living tree.)
-- **Plutarch, Life of Theseus 23:** Plutarch tells how the Athenians kept the ship of Theseus for hundreds of years. As planks rotted, they replaced them with new wood. Thinkers argued about whether it was still the same ship. (Your skin and gut lining are replaced like planks. So we can ask the same old question about ourselves. If the parts of your body keep being replaced, are you still the same person?)
-- **Tao Te Ching 76:** “人之生也柔弱，其死也堅強。 / 萬物草木之生也柔脆，其死也枯槁。 / 故堅強者死之徒，柔弱者生之徒。” A person is born soft and flexible, and at death is hard and stiff. Green plants are soft and full of sap, and when dead they are dry and brittle. The soft and yielding belongs to life. (The root tip is the softest, palest, wettest part of the plant. That is also the part that grows.)
-- Science (settled): Rudolf Schoenheimer used heavy forms of hydrogen and nitrogen in the 1930s to follow molecules in the body. He showed that fats and proteins in a body are broken down and rebuilt all the time, even in a body that stays the same weight.
-- Science (debated): Whether adult humans make new nerve cells in the memory area of the brain is still argued about. Two groups looked in 2018 and found different answers.
-- Other view, Daniel Dennett, a philosopher (Consciousness Explained, 1991): He argued that the sense of being one fixed self is a story the brain tells, and not a thing hidden inside. If he is right, there is no hidden self to look for. There is only the changing pattern of the body and the story the brain tells.
-- Practice, Looking at your own hand (3 min): Hold one hand in front of you and look at it slowly. Breathe in and out three times. Remember that the top skin you see is made of cells that have finished their work. Underneath, new cells are pushing up. In about a month, this skin will be new. Ask yourself quietly, which part of me is this hand?
-- Ask: If every plank of a ship is replaced one at a time, is it the same ship? Is your body the same body?
-- Ask: What would you want to stay the same about you, if every cell in your skin and gut were replaced?
-- Ask: What makes you you: the pattern of your body, or the instructions copied into your cells?
+- **Chandogya Upanishad 6.11:** “अस्य यदेकां शाखां जीवो जहात्यथ सा शुष्यति / द्वितीयां जहात्यथ सा शुष्यति / तृतीयां जहात्यथ सा शुष्यति / सर्वं जहाति सर्वः शुष्यति” Uddalaka is teaching his son Shvetaketu about a big tree. If life leaves one branch, he says, that branch dries up, and if it leaves the whole tree, the whole tree dries up. (Only the tips of a root get longer, and still every part belongs to the one living tree. The tip needs the old part behind it for food, and the old part needs the tip to find water.)
+- **Plutarch, Life of Theseus 23:** Plutarch writes that the people of Athens kept the ship of Theseus for a very long time. When a plank went rotten they put a new one in its place. Thinkers used to argue about it: some said it was still the same ship, and others said it wasn't. (Your skin and the lining of your gut are replaced too, like the planks. So you can ask the same question about yourself.)
+- **Tao Te Ching 76:** “人之生也柔弱，其死也堅強。 / 萬物草木之生也柔脆，其死也枯槁。 / 故堅強者死之徒，柔弱者生之徒。” People are soft and bend easily when they're born, it says, and hard and stiff when they're dead. Plants are soft and full of juice when they're alive, and dry when they're dead. So what is soft belongs to life. (The softest part of a root is near the tip, and that's the part that grows. The old, hard part holds the plant up, but it doesn't get any longer.)
+- Science (settled): In the 1930s Rudolf Schoenheimer gave animals food with a heavier kind of hydrogen and nitrogen in it, so that he could find it again later. It had soon gone into all parts of their bodies, even in grown-up animals who weren't getting any heavier. So the body was being taken apart and built up again all the time.
+- Science (debated): Scientists still don't agree whether grown-up people make new nerve cells in the part of the brain that helps them remember. Two groups looked in 2018, and they found different things.
+- Other view, Daniel Dennett, a philosopher (Consciousness Explained, 1991): He thought that there's no fixed you hidden somewhere inside that stays the same. What we call myself is more like a story that the brain keeps telling, and the story can go on while the body changes.
+- Practice, Looking at your own hand (3 min): Hold one hand in front of you and look at it for a while. Breathe in and out three times, slowly. What you see is the old skin on top, and just below it new cells are being made while you look. In about a month all that you see now will be gone. Is it still your hand then?
+- Ask: If all the planks of a ship are replaced one by one, is it still the same ship? And what about you?
+- Ask: What would you like to stay the same about you, however much your cells change?
+- Ask: If someone had all the same DNA as you, like an identical twin, would they be you?
 
 ## Deep and big questions
-- *deep:* A cell that divides turns into two cells. Did the first cell die, or did she become two? (hint: Think about what is left behind after a bacterium divides, compared with a person who dies.)
-- *deep:* Your skin cells are replaced every few weeks. In what way is it still your skin? (hint: Think about a school uniform that gets patched, or a river whose water changes.)
-- *deep:* Two cells with exactly the same instructions can grow into a muscle and a skin cell. What decides which one each becomes? (hint: Think about a book where each reader only turns to some pages.)
-- *big:* Your body is a community of about 30 to 40 trillion cells. Most of them obey the signals that tell them when to stop dividing. Who is in charge? (hint: Think about a city, and about whether any single person runs it.)
-- *big:* Cancer cells in a dish can divide for ever, but normal cells stop. Is a cell that never stops dividing a winner or a problem? (hint: Think about what the rest of the body needs from each cell.)
-- *big:* Some cells in a body are as old as you are, and some are a few days old. Which are the real you? (hint: Think about whether the answer could be the pattern, and not the pieces.)
-- *big:* Henrietta Lacks's cells were taken in 1951 without anyone asking her. They have helped medicine for 70 years. Who should decide what happens to cells from a body? (hint: Think about what she would have chosen, and what her family would say now.)
-- *big:* A bacterium divides every 20 minutes and a nerve cell may never divide. Is one way of living better? (hint: Think about what each kind of cell does for the living being she belongs to.)
+- *deep:* When a cell divides, is the first cell still there? Did she die, or has she become two? (hint: What is left behind when an ant dies? And what is left behind when a cell divides?)
+- *deep:* The top layer of the skin you had last Diwali is all gone. Is the one you have now still yours? (hint: Think of a river. Is it the same river tomorrow, when other water is in it?)
+- *deep:* Two cells have exactly the same instructions. One becomes muscle and the other skin. Who or what decides that? (hint: Think of two children with the same cookery book, and ask what makes them cook different things.)
+- *big:* A ten-year-old has about 17 lakh crore cells, and nearly all of them divide only when they're needed. Who's in charge of them all? (hint: Think of an ant nest or a busy market. Is there one person telling everybody what to do?)
+- *big:* Some cells stop dividing after a while, and cancer cells can go on and on. Is it better for a cell never to stop? (hint: Better for whom? Think about her, and then about the cells next to her.)
+- *big:* Some of your cells are as old as you are, and some are only a few days old. Which of them are you? (hint: Would you still be you without the old ones? And without the new ones?)
+- *big:* In 1951 doctors took cells from Henrietta Lacks, a woman who was ill with cancer, and didn't tell her. Her cells still divide in laboratories all over the world and have helped many people. Who should decide what's done with somebody's cells? (hint: What might she have said if they had asked her?)
+- *big:* A bacterium can divide every 20 minutes, and a nerve cell in your brain may never divide at all. Is one way of living better than the other? (hint: What does each of them do all day, and what would go wrong if they swapped?)
 
 ## Story: The Root That Would Not Be Pulled
-*A made-up story with real science and a real tradition. In Meghalaya, the Khasi and Jaintia peoples guide the roots of the rubber fig (Ficus elastica) across streams to make living bridges. A bridge takes many years to become strong enough to walk on. The characters and their names are imagined.*
+*A made-up story with real science and a real tradition. In Meghalaya the Khasi and Jaintia peoples lead the roots of the rubber fig (Ficus elastica) across streams until they become living bridges. It takes many years before anyone can walk on one. The people in the story and their names are made up.*
 
-Daiaphi lived in a village above a deep green valley in Meghalaya, where it rains for most of the year. When she was six, her grandmother had taken her to a stream at the bottom of the valley. A bridge crossed it, made of living roots, as thick as a man's arm. They twisted across the water like a long green rope, and children and goats walked over it every day.
+Daiaphi lived in a village above a deep green valley in Meghalaya, where it rains for more than half the year. When she was six, her grandmother took her down to the stream at the bottom of the valley. There was a bridge across it, and it was made of living roots, some of them as thick as a man's arm, twisted around each other from one bank to the other. Children walked over it every day, and so did goats.
 
-'Who built it?' Daiaphi had asked.
+'Who built it?' Daiaphi asked.
 
-'My grandfather's grandfather started it,' said her grandmother. 'He never walked on it. His grandchildren did. We keep it growing now.'
+'My grandfather's grandfather started it,' said her grandmother. 'He never walked on it himself. His grandchildren did. And we look after it now.'
 
-Now Daiaphi was ten, and in Class 5. Her family was growing a new bridge, further down the same stream. It was her job to look after a young root from a rubber fig tree on the bank. For six years she had guided it. The root crept out of the tree, passed through a hollow trunk of an areca palm, and was now halfway across the stream. It was thin, and a little pale at the end, and it grew toward the far bank only a hand's width each month.
+Now Daiaphi was ten and in Class 5, and her family was growing a new bridge further down the same stream. There was a rubber fig tree on the bank, and it was her job to look after one of her young roots. She had been leading it for four years. They had laid a hollow trunk of an areca palm over the water, and the root grew along inside the trunk and came out at the other end, halfway across. She was thin and a little pale at the tip, and every month she got about a hand's width closer to the other bank.
 
-One morning a man came from the town, with a clipboard and a coil of strong rope. His name was Mr Rynjah. He was an engineer, and he was kind, but he was in a hurry. A road was being built, and the officials wanted to know whether the new bridge could be ready in two years.
+One morning a man came from the town with a clipboard and a coil of strong rope. His name was Mr Rynjah, and he was an engineer. He was kind, but he was in a hurry. A road was being built, and the officials wanted to know if the new bridge could be ready in two years.
 
-'Two years?' said Daiaphi's father. 'It will be fifteen.'
+'Two years?' said Daiaphi's father. 'It will take fifteen.'
 
-'We can speed it up,' said Mr Rynjah. 'Tie a rope to the root's end and pull it across. A little each day. Roots stretch, don't they? The whole root will lengthen, and the gap will close.'
+'We can speed it up,' said Mr Rynjah. 'We'll tie this rope to the end of the root and pull, a little every day. Roots stretch, don't they? If the whole root gets longer, she'll soon be across.'
 
-Daiaphi's father looked at the root, and he looked at the rope, and he looked uncertain. Maybe Mr Rynjah was right. He had studied in the town. Daiaphi's grandmother only shook her head slowly and said nothing.
+Daiaphi's father looked at the root and then at the rope, and he wasn't sure. Maybe Mr Rynjah was right. He had studied in the town. Daiaphi's grandmother shook her head and said nothing.
 
-Daiaphi had a school notebook with her. In Class 4, her teacher, Madam Lyngdoh, had shown the class how to put tiny dots of ink on a sprout's root, and how to measure them again after a day. Daiaphi had done it with a bean. She still remembered what the dots had shown. She took a deep breath.
+Daiaphi was thinking of something they had done in Class 4. Her teacher, Madam Lyngdoh, had shown them how to put tiny dots of ink on the root of a bean sprout and how to measure them again the next day. Daiaphi still remembered what had happened to the dots.
 
-'Please, may I try something first?' she said. 'It will take only two days.'
+'Please, can I try something first?' she said. 'I only need two days.'
 
 Mr Rynjah looked at his watch. But her father nodded.
 
-Daiaphi found a thin black thread. With her grandmother's help, she tied small knots of thread around the young root, every two fingers' width, from the pale tip back toward the tree, six knots in all. She drew them in her notebook. Then she wrote the distance between each knot.
+Daiaphi found some thin black thread. Her grandmother held the root still, and Daiaphi tied six small knots around it, two fingers' width apart. She began close to the pale tip and went back towards the tree. Then she drew the root in her notebook and wrote down how wide every gap was.
 
-Two days later, the whole village came to look, because by now everybody was curious. Daiaphi measured the knots again. The gaps between the old knots, near the tree, were exactly as wide as before. They had not grown by even a hair. Only the last gap, between the knot closest to the tip and the tip itself, had grown longer. It had grown by almost a finger's width.
+Two days later half the village came to look. Daiaphi measured the gaps again. Between the knots they were just as wide as before, not even a hair wider. Only the last bit had grown, the bit between the first knot and the tip. It was longer by about the width of a pencil.
 
-'Look,' said Daiaphi. 'The root is not stretching along its length. It only grows at the end. The long part behind is finished. It has become strong and thick. The new part is only at the very tip, where the cells keep splitting in two.'
+'Look,' said Daiaphi. 'She doesn't stretch all along. She only grows here at the end. Everything behind that is finished. It can get thicker and stronger, but it won't get any longer. The new part is made close to the tip, because that's where the cells keep dividing.'
 
-'Cells?' said Mr Rynjah slowly.
+'Cells?' said Mr Rynjah.
 
-'Tiny rooms that everything is made of,' she said. 'Our teacher told us. At the tip they copy themselves and split, again and again, and then the new ones stretch a little. Behind the tip they stop. So if you pull the root, you cannot make the thick part longer. You will only tear the tip. And if the tip is gone, the root cannot grow at all.'
+'The tiny living pieces that we're all made of,' she said. 'Near the tip they copy themselves and split, again and again, and then the new ones get long. Further back they've stopped. So if you pull on the root, the old part can't get longer. You'll only tear the tip off. And when the tip is gone, this root won't come any closer to the other side.'
 
-Nobody spoke. A drop fell from a leaf.
+For a while nobody said anything.
 
-Then Mr Rynjah crouched down beside the stream and looked for a long time at the thin pale end of the root. He took a pencil and wrote something on his clipboard. After a while he said, 'So the only way to make it faster is to protect that small tip and keep it wet and well fed.'
+Then Mr Rynjah crouched down on the bank and looked at the thin pale end of the root. He took his pencil and wrote something on his clipboard. 'So if we want her to get across,' he said slowly, 'we have to look after this little tip, and keep it damp, and see that nobody breaks it.'
 
-'And to wait,' said Daiaphi's grandmother, and she smiled for the first time that morning.
+'And wait,' said Daiaphi's grandmother, and she smiled for the first time that morning.
 
-'Fifteen years,' said Mr Rynjah. He laughed. 'The officials will not like it. But they will like a bridge that falls into the stream even less.'
+'Fifteen years,' said Mr Rynjah, and he laughed. 'The officials won't like it. But they'd like it even less if the bridge fell into the stream.'
 
-He did not take the rope. Instead he asked the village to show him how they guided the tip with a hollow areca trunk, and he sent a note to the officials that said the new bridge should be opened when it was ready, and not before.
+So the rope stayed in its coil. He asked them to show him how they led the tip through the hollow trunk, and he wrote to the officials that the new bridge would be opened when it was strong enough, and not before.
 
-That evening Daiaphi sat by the stream with her grandmother. The old bridge hummed in the wind. 'Its oldest roots,' said her grandmother, 'were made before my own grandmother was born. And at the very ends, there are still tiny new tips, growing today.'
+That evening Daiaphi sat by the old bridge with her grandmother. 'The thickest of these roots were here before my own grandmother was born,' said her grandmother. 'And look at the ends, down there. They've got new tips, and those have grown this week.'
 
 'So the bridge is old and new at the same time,' said Daiaphi.
 
-'Like a person,' said her grandmother. 'Like you, with your scraped knees mending.' She touched Daiaphi's hand. 'Every part of us is being made again, at the edges, all the time. And still we say, this is my granddaughter.'
+'So are you,' said her grandmother. 'You scraped both your knees at Christmas, and where's that skin now? That's new skin you've got there. And I still know that you're my granddaughter.'
 
-Daiaphi looked down at the thin pale tip of her own young root, hanging over the water. It was so small. But in it, every hour, cells were splitting in two, and the bridge for her own grandchildren was a little closer.
+Daiaphi looked at her knees. Then she looked down the stream, to where her own root was hanging over the water. She couldn't see her root grow, but she knew what was going on in there, in the last little bit before the tip.
 
-**For the parent:** A root does not stretch along its length. It grows only at the tip, where cells copy themselves and split in two.
+**For the parent:** A root doesn't stretch all along. She gets longer only near the tip, because that's where the new cells are made.
 
-- Ask: Why would pulling the root with a rope have torn it instead of lengthening it?
-- Ask: If the thread knots stayed the same distance apart, what does that say about the part of the root behind the tip?
-- Ask: Daiaphi's grandmother said that we are made again at the edges, all the time. Where on your body might that be true?
+- Ask: What would have happened to the root if Mr Rynjah had pulled her with the rope?
+- Ask: The gaps between the knots stayed the same. What did that tell Daiaphi?
+- Ask: Why couldn't she see any growing in the thick part near the tree?
+- Ask: Where on your own body is there new skin that wasn't there last year?
 
 ## Games
 ### g1 · Days, Weeks or Years? The Replacement Race (25 min)
-- **rules:** Hours means the cell divides again in less than a day. Days means the cell is replaced in two weeks or less. Weeks to months means up to about six months. A year or more means the cell lasts that long, or for life.; One player is the reader. The reader takes the top card and reads the front aloud. The reader does not show the back.; Every other player puts one time token face down. Then everyone turns the tokens over together.; The reader turns the card over and reads the back. Every player whose token matches the first words of the back scores one point.; The reader's job passes to the player on the left after every card. With two players, the parent and the child swap after every card. The reader never guesses on their own card.; Playing alone: put a token face down for each card, turn the card over, and score a point for each correct token. Try to beat your own score next time.; The game ends when all 20 cards have been read. The player with the most points wins. If there is a tie, the tied players share the win.
-- **Printable cards: 20 two-sided cards: a kind of cell on the front, and how long it lasts or how often it divides on the back:** Curd bacteria in warm milk. How long between one division and the next? (back: HOURS. In warm milk a curd bacterium can divide in under an hour. That is why one spoon of curd can set a whole pot overnight.); A yeast cell in warm dough with sugar. How long before she grows a bud? (back: HOURS. A yeast cell can grow and release a bud in about an hour and a half when she is warm and has sugar.); A gut bacterium called E. coli in a warm place with food. How long between divisions? (back: HOURS. Under the best conditions, one E. coli divides about every 20 minutes. Most of the E. coli in a body are harmless.); The cells lining your small gut, which food scrapes all day. (back: DAYS. The lining of the gut is replaced about every 3 to 5 days. Stem cells deep in tiny pits keep making new ones.); The lining of your stomach, which sits in strong acid. (back: DAYS. The stomach lining is replaced in a few days, so the acid does not wear a hole through it.); Taste cells on your tongue. (back: DAYS. A taste cell lasts about 10 days, and then a new one takes her place.); The cells on the inside of your cheek. (back: DAYS. Cheek-lining cells are replaced in about one to two weeks.); A neutrophil, a white blood cell that fights germs. (back: DAYS. Marrow makes huge numbers of neutrophils, and each one lasts only from several hours to a few days.); The clear front window of the eye, called the cornea. How long before the surface cells are new? (back: DAYS. The surface of the cornea is replaced in about a week, which is why small scratches often heal quickly.); The top layer of your skin. (back: WEEKS TO MONTHS. Skin cells take about a month to rise from the bottom of the top layer to the surface, where they flake off.); A red blood cell. (back: WEEKS TO MONTHS. A red blood cell lasts about 4 months. Marrow makes about two million new ones every second.); A fingernail, from the bottom edge to the free tip. (back: WEEKS TO MONTHS. A fingernail takes about 4 to 6 months to grow out from the base to the tip.); A scalp hair, from when it starts growing until it falls out. (back: A YEAR OR MORE. A scalp hair grows for about 2 to 6 years, then rests and falls out. A new hair starts in the same place.); A fat cell. (back: A YEAR OR MORE. Fat cells live about 10 years on average. A body can make them swell or shrink without changing their number much.); The bones of a grown-up's skeleton. (back: A YEAR OR MORE. Bone is taken apart and rebuilt in small patches, so a grown-up's skeleton is renewed about every 10 years.); Liver cells. (back: A YEAR OR MORE. A liver cell lasts about a year. A damaged liver can also regrow much of itself.); Muscle cells of the heart. (back: A YEAR OR MORE. Most heart muscle cells last a whole life. About 1 in 100 are replaced each year in a young adult, and fewer later.); Nerve cells in the thinking part of the brain, called the cortex. (back: A YEAR OR MORE. Almost all of them are as old as you are. They stop dividing around the time of birth.); Cells in the middle of the lens of the eye. (back: A YEAR OR MORE. The cells in the middle of the lens were made before you were born and are never replaced.); Sound-sensing hair cells in the inner ear. (back: A YEAR OR MORE. In people they are not replaced if they are lost, which is why loud noise can harm hearing for life. Birds regrow theirs, and scientists study how.)
-- **Printable tokens: 16 time tokens: four sets of four:** Hours; Days; Weeks to months; A year or more; Hours; Days; Weeks to months; A year or more; Hours; Days; Weeks to months; A year or more; Hours; Days; Weeks to months; A year or more
+- **rules:** You win if your guess is right more often than the others'. Each player needs four tokens: Hours, Days, Weeks to months, A year or more.; Hours means that the cell divides again in less than a day. Days means that she's replaced within two weeks. Weeks to months means up to about six months. A year or more means anything longer than that, even a whole life.; One of you is the reader. The reader takes the top card, reads the front aloud and hides the back.; Everybody else picks one token and puts it face down. When all are ready, turn them over together.; Now the reader reads the back. If your token has the same words as the back of the card, you get one point.; After every card the next player becomes the reader. With two players you take turns. The reader doesn't guess.; If you play alone, put down a token, turn the card over and count your right answers. Next time try to get more.; When all 20 cards have been read, the one with the most points wins. If two have the same, they both win.
+- **Printable cards: 20 cards: a kind of cell on the front, and on the back how long she lasts or how often she divides:** Curd bacteria in warm milk. How long from one division to the next? (back: HOURS. It takes less than an hour. That's why one spoon of curd is enough for a whole pot overnight.); A yeast cell in warm dough with sugar. How long until she has made a bud? (back: HOURS. When she's warm and has sugar, a yeast cell can make a bud in about an hour and a half.); A bacterium called E. coli who lives in your gut. With plenty of food and warmth, how long between divisions? (back: HOURS. In the best conditions it's only about 20 minutes. Most E. coli do us no harm.); The cells lining your gut, the long tube that food goes through. (back: DAYS. They're replaced about every 3 to 5 days, because food scrapes past them all the time.); The cells lining your stomach, where there's strong acid that helps to break down food. (back: DAYS. New cells come up every few days, and together with a layer of slime they keep the acid away from the rest of you.); Taste cells on your tongue. (back: DAYS. A taste cell lasts about 10 days, and then a new one takes her place.) [picture]; The cells on the inside of your cheek. (back: DAYS. They're replaced in one to two weeks. You swallow the old ones.) [picture]; A neutrophil, a white blood cell who eats germs. (back: DAYS. She lasts for a few hours or a few days at most, and your bones keep making huge numbers of new ones.); The top cells of the cornea, the clear window in front of your eye. (back: DAYS. They're replaced in about a week, so a small scratch often heals fast.); The top layer of your skin. (back: WEEKS TO MONTHS. A cell takes about a month to get from the bottom of this layer to the top, where she rubs off.) [picture]; A red blood cell. (back: WEEKS TO MONTHS. She lasts about 4 months. About 20 lakh new ones are made every second, inside your bones.) [picture]; A fingernail, from the skin at the bottom to the free end. (back: WEEKS TO MONTHS. It takes about 4 to 6 months to grow all the way out.); A hair on your head, from when it starts growing until it falls out. (back: A YEAR OR MORE. It grows for about 2 to 6 years. Later a new hair starts in the same place.); A fat cell. (back: A YEAR OR MORE. A fat cell lasts about 10 years. She can get bigger or smaller, and she stores food for later.) [picture]; The bones of a grown-up. (back: A YEAR OR MORE. Bone is taken away and built again in small patches, and it takes about 10 years until all of it has had its turn.) [picture]; Liver cells. (back: A YEAR OR MORE. On average the cells in a liver are about 3 years old. A liver can also grow back after it's been hurt.) [picture]; Muscle cells of the heart. (back: A YEAR OR MORE. Most of them stay for a whole life. In a young grown-up about one in a hundred is replaced in a year, and later even fewer.) [picture]; Nerve cells in the thinking part of the brain. (back: A YEAR OR MORE. Nearly all of them are as old as you are.); Cells in the middle of the lens in your eye, which light goes through. (back: A YEAR OR MORE. They were there before you were born, and they're never replaced.); The cells in your inner ear who catch sound. They have tiny hairs on top. (back: A YEAR OR MORE. If one is lost, no new one comes, and that's why very loud noise can damage your hearing for ever. Birds can grow theirs again.) [picture]
+- **Printable tokens: 16 tokens with a time on each: four of each kind, enough for four players:** Hours; Days; Weeks to months; A year or more; Hours; Days; Weeks to months; A year or more; Hours; Days; Weeks to months; A year or more; Hours; Days; Weeks to months; A year or more
 - **s1 (3 min)**  
-  *Parent does:* Cut out the 20 cards and the 16 tokens. Shuffle the cards and make a pile. Give each player one token of each kind.  
-  *Parent says:* These cards name a kind of cell. Each player gets four tokens. We will guess how long each kind lasts.  
-  *Child mode:* Cut out the cards and tokens. Shuffle the cards. Each player takes four tokens.
+  *Parent does:* Cut out the 20 cards and the 16 tokens. Mix the cards and put them in a pile with the fronts up.  
+  *Parent says:* Every card has a kind of cell on it, and we'll guess how long she lasts. Here are your four tokens.  
+  *Know this first:* Your body is made of cells, living pieces much too small to see. Most of them wear out after a time. Then a new cell takes the old one's place, and the new one comes from a cell who splits in two (that's called dividing). Some cells last only days and some last your whole life. For living beings who are only one cell, like the bacteria in curd, the card asks how soon she splits again.  
+  *Child mode:* Cut out the cards and the tokens. Mix the cards and make a pile. Each player takes four tokens: Hours, Days, Weeks to months, and A year or more. You'll hear about a kind of cell and guess how long she lasts. Whoever guesses right most often wins.
 - **s2 (8 min)**  
-  *Parent does:* Play the first six cards. After each one, read the back aloud. After card three, ask the question below.  
-  *Parent says:* The reader reads the front. Everyone puts a token face down. Turn them over together. The reader reads the back. Who scored?  
-  *Child mode:* The reader reads a card. Pick a token. Turn it over. Check the back.
-  - Ask: What do the cells that are replaced fastest have in common? (good: They touch the outside world.; Food or the air rubs them.; They are on the edges of the body.)
+  *Parent does:* Play the first six cards. Read the back of each one aloud. After the third card, ask the question below.  
+  *Parent says:* I'll read, and you put down a token. Don't show it yet.  
+  *Child mode:* The reader reads the front of the card aloud. Everybody else puts one token face down. Then turn the tokens over and read the back of the card. If your token has the same words, you get a point. Now the next player reads. Play six cards like this.
+  - Ask: How did you decide which token to take? (good: I thought about what rubs on the cell.; I just guessed.; I thought that the eye must be new often.)
 - **s3 (8 min)**  
-  *Parent does:* Play the next eight cards. Swap the reader's job after every card. Keep a tally of points on paper.  
-  *Parent says:* Keep going. As you play, notice which cells are replaced fastest and which last longest.  
-  *Child mode:* Play on. Notice which cells wear out fastest and which last longest.
-  - Think: Which cells on the cards were replaced fastest, and which slowest?
+  *Parent does:* Play the next eight cards. Change the reader after every card and keep the points on paper.  
+  *Parent says:* Keep your eyes open for who gets replaced quickly and who doesn't.  
+  *Child mode:* Play eight more cards. While you play, watch which cells are replaced quickly and which ones last long. Can you find out what the quick ones have in common?
+  - Think: Which cells were replaced the quickest so far, and which the slowest?
 - **s4 (6 min)**  
-  *Parent does:* Play the last six cards. Count the points. The player with the most points wins.  
-  *Parent says:* Here are the last six cards. After that, we add up the points.  
-  *Child mode:* Play the last six cards. Add up your points.
+  *Parent does:* Play the last six cards and count the points.  
+  *Parent says:* Six more. Use what you've noticed.  
+  *Child mode:* Play the last six cards, and then count your points.
 - **s5 (5 min)**  
-  *Parent does:* Lay the 20 cards in four rows by time: Hours, Days, Weeks to months, A year or more. Look at which cells are in the first rows. Then ask your child the questions below. Let them answer in their own words.  
-  *Parent says:* Here are all the cards, sorted by time. Look at the first row and the last row.  
-  *Child mode:* Look at the four rows. Point to the cells that last longest and the cells replaced fastest.
-  - Ask: Why might a gut cell be replaced in days? (good: Food scrapes it and the acid wears it.; It gets damaged fast.; It does not store anything.)
-  - Ask: Why might a brain cell last a lifetime? (good: She holds memories and connections.; A new cell would not have the old connections.; She is safe inside the skull.)
-  - Note: A nerve cell is joined to thousands of others. If she were replaced, the new cell would have to learn every connection again. That is one idea about why nerve cells last. It is an idea, and scientists are still studying it.
+  *Parent does:* Lay all 20 cards in four rows, one for each time. Look at the rows together and ask the questions below.  
+  *Parent says:* Let's see who ended up in which row.  
+  *Child mode:* Put the four tokens one below the other. Lay every card in the row with its time. Look at the Days row: where in your body are these cells? And where are the ones in the last row?
+  - Ask: Why might the cells in your gut be replaced after only a few days? (good: Food scrapes them.; The juices there are strong.; They touch what comes from outside.)
+  - Ask: Why might a nerve cell in the brain last for your whole life? (good: She's joined to lots of other cells.; If she was new, maybe I'd forget things.; She's safe inside my head.)
+  - Tried it? See why: Most of the cells in the Days row are in places where the body meets the outside, and they get scraped or rubbed. Many in the last row are deep inside, where nothing rubs on them.
+  - Note: A nerve cell is joined to thousands of others. A new one wouldn't have those joins, and that may be why nerve cells stay. Scientists are still finding out. The pattern isn't perfect either: hair, for example, is on the outside and lasts for years.
 
 ## Experiments
-### e1 · Cut the Tip: where does a root grow? (50 min, 4 days)
-- **question:** If you snip the tip off a young moong root, will the root still grow as much as a root with its tip left on?
-- **predict:** Before you cut anything, guess. Will the roots with the tip cut off grow more, the same, or less than the roots left alone? Why do you think so?
-- **fair test:** Every root is from the same moong seeds, on the same kind of plate and tissue, in the same warm place. All roots are touched by the scissors in the same way. On plate A the scissors only touch the tip and cut nothing. On plate B the scissors cut off 3 millimetres of the tip. So the only difference is the missing tip, and any difference in growth comes from that. Plate A is the control.
-- **safety:** A grown-up does the cutting, because the scissors are sharp and the root is tiny. Wash hands after handling the sprouts. Do not eat sprouts that smell bad or have fuzzy patches.
-- **record:** Write the length of every root at the start, after one day and after two days. Work out how much each root grew. Find the average for plate A and for plate B. Draw a bar for each plate, or write the two numbers.
-- **results table:** Plate | Root | Start (mm) | After 1 day (mm) | After 2 days (mm) | Growth in 2 days (mm)
-- **schedule:** day 1: In the evening, soak the moong seeds for about 8 hours or overnight, then drain them and wrap them in a damp cloth. (5 min); day 2: Guess, set up two plates, measure every root and cut the tips on plate B. (25 min); day 3: Measure every root after one day. (10 min); day 4: Measure every root after two days, find the averages and explain what you saw. (10 min)
+### e1 · Cut the Tip: where does a root grow? (50 min, 6 days)
+- **question:** If you cut the tip off a young kala chana root, will she still get as long as a root who keeps her tip?
+- **predict:** Guess before you cut. Will the roots without a tip grow more than the others, the same, or less? Why do you think so?
+- **fair test:** All the roots come from the same handful of kala chana and lie on the same kind of plate, in the same warm place, with the same water. The scissors touch every one of them. Only one thing is different: on plate B the tip is cut off. So if the two plates don't grow the same, it must be because of the tip.
+- **safety:** A grown-up does the cutting. The root is tiny and the scissors are sharp, so it's easy to cut a finger. Wash your hands after touching the sprouts, and don't eat the ones from the experiment.
+- **record:** Write down how long every root is at the start, after one day and after two days. Work out how much each one grew, and then the average for plate A and for plate B.
+- **results table:** Plate | Root | Start, after the cut (mm) | After 1 day (mm) | After 2 days (mm) | Grew in 2 days (mm)
+- **schedule:** day 1: In the evening, put the kala chana in water for the night. Next morning drain them and wrap them in a damp cloth for about two days. (5 min); day 4: When the roots are 10 to 20 millimetres long (in cold weather this can be two or three days later, and then the next days move too): guess, lay out two plates, cut the tips on plate B and measure every root. (25 min); day 5: Measure every root again. (10 min); day 6: Measure for the last time, work out the averages and say what you've found. (10 min)
 - **s1 (5 min)**  
-  *Parent does:* Soak a small handful (about 15) of moong seeds in water for about 8 hours or overnight. Drain them. Wrap them in a damp cloth in a bowl. Keep them somewhere warm.  
-  *Parent says:* We will grow some moong sprouts first. Put the seeds in water now to soak. When they have soaked, we drain them and wrap them in a damp cloth.  
-  *Child mode:* Soak the moong in water overnight. Drain them. Wrap them in a damp cloth.
-  - Note: You need roots between 5 and 15 millimetres. In a warm kitchen this usually takes about a day after soaking; in cool weather it can take two, so start earlier. Sprinkle the cloth with water twice a day. It should be damp, not dripping. Do not worry if a few seeds do not sprout: that is why you soak extra.
+  *Parent does:* Soak about 15 kala chana in water for the night. In the morning drain them, wrap them in a damp cloth and put them in a bowl in a warm place until the roots are 10 to 20 millimetres long.  
+  *Parent says:* Let's put these in water tonight. What do you think they'll do?  
+  *Know this first:* A chana seed is alive, even when she looks like a little brown stone. There's a tiny plant asleep inside her. When she gets water she wakes up, and the first thing to come out is a root, because a plant needs water before anything else.  
+  *Child mode:* Put about 15 kala chana in a bowl of water in the evening. In the morning pour the water away, wrap the seeds in a damp cloth and put them somewhere warm. We want little roots, as long as the nail on your finger or a bit longer, and that usually takes about two more days. Look at them every morning and evening, and sprinkle a little water on the cloth when it feels dry.
+  - Note: You need roots of 10 to 20 millimetres. In a warm kitchen that takes about two days after the soaking, and in cold weather three or four, or even more. The numbers vary a lot from home to home, because they depend on the chana, on how old they are, and on how warm your kitchen is, so go by the length of the roots and not by the day. Rinse the chana once a day and sprinkle the cloth, so that it's damp but not dripping. Some never sprout, so soak more than you need. Please don't use moong for this one. Much of the long white part of a moong sprout is a stalk, not a root, and a stalk goes on stretching even if the root has no tip. With kala chana the first long white part is all root, and the green shoot comes later, close to the seed.
 - **s2 (5 min)**  
-  *Parent does:* Look at the sprouts with your child. Find the root of each one. Ask for a guess and a reason, and write both down.  
-  *Parent says:* Look at these roots. Soon I will cut the tip off some of them. Do you think they will still grow longer? Why do you think so?  
-  *Child mode:* Look at the roots. Find the tip of each one.
-  - Ask: Which part of the root do you think grows longer? (good: All of it, like a rubber band.; Only the end.; The part nearest the seed.)
-  - Ask: What do you think will happen to a root with no tip? (good: It will keep growing.; It will stop.; It will grow slowly.)
-  - Note: Do not correct a guess. Most children think the whole root stretches, and that is a good place to start. Write the guesses on the page with the table.
-  - Wait: Wait until the roots are 5 to 15 millimetres long.
+  *Parent does:* Look at one sprout together and find the seed, the root and the tip. Ask for a guess and a reason, and write both down.  
+  *Parent says:* Tomorrow this root will be longer. Where do you think the new bit comes from?  
+  *Know this first:* The root, like every living being, is made of cells, tiny living pieces too small to see. New cells come when one cell splits in two. So when a root gets longer, there must be a place where that's going on. It might be everywhere along the root, or near the seed, or near the tip, and that's what we want to find out.  
+  *Child mode:* Look at one sprout. The round brown part is the seed, and the white part coming out beside her small beak is the root. The end of the root, far from the seed, is the tip. Tomorrow the root will be longer. Soon a grown-up will cut the tip off some of them. What will those roots do? Write down your guess and why you think so.
+  - Ask: Which part of the root gets longer, do you think? (good: All of it, like a rubber band.; Only the end.; The part near the seed.)
+  - Ask: What will a root without a tip do? (good: She'll go on growing.; She'll stop.; She'll grow, but more slowly.)
+  - Note: Don't say if a guess is right. Most people think that the whole root stretches, and that's a fine guess to start with. Write it down beside the table.
+  - Wait: Go on when the roots are 10 to 20 millimetres long.
 - **s3 (10 min)**  
-  *Parent does:* Pick eight sprouts with straight roots. Label two plates A and B. Lay damp tissue on each. Put four sprouts on each plate, roots pointing the same way. Lay a thread along each root, then measure the thread. Write each length.  
-  *Parent says:* Put four sprouts on plate A and four on plate B. Lay the thread along each root. Then measure the thread on the ruler. Write down every length.  
-  *Child mode:* Put four sprouts on each plate. Measure each root. Write it down.
-  - Note: Roots curve a little. A thread laid gently along the root and then measured on the ruler gives the real length. Do not pull the roots straight, because that can hurt them. Choose roots that are about the same length on both plates. Four roots per plate is few, and one root may stall, so use five per plate if you have them. With 2 to 4 children, each child sets up their own pair of plates (A and B) and measures their own roots, and at the end everyone adds their numbers together for a class average. With one child, the parent holds the thread and the child reads the ruler.
-  - Check: Why do we put sprouts from the same bunch on both plates? → **So the only difference is the cut tip**
+  *Parent does:* Pick eight sprouts with fairly straight roots that are all about the same length. Put damp tissue on two plates, mark them A and B, and lay four sprouts on each.  
+  *Parent says:* Which ones shall we take? They should be as much alike as we can find.  
+  *Know this first:* Why do we need two plates? If we only had roots that were cut, we wouldn't know if what they do comes from the cutting. It might be too cold for them, or too dry. So we have a second plate with roots who aren't cut, and everything else is the same for both. Then we can compare. This is called a fair test.  
+  *Child mode:* Choose eight sprouts whose roots are about the same length. Put damp tissue on two plates and write A on one and B on the other. Lay four sprouts on each plate with all the roots pointing the same way, so that you always know who is number 1, 2, 3 and 4.
+  - Note: One root may stop for no reason at all, so if you have enough sprouts, take five for each plate (then you divide by 5 at the end). If there are several children, each can have their own two plates.
+  - Check: Why do we take all eight sprouts from the same bunch? → **So that only the cut tip is different**
 - **s4 (10 min) · grown-up needed**  
-  *Parent does:* Wash your hands. A grown-up snips 3 millimetres off the tip of each root on plate B. On plate A, the grown-up only touches each tip with the closed scissors. Cover both plates with damp tissue and a lid. Put them side by side in a warm, dark place.  
-  *Parent says:* A grown-up snips the very tip off the roots on plate B. On plate A, the scissors only touch.  
-  *Child mode:* Watch the grown-up snip. Then put both plates side by side, covered, in a warm, dark place.
-  - Ask: Why do we touch the roots on plate A with the scissors? (good: So both plates are handled the same way.; So the only difference is the missing tip.)
-  - Note: 3 millimetres is about the width of a pencil's lead. Cut straight across. Both plates must stay together in the same place, so they have the same warmth and light. Check that the tissue stays damp.
+  *Parent does:* Wash your hands. On plate B a grown-up cuts 3 millimetres off the tip of every root. On plate A the grown-up touches every tip with the closed scissors and cuts nothing. Then measure all eight roots with the thread and write down the lengths. Cover both plates with a lid and put them side by side in a warm, dark place.  
+  *Parent says:* On B I cut off this much, three of the small marks on the ruler. On A I only touch.  
+  *Know this first:* Roots are often a bit curved, and if you pull one straight she can break. A thread can lie along the curve, and it has the same length as the root. That's why we measure with a thread.  
+  *Child mode:* Your grown-up cuts 3 millimetres off every tip on plate B. That's three of the smallest marks on your ruler. On plate A the closed scissors only touch the tips. Now measure all eight roots: lay a thread along the root from the seed to the end, hold it with your fingers, and put it on the ruler. Write all the lengths in your table under Start. Then cover both plates and put them side by side in a warm, dark place.
+  - Ask: Why do we touch the roots on A with the scissors at all? (good: So that both plates are treated the same.; Maybe touching alone does something to a root.)
+  - Note: Cut straight across. Measure plate B after the cut, otherwise the numbers won't show how much those roots grew. Keep the tissue damp on both.
 - **s5 (10 min)**  
-  *Parent does:* After one day, take the lids off. Measure every root with the thread and the ruler. Write the numbers. Look closely at the cut roots. Drip a little water on the tissue and cover the plates again.  
-  *Parent says:* It is one day later. Measure every root. Which plate has longer roots?  
-  *Child mode:* Measure every root. Write the lengths. Look at the cut roots closely.
-  - Ask: What do you notice about the cut roots on plate B? (good: They look shorter.; They have not grown much.; A few have little bumps on the side.)
-  - Note: Typical numbers, not promises: in warm weather uncut roots on plate A often grow about 10 to 25 millimetres in a day, and cut roots on plate B often grow only a few millimetres (about 0 to 8). The part just behind the cut can still stretch a little on the first day. If all roots on both plates grew the same, check that you cut the tip end of the root and not the end near the seed. In cool weather every root grows less, so compare plate with plate, not with these numbers. If you see white fuzz, rinse the tissue and use fresh tissue.
-  - Check: After one day, the roots on plate A grew a lot and the roots on plate B grew very little. What does this suggest? → **The tip is where the root gets longer**
-  - Wait: Wait one day after cutting.
+  *Parent does:* After one day measure every root again with the thread and write it down. Look at the ends of the roots on B with a magnifying glass. Wet the tissue a little and cover the plates again.  
+  *Parent says:* Let's see what they've done since yesterday.  
+  *Child mode:* It's one day later. Measure every root again with the thread and write the numbers under After 1 day. Look closely at the ends of the roots on plate B. Then drip a little water on the tissue, cover both plates and put them back.
+  - Ask: What do you see at the ends of the roots on plate B? (good: The end looks flat.; It's a bit brown.; There's a tiny bump on the side.)
+  - Note: In warm weather a whole root often grows 10 to 20 millimetres in a day, and one without a tip much less, perhaps 0 to 8. But these numbers vary a great deal, even between two roots on the same plate. The part just behind the cut can still get a bit longer on the first day, because there are young cells there who aren't long yet. When it's cold everything is slower, and 2 or 3 millimetres in a day can be normal. So compare A with B, and don't worry if your numbers are different from these. If the plates grew the same, check that it was really the tip that was cut and not the end near the seed. If there's white fuzz, take fresh tissue.
+  - Check: The roots on B were shorter than the ones on A right from the start. So what do we have to compare? → **How much each root has grown since the start**
+  - Wait: Wait one day.
 - **s6 (10 min)**  
-  *Parent does:* After two days, measure every root again. Work out how much each root grew. Add the growth of the four roots on each plate and divide by four. Draw one bar for each plate, or write the two averages. Ask your child to say what they thought, what they saw and why.  
-  *Parent says:* Tell me three things. What did you think would happen? What did you see? Why do you think it happened?  
-  *Child mode:* Measure again. Find the average growth of each plate. Draw two bars, or write the two numbers.
-  - Note: A strong answer says that roots with the tip cut off grew much less, that the tip is where new cells are made by dividing, that just behind the tip those cells stretch and make the root longer, and that further back the root has finished growing. For the last question, a good answer is that the root will hardly grow longer, because the dividing cells at the tip are gone. Do not give this answer first. Let your child say what they saw, then add the words cell division. If your results are not clear, write them as they are, and try again with a new bunch.
-  - Think: A gardener pulls up a young plant by accident and breaks off the very tip of the root. What would you expect to happen to that root, and why?
+  *Parent does:* After two days measure every root for the last time. For each root take away the start from today's length. Add up the four numbers of plate A and divide by 4, and do the same for B. Ask your child what they thought, what they saw and why it happened.  
+  *Parent says:* Tell me what you thought at the beginning, and what really happened.  
+  *Know this first:* One root may grow a lot and another hardly at all, and that can happen for many reasons. So we don't compare just two roots. We take the average: if the four roots on a plate had shared their growing equally, how much would each have got? That's why you add the four numbers and divide by 4.  
+  *Child mode:* Measure every root for the last time. For each one take the length at the start away from today's length, and you know how much she grew. Now find the average for plate A: add the four numbers and divide by 4. Do the same for B. Which plate grew more? What does that tell you about the tip?
+  - Tried it? See why: New cells are made close to the tip of a root. Just behind the tip they take in water and get long, and that makes the root longer. Without a tip no new cells come, so when the last ones have got long, that root stops. The plant usually isn't dead, and she grows new roots from the side.
+  - Note: Most families find that the roots without a tip grew much less. Let your child say what they saw first, and only then add the rest. If your numbers don't show anything clear, write them down as they are and try again with new sprouts. For the last question: that root will hardly get any longer, but new ones will come out of the side.
+  - Think: Somebody pulls up a small plant and the very end of the root breaks off. They put the plant back in the soil. What do you think the root will do now, and what about the plant?
   - Wait: Wait one more day.
 ### e2 · Dots on a Root: how far does the growing zone reach? (35 min, 2 days)
-- **question:** If you mark dots along a growing root, which gaps between the dots grow wider after a day?
-- **predict:** Before you mark the roots, guess. Will all the gaps grow wider, or only some? Which ones? Why do you think so?
-- **fair test:** Each root gets the same row of dots, 2 millimetres apart, starting at the tip. All roots stay on the same plate in the same place. We compare the gaps along one root with each other. So each root is its own comparison, because every gap is on the same root and is kept in the same conditions. You also leave one root without dots, to check that the dots do not stop it growing.
-- **safety:** Use a fine pen with waterproof ink, and keep it away from your mouth. Wash hands after handling the sprouts. Do not eat sprouts that have been marked.
-- **record:** Write the length of each gap at the start and after one day. Work out the change. Draw a bar for each gap, from the tip backward, or write the change next to each gap.
-- **results table:** Gap | Where it is on the root | Start (mm) | After 1 day (mm) | Change (mm)
-- **schedule:** day 1: Guess, mark the dots on the roots and lay the roots on damp tissue. (25 min); day 2: Measure the gaps between the dots and find where the growing happened. (10 min)
+- **question:** If you put dots of ink along a root, which gaps between the dots will be wider tomorrow?
+- **predict:** Guess before you put on the dots. Will all the gaps get wider, or only some? Which ones, and why?
+- **fair test:** Every root gets the same dots in the same places, and they all lie on one plate. We compare the gaps on one root with each other, so they've all had the same water and the same warmth. One root gets no dots, so that we can see if the ink stops a root from growing.
+- **safety:** Keep the pen and the ink away from your mouth. Wash your hands after touching the sprouts, and don't eat the ones with ink on them.
+- **record:** Write down how wide every gap was at the start and after one day, and by how much it changed.
+- **results table:** Gap | Start (mm) | After 1 day (mm) | Change (mm)
+- **schedule:** day 1: Guess, put the dots on three roots and cover them. (25 min); day 2: Measure the gaps and find out where the root got longer. (10 min)
 - **s1 (5 min)**  
-  *Parent does:* Look at a root with your child. Ask for a guess and a reason, and write both down.  
-  *Parent says:* We will put six dots along a root, two millimetres apart. Tomorrow the root will be longer. Will all the gaps grow wider? Or only some? Why do you think so?  
-  *Child mode:* We will put six dots on a root. Then we will see which gaps grow.
-  - Ask: Which gap do you think will grow the most? (good: The one at the tip.; The one nearest the seed.; All the same.)
-  - Note: Do not correct the guess. If your child did Cut the Tip, they may guess that the gap nearest the tip grows most. Ask why they think so. With 2 to 4 children, each child marks one root and measures it, and the group compares roots. With one child, the parent dries the roots and the child makes the dots.
+  *Parent does:* Copy the millimetre marks from your ruler onto the edge of the card, from 0 to 20, and write 0, 5, 10, 15 and 20. Lay one root beside the marks with the tip at 0. Ask for a guess and a reason.  
+  *Parent says:* If we put dots all along here, which of them will move apart?  
+  *Know this first:* If a rubber band has dots on it and you pull, every gap gets wider, because every bit of the band stretches. Does a root do that too, or not? She's built of cells, tiny living pieces, and she gets longer when new cells are made and when they take in water and get long. Dots stay where you put them on the root, so they show you which part got longer.  
+  *Child mode:* Lay your ruler on the strip of card and copy the millimetre marks from 0 to 20. Lay a root beside them with the tip at 0. Soon you'll put six dots on the root, each 2 millimetres from the next. Tomorrow the root will be longer, so some of the gaps must get wider. Will it be all of them, or only some? Which ones?
+  - Ask: Which gap will change the most, do you think? (good: The one right at the tip.; The one near the seed.; They'll all change the same.)
+  - Note: Don't say if the guess is right. If you've done Cut the Tip, your child may guess the gaps near the tip. Ask how far back they think it goes.
 - **s2 (15 min) · grown-up needed**  
-  *Parent does:* Dry one root gently with tissue. Lay it next to the marked card with the tip at zero. Touch a fine pen to the root at 1, 3, 5, 7, 9 and 11 millimetres. Make small dots. Do the same for two more roots. Leave the fourth root without dots, to check that the dots do not stop the growing.  
-  *Parent says:* Dry the root with tissue first. Lay the tip at zero on the card. Touch the pen very lightly at each mark. Make small dots, not lines.  
-  *Child mode:* Dry the root. Lay it on the card. Make six small dots with the pen.
-  - Note: This is the fussy step. A wet root does not hold ink. Dab dry, mark in a second, then put it straight back on damp tissue. If the dots smear or fade, use a toothpick dipped in kajal and touch it to the root. If a root breaks, set it aside and use another.
+  *Parent does:* Dry one root with tissue and lay it on the card with the tip at 0. Touch the root with the pen at 1, 3, 5, 7, 9 and 11 millimetres. Do the same with two more roots. Leave the fourth one without dots.  
+  *Parent says:* First dry it, then just touch it with the pen. A dot is enough.  
+  *Child mode:* Dry the root gently with tissue, because ink doesn't stick to something wet. Lay it on the card with the tip at 0. Touch it very lightly with the pen at 1, 3, 5, 7, 9 and 11. Do this with three roots. The fourth root gets no dots, and she'll show you whether a root with ink on her grows as well as one without.
+  - Note: This is the fiddly part. Be quick, so that the root doesn't dry out, and put her straight back on the damp tissue. If the marker smears, dip a toothpick in kajal and touch the root with that. If a root breaks, take another. With one child, you can hold the root while the child makes the dots.
 - **s3 (5 min)**  
-  *Parent does:* Lay the roots on damp tissue on a plate. Cover with a lid. Keep the plate in a warm, dark place for one day.  
-  *Parent says:* Lay the roots back on damp tissue. Cover them. Leave them for one day.  
-  *Child mode:* Lay the roots on damp tissue. Cover them. Wait one day.
+  *Parent does:* Lay all four roots on damp tissue on a plate, put a lid on and leave them in a warm, dark place for one day.  
+  *Parent says:* Now they need a day.  
+  *Child mode:* Lay all four roots on damp tissue on a plate. Put the lid on and leave them somewhere warm and dark until tomorrow.
+  - Note: Write down how long the root without dots and one of the others are now, so that you can compare them tomorrow.
   - Wait: Leave the plate for one day.
 - **s4 (10 min)**  
-  *Parent does:* After one day, measure each gap between the dots. Start at the tip and go backward. Write the gaps in the table. Work out how much each gap changed. Draw a bar for each gap, or write the change next to it. Ask your child to say what they thought, what they saw and why.  
-  *Parent says:* Measure each gap, starting at the tip. Which gaps grew? Which stayed the same? Why do you think the growing happened where it did?  
-  *Child mode:* Measure each gap from the tip back. Write each one in the table.
-  - Note: Typical results, not promises: the first one or two gaps next to the tip grow the most. The next gaps grow a little. Gaps more than about 1 centimetre from the tip hardly change. Dots are tiny, so use a magnifier, or measure how far each dot is from the tip and subtract one number from the next. Dots may fade, so measure the same day. Compare the total growth of the unmarked root with a marked one: they should be about the same. If the dots washed off or the roots dried out, say so, and try again with kajal and a fresh root. A fuzzy result is still a result.
-  - Check: The gaps nearest the tip grew wider, and the gaps far from the tip stayed the same. What does this show? → **Only a short zone near the tip lengthens**
+  *Parent does:* Lay each root on the card again with the tip at 0 and read where every dot is now. The gap between two dots is the bigger number minus the smaller. Write the gaps in the table and work out how much each has changed.  
+  *Parent says:* Start at the tip. Where's the first dot now?  
+  *Child mode:* Lay a root on the card again, tip at 0. Where is the first dot now, and the second, and the third? Take one number away from the next and you know how wide the gap is. At the start every gap was 2 millimetres, and the one from the tip to the first dot was 1. Write down what you find. Where has the root got longer, and where has nothing changed?
+  - Tried it? See why: A root gets longer only in a short part near the tip. The new cells are made there, and just behind that place they take in water and get long. Further back the walls of the cells are stiff, so the dots there stay where they were.
+  - Note: In most roots the gaps nearest the tip have got much wider, the next ones a little, and those further back than about a centimetre hardly at all. On a fast root the first dots can be very far apart. How much it is varies a lot from root to root, so look at which gaps changed and not at how much. If you can't see a dot any more, write that down. The root without dots should have grown about as much as the others. If the ink has washed off, try again with kajal.
+  - Check: You put six dots on a rubber band, 2 millimetres apart, and pull it until it's twice as long. What happens to the gaps? → **All of them are 4 millimetres now**
 
 ## Activities
 ### a1 · Fold and Count: how fast does doubling grow? (25 min)
-- **problem:** When a cell divides, one cell becomes two. Then each of those two can divide again, so there are four, then eight. Folding a sheet of paper in half again and again makes the same doubling. You will count the boxes after each fold, and then use the pattern to see how many doublings it takes to make a whole body.
-- **safety:** Handle paper carefully. Fold slowly so that you do not get paper cuts.
-- **record:** Write the number of boxes after each fold. Then write the table for 10, 20, 30 and 45 doublings. Say in one sentence how the numbers climb.
+- **problem:** When a cell divides there are two of her. When both of those divide there are four. A sheet of paper can show you how fast that goes: fold it in half, and then in half again, and count the boxes.
+- **safety:** Paper edges can cut, so don't run your finger along them fast.
+- **record:** Write down how many boxes there are after each fold, and then the numbers for 7, 8, 9, 10 and 20 doublings.
 - **s1 (5 min)**  
-  *Parent does:* Lay the sheet flat. Put one dot in the middle. Say that this sheet is one cell. Ask for a guess about how many boxes there will be after 5 folds.  
-  *Parent says:* This sheet is one cell. When a cell divides, she becomes two. I will fold the paper in half.  
-  *Child mode:* Guess: how many boxes will there be after five folds?
-  - Note: Most children guess 5 or 10. The real answer is 32, so the guess teaches a lot.
+  *Parent does:* Lay one sheet flat and make a dot in the middle. Say that the sheet stands for one cell. Ask how many boxes there will be after five folds, and write the guess down.  
+  *Parent says:* This sheet is our one cell. Every time I fold it in half, each box becomes two.  
+  *Know this first:* You're made of cells, tiny living pieces that are too small to see. A new cell always comes from a cell who was already there: she splits in two, and we call that dividing. The whole of you began as one cell, and she divided, and then the two new ones divided, and so on. This paper is going to show us how many that makes.  
+  *Child mode:* Lay a sheet of newspaper flat and make a dot in the middle. This sheet is one cell. When you fold it in half and open it again, the line in the middle makes two boxes, so now there are two cells. How many boxes will there be after five folds? Guess first, and write your guess down.
+  - Note: Most people guess 5 or 10. It's 32, but don't say so yet.
 - **s2 (10 min)**  
-  *Parent does:* Fold the paper in half. Open it and count the boxes. Write the number in a table. Fold again in the same direction, open, count and write. Do this up to six folds.  
-  *Parent says:* Fold in half. Open it. Count the boxes. Write the number. Fold again and count again.  
-  *Child mode:* Fold. Open. Count the boxes. Write the number. Do it up to six folds.
-  - Ask: What pattern do you see in the numbers? (good: Each number is double the one before.; 1, 2, 4, 8, 16, 32, 64.; It grows faster each time.)
-  - Note: After 6 folds there are 64 boxes. A seventh fold is nearly impossible by hand. That is a good moment to say that a real cell does not have to fold anything, so nothing like the thickness of paper limits her. She can divide again and again. With 2 to 4 children, each child folds a sheet and a different child writes down the table. Then compare: does everyone get the same numbers?
+  *Parent does:* Fold the sheet in half, open it, count the boxes and write the number down. Shut it again along the old fold and fold the longer side in half once more. Open, count and write. Go on like this up to six folds.  
+  *Parent says:* Open it again. How many boxes now?  
+  *Child mode:* Fold the sheet in half. Open it and count the boxes, and write down the number. Now shut it again the way it was and fold it in half once more, always the longer side. Open and count. Go on until you've folded six times. What do you notice about your numbers?
+  - Ask: How do you get from one number to the next? (good: It's always double.; Times two.; You add the same number again.)
+  - Note: The numbers are 2, 4, 8, 16, 32 and 64. The sixth fold is thick, so press hard, and if it won't go, stop at five and work out the next number. There's one thing that paper can't show. The boxes get smaller every time, but real cells usually grow between two divisions, so they don't.
 - **s3 (10 min)**  
-  *Parent does:* Use the pattern to fill in a second table. 10 doublings give 1,024. 20 doublings give 1,048,576. 30 doublings give about 1,073 million. 45 doublings give about 35 trillion. Say that a body has about 30 to 40 trillion cells. Ask your child why the number grows so fast.  
-  *Parent says:* Ten doublings give 1,024. Twenty give about one million. Thirty give about one billion. Forty-five give about thirty-five trillion. That is close to the number of cells in a body.  
-  *Child mode:* Ten doublings make 1,024. Forty-five doublings make about 35 trillion. That is a whole body!
-  - Note: Compare with real cells. A bacterium that divided every 20 minutes without stopping would have about a billion descendants after 10 hours (30 doublings). In real life food and space run out long before that. For the think question, a good answer is that cells in a real body also wear out and die, so many extra divisions are needed just to replace them.
-  - Check: About how many doublings of one cell would it take to reach 35 trillion cells? → **About 45**
-  - Think: A body takes at least 45 doublings from one cell. Why do you think it takes many more divisions in real life?
+  *Parent does:* Go on with the pattern without paper: 7, 8, 9 and 10 doublings. For 20, multiply the number for 10 by itself. Then tell your child the numbers for 30, 44 and 45, which are in the explanation above.  
+  *Parent says:* No more folding. What comes after 64?  
+  *Know this first:* How far do we have to go to get a whole child? Scientists have worked out how many cells a ten-year-old has, by weighing the parts of the body and looking at how big the cells in each part are. It's about 17 lakh crore, and one lakh crore is a 1 with 12 zeros. Starting from one cell you get there after 44 doublings.  
+  *Child mode:* You had 64 boxes after six folds. Now go on without paper: double it for 7, and again for 8, 9 and 10. For 20 there's a shortcut. Ten more doublings make the number as many times bigger as the first ten did, so multiply your number for 10 by itself. How many cells is that?
+  - Tried it? See why: 44 is the smallest number of doublings that could make a child. In a real body cells die all the time and have to be replaced, and they don't all divide together, so many more divisions were needed.
+  - Note: 7 is 128, 8 is 256, 9 is 512, 10 is 1,024, and 20 is 1,024 times 1,024, which is 10,48,576 (about 10 lakh). If you go on, 30 doublings make more than 100 crore.
+  - Check: A ten-year-old has about 17 lakh crore cells, after 44 doublings. A grown-up has about 35 lakh crore. After how many doublings is that? → **About 45**
+  - Think: 44 doublings would be enough to make all your cells. Why do you think your body really needed many more divisions than that?
 ### a2 · Copy Machine: can you copy a long code without a mistake? (25 min)
-- **problem:** Before a cell divides, she copies her DNA. DNA is a very long code written with four letters, A, T, C and G. Copying a long code without any mistakes is hard. You will copy a code by hand and count your mistakes. Then you will see how a cell checks her copy and how each side of DNA can rebuild the other.
-- **record:** Write the number of mistakes in your first copy and in your checked copy. Draw the matching strand for your code.
+- **problem:** Before a cell divides she has to copy her instructions, and they're very long. Is it easy to copy a long row of letters without a mistake? Try it. Then you'll see two things that a cell does so that hers comes out right.
+- **record:** Write down how many mistakes you made the first time and the second time. Keep the line with the partner letters.
 - **s1 (5 min)**  
-  *Parent does:* Write this code on a strip of paper for your child: ATTCGGATCCAGTTAGCTAGGCTAATCGGATCATGCTAAG. Explain the four letters. Ask for a guess about how many mistakes a copy will have.  
-  *Parent says:* A cell's instructions are written in four letters, A, T, C and G. Here is a short piece. Copy it exactly. How many mistakes do you think you will make?  
-  *Child mode:* Here is a code of four letters. Copy it exactly. How many mistakes will you make?
-  - Note: This code is 40 letters long. You can make your own, as long as it uses only A, T, C and G.
+  *Parent does:* Write this code on a sheet of paper: ATTCGGATCCAGTTAGCTAG in the first row and GCTAATCGGATCATGCTAAG in the second. Ask how many mistakes your child thinks a copy will have.  
+  *Parent says:* This is a tiny piece of what a cell has to copy.  
+  *Know this first:* Your body is made of cells, tiny living pieces, and each cell has instructions that say what to do. They're in a very thin thread called DNA. DNA is made of four kinds of small pieces in a long row, and we call these pieces A, T, C and G. When a cell is going to split into two, each new cell needs all the instructions, so the whole row must be copied first. In one of your cells it's about 600 crore letters long. Yours has only 40.  
+  *Child mode:* Write down this code, or ask your grown-up to: ATTCGGATCCAGTTAGCTAG and in the next row GCTAATCGGATCATGCTAAG. That's 40 letters. Soon you'll copy it as fast as you can. How many mistakes will you make? Write down your guess.
+  - Note: We made this code up. You can make your own if it has only these four letters.
 - **s2 (5 min)**  
-  *Parent does:* Start the timer for 2 minutes. Your child copies the code onto a new line. Stop when the time is up. Compare the two lines letter by letter and circle the mistakes. Count them.  
-  *Parent says:* Copy the code. You have two minutes. Now I will check every letter. Let us count the mistakes.  
-  *Child mode:* Copy the code in two minutes. Your helper checks it. Count the mistakes.
-  - Ask: Were the mistakes near the start, middle or end? (good: Near the end, when I got tired.; When letters were repeated.; I made none.)
-  - Note: Some children make no mistake in 40 letters. If so, make a longer code of 120 letters and try again. Repeated letters like GG and TT are where mistakes happen most. With 2 to 4 children, everyone copies the same code at the same time, then swap papers and check each other's copy. Compare who made the fewest mistakes and where.
+  *Parent does:* Set the timer to 2 minutes. Your child copies the code on a new line. When the time is over, compare the two letter by letter and put a ring around each mistake.  
+  *Parent says:* Ready? Go. I'll check it afterwards.  
+  *Child mode:* Set the timer to two minutes. Copy all 40 letters as fast as you can, and stop when the time is over. Now someone else checks your copy letter by letter and puts a ring around every mistake. How many are there?
+  - Ask: Where did the mistakes happen? (good: Near the end, when I was in a hurry.; Where two letters were the same.; I left one out.; I didn't make any.)
+  - Note: Some children make no mistake with 40 letters. Then write a code of 100 letters and try that. With several children, everybody copies the same code and then you swap papers.
 - **s3 (5 min)**  
-  *Parent does:* Your child now copies the code again, in a new line, and reads each letter aloud while checking against the original. Compare again and count mistakes.  
-  *Parent says:* Now copy again. This time check each letter with the original before you write the next. How many mistakes now?  
-  *Child mode:* Copy again. Check each letter as you go. Count the mistakes.
-  - Note: Cells have proofreading machines. They check each new letter as it is added, and they repair most mistakes. Mistakes that get past are rare but they are the source of small differences between cells.
+  *Parent does:* Your child copies the code once more on a new line, without the timer. This time each letter is checked before the next is written. Count the mistakes again.  
+  *Parent says:* This time look back after every single letter.  
+  *Child mode:* Copy the code once more, without the timer. After each letter look back at the code and check that it's right before you write the next one. If it's wrong, rub it out and change it. How many mistakes are left now?
+  - Tried it? See why: A cell checks too. The part of the cell that adds the new letters stops when a wrong one has gone in, takes it out and puts in the right one. That's why there are only a few mistakes left after 600 crore letters.
+  - Note: Checking takes longer, but there are usually fewer mistakes.
 - **s4 (10 min)**  
-  *Parent does:* Write the partner letter under each letter of the code: A with T, and C with G. Then cover the top line and copy the code using only the partner line. Compare it with the original.  
-  *Parent says:* A cell has a matching partner for each letter. A goes with T. C goes with G. Write the partners. Now cover the top line. Can you rebuild it from the partners?  
-  *Child mode:* A goes with T. C goes with G. Write the partners. Cover the top. Rebuild it.
-  - Note: A good answer to the think question is that each half has the letters needed to build the matching half. When the cell unzips the ladder, she can build two complete ladders. The idea that each side of DNA can rebuild the other was suggested by Watson and Crick in 1953. They used the X-ray pictures taken by Rosalind Franklin and her student Raymond Gosling, and some of Franklin's data was shown to Watson without her knowing. A cell copies about 6 billion letters each time she divides, and makes only a handful of mistakes.
-  - Think: DNA is like a ladder, and each side of the ladder can rebuild the other. Why does the cell unzip the ladder before copying?
+  *Parent does:* On a fresh line write the partner of each letter under the code: T under A, A under T, G under C and C under G. Cover the code. Now build the code again from the partner line alone, and compare.  
+  *Parent says:* Cover the top row. Can you still find out what was there?  
+  *Know this first:* DNA looks like a ladder, with two long sides. Each step of the ladder is made of two letters, one from each side. A is always together with T, and C with G, because only those fit together. So every letter has a partner.  
+  *Child mode:* Under every letter of the code write its partner. Under A goes T, under T goes A, under C goes G and under G goes C. Now cover the code with a sheet of paper. Look only at the partners and write the code again from them. Then uncover it and compare. Did you get it back?
+  - Tried it? See why: When the ladder is open, each side shows which letters belong on the other side. So the cell builds a new side on each of them, and then she has two whole ladders. You did the same when you got the code back from the partner letters.
+  - Note: That the two sides of DNA fit like this was worked out in 1953 by James Watson and Francis Crick. They used X-ray pictures made by Rosalind Franklin and her student Raymond Gosling, and Franklin wasn't told that they had seen her results.
+  - Think: A cell opens the ladder down the middle before she copies it. How does that help her to get two whole ladders?
 ### a3 · Skin Flakes: catch some of your own cells (15 min)
-- **problem:** The top layer of your skin is made of cells that have finished their work. They are rubbing off your body all the time. New cells are made underneath to take their place. You will lift some of these flakes with sticky tape and look at them on dark paper.
-- **safety:** Use clean, unbroken skin only. Do not tape over sore, red, rashy or cut skin, or over thick hair. Peel the tape off slowly. Stop if the skin hurts.
-- **record:** Tell your grown-up what you see on the tape, or draw it. Write which place on your body gave the most flakes.
-- **s1 (5 min)**  
-  *Parent does:* Choose three places, such as the back of the hand, the forearm and the heel. Ask your child to guess which one will give the most skin flakes. Plan to score each strip from 0 (clear) to 3 (very cloudy).  
-  *Parent says:* We will lift some skin from three places. Which place do you think will give the most? Why?  
-  *Child mode:* Pick three places on your skin. Which will give the most flakes? Why?
-  - Note: The heel and elbow often give the most because they are thick and dry. Do not use any place with a rash or sore.
-- **s2 (10 min)**  
-  *Parent does:* For each place, press a strip of tape on the skin and rub it lightly for 5 seconds. Peel it off slowly. Stick it on black paper. Write the place under each strip. Then press a second, fresh strip on the exact same spot and do the same. Score every strip from 0 to 3 for cloudiness, with a magnifier if you have one.  
-  *Parent says:* Press the tape on your skin. Rub it. Peel it off slowly. Stick it on black paper. What do you see on the tape?  
-  *Child mode:* Press tape on your skin. Peel it off slowly. Stick it on black paper.
-  - Ask: What do you think those flakes are? (good: Dead skin.; Pieces of the top of my skin.; Dust.)
-  - Ask: Do you think those cells were alive? (good: No, they were already finished.; The top layer is dead cells.)
-  - Note: You will not see single cells. You will see a cloudy or whitish patch and small flakes, mixed with a few hairs and specks of dust. Each flake is a sheet of many flat cells, so a pinhead of skin holds thousands. Dry places such as the heel, elbow or shin show the most. If you see almost nothing on soft or oily skin, that is normal: try a drier place and rub for 10 seconds. The second strip on the same spot usually shows less, because the first strip already took the loosest flakes. The top layer of skin is made of dead cells, and new cells keep pushing up from below. For the think question, a good answer is that cells divide in the lower layer of the skin and then rise to the top. Scientists estimate that a person loses roughly 30,000 to 40,000 dead skin cells every minute. With 2 to 4 children, each child tapes their own arm and compares scores.
-  - Check: The flakes on the tape are mostly... → **Dead cells from the top of the skin**
-  - Think: If your top skin is replaced about every month, where do the new cells come from?
-### a4 · Paper Chromosomes: act out how one cell becomes two (25 min)
-- **problem:** Before a cell divides, she copies her chromosomes. Then she shares the copies so that each daughter cell gets one full set. You will use paper strips as chromosomes and act out this sharing with two bowls. You will also see what goes wrong when the sharing is not even.
-- **safety:** Use blunt child scissors, or let a grown-up cut the strips. Keep tape and rubber bands away from the mouth.
-- **record:** Show your grown-up the four steps again with the strips: the cell, the copy, the line-up and the pull-apart. Say what happens at each step.
-- **s1 (5 min)**  
-  *Parent does:* Cut six strips: two red, two blue and two green. Lay them in a large circle drawn on paper. Say that the strips are chromosomes, and that this is one cell. Each colour is a pair.  
-  *Parent says:* These strips are chromosomes. This circle is a cell. There are three pairs, one red pair, one blue pair and one green pair. This cell will divide.  
-  *Child mode:* The strips are chromosomes. The circle is a cell. This cell will divide.
-  - Note: A real human cell has 46 chromosomes, which is 23 pairs. Six is just enough to show the idea.
+- **problem:** A little of your skin comes off all the time, and you never see it. With a bit of sticky tape you can catch some and look at it.
+- **safety:** Use tape only on clean, whole skin. Not on sore, red or cut skin, not on your face, and not where there's a lot of hair, because pulling it off would hurt. Peel slowly, and stop if it hurts.
+- **record:** Write the place under each strip and its number from 0 to 3. Which place gave the most?
+- **s1 (3 min)**  
+  *Parent does:* Choose three places with clean, whole skin: the back of the hand, the forearm and the heel. Ask which one will give the most flakes, and why.  
+  *Parent says:* Where do you think your skin comes off the most?  
+  *Know this first:* Your skin is made of cells, tiny living pieces that are packed side by side and one on top of the other. The cells at the very top are dead. They've done their growing further down, and now they're flat and dry and protect what's under them, until they come off.  
+  *Child mode:* Choose three places: the back of your hand, your forearm (between the elbow and the hand) and your heel. Which one will give the most skin, and why do you think so? Write down your guess.
+  - Note: The heel often gives the most, because the skin there is thick and dry. Don't use a place that is sore.
 - **s2 (5 min)**  
-  *Parent does:* Cut a matching copy of each strip, in the same colour. Tape each strip to its copy in the middle, so it looks like an X. You now have six X shapes.  
-  *Parent says:* Before a cell divides, she copies every chromosome. Tape each strip to its copy in the middle. Now there are six X shapes.  
-  *Child mode:* Copy every strip. Tape each pair in the middle to make an X.
-  - Check: Why does the cell copy her chromosomes before she splits? → **So each daughter cell can get a full set**
+  *Parent does:* Press a piece of tape on the first place, rub it lightly for 5 seconds and peel it off slowly. Stick it on black paper. Then take a fresh piece and do it once more on exactly the same spot. Do the same at the other two places.  
+  *Parent says:* Press it on, and peel it off slowly.  
+  *Child mode:* Press a piece of tape on the back of your hand and rub over it for 5 seconds. Peel it off slowly and stick it on the black paper. Now take a new piece and do it again on exactly the same spot, and stick it beside the first one. Then do the same on your forearm and on your heel.
+  - Note: If nothing seems to come off, press a little longer, about 10 seconds. That's normal on soft skin.
+- **s3 (7 min)**  
+  *Parent does:* Look at all six strips in good light, with a magnifying glass if you have one. Give each a number from 0 (clear) to 3 (very cloudy). Compare the places, and compare the first strip with the second one from the same spot.  
+  *Parent says:* What can you see on them?  
+  *Child mode:* Look at the strips in good light, with a magnifying glass if you have one. Give each strip a number: 0 if it's clear, 1 if there's a little on it, 2 if it's cloudy, and 3 if it's very cloudy. Which place gave the most? And is there as much on the second strip as on the first?
+  - Ask: What do you think these flakes are? (good: Old skin.; Bits from the top of my skin.; Maybe some dust too.)
+  - Ask: Did it leave a hole in your skin? (good: No, there's more skin underneath.; I can't see any difference.)
+  - Tried it? See why: The flakes are dead cells from the top of your skin. New ones come from below: at the bottom of the skin there are cells who keep dividing, and the new cells are pushed up to the top in about a month.
+  - Note: You won't see single cells, only a whitish cloud and small flakes, perhaps with a hair or some dust. One flake the size of a pinhead has more than a thousand flat cells in it. The second strip usually has less on it, because the loosest ones are already gone.
+  - Check: You took a strip of cells off, but there's no hole in your skin. Why not? → **There are many more layers of cells under the top one**
+  - Think: These flakes come off every day. So where must new skin cells be coming from?
+### a4 · Paper Chromosomes: act out how one cell becomes two (25 min)
+- **problem:** Before a cell splits, she copies her chromosomes, and then she has to share them out fairly. You'll do it with paper strips and two bowls. And then you'll make a mistake on purpose, to see what happens.
+- **safety:** Use children's scissors, or let a grown-up cut the strips.
+- **record:** Write down how many strips there were in each bowl, the first time and after the mistake. Then show someone all the steps.
+- **s1 (5 min)**  
+  *Parent does:* Draw a big circle on the paper, about as wide as a dinner plate. Cut out the 12 strips, 8 centimetres long and 1 centimetre wide, so that six X shapes fit into the circle later. Put two red, two blue and two green ones in the circle and keep the other six for the next step.  
+  *Parent says:* This circle is our cell, and these are her chromosomes.  
+  *Know this first:* A cell is a tiny living piece of a body, and she has instructions that say what to do. The instructions are in very long, thin threads, and each thread, wound up tight, is called a chromosome. They come in pairs, because one of each pair came from the mother's egg cell and the other from the father's sperm cell. That's why you take two of each colour.  
+  *Child mode:* Draw a big circle, as wide as a dinner plate. That's your cell. Cut 12 strips of paper, each 8 centimetres long and 1 centimetre wide: 4 red, 4 blue and 4 green. Put two of each colour inside the circle. These six are her chromosomes. Keep the other six for the next step.
+  - Note: A real human cell has 46 chromosomes. We take six, because that's enough to see how it works and you can still count them.
+- **s2 (5 min)**  
+  *Parent does:* Lay one of the spare strips on each strip of the same colour so that they cross, and tape them together in the middle. Now there are six X shapes.  
+  *Parent says:* Now she copies every one of them.  
+  *Child mode:* Before a cell splits, she copies every chromosome, and the copy stays stuck to her. So take a strip of the same colour for each one, lay it across like an X, and tape the two together in the middle with a small piece of tape. Now you have six X shapes in your cell.
+  - Note: Use only a little tape, so that they come apart again easily.
+  - Check: What would happen if the cell split without copying her chromosomes first? → **There wouldn't be enough for two full sets**
 - **s3 (5 min)**  
-  *Parent does:* Lay the string across the middle of the circle. Line up all six X shapes along the string. Say that this is the line-up step.  
-  *Parent says:* Line the X shapes up along the string, in the middle of the cell. This is the line-up step.  
-  *Child mode:* Line the six X shapes up along the string.
+  *Parent does:* Lay the string across the middle of the circle, from the top to the bottom, and put the six X shapes along it in a row.  
+  *Parent says:* Everybody into the middle, please.  
+  *Child mode:* Lay the string across the middle of your circle, from the top to the bottom. Put all six X shapes on it, one below the other, so that one half of each X points to the left and one half to the right.
+  - Tried it? See why: In a real cell nobody lays down a string. Thin threads come from both ends of the cell. A thread from one end holds one copy of an X, and a thread from the other end holds the other copy. Both pull, so the X can't go left or right and stays in the middle. In the next step your hands will be these threads.
+  - Note: There isn't any string in a real cell. It only helps us to put the X shapes in the right place.
 - **s4 (10 min)**  
-  *Parent does:* Pull each X apart at the tape. Put one half of each X in one bowl and the other half in the other bowl. Count the strips in each bowl. Then play it again, but this time drop both halves of one green X in the same bowl. Count again.  
-  *Parent says:* Now pull each X apart. One half goes in each bowl. Count the strips. Then try a mistake. Put both halves of one green X in the same bowl.  
-  *Child mode:* Pull each X apart. One half goes to each bowl. Count the strips in each bowl. Then try the mistake.
-  - Ask: What goes wrong if both halves of one green X go into the same bowl? (good: One cell has too many, and one has none.; One cell is missing a green chromosome.; The cells would not be the same.)
-  - Note: A correct split puts 6 strips in each bowl, two of each colour. The mistake gives 7 in one and 5 in the other. Real mistakes like this cause some illnesses that people are born with. A cell's spindle threads pull each chromosome pair very carefully so that mistakes are rare. For the think question, a good answer is that each daughter cell needs exactly one full set of instructions to work properly, and a cell with an extra or a missing chromosome can become ill or stop working. With 2 to 4 children, give each child one colour pair to pull apart, and let one child hold each bowl.
-  - Think: Why must the spindle threads pull the copies apart so carefully, so that each daughter gets exactly one of each?
+  *Parent does:* Put a bowl on each side. Pull every X apart and put one strip in the left bowl and the other in the right bowl. Count. Then put all six X shapes together again and do it once more, but let both strips of one green X fall into the same bowl. Count again.  
+  *Parent says:* One for you, and one for you. And now let's make a mistake.  
+  *Child mode:* Put a bowl on each side of your circle. Pull each X apart, and put one strip in the left bowl and the other in the right one. The two bowls are the two new cells. Count the strips in each, and look at the colours. Then put the X shapes together again and do it once more with a mistake: both strips of one green X go into the same bowl. What's in the bowls now?
+  - Ask: What's wrong in the two bowls after the mistake? (good: One has too many and one has too few.; One green strip is missing here.; They aren't the same any more.)
+  - Tried it? See why: If even one X isn't held from both sides, both its copies can end up in the same new cell. Then one cell has too much and the other too little, as in your second try. That's why a real cell waits until every X is held.
+  - Note: The first time there are 6 strips in each bowl, two of each colour. With the mistake there are 7 in one and 5 in the other. A cell with one chromosome too many or too few often can't work well, and many such cells die. If it happens when an egg or a sperm cell is made, a baby can have one chromosome more in all their cells. Children with Down syndrome have 47.
+  - Think: A real cell doesn't begin to pull the copies apart until every single X is held from both sides. Why is it worth waiting?
 
 ## Projects
 ### p1 · Pinch the Tulsi: what happens when you pinch a growing tip? (50 min, 14 days)
-- **problem:** The tip of a growing stem is where cells divide and the stem gets longer. You will pinch the tip off one stem of a tulsi plant and leave another stem alone. Then you will see how the plant grows after the tip of one stem has been pinched off.
-- **safety:** Wash hands after handling the plant. Do not eat leaves from a plant that has been sprayed with anything. Tulsi is sacred in many homes, so ask the elders before you pinch it, or use mint or basil instead.
-- **record:** Write the height of each stem and the number of side shoots on days 1, 4, 7 and 14. Take a photo of the two stems side by side on each day, or draw them.
-- **schedule:** day 1: Choose two similar stems. Tie a red thread on stem A and a blue thread on stem B. Measure and draw both. Pinch off the top two leaves of stem A. Leave stem B alone. (15 min); day 4: Measure both stems. Look at the places where leaves join the stem. Draw what you see. (8 min); day 7: Measure both stems. Count the small side shoots on each. Take a photo of both stems. (10 min); day 14: Measure both stems. Count the side shoots on each. Draw both stems. Say what happened and why. (17 min)
+- **problem:** A stem gets taller near her top. What does the plant do if you pinch the top off? You'll do it to one stem of a tulsi and leave the one next to it alone, and watch them for two weeks.
+- **safety:** Wash your hands after touching the plant. Tulsi is holy in many homes, so ask first. You can take mint or basil instead.
+- **record:** On days 1, 4, 7 and 14 write down how tall each stem is and how many side shoots she has. Take a photo of both stems each time, or draw them.
+- **schedule:** day 1: Choose two stems, mark them, measure them and pinch the red one. (15 min); day 4: Measure, and look at the places where the leaves join the stem. (8 min); day 7: Measure, and count the side shoots. (10 min); day 14: Measure and count for the last time, draw both stems and say what you've found. (17 min)
 - **s1 (15 min)**  
-  *Parent does:* Choose two similar stems. Tie a red thread on one and a blue thread on the other. Measure both. Ask for a guess and a reason about what will happen when you pinch the red stem's tip. Then pinch off the top two leaves of the red stem only.  
-  *Parent says:* We will pinch the top two leaves of the red stem and leave the blue one alone.  
-  *Child mode:* Pinch the top two leaves of the red stem. Leave the blue stem alone.
-  - Ask: What do you think will happen to the red stem? (good: It will stop growing.; It will grow side branches.; It will die.)
-  - Note: Pinch off the top bud and the two small leaves under it, using your fingertips. Pinch cleanly. Choose stems without flowers. Many families pinch tulsi to keep it bushy, so it is safe for the plant. Growth is slow below about 15 degrees C, so in a cold winter wait for warmer weather or use a plant kept indoors in good light. With 2 to 4 children, give each child their own pair of stems (or their own cheap pot of mint) and compare the results on day 14.
+  *Parent does:* Choose two stems of about the same height. Tie a red thread around one and a blue thread around the other, and measure both. Ask what will happen to the red one. Then pinch off the top bud of the red stem with the two smallest leaves.  
+  *Parent says:* What will she do without her top?  
+  *Know this first:* A stem gets taller near the top, because there, in the bud, tiny living pieces called cells keep splitting in two and make new cells.  
+  *Child mode:* Find two stems of about the same height. Tie a red thread around one and a blue one around the other, loosely. Measure both. What will the red stem do if her top is gone? Write down your guess. Then pinch off the top bud of the red stem, together with the two smallest leaves below it. Leave the blue one alone.
+  - Ask: What do you think the red stem will do? (good: She'll stop growing.; She'll grow new branches.; She'll grow a new top.)
+  - Note: Use your fingernails and pinch cleanly. Take stems without flowers. It doesn't harm the plant, and many families do it all the time to keep their tulsi bushy. Below about 15 degrees she grows very slowly, so wait for warmer weather.
 - **s2 (8 min)**  
-  *Parent does:* Day 4. Measure both stems. Look at the places where the leaves join the stem. Take a photo, or point and tell your grown-up what you see.  
-  *Parent says:* Measure both stems. Look where each leaf joins the stem. Do you see anything new?  
-  *Child mode:* Measure both stems. Look where leaves join the stem.
+  *Parent does:* On day 4 measure both stems. Look closely just above each place where a leaf joins the stem, on both of them, and write down or draw what you see.  
+  *Parent says:* Look right here, in the corner between the leaf and the stem.  
+  *Child mode:* It's day 4. Measure both stems. Then look closely at the corner between each leaf and the stem. Do you see anything new there, on the red one or on the blue one?
+  - Note: Often it's too early to see much. Then just write that down.
   - Wait: Wait until day 4.
 - **s3 (10 min)**  
-  *Parent does:* Day 7. Measure both stems. Count the small side shoots (new little branches) on each. Take a photo of both stems.  
-  *Parent says:* Count the new little branches, the side shoots, on each stem. Which has more? What do you think made the difference?  
-  *Child mode:* Count the side shoots on each stem. Which has more?
+  *Parent does:* On day 7 measure both stems and count the side shoots on each. Take a photo or draw them.  
+  *Parent says:* How many little branches does each of them have?  
+  *Child mode:* It's day 7. Measure both stems again. Now count the side shoots, which are small new branches that come out above a leaf. How many does the red one have, and how many the blue one?
+  - Note: A side shoot counts as soon as you can see two tiny leaves on it.
   - Wait: Wait until day 7.
 - **s4 (17 min)**  
-  *Parent does:* Day 14. Measure both stems and count the side shoots again. Ask your child to say what they thought, what they saw and why.  
-  *Parent says:* Tell me three things. What did you think would happen? What did you see? Why do you think it happened?  
-  *Child mode:* Measure and count again. Say what you thought, what you saw and why.
-  - Note: Typical result: the pinched stem grows side shoots at the leaf joints within a week, and ends up bushier but not taller. The unpinched stem grows taller with few side shoots. The tip makes a chemical signal, called auxin, that holds back the side buds. Remove the tip and the signal stops, so the side buds wake up. This was studied by Kenneth Thimann and Folke Skoog in 1933. If nothing happens, wait a few more days, because slow plants take longer, and check that you pinched the very tip and gave the plant light and water.
-  - Think: A gardener pinches a tulsi plant every week. What shape will the plant grow into?
+  *Parent does:* On day 14 measure and count for the last time and draw both stems. Ask your child what they thought, what they saw and why it happened.  
+  *Parent says:* What did you think would happen, and what did she really do?  
+  *Child mode:* It's day 14. Measure both stems, count the side shoots and draw the two stems next to each other. What did you think on day 1, and what really happened? Why do you think the plant did that?
+  - Tried it? See why: Just above each place where a leaf joins the stem there's a tiny side bud, and most of the time she does nothing. The top bud makes a stuff called auxin that goes down the stem, and it keeps the side buds from growing. When the top is gone, they start.
+  - Note: Usually the pinched stem has grown side shoots within a week or two and is bushier, and the other one is taller. Kenneth Thimann and Folke Skoog found out in 1933 how the top bud holds the side buds back. If nothing has happened yet, give her a few more days and enough light.
+  - Think: Somebody picks the top leaves of their tulsi every week for tea. What will that plant look like after half a year?
   - Wait: Wait until day 14.
 
 ## Challenges
 ### c1 · The Longest Root: design the best home for a growing root (45 min)
-- **problem:** You want a moong root to grow as long as possible in two days. Design a home for the sprouts using only things in your kitchen, and test it against a second home you make.
-- **your turn:** Make two different homes with four seeds in each. Keep both in the same warm place. After two days, measure the longest root in each. Which home won? Why do you think it did?
-- **constraints:** Use only things you have at home.; No fertiliser, no soil.; Use the same number of seeds and the same seed type in each home.; Measure the longest root in each home after two days.; Do not use anything hot.
-- **general:** Lay the sprouts on damp tissue on a plate. Cover with a lid. Keep in a warm, dark cupboard.; Roll the sprouts in a damp cloth and put the roll in a bowl. Sprinkle water twice a day.; Put the sprouts in a steel lunch box with damp tissue at the bottom, with the lid slightly open.
-- **creative:** Stand a strip of tissue in a tumbler with a little water at the bottom. Lay the seeds on the tissue so that the roots can grow downward along it.; Place the sprouts on a sponge in a tray with a little water, so the sponge keeps the roots damp but not drowned.; Tilt a plate on a book so extra water drains away. Roots need air as well as water.
+- **problem:** You want a kala chana root to get as long as she can in two days. Build two different homes for sprouts with things from the kitchen, and find out which one is better.
+- **your turn:** Make two homes that are different in one thing, for example how much water there is, or how the roots can lie. Then you'll know what made the difference.
+- **constraints:** Use only things you have at home.; No soil and no fertiliser.; Put four sprouts in each home, all from the same bunch.; Keep both homes in the same place.; Nothing hot.
+- **general:** If you don't know where to start: lay four sprouts on damp tissue on a plate and put a lid on. That's your first home. Now change one thing for the second.; You could change how wet it is, or if there's a lid, or what the sprouts lie on.
+- **creative:** A root in the soil grows downwards. Can you build a home where she can do that too?; Roots need air as well as water. How can you give them both?
 - **s1 (10 min)**  
-  *Parent does:* Look at the materials. Ask your child to say what a root needs to grow. Write the list.  
-  *Parent says:* What does a growing root need? Then we will design two homes and test them.  
-  *Child mode:* Look at the materials. Think of everything a root might need.
-  - Ask: What does a root need in order to grow? (good: Water.; Warmth.; Air.; Darkness.)
-  - Note: A root drowned in water gets too little air and grows poorly. A root dried out stops growing. The best home is damp, not wet.
+  *Parent does:* Ask what a root needs to grow, and write a list together. Then look at what you have in the kitchen.  
+  *Parent says:* If you were a root, what would you want?  
+  *Know this first:* A root is alive, and she gets longer by making new cells near her tip. Cells are the tiny living pieces that she's built of.  
+  *Child mode:* You're going to build two homes for kala chana sprouts, and the one with the longest root after two days wins. What does a root need to grow well? Make a list. Then look at your materials and decide how your two homes will be different.
+  - Ask: What does a root need to grow? (good: Water.; Air.; It should be warm.; It should be dark, like in the soil.)
+  - Tried it? See why: A root needs water to make new cells and to make them long. She also has to breathe. You can't see a root breathe, but in the soil she takes in air from the small gaps, so a root lying deep under water gets too little. And she grows faster when it's warm.
+  - Note: Water, air, warmth and a dark place should come up in the end. If a root lies under water she gets too little air, and if she dries out she stops. Let your child find out by trying, even if a home won't work.
 - **s2 (20 min)**  
-  *Parent does:* Make two different homes. Put four seeds with tiny roots in each. Label them. Measure the longest root in each home and write it.  
-  *Parent says:* Make two homes that are different from each other. Put four seeds in each. Label them. Measure the longest root in each.  
-  *Child mode:* Make two homes. Put four seeds in each. Label them. Measure the roots.
+  *Parent does:* Build the two homes and mark them A and B. Put four sprouts in each. Measure the longest root in each home and write it down. Put both homes in the same place.  
+  *Parent says:* What's different between A and B?  
+  *Child mode:* Build your two homes and write A on one and B on the other. Put four sprouts in each. Measure the longest root in A and the longest in B with a thread and a ruler, and write it down. Now put both homes side by side in the same place and wait two days. Look in once a day and add a little water if it's dry.
+  - Note: Try to have roots of about the same length in both homes at the start.
 - **s3 (15 min)**  
-  *Parent does:* After two days, measure the longest root in each home. Write the numbers. Decide which home won. Ask your child to say why.  
-  *Parent says:* Measure the longest root in each home. Which home won? Why do you think so?  
-  *Child mode:* Measure the longest root in each home. Which won? Why?
-  - Note: A good answer talks about the roots being damp but not drowned, warm and in the dark. A fair test means the number of seeds, the place and the time are the same.
-  - Think: What would you change in your design if you made it again?
+  *Parent does:* After two days measure the longest root in each home. Take away the length from the start. Talk about which home did better and why.  
+  *Parent says:* So who won, and why?  
+  *Child mode:* Measure the longest root in each home again and take away what it was at the start. Which home won? What do you think made the difference?
+  - Note: If you changed only one thing, your child can say quite well what made the difference. If you changed several, you can't know which one it was, and that's worth talking about.
+  - Think: If you built a third home, what would you change, and why?
   - Wait: Wait two days.
 
 ## Worksheets
-### One cell becomes two (core) (core, 16 questions)
-1. (mcq) How does a cell make a new cell?  
-   Options: By copying her instructions and splitting into two / By growing out of non-living material / By taking pieces from other cells and joining them  
-   **Answer:** By copying her instructions and splitting into two. *Why:* Every cell comes from a cell that divided. She copies her instructions, shares the copies, and splits into two daughter cells. No one has ever seen a cell form from non-living material.
-2. (truefalse) When a cell divides, the old cell is left behind as a dead body.  
-   **Answer:** False. *Why:* False. The cell does not die. She becomes the two daughter cells, and nothing is left behind.
-3. (order) Put the steps of cell division in the right order.  
-   **Answer:** ['The cell copies all her chromosomes', 'The copies line up across the middle of the cell', 'Threads pull the copies apart to the two ends', 'The cell pinches in two, or builds a wall across the middle']. *Why:* Copying must come first, so each daughter can get a full set. The pulling comes before the split. Splitting comes last.
-4. (fill) Before a cell divides, she must make a copy of her ____.  
-   **Answer:** ['DNA', 'chromosomes', 'instructions']. *Why:* If a cell split before copying, each daughter would get only half of the instructions.
-5. (mcq) Why do the copied chromosomes line up in the middle of the cell before they are pulled apart?  
-   Options: So that the cell can store them / So that one copy of each can be pulled to each end / So that the cell can become bigger  
-   **Answer:** So that one copy of each can be pulled to each end. *Why:* Lining up puts each pair where threads can pull one copy each way. Then each daughter gets exactly one full set.
-6. (mcq) A root with its tip cut off hardly grows longer, but a root left alone does. What does this suggest?  
-   Options: The tip is the only part that drinks water / Cutting makes roots weaker for ever / Cells dividing at the tip make most of the new length  
-   **Answer:** Cells dividing at the tip make most of the new length. *Why:* The two roots differed only in the tip. So the tip is where most of the lengthening comes from. Cells divide there and then stretch a little.
-7. (truefalse) A root grows longer evenly along its whole length, like a rubber band stretching.  
-   **Answer:** False. *Why:* False. Dots marked along a growing root show that only the part within a few millimetres of the tip lengthens. The rest stays the same length.
-8. (match) Match each kind of cell to how she finishes dividing.  
-   **Answer:** Bacterium → pinches in two, without mitosis; Yeast cell → grows a bud that breaks off; Plant cell → builds a new wall across the middle; Animal cell → pinches in the middle. *Why:* All these cells copy their instructions and split, but they finish in different ways. A plant cell has a stiff wall, so she builds a new wall. An animal cell has no wall, so she pinches.
+### One cell becomes two (start here) (core, 16 questions)
+1. (mcq) Where does a new cell come from?  
+   Options: A cell who was already there copies her instructions and splits / The body builds one out of food and water / Bits of other cells come together and join  
+   **Answer:** A cell who was already there copies her instructions and splits. *Why:* Nobody has ever seen a cell who didn't come from another cell. Food and water are needed too, but only as stuff for a cell who's growing.
+2. (truefalse) When a cell divides, a dead cell is left over.  
+   **Answer:** False. *Why:* False. Nothing is left over. All of the first cell is in her two daughters.
+3. (order) What does a cell do first, next and last when she divides?  
+   **Answer:** ['She copies all her chromosomes', 'The copies line up across the middle', 'Threads pull the copies apart to the two ends', 'She splits in two']. *Why:* She has to copy first, or there wouldn't be enough for two. And she can split only after the copies are at the two ends.
+4. (fill) Before a cell splits, she makes a copy of her ____.  
+   **Answer:** ['DNA', 'chromosomes', 'instructions']. *Why:* Her instructions are in her DNA, which comes in pieces called chromosomes, so all three words are right.
+5. (mcq) Each copied chromosome is held from both ends of the cell before the copies let go. What is that good for?  
+   Options: It keeps them warm / One copy of each goes to each end / It makes the cell grow  
+   **Answer:** One copy of each goes to each end. *Why:* A thread from the left holds one copy and a thread from the right holds the other. So when they let go, each end gets one.
+6. (mcq) A family cut the tips off four roots and left four whole. After two days the whole ones had grown 20 millimetres and the others 3. What fits best?  
+   Options: Roots drink only with the tip / The scissors were too cold / New length comes from the part near the tip  
+   **Answer:** New length comes from the part near the tip. *Why:* Everything else was the same for all eight, so it must be the tip that made the difference. New cells are made close to the tip, and they get long just behind it.
+7. (truefalse) When a root grows, every part of her gets a little longer, like a rubber band.  
+   **Answer:** False. *Why:* False. If you put dots on a root, only the ones near the tip move apart. Further back the cells are finished.
+8. (match) Who finishes dividing in which way? Here's some help: a plant cell has a stiff wall, a bacterium has no nucleus, and a bud is a small bump on a cell.  
+   **Answer:** Bacterium → copies one loop of DNA and splits in the middle; Yeast cell → grows a bud that breaks off; Plant cell → builds a new wall across the middle; Skin cell → gets a waist, with threads pulling her chromosomes apart. *Why:* All four copy their DNA first. A plant cell can't get a waist, because her wall is stiff, so she builds a new wall instead.
 9. (mcq) What is a fertilised egg?  
-   Options: A cell that cannot divide / The first cell of a new animal, which divides to make the whole body / The last cell to form in a body  
-   **Answer:** The first cell of a new animal, which divides to make the whole body. *Why:* A fertilised egg is made when a sperm cell joins an egg cell. She divides again and again, and her daughters take on different jobs.
-10. (sort) Sort each item: is it the same in a muscle cell and a skin cell, or different?  
-   **Answer:** The full set of 46 chromosomes → Same in both; Which pages of the instruction book are used → Different in the two cells; The shape of the cell → Different in the two cells; The job the cell does → Different in the two cells; The letters of DNA in the nucleus → Same in both. *Why:* Both cells came from one fertilised egg, so they hold the same instructions. They look different and work differently because they use different pages of the same book.
-11. (mcq) Which of these is replaced fastest in a grown person?  
-   Options: The lining of the gut / Cells in the middle of the eye lens / Nerve cells in the thinking part of the brain  
-   **Answer:** The lining of the gut. *Why:* The gut lining is replaced about every 3 to 5 days. The eye lens centre and the nerve cells in the cortex last for a whole life.
-12. (fill) Cells that meet the outside world, such as skin and the gut lining, are often replaced ____ than cells deep inside.  
-   **Answer:** ['faster', 'more quickly', 'sooner']. *Why:* The outside world scrapes and wears these cells, and so they are replaced fast. Cells deep inside are better protected and can last for years.
-13. (count) A bacterium divides into two every 30 minutes. Start with 1 bacterium. How many are there after 2 hours?  
-   **Answer:** 16. *Why:* 2 hours is four periods of 30 minutes. 1 doubles four times: 2, 4, 8, 16. So there are 16 bacteria.
-14. (write) Explain in your own words why a root gets longer only at its tip.  
-   **Answer:** At the tip, cells divide again and again and the new cells stretch a little. Behind the tip the cells have finished. They do not divide, so that part stays the same length.. *Why:* A strong answer says that cells divide at the tip, that the new cells make the new length, and that the older part behind the tip does not lengthen.
-15. (draw) Draw four small pictures to show a cell dividing in order. Write one word under each picture.  
-   **Answer:** A round cell with threads in a nucleus, then a cell with X-shaped chromosomes lined up in the middle, then the chromosomes pulled to the two ends, then two separate cells. Words such as copy, line up, pull, split.. *Why:* A strong drawing shows the chromosomes copied first, lined up, pulled apart to opposite ends, and then two cells.
-16. (write) Your skin is replaced about every month, yet it never wears thin. Why?  
-   **Answer:** New cells are made under the top layer all the time, as fast as old cells flake off. The top layer is made of finished cells, and new ones keep pushing up from below.. *Why:* A strong answer says that cells divide in the lower layer and rise up, so the number of cells stays about the same.
-### Chromosomes, jobs and replacement (stretch) (stretch, 16 questions)
-1. (mcq) What is the job of the spindle threads in a dividing cell?  
-   Options: To pull the copied chromosomes apart to the two ends / To copy the DNA / To make a new cell wall  
-   **Answer:** To pull the copied chromosomes apart to the two ends. *Why:* The spindle threads attach to each chromosome and pull the two copies in opposite directions. This is how each daughter cell gets one full set.
-2. (mcq) A human cell has 46 chromosomes. How many does each daughter cell get after normal mitosis?  
+   Options: An egg that you can buy in a shop / The first cell of a new person or other animal / The last cell that a body makes  
+   **Answer:** The first cell of a new person or other animal. *Why:* An egg cell and a sperm cell join and become one cell, and the whole body comes from her. (The eggs we eat are mostly not fertilised.)
+10. (sort) Think of a muscle cell and a skin cell in your arm. What's the same in both, and what's different?  
+   **Answer:** All 46 chromosomes → Same in both; Which genes she uses → Different in the two cells; Her shape → Different in the two cells; The work she does → Different in the two cells; The order of the letters in her DNA → Same in both. *Why:* Both came from the first cell of you, so they have the same DNA. They use different genes, so they look different and do different work.
+11. (mcq) Which of these cells would you find replaced by next week?  
+   Options: The cells lining the gut / The cells in the middle of the eye lens / The nerve cells in the thinking part of the brain  
+   **Answer:** The cells lining the gut. *Why:* The gut lining is replaced every 3 to 5 days. The other two stay for your whole life.
+12. (fill) Cells in places that get rubbed or scraped, like skin and the gut lining, are often replaced ____ than cells deep inside.  
+   **Answer:** ['faster', 'more quickly', 'sooner']. *Why:* They wear out sooner, so new ones have to come sooner.
+13. (count) One bacterium in warm milk divides every 30 minutes, and so do all her daughters. How many are there after 2 hours?  
+   **Answer:** 16. *Why:* There are four half hours in 2 hours, so the number doubles four times: 2, 4, 8, 16.
+14. (write) A friend says that a root is like a rubber band. Explain to them how a root really gets longer.  
+   **Answer:** Close to the tip there are small cells who keep dividing. Just behind them the new cells take in water and get long, and that pushes the tip forward. Further back the cells are finished, so that part doesn't get longer.. *Why:* What your answer should have in it: new cells are made near the tip, they get long just behind it, and the older part stays as it is.
+15. (draw) Draw a dividing cell in four pictures. Write one word under each.  
+   **Answer:** First a cell with copied chromosomes that look like X. Then the X shapes in a line in the middle. Then the copies moving to the two ends. Then two cells, each with a full set. Words could be: copy, line up, pull, split.. *Why:* Check that both new cells have the same chromosomes as the first one had.
+16. (write) A pencil gets shorter when you sharpen it every day. Your skin rubs off every day too. Why doesn't it get thinner?  
+   **Answer:** Cells at the bottom of the skin keep dividing, and the new ones are pushed up. They're made about as fast as the old ones rub off at the top.. *Why:* What your answer should have in it: new cells come from below, and about as many come as are lost. A pencil isn't alive and can't make new wood.
+### Chromosomes, different work and new cells (a bit harder) (stretch, 16 questions)
+1. (mcq) What do the thin threads in a dividing cell do? (They're called spindle threads.)  
+   Options: They pull the two copies of each chromosome to different ends / They copy the DNA / They build a new wall  
+   **Answer:** They pull the two copies of each chromosome to different ends. *Why:* One thread holds one copy and another holds the other. When they get shorter, the copies move apart.
+2. (mcq) You have a skin cell with 46 chromosomes, and she divides. How many does each daughter have?  
    Options: 46 / 23 / 92  
-   **Answer:** 46. *Why:* The cell copies her chromosomes to 92 and then shares them equally. Each daughter gets 46, the same as the cell she came from.
-3. (truefalse) A grown-up red blood cell can divide, because she holds the full set of instructions.  
-   **Answer:** False. *Why:* False. A red blood cell loses her nucleus when she is made, so she cannot divide. New red blood cells are made by stem cells in the marrow.
-4. (fill) The caps at the ends of chromosomes, which get shorter each time a cell divides, are called ____.  
-   **Answer:** ['telomeres', 'telomere']. *Why:* Telomeres protect the ends of chromosomes. When they get very short, a normal cell stops dividing.
-5. (match) Match each part of the body to how quickly its cells are replaced.  
-   **Answer:** Lining of the gut → in a few days; Top layer of skin → in about a month; A red blood cell → in about four months; Centre of the eye lens → not replaced in a lifetime. *Why:* Cells that are scraped and worn by the outside world are replaced fastest. Protected cells last much longer. The cells in the middle of the lens were made before you were born.
-6. (count) A cell divides once a day. Each daughter also divides once a day. Start with 1 cell. How many cells are there after 8 days?  
-   **Answer:** 256. *Why:* The number doubles every day: 2, 4, 8, 16, 32, 64, 128, 256. So there are 256 cells after 8 days.
-7. (count) The lining of the gut is replaced about every 4 days. About how many times is it replaced in one year of 365 days?  
-   **Answer:** About 90 times. *Why:* 365 divided by 4 is about 91. So the gut lining is renewed about 90 times a year. This is a rough answer, because the time varies.
-8. (sort) Sort each kind of cell: does she keep dividing in a grown person, or almost never?  
-   **Answer:** Stem cells in the marrow → Keeps dividing; Stem cells in the gut lining → Keeps dividing; Stem cells in the skin → Keeps dividing; Nerve cells in the thinking part of the brain → Almost never divides; Cells in the middle of the eye lens → Almost never divides; Heart muscle cells → Almost never divides. *Why:* Stem cells in the marrow, gut and skin keep making new cells all your life. Nerve cells in the cortex, lens cells and heart muscle cells divide very rarely or not at all.
-9. (order) Put these in order, from fewest cells to most cells.  
-   **Answer:** ['A fertilised egg', 'An embryo of 8 cells', 'A hollow ball of cells', 'A baby']. *Why:* A fertilised egg is 1 cell. After three rounds of division there are 8. A few days later the group is a hollow ball of many more cells. A newborn baby has trillions.
-10. (odd) Which one is the odd one out, and why? Mitosis, binary fission, budding, photosynthesis.  
-   **Answer:** Photosynthesis, because it is how plants make food from light. The other three are ways that cells divide.. *Why:* Mitosis, binary fission and budding are all ways one cell becomes two. Photosynthesis is a different process, which makes sugar using sunlight.
-11. (mcq) You put dots 2 millimetres apart along a growing root. After a day, only the gaps near the tip are wider. Which statement fits?  
-   Options: The whole root stretched evenly / The dots near the tip fell off / Lengthening happens in a short zone near the tip  
-   **Answer:** Lengthening happens in a short zone near the tip. *Why:* If the whole root stretched evenly, every gap would be wider. Only the gaps near the tip grew, so the growing zone is short and close to the end.
-12. (write) John Gurdon put the nucleus of a frog's gut cell into an egg and got a tadpole. What does this tell us about the gut cell?  
-   **Answer:** The gut cell still held the whole set of instructions for the entire frog. She used only the gut pages, but the other pages were still in her nucleus.. *Why:* A strong answer says that a specialised cell keeps all the instructions, even though she uses only some.
-13. (write) A friend says: 'All the cells in my body are replaced every seven years, so I'm a completely new person.' What would you say, and why?  
-   **Answer:** Different cells last different times. Gut cells last days, but many nerve cells and lens cells last a whole life. So there is no one number, and some of you is as old as you are.. *Why:* A strong answer says that cell lifetimes vary a lot, that some cells are never replaced, and that the seven-year rule is a myth.
-14. (draw) Draw a plant cell and an animal cell, each at the end of division. Show how they finish differently.  
-   **Answer:** An animal cell pinched into two with a narrowing waist, and a plant cell with a new wall across the middle.. *Why:* A strong drawing shows an animal cell pinching and a plant cell building a wall.
-15. (perspective) Skin cells are all replaced about every month. Is it still your own skin?  
-   **Answer:** Answers vary. A strong answer picks a view, gives a reason, and says what would change the child's mind, such as learning how much stays and how much changes.. *Why:* This question has no single right answer. Each view picks out something real: the shape that continues, the pieces that change, or the instructions that are copied.
-16. (truefalse) Identical twins can form when the early group of cells splits in two and each group grows into a baby.  
-   **Answer:** True. *Why:* True. Early cells in the embryo can separate into two groups. Each group can develop into a whole body with the same instructions.
-### Reasoning about growing cells (challenge) (challenge, 15 questions)
-1. (write) Explain how one fertilised egg can become a body with skin, muscle and nerve cells, if every cell began with the same instructions.  
-   **Answer:** The egg divides many times, and her daughters get the same full set of instructions. Signals from the cells around each daughter decide which pages she uses. Skin cells use skin pages, and muscle cells use muscle pages. So the cells look and work differently although they hold the same book.. *Why:* A strong answer says that cells copy the full set of instructions and use different parts of them, depending on signals from the cells around them.
-2. (count) A cell divides once a day, and each daughter divides once a day too. Start with 1 cell. How many cells are there after 10 days?  
-   **Answer:** 1,024. *Why:* The number doubles every day. 1, 2, 4, 8, 16, 32, 64, 128, 256, 512, and then 1,024 on day 10. So there are 1,024 cells.
-3. (count) Your marrow makes about 2 million red blood cells every second. About how many is that in one minute?  
-   **Answer:** 120 million. *Why:* There are 60 seconds in a minute. 2 million times 60 is 120 million. So marrow makes about 120 million red blood cells every minute.
-4. (mcq) After the bomb tests of the 1950s and 1960s, the air carried extra carbon-14. Scientists use the carbon-14 in a cell's DNA to tell how old she is. Why does this work?  
-   Options: Carbon-14 is made by the cell herself / Her DNA was built in the year she was made, from carbon with that year's level of carbon-14 / Carbon-14 makes cells divide  
-   **Answer:** Her DNA was built in the year she was made, from carbon with that year's level of carbon-14. *Why:* The carbon in food comes from plants, which take it from the air. A cell's DNA is built when she is made, so it holds the carbon-14 level of that year. Older and younger cells carry different levels.
-5. (truefalse) A cell that ends up with an extra copy of a chromosome after dividing always works better.  
-   **Answer:** False. *Why:* False. A cell needs exactly one full set. An extra chromosome or a missing one upsets the balance of her instructions, and may cause illness.
-6. (odd) Which is the odd one out, and why? Gut lining, skin, red blood cells, cells in the middle of the eye lens.  
-   **Answer:** The cells in the middle of the eye lens, because they are not replaced in a lifetime. The other three are replaced in days to months.. *Why:* Gut lining, skin and red blood cells are replaced regularly. The cells in the middle of the lens are made before birth and stay for life.
-7. (fill) John Gurdon grew a tadpole from the nucleus of a frog's gut cell. This showed that a specialised cell, such as a gut cell, still holds a full ____ of instructions.  
-   **Answer:** ['set', 'copy', 'book']. *Why:* The tadpole grew because the gut cell's nucleus held every instruction needed for a whole frog.
-8. (match) Match each finding to what it suggests.  
-   **Answer:** Roots with the tip cut off stop lengthening → Cells at the tip make the new length; Flakes lifted from skin by tape → The top layer is made of finished cells; Muscle and skin share the same DNA → Cells use different pages of one book; Cancer cells ignore stop signals → Control of division can fail. *Why:* Each finding points to an idea. Cutting a tip shows where lengthening starts. Skin flakes show cells wearing off. Sharing DNA shows that cells choose pages. Ignored stop signals show that division is normally controlled.
-9. (mcq) In a Cut the Tip test, the roots with cut tips were kept in the fridge and the roots with their tips on were kept on a shelf. The cut roots grew less. Why does this not show that the tip matters?  
-   Options: Scissors are not allowed in tests / Roots should never be cut / Cold could have slowed the cut roots, so two things were different at once  
-   **Answer:** Cold could have slowed the cut roots, so two things were different at once. *Why:* A fair test changes only one thing. Here the tip and the temperature were both different. So you cannot tell which one caused the slower growth.
-10. (order) Put these steps of a new person's beginning in order, earliest first.  
-   **Answer:** ['A sperm cell joins an egg cell', 'The fertilised egg divides into 2, 4, 8 cells', 'The cells take on different jobs', 'A baby is born']. *Why:* The egg must be fertilised before she divides. Division comes before the cells take on different jobs. The baby is born many weeks later.
-11. (write) Cancer begins when a cell ignores the stop signals. Explain why a cell that never stops dividing is a problem for the cells around her.  
-   **Answer:** Her daughters keep dividing too and make a growing cluster. The cluster crowds the cells next to it and takes their space and food. A healthy body needs cells to divide only when it needs them.. *Why:* A strong answer says that the cell makes more cells that crowd the others, and that a healthy body divides cells only when they are needed.
-12. (perspective) Cells from Henrietta Lacks were taken in 1951 without her knowing. They have helped to make medicines for 70 years. What should happen when something useful is taken from someone without asking?  
-   **Answer:** Answers vary. A strong answer weighs the benefit to many people against the choice of the person, and says what would be fair, such as asking first and sharing the credit.. *Why:* This question has no single right answer. A strong answer shows that the child can hold two things at once, the good that came from the cells and the wrong of not asking.
-13. (mcq) Which statement about 'all your cells are replaced every seven years' is best?  
-   Options: It is exactly right for every part of the body / Different cells last very different times, so there is no one number / It is right only for children  
-   **Answer:** Different cells last very different times, so there is no one number. *Why:* Gut cells last days, skin cells weeks, red blood cells months, and many nerve cells and lens cells a lifetime. So no single number fits the whole body.
-14. (draw) Draw a timeline from a fertilised egg to a child. Mark where cells divide and where they take on different jobs.  
-   **Answer:** A timeline starting with one cell, then 2, 4 and 8 cells, then a ball of cells, then shapes for skin, muscle and nerve cells, ending with a child. Arrows or labels mark division and different jobs.. *Why:* A strong drawing shows division first, giving more and more cells, followed by cells taking different shapes and jobs.
-15. (count) Just after copying, a human cell has 46 chromosomes, each joined to an identical copy. How many chromosomes are there in all, and how many will each of the two daughter cells get?  
-   **Answer:** 92 in all, and 46 for each daughter. *Why:* 46 chromosomes plus 46 copies make 92. They are shared equally between two cells. 92 divided by 2 is 46.
+   **Answer:** 46. *Why:* She copies all 46, so for a while there are 92. Then she shares them, and 92 divided by 2 is 46.
+3. (truefalse) Red blood cells throw out their nucleus before they start work. A red blood cell can still divide.  
+   **Answer:** False. *Why:* False. Her instructions were in the nucleus, so there's nothing left to copy. New red blood cells come from stem cells inside your bones.
+4. (fill) Each chromosome has long ends without any instructions, and they get shorter each time a cell divides. These ends are called ____. (You find the word in the lesson, where we ask if there's a limit to dividing.)  
+   **Answer:** ['telomeres', 'telomere']. *Why:* Telomeres protect the chromosome. When they're very short, most cells stop dividing.
+5. (match) How long do these last before they're replaced?  
+   **Answer:** Lining of the gut → a few days; Top layer of the skin → about a month; Red blood cell → about four months; Middle of the eye lens → they're never replaced. *Why:* Gut and skin are scraped and rubbed. Red blood cells get squeezed through thin tubes again and again. In the lens nothing rubs, and the cells there are as old as you are, or a bit older.
+6. (count) A cell divides once a day, and so do all her daughters. You start with 1 cell. How many are there after 8 days?  
+   **Answer:** 256. *Why:* Double it eight times: 2, 4, 8, 16, 32, 64, 128, 256.
+7. (count) The lining of your gut is new about every 4 days. About how many times is that in a year of 365 days?  
+   **Answer:** About 90 times. *Why:* 365 divided by 4 is about 91. The 4 days are only a rough number, so about 90 is the best we can say.
+8. (sort) Who keeps dividing in a grown-up, and who almost never does?  
+   **Answer:** Stem cells in the marrow → Keeps dividing; Stem cells in the gut lining → Keeps dividing; Stem cells in the skin → Keeps dividing; Nerve cells in the thinking part of the brain → Almost never divides; Cells in the middle of the eye lens → Almost never divides; Heart muscle cells → Almost never divides. *Why:* Skin, gut and blood need new cells all the time, so their stem cells keep dividing. Nerve cells, lens cells and heart muscle cells mostly stay as they are.
+9. (order) Who has the fewest cells, and who the most? Put them in order.  
+   **Answer:** ['A fertilised egg', 'An embryo of 8 cells', 'A hollow ball of cells', 'A baby']. *Why:* A fertilised egg is one cell. After three doublings there are 8, after five or six days about a hundred in a ball, and a newborn baby has more than a lakh crore.
+10. (odd) Which one doesn't belong with the others, and why? Mitosis, a yeast cell making a bud, a bacterium splitting in the middle, a leaf making sugar with sunlight.  
+   **Answer:** The leaf making sugar. The other three are about one cell becoming two.. *Why:* A leaf makes food when she uses sunlight, but no new cell comes from that alone. The other three all have to do with dividing.
+11. (mcq) You put six dots on a root, each 2 millimetres from the next. The next day the first gap is 8 millimetres wide and the last one is still 2. What does that tell you?  
+   Options: The whole root has stretched evenly / Some dots have moved by themselves / Only a short part near the tip got longer  
+   **Answer:** Only a short part near the tip got longer. *Why:* If all of the root had stretched, every gap would be wider. But only the one near the tip has changed.
+12. (write) John Gurdon put the nucleus of a tadpole's gut cell into an egg cell who had no nucleus of her own, and a whole new tadpole grew. What does that tell us about the gut cell?  
+   **Answer:** She still had all the instructions for a whole frog, also for eyes and a heart, though she had only used the ones for the gut.. *Why:* What your answer should have in it: the gut cell hadn't lost the instructions that she didn't use.
+13. (write) A friend says: every seven years all my cells are new, so I'm a completely different person. What would you tell them?  
+   **Answer:** That's not right for all cells. The ones in the gut are replaced every few days, and the ones in the middle of the eye lens never are. So there isn't a day when everything is new.. *Why:* What your answer should have in it: some cells last days and others a whole life, so one number can't be right for all of them.
+14. (draw) A plant cell has a stiff wall and an animal cell hasn't. Draw how each of them finishes dividing.  
+   **Answer:** The animal cell has a waist in the middle. The plant cell has a new wall growing across the middle, and her outside stays straight.. *Why:* A stiff box can't get a waist, so the plant cell makes two rooms with a wall between them.
+15. (perspective) The top layer of your skin is new about every month. Is it still your own skin?  
+   **Answer:** There's no one right answer. Say who you agree with and why, and what might change your mind.. *Why:* All three have noticed something true: the shape stays, the pieces change, and the instructions are copied.
+16. (truefalse) In the first days an embryo is a small group of cells. If the group comes apart into two, two babies can grow, and they have the same DNA.  
+   **Answer:** True. *Why:* True. That's how identical twins begin. Both groups came from the same first cell, so both have copies of the same instructions.
+### Think it through (hard) (challenge, 15 questions)
+1. (write) Your skin, muscle and nerve cells all come from one first cell and have the same instructions. How did they get so different?  
+   **Answer:** The first cell divided many times, and every daughter got all the instructions. Then the cells got different signals from the cells around them, and so they used different genes. A muscle cell uses the genes for threads that pull, and a skin cell the ones for tough skin.. *Why:* What your answer should have in it: all of them have the same DNA, they use different parts of it, and signals from other cells decide which.
+2. (count) A cell divides once a day, and so do all her daughters. You start with 1 cell. How many are there after 10 days?  
+   **Answer:** 1,024. *Why:* Double it ten times: 2, 4, 8, 16, 32, 64, 128, 256, 512, 1,024.
+3. (count) About 20 lakh new red blood cells are made in your bones every second. How many is that in one minute?  
+   **Answer:** 12 crore (1,200 lakh, or 120 million). *Why:* A minute has 60 seconds, and 60 times 20 lakh is 1,200 lakh. 100 lakh make a crore, so that's 12 crore.
+4. (mcq) Carbon is one of the stuffs that living bodies are built from. In the 1960s there was a lot of a heavier kind, carbon-14, in the air, and after that less every year. Cells use carbon to build their DNA. How can scientists tell in which year a cell was made?  
+   Options: They count how often she has divided / They measure the carbon-14 in her DNA and see in which year the air had that much / They see how big she is  
+   **Answer:** They measure the carbon-14 in her DNA and see in which year the air had that much. *Why:* Plants take carbon from the air, and we eat the plants. So the DNA that's built in one year has as much carbon-14 as the air had then. And the DNA stays nearly as it was.
+5. (truefalse) A cell who gets one chromosome more than she should has more instructions, so she works better.  
+   **Answer:** False. *Why:* False. A cell needs exactly one full set. With one more she makes too much of some things, and often she can't work well.
+6. (odd) Which one doesn't belong with the others, and why? The gut lining, the skin, red blood cells, the middle of the eye lens.  
+   **Answer:** The cells in the middle of the eye lens, because they are not replaced in a lifetime. The other three are replaced in days to months.. *Why:* The gut lining is new after some days, the skin after about a month and red blood cells after about four months. The cells in the middle of the lens were there before you were born.
+7. (fill) John Gurdon put the nucleus of a tadpole's gut cell into an egg cell without a nucleus, and a whole tadpole grew. So a gut cell still has a full ____ of instructions.  
+   **Answer:** ['set', 'copy', 'book']. *Why:* If she had only the instructions for a gut, there would have been no eyes and no heart.
+8. (match) What does each of these tell you?  
+   **Answer:** A root without a tip soon stops getting longer → New length comes from near the tip; You lift flakes off your skin and there's no hole → There are more layers of cells under the top one; A piece of tulsi stem grows roots in water → Stem cells of a plant have instructions for roots too; A clump of cells goes on dividing though there's no gap → Something is wrong with the stop signal. *Why:* Each thing on the left is something you can see, and the thing on the right explains it. The last one is how the illness called cancer begins.
+9. (mcq) A family cut the tips off four roots and put them in the fridge. Four whole roots stayed in the kitchen. The cut ones grew less. Why can't they say that it was because of the tip?  
+   Options: Nobody may cut roots / Roots don't grow on plates / The cut ones were also colder, so it could have been that  
+   **Answer:** The cut ones were also colder, so it could have been that. *Why:* Two things were different, the tip and the cold. Roots grow slowly when it's cold, so they can't know which of the two it was.
+10. (order) What happens first when a new person begins, and what comes later?  
+   **Answer:** ['A sperm cell joins an egg cell', 'The fertilised egg divides into 2, 4 and 8 cells', 'The cells take up different kinds of work', 'A baby is born']. *Why:* First there has to be a first cell. She divides, and only when there are many cells can they take up different work. All of it takes about nine months.
+11. (write) In cancer, a cell doesn't listen to the stop signal and goes on dividing. Why is that a problem for the cells next to her?  
+   **Answer:** Her daughters go on dividing too, so there are more and more of them. They take up the room and the food of the others, and then that part of the body can't do its work.. *Why:* What your answer should have in it: there get to be too many of them, and they crowd out cells who are needed.
+12. (perspective) In 1951 doctors took some cells from Henrietta Lacks, a Black American woman who was ill with cancer, and nobody told her. She died, but her cells went on dividing in laboratories and have helped to make medicines ever since. What would be fair?  
+   **Answer:** There's no one right answer. Say what was good and what was wrong, and what you think should have happened.. *Why:* Two things are true here. The cells have helped very many people, and nobody had asked her.
+13. (mcq) Someone asks: how old are the cells in my body? What's the best answer?  
+   Options: All of them are seven years old / It depends, some are a few days old and some are as old as you / They're all as old as you are  
+   **Answer:** It depends, some are a few days old and some are as old as you. *Why:* Gut cells are a few days old, skin cells some weeks and red blood cells up to four months. The cells in the middle of the lens are as old as you, and a little more.
+14. (draw) Draw how a fertilised egg becomes a child, from left to right. Show where the cells divide and where they take up different work.  
+   **Answer:** On the left one cell, then 2, 4 and 8, then a ball of cells. After that cells with different shapes, such as skin, muscle and nerve cells, and on the right a child. Dividing goes on all the way, also in the child.. *Why:* Look if there's dividing on your whole drawing and not only at the beginning. A child is still making new cells.
+15. (count) A human cell has 46 chromosomes and has just copied all of them. How many are there now, counting the copies? How many will each daughter get?  
+   **Answer:** 92 in all, and 46 for each daughter. *Why:* 46 and another 46 make 92. They're shared between two cells, and 92 divided by 2 is 46.
 
 ## Videos
 - **Mitosis: The Amazing Cell Process that Uses Division to Multiply! (Older Video 2016 )** (Amoeba Sisters, 7 min) id `f-ldPgEfAHI`: To see the chromosomes line up and pull apart, and the cell pinch in two, in a clear animation. *Check:* Id confirmed with YouTube (title and channel match). A parent should preview it first.
@@ -610,136 +817,135 @@ Daiaphi looked down at the thin pale tip of her own young root, hanging over the
 - **Embryology: from Fertilization to Gastrulation, Animation** (Alila Medical Media, 5 min) id `g7FExgKr-x4`: To see a fertilised egg divide into 2, 4 and 8 cells, and grow into a ball of cells. *Check:* Id confirmed with YouTube (title and channel match). A parent should preview it first.
 
 ## Quiz
-1. (mcq) Which sentence best describes cell division?  
-   Options: One cell copies her instructions and splits into two / A cell grows bigger until she bursts / Two cells join to make one  
-   **Answer:** One cell copies her instructions and splits into two. *Why:* Cell division is one cell becoming two. She first copies all her DNA, and then each daughter cell gets a full set.
-2. (mcq) What is copied before a cell divides?  
-   Options: Her cell skin only / Her DNA, wound up in chromosomes / Her water  
-   **Answer:** Her DNA, wound up in chromosomes. *Why:* The DNA holds the instructions. If it were not copied, one daughter would get nothing.
-3. (order) Put these in order: pull apart, copy, pinch in two, line up.  
-   **Answer:** ['Copy', 'Line up', 'Pull apart', 'Pinch in two']. *Why:* The copying comes first, then the line-up, then the pulling. The pinching comes last.
-4. (mcq) A root with the tip cut off does not grow much. Which is the best explanation?  
-   Options: Roots grow from the seed only / The scissors made the root dry / Cells dividing at the tip make the new length  
-   **Answer:** Cells dividing at the tip make the new length. *Why:* Cells divide in a small zone at the very tip. Without the tip, there is nowhere for new cells to be made.
-5. (mcq) Which statement is true about the first cell of a new person?  
-   Options: She divides again and again, and her daughters take on different jobs / She turns into a baby without dividing / She holds a tiny baby inside  
-   **Answer:** She divides again and again, and her daughters take on different jobs. *Why:* A fertilised egg divides into 2, 4, 8 and more cells. The cells then take on different jobs.
-6. (mcq) A muscle cell and a skin cell in the same person differ because...  
-   Options: They have different DNA / They use different pages of the same instructions / One of them is not alive  
-   **Answer:** They use different pages of the same instructions. *Why:* Nearly every cell holds the same full set of instructions. Signals from the cells around her decide which pages a cell uses.
-7. (mcq) Which part of a grown person has cells that are replaced after only a few days?  
+1. (mcq) What happens when a cell divides?  
+   Options: She copies her instructions and splits into two cells / She gets bigger and bigger until she bursts / She joins with another cell  
+   **Answer:** She copies her instructions and splits into two cells. *Why:* First she copies all her DNA. Then she splits, and each of the two new cells has a full set.
+2. (mcq) What does a cell have to copy before she splits?  
+   Options: Only her skin / Her DNA, which is in her chromosomes / The water inside her  
+   **Answer:** Her DNA, which is in her chromosomes. *Why:* Her instructions are in the DNA. If she didn't copy it, there wouldn't be enough for two cells.
+3. (order) A cell is going to divide. Put these in the right order: pull apart, copy, split in two, line up.  
+   **Answer:** ['Copy', 'Line up', 'Pull apart', 'Split in two']. *Why:* She copies first. Then the copies line up in the middle, threads pull them apart, and last of all she splits.
+4. (mcq) A goat bites off the very end of a root in a pot. That root hardly gets any longer. Why?  
+   Options: Roots grow out of the seed / The root has lost her hairs / The new cells were made close to the tip  
+   **Answer:** The new cells were made close to the tip. *Why:* Close to the tip there are cells who keep dividing. Without them no new cells come who could get long.
+5. (mcq) You were once a fertilised egg, one single cell. How did she become a whole child?  
+   Options: She divided many times, and the new cells took up different work / She grew and grew until she was as big as a baby / There was a tiny baby inside her who got bigger  
+   **Answer:** She divided many times, and the new cells took up different work. *Why:* One cell became 2, then 4, then 8, and so on. Later some became skin, some muscle and some nerve cells.
+6. (mcq) A muscle cell and a skin cell in your arm look very different. Why?  
+   Options: They have different DNA / They use different parts of the same instructions / One of them comes from your mother and one from your father  
+   **Answer:** They use different parts of the same instructions. *Why:* Both have the same 46 chromosomes. But each uses other genes, and signals from the cells around her have a say in which.
+7. (mcq) Which of these cells are replaced after only a few days?  
    Options: Heart muscle / The centre of the eye lens / The lining of the gut  
-   **Answer:** The lining of the gut. *Why:* The gut lining is replaced in a few days. Heart muscle and lens cells last far longer.
-8. (mcq) Why are the cells of skin and the gut lining replaced often?  
-   Options: They meet the outside world and get worn down / They are not alive / They are made of a different kind of DNA  
-   **Answer:** They meet the outside world and get worn down. *Why:* Food and rubbing wear these cells. The body keeps making new ones to take their place.
-9. (count) A bacterium divides in two every 20 minutes. Start with 1. How many are there after 1 hour?  
-   **Answer:** 8. *Why:* One hour is three periods of 20 minutes. The number doubles three times: 2, 4, 8.
-10. (mcq) About how many doublings of one cell would it take to reach about 35 trillion cells?  
-   Options: About 350 / About 45 / About 35 trillion  
-   **Answer:** About 45. *Why:* Each doubling multiplies the number by 2. Ten doublings give about a thousand, twenty about a million, and forty-five about 35 trillion.
-11. (truefalse) All the cells in your body are replaced every seven years.  
-   **Answer:** False. *Why:* False. Different cells last very different times. Gut cells last days, but many nerve cells in the thinking part of the brain last a whole life.
-12. (mcq) A ship has every plank replaced over many years. Some say it is the same ship, and others say it is a new one. What does this puzzle have to do with your body?  
-   Options: Your cells are also replaced, so we can ask what stays the same / It shows that people never change / It shows that ships are alive  
-   **Answer:** Your cells are also replaced, so we can ask what stays the same. *Why:* Many of your cells are replaced over time, as the planks are. The puzzle asks what makes something the same thing when its parts change, and there are different answers.
+   **Answer:** The lining of the gut. *Why:* Food scrapes past the gut lining, and it's new every 3 to 5 days. Most heart muscle cells and the middle of the lens stay for your whole life.
+8. (mcq) Why do skin and the gut lining need new cells so often?  
+   Options: They get rubbed and scraped, and the cells wear out / Their cells have no DNA / They're the biggest parts of the body  
+   **Answer:** They get rubbed and scraped, and the cells wear out. *Why:* These are the places where your body meets the outside. Cells there wear out fast, and new ones take their place.
+9. (count) One bacterium divides every 20 minutes, and so do all her daughters. How many are there after 1 hour?  
+   **Answer:** 8. *Why:* One hour is three times 20 minutes, so the number doubles three times: 2, 4, 8.
+10. (mcq) A grown-up has about 35 lakh crore cells. How many doublings does it take to get there from one cell?  
+   Options: About 350 / About 45 / About 35 lakh crore  
+   **Answer:** About 45. *Why:* After 10 doublings there are about a thousand cells, after 20 about 10 lakh, and after 45 about 35 lakh crore. The number gets big very quickly.
+11. (truefalse) Every seven years all the cells in your body are new.  
+   **Answer:** False. *Why:* False. Gut cells last only days, but most nerve cells in the thinking part of the brain last your whole life. So there's no day when everything is new.
+12. (mcq) A ship gets new planks one by one until no old plank is left. Some say it's the same ship, and others say it isn't. What does that have to do with you?  
+   Options: Many of your cells are replaced too, so you can ask what makes you still you / It shows that you never change / It shows that ships are alive  
+   **Answer:** Many of your cells are replaced too, so you can ask what makes you still you. *Why:* Your skin and your blood are replaced again and again, a bit like the planks. People have different answers to what it is that stays the same.
 
 ## Applications
-- Healing a cut or scrape. Cells at the edges divide and move in until the gap is closed.
-- Bone marrow transplants for some blood illnesses. Healthy stem cells settle in the marrow and make new blood cells.
-- Pinching the tip of a tulsi, mint or chilli so that side branches grow and the plant becomes bushy.
-- Growing banana plants from tiny pieces of plant in a laboratory. This is called tissue culture, and many banana farms in Tamil Nadu and Maharashtra plant bananas grown this way.
-- Growing a new plant from a cutting of a money plant or a rose, because stem cells can make roots.
-- Treating cancer with medicines and radiation that harm cells that divide very fast, together with care to protect healthy cells.
-- Counting chromosomes under a microscope to find out whether a baby has extra or missing ones.
-- Growing viruses for some vaccines in cells in laboratory dishes, which began with cell lines such as those from Henrietta Lacks.
-- Skin grafts for burns, where skin is grown from a small piece of healthy skin.
-- Growing vegetables from tissue-cultured seedlings of ginger, potato and cardamom.
+- When you've cut your finger, cells at the edges of the cut divide and move in until it's closed.
+- Some people are ill because the stem cells in their bones don't make good blood. Doctors can give them healthy stem cells from someone else, and these settle in the bones and start making new blood.
+- If you keep pinching the tops off a tulsi, mint or chilli plant, she grows more side branches and gets bushy.
+- Banana farmers often plant young plants that were grown in a laboratory from a tiny piece of a good banana plant. The cells in that piece divide until there are roots and leaves. This is called tissue culture.
+- Put a piece of money plant in a bottle of water, and in some weeks it has roots. Cells in the stem begin to divide and make them.
+- Many medicines against cancer harm cells who divide very often. Hair, skin and gut cells do that too, and so people who take them often lose their hair for some time. It grows again later.
+- Doctors can look at the chromosomes in a few cells and count them, and then they know if somebody has one more or one fewer.
+- Some vaccines need viruses, and viruses can only grow inside living cells. So cells are kept in dishes, where they divide, and the viruses are grown in them.
+- When somebody has a big burn, doctors can take a small piece of healthy skin and let its cells divide in a dish until there's enough to cover the burn.
+- Ginger, potato and cardamom are also grown from tiny pieces in laboratories, so that farmers get plants without diseases.
 
 ## Spotted around us
-- A scab on a knee that has dropped off to show pink new skin underneath.
-- Peeling skin on the nose or shoulders a few days after too much sun.
-- The pale tip of a growing root of a banyan, hanging from a branch and reaching down toward the soil.
-- A tulsi or mint plant that has become bushy after the top leaves were picked.
-- Grass that grows back from the base after it is cut or eaten by a cow or goat.
-- A sprouting potato or onion with new shoots coming from the eyes.
-- Your nails and hair a few weeks after a trim, grown out again.
-- A money plant cutting in a bottle of water with white roots growing from the stem.
+- A scab on your knee that is coming off, with new pink skin under it.
+- Thin skin peeling off your nose some days after you got too much sun. (That's why we use a hat and shade: the sun has damaged those cells.)
+- The pale tips at the ends of the roots that hang down from a banyan.
+- A tulsi or mint plant that has grown bushy because somebody keeps picking the top leaves.
+- Grass that's growing again after a cow or a goat has bitten off the top. Grass leaves grow from the bottom, so losing the top doesn't stop them.
+- A potato or an onion in the kitchen that has started to grow shoots.
+- Your nails, some weeks after you cut them.
+- A piece of money plant in a bottle of water, with white roots coming out of the stem.
 
 ## Open questions
-- **How does a cell know when a gap has been filled, and when to stop dividing?** Cells use many signals from their neighbours, and scientists understand some but not all. Cancer is partly a failure of these signals.
-- **Can adults make new nerve cells in the memory area of the brain?** Two groups studied human brains in 2018 and found different answers. The brains were prepared in different ways, and the question is not settled.
-- **Why can a salamander regrow a leg, or a hydra regrow most of her body, when a human cannot?** Humans have many of the same genes. Scientists do not yet know why the regrowing is switched off, or whether it could be switched on.
-- **Does the shortening of telomeres cause ageing, or is it only one sign of it?** Cells with short telomeres stop dividing, but many things change as a body ages. Studies in people and animals have given mixed results.
-- **How does a fertilised egg 'decide' which of her daughters will become skin, muscle or nerve?** Signals between cells are known in some animals, but the whole pattern in a human embryo is not yet understood.
-- **Why do some animals, such as some tortoises and a few sharks, seem to age so slowly?** Their cells divide, repair and die like ours, but scientists do not yet know what protects them.
+- **How exactly does a cell know that a cut is closed and that she can stop?** Cells feel their neighbours and catch many kinds of signals. Some of these are known well, but how a cell puts them all together is still being worked out.
+- **Can grown-up people make new nerve cells in the part of the brain that helps them remember?** Two groups looked in 2018. One found young cells even in old people and the other found almost none. It's hard to recognise a young nerve cell in a brain.
+- **Why can a salamander grow a whole new leg, and we can't?** We have many of the same genes. In a salamander the cells near the wound start to divide and build a leg, and in us they make a scar. Nobody knows yet how to change that.
+- **Do we get old because the ends of our chromosomes get short?** Cells with very short ends stop dividing. But many other things change in an old body too, and it's hard to say what causes what.
+- **How do the cells of a human embryo find out who becomes skin, who becomes muscle and who becomes nerve?** In flies, frogs and mice a lot is known about the signals between cells. In humans much less is, because one can't simply look.
+- **Why do some animals, like giant tortoises and some sharks, get so very old?** Their cells divide, wear out and die like ours do. Something keeps them going for longer, and people are trying to find out what.
 
 ## Questions to ask kids
-- What did your skin do today that you did not notice?
-- Where on a plant would you look for the newest part?
-- Which parts of your body do you think are rebuilt the fastest? Why?
-- How can a tiny seed grow into something as big as a banyan tree?
-- When you cut your finger, where do the new cells for the mending come from?
-- If you could look inside a growing root, what would you hope to see?
-- What would happen if you pinched the tip of a plant every day?
-- How many times do you think a cell has divided to make you?
-- If most of your skin is new every month, what makes it your skin?
-- Which animals or plants can you think of that can regrow a part of themselves?
+- What do you think your skin did today without you noticing?
+- If you wanted to find the newest bit of a plant, where would you look?
+- Which parts of you have to be made new most often, do you think? Why?
+- A banyan seed is as small as a pinhead. Where does all the rest of the tree come from?
+- When you've cut your finger, where do the new cells come from?
+- If you could look inside a growing root, what would you like to see?
+- What would a plant look like if you pinched her top off every day?
+- If you could ask one of your cells a question, what would it be?
+- The top of your skin is new about every month. What makes it yours?
+- Who do you know among animals or plants who can grow a lost part again?
 
 ## Jokes
-- What did the cell say to her twin after dividing? *Wow, we have so much in common!*
-- What is a cell's favourite exercise? *Splits.*
-- What did the mother cell say to her two daughters? *I am not going anywhere. I am right here, twice!*
-- Why did the tulsi plant love being pinched? *She got to branch out.*
-- Why was the root tip so confident? *It was always ahead of the rest.*
-- What did the skin cell say as she flaked off? *Goodbye! There are plenty more of us underneath.*
-- Why did the chromosome copy itself before the party? *It wanted to bring a plus one.*
-- Why did the gut lining never get tired? *It was replaced every few days, so it always felt brand new.*
-- What is the best way for a cell to keep a secret? *Keep it in the nucleus, and make a copy for the daughters.*
+- What did one daughter cell say to the other? *We've got so much in common!*
+- What is a cell's favourite exercise? *Doing the splits.*
+- Why is a cell so bad at maths? *She says she's multiplying, and then she divides.*
+- Why did the tulsi like being pinched? *It gave her a chance to branch out.*
+- Why does the root tip never see her friends? *She's always ahead of them.*
+- What did the skin cell say when she rubbed off on the towel? *Don't cry, there are lots more where I came from!*
+- Why did the chromosome bring a copy along to the party? *Nobody likes to split up alone.*
+- How long was the gut cell on holiday? *Her whole life. Four days.*
+- Mother cell, where are you going? *Nowhere! I'm staying right here. Twice.*
 
 ## Connected maths
-- You fold a sheet of paper in half again and again, and count the boxes after each fold. You get 2, 4, 8, 16, 32 and 64. How many boxes would there be after 8 folds, if you could fold that far? **256 boxes.**. The number doubles with every fold. After 6 folds there are 64. After 7 folds there are 128, and after 8 folds there are 256. (queues `math.patterns.number-patterns.L4`)
-- A fertilised egg divides, and each daughter divides, again and again. After 12 doublings, how many cells are there? Then say how many there would be if the egg had started with 3 cells. **4,096 cells, and 12,288 if you start with 3.**. 1 cell doubled 12 times gives 4,096 cells. With 3 cells at the start, the number is 3 times as big. 3 times 4,096 is 12,288. (queues `math.multiplication.multi-digit.L4`)
-- In the Cut the Tip test, the four roots on plate A grew 12, 18, 15 and 15 millimetres in two days. The four roots on plate B grew 2, 4, 3 and 3 millimetres. Find the average growth on each plate, and say how many times bigger the average on plate A is. **Plate A averaged 15 millimetres and plate B averaged 3 millimetres. A is 5 times as much.**. A: 12 + 18 + 15 + 15 = 60, and 60 divided by 4 is 15. B: 2 + 4 + 3 + 3 = 12, and 12 divided by 4 is 3. 15 divided by 3 is 5. So plate A grew 5 times as much. (queues `math.data.reading-data.L4`)
-- In Dots on a Root, five gaps start at 2 millimetres each. After a day, the gaps are 5, 3, 2, 2 and 2 millimetres, counting from the tip. What fraction of the total growth came from the gap nearest the tip? **3 out of 4, which is three quarters.**. The gaps grew by 3, 1, 0, 0 and 0 millimetres, which is 4 millimetres in all. The first gap grew 3 of those 4 millimetres. So three quarters of the growth was at the first gap. (queues `math.fractions.fractions-of-a-whole.L4`)
-- Marrow makes about 2 million red blood cells every second. About how many is that in one minute, and in one hour? **120 million in a minute, and 7,200 million (7.2 billion) in an hour.**. 2 million times 60 seconds is 120 million. 120 million times 60 minutes is 7,200 million, which is 7.2 billion. (queues `math.number-sense.big-numbers.L4`)
-- The lining of the gut is replaced about every 4 days. About how many times does it get replaced in a year, and about how many times in your life so far if you are 9? **About 90 times a year, and about 800 times by age 9.**. 365 divided by 4 is about 91, so about 90 times in a year. 9 times 90 is 810, so about 800 times. These are rough, because the time varies. (queues `math.number-sense.estimation.L4`)
-- In Pinch the Tulsi, stem A (pinched) grew from 12 centimetres to 14 centimetres and grew 4 side shoots. Stem B (not pinched) grew from 12 centimetres to 20 centimetres and grew no side shoots. How much more did stem B grow than stem A, and how many more side shoots does stem A have? **Stem B grew 6 centimetres more, and stem A has 4 more side shoots.**. Stem A grew 14 minus 12, which is 2 centimetres. Stem B grew 20 minus 12, which is 8 centimetres. 8 minus 2 is 6. Stem A has 4 side shoots and stem B has none, so stem A has 4 more. (queues `math.length.standard-units-length.L4`)
-- A dog has 78 chromosomes, a human has 46, a rice plant has 24 and a fruit fly has 8. Put them in order from fewest to most. How many more chromosomes does the dog have than the rice plant? Does a bigger number mean a cleverer animal? **Fruit fly 8, rice 24, human 46, dog 78. The dog has 54 more than rice. No, the number does not show how clever or how big a living being is.**. Ordering the numbers: 8, 24, 46, 78. 78 minus 24 is 54. The number of chromosomes is just a count of how the DNA is packaged, and it does not say anything about how clever or big a living being is. (queues `math.number-sense.comparing-ordering.L4`)
+- You fold a sheet in half again and again and count the boxes: 2, 4, 8, 16, 32 and 64. Your paper won't fold much more often than that. But if it did, how many boxes would there be after 8 folds? **256 boxes.**. Each fold makes twice as many. After 6 folds there are 64, so after 7 there are 128, and after 8 there are 256. (queues `math.patterns.number-patterns.L4`)
+- One cell divides, and then all the daughters divide, and so on, 12 times in all. How many cells are there then? And how many if you had started with 3 cells? **4,096 cells, and 12,288 if you start with 3.**. After 10 doublings there are 1,024. After 11 there are 2,048 and after 12 there are 4,096. Each of 3 cells would make that many, and 3 times 4,096 is 12,288. (queues `math.multiplication.multi-digit.L4`)
+- In a test like Cut the Tip, the four whole roots grew 12, 18, 15 and 15 millimetres in two days. The four roots without a tip grew 2, 4, 3 and 3. (We made these numbers up.) What's the average for each plate? How many times as much did the whole roots grow? **15 millimetres for the whole roots and 3 for the others. That's 5 times as much.**. 12 + 18 + 15 + 15 is 60, and 60 divided by 4 is 15. 2 + 4 + 3 + 3 is 12, and 12 divided by 4 is 3. And 15 is 5 times 3. (queues `math.data.reading-data.L4`)
+- A root has five gaps between her dots, and each was 2 millimetres wide. After a day they're 8, 4, 2, 2 and 2 millimetres, starting at the tip. (We made these numbers up.) How much did all the gaps grow together, and what fraction of that was in the first gap? **8 millimetres together, and 6 of them were in the first gap. That's three quarters.**. The first gap grew by 6, the second by 2 and the others by nothing. 6 and 2 make 8. And 6 out of 8 is the same as 3 out of 4. (queues `math.fractions.fractions-of-a-whole.L4`)
+- Your bones make about 20 lakh new red blood cells every second. How many is that in a minute? And in an hour? **12 crore in a minute and 720 crore in an hour.**. 60 times 20 lakh is 1,200 lakh, and that's 12 crore. 60 times 12 crore is 720 crore. (queues `math.number-sense.big-numbers.L4`)
+- The lining of your gut is new about every 4 days. About how many times is that in a year? And how many times since you were born, if you're 9? **About 90 times a year, and about 800 times in 9 years.**. 365 divided by 4 is about 91, so say 90. 9 times 90 is 810, so about 800. (queues `math.number-sense.estimation.L4`)
+- In a test like Pinch the Tulsi, the pinched stem went from 12 to 14 centimetres and got 4 side shoots. The other one went from 12 to 20 centimetres and got none. (We made these numbers up.) How much more did the second stem grow? **6 centimetres more.**. The pinched one grew 14 minus 12, which is 2 centimetres. The other grew 20 minus 12, which is 8. And 8 minus 2 is 6. (queues `math.length.standard-units-length.L4`)
+- A dog has 78 chromosomes in a cell, a human 46, a rice plant 24 and a fruit fly 8. Put them in order, the smallest number first. How many more does a dog have than a rice plant? And does that make the dog cleverer than you? **Fruit fly 8, rice 24, human 46, dog 78. The dog has 54 more than rice. And no, it doesn't.**. 78 minus 24 is 54. The number only says how many pieces the DNA is in, just as a story can be in one thick book or in ten thin ones. (queues `math.number-sense.comparing-ordering.L4`)
 
 ## Song
 What Makes a Thing Alive? (sci.what-is-life.L4): Topic-level song
 
 ## Links
-- [Mitosis (Wikipedia)](https://en.wikipedia.org/wiki/Mitosis) · interactive: For the parent: a clear article on the stages of mitosis, with microscope photographs.
-- [Learn.Genetics, University of Utah](https://learn.genetics.utah.edu/) · interactive: Interactive pages on cells, DNA and chromosomes, with clear pictures that older children can click through.
-- [Foldscope](https://foldscope.com/) · interactive: A paper microscope made at Stanford by Manu Prakash and Jim Cybulski. Its site has guides and a gallery of what people have seen, such as root tips.
-- Visvesvaraya Industrial and Technological Museum · place · Bengaluru: A science museum with galleries on the human body and on life, where older children can look at models of cells and growing bodies.
-- Birla Industrial and Technological Museum · place · Kolkata: A science museum with galleries on life science, where children can see models of the human body and of cells.
-- The living root bridges near Cherrapunji · place · Meghalaya, near Cherrapunji (Sohra): Bridges made by guiding the roots of rubber fig trees across streams, which grow at their tips for many years. Visit with a local guide and take care on the steps.
+- [Mitosis (Wikipedia)](https://en.wikipedia.org/wiki/Mitosis) · interactive: For the parent: an article about mitosis with photographs taken through a microscope.
+- [Learn.Genetics, University of Utah](https://learn.genetics.utah.edu/) · interactive: Pages about cells, DNA and chromosomes that you can click through.
+- [Foldscope](https://foldscope.com/) · interactive: A microscope made of paper, by Manu Prakash and Jim Cybulski. On the site you can see what people have looked at with it, root tips too.
+- Visvesvaraya Industrial and Technological Museum · place · Bengaluru: A science museum with rooms about the human body and about living beings.
+- Birla Industrial and Technological Museum · place · Kolkata: A science museum where you can see models of cells and of the body.
+- The living root bridges near Cherrapunji · place · Meghalaya, near Cherrapunji (Sohra): Here people have led the roots of rubber fig trees across streams until they became bridges. Go with someone from the village, and hold on tight on the steps, they're wet and slippery.
 
 ## Things to buy
-- [A small pair of sharp scissors](https://www.amazon.in/s?k=small+scissors+craft) (tool): For the Cut the Tip test, so that a grown-up can snip the root tips cleanly. Any small craft scissors will do. Used in e1. 
-- [A magnifying glass, about 5 times](https://www.amazon.in/s?k=magnifying+glass+kids) (tool): For looking at root tips, skin flakes and tulsi buds closely. It is also useful for many other units. Used in e1, e2, a3. 
-- [A fine-tip waterproof marker](https://www.amazon.in/s?k=fine+tip+permanent+marker) (tool): For the Dots on a Root test. A fine tip makes small dots that stay on a damp root for a day. Used in e2. 
-- [A tulsi plant in a pot, from a nursery](https://www.amazon.in/s?k=tulsi+plant+pot) (material): For Pinch the Tulsi. Many homes already have a tulsi plant. If not, a small plant from a nursery costs very little. Used in p1. 
-- [A 30 centimetre ruler with millimetres](https://www.amazon.in/s?k=30+cm+ruler) (tool): Used in Cut the Tip: where does a root grow?, Dots on a Root: how far does the growing zone reach?, Pinch the Tulsi: what happens when you pinch a growing tip?. About ₹10 to ₹30. Any school ruler is fine. Used in e1, e2, p1, c1. Get it before Cut the Tip: where does a root grow?.
-- [A small hand mirror](https://www.amazon.in/s?k=small+hand+mirror) (material): Used in Skin Flakes: catch some of your own cells. About ₹20 to ₹80. A shiny steel plate shows reflections too. Used in a3. Get it before Skin Flakes: catch some of your own cells.
-- [Chart paper or card (a few sheets)](https://www.amazon.in/s?k=chart+paper+sheets) (material): Used in The Longest Root: design the best home for a growing root. About ₹10 to ₹25 a sheet. Cut open an old cardboard box. Used in c1. Get it before The Longest Root: design the best home for a growing root.
-- [Whole seeds for sprouting (moong, chana or beans)](https://www.amazon.in/s?k=whole+moong+dal) (material): Used in Cut the Tip: where does a root grow?, Dots on a Root: how far does the growing zone reach?, The Longest Root: design the best home for a growing root. Less than ₹20. Use whole seeds from the grocery shop, never split dal. Used in e1, e2, c1. Get it before Cut the Tip: where does a root grow?.
-- [A roll of kitchen tissue](https://www.amazon.in/s?k=kitchen+tissue+roll) (material): Used in Cut the Tip: where does a root grow?, Dots on a Root: how far does the growing zone reach?, The Longest Root: design the best home for a growing root. About ₹30 to ₹60. Newspaper cut into strips also works. Used in e1, e2, c1. Get it before Cut the Tip: where does a root grow?.
-- [Printed pages for the game cards and the worksheets]() (material): The game pieces and the worksheets are meant to be printed. A copy shop charges about ₹1 to ₹2 a page. Plain paper is fine. Used in g1, ws-core, ws-stretch, ws-challenge. Print the game and the core worksheet before the first session.
+- [A small pair of sharp scissors](https://www.amazon.in/s?k=small+scissors+craft) (tool): A grown-up needs them to cut the root tips cleanly. Any small, sharp pair will do. Used in e1. 
+- [A magnifying glass, about 5 times](https://www.amazon.in/s?k=magnifying+glass+kids) (tool): To look closely at root tips, skin flakes and the small buds of a tulsi. You'll use it in many other lessons too. Used in e1, e2, a3. 
+- [A fine-tip waterproof marker](https://www.amazon.in/s?k=fine+tip+permanent+marker) (tool): For the dots on the roots. It has to be fine and waterproof, so that the dots stay small and don't run. Used in e2. 
+- [A tulsi plant in a pot, from a nursery](https://www.amazon.in/s?k=tulsi+plant+pot) (material): For Pinch the Tulsi. Many homes have one already. Used in p1. 
+- [A 30 centimetre ruler with millimetres](https://www.amazon.in/s?k=30+cm+ruler) (tool): To measure roots and stems. Any school ruler with millimetres is fine, for about ₹10 to ₹30. Used in e1, e2, p1, c1. Have it before you begin the first experiment.
+- [Coloured paper and one black sheet](https://www.amazon.in/s?k=chart+paper+sheets) (material): Black paper for the skin flakes, and red, blue and green strips for the paper chromosomes. About ₹10 to ₹25 a sheet. You can also colour plain paper. Used in a3, a4. Have it before you do Skin Flakes.
+- [Whole seeds for sprouting (kala chana)](https://www.amazon.in/s?k=whole+kala+chana) (material): You need whole brown kala chana for the roots, never split chana dal, because half a seed can't grow. Less than ₹20. Used in e1, e2, c1. Put them in water in the evening, about three days before you want to cut the roots.
+- [A roll of kitchen tissue](https://www.amazon.in/s?k=kitchen+tissue+roll) (material): The sprouts lie on it. A clean cotton cloth works just as well. About ₹30 to ₹60. Used in e1, e2, c1. Have it before you lay out the plates.
+- [Printed pages for the game cards and the worksheets]() (material): The game cards, the tokens and the worksheets are easier to use when they're printed. A copy shop takes about ₹1 to ₹2 a page. Used in g1, ws-core, ws-stretch, ws-challenge. Print the game and the core worksheet before the first session.
 
 ## Warm-up
-- What are the two cells called that are made when one cell divides? → Daughter cells.
-- What does a cell copy before she divides? → Her DNA, wound up in chromosomes.
-- How many chromosomes do most human cells have? → 46, which is 23 pairs.
-- Where does a root grow longer? → At its tip.
-- How does a plant cell finish dividing? → She builds a new wall across the middle.
-- What was the first cell of every person called? → A fertilised egg.
-- Is the lining of your gut replaced in days or in years? → In days.
-- One cell divides in two every hour. Start with 1 cell. How many cells are there after 3 hours? → 8.
-- Do a muscle cell and a skin cell in one person have the same DNA? → Yes, nearly always.
+- One cell has divided. What do we call the two new ones? → Daughter cells.
+- What must a cell copy before she splits? → Her DNA, which is in her chromosomes.
+- How many chromosomes are in most of your cells? → 46, in 23 pairs.
+- Which part of a root gets longer? → The part near the tip.
+- Why can't a plant cell get a waist when she divides? → She has a stiff wall, so she builds a new wall across the middle.
+- What do we call the very first cell of a person? → A fertilised egg.
+- Which is new sooner, the lining of your gut or your skin? → The lining of the gut, after 3 to 5 days.
+- One cell divides every hour, and so do her daughters. How many are there after 3 hours? → 8.
+- Does a muscle cell in you have the same DNA as a skin cell? → Yes, she only uses other parts of it.
 
 ## Plan
 - Start options: intro, e1, story, a1, g1, big_questions, cards
@@ -769,3 +975,7 @@ What Makes a Thing Alive? (sci.what-is-life.L4): Topic-level song
 - Skloot, R., The Immortal Life of Henrietta Lacks, Crown, 2010
 - Plutarch, Life of Theseus 23. Chandogya Upanishad 6.11. Tao Te Ching 76. Dennett, D., Consciousness Explained, Little, Brown, 1991
 - On the living root bridges of Meghalaya: Ficus elastica roots guided by the Khasi and Jaintia peoples, see Ferdinand Reus and Morning Star Rani, Living Root Bridges, 2015 (check the detail before use)
+- Hatton, I. A. et al., The human cell count and size distribution, Proceedings of the National Academy of Sciences, 2023 (about 36 trillion cells in a man, 28 in a woman, 17 in a ten-year-old child)
+- Heinke, P. et al., Diploid hepatocytes drive physiological liver renewal in adult humans, Cell Systems, 2022 (liver cells are on average about three years old)
+- Lee, M. G. and Nurse, P., Complementation used to clone a human homologue of the fission yeast cell cycle control gene cdc2, Nature, 1987
+- Milindapanha (Milinda's Questions), the lamp that burns all night. Locke, J., An Essay Concerning Human Understanding, book 2, chapter 27, 1694

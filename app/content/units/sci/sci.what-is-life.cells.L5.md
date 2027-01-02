@@ -1,214 +1,373 @@
 # Trillions of cells: your own cells, and the microbes who live with them
 `sci.what-is-life.cells.L5`
 
-**Summary.** Your body has trillions of cells, far too many to count one by one. So how do scientists know the number? In this lesson you will count from one cell to trillions by doubling, estimate a crowd from one spoonful, and test how fast the bacteria on your teeth grow back.
+**Summary.** Your body is made of trillions of cells, and nobody has ever counted them one by one. So how do we know the number? In this lesson you find out how people count what can't be counted, how one single cell became all of you, and who else lives in your body besides you. You also colour your own teeth at night and again in the morning, to see how much of the furry coat comes back while you sleep.
 
-**Intro.** *Tomorrow morning, before you brush, run your tongue slowly over your front teeth. They feel a little furry. Last night, after brushing, they felt smooth. You ate nothing while you slept. So what is the furry coat, and where did it come from?* The coat is alive. It is made of bacteria, and each bacterium is one single cell. A few stayed on your teeth after brushing, and each of them divided into two, again and again, all night. Your own body is built in the same way, from cells who divide. It has about 17 trillion cells of its own, and about as many microbe cells live on it and in it. In this lesson you make the coat on your teeth show up in colour, and you find out how anyone can count to a trillion.
+**Intro.** *Tonight, just after you brush, slide your tongue over your front teeth. They feel smooth, like glass. Do it again tomorrow morning before you brush, and they feel a little furry. But you were asleep the whole night and you ate nothing. So what is this furry coat, and how did it come back?* Keep your idea in mind, and change it if you find something better on the way.
+
+This lesson is about your body and what it's made of. You have about 17 trillion tiny living parts in you, called cells, and every one of them came from a single cell. And they aren't the only ones in there. A very large number of other living beings are at home on your skin, in your mouth and in your belly, and they came to you from outside.
+
+In the Morning Coat test you can make the coat on your teeth show up in colour, so that you can see where it is and how much of it came back.
+
+**The big question, asked again at the end.** You brush your teeth at night till they're smooth, and in the morning they feel furry, though you ate nothing. What is the coat made of, and how did it come back in one night?
+
+**The idea a true answer holds (only IAm sees this).** The coat is made of living bacteria, who sit close together in a glue that they make themselves. Brushing takes most of them away, but a few always stay, near the gums and between the teeth. Each of them takes food from your saliva and divides into two, then those divide again, and by morning there are very many. That's also how you grew from one cell. They live on every healthy person, and brushing keeps the coat thin.
 
 ## Learning outcomes
 0. I can say about how many cells are in my body, and explain how scientists estimate a number that is too big to count.
-1. I can give evidence that each cell in my body is alive on her own.
+1. I can give evidence that each cell in my body is alive on her own, and say why each one needs blood close by.
 2. I can explain that a body grows mainly by making more cells, and work out how doubling gets from one cell to trillions.
-3. I can explain why a grown-up's body stays the same size while making billions of new cells every day.
+3. I can explain why a grown-up's body stays the same size while it makes billions of new cells every day.
 4. I can say where the microbes on and in my body live, about how many there are, and what they and my body do for each other.
-5. I can run a fair staining test on my own teeth, and explain what the result shows about living bacteria.
+5. I can run a fair colour test on my own teeth, and explain what the result shows about living bacteria.
 6. I can give two views on the question 'Am I one living being or many?', with evidence for each.
-7. I can explain how the 'ten to one' number was shown to be wrong, and why a sample must be checked.
+7. I can explain how the 'ten to one' number was shown to be wrong, and why we should ask how a number was worked out.
 
 ## Terms
-- **Cell**: A cell is the smallest part of a living thing that is alive on her own. She takes in food, uses energy, senses what is around her and can make new cells. *e.g.* A red blood cell, a skin cell and a bacterium are each one cell.
-- **Trillion**: A trillion is a million millions. It is written as 1 followed by 12 zeros. In the Indian system it is one lakh crore. *e.g.* A ten-year-old child is made of about 17 trillion cells, which is 17 lakh crore.
-- **Estimate**: An estimate is a careful answer that you work out when you cannot count or measure exactly. A good estimate says how it was worked out. *e.g.* 'About 17 trillion cells' is an estimate. Nobody counted them one by one.
-- **Sample**: A sample is a small part that you count or measure, so that you can work out the whole. *e.g.* You count the chana in one spoonful. That spoonful is your sample of the whole tumbler.
-- **Red blood cell**: A red blood cell is a small disc-shaped cell that carries oxygen in your blood. A grown red blood cell has no nucleus. *e.g.* More than 8 out of every 10 of your own cells are red blood cells.
-- **Cell division**: Cell division is how one cell becomes two. The cell copies her instructions and then splits into two cells. *e.g.* You grew from one cell to trillions of cells by cell division.
-- **Doubling**: Doubling means becoming twice as many. When every cell in a group divides once, the number of cells doubles. *e.g.* 1 cell, then 2, then 4, then 8, then 16. That is four doublings.
-- **Cell turnover**: Cell turnover is the body making new cells to take the place of cells that wear out and die. *e.g.* Your body makes about two and a half million new red blood cells every second, and loses about as many.
-- **Capillary**: A capillary is the thinnest kind of blood tube. Its wall is one cell thick, so food and oxygen can pass through to the cells nearby. *e.g.* Press your fingernail and it goes pale, because you pushed the blood out of the capillaries under it.
-- **Microbe**: A microbe is a living being too small to see with your eyes alone. Most microbes are a single cell. *e.g.* Bacteria and yeasts are microbes.
-- **Bacterium**: A bacterium is a single-celled living being with no nucleus. Many are called bacteria. Most bacteria are about ten times smaller across than your own cells. *e.g.* The bacteria in curd turn milk sour and thick.
-- **Microbiome**: Your microbiome is all the microbes who live on your body and in it: bacteria, and also some fungi, viruses and other tiny beings. *e.g.* The bacteria in your gut, on your skin and on your teeth are all part of your microbiome.
-- **Large intestine**: The large intestine is the wide last part of your food tube. Food that your own body could not digest ends up there. Most of your microbes live in it. *e.g.* The fibre from a banana or from sambar vegetables reaches your large intestine, and bacteria there feed on it.
-- **Fibre**: Fibre is the part of plant food that your own body has no way to break down. Many gut bacteria can break it down. *e.g.* Whole ragi, dal, banana, guava and vegetables are rich in fibre.
-- **Plaque**: Plaque is the soft, sticky coat that grows on teeth. It is made of living bacteria and the glue they make. *e.g.* The furry feeling on your teeth in the morning is plaque.
-- **Biofilm**: A biofilm is a layer of microbes who stick to a surface and to each other, inside a slime that they make themselves. *e.g.* Plaque on teeth and the slippery layer inside a water bottle that is not washed are both biofilms.
-- **Germ-free**: A germ-free animal is one that scientists have raised in a sealed, clean chamber with no microbes at all. *e.g.* Germ-free mice help scientists find out what microbes do for a body.
-- **Micrometre**: A micrometre is one thousandth of a millimetre. Scientists use it to measure cells. *e.g.* A red blood cell is about 8 micrometres across. A bacterium is about 1 or 2.
+- **Cell**: A cell is the smallest part of a living being who is alive on her own. She takes in food, uses it, notices what is around her, and most cells can make new cells. *e.g.* Your skin, your muscles and your blood are all made of cells. Some living beings, like bacteria, are just one cell.
+- **Micrometre**: A micrometre is a millimetre cut into a thousand equal parts. We use it to measure cells. *e.g.* A red blood cell is about 8 micrometres across, so about 125 of them in a row fill one millimetre.
+- **Trillion**: A trillion is a million millions. We write it as 1 with 12 zeros after it. In India we can also say one lakh crore. *e.g.* A ten-year-old has about 17 trillion cells, and that's 17 lakh crore.
+- **Tissue**: A tissue is a lot of cells of one kind who sit together and do one job. *e.g.* Muscle is a tissue and fat is a tissue. Blood is one too, though its cells float about in a liquid.
+- **Sample**: A sample is a small part that you count or measure, so that you can work out the whole. *e.g.* You count the chana in one spoon. That spoonful is your sample of the whole tumbler.
+- **Estimate**: An estimate is an answer that you work out from a sample or a measurement, when you can't count everything. It's more than a guess, because you can show how you got it. *e.g.* About 17 trillion cells in a ten-year-old is an estimate. Nobody counted them one by one.
+- **Red blood cell**: A red blood cell is a small cell with a dent on both sides, who carries oxygen in your blood. When she's grown up she has no nucleus. *e.g.* More than 8 out of every 10 of your own cells are red blood cells.
+- **Nucleus**: The nucleus is the part of a cell where her instructions are kept. Bacteria and grown red blood cells don't have one. *e.g.* A skin cell has a nucleus, and in it is a full copy of the instructions for your whole body.
+- **White blood cell**: White blood cells are the cells who defend your body. Some of them crawl after bacteria and swallow them. *e.g.* When you scrape your knee, white blood cells crawl to the place from your blood.
+- **Oxygen**: Oxygen is a gas in the air. Your cells use it to get energy out of food, and energy is what lets them move, grow and do their work. *e.g.* You breathe oxygen in, and your red blood cells carry it from your lungs to all the other cells.
+- **Capillary**: A capillary is the thinnest kind of blood tube. Its wall is only one cell thick, so food and oxygen can get out to the cells next to it. *e.g.* Press your fingernail and it goes pale, because you've pushed the blood out of the capillaries under it.
+- **Cell division**: Cell division is how one cell becomes two. She makes a second copy of her instructions and then splits, so each new cell gets a full copy. *e.g.* You grew from one cell to trillions by cell division.
+- **Doubling**: Doubling means becoming twice as many. When every cell in a group divides once, the number of cells doubles. *e.g.* 1 cell, then 2, then 4, then 8, then 16. That's four doublings.
+- **Cell turnover**: Cell turnover means that new cells are made all the time, in place of the ones who wear out and die. *e.g.* A grown-up makes about 25 lakh new red blood cells every second, and loses about as many.
+- **Microbe**: A microbe is a living being too small to see with your eyes alone. Most of them are just one cell. *e.g.* Bacteria and yeasts are microbes.
+- **Bacterium**: A bacterium is a living being made of one small cell, with no nucleus. When there are many we say bacteria. Most of them are about ten times smaller across than your own cells. *e.g.* The bacteria in curd are the ones who turn the milk sour and thick.
+- **Yeast**: A yeast is a fungus, a relative of mushrooms, who is only one cell. She makes new yeast cells by growing a small bud, which comes off. *e.g.* Bread rises because yeast cells in the dough eat sugar and give off gas.
+- **Virus**: A virus is much smaller than a bacterium. She has instructions but no cell of her own, and she can only be copied inside someone else's cell. *e.g.* There are viruses who get into bacteria and many kinds of them are in your gut.
+- **Microbiome**: Your microbiome is all the microbes who live on your body and in it. They're mostly bacteria, and there are also yeasts, viruses and others. *e.g.* The bacteria in your gut, on your skin and on your teeth all belong to your microbiome.
+- **Large intestine**: The large intestine is the last, wide part of the long tube that your food travels through. What your body couldn't digest ends up there, and most of your microbes live in it. *e.g.* The fibre from a banana goes all the way to your large intestine, and bacteria there feed on it.
+- **Fibre**: Fibre is the part of plant food that your own body can't break down. Many gut bacteria can. *e.g.* Ragi, dal, beans, bananas and guavas have a lot of fibre.
+- **Germ-free**: A germ-free animal has been raised in a sealed chamber with no microbes at all. *e.g.* Scientists compare germ-free mice with ordinary mice, to find out what microbes do for a body.
+- **Saliva**: Saliva is the watery liquid in your mouth. It helps you chew and swallow, and bacteria in your mouth take food from it too. *e.g.* When you smell something you love to eat, more saliva comes into your mouth.
+- **Plaque**: Plaque is the soft, sticky coat that grows on teeth. It's made of living bacteria and the glue they make. *e.g.* The furry feeling on your teeth in the morning is plaque.
+- **Biofilm**: A biofilm is a layer of microbes who stick to a surface and to each other, in a slime that they make themselves. *e.g.* The coat on your teeth is a biofilm, and so is the slippery layer inside a water bottle that's only rinsed.
+- **Acid**: An acid is a sour kind of substance. Lemon juice has one in it. Strong enough acid can slowly dissolve hard things like tooth or chalk. *e.g.* Bacteria on your teeth make acid out of sugar.
+- **Organism**: An organism is one whole living being. *e.g.* A mango tree is an organism, a crow is one, and a single bacterium is one too.
+- **Holobiont**: Holobiont is the word some biologists use for a body together with all the microbes who live with it, counted as one unit. *e.g.* They would say that you and your gut bacteria make one holobiont.
+- **Atom**: Atoms are the extremely tiny bits that everything is made of, water and air and stone and you. *e.g.* One of your cells is built from about a hundred trillion atoms.
 
 ## Explanations
-### How many cells are in you · *defined*
-**Definition:** A ten-year-old child is made of about 17 trillion cells. A grown-up is made of about 30 to 36 trillion. These numbers are estimates, not counts.
+### What you're made of · *defined*
+**Definition:** A body is made of living parts called cells. A ten-year-old has about 17 trillion of them, and a grown-up has about 30 to 36 trillion.
 
-Nobody can count a trillion of anything one by one. If you counted one cell every second without stopping, 17 trillion cells would take more than 500,000 years. So scientists use samples. They take one kind of tissue, such as blood, liver or fat. They measure how much of it a body has, and how many cells are in one small measured piece. Then they multiply, and add up all the tissues. In 2013 Eva Bianconi and her team in Italy did this organ by organ and got about 37 trillion for a grown-up. In 2023 a team led by Ian Hatton used over 400 kinds of cell and got about 36 trillion for a man of 70 kilograms, 28 trillion for a woman of 60 kilograms and 17 trillion for a child of ten. The numbers differ because bodies differ in size, and because every sample has some error. That is normal for an estimate, and honest scientists say so.
-- e.g. One drop of blood, the size of a pinhead, holds about 5 million red blood cells. Labs count a tiny measured sample and multiply.
-- e.g. In Count Without Counting, you count the chana in one spoonful and work out the tumbler. Scientists count cells in the same way.
-- e.g. 17 trillion is 17,000,000,000,000. In the Indian system that is 17 lakh crore.
+Look at the tip of your finger. It looks like one smooth thing, but if you could zoom in far enough, you'd see that it's made of tiny living parts packed close together. Each of them is called a cell. Your skin is made of cells, and so are your muscles, your bones, your brain and your blood.
+
+How small is a cell? Take one millimetre on your ruler, the gap between two small lines, and imagine it cut into a thousand equal parts. One of these parts is a micrometre, and that's what we measure cells with. A red blood cell, the kind that makes your blood red, is about 8 micrometres across. So about 125 of them in a row fill that one millimetre.
+
+So how many cells are in you? If you're about ten years old, you have about 17 trillion. A grown-up has more, about 30 to 36 trillion. A trillion is a million millions, and we write it as 1 with 12 zeros after it. In India we can also call it one lakh crore.
+
+It's hard to feel how big that is, so let's count. Say you count one cell every second, and you never stop, not even to sleep. You reach a million in about 12 days. A billion, which is a thousand millions, takes you about 32 years. And for your 17 trillion cells you would need more than 5 lakh years. So nobody can have counted them. How do we know the number then?
+- e.g. 17 trillion is 17,000,000,000,000. In words we can say 17 lakh crore.
+- e.g. A human egg cell is about a tenth of a millimetre across. She is one of the few cells in a body that sharp eyes can just see.
+### How to count what nobody can count · *defined*
+**Definition:** Scientists count the cells in a small measured sample and multiply by how much of that tissue a body has. The answer is an estimate.
+
+Think of a tumbler full of chana. How many are in it? You could count all of them, if you have the time. But you could also count the chana in one spoon, find out how many spoons fill the tumbler, and multiply. The spoonful that you count is called a sample, and the answer that you work out from it is called an estimate.
+
+Scientists do the same with a body. Cells of one kind sit together in a tissue, like muscle or fat, and blood is a tissue too. So they take a tiny measured bit of one tissue, count the cells in it under a microscope, and multiply by how much of that tissue the body has.
+
+Let's do it for blood. A drop of blood as small as a pinhead (one cubic millimetre, a tiny cube that's one millimetre on each side) has about 5 million red blood cells in it. That was counted under a microscope. A grown-up has about 5 litres of blood, and that's 5 million of these tiny drops. So we multiply 5 million by 5 million, and we get 25 trillion red blood cells.
+
+Then they do it for all the other tissues and add everything up. In 2013 Eva Bianconi and her team in Italy went through the body organ by organ and got about 37 trillion cells for a grown-up. Ten years later a team led by Ian Hatton looked at about 400 kinds of cells. They got about 36 trillion for a man of 70 kilograms, 28 trillion for a woman of 60 kilograms, and 17 trillion for a child of ten.
+
+Why don't these numbers agree? People come in different sizes, and no sample is exactly like all the rest of the body, so every estimate is off by a little. But different teams worked with different samples and still came close to each other. That's why we can trust the rough size, and why it would be wrong to say that you have exactly 17 trillion.
+- e.g. A blood test does just this. A machine counts the red blood cells in a tiny measured bit of your blood, and the report says how many millions there are in one cubic millimetre.
+- e.g. People who look after forests count tigers this way too. Cameras watch some parts of the forest, and from those they work out how many live in all of it.
+### Which kind of cell you have the most of · *defined*
+**Definition:** About 84 out of every 100 of your own cells are red blood cells. Most of your weight comes from muscle and fat.
+
+If you had to guess which kind of cell you have the most of, would you say skin, or maybe muscle? It's neither. Out of every 100 cells of your own, about 84 are red blood cells.
+
+About 5 more in every 100 are platelets, the ones who help a cut to stop bleeding. Platelets are small pieces that come off a much bigger cell, and they have no nucleus, so some scientists don't count them as full cells. All your other cells together, from muscle, fat, skin, bone, brain and everything else, are only about 11 in every 100.
+
+But then why aren't you mostly blood? Because red blood cells are very small. One muscle cell or fat cell can take up thousands of times as much space as one red blood cell. So if you count, you're mostly red blood cells, and if you put everything on a weighing scale, you're mostly muscle, fat and bone.
+
+How many kinds of cells are there in all? Older books say about 200. Newer studies can read which instructions each cell is using at the moment, and with that they find many more kinds. But how different do two cells have to be before we call them two kinds? Scientists haven't agreed on that yet, so there's no final number.
+- e.g. A nerve cell that goes from the bottom of your spine to your big toe is one single cell, and she's about as long as your leg.
+- e.g. About 11 in every 100 may sound like very few, but 11 out of every 100 of your 17 trillion is still nearly 2 trillion cells.
 ### Each of your cells is alive · *defined*
-**Definition:** Every cell in your body is a living being. She takes in food and oxygen, releases energy, gets rid of waste, senses signals and answers them.
+**Definition:** Every cell takes in food and oxygen, uses them, gets rid of waste, and senses what is around her and answers it. Cells can go on living outside a body.
 
-It is easy to think of cells as bricks, because pictures show them packed in rows. But a brick does nothing, and a cell is busy every second. How do we know each one is alive on her own? One piece of evidence is that cells taken from a body can go on living in a dish, if they are kept warm and fed. Heart muscle cells in a dish keep beating. Another piece of evidence is that some cells travel alone. A white blood cell called a neutrophil crawls between other cells. When she senses chemicals that bacteria give off, she turns and follows them, and swallows the bacterium when she catches up. David Rogers filmed this under a microscope in the 1950s. Cells sense and decide. Some scientists prefer to say that a cell only reacts to chemicals, and that 'decide' is too strong a word. Because each cell is alive, each one needs food and oxygen all the time. That is why thin blood tubes called capillaries run within about a hair's width of nearly every cell.
-- e.g. Press on your thumbnail. The pink goes pale and comes back in about two seconds. That pink is blood on the way to feed living cells.
-- e.g. Sit on your foot for too long and it goes numb. Its nerve cells were squeezed and short of blood, and they stopped sending signals properly.
-- e.g. Skin cells from one person can be grown in a dish into sheets of new skin for burns.
-- **Most cell biologists:** A cell senses chemicals with special parts on her skin, and those parts switch other parts on and off. The cell changes direction as a result. They describe this as a response, and many would not call it a decision.
-- **Scientists who study how cells behave, such as Dennis Bray:** A cell takes in many signals at once, weighs them and acts. That is what deciding means, even when it is done with chemicals and not with a brain.
-### The kinds of cells in you, by number · *defined*
-**Definition:** Your body has several hundred kinds of cell. By number, most of them are red blood cells.
+In many pictures the cells sit in neat rows, like bricks in a wall. But a brick does nothing, and a cell is busy the whole time. She takes in food, gets energy out of it, sends out what she doesn't need, and notices what is going on around her. So we say that she is alive.
 
-Ask most people which cells they have the most of, and they say skin or muscle. In fact about 84 out of every 100 of your own cells are red blood cells. They are very small, and there are about 5 million in a drop of blood the size of a pinhead. About 5 more in every 100 are platelets, which help blood to clot. Platelets are small pieces of a larger cell, with no nucleus, so some scientists do not count them as full cells. All your muscle cells, fat cells, nerve cells, skin cells and bone cells together make up only a few in every 100. Yet muscle and fat make up most of your weight, because each muscle cell or fat cell is thousands of times bigger than a red blood cell. Old books say there are about 200 kinds of cell. Newer studies read which instructions each cell is using, and they find many more kinds. Scientists do not yet agree on how different two cells must be to count as two kinds.
-- e.g. A red blood cell is about 8 micrometres across. About 125 of them in a row would measure one millimetre.
-- e.g. A nerve cell that runs from the bottom of your spine to your big toe is one single cell, about as long as your leg.
-- e.g. A human egg cell is about a tenth of a millimetre across. It is one of the few human cells that sharp eyes can just see.
-### A body grows by making more cells · *defined*
-**Definition:** A living body grows bigger mainly by making more cells through cell division. The cells themselves stay about the same size.
+But is she alive on her own, or only because she's a part of you? People have tested this. They took a few cells out of a body, put them in a dish, and kept them warm and fed. The cells went on living there, and many kinds went on dividing too. Heart muscle cells even go on beating in the dish, though there's no heart around them any more.
 
-You began as one cell, a fertilised egg. That cell divided into 2, the 2 into 4, the 4 into 8. This is called doubling. Doubling grows very fast. After 10 doublings there are about a thousand cells, after 20 about a million, after 30 about a billion, and after 40 about a trillion. Just 44 doublings would be enough to make 17 trillion. So why does growing up take years and not 44 days? Because real cells do not all keep dividing. Most cells take up a job, such as nerve or muscle, and then divide rarely or never. Many cells die and are replaced on the way. Each division also needs food to build the new cell from. How do we know that growing means more cells, and not bigger cells? Compare animals. A cell from a mouse, a human and an elephant are close to the same size. The elephant is bigger because she has far more cells. There are exceptions. Fat cells swell when they store more fat, and muscle cells grow thicker with exercise.
-- e.g. A newborn baby has roughly one to two trillion cells, going by body weight. A ten-year-old has about 17 trillion.
-- e.g. In Count the Doublings, you double on a calculator until you pass 17 trillion, and count the steps.
-- e.g. A banyan grows from a seed smaller than a mustard seed to a tree that covers a field, by adding cells.
-### Staying the same size: new cells in, old cells out · *defined*
-**Definition:** A grown body makes about 330 billion new cells every day and loses about the same number. So it stays the same size.
+Some of your cells also travel about alone. When you get a cut, bacteria may come in through it (they're tiny living beings, each made of one single cell), and they give off certain chemicals. A white blood cell, one of the cells who defend your body, senses these chemicals and crawls towards the place where they're strongest. If the bacterium turns, she turns as well, and when she catches up she swallows her. David Rogers filmed this through a microscope in the 1950s, and the film is in the videos of this lesson.
 
-In 2021 Ron Sender and Ron Milo added up how fast each kind of cell is replaced. Their total was about 330 billion cells a day, or nearly 4 million every second. Most of these are blood cells and cells that line the gut. Why those? Red blood cells are squeezed through thin capillaries for about four months, with no nucleus to help them repair themselves, and they wear out. Gut lining cells are rubbed by food and bathed in strong juices, and they last only a few days. A growing child makes a little more than they lose, so the number of cells goes up. In a grown-up the two are equal. If a group of cells makes more than it should, the result is a lump, and some lumps are cancers. If the body makes too few red blood cells, the person becomes pale and tired. This is called anaemia, and it is common in India when food has too little iron. So a steady body is a balance that is kept up every second.
-- e.g. The dust on a shelf at home is partly flakes of dead skin cells that people have shed.
-- e.g. A person who gives blood makes the red blood cells again within a few weeks.
-- e.g. Your fingernail grows about 3 millimetres a month, because cells at its root keep dividing.
-### The cells in you that are not yours · *defined*
-**Definition:** A grown-up body carries about 38 trillion bacteria, which is about as many as its own cells. Together they weigh only about 200 grams.
+So did the white blood cell decide to chase? Some scientists say yes and others say that's too strong a word. Both views are below. What would you say?
+- e.g. Skin cells from one person can be grown in a dish into sheets of new skin, and doctors use these to cover bad burns.
+- e.g. The dead skin cells that come off when you scrub yourself in the bath were alive a few weeks ago.
+- **Most cell biologists:** The cell has parts on her outside that fit the chemicals, like a hand in a glove. When they meet, these parts switch on other parts inside her, and she crawls that way. We can follow this step by step, and there's no step where somebody decides, so they'd call it an answer to a signal.
+- **Dennis Bray and others who study how cells behave:** A cell gets many signals at the same moment, some pulling her one way and some another. She puts them together and does one thing. A brain does that too, with nerve cells in place of chemicals. So they ask why we should call it deciding in one case and not in the other.
+### Every cell has to be fed · *defined*
+**Definition:** Blood brings food and oxygen to every part of the body. The thinnest blood tubes, the capillaries, pass very close to nearly every cell.
 
-These bacteria are not an illness. They live on every healthy person. Nearly all of them live in the large intestine, the last wide part of the food tube. The rest live on the skin, in the mouth and nose, and in a few other places. Blood, muscles and the brain normally have none. How can 38 trillion beings weigh only as much as a glass of water? Because a bacterium is about ten times smaller across than one of your cells. That makes her about a thousand times smaller in volume. Bacteria are not the only residents. Yeasts and other fungi live on you too, and so do other single-celled beings called archaea. There are also many viruses, most of which live on your bacteria and not on you. Tiny eight-legged mites live in the hair roots on almost every grown-up's face. The number of bacteria changes through the day. Each time a person passes stool, they lose a large share of their gut bacteria, and the rest multiply again.
-- e.g. A piece of plaque the size of a pinhead holds about 100 million bacteria.
-- e.g. One teaspoon of fresh curd holds many millions of living bacteria. They pass through your gut, and a few kinds may stay for a while.
-- e.g. The smell of a sweaty shirt is made by skin bacteria feeding on sweat. Fresh sweat has almost no smell.
-### What your microbes do for you, and what you do for them · *defined*
-**Definition:** Your body gives its microbes warmth, water and food. In return many of them digest food you cannot, make some vitamins, and keep harmful microbes out.
+If every cell is alive, then every cell needs food and oxygen (the gas in the air that we need), all day and all night. But a cell in your big toe has no mouth and can't breathe. So how does she get them?
 
-Your own cells make no tools for breaking down most plant fibre. Bacteria in the large intestine do. They break fibre into small molecules called short-chain fatty acids. The cells that line your large intestine take most of their energy from one of these. Gut bacteria also make part of the vitamin K that helps your blood to clot. On the skin and in the gut, the resident microbes take up the space and the food. A harmful microbe who arrives finds it hard to settle. How do we know all this? From germ-free mice, raised with no microbes at all. Such mice must eat more food to keep the same weight. Their defences against infection develop poorly, and they need extra vitamin K in their feed. The microbes are not doing us a kindness. They are feeding themselves, and what they leave over is useful to us. Some of the same bacteria cause illness if they get into the blood through a wound. So where a microbe is matters as much as who she is.
-- e.g. A mother's milk contains special sugars that her baby has no way to digest. They feed helpful bacteria in the baby's gut.
-- e.g. After a course of antibiotic medicine, some people get a loose stomach, because many gut bacteria were killed along with the harmful ones.
-- e.g. Idli, dosa, curd, kanji and dhokla are made by microbes, and each brings living microbes or the things they made into your gut.
+The blood brings them. Your heart pushes blood into a big tube, and that tube branches into thinner ones, and those into thinner ones again, like a tree. The very thinnest are called capillaries. They're so narrow that the red blood cells have to go through one behind the other.
+
+The wall of a capillary is only one cell thick. So oxygen and food can get out through it and spread to the cells close by, and the waste from the cells can get in and be carried away.
+
+But food and oxygen don't get far this way, only about as far as a hair is thick. A cell who was far from every capillary would starve. So the body has capillaries nearly everywhere, and hardly any of your cells is further from one than the thickness of a hair.
+- e.g. Press on your thumbnail and it goes pale, because you're pushing the blood out of the capillaries under it. Let go and the pink comes back.
+- e.g. If you sit on your foot for long, it goes numb. The nerves in it were pressed and got too little blood, and they couldn't send their signals properly.
+- e.g. The clear front of your eye has no blood tubes at all, because they would be in the way when you look. Its cells take oxygen from the air, through the tears that keep the eye wet.
+### One, two, four: how you grew · *defined*
+**Definition:** One cell becomes two by cell division. When all the cells in a group divide once, their number doubles, and 44 doublings take you from one cell past 17 trillion.
+
+You began as one cell. She was about a tenth of a millimetre across, a speck that you could only just see. In her was one full set of instructions for building you.
+
+She made a second copy of these instructions, and then she split in the middle, so there were two cells and each had a full set. This is called cell division. Then the two divided and there were four, and then eight, and then sixteen.
+
+Every time all of them divide once, there are twice as many as before. That's called doubling, and it starts slowly and then gets big very fast. After 10 doublings there are about a thousand cells. Ten more doublings make each of that thousand into a thousand, so now it's a million. After 30 it's about a billion, and after 40 about a trillion.
+
+From there it takes only a few more. One trillion becomes 2, then 4, then 8, then about 17 and a half trillion, and that's more than all the cells in you. So 44 doublings are enough to get from one cell to a whole ten-year-old.
+- e.g. The bacteria on your teeth and in curd also become more by dividing, and so do the yeast cells in bread dough.
+- e.g. A banyan begins as a seed smaller than a mustard seed. She becomes a tree who can shade a whole field, and she does it by making more cells.
+### Why growing takes years · *defined*
+**Definition:** Most cells stop dividing when they take up a job, and every new cell has to be built from food. A body gets bigger mainly by having more cells.
+
+If 44 doublings are enough, and each cell divided once a day, you would have been as big as you are now after 44 days. But it took you about ten years! So the sum leaves something out.
+
+In the sum every cell goes on dividing. In you, most cells take up a job after a while, like being a nerve cell or a muscle cell, and after that they divide rarely or never. Many cells also die on the way, and the ones who take their place don't make you any bigger. And a new cell has to be built from something, and that's the food you eat, so you can't grow faster than you can eat and digest.
+
+Here's another doubt. Did you grow because you got more cells, or because each cell got bigger? One way to find out is to compare a small animal with a very big one. A red blood cell of a mouse is about 6 micrometres across, yours is about 8, and an elephant's is about 9. An elephant weighs more than a lakh times as much as a mouse, and still her cell is only a little bigger. So she must have a great many more of them.
+
+It isn't true for every kind of cell, though. Your muscle cells do get longer and thicker while you grow, and fat cells swell when they store more fat.
+- e.g. A newborn baby weighs about 3 kilograms and has roughly one and a half trillion cells. By ten there are about ten times as many.
+### Staying the same size · *defined*
+**Definition:** A grown-up's body makes about 330 billion new cells every day and loses about as many, so it stays the same size.
+
+A grown-up doesn't get any taller. So have their cells stopped dividing? Not at all. Every day about 330 billion new cells are made in a grown-up, and that's nearly 4 million in every second. Ron Sender and Ron Milo worked this out in 2021, from how many cells of each kind a body has and how long each kind lives.
+
+Then why doesn't a grown-up get bigger and bigger? Because about the same number of cells die every day. It's like a bucket with a hole in it, under a tap. If as much water runs out as comes in, the water stays at the same height, though it's new water all the time. In a child a little more comes in than goes out, and so the child grows.
+
+Most of these new cells are blood cells, and cells from the lining of the gut (the gut is the long tube that food travels through). A red blood cell gets squeezed through thin capillaries again and again, and she has no nucleus, so she can't repair herself well. After about four months she's worn out. The cells lining the gut get rubbed by food and sit in strong juices, and they last only a few days.
+
+But most of the nerve cells in your brain are never replaced. They're as old as you are, and they stay with you all your life.
+
+What happens if the two sides don't match? If some cells go on making more when they shouldn't, they become a lump, and some lumps are cancer. And if too few red blood cells are made, a person gets pale and tired. That's called anaemia. It's common in India, and one big reason is food with too little iron, because red blood cells need iron to carry oxygen.
+- e.g. Some of the dust on a shelf at home is flakes of dead skin cells.
+- e.g. Someone who gives blood has made the red blood cells again after some weeks.
+- e.g. Your fingernail grows about 3 millimetres in a month, because the cells at its root go on dividing.
+### The cells in you who aren't yours · *defined*
+**Definition:** A grown-up carries about 38 trillion bacteria, about as many as their own cells.
+
+All the cells we've talked about so far came from your very first cell, so they're yours. But there are other cells living in you and on you who came from outside. Most of them are bacteria.
+
+A bacterium is one whole living being, and she's made of just one cell. She's much smaller than your cells, about 1 micrometre across, and she has no nucleus. Her instructions lie loose inside her. She has her own instructions, different from yours, and she feeds and divides for herself.
+
+How many are there? A grown-up has about 38 trillion of them, next to about 30 trillion cells of their own. So it's about one for one. That's an estimate too, and it was made with a sample and a multiplication, like the one for your own cells.
+
+Does that mean you're ill? No, they're there in every healthy person, and you've had them since you were a baby. All the microbes who live with you, taken together, are called your microbiome. (A microbe is any living being who's too small to see.)
+
+Bacteria aren't the only ones. There are also yeasts, who are relatives of mushrooms, and a great many viruses, most of whom get into your bacteria and not into you. And nearly every grown-up has tiny mites with eight legs living in the hair roots of their face. You need a microscope to see them, and hardly anybody ever notices.
+- e.g. One teaspoon of fresh curd has many millions of living bacteria in it. Most of them only pass through your gut.
+- e.g. A piece of the coat on your teeth, as small as a pinhead, has about 100 million bacteria in it.
+### Where they live, and why they weigh so little · *defined*
+**Definition:** Nearly all of a person's bacteria live in the large intestine. All of them together weigh only about 200 grams, because each one is about a thousand times smaller than one of your cells.
+
+Where would you live if you were a bacterium? You'd want it warm and wet, with plenty to eat. In your body that's the large intestine, the wide last part of the tube that food goes through. Nearly all your bacteria live there.
+
+Others live in your mouth and nose, and on your skin, more of them in damp places like the armpits and fewer on dry places like the front of your legs. But in your blood, your muscles and your brain there are normally none. If bacteria get in there and grow, you fall ill, and your white blood cells go after them.
+
+Now here's something strange. A grown-up's 38 trillion bacteria weigh only about 200 grams altogether, as much as a glass of water. But there are as many of them as the person's own cells, and the person weighs 60 or 70 kilograms. How can that be?
+
+It's because of their size. A cell of yours is about 10 micrometres across and a bacterium is about 1. So 10 bacteria fit along one side of your cell. But a cell also goes back and up, so you can put 10 rows behind each other, and then 10 layers on top of each other. That makes 10 times 10 times 10, and it's a thousand bacteria in the space of one single cell.
+- e.g. Sweat hardly smells when it's fresh. Bacteria on the skin feed on it, and what they make out of it is the smell of a sweaty shirt.
+- e.g. A big part of stool is bacteria. The ones who stay behind divide, and soon there are as many again.
+### What your microbes do for you · *defined*
+**Definition:** Gut bacteria break down fibre that your own body can't digest, make some of your vitamin K, and take up the space where harmful microbes might settle.
+
+Your body gives these bacteria a warm, wet home and a lot of food. Do you get anything back?
+
+When you eat dal or a banana or ragi, a part of it is fibre, and your own body can't break most of that down. It goes all the way to the large intestine, and there the bacteria do break it down. They live on it, and they leave behind small molecules (tiny bits of food) that the cells of your gut wall use. Those cells get most of their energy from what the bacteria leave.
+
+They do more than that. Some of them make vitamin K, which your blood needs so that a cut stops bleeding. And because they already take up the space and the food, a harmful microbe who comes along finds it hard to settle.
+
+How do we know it's really the bacteria who do all this? There are mice who were raised in a sealed chamber with no microbes at all, and they're called germ-free mice. They have to eat more than other mice to keep the same weight, they need extra vitamin K in their food, and they get ill more easily when a harmful microbe does come.
+
+But the bacteria aren't doing it to be kind to you, as far as anyone can tell. They feed themselves, and what's left over happens to be useful for you. And some of the same bacteria can make you very ill if they get into your blood. So it matters where a microbe is, and not only who she is.
+- e.g. A mother's milk has some sugars in it that her baby can't digest at all. Bacteria in the baby's gut feed on them.
+- e.g. Antibiotics are medicines that kill bacteria. They kill many helpful ones together with the harmful ones, and so some people get a loose stomach from them.
+- e.g. Idli, dosa, curd and kanji are all made with the help of microbes.
 ### Where your microbes came from · *defined*
-**Definition:** A baby has almost no microbes before birth. Microbes arrive during birth and in the first years, from the mother, the family, food and the places the child lives in.
+**Definition:** A baby gets her first microbes while she's being born, and more in the first years, from her mother, her family, her food and the places she lives in.
 
-The first microbes come from the mother during birth, from her skin and from her milk. More come from every person who holds the baby, from food, soil, pets and other children. By about three years old, a child's gut community looks much like a grown-up's. No two people carry exactly the same set. In 2010 Noah Fierer and his team swabbed computer keyboards. They could tell which person used which keyboard by matching the bacteria on the keys to the bacteria on the fingers. What you eat changes your community too. In 2019 a team at IISER Bhopal compared people in Bhopal and people in Kerala. The two groups ate different food, and they carried different gut bacteria. People who live in one home share more microbes with each other than with strangers. Whether a baby has any microbes at all before birth has been argued about. Most scientists now think that a healthy womb has none.
-- e.g. Twins who grow up in one home have gut microbes that are more alike than those of two strangers, but they are never identical.
-- e.g. A dog who lives in a flat shares skin bacteria with the people there.
-- e.g. A child who moves from Chennai to Shillong and eats different food will slowly carry a somewhat different gut community.
-### The coat on your teeth is a city of bacteria · *defined*
-**Definition:** Plaque is a biofilm: layers of living bacteria stuck to the tooth and to each other, inside a glue that they make.
+If these bacteria aren't from your first cell, where did they come from? Before you were born you had none, or almost none. Scientists argued about that for some years, and most of them now think that a healthy womb has no microbes in it.
 
-Within minutes of brushing, a thin film from your saliva covers each tooth. Within hours, bacteria from your saliva and tongue stick to that film. They divide, and each one's family spreads. Other kinds then stick to the first ones. By the next day there is a soft layer you can scrape off with a fingernail. If it stays for a week or two, minerals from saliva harden it into tartar, which only a dentist can remove. Where does the coat grow thickest? Along the gums and between the teeth, where the tongue, the cheeks and the brush reach least. Most plaque bacteria live quietly. The trouble begins when the coat is thick and gets sugar. Some of the bacteria turn sugar into acid, and the acid slowly dissolves the tooth under them. Brushing does not make a mouth free of bacteria, and it does not need to. It keeps the coat thin. In 1683 Antonie van Leeuwenhoek scraped the coat from his own teeth and looked at it through his lens. He saw tiny living beings moving in it, and wrote to the Royal Society in London about them. They were bacteria.
-- e.g. In the Morning Coat test, the colour sticks to plaque and shows you where the coat has grown back.
-- e.g. The slippery layer inside a steel water bottle that is only rinsed is a biofilm too.
-- e.g. A neem or babool twig, a brush and a finger with tooth powder all work in the same way, by wiping the coat off.
+The first ones came to you from your mother, while you were being born, and then from her skin and her milk. After that they came from everyone who held you, and from food, soil, animals and other children. By the time you were about three, the mix in your gut was already much like a grown-up's.
+
+Nobody else has exactly the same mix as you. In 2010 Noah Fierer and his team wiped the keys of three people's computer keyboards and looked at which bacteria were on them. From that they could tell whose keyboard it was, because the bacteria on the keys matched the ones on the person's fingers.
+
+What you eat makes a difference too. In 2019 a team from IISER Bhopal compared people in Bhopal with people in Kerala. They ate different food, and the bacteria in their guts were different as well.
+- e.g. People who live in one home share more of their microbes with each other than with strangers, and a dog who lives there shares some too.
+- e.g. Twins who grow up together have a similar mix, but it's never the same.
+### The coat on your teeth · *defined*
+**Definition:** The coat is called plaque. It's made of layers of living bacteria, stuck to the tooth and to each other in a glue that they make.
+
+Now we can find out what the furry coat on your teeth is. If you scrape a little of it off and put it under a strong microscope, you see bacteria, millions of them, packed in layers. The coat is called plaque.
+
+Brushing takes most of the bacteria away, but never all. Some are left near the gums and between the teeth, where the brush hardly reaches, and there are many more on your tongue and in your saliva. Within minutes of brushing, a very thin film from your saliva covers the clean tooth, and the bacteria can hold on to it.
+
+And now they do what living cells do. They take in food, and each of them divides into two. But what do they eat, if you're asleep? There's always some food for them in saliva. How fast do they divide? In 1983 three dental scientists, Brecx, Theilade and Attström, stuck small pieces of plastic film on people's teeth, took them off after some hours, and looked at the bacteria on them through an electron microscope. In the first 8 hours the number doubled about once in one to two hours, and later, when the coat was thicker, it went more slowly. Say it's every two hours. Then in 8 hours of sleep there are 4 doublings, and one bacterium has become 16. If a lakh of them were left on a tooth, there are about 16 lakh in the morning.
+
+They also make a sticky glue around themselves, and it holds them to the tooth and to each other. A layer of microbes in their own glue is called a biofilm. So the coat didn't fall on your teeth like dust. It grew there.
+
+The first person to see them was Antonie van Leeuwenhoek in the Netherlands, in 1683. He made his own small microscopes, and when he looked at some of the coat from between his teeth, he saw tiny living beings moving in it.
+- e.g. The slippery layer inside a water bottle that's only rinsed and never scrubbed is a biofilm too.
+- e.g. In the Morning Coat test, food colour sticks to the plaque, so you can see where it is.
+### When the coat harms your teeth · *defined*
+**Definition:** Some bacteria in the coat make acid from sugar, and the acid slowly dissolves the tooth. So we brush to keep the coat thin.
+
+If bacteria live in every healthy mouth, why do we brush them off? Most of them do no harm. But it's different when the coat gets thick and sugar comes along.
+
+Some of the bacteria take in sugar and make acid out of it, and the acid slowly dissolves the hard part of the tooth under them. Your saliva can wash acid away and repair a little, if it gets some hours to do it. But if you eat sweet things again and again through the day, the acid hardly stops, and after some months there can be a hole.
+
+A thick coat next to the gums also makes them sore, and then they bleed easily. And if the coat stays on for days or weeks, minerals from your saliva (the same kind of stuff that stones are made of) turn it into a hard crust called tartar. You can't brush that off, only a dentist can remove it.
+
+So brush twice a day with a toothpaste that has fluoride in it, which makes the tooth harder for acid to dissolve. Get to the edge of the gums and between the teeth, because that's where most of the coat is. You won't get rid of all the bacteria and you don't have to. If a tooth hurts, or you can see a dark spot or a hole, tell a grown-up and go to a dentist, because a hole doesn't close again by itself.
+- e.g. People also clean their teeth with a neem or babool twig. It works mainly by rubbing the coat off, like a brush does.
 ### Are you one living being or many? · *debated*
-You are built from cells who each live, and you carry about as many microbe cells as your own. So is a person one living being, or a community? Scientists and philosophers give different answers, and the evidence does not settle it.
-- e.g. A lichen on a tree trunk looks like one being. It is a fungus and an alga, and often a yeast as well, living as one body.
-- e.g. A coral is an animal with algae living inside her cells. Without the algae she turns white and may starve.
-- e.g. A termite has no way to digest wood without the microbes in her gut.
-- **Lynn Margulis, and biologists who use her word 'holobiont':** A body and all its microbes live, eat and fall ill together, so they should be studied as one unit. Even your own cells are a team, because the mitochondria in them began as bacteria.
-- **Biologists such as Nancy Moran and Daniel Sloan:** You are one organism who has many residents. Your own cells all carry the same instructions and come from one fertilised egg. The microbes have their own instructions and their own interests, and some harm you when they get the chance.
-- **Many doctors who study the body's defences:** The body treats its microbes as neighbours to be managed. It feeds them, keeps them on the surfaces, and attacks any that cross into the blood. That looks like a border between two sides who mostly get on.
-### Down to atoms, and out to the whole Earth · *defined*
-**Definition:** One of your cells is built from about a hundred trillion atoms. On Earth as a whole, most living beings are single cells.
+You're made of trillions of cells who are each alive, and you carry about as many bacteria as cells of your own. So when you say 'I', who is that? Is it one living being, or a whole crowd of them?
 
-There are more atoms in one of your cells than there are cells in your whole body. Those atoms do not stay. The water, the food and the air you take in bring new atoms, and old ones leave in your breath, sweat and urine. So a cell is more like a pattern that is kept up than a fixed lump of matter. Now look outwards. Your body has about a hundred times as many cells as there are stars in our galaxy, the Milky Way. And you are one animal among many. Scientists estimate that the Earth holds about a million trillion trillion bacteria, which is 1 followed by 30 zeros. In 2018 Yinon Bar-On, Rob Phillips and Ron Milo worked out the weight of all life. All the bacteria on Earth together weigh about 35 times as much as all the animals together. Plants weigh the most of all. Life on Earth has been single cells for most of its history, and by number it still is.
-- e.g. A teaspoon of good garden soil holds more bacteria than there are people in India.
-- e.g. A carbon atom in a cell of your fingertip may have been in a rice plant in Thanjavur last year, and in the air before that.
-- e.g. Bacteria live in hot springs, in Antarctic ice, in clouds and in rock deep under the sea floor.
+One whole living being is called an organism. A mango tree is one, a crow is one, and a single bacterium is one. What makes you one? You could say it's because all your own cells came from one first cell and have the same instructions. Then your bacteria are somebody else. Or you could say it's because all the parts live together and need each other. Then the bacteria belong to you as well.
+
+Scientists agree on the facts here, like how many bacteria there are and what they do. What they don't agree on is how to count. So have a look at the views below, and see which one you would stand up for.
+- e.g. The grey-green crust on a tree trunk is a lichen. It looks like one being, but it's a fungus and tiny green algae living together.
+- e.g. A coral is an animal with algae living inside her cells. If she loses them she turns white, and she may starve.
+- e.g. Termites eat wood, but without the microbes in their gut they couldn't digest it.
+- **Lynn Margulis, and biologists who use the word 'holobiont':** A body and its microbes eat together, live together and fall ill together, so we should study them as one unit, and they call that unit a holobiont. They add that even your own cells are a team. The mitochondria, the small parts in a cell that give her energy, were once bacteria living free.
+- **Biologists such as Nancy Moran and Daniel Sloan:** You are one organism and you have many residents. Your own cells all came from one first cell and have the same instructions. The bacteria have their own instructions and look after themselves, many of them could live in another person, and some harm you when they get the chance.
+- **Doctors who study how the body defends itself:** Look at what the body does. It feeds the bacteria and lets them live on its surfaces, and if they cross into the blood it attacks them. So to them it's like having neighbours, with a fence between.
+### Down to the atoms · *defined*
+**Definition:** One of your cells is built from about a hundred trillion atoms, and these atoms are always being exchanged.
+
+We've gone from you down to your cells. What if we go further, into one single cell? She's built from atoms, the extremely tiny bits that everything is made of, water and air and stone too. There are about a hundred trillion atoms in one of your cells. So there are more atoms in one cell than there are cells in all of you.
+
+And they don't stay. You eat, drink and breathe, and new atoms come in and are built into your cells. Old ones leave with your breath, your sweat and your urine. So a cell goes on being herself while the atoms in her change, a bit like a river, which stays the same river though the water in it is always new.
+- e.g. A carbon atom in your fingertip may have been in a rice plant in Thanjavur last year, and before that in the air.
+### Out to the whole Earth · *defined*
+**Definition:** By number, most living beings on Earth are single cells. All bacteria together weigh about 35 times as much as all animals together.
+
+Now let's go the other way, out from your body. In our galaxy, the big group of stars that our Sun belongs to, there are somewhere between 100 and 400 billion stars. So you have about a hundred times as many cells as there are stars in it.
+
+You're one animal among very many. And how many bacteria are there on the whole Earth? People have taken samples from soil, from the sea and from deep rock, and they multiplied. They got about 1 with 30 zeros after it. That's a million trillion trillion.
+
+Yinon Bar-On, Rob Phillips and Ron Milo worked out in 2018 how much all life weighs. All the bacteria together weigh about 35 times as much as all the animals together, with the whales, the cows, the insects and us. Plants weigh the most of all.
+
+For most of the time that there has been life on Earth, there were only single cells. By number it's still like that today. Big bodies like ours, made of many cells, came late.
+- e.g. One teaspoon of good garden soil can have as many as a billion bacteria in it. That's not far from the number of people in India.
+- e.g. Bacteria live in hot springs, in the ice of Antarctica, in clouds, and in rock deep under the sea floor.
 ### Do your gut microbes change how you feel? · *idea*
-This is a new field, and scientists only have early ideas. Gut bacteria make chemicals, and some of these act on nerves. A long nerve, the vagus nerve, carries signals from the gut to the brain. In experiments, germ-free mice behave differently from ordinary mice, and they change when they are given microbes. In people, the evidence is much weaker. Some studies find that people with low mood carry a different mix of gut bacteria. But a low mood also changes what a person eats, so nobody can yet say which comes first. It is honest to say this: gut microbes may affect mood a little, and nobody knows how much.
-- e.g. Many people feel their stomach tighten before an exam. That shows the brain signals the gut. The question is how much the gut and its microbes signal back.
-- e.g. Shops sell 'probiotic' drinks that promise a better mood. The evidence for such promises is weak so far.
+Have you felt your stomach tighten before an exam? Your brain and your gut are joined by a long nerve, the vagus nerve, and signals go along it both ways. Gut bacteria make chemicals, and some of these can act on nerves. So could your bacteria change your mood?
+
+In mice they can. Germ-free mice, who were raised without any microbes, behave differently from other mice, and when they're given microbes their behaviour changes.
+
+In people we don't know yet. Some studies found that people who feel low for a long time have a different mix of gut bacteria. But someone who feels low often eats differently, and that changes the bacteria too. So which came first? To find out, you would have to change only the bacteria and nothing else, and then see if the mood changes. A few such tests have been done, they were small, and they don't all agree.
+- e.g. Some shops sell drinks that promise a better mood from the bacteria in them. So far there isn't good evidence for that.
+- e.g. If you feel low for many days, talk to someone you trust. A drink from a shop isn't the answer to that.
 
 ## Mostly agreed
-- A human body is made of tens of trillions of cells, and every one of them came by division from one fertilised egg. *How we know:* Estimates made in different ways, by Bianconi in 2013, Sender in 2016 and Hatton in 2023, all land between 28 and 37 trillion for a grown-up. Cell division has been watched directly since the 1850s.
-- Each cell is alive on her own. *How we know:* Cells taken from a body go on feeding, moving and dividing in a dish. White blood cells have been filmed chasing bacteria.
-- By number, most of your own cells are red blood cells. *How we know:* A measured drop of blood can be counted under a microscope or by a machine. Multiplying by the 5 litres of blood in a grown-up gives about 25 trillion.
-- A healthy grown-up carries about as many bacterial cells as human cells. *How we know:* Sender, Fuchs and Milo (2016) multiplied the bacteria in a gram of gut contents by the measured amount the large intestine holds. They got about 38 trillion bacteria, beside 30 trillion human cells.
-- Gut microbes digest fibre that our own cells cannot, and animals with no microbes are less healthy. *How we know:* Germ-free mice need more food to keep their weight, need added vitamin K and have weak defences against infection.
-- Plaque is made of living bacteria who multiply on the teeth. *How we know:* Leeuwenhoek saw them moving in 1683. Dyes that stick to plaque show it growing back within a day of brushing.
+- Every cell in a body came by division from one first cell. *How we know:* Cell division has been watched under microscopes since the 1800s. And when the instructions in cells from many parts of one body are read, they're nearly the same everywhere.
+- A grown-up has tens of trillions of cells. *How we know:* Three teams worked it out in different ways, in 2013, 2016 and 2023, and all their answers are between 28 and 37 trillion.
+- Single cells can live on their own, outside the body they came from. *How we know:* Cells from Henrietta Lacks, an American woman who died in 1951, are still dividing in laboratories today. They were taken without asking her, and her family heard of it only many years later.
+- A healthy grown-up carries about as many bacteria as cells of their own. *How we know:* One gram of what is in the large intestine was found to have about 100 billion bacteria. The large intestine holds about 400 grams, and that makes about 40 trillion.
+- Animals with no microbes are less healthy. *How we know:* Germ-free mice need about a third more food to keep their weight, they need added vitamin K, and their defences are weak.
+- Plaque grows, because the bacteria in it divide. *How we know:* In 1983 scientists stuck small films on people's teeth and studied the bacteria on them after 4, 8 and 24 hours. In the first 8 hours their number doubled about once in one to two hours.
 
 ## How we found out
-**Thomas Luckey and Dwayne Savage, who made and spread the first estimate. Eva Bianconi and her team, who counted human cells organ by organ. Judah Rosner, who questioned the number. Ron Sender, Shai Fuchs and Ron Milo, who worked it out again., The first estimate was made in 1972 and became 'ten to one' in 1977. It was corrected in 2016..** In 1972 an American scientist, Thomas Luckey, wanted to know how many bacteria live in a person. He could not count them, so he estimated. One gram of gut contents holds about 100 billion bacteria. He took the gut to hold about 1,000 grams. That gave 100 trillion bacteria. In 1977 Dwayne Savage set this beside a rough figure of 10 trillion human cells. So people said that microbes outnumber our own cells ten to one. The number was printed in books and shown in museums for about forty years. Hardly anyone checked where it came from. In 2014 Judah Rosner wrote that the number was very rough. In 2016 Ron Sender, Shai Fuchs and Ron Milo in Israel worked it out again. Only the large intestine is that crowded, and it holds about 400 grams, not 1,000. They also counted human cells again and got about 30 trillion. Eva Bianconi's team in Italy had got 37 trillion in 2013. The new answer was about 38 trillion bacteria to 30 trillion human cells. That is close to one to one.  
-*What people believed before:* People believed that a body has ten microbe cells for every cell of its own. The sample was fine, but it was multiplied by the wrong amount. When the true size of the large intestine was used, the answer fell to about one to one.
+**Thomas Luckey and Dwayne Savage made the first estimates. Judah Rosner asked for a check. Eva Bianconi and her team, and Ron Sender, Shai Fuchs and Ron Milo, worked the numbers out again., The first estimate is from 1972, it became 'ten to one' in 1977, and it was corrected in 2016..** In 1972 an American scientist, Thomas Luckey, wanted to know how many bacteria live in a person. He couldn't count them all, so he worked with a sample. In one gram from the large intestine there are about 100 billion bacteria. He took it that the whole gut holds about 1,000 grams and is just as crowded everywhere, and so he got 100 trillion.
+
+In 1977 Dwayne Savage put this number beside a rough figure for a person's own cells, 10 trillion. From then on people said that we have ten microbes for every cell of our own. It was printed in books and shown in museums for about forty years, and hardly anybody asked where it came from.
+
+In 2014 Judah Rosner wrote that somebody should check it. Two years later Ron Sender, Shai Fuchs and Ron Milo in Israel did. Only the large intestine is so crowded, and it holds about 400 grams, not 1,000. That makes about 38 trillion bacteria. They worked out our own cells again too and got about 30 trillion, and Eva Bianconi's team in Italy had found 37 trillion a few years before. So it isn't ten to one, it's about one for one.  
+*What people believed before:* That each of us has ten microbes for every cell of our own, which was in many good books.
 
 ## Challenging perspectives
 - **Microbe cells outnumber your own cells ten to one.** (Many books, museums and news reports from 1977 to 2016; *rejected*)  
-  For: It came from a real calculation by Thomas Luckey in 1972, and it was repeated by many respected scientists.  
-  Against: The calculation treated the whole gut as if it were as crowded as the large intestine. When Sender, Fuchs and Milo used the measured size of the large intestine in 2016, the answer fell to about 38 trillion. That is close to one to one.
-- **A clean body is a body with no bacteria on it.** (Many soap and mouthwash advertisements; *rejected*)  
-  For: Some bacteria do cause illness, and washing hands with soap before eating prevents a great deal of it.  
-  Against: No washing removes all bacteria, and the ones who live on healthy skin and in a healthy gut help to keep harmful ones out. Germ-free mice are less healthy than ordinary mice.
-- **Cells are the building blocks of the body, like bricks in a wall.** (Many school science books; *minority*)  
-  For: Cells are small units, and bodies are built up from them. Under a microscope, onion cells do look like a wall of bricks.  
-  Against: A brick is not alive and does nothing. A cell feeds, senses, answers signals and makes new cells. A body is closer to a town of living beings than to a wall.
-- **Every cell in your body is replaced every seven years.** (A popular saying; *rejected*)  
-  For: Many cells are replaced often. Gut lining cells last days, skin cells weeks and red blood cells about four months.  
-  Against: Jonas Frisen's team in Sweden, and others, dated cells using carbon atoms from atom bomb tests. Most nerve cells in the outer brain and the cells in the middle of the eye lens are as old as the person. Heart muscle cells are replaced very slowly.
+  For: It came from a real calculation that Thomas Luckey made in 1972, and many scientists repeated it in good faith.  
+  Against: The calculation took the whole gut to be as crowded as the large intestine. In 2016 Ron Sender, Shai Fuchs and Ron Milo used the real size of the large intestine and got about 38 trillion bacteria, so it's close to one for one.
+- **A clean body is a body with no bacteria on it.** (Advertisements for soap and mouthwash; *rejected*)  
+  For: Some bacteria do make us ill. Washing your hands with soap before you eat and after the toilet keeps many of those away.  
+  Against: No soap takes away all bacteria, and the ones who belong on healthy skin and in a healthy gut make it harder for harmful ones to settle. Mice with no bacteria at all are less healthy than other mice.
+- **A cell is like a brick, which sits in its place in a wall and does nothing.** (Many school science books; *rejected*)  
+  For: Cells are small, they come in large numbers, and bodies are built up from them. Onion skin under a microscope really does look like a brick wall.  
+  Against: A brick does nothing. A cell feeds, notices things, answers signals and makes new cells. Nobody lays cells in place either, because they make each other.
+- **Every cell in your body is replaced every seven years.** (People who repeat a well-known saying; *rejected*)  
+  For: Many cells are replaced often. Cells of the gut lining last some days, skin cells some weeks and red blood cells about four months.  
+  Against: Jonas Frisén's team in Sweden found a way to tell how old cells are, using a kind of carbon that atom bomb tests put into the air in the 1950s and 60s. Most nerve cells in the brain's outer part are as old as the person, and so is the middle of the eye's lens. Heart muscle cells are replaced very slowly.
 - **A person and their microbes are one single living unit, a 'holobiont'.** (Lynn Margulis and later biologists; *debated*)  
-  For: The body and its microbes feed each other and fall ill together. Some animals, such as corals and termites, die without their microbes.  
-  Against: Human gut microbes can live in other people, and many are picked up from outside in each new life. They do not pass from parent to child as reliably as a body's own cells do. So other biologists say they are residents and not parts.
+  For: The body and its microbes feed each other and fall ill together. Corals and termites die without theirs.  
+  Against: Most human gut bacteria can also live in another person, and each child picks up many of them from outside. A body's own cells are never picked up like that. So other biologists call the bacteria residents.
 - **Gut microbes control your mood.** (Some popular books and probiotic advertisements; *debated*)  
-  For: Gut bacteria make chemicals that act on nerves, and germ-free mice behave differently from ordinary mice.  
-  Against: In people the studies are small and often disagree. Mood also changes eating, so it is hard to tell cause from effect. 'Control' is far stronger than the evidence.
+  For: Gut bacteria make chemicals that act on nerves, and germ-free mice do behave differently from other mice.  
+  Against: In people the studies are small and often disagree. Mood also changes what we eat, and food changes the bacteria, so it's hard to tell which came first. 'Control' says much more than anybody has shown.
 
 ## Roots
-In the Morning Coat test, the bacteria on your teeth grew back in one night. You have learned that your body carries about as many microbe cells as cells of its own. Now we ask what that tells us about who 'you' are.
+Bacteria live on your teeth, on your skin and in your gut, and there are about as many of them as cells of your own. What does that tell you about who 'you' are?
 
-**Deep truth.** In the Morning Coat test, you brushed your teeth clean and the bacteria coat was back by morning. A grown-up carries about 38 trillion bacteria beside 30 trillion human cells. Mice raised with no microbes at all are weaker, not healthier. So your microbes are not dirt sitting on your body. They are part of how a healthy body works.  
-*Habit it breaks:* We say 'my body' as if it were made only of our own cells. We call the microbes on it germs or dirt, as if a perfectly clean body would have none. The science shows that a body with no microbes works worse.  
-*Evidence:* In the Morning Coat test the coat came back in one night, though you ate nothing. Sender, Fuchs and Milo counted about as many bacterial cells as human cells in a grown-up. Germ-free mice need more food, need added vitamin K and fight infection poorly. If your teeth showed no colour in the morning, write that down as it is and test again with stronger colour.
+**Deep truth.** A grown-up has about 38 trillion bacteria and about 30 trillion cells of their own. Mice raised without any microbes are weaker than other mice, not healthier. So the microbes in you aren't dirt that has settled on your body. They have a part in how a healthy body works.  
+*Habit it breaks:* We say 'my body' as if only our own cells were in it. We call the others germs or dirt, as if a really clean body had none of them.  
+*Evidence:* Ron Sender, Shai Fuchs and Ron Milo worked out the numbers from counted samples. Germ-free mice need more food, need extra vitamin K, and get ill more easily. And if you did the Morning Coat test, you saw that the coat comes back when you don't do anything at all.
 
-- *who am i:* You are about 17 trillion living cells who all came from one cell. You are also home to trillions of smaller living beings who joined you after you were born. When you say 'I', all of them are included.
-- *what is life:* A living being is hardly ever alone in her body. Almost every animal and plant is also a home and a food supply for other beings, and many would not survive without them.
-- *what is this world:* Your microbes came from your mother, your family, your food and the soil. So some of the world outside you now lives inside you, and does part of your body's work.
+- *who am i:* You are about 17 trillion living cells, and every one of them came from one cell. You're also a home for trillions of smaller living beings who came to you after you were born. When you say 'I', do you mean all of them?
+- *what is life:* Hardly anyone who is alive is alone in her body. Nearly every animal and every plant is also a home for others and gives them food, and many would die without them.
+- *what is this world:* Your microbes came from your mother, your family, your food and the soil. So a part of the world outside now lives inside you and does some of your body's work.
 
-You began as one cell. That cell became many cells, and the many became different from each other: blood, bone, nerve and skin. Then other beings moved in, and your body became a community. Go back far enough and your cells and your bacteria are relatives. All life on Earth comes from the same first cells, more than three and a half billion years ago. One line of their children became bacteria, and another line, much later, became animals. In you, the two lines live together again. This is what the One becoming many looks like in a body: one cell becomes many cells, and one family of life becomes many kinds who still depend on each other.
+You began as one cell. She became many, and the many became different from each other, blood and bone and nerve and skin. Then others came and moved in. If you go back far enough, your cells and your bacteria are relatives, because all life on Earth comes from the same early cells, more than three and a half billion years ago. Some of their children became the bacteria. Others, much later, became the animals. And now in you the two live together again. So one cell became the many cells of your body, and one family of life became very many kinds, and they still need each other.
 
-- **Chandogya Upanishad 6.9:** “यथा सोम्य मधु मधुकृतो निस्तिष्ठन्ति नानात्ययानां वृक्षाणां रसान्समवहारमेकतां रसं गमयन्ति / ते यथा तत्र न विवेकं लभन्तेऽमुष्याहं वृक्षस्य रसोऽस्म्यमुष्याहं वृक्षस्य रसोऽस्मीति” Uddalaka tells his son that bees gather nectar from many different trees and make it into one honey. In the honey, no drop says 'I am from this tree' or 'I am from that tree'. (Your body is made by trillions of cells of your own and trillions of bacteria. Their work ends up as one living, breathing child, and you cannot point to which part each one did.)
-- **Tattvartha Sutra 5.21:** “परस्परोपग्रहो जीवानाम्” The Jain teacher Umasvati wrote 'parasparopagraho jivanam'. It means that living beings support one another. (Your gut feeds bacteria with the fibre you cannot digest, and the bacteria feed the cells of your gut wall with what they make from it.)
-- **Walt Whitman, Song of Myself, section 51:** The poet writes: 'I am large, I contain multitudes.' He meant that one person holds many different selves. (Science found that this is true of the body in a plain way. One person holds trillions of living beings of thousands of kinds.)
+- **Chandogya Upanishad 6.9:** “यथा सोम्य मधु मधुकृतो निस्तिष्ठन्ति नानात्ययानां वृक्षाणां रसान्समवहारमेकतां रसं गमयन्ति / ते यथा तत्र न विवेकं लभन्तेऽमुष्याहं वृक्षस्य रसोऽस्म्यमुष्याहं वृक्षस्य रसोऽस्मीति” Uddalaka tells his son that bees gather nectar from many different trees and make it into one honey. In the honey, no drop says 'I am from this tree' or 'I am from that tree'. He is speaking of all living beings, who become one with Being and don't know that they have. (Trillions of your own cells and trillions of bacteria do their work in you, and what comes out of it is one child who breathes and runs and laughs. Could you say which part each one did?)
+- **Tattvartha Sutra 5.21:** “परस्परोपग्रहो जीवानाम्” The Jain teacher Umasvati wrote 'parasparopagraho jivanam'. It means that living beings support one another. (Your gut gives bacteria the fibre that you can't digest, and the bacteria feed the cells of your gut wall with what they make from it.)
+- **Walt Whitman, Song of Myself, section 51:** The poet writes: 'I am large, I contain multitudes.' He meant that there are many different selves in one person. (For the body it's true in a very plain way. In one person there are trillions of living beings, of hundreds of kinds.)
 - Science (settled): A healthy grown-up carries about as many bacterial cells as human cells.
-- Science (settled): The mitochondria inside your own cells began as free-living bacteria, so even one human cell is a partnership.
+- Science (settled): The mitochondria in your cells, the small parts that give them energy, were once bacteria living free. So even one of your cells is a team.
 - Science (debated): Some biologists say a body and its microbes should count as one living unit, a holobiont. Others say they are one host and many residents.
-- Science (open): Whether a community of cells has one awareness, or many, or how awareness arises at all. Nobody knows.
-- Other view, Many biologists, such as Nancy Moran and Daniel Sloan: You are one organism. All your own cells carry the same instructions and came from one fertilised egg. Your microbes carry their own instructions, come from outside, and would harm you if they got into your blood. They are neighbours you live well with. They are not part of you.
-- Practice, One breath for everyone (3 min): Sit still and put one hand on your belly. Breathe in slowly and feel your hand rise. The oxygen in this breath is on its way to every one of your cells. Breathe out. Now think of your last meal. Part of it is feeding your cells, and part of it is feeding the bacteria under your hand. Take five slow breaths. On each one, ask yourself quietly: who is this breath for?
-- Ask: If your microbes help to keep you well, are they part of you, or are they someone else?
-- Ask: You have never met most of the living beings in your body. Does that change what you mean when you say 'me'?
-- Ask: A cell in your finger and a bacterium in your gut share an ancestor from billions of years ago. What do you think about living together with such distant relatives?
+- Science (open): Does a community of cells have one awareness, or many? How does anyone come to be aware at all? Nobody knows.
+- Other view, Many biologists, such as Nancy Moran and Daniel Sloan: You are one organism. All your own cells have the same instructions and came from one fertilised egg. Your microbes have their own, they come from outside, and they would harm you if they got into your blood. You live well with them as neighbours, and they aren't a part of you.
+- Practice, One breath for everyone (3 min): Sit still and put one hand on your belly. Breathe in slowly and feel how your hand rises. The oxygen in this breath goes to all your cells. Breathe out. Now think of what you ate last. Some of it is feeding your cells, and some of it is feeding the bacteria under your hand. Take five slow breaths, and with each one ask yourself quietly who this breath is for.
+- Ask: If your microbes help to keep you well, are they a part of you, or are they somebody else?
+- Ask: You've never met most of the living beings in your body. Does that change what you mean when you say 'me'?
+- Ask: A cell in your finger and a bacterium in your gut had the same ancestor billions of years ago. What do you think about living together with such distant relatives?
 
 ## Deep and big questions
-- *deep:* Your teeth were clean at night and coated by morning, with no food eaten. What were the bacteria on your teeth feeding on? (hint: Think about what is always in your mouth, even when you sleep.)
-- *deep:* Just 44 doublings can make 17 trillion cells. So why did growing to your size take ten years? (hint: Do all cells keep dividing? What does each new cell have to be built from?)
-- *deep:* Most of your own cells are red blood cells with no nucleus. Most of your weight is muscle and fat. Which are you 'mostly' made of? (hint: Try answering once by counting and once by weighing.)
-- *big:* If about half the cells in your body are bacteria, what does the word 'my' mean in 'my body'? (hint: Is a home only its walls, or also the family who live in it?)
-- *big:* A mother's milk contains sugars that feed the baby's gut bacteria and not the baby. Who is the milk for? (hint: What happens to the baby if those bacteria do well?)
-- *big:* A number that was wrong, 'ten to one', was printed in good books for forty years. How can you tell a checked number from a repeated one? (hint: What would you want to know about where a number came from?)
-- *big:* Cells from a baby can stay alive in the mother's body for many years after the birth. Is a mother partly her child? (hint: Scientists found such cells in mothers 27 years after their sons were born.)
-- *deep:* A white blood cell follows a bacterium, turns when she turns, and swallows her. What would you need to see to say the cell is choosing? (hint: Could you design a test in which the cell must pick between two things?)
+- *deep:* You ate nothing all night, and still the bacteria on your teeth became more. What were they living on? (hint: Think about what is always in your mouth, also when you sleep.)
+- *deep:* 44 doublings make 17 trillion cells. So why did it take you ten years to grow this big? (hint: Do all cells go on dividing? And what is a new cell built from?)
+- *deep:* If you count, you're mostly red blood cells. If you weigh, you're mostly muscle and fat. What are you 'mostly' made of? (hint: What would you answer if you were a doctor ordering blood? And if you were carrying yourself up the stairs?)
+- *big:* About half the cells in your body are bacteria. So what do you mean when you say 'my body'? (hint: Is a home only the walls, or also the people who live in it?)
+- *big:* A mother's milk has sugars in it that only the baby's bacteria can eat. Who is the milk for? (hint: What happens to the baby if those bacteria do well?)
+- *big:* The number 'ten to one' was wrong, and it stood in good books for forty years. How can you tell if a number was checked, or only repeated? (hint: What would you like to know about how somebody got the number?)
+- *big:* Some cells of a baby can go on living in the mother's body for many years after the birth. Is the mother partly her child then? (hint: Scientists found such cells in a mother 27 years after her son was born.)
+- *deep:* A white blood cell follows a bacterium, turns when she turns, and swallows her. What would you have to see to say that the white blood cell is choosing? (hint: Can you think of a test where she has to pick one of two things?)
 
 ## Story: The Jelly That Stayed Firm
 *A true story, with imagined details. Fanny Angelina Hesse (1850 to 1934), called Lina, was real. She worked without pay as her husband Walther's laboratory helper and drew his bacteria for his papers. In 1881 she suggested agar, which she knew from making jellies, for growing bacteria. She had learned of it from a Dutch neighbour in New York who had lived in Java. Robert Koch mentioned agar in one line of his 1882 paper and did not name her. Her grandson Wolfgang Hesse told the story later. The words spoken, the two plates on the window sill and the exact day are imagined. Accounts differ on whether the Hesses were in Berlin or at home in Saxony that summer.*
 
 In the summer of 1881, Lina Hesse worked in two kitchens. One was the family kitchen, where she cooked for her husband and their children. The other was her husband's laboratory, where she cooked for bacteria.
 
-Walther Hesse was a doctor. He wanted to know what floats in the air of a schoolroom, a bedroom or a mine. He did not mean dust. He meant the living things in the air that are too small to see.
+Walther Hesse was a doctor. He wanted to know who floats about in the air of a schoolroom, a bedroom or a mine, and by that he didn't mean dust. He meant bacteria, living beings of one single cell, far too small to see.
 
-Lina's work in the laboratory had no name and no pay. She boiled the beef broth that the bacteria fed on. She washed the glass. And she drew what Walther saw through the microscope, with a pen fine enough to draw one bacterium at a time.
+Nobody paid Lina for her work in the laboratory, and it had no name. She boiled the beef broth that the bacteria fed on, she washed the glass, and she drew what Walther saw through the microscope, with a pen fine enough to draw one bacterium at a time.
 
-The trouble with bacteria was that nobody could count them. One bacterium is far too small to see. A thousand of them in a spoon of broth are still too small to see. The broth only turns cloudy when there are many millions, and by then every kind is mixed up with every other kind.
+The trouble with bacteria was counting them. You can't see one of them, and you can't see a thousand of them in a spoon of broth either. The broth only turns cloudy when there are many millions, and by then every kind is mixed up with every other kind.
 
-That winter, Walther had learned a new way from Dr Koch in Berlin. You stir gelatin into the warm broth and pour it onto a glass plate. It sets like a pudding. Then you leave the plate open to the air for a while, cover it, and wait.
+That winter, Walther had learned a new way from Dr Koch in Berlin. You stir gelatin, the stuff that makes puddings wobbly, into the warm broth and pour it onto a glass plate. It sets, and then you leave the plate open to the air for a while, cover it, and wait.
 
-'Each bacterium lands in one place,' Walther had told her. 'She cannot swim away, because the jelly holds her. So she divides where she is. One becomes two, two become four. In two days her family is a heap so big that you can see it. A dot.'
+'Each bacterium lands in one place,' Walther had told her. 'She cannot swim away, because the jelly holds her. So she divides where she is. One becomes two, two become four. In two days her family is such a big heap that you can see it as a dot.'
 
 'One dot for each bacterium that landed,' said Lina.
 
 'Yes. So we count the dots.'
 
-Lina had liked that very much. You could not see one bacterium. But you could keep her in one place and wait, and she would grow into something you could see.
+Lina had liked that very much. You couldn't see one bacterium, but you could keep her in one place and wait till there were enough of her to see.
 
 That was in winter. Now it was July, and the gelatin would not stay set.
 
@@ -224,9 +383,9 @@ Walther nodded. He had known that already, and it did not help him.
 
 Lina went back to the other kitchen to see to lunch. On the shelf by the window stood a row of her fruit jellies, red and gold, made the week before. The sun had been on them all morning.
 
-She stopped with the spoon in her hand. The jellies stood up straight. They had not run.
+She stopped with the spoon in her hand. The jellies hadn't run at all, they stood up straight.
 
-She had made jellies and puddings this way since she was a girl in New York. A Dutch neighbour had shown her family how. The neighbour had lived for years in Java, where it is hot every day of the year, and where cooks set their sweets with a dried seaweed called agar-agar. Gelatin jelly would be soup by noon in Java. Agar jelly stands firm.
+She had made jellies and puddings this way since she was a girl in New York. A Dutch neighbour had shown her family how. The neighbour had lived for years in Java, where it is hot every day of the year, and where cooks set their sweets with a dried seaweed called agar-agar. A gelatin jelly would be soup by noon in Java, but one made with agar stays firm.
 
 Lina carried a dish of red jelly into the laboratory and put it on the window sill, in full sun, next to a plate of gelatin.
 
@@ -238,393 +397,437 @@ In an hour the gelatin had run to the edge of its plate. The red jelly had not c
 
 They tried it that afternoon. The agar melted only when the broth was near boiling. Then it set into a smooth, firm sheet as it cooled. They left the plates open to the air of the room for a quarter of an hour, and covered them.
 
-Two days later, in the worst heat of the week, the plates were still firm. On each one sat small round dots, white and yellow and one pale pink. Every dot was separate from the others. Every dot stood where its first cell had landed.
+Two days later, in the worst heat of the week, the plates were still firm. On each one sat small round dots, white and yellow and one pale pink. They hadn't run into each other, and each was where its first cell had landed.
 
 Walther counted them. Lina drew them.
 
-Walther wrote to Dr Koch about the new jelly. The next year, Koch printed his famous paper on the bacterium that causes tuberculosis. One short line in it says that agar can be used in place of gelatin. It does not say whose idea that was.
+Walther wrote to Dr Koch about the new jelly. The next year, Koch printed his famous paper on the bacterium that causes tuberculosis. One short line in it says that agar can be used in place of gelatin, but not whose idea that was.
 
 Lina never asked for her name to be added, and she was never paid. She went on drawing bacteria for Walther's papers for many years.
 
 Today, laboratories all over the world still use her jelly. When a doctor in Chennai or Kochi wants to know which bacteria are living in a child's sore throat, a swab from the throat is wiped across a plate of agar. The next day there are dots. Each dot began as one living cell who stayed where she landed, and divided.
 
-**For the parent:** One bacterium is far too small to see. But she is alive, and a living cell divides. If she is held in one place, with food, her family piles up around her until it makes a dot that anyone can see. Each dot stands for one cell who landed there. That is how people count living things that are too small to see: they keep each one still, and let her multiply. It only works on ground that stays firm, and Lina Hesse knew a jelly that did.
+**For the parent:** One bacterium is far too small to see. But she's alive, and so she divides. If she can't move away and has food around her, her family piles up in that one place until there's a dot that anyone can see. So each dot stands for one cell who landed there, and if you count the dots, you've counted the cells. It only works if the jelly stays firm, and that was the thing Lina Hesse knew from her kitchen.
 
 - Ask: Why does one dot on a firm jelly tell you that one living cell landed there?
 - Ask: Why would the counting fail if the cells could drift about in a liquid?
 - Ask: A grain of sand on the same jelly would never grow into a dot. What does that tell you about the difference between a grain and a cell?
 - Ask: The idea that solved the problem came from a kitchen, not from a laboratory. Where else might useful ideas for science come from?
-- Ask: Many hands help to make a discovery. Who do you think should be named?
+- Ask: Lina, her neighbour, the cooks in Java, Walther and Dr Koch all had a part in this. Whose names would you write down?
 
 ## Games
 ### g1 · The Big Number Line (20 min)
-- **rules:** Shuffle the cards and keep them flat on the table, with the words up. Nobody looks at the backs.; Take one card from the pile and turn it over, so its number shows. This card starts the line.; Each player takes 3 cards and lays them words up. The rest stay in the pile.; On your turn, choose one of your cards. Say where in the line its number belongs, and give a reason. Then turn it over.; If you were right, the card stays in the line. If you were wrong, move it to its right place and take a new card from the pile.; The first player with no cards left wins.; Playing alone: place all the cards one by one. Count your wrong placings, and try to beat that number next time.
-- **Printable cards: 18 number cards to cut out (the number is on the back):** The cells you were made of at the very start (back: 1. You began as one fertilised egg cell.); The doublings needed to get from 1 cell to 17 trillion cells (back: 44. Doubling grows very fast.); The days one red blood cell lives (back: About 120 days, which is four months.); The bones in a grown-up's body (back: 206.); The kinds of bacteria found in human mouths (back: About 700 kinds. One mouth holds a few hundred of them.); The grains of rice in a 1 kilogram bag (back: About 50,000. You can check this by counting a sample.); The red blood cells in a drop of blood the size of a pinhead (back: About 5 million, which is 50 lakh.); The bacteria in a bit of tooth plaque the size of a pinhead (back: About 100 million, which is 10 crore.); The people in India (back: More than 140 crore, which is 1.4 billion.); The people on Earth (back: About 800 crore, which is 8 billion.); The nerve cells in one human brain (back: About 86 billion, which is 8,600 crore. Suzana Herculano-Houzel's team counted them in 2009.); The new cells a grown-up's body makes in one day (back: About 330 billion, which is 33,000 crore.); The trees on Earth (back: About 3 trillion, which is 3 lakh crore.); The cells of your own in a ten-year-old's body (back: About 17 trillion, which is 17 lakh crore.); The bacteria living on and in one grown-up (back: About 38 trillion, which is 38 lakh crore.); The atoms in one human cell (back: About 100 trillion. One cell has more atoms than your body has cells.); The ants on Earth (back: About 20,000 trillion. A team counted samples from all over the world in 2022.); The bacteria on the whole Earth (back: About 1 followed by 30 zeros. That is a million trillion trillion.)
-- **Printable score sheet: A score sheet: one row for each round, to write how many cards you placed wrongly:** Round 1; Round 2; Round 3
+- **rules:** The goal is to get rid of all your cards by putting them in the right place in the line.; Shuffle the cards and put them in a pile with the words up. Nobody looks at the backs.; Take the top card, turn it over so that its number shows, and put it in the middle of the table. The line starts with it. Smaller numbers go to its left, bigger ones to its right.; Each player takes 3 cards and lays them in front of them with the words up. The rest stay in the pile.; When it's your turn, choose one of your cards. Say between which two cards of the line it belongs, and why. Then turn it over.; If you were right, it stays in the line with its number up. If you were wrong, move it to where it belongs and take a new card from the pile.; The first player with no cards left wins. If the pile is empty and nobody is done, the one with the fewest cards wins.; Playing alone: put all the cards in the line one by one, and count how many you placed wrongly. Next time, try to have fewer.
+- **Printable cards: 18 number cards to cut out (the number is on the back):** The cells you were made of at the very start (back: 1 cell. You began as one fertilised egg cell.) [picture]; The doublings needed to get from 1 cell to 17 trillion cells (back: 44 doublings. Doubling starts slowly and then gets big very fast.) [picture]; The days one red blood cell lives (back: About 120 days, and that's four months.) [picture]; The bones in a grown-up's body (back: 206 bones in most grown-ups.) [picture]; The kinds of bacteria found in human mouths (back: About 700 kinds of bacteria. One mouth has a few hundred of them.) [picture]; The grains of rice in a 1 kilogram bag (back: About 50,000 grains of rice. You can check it with a spoon.); The red blood cells in a drop of blood the size of a pinhead (back: About 5 million red blood cells, which is 50 lakh.) [picture]; The bacteria in a bit of tooth plaque the size of a pinhead (back: About 100 million bacteria, which is 10 crore.); The people in India (back: More than 1.4 billion people in India, which is 140 crore.) [picture]; The people on Earth (back: More than 8 billion people on Earth, which is 800 crore.) [picture]; The nerve cells in one human brain (back: About 86 billion nerve cells, which is 8,600 crore. Suzana Herculano-Houzel and her team worked it out in 2009 from counted samples.) [picture]; The new cells a grown-up's body makes in one day (back: About 330 billion new cells, which is 33,000 crore.); The trees on Earth (back: About 3 trillion trees, which is 3 lakh crore.) [picture]; The cells of your own in a ten-year-old's body (back: About 17 trillion cells, which is 17 lakh crore.); The bacteria living on and in one grown-up (back: About 38 trillion bacteria, which is 38 lakh crore.) [picture]; The atoms (the tiny bits everything is made of) in one human cell (back: About 100 trillion atoms, which is 100 lakh crore. Atoms are the tiny bits everything is made of.) [picture]; The ants on Earth (back: About 20,000 trillion ants. A team added up counts from all over the world in 2022.) [picture]; The bacteria on the whole Earth (back: About 1 with 30 zeros. That's a million trillion trillion bacteria.) [picture]
+- **Printable score sheet: A score sheet: one row for each round, to write down how many cards you placed wrongly:** Round 1; Round 2; Round 3
 - **s1 (3 min)**  
-  *Parent does:* 1. Cut out the 18 cards. 2. Shuffle them and lay them words up. 3. Turn one over to start the line. 4. Each player takes 3 cards.  
-  *Parent says:* Every card names something we can count. Some numbers are tiny and some are huge. We will put them in order.  
-  *Child mode:* Cut out the cards. Lay them words up. Turn one over to start. Take 3 cards each.
+  *Parent does:* Cut out the 18 cards, shuffle them and make a pile with the words up. Turn over the top card and put it in the middle of the table, so that the number shows. Each player takes 3 cards.  
+  *Parent says:* Every card names something that somebody has counted or worked out. Let's put them in order.  
+  *Know this first:* You need some very big numbers here, and each is a thousand times the one before. A thousand thousands are a million (10 lakh). A thousand millions are a billion (100 crore). A thousand billions are a trillion (1 lakh crore). You also need two words. A cell is a tiny living part that bodies are made of, and bacteria are living beings who are only one cell each.  
+  *Child mode:* Cut out the cards, shuffle them and make a pile with the words up. Don't look at the backs. Turn over the top card, so you see its number, and put it in the middle of the table. That's the start of your line. Smaller numbers will go to the left and bigger ones to the right. Everyone takes 3 cards from the pile.
 - **s2 (12 min)**  
-  *Parent does:* 1. Take turns. 2. Each player chooses a card, says where it goes and gives a reason. 3. Turn the card over to check. 4. Play until one player has no cards.  
-  *Parent says:* Before you turn the card, tell me your reason. Is this thing smaller than a cell or bigger? Are there more of them than people on Earth?  
-  *Child mode:* Pick a card. Say where it goes and why. Turn it over. Were you right?
+  *Parent does:* Take turns. A player chooses one card, says where in the line it belongs and why, and turns it over. If it's right it stays. If it's wrong it moves to its right place, and the player takes a new card. Go on till one player has no cards.  
+  *Parent says:* Tell me your reason before you turn it over.  
+  *Know this first:* You can't know most of these numbers, and you don't have to. You can compare. If there's something on a whole body, and something else on only one tooth, which one must be more?  
+  *Child mode:* Choose one of your cards. Say between which two cards in the line it belongs, and why you think so. Then turn it over and check. If you're right, it stays there. If not, move it to the right place and take a new card from the pile. Whoever has no cards left first wins.
   - Ask: Which is more, the people on Earth or the cells in your own body? How do you know? (good: The cells in my body. There are about 8 billion people, and I have about 17 trillion cells.; 17 trillion is about two thousand times as many as 8 billion.)
-  - Note: The reason matters more than the answer. A good reason compares the card with one already in the line. For example: 'Each grown-up has 38 trillion bacteria, so the whole Earth must have far more.'
+  - Note: The reason is worth more than the right place. A good one compares with a card that's already in the line, for example: 'One person has 38 trillion bacteria, so the whole Earth must have far more.'
 - **s3 (5 min)**  
-  *Parent does:* 1. Read the finished line aloud from the smallest number to the biggest. 2. Ask which card surprised each player most. 3. Write down how many cards were placed wrongly.  
-  *Parent says:* Let's read the whole line. Which number surprised you most? Which two cards are closest together?  
-  *Child mode:* Read the line from smallest to biggest. Which card surprised you most?
+  *Parent does:* Put any cards that are left into the line too. Read the line aloud from the smallest to the biggest. Everyone names the card that surprised them most. Write down how many cards were placed wrongly.  
+  *Parent says:* Which number surprised you most?  
+  *Child mode:* Put the cards that are left into the line as well. Read the whole line aloud, from the smallest number to the biggest. Which card surprised you most? Write on the score sheet how many cards were placed wrongly.
   - Check: Which of these is the biggest number? → **The bacteria on and in one grown-up**
 ### g2 · Mine, a Guest, or Not Alive? (20 min)
-- **rules:** Lay the three labels in a row. Shuffle the cards and put them in a pile, words up.; On your turn, take the top card and read it aloud.; Put it under one label and give one reason.; Turn the card over. If your pile matches the back and you gave a reason, you score one point.; If the back says 'Argue it', any pile scores a point, as long as your reason uses a fact.; When the pile is finished, the player with the most points wins.; Playing alone: sort all 18 cards and say each reason aloud. Try to score 15 or more.
-- **Printable cards: 18 body cards to cut out (the answer is on the back):** A red blood cell in your finger (back: My own living cell. She has no nucleus, but she is alive and carries oxygen.); A bacterium in the coat on your teeth (back: A living guest. She is a single cell with her own instructions.); The hard white enamel of a tooth (back: Not alive. Cells built it before the tooth came through, and it has no cells in it.); A hair, above the skin (back: Not alive. It is made of dead cells packed with a tough material. The root under the skin is alive.); A nerve cell in your brain (back: My own living cell. Most of them are as old as you are.); A yeast cell on your scalp (back: A living guest. Yeasts are single-celled fungi, and they live on everyone's skin.); A bacterium in your large intestine, breaking down fibre (back: A living guest. She feeds herself, and what she leaves over feeds your gut wall.); The white tip of a fingernail (back: Not alive. That is why cutting it does not hurt.); A white blood cell chasing a bacterium (back: My own living cell. She senses, follows and swallows.); A mite in a hair root on a grown-up's face (back: A living guest. She is an animal with eight legs, about a third of a millimetre long.); The water in your blood (back: Not alive. More than half of your body is water, and your cells live in it.); A flake of skin falling off your arm (back: Not alive now. It was one of your living cells a few weeks ago.); A piece of bone (back: Argue it. Bone is hard mineral, which is not alive, with living bone cells sitting inside it.); A mitochondrion inside a muscle cell (back: Argue it. It is part of your cell. But its ancestors were free bacteria, and it still has its own instructions.); A baby's cell still living in the mother's blood years later (back: Argue it. The cell is alive and it lives in her body, but it grew from the baby.); A cell of a kidney given by another person (back: Argue it. The cell is alive and works for the new body, but it carries another person's instructions.); A curd bacterium you swallowed at lunch (back: Argue it. She is a living guest, but she may only be passing through.); A virus resting inside one of your gut bacteria (back: Argue it. Scientists do not agree on whether a virus is alive at all.)
+- **rules:** The goal is to score the most points by sorting each card and giving a good reason.; Lay the three labels in a row: 'My own living cell', 'A living guest', 'Not alive'. Shuffle the cards and make a pile with the words up.; When it's your turn, take the top card and read it aloud.; Put it under one label and say why.; Turn it over. If your label matches the back and you gave a reason, you get one point.; If the back says 'Argue it', you get a point for any label, as long as your reason has a fact in it.; When the pile is empty, the player with the most points wins.; Playing alone: sort all 18 cards and say each reason aloud. Can you get 15 points or more?
+- **Printable cards: 18 body cards to cut out (the answer is on the back):** A red blood cell in your finger (back: My own living cell. She has no nucleus, but she's alive and carries oxygen.) [picture]; A bacterium in the coat on your teeth (back: A living guest. She's a single cell and has her own instructions.) [picture]; The hard white outside of a tooth, the enamel (back: Not alive. Cells built it before the tooth came through the gum, and there are no cells in it.) [picture]; A hair, above the skin (back: Not alive. A hair is made of dead cells packed with a tough material. Only the root under the skin is alive, so a haircut doesn't hurt.) [picture]; A nerve cell in your brain (back: My own living cell. Most nerve cells in your brain are as old as you are.) [picture]; A yeast cell (a fungus of one cell) on the skin of your head (back: A living guest. She's a fungus of a single cell, and yeasts like her live on everybody's skin.) [picture]; A bacterium in your large intestine, breaking down fibre (back: A living guest. She feeds herself, and what she leaves over feeds the cells of your gut wall.) [picture]; The white tip of a fingernail (back: Not alive. It's made of dead cells, and that's why cutting it doesn't hurt.) [picture]; A white blood cell chasing a bacterium (back: My own living cell. She notices the bacterium, follows her and swallows her.) [picture]; A mite in a hair root on a grown-up's face (back: A living guest. She's an animal with eight legs, about a third of a millimetre long.) [picture]; The water in your blood (back: Not alive. More than half of your body is water, and your cells live in it.) [picture]; A flake of skin that has come off your arm (back: Not alive. It's made of dead skin cells, who were alive some weeks ago.) [picture]; A piece of bone (back: Argue it. The hard, stony part of bone isn't alive, but living bone cells sit inside it.) [picture]; A mitochondrion (a tiny part that gives a cell its energy) inside a muscle cell (back: Argue it. It's a part of your cell. But long ago its ancestors were bacteria living free, and it still has a few instructions of its own.) [picture]; A baby's cell still living in the mother's blood years later (back: Argue it. The cell is alive and she lives in the mother's body, but she came from the baby.); A cell of a kidney that another person gave you (back: Argue it. The cell is alive and works for you, but she has another person's instructions.); A curd bacterium you swallowed at lunch (back: Argue it. She's alive and she's in you, but she may only be passing through.) [picture]; A virus (much smaller than a cell, and she can't be copied without one) resting in one of your gut bacteria (back: Argue it. Scientists don't agree if a virus is alive at all.) [picture]
 - **Printable board: 3 pile labels to cut out:** My own living cell; A living guest; Not alive
 - **s1 (3 min)**  
-  *Parent does:* 1. Cut out the cards and the labels. 2. Lay the labels in a row. 3. Shuffle the cards and pile them words up.  
-  *Parent says:* Each card names something in you or on you. Is it one of your own cells, a living guest, or not alive?  
-  *Child mode:* Cut out the cards and labels. Lay the labels in a row. Pile the cards words up.
+  *Parent does:* Cut out the 18 cards and the 3 labels. Lay the labels in a row. Shuffle the cards and make a pile with the words up.  
+  *Parent says:* Is it one of your own cells, a living guest, or not alive?  
+  *Know this first:* Your body is made of cells, tiny living parts, and all your own cells came from one first cell. Other living beings are at home in you too, mostly bacteria, who are one cell each, and we call them guests here. And some things in you or on you aren't alive at all.  
+  *Child mode:* Cut out the cards and the three labels. Lay the labels next to each other: 'My own living cell', 'A living guest' and 'Not alive'. Shuffle the cards and make a pile with the words up. Don't look at the backs.
 - **s2 (12 min)**  
-  *Parent does:* 1. Take turns to read a card. 2. Place it under a label and give a reason. 3. Turn it over and score. 4. Stop and talk whenever a card says 'Argue it'.  
-  *Parent says:* Ask two questions each time. Is it alive now? And did it grow from the one cell that you began as?  
-  *Child mode:* Read a card. Choose a pile. Say why.
-  - Ask: A hair is part of you, but it is not alive. How can both be true? (good: Living cells in the root made it, and then those cells died and hardened.; It is something my cells built, like a shell.)
-  - Note: The two questions sort most cards. The argue cards are the ones where the two answers pull apart, or where scientists themselves disagree. Let your child hold their own view if they give a reason.
+  *Parent does:* Take turns. Read a card aloud, put it under a label and say why, then turn it over. Give one point if it matches. When a card says 'Argue it', stop and talk, and give a point for any reason with a fact in it.  
+  *Parent says:* Is it alive now? And did it come from your first cell?  
+  *Know this first:* Two questions help you with every card. First: is it alive now, so does it take in food and do something? If not, it goes under 'Not alive'. If yes, ask the second one: did it come from your own first cell? Then it's yours, and if not, it's a guest.  
+  *Child mode:* Take the top card and read it aloud. Put it under one of the labels and say why. Turn it over and check. If your label is right and you gave a reason, you get a point. If the card says 'Argue it', there's no agreed answer, and you get a point if your reason has a fact in it.
+  - Ask: A hair is a part of you, but it isn't alive. How can both be true? (good: Living cells in the root made it, and then those cells died and became hard.; My cells built it, like a snail builds her shell.)
+  - Note: On the argue cards the two questions give different answers, or scientists themselves disagree. Your child may keep their own view if they have a reason.
 - **s3 (5 min)**  
-  *Parent does:* 1. Count the points. 2. Lay out the six argue cards. 3. Each player picks one and says which pile they would choose and why.  
-  *Parent says:* Look at the six argue cards. Choose one. Which pile would you put it in, and what is your best reason?  
-  *Child mode:* Count your points. Then pick one argue card and choose its pile.
+  *Parent does:* Count the points. Lay out the six argue cards. Each player picks one and says which label they would choose, and why.  
+  *Parent says:* Pick one of the six. What's your best reason?  
+  *Child mode:* Count your points. Whoever has the most wins. Then lay out the six cards that say 'Argue it'. Choose one and say under which label you would put it, and give your best reason.
   - Check: Which of these is one of your own living cells? → **A red blood cell**
 
 ## Experiments
-### e1 · The Morning Coat: how much of the bacteria coat on your teeth grows back in one night? (40 min, 2 days)
-- **question:** After you brush your teeth clean at night and eat nothing, how much of the bacteria coat is back by morning? Where on the teeth does it come back first?
-- **predict:** Guess first. Tomorrow morning, will your teeth take no colour, a thin line of colour, or a lot of colour? On which part of the teeth will the colour show first? Write both guesses, and the reason for each.
-- **fair test:** Change only one thing: the time since brushing. Use the same number of drops of colour in the same amount of water each time. Swish for 20 seconds each time and rinse once. Score the same 12 front teeth with the same rules, in the same light. After the clean start, take only water until the morning test.
-- **safety:** Use only colour that is sold for food. Spit it out and do not swallow it. It stains cloth and can stain a basin for a while, so rinse the basin at once. Lips and tongue may stay coloured for a few hours. A child who reacts to food colours should not do this test.
-- **record:** Fill in the table for all 12 teeth and add up each column. Colour the two tooth charts. Then write three sentences: what I thought would happen, what I saw, and why I think it happened.
-- **results table:** Tooth (upper 1 to 6, lower 1 to 6) | Score just after brushing (0 to 3) | Score at the clean start (0 to 3) | Score next morning (0 to 3)
-- **schedule:** day 1: At bedtime: guess, brush, stain, score, then brush to a clean start. Only water until morning. (26 min); day 2: Before brushing and before breakfast: stain and score again, compare the two charts and explain. (14 min)
+### e1 · The Morning Coat: how much of the furry coat on your teeth grows back in one night? (40 min, 2 days)
+- **question:** If you brush your teeth clean at night and eat nothing, how much of the furry coat is back by morning? And where on the teeth is it?
+- **predict:** Guess first. Tomorrow morning, will your teeth take no colour, a thin line of colour, or a lot? And on which part of the teeth? Write down both guesses and why you think so.
+- **fair test:** Only one thing may be different between the evening and the morning, and that's the time since you brushed. So use the same number of drops in the same amount of water, swish for 20 seconds, rinse once, and give points to the same 12 front teeth in the same light. After the clean start, take only water until the morning test.
+- **safety:** Use only colour that's sold for food. Spit it out and don't swallow it. It stains cloth, and it can stain a basin for a while, so rinse the basin at once. Lips and tongue may stay coloured for a few hours, so choose an evening before a day at home. Someone who gets a rash or feels ill from food colours shouldn't do this test.
+- **record:** Fill in the table for all 12 teeth and add up each column. Colour the two tooth charts. Then write what you thought would happen, what you saw, and why you think it happened.
+- **results table:** Tooth (upper 1 to 6, lower 1 to 6) | Points just after brushing (0 to 3) | Points at the clean start (0 to 3) | Points next morning (0 to 3)
+- **schedule:** day 1: At bedtime: guess, brush, colour, give points, then brush to a clean start. Only water until morning. (26 min); day 2: Before brushing and before breakfast: colour and give points again, compare the two charts and explain. (14 min)
 - **s1 (5 min)**  
-  *Parent does:* 1. Put the food colour, teaspoon, katori, mirror and torch by the basin. 2. Ask for the two guesses and the reasons. 3. Write them down.  
-  *Parent says:* Tonight you will brush your teeth clean. How much colour will they take tomorrow morning? Where will it show first? Why do you think so?  
-  *Child mode:* Guess how much colour shows tomorrow. Guess where. Write both guesses down.
-  - Ask: Why do you think so? (good: No colour, because I brushed and I will not eat anything.; A little near the gums, because some bacteria are always left.)
-  - Note: Do not correct the guesses. Many children say 'no colour, because I brushed and ate nothing'. That is a reasonable guess, and the test will answer it.
+  *Parent does:* Put the food colour, the teaspoon, the katori, the mirror and the torch by the basin. Ask for both guesses and the reasons, and write them down. On a sheet of paper your child draws two tooth charts, each with two rows of six teeth.  
+  *Parent says:* Tonight you'll brush your teeth clean. How much colour will they take tomorrow morning, and where?  
+  *Know this first:* In the morning your teeth feel a little furry, because there's a soft coat on them. It's so thin and pale that you can hardly see it. Dentists have a trick for that. Some colours, and food colour is one of them, stick to the soft coat much better than to the smooth, hard tooth. So where you see darker colour, there is coat.  
+  *Child mode:* We want to find out how much of the coat comes back in one night. Guess how much colour your teeth will take tomorrow morning: none, a thin line, or a lot. Guess where on the teeth it will be. Write down both guesses and why you think so. Then draw two charts for later, each with two rows of six teeth.
+  - Ask: Why do you think so? (good: No colour, because I'll brush and I won't eat anything.; A little, because I can't brush every spot.)
+  - Note: Any guess is fine, so don't correct it. Many children say there will be no colour, because they brushed and ate nothing.
 - **s2 (10 min)**  
-  *Parent does:* 1. Your child brushes for two minutes, as well as they can. 2. Rub a little coconut oil on their lips. 3. Mix 4 drops of food colour into 1 teaspoon of water. 4. Your child swishes it over their teeth for 20 seconds and spits. 5. They rinse once with plain water and spit.  
-  *Parent says:* Brush as well as you can. Now swish the coloured water over every tooth for 20 seconds. Spit it all out. Do not swallow it.  
-  *Child mode:* Brush for two minutes. Oil your lips. Swish the coloured water for 20 seconds. Spit it out. Rinse once.
-  - Note: The oil keeps the colour off the lips. The tongue takes colour whatever you do, because its surface is rough. The colour fades from the tongue in a few hours.
+  *Parent does:* Your child brushes for two minutes, as well as they can. Rub a little coconut oil on their lips. Mix 4 drops of food colour into 1 level teaspoon of water in the katori. They swish it over all their teeth for 20 seconds, spit it out, rinse once with plain water and spit again.  
+  *Parent says:* Now swish the coloured water over every tooth, and spit it all out. Don't swallow it.  
+  *Know this first:* We chose 4 drops in 1 teaspoon and 20 seconds so that the colour is strong enough to see. Tomorrow you'll do it in exactly the same way. If you used more drops tomorrow, you wouldn't know if a darker colour came from more coat or only from more drops.  
+  *Child mode:* Brush your teeth for two minutes, as well as you can. Rub a little coconut oil on your lips so the colour doesn't stay on them. Mix 4 drops of food colour into 1 teaspoon of water. Swish it over all your teeth for 20 seconds and spit it out, don't swallow it. Rinse your mouth once with plain water.
+  - Note: The tongue takes colour whatever you do, because its surface is rough. It fades in a few hours.
 - **s3 (7 min)**  
-  *Parent does:* 1. Your child looks at their 12 front teeth in the mirror, with the torch. 2. They give each tooth a score from 0 to 3. 3. They shade the same places on a tooth chart: two rows of six teeth. Or they only write the scores in the table. 4. Add up the 12 scores.  
-  *Parent says:* Look for patches that are clearly darker. Score 0 for none. Score 1 for a thin line by the gum. Score 2 for up to half the tooth. Score 3 for more than half.  
-  *Child mode:* Look at each front tooth. Score it 0, 1, 2 or 3. Shade a tooth chart to match, or just write the scores. Add up the scores.
-  - Note: A very pale tint over a whole tooth is not plaque. The thin film from saliva takes a little colour too. Count only patches that are clearly darker. Most children find colour along the gums and between the teeth, even after careful brushing.
+  *Parent does:* With the mirror and the torch, your child looks at the 12 front teeth, six above and six below. Each tooth gets 0 to 3 points, as explained. They write the points in the table, shade the same places on the first chart, and add up all 12.  
+  *Parent says:* Look for places that are clearly darker than the rest of the tooth.  
+  *Know this first:* To compare tonight with tomorrow we need a number for each tooth, so we made up these points: 0 if there's no dark place, 1 for a thin line, 2 if up to half of the tooth is dark, and 3 if more than half is. There are 12 teeth with 3 points at most, so the biggest total is 36. A very pale colour over the whole tooth doesn't count. That's only the thin film from your saliva (the water in your mouth), and it takes a little colour too.  
+  *Child mode:* Lift your lip and look at your 12 front teeth in the mirror, six above and six below. Give each tooth 0, 1, 2 or 3 points. Write them in the table and shade the same places on your first chart. Then add up the points of all 12 teeth.
+  - Note: Use the torch from the side, so that it doesn't shine into the eyes. Most people find some colour even after careful brushing, and that's nobody's fault.
 - **s4 (4 min)**  
-  *Parent does:* 1. Your child brushes again, aiming at the coloured places, until no dark patches are left. 2. Check in the mirror. 3. Write the clean start score, which should be 0 or close to it. 4. From now on, only water until morning.  
-  *Parent says:* Now brush the coloured places away. This is our clean start. From now until morning, drink only water.  
-  *Child mode:* Brush the coloured places away. Check in the mirror. Write your clean start score. Only water until morning.
+  *Parent does:* Your child brushes once more and aims at the coloured places, until no dark place is left. Check together in the mirror. Write down the points for the clean start, which should be 0 or close to it. From now on, only water until the morning test.  
+  *Parent says:* Brush the coloured places away. This is our clean start.  
+  *Know this first:* Tomorrow we want to see only the coat that is new. So first all of the old one has to go, and now you can see where it is.  
+  *Child mode:* Brush the coloured places until you can't see any dark spots. Check in the mirror with the torch. Write down the points again. They should be 0, or close to it. From now until tomorrow's test, drink only water and eat nothing.
+  - Note: If one spot doesn't come off, leave it and write down its points. Scrubbing hard hurts the gums.
   - Wait: Leave it until tomorrow morning. Do the next step before brushing and before breakfast.
 - **s5 (8 min)**  
-  *Parent does:* 1. Before brushing or eating, your child feels their teeth with their tongue. 2. Oil the lips and mix fresh coloured water, exactly as before. 3. Swish for 20 seconds, spit and rinse once. 4. Score the same 12 teeth and shade a second chart.  
-  *Parent says:* Before the colour, feel your teeth with your tongue. What do you notice? Now stain them exactly as you did last night, and score them.  
-  *Child mode:* Feel your teeth with your tongue. Stain them the same way as last night. Score the 12 teeth. Shade a new chart.
-  - Note: Expect colour along the gums and between the teeth. A total of 6 to 15 out of 36 is common, but any total is a real result. If no tooth shows any colour at all, the mix was probably too weak. Try again the next morning with 8 drops, or with a disclosing tablet.
+  *Parent does:* Before brushing or eating, your child feels their teeth with the tongue. Then they do the same as last night: oil on the lips, 4 drops in 1 teaspoon of fresh water, swish for 20 seconds, spit, rinse once. They give points to the same 12 teeth and shade the second chart.  
+  *Parent says:* Before we colour them, feel your teeth with your tongue. What do you notice?  
+  *Child mode:* Do this before you brush and before breakfast. First feel your teeth with your tongue. Then colour them just like last night: oil on your lips, 4 drops in 1 teaspoon of water, swish for 20 seconds, spit it out, rinse once. Give points to the same 12 teeth, 0 for no dark place, 1 for a thin line, 2 for up to half the tooth and 3 for more than half. Shade your second chart.
+  - Note: Whatever total you get is a real result. If no tooth shows any colour at all, not even a pale one, the mix was probably too weak. Then do both evenings and mornings again with 8 drops, or with disclosing tablets, used the same way each time.
 - **s6 (6 min)**  
-  *Parent does:* 1. Lay the two charts side by side. 2. Ask your child for three sentences: what I thought, what I saw, and why I think it happened. 3. Ask the two questions below. 4. Only then read the explanation of plaque together. 5. Your child brushes the colour away.  
-  *Parent says:* Say what you thought would happen, what you saw, and why you think it happened. Where did the coat grow back first?  
-  *Child mode:* Put the charts side by side. Tell your grown-up your three sentences. Then brush the colour away.
-  - Ask: You ate nothing in the night. So where did the new coat come from? (good: A few bacteria were left on my teeth and tongue, and they divided.; They fed on things in my saliva.)
-  - Ask: Why did the coat grow back first near the gums and between the teeth? (good: The brush and the tongue reach those places least, so more bacteria were left there.; Those places are sheltered, so nothing rubs the bacteria off.)
-  - Note: Let your child finish their own explanation before you add anything. The idea to reach is that the coat is alive. A few bacteria stay in every mouth after brushing, and each one divides into two again and again.
-  - Check: In the Morning Coat test, clean teeth took colour again by morning, though no food was eaten. What explains this best? → **Bacteria left in the mouth divided in the night**
+  *Parent does:* Lay the two charts side by side. Your child says what they thought, what they saw, and why they think it happened. Ask both questions, and only then open 'Tried it? See why' together. At the end your child brushes the colour away.  
+  *Parent says:* What did you think would happen, and what did you see? Why do you think it was like that?  
+  *Child mode:* Put your two charts side by side and compare the totals. Was your guess right? Tell your grown-up what you thought, what you saw, and how you think a coat can come back when you ate nothing. Then brush the colour away.
+  - Ask: You ate nothing in the night. So where did the new coat come from? (good: Something was left in my mouth and it grew.; It lives on what's in my saliva.)
+  - Ask: Why is there more of it in some places than in others? (good: The brush and the tongue don't reach there so well.; Nothing rubs there, so it can grow in peace.)
+  - Tried it? See why: The coat on your teeth is made of bacteria, tiny living beings of one cell each. Some are always left after brushing, mostly along the gums and between the teeth. They feed on saliva, and each one divides into two, again and again through the night. So the coat can grow though you ate nothing.
+  - Note: Let your child finish their own idea first, and then open 'Tried it? See why' together. The colour is often along the gums and between the teeth, where the brush hardly reaches.
+  - Check: The points were 0 at night and higher in the morning, though no food was eaten. What explains this best? → **Tiny living beings left in the mouth became more**
 ### e2 · Count Without Counting: can one spoonful tell you how many are in the whole tumbler? (38 min)
-- **question:** If you count the chana in one level spoon and multiply, how close do you get to the true number in the tumbler? What happens to the answer if the sample is taken carelessly?
-- **predict:** Guess first. How many chana are in the full tumbler? Then guess how close the spoon method will get: within 10, within 50, or more than 50 away. Write both guesses and your reason for each.
-- **fair test:** Use the same spoon every time, and level it the same way, by sliding a finger across the top. Do not press the chana down. Take three samples and find the mean, because one spoonful can be a fluke. Fill the tumbler to the brim and level it in the same way.
-- **record:** Fill in the table. Write your estimate, the true count and the difference between them. Then write three sentences: what I thought would happen, what I saw, and why the method works.
+- **question:** If you count the chana in one level spoon and multiply, how close do you come to the true number in the tumbler? And what happens if you take the spoonful carelessly?
+- **predict:** Guess first. How many chana are in the full tumbler? And how close will the spoon method come: less than 10 away, less than 50 away, or more? Write down both guesses and why you think so.
+- **fair test:** Use the same spoon every time and level it the same way, by sliding a finger across the top. Don't press the chana down. Take three spoonfuls and not just one, because one alone could happen to be very full or very empty.
+- **record:** Write down the three spoon counts, the number of spoons in the tumbler, your estimate, the true count, and how far apart they are. Then write what you thought would happen, what you saw, and why the method works.
 - **results table:** What was counted | Try 1 | Try 2 | Try 3 | Mean or total
 - **s1 (4 min)**  
-  *Parent does:* 1. Fill the tumbler with chana to the brim and level it. 2. Ask your child how many chana are in it, and why they think so. 3. Ask how close the spoon method will get. 4. Write the guesses down.  
-  *Parent says:* How many chana are in this tumbler? Do not count. Just look and guess. Why that number? And how close will one spoonful get us?  
-  *Child mode:* Fill the tumbler to the brim. Guess how many chana are in it. Say why. Write it down.
+  *Parent does:* Fill the tumbler to the brim with chana and level the top with a finger. Ask how many are in it and why your child thinks so. Ask how close one spoonful could bring you. Write the guesses down.  
+  *Parent says:* How many chana are in this tumbler? Don't count, just look and guess.  
+  *Know this first:* Your body is made of trillions of tiny living parts called cells. Nobody can count that many, so scientists count the cells in a tiny bit and multiply. Does that really work? To test it we need something that we can also count completely, and a tumbler of chana is just right for that.  
+  *Child mode:* Fill the tumbler to the brim with chana and level it with your finger. Without counting, guess how many are in it, and write your number down. Now think: if you counted only one spoonful, could you find out how many are in the tumbler? How close do you think you would come?
   - Ask: How could we find out without counting every one? (good: Count a small part and multiply.; Count one spoon and see how many spoons fill the tumbler.)
 - **s2 (8 min)**  
-  *Parent does:* 1. Fill the spoon from the tumbler and level it with a finger. 2. Tip it onto a plate and count the chana. 3. Put them back and mix. 4. Do this three times. 5. Add the three counts and divide by 3 to find the mean.  
-  *Parent says:* This spoonful is our sample. Level it the same way each time. Count it, put it back, and take a fresh one. We do three.  
-  *Child mode:* Level the spoon with a finger. Count the chana. Put them back. Do it three times. Find the mean, which is the usual count for one spoon.
-  - Note: The three counts will differ by one to four chana. That spread is worth noticing. It is the reason scientists never trust a single sample.
+  *Parent does:* Fill the spoon from the tumbler and level it with a finger. Tip it onto a plate and count. Put the chana back, mix, and do it again until you have three counts. Add them up and divide by 3.  
+  *Parent says:* Level it the same way each time, and take a fresh spoonful every time.  
+  *Know this first:* The part that you count is called a sample. One spoonful can be a bit fuller or emptier than another, so we take three. Then we find the mean, and that's what each spoon would hold if all three were equally full. You get it by adding the three counts and dividing by 3. Say you count 20, 24 and 22. Together that's 66, and 66 divided by 3 is 22.  
+  *Child mode:* Fill the spoon and slide a finger across the top, so that it's level. Tip it onto a plate, count the chana and write the number down. Put them back and mix. Do this three times. Then add your three numbers and divide by 3. That's your mean.
+  - Note: The three counts usually differ by a few chana. That's why one single sample isn't enough.
 - **s3 (5 min)**  
-  *Parent does:* 1. Empty the tumbler onto a plate. 2. Fill it again, one level spoon at a time, and tally each spoon. 3. If the last spoon is only part used, count it as a half. 4. Multiply the mean by the number of spoons.  
-  *Parent says:* Now we need to know how many spoons make a tumbler. Tally each one. Then multiply. That is our estimate.  
-  *Child mode:* Fill the tumbler one level spoon at a time. Tally each spoon. Multiply your mean by the spoons.
+  *Parent does:* Empty the tumbler onto a plate and fill it again, one level spoon at a time, with a mark on paper for each. If only a part of the last spoon fits in, count it as a half. Multiply the mean by the number of spoons.  
+  *Parent says:* How many spoons does our tumbler hold? Make a mark for each.  
+  *Know this first:* You know how many chana are in one spoon. If you also know how many spoons are in the tumbler, you can multiply, and you have a number for the whole tumbler. We call it an estimate, because you worked it out from a sample and didn't count everything.  
+  *Child mode:* Empty the tumbler onto a plate. Fill it again with level spoons and make a mark on paper for each spoon. If only half of the last one fits in, count it as half. Now multiply your mean by the number of spoons. That's your estimate.
 - **s4 (8 min)**  
-  *Parent does:* 1. Tip the whole tumbler onto two plates. 2. Push the chana into groups of ten. 3. Count the groups, and add any left over. 4. Write the true count next to the estimate. 5. Subtract to find the difference.  
-  *Parent says:* Now we do what scientists cannot do with cells. We count every single one. Make groups of ten, so you do not lose count.  
-  *Child mode:* Tip the chana onto plates. Make groups of ten. Count the groups. Write the true count. Find the difference.
-  - Ask: Was the estimate too high or too low? What might have caused that? (good: Too high, because my spoons were a bit heaped.; Too low, because I pressed the tumbler down but not the spoon.)
-  - Note: Most families land within about one tenth of the true count. If your estimate is further out, look for the reason together. Was the spoon levelled the same way each time? Was the last spoon counted fairly?
+  *Parent does:* Tip the whole tumbler onto two plates. Push the chana into groups of ten, count the groups, and add what is left over. Write the true count beside the estimate and take the smaller from the bigger.  
+  *Parent says:* Now we do what nobody can do with the cells in a body, and count every single one.  
+  *Child mode:* Now count all of them. Tip the chana onto the plate and push them into groups of ten, so that you don't lose count. Count the groups, and add the ones left over. Write the true number next to your estimate. How far apart are they? Is that close or not, what would you say?
+  - Ask: Was your estimate too high or too low? What could be the reason? (good: Too high, because my spoons were a bit heaped.; Too low, because more chana fit in when I shook the tumbler.)
+  - Note: To see if it's close, compare the difference with a tenth of the true count. For 300 chana, a tenth is 30. If you're further away than that, look for the reason together: was the spoon always level, and was the last spoon counted fairly?
 - **s5 (6 min)**  
-  *Parent does:* 1. Take one heaped spoon of chana and count it. 2. Multiply by the same number of level spoons as before. 3. Compare this estimate with the true count. 4. Ask what went wrong.  
-  *Parent says:* Now a careless sample. Count a heaped spoon, but multiply by the number of level spoons. How far out is the answer this time?  
-  *Child mode:* Count one heaped spoon. Multiply by your spoon tally. Compare with the true count. What went wrong?
-  - Note: A heaped spoon holds about one and a half times as much as a level one. So the estimate comes out about one and a half times too big. The famous 'ten to one' number for microbes went wrong in the same way. The sample was good, but it was multiplied by the wrong size.
+  *Parent does:* Take one heaped spoon of chana and count it. Multiply by the same number of level spoons as before, and compare with the true count.  
+  *Parent says:* Now let's be careless on purpose. What will happen to the answer?  
+  *Know this first:* A heaped spoon is one with a little hill on top.  
+  *Child mode:* Guess first: what will happen to your answer if you count a heaped spoon and change nothing else? Now count one heaped spoon. Multiply it by the number of level spoons from before. Compare it with the true count. What went wrong?
+  - Tried it? See why: A heaped spoon often holds about one and a half times as much as a level one. But the tumbler was filled with level spoons. If you multiply a heaped count by the number of level spoons, the answer comes out about one and a half times too big.
+  - Note: Something like this happened to a famous number about the bacteria in our bodies. Scientists counted one sample well, and then multiplied it by the wrong amount, and for about forty years hardly anybody noticed.
 - **s6 (7 min)**  
-  *Parent does:* 1. Count the rice grains in one level teaspoon. 2. A tumbler of 200 millilitres holds 40 teaspoons, and a kilogram of rice fills about 6 tumblers. 3. Multiply the grains by 40, then by 6. 4. Ask your child for their three sentences.  
-  *Parent says:* Nobody would count a kilogram of rice. But now you trust the method. Count one teaspoon and multiply. Then tell me why the method works.  
-  *Child mode:* Count the rice in one level teaspoon. Multiply by 40. Multiply by 6.
-  - Ask: Why does counting a small sample work? (good: Because the rest is like the sample, so each spoon holds about the same number.; It only works if the sample is fair and the multiplying is right.)
-  - Note: A level teaspoon holds roughly 200 to 250 grains of rice, so a kilogram comes to about 50,000 or 60,000. Small-grained rice gives a bigger number. To count the teaspoon quickly, spread the grains and count in groups of ten.
-  - Check: Scientists say a ten-year-old has about 17 trillion cells. How did they get that number? → **They counted small samples and multiplied**
+  *Parent does:* Count the rice grains in one level teaspoon, in groups of ten. Multiply by 240, the number of level teaspoons in a kilogram of rice. Then your child tells you why the method works.  
+  *Parent says:* Would you like to count a kilogram of rice? With a teaspoon you can do it in some minutes.  
+  *Know this first:* How many teaspoons are in a kilogram of rice? A level teaspoon holds 5 millilitres, that's how teaspoons for measuring are made. A kilogram of uncooked rice fills about 1,200 millilitres, or six tumblers of 200. So we divide 1,200 by 5, and that's 240 teaspoons.  
+  *Child mode:* Fill a teaspoon with uncooked rice and level it. Count the grains in groups of ten. Multiply your number by 240, because there are about 240 teaspoons in a kilogram. That's about how many grains a 1 kilogram bag has. Now tell someone why this works, though you counted only one spoon.
+  - Ask: Why does counting a small sample work? (good: Because the rest is like the sample, so each spoon has about the same number.; It works only if the sample is fair and I multiply by the right amount.)
+  - Note: A level teaspoon has around 200 to 250 grains, so a kilogram has about 50,000 to 60,000. If your teaspoon is bigger or smaller than 5 millilitres, or the grains are very small, you'll get another number.
+  - Check: Scientists say that a ten-year-old has about 17 trillion cells. How did they get that number? → **They counted small samples and multiplied**
 
 ## Activities
 ### a1 · Pink Again: does blood reach a cold fingertip as fast as a warm one? (15 min)
-- **safety:** Use warm water that is comfortable to the hand, not hot. Keep the hand in cold water for one minute only.
-- **record:** Write the seconds it took for the pink to come back in the warm hand and in the cold hand. Draw a fingertip and show where you think the blood goes, or tell your grown-up.
+- **safety:** The warm water should feel nice on the hand, and never hot. Keep the other hand in the cold water for one minute only, and take it out sooner if it hurts. If someone's fingers turn white or blue in the cold, they shouldn't do the cold part.
+- **record:** Write down how many seconds the pink took each time, for the ordinary thumb, the cold one and the warm one. Draw a fingertip and show the way the blood goes.
 - **s1 (4 min)**  
-  *Parent does:* 1. Your child presses hard on one thumbnail for 5 seconds. 2. They let go and count the seconds until the nail is pink again. 3. Do it three times and write the times.  
-  *Parent says:* Press your thumbnail until it goes pale. Let go, and count 'one-and-two-and'. How long until it is pink again? What do you think the pink is?  
-  *Child mode:* Press your thumbnail for 5 seconds. Let go. Count until it is pink again. Do it three times.
-  - Note: The pink usually returns in one to two seconds. It is blood flowing back into the capillaries, the thinnest blood tubes, under the nail.
+  *Parent does:* Your child presses hard on one thumbnail for 5 seconds, then lets go and counts the seconds until the nail is as pink as before. They do it three times and write down the times.  
+  *Parent says:* Press till it goes pale and then let go. How long until it's pink again? What do you think the pink is?  
+  *Know this first:* Your body is made of trillions of tiny living parts. They're called cells, and they're much too small to see. Each one is alive, so each one needs food, and also oxygen, a gas from the air that you breathe in. The blood brings both to them. It gets there through very thin tubes called capillaries, and there are lots of them under your nails. The nail itself lets light through, so you can see the blood below it as pink.  
+  *Child mode:* Press hard on your thumbnail for 5 seconds. It goes pale, because you've pushed the blood out of the thin tubes under it. Let go and count the seconds till it's as pink as before. If you say 'one-and-two-and-three-and' calmly, each number takes about a second. Do it three times and write down your times.
+  - Note: The pink usually comes back in one or two seconds. Nail polish has to come off first. A phone filming in slow motion makes the timing easier.
 - **s2 (3 min)**  
-  *Parent does:* 1. Show the two mugs. 2. Ask whether a cold finger will turn pink faster, slower or the same as a warm one. 3. Ask for the reason and write it down.  
-  *Parent says:* One hand will go in cold water and one in warm. Which thumbnail will turn pink again sooner? Why do you think so?  
-  *Child mode:* Guess which thumb turns pink sooner, the cold one or the warm one. Write it down.
-  - Ask: Why do you think so? (good: The cold one is slower, because cold makes things slow down.; The same, because the heart pumps to both hands.)
+  *Parent does:* Show the two mugs, one with cold water and one with warm water. Ask if a cold thumb will turn pink again faster, slower, or just as fast as a warm one. Write down the guess and the reason.  
+  *Parent says:* One hand goes into cold water and the other into warm water. Which thumbnail will be pink again sooner?  
+  *Child mode:* In a moment one of your hands goes into cold water and the other into warm water. Which thumbnail will turn pink again sooner, or will both take the same time? Write down your guess and why you think so.
+  - Ask: Why do you think so? (good: The cold one is slower, because cold makes things slow.; Both the same, because one heart pumps the blood to both hands.)
 - **s3 (5 min)**  
-  *Parent does:* 1. Your child holds one hand in the cold water and the other in the warm water for one minute. 2. Dry both hands quickly. 3. Press and time the cold thumbnail, then the warm one. 4. Write both times.  
-  *Parent says:* Keep both hands in for one minute. Now dry them fast. Press each thumbnail for 5 seconds and count how long the pink takes.  
-  *Child mode:* Hold one hand in cold water and one in warm. Wait one minute. Dry them. Time each thumbnail.
-  - Note: The cold nail usually takes clearly longer, often three seconds or more. If you see no difference, the water was not cold enough. Add ice, or use water from the fridge.
+  *Parent does:* Your child holds one hand in the cold water and the other in the warm water for one minute. They dry both hands quickly, press the cold thumbnail for 5 seconds and time it, and then do the same with the warm one. Write down both times.  
+  *Parent says:* One minute, and then dry your hands fast, before they get back to normal.  
+  *Child mode:* Put one hand in the cold water and the other in the warm water, and wait one minute. Dry both hands quickly. Press the cold thumbnail for 5 seconds, let go, and count till it's pink again. Do the same with the warm thumbnail. Write down both times.
+  - Note: The cold nail often takes clearly longer, three seconds or more, but not for everybody. If you see no difference, the water was probably not cold enough. Use water from the fridge, or add ice, and try again after a few minutes of rest.
 - **s4 (3 min)**  
-  *Parent does:* 1. Ask your child what they saw and why they think it happened. 2. Then explain what the skin does in the cold. 3. Your child points to where the blood tubes run in their own fingertip.  
-  *Parent says:* What did you see? Why do you think it happened? In the cold, the thin blood tubes in the skin become narrower. That saves heat for the rest of the body.  
-  *Child mode:* Say what you saw. Say why you think it happened. Point to where the tiny blood tubes run in your fingertip.
-  - Note: With narrower tubes, less blood reaches the fingertip, and its cells get less food and oxygen for a while. That is why very cold fingers become numb and clumsy. The cells are alive and they are short of supplies.
-  - Check: Why does every part of your body need blood to reach it? → **Every cell is alive and needs food and oxygen**
-### a2 · Count the Doublings: from one cell to seventeen trillion (20 min)
-- **record:** Write your guess and the true number of doublings. Copy the table of cells after 10, 20, 30, 40 and 44 doublings.
+  *Parent does:* Ask your child what they saw and why they think it happened. Then open 'Tried it? See why' together. At the end they show you on their own finger where the blood goes.  
+  *Parent says:* What did you see? Why do you think it was like that?  
+  *Child mode:* Compare your two times with your guess. Which thumb was faster? Why could that be? Tell someone your idea, and follow the way of the blood in the picture with your finger, from where it comes in to where it goes back.
+  - Tried it? See why: The cold thumb is usually slower. In the cold, the thin blood tubes in the skin get narrower, so less blood flows near the skin and the body keeps more of its heat inside. The blood comes from the heart down your arm to the fingertip, goes through the thin tubes and flows back.
+  - Note: While the tubes are narrow, the cells of the fingertip get less food and oxygen. That's one reason why very cold fingers feel numb and clumsy.
+  - Check: Why does every part of your body need blood to come to it? → **Every cell is alive and needs food and oxygen**
+### a2 · Count the Doublings: how many make one of you, and how many make a whole class? (20 min)
+- **record:** Write down your guess and the true numbers. Copy the table with the cells after 10, 20, 30, 40, 44 and 49 doublings.
 - **s1 (3 min)**  
-  *Parent does:* 1. Write 17,000,000,000,000 at the top of a page. 2. Ask your child how many doublings it takes to get there from 1. 3. Write the guess and the reason.  
-  *Parent says:* You began as one cell. One becomes two, two become four. How many doublings until there are 17 trillion? Why do you think so?  
-  *Child mode:* Write 17 trillion with all its zeros. Guess how many doublings get there from 1. Say why.
-  - Note: Most people guess thousands or millions. Do not correct the guess.
-- **s2 (9 min)**  
-  *Parent does:* 1. Enter 1 on the calculator. 2. Multiply by 2, and make a tally mark. 3. Keep going. Write the number down after 10 and after 20 doublings. 4. If the calculator runs out of room, use the short cut in the parent note. 5. Stop when the number passes 17 trillion.  
-  *Parent says:* Each press is one round of cell division, and every cell divides once. Tally each press. Tell me when you pass a thousand, a million and a billion.  
-  *Child mode:* Enter 1. Multiply by 2 and make a tally mark. Keep going. Stop when you pass 17 trillion.
-  - Note: Short cut for a small calculator: after 20 doublings the number is about 1 million. Start again at 1 and call it '1 million'. After 20 more doublings you have about 1 million millions, which is 1 trillion. That is 40 doublings. Four more give 2, 4, 8 and 16 trillion, or 17.6 trillion exactly.
-- **s3 (5 min)**  
-  *Parent does:* 1. Count the tally marks. 2. Compare with the guess. 3. Ask the question below and let your child think aloud. 4. Read the explanation of growing together only after that.  
-  *Parent says:* It took 44 doublings. If a cell divided once a day, that is 44 days. But you took ten years to reach this size. What could explain that?  
-  *Child mode:* Count your tally marks. Was your guess close?
-  - Ask: Why did growing take years, when 44 doublings would be enough? (good: Not every cell keeps dividing. Many take up a job and stop.; Many cells die and have to be replaced.; Each new cell must be built from food, and that takes time.)
+  *Parent does:* Explain what a doubling is, as below. Your child writes 17,000,000,000,000 at the top of a page. Then they guess how many doublings it takes to get enough cells for 32 children, and write down the reason.  
+  *Parent says:* 44 doublings make all the cells of one child. How many do you think we need for 32 children?  
+  *Know this first:* You began as one cell, a tiny living part that you could hardly see. She split into two cells. Those two split again, and there were four, then eight. When all of them split once, there are twice as many as before, and that's one doubling. A ten-year-old has about 17 trillion cells, and a trillion is a million millions, which is 1 with 12 zeros. It takes 44 doublings to get that many, and you'll check this in the next step.  
+  *Child mode:* Write 17 trillion with all its zeros: 17,000,000,000,000. That's about how many cells you have. Starting from one cell, 44 doublings are enough to make that many. Now guess: how many doublings would it take to make the cells of a whole class of 32 children like you? Write down your number and how you got it.
+  - Note: Many people multiply 44 by 32 and say 1,408. Just write down the guess, the sum in step 3 will show what's true.
+- **s2 (8 min)**  
+  *Parent does:* Your child types 1 into the calculator, multiplies by 2, and makes a mark for every time. They write down the number after 10, 20, 30 and 40 doublings, and stop when it goes past 17 trillion.  
+  *Parent says:* Every time you multiply by 2, all the cells have divided once. Tell me when you pass a thousand, and then a million.  
+  *Know this first:* If the calculator has no room for so many digits, here's a way round it. After 20 doublings you have about 1 million. Write down 20, start again at 1, and say that this 1 now means '1 million'. After 20 more doublings you have a million millions, and that's 1 trillion. Then go on from 1 again, and now it means '1 trillion'.  
+  *Child mode:* Type 1. Multiply by 2 and make a mark on your paper. Multiply by 2 again and make another mark. Go on like this, and write down the number after 10, 20, 30 and 40 marks. Stop when you get past 17 trillion. How many marks do you have?
+  - Note: It should be 44. If you get 43 or 45, a mark was missed or made twice, which happens easily. Marks in groups of five help.
+- **s3 (6 min)**  
+  *Parent does:* Start from 1 child. Double the number of children until you reach 32, and count the steps. Add them to 44. Compare with the guess.  
+  *Parent says:* After 44 doublings we have enough cells for one child. What happens if all of them divide just once more?  
+  *Know this first:* After 44 doublings there are enough cells for 1 child. If all these cells divide once more, there are twice as many, and that's enough for 2 children.  
+  *Child mode:* Write 1 child next to 44. After one more doubling there are enough cells for 2 children, so write 2 next to 45. Go on doubling the children till you reach 32. How many doublings is that altogether? Compare it with your guess.
+  - Ask: Why are only a few more doublings enough for so many children? (good: Each doubling doubles everything that's already there.; At the end there are so many cells that one more doubling adds trillions.)
+  - Ask: If 44 doublings are enough, why did growing take you ten years? (good: Not every cell goes on dividing.; Each new cell has to be built from food, and that takes time.; Many cells die and have to be replaced.)
+  - Tried it? See why: From 1 child it goes 2, 4, 8, 16, 32. That's 5 more doublings, so 49 altogether.
+  - Note: If your child guessed a much bigger number, like 1,408, that's a common guess. Ask how many children there are after each doubling.
 - **s4 (3 min)**  
-  *Parent does:* 1. Your child copies the table of doublings into the notebook. 2. Ask the check question.  
-  *Parent says:* Copy the table. Look at the jump from 40 doublings to 44. Four more doublings took us from 1 trillion to 17 trillion.  
-  *Child mode:* Copy the table into your notebook. Look at the last four doublings. How big was that jump?
-  - Check: After 10 doublings, one cell has become about a thousand cells. About how many are there after 20 doublings? → **About a million**
+  *Parent does:* Your child copies the table of doublings into the notebook and looks at how much each step adds.  
+  *Parent says:* Look at the last steps in your table. How many cells did just one doubling add there?  
+  *Child mode:* Make a table with two columns, 'doublings' and 'cells', and write in what you found after 10, 20, 30, 40 and 44 doublings. Compare the first ten doublings with the four from 40 to 44. Where were more cells added?
+  - Tried it? See why: The first ten doublings add only about a thousand cells. The last four, from 40 to 44, add about 16 trillion, because each time everything that's already there is doubled.
+  - Note: If the table and the marks don't agree, count the marks again in groups of five.
+  - Check: After 10 doublings, one cell has become about a thousand. About how many are there after 20 doublings? → **About a million**
 ### a3 · Where Would You Live? A microbe map of your own body (20 min)
-- **record:** Keep the finished body map. Write one sentence on which guess was right and which one surprised you.
+- **record:** Keep the body map. Write one sentence on which of your guesses was right and which place surprised you.
 - **s1 (5 min)**  
-  *Parent does:* 1. Ask what a bacterium needs to live: water, food, warmth and shelter. 2. Your child points to three places on their own body where they expect the most microbes, and three with the fewest. 3. They say why. 4. Draw a simple body outline on the big paper.  
-  *Parent says:* Think like a bacterium. You need water, food, warmth and a place where nothing rubs you off. Where on a body would you settle? Where would you never settle? Why?  
-  *Child mode:* Point to three places on your body with the most microbes. Point to three with the fewest.
-  - Ask: Why would a bacterium choose that place? (good: It is damp and warm there.; Nothing rubs it clean, and there is sweat or oil to feed on.)
+  *Parent does:* Talk about what a bacterium needs. Your child draws the outline of a body on the big paper, and marks three places where they expect very many microbes with an M, and three with few or none with an N. They say why.  
+  *Parent says:* If you were a bacterium, where on a body would you settle? And where would you never want to live?  
+  *Know this first:* A microbe is a living being who's too small to see. Most of the ones on us are bacteria, and each is made of one single cell. They live on every healthy person. Like you, a bacterium needs water and food. Ours also like it warm, and they stay where nothing rubs them off.  
+  *Child mode:* Draw the outline of a body on the big paper. Now think like a bacterium, who wants water, food, warmth and a place where nothing rubs her off. Mark three places, on the body or inside it, where you think very many live, with an M. Mark three places where you think there are few or none, with an N. Why did you choose them?
+  - Ask: Why would a bacterium choose that place? (good: It's damp and warm there.; Nothing rubs her off, and there's sweat or oil to feed on.)
 - **s2 (7 min)**  
-  *Parent does:* 1. Your child presses a piece of tissue paper on their forehead for 10 seconds, and another on their forearm. 2. Hold both to the light and compare. 3. They feel which places on their body are damp. 4. Colour damp places blue, oily places yellow and dry places brown.  
-  *Parent says:* Press the paper on your forehead, then a fresh piece on your arm. Hold them to the light. Which one has a see-through mark? What made it?  
-  *Child mode:* Press tissue on your forehead and on your arm. Compare them at the window. Colour damp, oily and dry places.
-  - Note: The forehead paper usually shows a see-through oily mark, and the forearm paper does not. Damp places are the armpits, the inside of the elbows, behind the knees and between the toes. Oily places are the forehead, the sides of the nose and the upper back. Forearms, shins and palms are dry. Just after a bath the oily mark may be faint.
+  *Parent does:* Your child presses one piece of tissue on the forehead for 10 seconds and the other on the forearm. They hold both up to the window and compare. They feel where the skin is damp. Then they colour the map: damp places blue, oily ones yellow, dry ones brown.  
+  *Parent says:* Hold both papers up to the window. Is there any difference?  
+  *Know this first:* Your skin isn't the same everywhere. In some places it gives off sweat, which is mostly water. In some it gives off a little oil, which keeps it soft. Oil makes thin paper see-through, and that's how we can find it.  
+  *Child mode:* Press one piece of tissue on your forehead for 10 seconds, and the other on your forearm (between elbow and wrist). Hold both up to the window. Can you see through one of them in some places? That's oil. Then feel where your skin is damp: under the arms, inside the elbows, behind the knees, between the toes. On your map colour damp places blue, oily ones yellow and dry ones brown.
+  - Note: The forehead often leaves a see-through mark and the forearm doesn't, but just after a bath there may be no mark at all, and children's skin has less oil than a teenager's. The sides of the nose and the upper back are oily too. Forearms and shins are dry.
 - **s3 (5 min)**  
-  *Parent does:* 1. Your child colours the mouth and the large intestine red. 2. They write 'most of all' on the large intestine. 3. They write 'none, normally' on the heart, the muscles and the brain. 4. Compare the map with the guesses your child made.  
-  *Parent says:* Now the inside. The mouth has many. The large intestine has more than everywhere else put together. Blood, muscles and the brain normally have none. How close were your guesses?  
-  *Child mode:* Colour the mouth and large intestine red. Write 'none' on the heart, muscles and brain. Check your guesses.
-  - Note: Damp skin carries many bacteria of a few kinds. Dry skin, such as the forearm, carries fewer bacteria but the most kinds. Julie Segre and Elizabeth Grice found this in 2009, by reading the instructions of bacteria from 20 places on the skin.
+  *Parent does:* Read the text below to your child. They colour the mouth and the large intestine red, and write 'most of all' beside the large intestine. Beside the heart, the muscles and the brain they write 'normally none'. Then they compare this with their M and N marks.  
+  *Parent says:* Now the inside. How close were your guesses?  
+  *Know this first:* Scientists have counted bacteria in all these places. The mouth has very many. But the large intestine, the last wide part of the tube that your food goes through, has far more than all other places together. It's warm and wet there, and full of plant food that your own body can't digest. Damp skin has many bacteria and dry skin has fewer. Your blood, your muscles and your brain normally have none, because the skin and the gut wall keep them out, and white blood cells catch the ones who get through.  
+  *Child mode:* Colour the mouth red, and the large intestine too. It goes up on one side of the belly, across, and down on the other side. Write 'most of all' beside it. Beside the heart, the muscles and the brain write 'normally none'. Now look at your M and N marks. Which guesses were right?
+  - Note: Here's something for a child who wants more: dry skin like the forearm has fewer bacteria, but more different kinds. Elizabeth Grice, Julia Segre and their team found that in 2009, when they compared 20 places on the skin of ten people.
 - **s4 (3 min)**  
-  *Parent does:* 1. Ask the check question. 2. Your child writes one sentence on what surprised them.  
-  *Parent says:* Which place surprised you? Why do you think the inside of the gut suits bacteria so well?  
-  *Child mode:* Write one sentence on what surprised you.
-  - Check: Where do most of the bacteria in a human body live? → **In the large intestine**
+  *Parent does:* Your child writes one sentence about the place that surprised them most.  
+  *Parent says:* Which place surprised you, and why do you think bacteria like it there, or don't?  
+  *Child mode:* Write one sentence about the place that surprised you most. Say why you think bacteria like it there, or why they don't.
+  - Check: Where do most of the bacteria of a person live? → **In the large intestine**
 ### a4 · A Day as One Cell: a comic in six boxes (20 min)
-- **record:** Keep the comic. Under it, write one way in which the cell's life is like yours and one way in which it is different.
+- **record:** Keep the comic. Under it, write one way in which the cell's life is like yours and one way in which it's different.
 - **s1 (4 min)**  
-  *Parent does:* 1. Read the four fact lists in the parent note aloud. 2. Your child chooses one: a red blood cell, a white blood cell, a gut lining cell or a gut bacterium. 3. They fold a sheet into six boxes. 4. They write the six headings.  
-  *Parent says:* Choose whose day you will draw. The headings are: where I was born, what I take in, what I sense, my job, my neighbours, how my life ends.  
-  *Child mode:* Choose one cell. Fold your paper into six boxes. Write a heading in each box.
-  - Note: Red blood cell: born in bone marrow. She pushes out her nucleus before she leaves. She takes in oxygen in the lungs, goes round the body about once a minute and lives about 120 days. The spleen and liver take her apart and the iron is used again. White blood cell (neutrophil): born in bone marrow. She lives about a day in the blood. She senses chemicals from bacteria, crawls after them and swallows them. Dead ones make up much of the pus in a wound. Gut lining cell: born at the bottom of a tiny pit in the gut wall. She moves up a finger-shaped fold over three to five days, taking in food, and is shed from the tip. Gut bacterium: she lives in the large intestine, without oxygen. She feeds on fibre and divides every few hours when food is plentiful. Many leave with the stool, and a large part of stool is bacteria.
+  *Parent does:* Read the four lives below aloud. Your child chooses one, folds a sheet into six boxes, and writes a heading in each: born, food, what I notice, my job, my neighbours, the end.  
+  *Parent says:* Whose life would you like to tell?  
+  *Know this first:* Here are four lives to choose from, and all of this is true of real cells.
+
+Red blood cell: she's made inside your bones, in the soft part called marrow. Before she leaves she pushes out her nucleus, the part with the instructions. She picks up oxygen in the lungs and carries it to other cells, squeezing through the thinnest blood tubes, and she gets round the whole body in about a minute. After about 120 days she's worn out. Other cells take her apart and use her iron again.
+
+White blood cell: she comes from the marrow too. She travels in the blood, and when she notices chemicals that bacteria give off, she crawls out after them and swallows them. The kind who does this lives only a few days at most. The yellow stuff in a wound is mostly dead ones.
+
+Cell of the gut lining: she's made at the bottom of a tiny pit in the wall of the gut. She moves slowly up with her neighbours and takes in food on the way. After three to five days she reaches the top and is pushed off.
+
+Gut bacterium: she isn't one of your own cells, she lives in your large intestine as a guest. There's no oxygen there and she doesn't need any. She eats fibre, the part of plants that you can't digest. When there's enough food, she divides into two after some hours. Many like her leave with the stool.  
+  *Child mode:* Choose one: a red blood cell, a white blood cell, a cell of the gut lining, or a gut bacterium. Fold your paper once the long way and then in three, so that you get six boxes. Write one heading in each box: 1 born, 2 food, 3 what I notice, 4 my job, 5 my neighbours, 6 the end.
 - **s2 (12 min)**  
-  *Parent does:* 1. Your child draws a picture in boxes 1, 3 and 5. 2. For boxes 2, 4 and 6 they act out the scene for you instead. 3. They write one short sentence in the cell's own words in each box.  
-  *Parent says:* Draw boxes 1, 3 and 5. Act out boxes 2, 4 and 6. Under each box, write one thing she might say. Keep to the facts you heard.  
-  *Child mode:* Draw boxes 1, 3 and 5. Act out boxes 2, 4 and 6. Write what your cell says in each box.
-  - Ask: What does your cell need from the rest of the body, and what does she give? (good: She needs food and oxygen from the blood.; She gives her work, such as carrying oxygen or taking in food.)
+  *Parent does:* Your child draws boxes 1, 3 and 5, and acts out 2, 4 and 6 for you. In every box they write one short sentence that the cell might say. It should fit the facts you read.  
+  *Parent says:* Draw three boxes and act out the other three. What might she say in each?  
+  *Child mode:* Tell her life in six boxes. Draw boxes 1, 3 and 5. For boxes 2, 4 and 6 act it out, for example how she squeezes through a thin tube. In every box write one sentence that she might say. Real cells can't talk, of course, but what she tells us should be true. If your facts don't say something, ask a grown-up to look it up with you, or leave it out.
+  - Ask: What does your cell need from the rest of the body, and what does she give? (good: She needs food and oxygen from the blood.; She carries oxygen for the others, or takes in food for them.)
 - **s3 (4 min)**  
-  *Parent does:* 1. Your child reads the comic aloud. 2. Ask the question below. 3. They write the two sentences under the comic.  
-  *Parent says:* Read me your comic. In what way is her life like yours? In what way is it different?  
-  *Child mode:* Read your comic aloud. How is her life like yours? How is it different? Write both.
-  - Check: Which of these does a single cell in your body do? → **Take in food and answer signals**
+  *Parent does:* Your child reads the comic aloud and then writes two sentences under it: one way the cell's life is like theirs and one way it's different.  
+  *Parent says:* How is her life like yours? And what's different?  
+  *Child mode:* Read your comic to someone and show the acted parts. Then write two sentences under it: one way in which her life is like yours, and one way in which it's different.
+  - Check: Which of these does a single cell in your body do? → **She takes in food and answers signals**
 
 ## Projects
 ### p1 · The Nail March: how fast do your cells build a fingernail and a toenail? (40 min, 22 days)
-- **safety:** A grown-up paints the lines. Keep nail polish away from the eyes and mouth, and open it near a window.
-- **record:** Make a table with four rows, for days 1, 8, 15 and 22, and a column each for the thumb and the toe. Draw a line graph with two lines. Write what you thought, what you saw and why.
-- **schedule:** day 1: Guess. Paint a thin line across the base of one thumbnail and one big toenail, touching the skin edge. (15 min); day 8: Measure the gap between the skin edge and each line. Touch up the line if it has worn. (5 min); day 15: Measure both gaps again. (5 min); day 22: Measure both gaps, work out the growth in a day, and explain. (15 min)
+- **safety:** A grown-up paints the lines, next to an open window and far from any flame, because nail polish burns easily and its smell can make you dizzy. Keep it away from eyes and mouth.
+- **record:** Make a table with four rows, for days 1, 8, 15 and 22, and one column each for the thumb and the toe. Draw a graph with two lines if you like. Write what you thought, what you saw, and why you think it's like that.
+- **schedule:** day 1: Guess. A grown-up paints a thin line across the bottom of one thumbnail and one big toenail, right where the skin begins. (15 min); day 8: Measure the gap between the skin and each line. Paint over a line that has worn off, in the same place. (5 min); day 15: Measure both gaps again. (5 min); day 22: Measure for the last time, work out how much each nail grows in a day, and explain. (15 min)
 - **s1 (15 min) · grown-up needed**  
-  *Parent does:* 1. Ask which will grow faster, the thumbnail or the big toenail, and why. 2. Paint a thin line across the base of one thumbnail, touching the skin edge. 3. Paint the same on one big toenail. 4. Let them dry. 5. Write the date and the guess.  
-  *Parent says:* Which nail grows faster, do you think, the thumb or the big toe? Why? These lines will ride outwards as the nails grow.  
-  *Child mode:* Guess which nail grows faster. Say why. Get a line painted on a thumbnail and a toenail.
-  - Note: Make the line as thin as you can, and make sure it touches the skin at the base of the nail. If you have no nail polish, scratch a fine line with the corner of a nail file.
+  *Parent does:* Ask which will grow faster, the thumbnail or the big toenail, and why. Paint a thin line across the bottom of one thumbnail, touching the skin. Do the same on one big toenail. Let both dry for ten minutes. Write down the date and the guess.  
+  *Parent says:* Which nail grows faster, do you think, the one on the thumb or the one on the big toe?  
+  *Know this first:* Cells are the tiny living parts that your body is made of. At the root of each nail, hidden under the skin, there are cells who divide, so one becomes two again and again. The new cells fill up with a tough material, die, and get pressed together, and that's what the nail is made of. So we need a mark on the nail to see what happens to it.  
+  *Child mode:* Guess which nail grows faster, your thumbnail or your big toenail, and write down why. Then a grown-up paints a thin line across the bottom of each of them, touching the skin. Keep still till it's dry, about ten minutes. Write down today's date.
+  - Note: Make the line as thin as you can, and let it touch the skin, because you'll measure from there. Nail polish burns easily, so no flame or lit stove nearby, and keep the window open.
   - Wait: Leave it for 7 days.
 - **s2 (5 min)**  
-  *Parent does:* 1. Lay the edge of the paper strip along the nail. 2. Mark the skin edge and the near edge of the line with the sharp pencil. 3. Measure between the marks with the ruler. 4. Do this for the thumb and the toe. 5. Touch up a worn line without moving it.  
-  *Parent says:* The line has moved away from the skin. New nail has grown in behind it. Mark the gap on the paper strip and measure it.  
-  *Child mode:* Mark the gap on a paper strip. Measure it with the ruler. Do the thumb and the toe.
-  - Note: After one week the thumb gap is under a millimetre, so it is hard to read. That is fine. Write your best reading. The gaps are easier to read on days 15 and 22.
+  *Parent does:* Put the edge of a paper strip along the nail. With a sharp pencil mark where the skin ends and where the line begins. Measure between the two marks with the ruler. Do it for the thumb and the toe.  
+  *Parent says:* Is there a gap between the skin and the line now?  
+  *Know this first:* A nail is curved and a ruler is stiff, so it's hard to measure right on the nail. A strip of paper can bend with it, and then you measure the marks on the flat strip.  
+  *Child mode:* Lay the edge of a paper strip along your thumbnail. Mark on it where the skin ends and where the painted line begins. Put the strip flat on the table and measure between your marks in millimetres. Do the same for the toe. Write both numbers in your table.
+  - Note: After one week the gap on the thumb is usually less than a millimetre, so it's hard to read. Write down the best you can. If a line has worn off, paint it again in exactly the same place.
   - Wait: Leave it for 7 days.
 - **s3 (5 min)**  
-  *Parent does:* 1. Measure both gaps again in the same way. 2. Write them in the table. 3. Ask your child what they notice so far.  
-  *Parent says:* Measure both gaps again. Which line has gone further? Is that what you guessed?  
-  *Child mode:* Measure both gaps again. Write them down. Which line has gone further?
+  *Parent does:* Measure both gaps again in the same way and write them in the table. Ask what your child notices so far.  
+  *Parent says:* Which line has moved further? Is that what you guessed?  
+  *Child mode:* Measure both gaps again with a paper strip, from the skin to the painted line, and write them in your table. Which line has moved further so far?
   - Wait: Leave it for 7 days.
 - **s4 (15 min)**  
-  *Parent does:* 1. Measure both gaps. 2. Divide each gap by 21 to find the growth in one day. 3. Draw the line graph, or just keep the table. 4. Ask for the three sentences. 5. Then read the parent note together.  
-  *Parent says:* Measure for the last time. How far did each nail grow in 21 days? Say what you thought, what you saw, and why you think the two differ.  
-  *Child mode:* Measure both gaps. Draw your graph, or keep the table. Say what you thought, what you saw, and why.
-  - Note: A thumbnail usually grows about 2 millimetres in three weeks, and a big toenail about 1. Fingernails grow about twice as fast as toenails. Scientists are not sure why. One idea is that the hands get a better blood supply. Cells at the root of the nail divide, fill up with a tough material and die. So the nail you can see is made of dead cells.
-  - Check: A painted line on a nail moves away from the skin as weeks pass. What does that show? → **New nail is made at the root and pushes the old nail out**
+  *Parent does:* Measure both gaps for the last time. Divide each by 21, the number of days, to get the growth in one day. Draw a graph with two lines, or keep only the table. Then your child explains what they think, and you open 'Tried it? See why' together.  
+  *Parent says:* How far did each nail grow in three weeks? Why do you think the two are different, or the same?  
+  *Know this first:* You painted the lines 21 days ago. If you divide the gap by 21, you know how much the nail grew in one day. It will be a very small part of a millimetre, so a calculator helps.  
+  *Child mode:* Measure both gaps for the last time. Divide each one by 21 to find out how much the nail grew in a day. Draw a graph with one line for the thumb and one for the toe, or just keep the table. What did you think would happen, what did you see, and why could it be like that?
+  - Tried it? See why: A thumbnail usually grows about 2 millimetres in three weeks, and a big toenail about 1. Nobody knows for certain why fingernails are faster. Maybe the hands get more blood, or maybe it's because we use them more.
+  - Note: People have measured this in many adults, and fingernails grew about twice as fast as toenails. A child's numbers can be a little different, and with gaps this small half a millimetre either way is normal.
+  - Check: The painted line moves away from the skin over the weeks. What does that show? → **New nail is made at the root and pushes the old nail forward**
 
 ## Challenges
 ### c1 · Feed Every Cell: design the blood tubes for a patch of body (35 min)
 - **problem:** On a grid of 9 squares by 9 squares, colour some squares red as blood tubes. Every other square is a cell, and each cell must share a side with a red square. Use as few red squares as you can.
-- **your turn:** Now design your own network. Can you feed all the cells with fewer than 31 red squares? Then block one red square and see how many cells lose their supply. Which design would you want in your own body, the smallest one or the safest one?
-- **constraints:** All the red squares must join into one network, side to side, starting from the 'heart' square in the middle of the left edge.; A cell that only touches a red square at a corner is not fed.; Count your red squares. Fewer is better, because more squares are left to be working cells.
-- **general:** Stripes: colour rows 2, 5 and 8 red, and join them down the left edge. This feeds every cell and uses 31 red squares.; A comb: one red column down the middle, with red rows branching off it.; A spiral that winds in from the edge.
-- **creative:** Branch like a tree, as real blood tubes do: one thick trunk that splits into thinner and thinner twigs.; Add a few loops, so that there are two routes to each part. Real capillaries form a net with many loops.; Leave the tubes thin at the far ends and count how far each cell is from the heart. In a real body, no cell can be far along a blocked road.
+- **your turn:** Now design your own network. Can you feed all the cells with fewer than 31 red squares? Then block one red square and count how many cells get nothing. Which network would you want in your own body, the one with the fewest tubes or the safest one?
+- **constraints:** All the red squares must be joined side to side into one network, and the network starts at the 'heart' square in the middle of the left edge.; A cell that touches a red square only at a corner isn't fed.; Count your red squares. Fewer is better, because more squares are left for working cells.
+- **general:** Stripes: rows 2, 5 and 8 are red, joined down the left edge. It uses 31 red squares.; A comb: the same three rows, joined by a red column down the middle. It also uses 31.; Three stripes joined by a red column near the right edge, in the second-last column, with only the middle stripe stopping there. That can be done with 30.
+- **creative:** Branch like a tree, as real blood tubes do, with one trunk that splits into thinner and thinner twigs.; Add a few loops, so that there are two ways to each part. Real capillaries make a net with very many loops.; Count how far the furthest cell is from the heart, and try to make that way shorter.
 - **s1 (8 min)**  
-  *Parent does:* 1. Draw a 9 by 9 grid and mark the heart square on the left edge. 2. Colour rows 2, 5 and 8 red. 3. Join them with red squares on the left edge. 4. Check that every white square shares a side with a red one. 5. Count the red squares.  
-  *Parent says:* Each white square is a living cell. Each one must touch a blood tube along a side. Let's try stripes first, and count what the tubes cost us.  
-  *Child mode:* Draw a 9 by 9 grid. Colour rows 2, 5 and 8 red. Join them at the left. Count the red squares.
-  - Note: The stripes design uses 31 red squares and leaves 50 working cells. Check a few white squares together, to be sure of the side-touching rule.
+  *Parent does:* Your child draws a square of 9 by 9 boxes and marks the middle box of the left edge as the heart. They colour rows 2, 5 and 8 red and join them with red boxes down the left edge. Together check that every white box has a red box next to it, and count the red ones.  
+  *Parent says:* Every white box is a living cell. Is each of them next to a blood tube?  
+  *Know this first:* Your body is made of cells, which are tiny living parts. Each of them needs food and oxygen from the blood, and these can move only a very short way out of a blood tube. So a cell has to be right next to one. On your paper every white square is a cell and every red square is a piece of blood tube. A cell is fed if one of her four sides touches a red square. We chose 9 by 9 because it's big enough to be tricky and small enough to check.  
+  *Child mode:* Draw a big square with 9 rows of 9 boxes. Put a small heart in the middle box of the left edge, that's where the blood comes in. Colour rows 2, 5 and 8 red, and join them with red boxes down the left edge. Now check every white box: does one of its sides touch a red box? How many red boxes did you need?
+  - Note: It takes 31 red boxes (three rows of 9, and 4 to join them), and 50 white ones are left. The heart box is one of the red ones, in row 5.
 - **s2 (15 min)**  
-  *Parent does:* 1. Your child draws a fresh grid. 2. They design their own network and say why it should need fewer squares. 3. They check every white square. 4. They count the red squares and try again.  
-  *Parent says:* Now your own design. What will you change, and why should it need fewer red squares? Check every cell before you count.  
-  *Child mode:* Draw a new grid. Design your own tubes. Check every cell is fed. Count the red squares.
-  - Ask: Why can a body not simply fill itself with blood tubes? (good: Then there would be no room for the cells that do the work.; Tubes cost space and material, so a body builds just enough.)
-  - Note: We have not found the smallest possible number for this grid. If your child gets below 31, check every white square together, and check that all the red squares join up.
+  *Parent does:* Your child draws a fresh 9 by 9 square, designs their own network, checks every white box and counts the red ones. Then they try to do better.  
+  *Parent says:* What will you change, and why should it need fewer red boxes?  
+  *Know this first:* A red box does a good job if it feeds many cells that no other red box feeds. Where two red boxes feed the same cells, one of them may not be needed.  
+  *Child mode:* Draw a new 9 by 9 square with the heart in the same place. Now design your own blood tubes. All red boxes must be joined, side to side, back to the heart. Every white box must have a red box at one of its sides. Use as few red boxes as you can. Count them, and try again. Can you get below 31?
+  - Ask: Why doesn't a body just fill itself with blood tubes? (good: Then there would be no room for the cells who do the work.; Tubes need space and material too.)
+  - Note: It's possible with 30. A computer that tried millions of networks didn't find a smaller one, but that isn't a proof. If your child gets 29, check every white box together, and check that all the red ones are joined.
 - **s3 (12 min)**  
-  *Parent does:* 1. On the best design, cross out one red square as a blockage. 2. Your child finds the red squares now cut off from the heart. 3. They count the cells that have lost their supply. 4. They add a loop to the design and test the same blockage again.  
-  *Parent says:* I am blocking this tube. Which tubes are cut off from the heart now? How many cells go hungry? Can a loop save them?  
-  *Child mode:* Cross out one red square. Find the tubes cut off from the heart. Count the hungry cells. Add a loop.
-  - Note: A design with no loops loses everything beyond the block. A loop costs extra red squares but keeps the cells fed. Real bodies pay that cost in most places.
-  - Check: Why do the thinnest blood tubes pass close to nearly every cell in your body? → **Because every cell is alive and must be fed**
+  *Parent does:* On the best design, cross out one red box that isn't the heart. Your child finds the red boxes that are now cut off, and counts the white boxes that get nothing. Then they add red boxes to make a loop, and try the same block again.  
+  *Parent says:* I'm blocking this tube. Who gets nothing now?  
+  *Know this first:* Blood tubes can get blocked in real bodies too, for example when you press on a place or when a tube is hurt. What is behind the block gets no blood, unless the blood can reach it by another way.  
+  *Child mode:* Ask someone to cross out one red box in your design, but not the heart. That tube is blocked now. Which red boxes can't be reached from the heart any more? Count the cells who get nothing. Then add a few red boxes so that the blood has a second way round, and try the same block again. Was it worth the extra boxes?
+  - Note: Without a second way, everything behind the block gets nothing. The loop costs some boxes and keeps the cells fed. Most parts of a real body have such loops. In a few places there are hardly any, like parts of the heart and the brain, and that's why a blocked tube there is so dangerous.
+  - Check: Why do the thinnest blood tubes go close to nearly every cell in your body? → **Because every cell is alive and has to be fed**
 
 ## Worksheets
 ### Trillions of cells and their guests (core) (core, 15 questions)
 1. (mcq) About how many cells of their own does a ten-year-old have?  
    Options: About 17 thousand / About 17 million / About 17 trillion / About 17 billion  
-   **Answer:** About 17 trillion. *Why:* About 17 trillion, which is 17 lakh crore. Choosing a smaller number is common, because trillions are hard to picture.
+   **Answer:** About 17 trillion. *Why:* It's about 17 trillion, or 17 lakh crore. Trillions are hard to picture, so many people choose a smaller number.
 2. (truefalse) True or false: scientists found the number of cells in a body by counting each one.  
-   **Answer:** False. *Why:* False. They count the cells in small samples of each tissue and multiply. The answer is an estimate.
+   **Answer:** False. *Why:* It's false. They counted the cells in small samples of each tissue and multiplied. That's why we call the answer an estimate.
 3. (fill) A small part that you count, so that you can work out the whole, is called a ____.  
-   **Answer:** ['sample']. *Why:* A sample. In Count Without Counting, one level spoon of chana was the sample.
-4. (mcq) Which kind of cell do you have the most of, by number?  
+   **Answer:** ['sample']. *Why:* It's called a sample. In Count Without Counting, a level spoon of chana was your sample.
+4. (mcq) One tiny drop of blood has 5 million cells in it, and a grown-up has 25 trillion cells in the blood alone. Which kind of cell do you have the most of?  
    Options: Red blood cells / Skin cells / Muscle cells / Nerve cells  
-   **Answer:** Red blood cells. *Why:* About 84 in every 100 of your own cells are red blood cells. Skin and muscle are what we see and feel, so they are common guesses.
+   **Answer:** Red blood cells. *Why:* About 84 in every 100 of your own cells are red blood cells. Skin and muscle are what we see and feel, so we think of them first.
 5. (write) Give one piece of evidence that a single cell in your body is alive.  
-   **Answer:** Cells taken from a body can live, feed and divide in a dish. A white blood cell crawls after a bacterium and swallows her. Heart cells in a dish keep beating.. *Why:* A strong answer names something the cell does on her own, such as feeding, moving, sensing or dividing.
+   **Answer:** Cells taken out of a body can go on living and dividing in a dish. Heart muscle cells go on beating there. A white blood cell crawls after a bacterium and swallows her.. *Why:* A good answer names something the cell does by herself, like feeding, moving, noticing things or dividing.
 6. (truefalse) True or false: a body grows mainly because its cells get bigger.  
-   **Answer:** False. *Why:* False. A body grows mainly by making more cells. A mouse cell and an elephant cell are close to the same size.
+   **Answer:** False. *Why:* It's false. A body grows mainly by making more cells. A red blood cell of an elephant is only a little bigger than one of a mouse.
 7. (order) One cell divides again and again. Put the numbers of cells in order.  
-   **Answer:** ['1', '2', '4', '8', '16']. *Why:* Each division doubles the number: 1, 2, 4, 8, 16.
+   **Answer:** ['1', '2', '4', '8', '16']. *Why:* Each time all the cells divide, there are twice as many: 1, 2, 4, 8, 16.
 8. (fill) When every cell in a group divides once, the number of cells ____.  
-   **Answer:** ['doubles']. *Why:* It doubles. This is why a few cells can become very many in a short time.
+   **Answer:** ['doubles']. *Why:* It doubles. That's how a few cells can become very many in a short time.
 9. (mcq) A grown-up makes about 330 billion new cells a day. Why does the body not keep getting bigger?  
    Options: The new cells are empty / About as many old cells die / The new cells are very small / The cells leave in the breath  
-   **Answer:** About as many old cells die. *Why:* The body loses about as many cells as it makes, so the total stays steady. Most of the turnover is blood cells and gut lining cells.
+   **Answer:** About as many old cells die. *Why:* About as many cells die each day as are made, so the total stays the same. Most of them are blood cells and cells of the gut lining.
 10. (sort) Sort each place by how many microbes normally live there.  
-   **Answer:** the large intestine → Very many; the blood → None, normally; the coat on the teeth → Very many; the muscles → None, normally; the armpits → Very many; the brain → None, normally. *Why:* Microbes live on the surfaces that meet the outside world, and most of all in the large intestine. The inside of a healthy body has none.
+   **Answer:** the large intestine → Very many; the blood → None, normally; the coat on the teeth → Very many; the muscles → None, normally; the armpits → Very many; the brain → None, normally. *Why:* Bacteria live on the parts that touch the outside world, and the inside of the gut is one of them, because food comes in from outside. Blood, muscles and brain are closed off, and normally there are none.
 11. (match) Match each word to what it means.  
-   **Answer:** Microbiome → all the microbes living on and in a body; Plaque → the soft coat of bacteria on teeth; Fibre → plant food that only gut microbes can break down; Capillary → the thinnest kind of blood tube; Estimate → an answer worked out from measurements. *Why:* These words are used all through the unit. A strong answer could give an example of each.
-12. (mcq) In the Morning Coat test, where does the colour usually show first?  
+   **Answer:** Microbiome → all the microbes living on and in a body; Plaque → the soft coat of bacteria on teeth; Fibre → plant food that only gut microbes can break down; Capillary → the thinnest kind of blood tube; Estimate → an answer worked out from measurements. *Why:* If you know one of them well, try to give an example. A spoonful of curd has microbes, a banana has fibre, and so on.
+12. (mcq) In the Morning Coat test, where on the teeth do most people find the colour in the morning?  
    Options: On the flat middle of each tooth / Only on the back teeth / Along the gums and between teeth / On the tongue only  
-   **Answer:** Along the gums and between teeth. *Why:* The brush, tongue and cheeks reach the gum line and the gaps least, so more bacteria are left there to multiply.
-13. (draw) Draw one front tooth the morning after brushing. Shade where the bacteria coat is thickest.  
-   **Answer:** A tooth shape with shading in a band along the gum edge and up the two sides, and a clean middle.. *Why:* A strong drawing puts the shading at the gum line and the sides. Shading the whole tooth evenly shows the coat as dirt that settles, and not as something that grows from sheltered places.
+   **Answer:** Along the gums and between teeth. *Why:* The brush hardly reaches the edge of the gums and the gaps between the teeth, so more bacteria are left there, and they divide.
+13. (draw) Draw one front tooth in the morning. Shade where the coat of bacteria is thickest.  
+   **Answer:** A tooth with shading along the edge of the gum and down both sides, and hardly any in the middle.. *Why:* Most bacteria are left where the brush hardly reaches, so there the coat grows back thickest. If the whole tooth is shaded evenly, it looks like dust that fell on it, and the coat didn't fall there, it grew.
 14. (odd) Three of these are alive. Which one is not?  
    Options: A red blood cell / A gut bacterium / The tip of a fingernail / A white blood cell  
    **Answer:** 2. *Why:* The tip of a nail is made of dead cells. The other three are living cells.
 15. (write) Name two things gut bacteria do that help your body.  
-   **Answer:** They break down fibre that our own cells cannot digest. They make some vitamin K. They take up space and food, so harmful microbes find it hard to settle.. *Why:* Any two of these are right. A strong answer says how we know, for example from germ-free mice.
+   **Answer:** They break down fibre that we can't digest, and the cells of the gut wall live on what's left over. They make some vitamin K. They take up space and food, so harmful microbes find it hard to settle.. *Why:* Any two of these are right. An even better answer says how we know it, for example from mice who were raised without microbes.
 ### Doubling, turnover and the body's guests (stretch) (stretch, 15 questions)
 1. (mcq) After 20 doublings, one cell has become about how many cells?  
    Options: About 40 / About a million / About 400 / About a trillion  
-   **Answer:** About a million. *Why:* Ten doublings make about a thousand. Ten more multiply that by a thousand again, which is about a million. Choosing 40 means adding 2 each time, where the number doubles.
+   **Answer:** About a million. *Why:* Ten doublings make about a thousand, and ten more make each of those into a thousand, so it's about a million. If you got 40, you added 2 each time, but the number doubles.
 2. (truefalse) True or false: 44 doublings are enough to turn 1 cell into more than 17 trillion.  
-   **Answer:** True. *Why:* True. 2 multiplied by itself 44 times is about 17.6 trillion.
+   **Answer:** True. *Why:* It's true. If you multiply by 2 forty-four times, you get about 17 and a half trillion.
 3. (write) Just 44 doublings make 17 trillion cells. Give two reasons why growing still takes a child ten years.  
-   **Answer:** Most cells stop dividing when they take up a job. Many cells die and must be replaced. Each new cell has to be built from food, which takes time.. *Why:* A strong answer sees that real cells do not all keep dividing, so real growth is far slower than pure doubling.
+   **Answer:** Most cells stop dividing when they take up a job. Many cells die and have to be replaced. Each new cell has to be built from food, and that takes time.. *Why:* The doubling sum lets every cell divide every time, and real cells don't do that.
 4. (fill) A red blood cell lives for about ____ months.  
-   **Answer:** ['four', '4']. *Why:* About four months, or 120 days. She has no nucleus, so she has no way to repair herself, and she wears out.
+   **Answer:** ['four', '4']. *Why:* It's about four months, or 120 days. She has no nucleus, so she can't repair herself well, and she wears out.
 5. (order) Put these cells in order, from the shortest life to the longest.  
-   **Answer:** ['A gut lining cell', 'A red blood cell', 'A nerve cell in the outer brain']. *Why:* A gut lining cell lasts a few days, a red blood cell about four months, and most nerve cells of the outer brain last a lifetime.
+   **Answer:** ['A gut lining cell', 'A red blood cell', 'A nerve cell in the outer brain']. *Why:* A cell of the gut lining lasts a few days and a red blood cell about four months. Most nerve cells in the outer part of the brain last a whole life.
 6. (mcq) 38 trillion bacteria weigh only about 200 grams. Why so little?  
    Options: A bacterium is far smaller than a human cell / Bacteria are mostly air / They live in the gut, so they float / Scales do not measure living things  
-   **Answer:** A bacterium is far smaller than a human cell. *Why:* A bacterium is about ten times smaller across than one of your cells. That makes her about a thousand times smaller in volume.
+   **Answer:** A bacterium is far smaller than a human cell. *Why:* A cell of yours is about ten times as wide as a bacterium. So 10 bacteria fit along her, 10 rows fit behind each other, and 10 layers on top. That's a thousand bacteria in the space of one cell.
 7. (sort) Sort each one: is it one of your own living cells, or a living guest?  
-   **Answer:** a red blood cell → My own living cell; a bacterium in plaque → A living guest; a nerve cell → My own living cell; a yeast on the scalp → A living guest; a gut lining cell → My own living cell; a bacterium breaking down fibre → A living guest. *Why:* Your own cells all grew from your first cell and share her instructions. Guests have instructions of their own.
+   **Answer:** a red blood cell → My own living cell; a bacterium in plaque → A living guest; a nerve cell → My own living cell; a yeast (a fungus of one cell) on the skin → A living guest; a cell of the gut lining → My own living cell; a bacterium breaking down fibre → A living guest. *Why:* All your own cells came from your first cell and share her instructions. Guests have instructions of their own.
 8. (match) Match each microbe home to what makes it a good home.  
-   **Answer:** The large intestine → warm, wet and full of fibre; An armpit → damp, with sweat to feed on; The forehead → oily; The gum line of a tooth → sheltered from the brush and tongue. *Why:* A microbe needs water, food, warmth and shelter. Each of these places offers some of them.
-9. (label) Label this body outline with three places where many microbes live and two where none normally live.  
-   **Answer:** ['Many: the large intestine', 'Many: the mouth', 'Many: the skin, most in damp places', 'None normally: the blood', 'None normally: the brain or the muscles']. *Why:* Microbes live on surfaces that meet the outside world. The gut is such a surface, because it is a tube that runs through the body.
+   **Answer:** The large intestine → warm, wet and full of fibre; An armpit → damp, with sweat to feed on; The forehead → oily; The gum line of a tooth → sheltered from the brush and tongue. *Why:* Microbes need water and food, they like it warm, and they stay where nothing rubs them off. Each of these places gives them some of that.
+9. (label) Here's the outline of a body. Write in three places where many microbes live, and two where normally none do.  
+   **Answer:** ['Many: the large intestine', 'Many: the mouth', 'Many: the skin, most in damp places', 'None normally: the blood', 'None normally: the brain or the muscles']. *Why:* Microbes live on the parts that touch the outside. The gut counts as outside too, because it's a tube that goes right through the body.
 10. (truefalse) True or false: a perfectly healthy person has no bacteria in their mouth.  
-   **Answer:** False. *Why:* False. Every healthy mouth holds hundreds of kinds of bacteria. Brushing keeps the coat thin and does not remove them all.
-11. (write) In the Morning Coat test, why must you score the same 12 teeth with the same rules both times?  
-   **Answer:** So that the only thing that changes is the time since brushing. If the teeth or the rules changed, a different score could come from that and not from the bacteria growing.. *Why:* A strong answer names the one thing that is changed and says everything else is kept the same.
+   **Answer:** False. *Why:* It's false. Every healthy mouth has hundreds of kinds of bacteria. Brushing keeps the coat thin, but it can't take all of them away.
+11. (write) In the Morning Coat test, why do you give points to the same 12 teeth, in the same way, both times?  
+   **Answer:** So that only one thing is different, the time since brushing. If the teeth or the points were different, you couldn't tell if the new total came from the coat or from that.. *Why:* A good answer says which one thing changes, and that everything else has to stay the same.
 12. (perspective) Two people talk about the bacteria on a child's skin.  
-   **Answer:** A strong answer sides with the scientist, because bacteria live on all healthy skin and return after washing. It also grants that washing hands with soap before eating and after the toilet removes harmful microbes picked up from outside.. *Why:* Both points can be true together. Washing matters for the harmful microbes we pick up, and the resident ones are part of healthy skin.
-13. (draw) Draw a bucket that stays half full while a tap runs into it. Label it to show cell turnover.  
-   **Answer:** A bucket with a tap running in, labelled 'new cells made', and a hole or spout running out, labelled 'old cells lost'. The level is steady.. *Why:* A strong drawing shows both flows at once. A bucket with only a tap would overflow, just as a body that only made cells would keep growing.
-14. (odd) Three of these helped to show that 'ten microbes for each human cell' was wrong. Which one did not?  
+   **Answer:** The scientist is closer. Bacteria live on all healthy skin, and they come back after washing. But do wash your hands with soap before you eat and after the toilet. That takes away harmful microbes that you picked up somewhere.. *Why:* Both points can be true at once. We wash because of the harmful microbes we pick up, and the ones who belong on our skin stay.
+13. (draw) Draw a bucket that stays half full while water runs in from a tap. Write on it what each part stands for in a body: new cells, old cells, all the cells.  
+   **Answer:** A tap with 'new cells', a hole with water running out and 'old cells who die', and the water in the bucket with 'all the cells'. The water stays at the same height.. *Why:* Water has to run out as fast as it comes in. If there's no hole, the bucket overflows, and a body that only made cells would go on getting bigger.
+14. (odd) People used to say that we have ten microbes for each cell of our own. Three of these helped to show that it was wrong. Which one didn't?  
    Options: Measuring the large intestine's real size / Counting human cells more carefully / Repeating the old number in more books / Checking where the number came from  
-   **Answer:** 2. *Why:* Repeating a number does not check it. The other three are what Rosner, Bianconi, Sender, Fuchs and Milo did.
-15. (mcq) A heaped spoon is counted, then multiplied by the number of level spoons. The estimate will be:  
+   **Answer:** 2. *Why:* Printing a number again doesn't check it. The other three are what Judah Rosner, Eva Bianconi's team, and Ron Sender, Shai Fuchs and Ron Milo did.
+15. (mcq) A tumbler holds 13 level spoons of chana. You count one heaped spoon and multiply by 13. Your estimate will be:  
    Options: Too small / Exactly right / Impossible to work out / Too big  
-   **Answer:** Too big. *Why:* A heaped spoon holds more than a level one, so every spoon is counted as fuller than it was. The estimate comes out too big.
+   **Answer:** Too big. *Why:* A heaped spoon has more chana than a level one, so you count every spoon as fuller than it was, and the answer comes out too big.
 ### One being or many? (challenge) (challenge, 15 questions)
 1. (write) One spoon holds 27 chana, and 13 spoons fill a tumbler. Estimate the total. Why may it not be exact?  
-   **Answer:** 27 multiplied by 13 is 351. It may not be exact because each spoonful differs by a few chana, and the last spoon may not have been full.. *Why:* A strong answer gives the sum and at least one real source of error.
+   **Answer:** 27 times 13 is 351. It may be off because one spoonful has a few more or fewer than another, or because the last spoon wasn't quite full.. *Why:* A good answer has the sum and at least one real reason why it may be off.
 2. (mcq) Two careful teams estimate a grown-up's cells as 30 trillion and 36 trillion. What is the best conclusion?  
    Options: One team made a mistake / The true number is near those values / Nobody knows anything / The body changed between studies  
-   **Answer:** The true number is near those values. *Why:* Estimates made in different ways never agree exactly. When they land close together, we can trust the rough size. Choosing 'a mistake' treats an estimate as if it were an exact count.
-3. (truefalse) True or false: most of your weight comes from the kind of cell you have most of.  
-   **Answer:** False. *Why:* False. Most of your cells are red blood cells, but most of your weight is muscle and fat. One muscle cell is thousands of times bigger than a red blood cell.
-4. (fill) One human cell is built from about a hundred trillion ____.  
-   **Answer:** ['atoms']. *Why:* Atoms. One cell has more atoms than your body has cells.
+   **Answer:** The true number is near those values. *Why:* Two estimates made in different ways never come out exactly the same. If they're close together, we can trust the rough size. It doesn't mean that somebody made a mistake.
+3. (truefalse) True or false: you have more red blood cells than any other kind, so most of your weight must come from red blood cells. (One muscle cell takes up thousands of times as much space as a red blood cell.)  
+   **Answer:** False. *Why:* It's false. There are very many red blood cells, but they're tiny. Most of your weight is muscle and fat, and bone adds a good part too.
+4. (fill) Water, air, stones and you are all built from extremely tiny bits, for example bits of oxygen and bits of carbon. One human cell has about a hundred trillion of them. They're called ____.  
+   **Answer:** ['atoms']. *Why:* They're called atoms. There are more atoms in one of your cells than there are cells in your whole body.
 5. (write) An elephant is far heavier than a person. Does she have bigger cells or more cells? How could you check?  
-   **Answer:** More cells. You could look at a sample of her cells, such as blood, under a microscope and measure them. They are close to the size of ours.. *Why:* A strong answer gives a way to test it, and does not only state the fact.
+   **Answer:** She has more cells. You could take a little blood from an elephant and from a person, look at both under a microscope and measure the cells. They're nearly the same size.. *Why:* A good answer also says how to check it. People have done this, and an elephant's red blood cell is about 9 micrometres across and ours about 8.
 6. (order) Put these in order, from the smallest number to the biggest.  
-   **Answer:** ['People on Earth', 'Cells in a ten-year-old', 'Bacteria in one grown-up', 'Bacteria on the whole Earth']. *Why:* About 8 billion people, 17 trillion cells, 38 trillion bacteria in one grown-up, and about 1 followed by 30 zeros bacteria on Earth.
+   **Answer:** ['People on Earth', 'Cells in a ten-year-old', 'Bacteria in one grown-up', 'Bacteria on the whole Earth']. *Why:* There are about 8 billion people, 17 trillion cells in a ten-year-old, 38 trillion bacteria in one grown-up, and on Earth about 1 with 30 zeros.
 7. (mcq) Mice raised with no microbes at all need more food to keep their weight. What does that suggest?  
    Options: Microbes steal food from ordinary mice / Germ-free mice run about more / Food is worse in clean cages / Microbes help to get energy from food  
-   **Answer:** Microbes help to get energy from food. *Why:* Gut microbes break down fibre that the mouse cannot digest, and the mouse takes in what they make. Without them, some of the food is wasted.
+   **Answer:** Microbes help to get energy from food. *Why:* Gut microbes break down fibre that the mouse herself can't digest, and she lives partly on what they leave over. Without them that part of the food is lost, so she has to eat more.
 8. (truefalse) True or false: gut microbes help us because they want to be kind to us.  
-   **Answer:** False. *Why:* False, as far as anyone can tell. They feed themselves, and what they leave over is useful to us. Both sides gain, and neither has to intend it.
+   **Answer:** False. *Why:* It's false, as far as anyone can tell. They feed themselves, and what they leave over is useful to us. Both sides get something from it without anyone having to mean it.
 9. (perspective) Two biologists disagree about what a person is.  
-   **Answer:** A strong answer uses evidence. For the first: germ-free animals are less healthy, and mitochondria were once bacteria. For the second: all our own cells share one set of instructions, and gut bacteria cause illness if they reach the blood.. *Why:* Scientists have not settled this. The marks are for using evidence and for being fair to the other view.
-10. (write) Mother's milk has sugars that only a baby's gut bacteria can use. What does that tell you?  
-   **Answer:** A mother's body makes food for her baby's microbes as well as for her baby. So bodies have depended on their microbes for a very long time.. *Why:* A strong answer sees that the body spends effort on feeding microbes, which only makes sense if they matter to the baby's health.
-11. (match) Match each person to what they did.  
-   **Answer:** Antonie van Leeuwenhoek → saw living bacteria from his own teeth; Lina Hesse → suggested a firm jelly for growing bacteria; Eva Bianconi → led a count of human cells, organ by organ; Ron Sender, Shai Fuchs and Ron Milo → showed that 'ten to one' was wrong. *Why:* Each of them found a way to see or count living things that are too small or too many to count directly.
+   **Answer:** Any view is fine if there's evidence with it. For the first: animals without microbes are less healthy, and the parts that give our cells energy were once bacteria. For the second: all our own cells have the same instructions, and gut bacteria make us ill if they get into the blood.. *Why:* Scientists haven't settled this. What counts here is that you use evidence and are fair to the other side.
+10. (write) Mother's milk has some sugars in it that the baby can't digest, but bacteria in the baby's gut can. What could that tell you?  
+   **Answer:** The mother's body makes food for the baby's bacteria too. So having these bacteria must be good for the baby.. *Why:* Making milk takes a lot of the mother's own food. If a part of it feeds only the bacteria, they probably matter for the baby's health.
+11. (match) Match each person to what they did. (You meet them in the story, in the cards about counting and about teeth, and in 'How we found out'.)  
+   **Answer:** Antonie van Leeuwenhoek → saw living bacteria from his own teeth; Lina Hesse → suggested a firm jelly for growing bacteria; Eva Bianconi → led a count of human cells, organ by organ; Ron Sender, Shai Fuchs and Ron Milo → showed that 'ten to one' was wrong. *Why:* Each of them found a way to see or count living beings who are too small or too many to count one by one.
 12. (sort) Sort each statement: is it settled, or still argued about?  
-   **Answer:** A grown-up carries about as many bacteria as human cells → Settled; Gut microbes change a person's mood → Still argued about; Cells come from other cells by division → Settled; A person and their microbes are one living unit → Still argued about; Germ-free mice are less healthy → Settled; How many kinds of cell a body has → Still argued about. *Why:* A claim is settled when different careful tests agree. The others have some evidence, but studies still disagree.
-13. (draw) Draw one dot of bacteria on a jelly plate. Beside it, draw what it was two days earlier.  
-   **Answer:** A round dot labelled 'millions of cells', and beside it a single tiny cell labelled 'one cell, too small to see'. An arrow joins them, marked 'divided again and again'.. *Why:* A strong drawing shows that the visible dot is the family of one cell who stayed in one place and divided.
-14. (fill) The 'ten to one' estimate went wrong because a good sample was multiplied by the wrong ____.  
-   **Answer:** ['amount', 'size', 'volume', 'weight']. *Why:* The amount. The whole gut was treated as if it were as crowded as the large intestine, which holds much less.
+   **Answer:** A grown-up carries about as many bacteria as human cells → Settled; Gut microbes change a person's mood → Still argued about; Cells come from other cells by division → Settled; A person and their microbes are one living unit → Still argued about; Germ-free mice are less healthy → Settled; How many kinds of cell a body has → Still argued about. *Why:* Something is settled when different careful tests give the same answer. For the others there's some evidence, but the studies still disagree.
+13. (draw) If one bacterium lands on a firm jelly with food in it, after two days there's a dot that you can see. Draw the dot, and beside it what was there two days earlier.  
+   **Answer:** A round dot with the words 'millions of cells', and beside it one tiny cell with 'one cell, too small to see'. An arrow between them says 'divided again and again'.. *Why:* The dot is the whole family of one cell who stayed in one place and divided.
+14. (fill) The 'ten to one' number for microbes went wrong like this: one gram from the crowded large intestine was counted well, but then it was multiplied as if the whole gut were that full. So a good sample was multiplied by the wrong ____.  
+   **Answer:** ['amount', 'size', 'volume', 'weight']. *Why:* It was the wrong amount. Only the large intestine is so crowded, and it holds much less than the whole gut.
 15. (mcq) A number is printed in many good books. What is the best reason to trust it?  
    Options: Many books repeat it / A famous person said it / You can trace how it was measured / It is easy to remember  
-   **Answer:** You can trace how it was measured. *Why:* A number can be trusted when you can see how it was worked out and the working has been checked. 'Ten to one' was in many books and was still wrong.
+   **Answer:** You can trace how it was measured. *Why:* You can trust a number if you can see how somebody got it, and if others have checked the working. 'Ten to one' was in many good books, and it was still wrong.
 
 ## Videos
 - **How Bacteria Rule Over Your Body – The Microbiome** (Kurzgesagt – In a Nutshell, 8 min) id `VzPD009qTN4`: To see where the microbes of a body come from, where they live and what they do for it. *Check:* Id, title and channel confirmed through YouTube's public lookup on 18 Nov 2026. Not watched from here: a parent should preview it. It was made in 2017, so check that it does not repeat the old 'ten to one' figure, and talk about it if it does.
@@ -634,92 +837,92 @@ Today, laboratories all over the world still use her jelly. When a doctor in Che
 ## Quiz
 1. (mcq) How do scientists know roughly how many cells are in a body?  
    Options: They count samples and multiply / They count every cell / They weigh one cell / They guess  
-   **Answer:** They count samples and multiply. *Why:* They measure the cells in small samples of each tissue and multiply by how much tissue there is. Choosing 'guess' mixes up a guess and an estimate.
+   **Answer:** They count samples and multiply. *Why:* They count the cells in small samples of each tissue and multiply by how much of it there is. A guess has no working behind it, and this has.
 2. (mcq) Which is the best evidence that one cell is alive on her own?  
-   Options: A cell can live and divide in a dish / Cells are very small / Cells have a skin / Cells are packed in rows  
-   **Answer:** A cell can live and divide in a dish. *Why:* A cell that feeds and divides away from the body is clearly alive on her own. Being small or having a skin is true of some non-living things too.
-3. (mcq) You have about 17 trillion cells. About how many doublings from one cell would make that many?  
+   Options: A cell can live and divide in a dish / A cell is very small / A cell has a skin around her / Cells sit close together  
+   **Answer:** A cell can live and divide in a dish. *Why:* A cell who feeds and divides away from the body must be alive by herself. A grain of sand is small too, and sand isn't alive.
+3. (mcq) You have about 17 trillion cells. About how many doublings does it take to get there from one cell?  
    Options: 44 / 440 / 17,000 / 17 trillion  
-   **Answer:** 44. *Why:* 44 doublings give about 17.6 trillion. Doubling grows very fast, so the number of doublings is small.
+   **Answer:** 44. *Why:* 44 doublings give about 17 and a half trillion. The number gets so big so fast that you don't need many.
 4. (truefalse) True or false: an elephant is bigger than a mouse mainly because her cells are bigger.  
-   **Answer:** False. *Why:* False. Their cells are close to the same size. The elephant has far more of them.
-5. (mcq) A grown-up's body makes billions of new cells every day. Which cells make up most of them?  
+   **Answer:** False. *Why:* It's false. Her red blood cells are only a little bigger than a mouse's. She's so big because she has far more cells.
+5. (mcq) A grown-up's body makes billions of new cells every day. Which cells are most of them?  
    Options: Brain cells / Bone cells / Heart cells / Blood cells and gut lining cells  
-   **Answer:** Blood cells and gut lining cells. *Why:* Blood cells and gut lining cells wear out fastest, so they are replaced most. Most brain and heart cells stay for many years.
-6. (mcq) About how many bacteria does a grown-up carry, compared with their own cells?  
+   **Answer:** Blood cells and gut lining cells. *Why:* Blood cells and the cells of the gut lining wear out fastest, so the most new ones are needed there. Most nerve cells in the brain stay for a whole life.
+6. (mcq) How many bacteria does a grown-up have, compared with their own cells?  
    Options: Almost none / Ten times as many / A thousand times as many / About as many  
-   **Answer:** About as many. *Why:* About 38 trillion bacteria beside about 30 trillion human cells. 'Ten times as many' was believed for forty years and was shown wrong in 2016.
-7. (mcq) What do gut bacteria feed on that your own cells cannot digest?  
+   **Answer:** About as many. *Why:* There are about 38 trillion bacteria and about 30 trillion human cells. People believed in 'ten times as many' for about forty years, and in 2016 it was shown to be wrong.
+7. (mcq) What do gut bacteria feed on that your own body can't digest?  
    Options: Water / Fibre / Sugar / Salt  
-   **Answer:** Fibre. *Why:* Fibre from plants. The bacteria break it into small molecules, and some of these feed the cells of your gut wall.
-8. (mcq) Clean teeth took colour again after one night with no food. Why?  
-   Options: The colour came back by itself / Teeth grow a new layer nightly / Water left a stain / Bacteria in the mouth divided  
-   **Answer:** Bacteria in the mouth divided. *Why:* A few bacteria stay after any brushing. Each divides into two again and again, and by morning their families make a coat that takes the colour.
+   **Answer:** Fibre. *Why:* They feed on fibre, from plants. They break it into small bits, and some of those feed the cells of your gut wall.
+8. (mcq) After a clean start at night, teeth took colour again in the morning, though nobody had eaten. Why?  
+   Options: The colour came back by itself / Teeth make a new layer at night / Water left a stain / Bacteria left in the mouth divided  
+   **Answer:** Bacteria left in the mouth divided. *Why:* A few bacteria stay after any brushing. Each divides into two, again and again, and by morning there are enough to make a coat.
 9. (truefalse) True or false: a body with no microbes at all would be healthier.  
-   **Answer:** False. *Why:* False. Germ-free mice need more food, need added vitamin K and fight infection poorly.
-10. (mcq) Which is a fair reason to say you are one organism and not a community?  
-   Options: Your own cells share one set of instructions / Your microbes weigh very little / Microbes are too small to matter / You were born alone  
-   **Answer:** Your own cells share one set of instructions. *Why:* All your own cells came from one fertilised egg and carry the same instructions, and the microbes carry their own. This is evidence for one side of a real debate.
-11. (mcq) Why did the 'ten to one' number last for forty years?  
-   Options: It was correct until 2016 / Nobody was interested / Bodies have changed since / People repeated it without checking the working  
-   **Answer:** People repeated it without checking the working. *Why:* The number was copied from book to book. When the working was checked, a wrong size for the gut was found. A number is only as good as its working.
+   **Answer:** False. *Why:* It's false. Mice without microbes need more food, need extra vitamin K, and get ill more easily.
+10. (mcq) Which is a fair reason to say that you're one organism and your bacteria are somebody else?  
+   Options: All your own cells share one set of instructions / Your bacteria weigh very little / Bacteria are too small to matter / You were born alone  
+   **Answer:** All your own cells share one set of instructions. *Why:* All your own cells came from one first cell and have the same instructions, and the bacteria have their own. That's a good reason for one side. The other side has good reasons too.
+11. (mcq) Why could the wrong number 'ten to one' last for forty years?  
+   Options: It was correct until 2016 / Nobody was interested / Bodies have changed since / People copied it and didn't check the working  
+   **Answer:** People copied it and didn't check the working. *Why:* It was copied from book to book. When people finally checked the working, they found that the gut had been taken as much fuller than it is.
 
 ## Applications
-- A blood test counts the cells in a tiny measured sample of blood and multiplies. A low red cell count shows anaemia, which is common in India.
-- Doctors grow bacteria from a throat swab on a plate of agar jelly, to find out which kind is causing an illness.
-- Dentists use a dye to show children where the coat on their teeth is thickest, so they know where to brush.
-- Sheets of skin grown from a person's own cells are used to treat large burns.
-- Doctors give antibiotic medicines with care, because they kill helpful gut bacteria along with harmful ones.
-- Makers of curd, idli batter and kanji depend on bacteria who multiply by dividing, just as cells in a body do.
-- Wildlife scientists count tigers, trees and fish by sampling, with the same reasoning as counting cells.
+- When a doctor asks for a blood test, a machine counts the cells in a tiny measured bit of blood. Too few red blood cells means anaemia, and that's common in India.
+- To find out which bacteria make a throat sore, a laboratory wipes a swab from it over a plate of jelly and waits for dots to grow.
+- Dentists colour the coat on children's teeth, so the children can see where they have to brush better.
+- For bad burns, doctors can grow sheets of new skin from a few of the person's own cells.
+- Doctors think twice before giving antibiotics, because these medicines kill helpful gut bacteria together with the harmful ones. They don't work against viruses at all.
+- Whoever makes curd, idli batter or kanji needs microbes who divide, and a warm place where they do it faster.
+- Tigers, trees and fish are counted from samples too, just like cells.
 
 ## Spotted around us
-- The furry feel of your teeth before the morning brush is a coat of living bacteria.
-- A blood test report from a lab in your town lists red blood cells as millions in a tiny measured drop.
-- A scraped knee oozes a clear liquid and then a yellowish crust. White blood cells have crawled there.
-- The sour smell of a shirt after a football game is made by skin bacteria feeding on sweat.
-- Dosa batter left overnight in a warm kitchen rises to the brim of the vessel, because the microbes in it multiplied.
-- The slippery layer inside a water bottle that was only rinsed is a biofilm, like the coat on teeth.
-- Dust on a shelf in a flat is partly flakes of skin cells shed by the people who live there.
-- A neem twig sold outside a temple or a bus stand is a brush for wiping the bacteria coat off teeth.
+- Before you brush in the morning, feel your front teeth with your tongue. The furry coat is made of living bacteria.
+- A blood test report has a line for red blood cells, often called RBC, with a number like 4.8 million in one cubic millimetre.
+- When you scrape your knee, it oozes a clear liquid, and later there's sometimes a yellowish crust. White blood cells have crawled there.
+- A shirt smells sour after a game. Skin bacteria fed on the sweat, and what they made out of it smells.
+- Dosa batter stands overnight in a warm kitchen and rises. The microbes in it divided many times and made gas bubbles.
+- The slippery layer inside a bottle that was only rinsed is a biofilm, like the coat on your teeth.
+- Wipe a finger over a dusty shelf. Some of that dust is skin cells that fell off the people who live there.
+- Near a temple or a bus stand someone may sell neem twigs. People chew the end soft and rub the coat off their teeth with it.
 
 ## Open questions
-- **Exactly how many kinds of cell are in a human body?** New tools read which instructions each cell is using, and they keep finding new kinds. Scientists do not agree on how different two cells must be to count as two kinds.
-- **Is a person with their microbes one living being, or a host with many residents?** The evidence fits both descriptions. It depends on what we decide the word 'individual' should mean, and scientists and philosophers disagree.
-- **Do gut microbes change how people feel and think?** They do in mice. In people the studies are small and often disagree, and mood also changes what people eat.
-- **How does a body 'know' its right size, so that making cells and losing cells stay in balance?** Cells signal to their neighbours, and some of the signals are known. Nobody can yet explain how trillions of cells keep the total so steady.
-- **Why do fingernails grow about twice as fast as toenails?** Blood supply and how much the nail is knocked about may both matter. No test has settled it.
-- **Which of the thousands of kinds of microbe in us matter most for health?** Most kinds have never been grown on their own in a laboratory, so nobody has studied what each one does.
+- **Exactly how many kinds of cell are in a human body?** With new tools we can read which instructions each cell is using, and more and more kinds turn up. And nobody has settled how different two cells must be to count as two kinds.
+- **Is a person with their microbes one living being, or a host with many residents?** The facts fit both. It depends on what we want the word 'one' to mean, and there scientists and philosophers disagree.
+- **Do gut microbes change how people feel and think?** In mice they do. In people the studies are small and don't all agree, and mood changes what people eat as well.
+- **How does a body keep its size, so that as many cells die as are made?** Cells send signals to their neighbours, and some of these signals are known. But nobody can yet explain how trillions of cells keep the total so steady.
+- **Why do fingernails grow about twice as fast as toenails?** Hands may get more blood, and fingernails get used and knocked more. No test has settled it.
+- **Which of the thousands of kinds of microbe in us matter most for health?** Many of the kinds have never been grown by themselves in a laboratory, so nobody has been able to find out what each one does.
 
 ## Questions to ask kids
-- If you could shrink to the size of a bacterium, where on your body would you choose to live?
-- Your tongue found a furry coat on your teeth this morning. Who made it?
-- Which is more: the people in India, or the cells in your little finger?
+- If you were as small as a bacterium, where on your body would you like to live?
+- Did your teeth feel furry this morning? Where did that come from?
+- Which is more, the people in India or the cells in your little finger?
 - This curd has living bacteria in it. Where do they go after you swallow them?
-- Your hair is not alive, but it is part of you. What else in you is not alive?
-- How would you count the leaves on that neem tree without counting every one?
+- Your hair is a part of you, but it isn't alive. What else of you isn't alive?
+- How could we find out how many leaves that neem tree has, without counting them all?
 - If a number is in a book, does that make it right? How could we check one?
-- When you say 'I am hungry', who is hungry: you, your cells, or your gut bacteria?
+- When you say 'I'm hungry', who is hungry: you, your cells, or your gut bacteria?
 
 ## Jokes
-- Why was the bacterium never lonely? *Twenty minutes later, there were two of her.*
-- How many cells does it take to tell a joke? *About 17 trillion, and they all laugh together.*
-- What did the red blood cell say on her 120th day? *I have been round the block a few times.*
-- Why was the plaque bacterium up all night? *She had a lot of dividing to do before the morning brush.*
-- What did the gut bacterium say when the fibre arrived? *At last, something they left for me!*
-- Why did the white blood cell make a good detective? *She always follows her nose, and she always gets her germ.*
-- What is a cell's favourite kind of maths? *Division. She uses it to multiply.*
-- Why did the scientist count only one spoon of chana? *She wanted a sample, not a stomach ache.*
-- What did the toothbrush say to the bacteria? *Nothing personal. See you all tomorrow.*
+- Why was the bacterium never lonely? *Twenty minutes later there were two of her.*
+- How many cells does it take to laugh at a joke? *About 17 trillion, and not one of them gets it alone.*
+- What did the red blood cell say on her 120th day? *I've been round the block a few times.*
+- Why was the plaque bacterium awake all night? *She had a lot of dividing to do before the toothbrush came.*
+- What did the gut bacterium say when the fibre arrived? *Finally, someone saved me some dinner!*
+- Why is the white blood cell such a good detective? *She always gets her germ.*
+- What is a cell's favourite kind of maths? *Division. She multiplies with it.*
+- Why did the scientist count only one spoon of chana? *The rest was for lunch.*
+- What did the toothbrush say to the bacteria at night? *See you all tomorrow.*
 
 ## Connected maths
-- In Count the Doublings, 10 doublings turned 1 cell into 1,024 cells. Without doubling ten more times, work out about how many cells there are after 20 doublings. **About a million (1,048,576).**. Ten doublings multiply the number by 1,024. Ten more multiply it by 1,024 again. 1,024 x 1,024 = 1,048,576, which is about a million, or 10 lakh. (queues `math.number-sense.powers-and-roots.L5`)
-- A ten-year-old has about 17,000,000,000,000 cells. Write this number in words in the Indian system, using lakh and crore. **Seventeen lakh crore.**. One crore is 1,00,00,000, which has 7 zeros. One lakh crore is 1 followed by 12 zeros, and that is a trillion. So 17 trillion is 17 lakh crore. (queues `math.number-sense.big-numbers.L5`)
-- In Count Without Counting, Kavya's three sample spoons held 26, 29 and 26 chana. 13 spoons filled the tumbler. Her true count was 338. How far out was her estimate, and is that within one tenth of the true count? **Her estimate was 351. It was 13 too many, which is well within one tenth.**. The mean of 26, 29 and 26 is 81 ÷ 3 = 27. The estimate is 27 x 13 = 351. The difference is 351 - 338 = 13. One tenth of 338 is about 34, and 13 is less than 34. (queues `math.number-sense.estimation.L5`)
-- A grown-up's body makes about 4 million new cells every second. About how many is that in one minute? Give the answer in crore. **About 240 million, which is 24 crore.**. 4 million x 60 seconds = 240 million. One crore is 10 million, so 240 million is 24 crore. A grown-up makes more new cells in one minute than there are people in most countries. (queues `math.multiplication.multi-digit.L5`)
-- A human cell is about 10 micrometres across. A bacterium is about 1 micrometre across. Think of both as small cubes. How many bacteria would fill the space of one human cell? **About 1,000.**. Ten bacteria fit along one edge of the cell. Ten rows fit across, and ten layers fit upwards. 10 x 10 x 10 = 1,000. This is why 38 trillion bacteria weigh only about 200 grams. (queues `math.area-perimeter.volume.L5`)
-- In the Morning Coat test, Meenakshi's total score was 0 at the clean start and 12 after 8 hours of sleep. If the coat kept growing at the same speed, what would her score be after 24 hours? Why can the real score never pass 36? **36 by this pattern. It can never pass 36, because 12 teeth with a top score of 3 each make 36.**. 12 points in 8 hours is 12 points for each 8 hours. 24 hours is three lots of 8 hours, so 3 x 12 = 36. The scale stops at 36. A real coat also slows down as it runs out of free tooth surface, so the pattern will not hold exactly. (queues `math.patterns.number-patterns.L5`)
-- In the Nail March, a line on Arjun's thumbnail moved 2 millimetres in 21 days. His whole thumbnail is 12 millimetres long. About how long does it take to grow a whole new thumbnail? **About 126 days, which is about four months.**. 2 millimetres take 21 days. 12 millimetres is 6 times as much, so it takes 6 x 21 = 126 days. That is a little over four months. (queues `math.fractions.ratio-and-proportion.L5`)
+- 10 doublings turn 1 cell into 1,024 cells. Without doubling ten more times, can you work out how many there are after 20 doublings? **About a million (1,048,576).**. The first ten doublings multiply by 1,024, and the next ten multiply by 1,024 again. 1,024 x 1,024 = 1,048,576, and that's about a million, or 10 lakh. (queues `math.number-sense.powers-and-roots.L5`)
+- A ten-year-old has about 17,000,000,000,000 cells. Write this number in words in the Indian system, using lakh and crore. **Seventeen lakh crore.**. One crore is 1,00,00,000, which has 7 zeros. One lakh is 1,00,000 and has 5. Lakh crore has 7 + 5 = 12 zeros, and that's a trillion. So 17 trillion is 17 lakh crore. (queues `math.number-sense.big-numbers.L5`)
+- In Count Without Counting, Kavya's three sample spoons held 26, 29 and 26 chana. 13 spoons filled the tumbler. Her true count was 338. How far out was her estimate, and is that within one tenth of the true count? **Her estimate was 351. It was 13 too many, which is well within one tenth.**. 26 + 29 + 26 = 81, and 81 ÷ 3 = 27, that's the mean of the three spoons. 27 x 13 = 351. The difference is 351 - 338 = 13. One tenth of 338 is about 34, and 13 is less than that. (queues `math.number-sense.estimation.L5`)
+- A grown-up's body makes about 4 million new cells every second. About how many is that in one minute? Give the answer in crore. **About 240 million, which is 24 crore.**. 4 million x 60 seconds = 240 million. One crore is 10 million, so that's 24 crore. That's more new cells in a minute than there are people in most countries. (queues `math.multiplication.multi-digit.L5`)
+- A human cell is about 10 micrometres across and a bacterium about 1. Think of both as small cubes. How many bacteria fill the space of one human cell? **About 1,000.**. 10 bacteria fit along one edge. 10 such rows fit behind each other, and 10 layers on top of each other. 10 x 10 x 10 = 1,000. That's why 38 trillion bacteria weigh only about 200 grams. (queues `math.area-perimeter.volume.L5`)
+- In the Morning Coat test, Meenakshi's total score was 0 at the clean start and 12 after 8 hours of sleep. If the coat kept growing at the same speed, what would her score be after 24 hours? Why can the real score never pass 36? **36 by this pattern. It can never pass 36, because 12 teeth with a top score of 3 each make 36.**. It's 12 points for each 8 hours. 24 hours are three times 8 hours, so 3 x 12 = 36. And 12 teeth with 3 points at most can't get more than 36. A real coat doesn't grow evenly either. The bacteria divide more slowly when it gets crowded. (queues `math.patterns.number-patterns.L5`)
+- In the Nail March, a line on Arjun's thumbnail moved 2 millimetres in 21 days. His whole thumbnail is 12 millimetres long. About how long does it take to grow a whole new thumbnail? **About 126 days, which is about four months.**. 2 millimetres take 21 days. 12 millimetres are 6 times as much, so it takes 6 x 21 = 126 days, a little over four months. (queues `math.fractions.ratio-and-proportion.L5`)
 
 ## Song
 What Makes a Thing Alive? (sci.what-is-life.L5): Topic-level song
@@ -734,25 +937,25 @@ What Makes a Thing Alive? (sci.what-is-life.L5): Topic-level song
 - [Birla Industrial and Technological Museum](https://bitm.gov.in/) · place · Kolkata: A science museum with a life science gallery, where you can ask about microscopes and living cells.
 
 ## Things to buy
-- [Liquid food colour, red or blue, one small bottle](https://www.amazon.in/s?k=liquid+food+colour) (material): It stains the bacteria coat on teeth in the Morning Coat test. Any grocery shop that sells baking things has it. Used in e1. 
-- [Plaque disclosing tablets (optional)](https://www.amazon.in/s?k=plaque+disclosing+tablets) (material): Dentists use these to stain plaque. They give a stronger colour than kitchen food colour, but the test works without them. Used in e1. 
-- [Tiny: The Invisible World of Microbes, by Nicola Davies](https://www.amazon.in/s?k=Tiny+The+Invisible+World+of+Microbes+Nicola+Davies) (book): A picture book on how small microbes are, how fast they multiply and what they do. Used in e1, a2. Read it together after the Morning Coat test, in place of one video. Its pages on doubling go well with Count the Doublings.
-- [A 30 centimetre ruler with millimetres](https://www.amazon.in/s?k=30+cm+ruler) (tool): Used in The Nail March: how fast do your cells build a fingernail and a toenail?, Feed Every Cell: design the blood tubes for a patch of body. About ₹10 to ₹30. Any school ruler is fine. Used in p1, c1. Get it before The Nail March: how fast do your cells build a fingernail and a toenail?.
-- [A small hand mirror](https://www.amazon.in/s?k=small+hand+mirror) (material): Used in The Morning Coat: how much of the bacteria coat on your teeth grows back in one night?, Where Would You Live? A microbe map of your own body. About ₹20 to ₹80. A shiny steel plate shows reflections too. Used in e1, a3. Get it before The Morning Coat: how much of the bacteria coat on your teeth grows back in one night?.
-- [Whole seeds for sprouting (moong, chana or beans)](https://www.amazon.in/s?k=whole+moong+dal) (material): Used in Count Without Counting: can one spoonful tell you how many are in the whole tumbler?. Less than ₹20. Use whole seeds from the grocery shop, never split dal. Used in e2. Get it before Count Without Counting: can one spoonful tell you how many are in the whole tumbler?.
-- [Graph paper](https://www.amazon.in/s?k=graph+paper+notebook) (material): Used in Feed Every Cell: design the blood tubes for a patch of body. About ₹10 to ₹30. Draw squares on plain paper. Used in c1. Get it before Feed Every Cell: design the blood tubes for a patch of body.
-- [A roll of kitchen tissue](https://www.amazon.in/s?k=kitchen+tissue+roll) (material): Used in Where Would You Live? A microbe map of your own body. About ₹30 to ₹60. Newspaper cut into strips also works. Used in a3. Get it before Where Would You Live? A microbe map of your own body.
-- [Iron nails or iron filings](https://www.amazon.in/s?k=iron+filings+science) (material): Used in The Nail March: how fast do your cells build a fingernail and a toenail?. About ₹20 to ₹80. Short steel nails from a hardware shop. Used in p1. Get it before The Nail March: how fast do your cells build a fingernail and a toenail?.
+- [Liquid food colour, red or blue, one small bottle](https://www.amazon.in/s?k=liquid+food+colour) (material): It colours the coat on the teeth in the Morning Coat test. Any grocery shop that sells baking things has it, for about ₹20 to ₹60. If you have none at home, disclosing tablets do the same job. Used in e1. 
+- [Plaque disclosing tablets (optional)](https://www.amazon.in/s?k=plaque+disclosing+tablets) (material): Dentists use these to colour the coat on teeth. They give a stronger colour than food colour, but the test works without them. Ask a chemist, about ₹200 to ₹500. Used in e1. 
+- [Tiny: The Invisible World of Microbes, by Nicola Davies](https://www.amazon.in/s?k=Tiny+The+Invisible+World+of+Microbes+Nicola+Davies) (book): A picture book on how small microbes are, how fast they multiply and what they do. Used in e1, a2. Read it together after the Morning Coat test. Its pages on doubling go well with Count the Doublings.
+- [A 30 centimetre ruler with millimetres](https://www.amazon.in/s?k=30+cm+ruler) (tool): To measure the nails in the Nail March and to draw the squares in Feed Every Cell. About ₹10 to ₹30, and any school ruler is fine. Used in p1, c1. You need it before the Nail March.
+- [A small hand mirror](https://www.amazon.in/s?k=small+hand+mirror) (material): To look at your teeth in the Morning Coat test, if the bathroom has no mirror. About ₹20 to ₹80. Used in e1. You need it before the Morning Coat test.
+- [Dry kabuli chana or rajma, about 250 grams](https://www.amazon.in/s?k=kabuli+chana) (material): To count in Count Without Counting, and you can cook it afterwards. About ₹30 to ₹50 at any grocery shop, and most kitchens have some. Used in e2. You need it before Count Without Counting.
+- [Graph paper](https://www.amazon.in/s?k=graph+paper+notebook) (material): For Feed Every Cell. About ₹10 to ₹30. You can also draw the squares on plain paper. Used in c1. You need it before Feed Every Cell.
+- [Thin paper napkins or tissues](https://www.amazon.in/s?k=kitchen+tissue+roll) (material): For the map of microbes in Where Would You Live?. About ₹30 to ₹60 a packet, and one napkin is enough. Used in a3. You need it before Where Would You Live?.
+- [Nail polish in a dark colour, one small bottle](https://www.amazon.in/s?k=nail+polish+dark) (material): To paint the lines in the Nail March. About ₹30 to ₹100, and a borrowed bottle is fine. Used in p1. You need it before the Nail March.
 - [Printed pages for the game cards and the worksheets]() (material): The game pieces and the worksheets are meant to be printed. A copy shop charges about ₹1 to ₹2 a page. Plain paper is fine. Used in g1, g2, ws-core, ws-stretch, ws-challenge. Print the game and the core worksheet before the first session.
 
 ## Warm-up
-- About how many cells of your own are in your body? → About 17 trillion in a ten-year-old.
+- About how many cells of your own are in your body? → About 17 trillion, if you're about ten.
 - Which kind of cell do you have the most of? → Red blood cells.
-- How does a body grow: bigger cells or more cells? → Mainly more cells.
+- How does a body grow: bigger cells or more cells? → Mainly by making more cells.
 - What is one cell becoming two called? → Cell division.
 - Where do most of your microbes live? → In the large intestine.
 - What is the soft coat on your teeth made of? → Living bacteria and the glue they make.
-- What do gut bacteria break down that you cannot? → Fibre from plants.
+- What do gut bacteria break down that you cannot? → Fibre, from plants.
 - How do scientists count things that are too many to count? → They count a sample and multiply.
 
 ## Plan
@@ -787,3 +990,4 @@ What Makes a Thing Alive? (sci.what-is-life.L5): Topic-level song
 - Hesse, W., 'Walther and Angelina Hesse: early contributors to bacteriology', ASM News 58, 1992
 - Bray, D., Wetware: A Computer in Every Living Cell, Yale University Press, 2009
 - Chandogya Upanishad 6.9; Tattvartha Sutra 5.21; Walt Whitman, 'Song of Myself', section 51 (paraphrased, except the one line quoted)
+- Brecx, M., Theilade, J. and Attström, R., 'An ultrastructural quantitative study of the significance of microbial multiplication during early dental plaque growth', Journal of Periodontal Research 18, 1983 (on films worn on the teeth, bacteria doubled about once in 1 to 2 hours in the first 8 hours, and in 3 to 7 hours after that); Weiger, R. and others, 'Microbial generation time during the early phases of supragingival dental plaque formation', Oral Microbiology and Immunology 10, 1995 (on teeth, slightly less than 1 hour between hours 1 and 4, and more than 12 hours after a day)
