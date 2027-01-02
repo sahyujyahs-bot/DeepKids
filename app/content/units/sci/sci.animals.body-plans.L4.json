@@ -12,7 +12,7 @@
   "answer": "Most animals travel, and they go front end first, so the eyes and mouth are gathered there and the front is different from the back. Their left and right sides match because equal pushes on both sides take them straight. A jellyfish mostly drifts, and food or danger can reach her from any side, so every side of her is built the same. This is the usual explanation, and scientists still argue about how two-sided bodies began.",
   "text": "A starfish is different again. She has five arms around a middle, and she can walk with any one of them in front. In this lesson you look at four ways a body can be laid out, which are rings, two halves, spirals and rows of repeated parts, and you find out what each one is good for. You will roll rollers made of dough and pencils, tilt dough shells on a board, and look for four kinds of tissue in your own hand.",
   "art": "A five-armed starfish seen from above, with an arrow pointing outwards at the end of each arm, because any arm can lead.",
-  "hook_art": "A crow, a fish, an ant and a child seen from above, each with a line down the middle, and a jellyfish seen from above with no such line."
+  "hook_art": "A crow, a fish and an ant from above and a child from the front, each with a line down the middle, and beside them a jellyfish seen from above."
  },
  "outcomes": [
   "I can say what a body plan is, and name four plans: rings, two halves, spirals and segments.",
@@ -130,7 +130,7 @@
     {
      "at": 1,
      "art": "A table. Down the side: sea anemone, crow, centipede, snail. Across the top: front end, left matches right, parts repeat in a row, spiral shell. Each box says yes or no.",
-     "caption": "The same questions asked about four animals. A centipede gets three yeses, because one body can have more than one pattern."
+     "caption": "What you can see from outside in four animals. A centipede gets three yeses, because one body can have more than one pattern. (A crow has a row of bones too, but inside.)"
     }
    ]
   },
@@ -154,12 +154,12 @@
    ],
    "pics": [
     {
-     "at": 1,
+     "at": 2,
      "art": "A sea anemone seen from above with four dashed lines through the middle, each one cutting her into matching halves.",
      "caption": "Each dashed line cuts her into two matching halves."
     },
     {
-     "at": 2,
+     "at": 3,
      "art": "A sea anemone fixed to a rock with the mouth on top, and beside her a jellyfish with the mouth underneath.",
      "caption": "The same ring plan, with the mouth on top in one and underneath in the other."
     }
@@ -234,7 +234,7 @@
    "more": [
     "So that's where eyes, feelers and a nose are the most useful. If a fish had her eyes on her tail, she would see the rock after she had bumped into it. And if her mouth were at the back, she would have to swim past her food and then reach behind for it. In nearly all travelling animals the mouth and most of the senses are at the front.",
     "Now there's a lot of news coming in at that one end, from the eyes, the nose and the feelers. Something has to put it together quickly and decide what to do, and a brain is a big group of nerve cells that does this. It sits close behind the eyes, so the signals have only a short way to go. The front end, with the senses, the mouth and the brain, is what we call the head.",
-    "And why is the back different from the belly? Gravity pulls everything down, so for a walking animal the ground is always on the same side. Legs are useful below and not above. So the top and the bottom meet different things, and the front and the back meet different things. But an animal who goes forwards meets much the same things on her left and on her right, and those are the two sides that match."
+    "And why is the back different from the belly? The Earth pulls everything down, and this pull is called gravity. So for a walking animal the ground is always on the same side. Legs are useful below and not above. So the top and the bottom meet different things, and the front and the back meet different things. But an animal who goes forwards meets much the same things on her left and on her right, and those are the two sides that match."
    ]
   },
   {
@@ -266,12 +266,12 @@
    ],
    "pics": [
     {
-     "at": 0,
+     "at": 1,
      "art": "A fish from above, with her tail swinging to the left and then equally far to the right.",
      "caption": "Her tail pushes the water on one side and then on the other. The two pushes are equal, so she goes straight."
     },
     {
-     "at": 1,
+     "at": 2,
      "art": "Two rollers from above: equal balls leave a straight path, and a big left ball with a small right ball curves to the right.",
      "caption": "The big ball covers more floor in each turn, so the roller curves towards the small ball."
     }
@@ -298,7 +298,7 @@
    ],
    "pics": [
     {
-     "at": 2,
+     "at": 3,
      "art": "A family tree. One branch goes to the jellyfish. The other branch divides later, to the starfish, the fish and the human.",
      "caption": "Follow the lines back from the starfish and the fish. They meet before they reach the jellyfish's line."
     }
@@ -325,7 +325,7 @@
    ],
    "pics": [
     {
-     "at": 1,
+     "at": 2,
      "art": "Three drawings of the same earthworm, one below the other. First her front segments stretch forwards, then they grow short and fat and grip, then the back segments are pulled up.",
      "caption": "1. The front stretches. 2. The front grips. 3. The back is pulled up. Her front end is on the right."
     }
@@ -351,14 +351,14 @@
    ],
    "pics": [
     {
-     "at": 1,
+     "at": 2,
      "art": "An ant from above with the head, thorax and abdomen labelled, and three pairs of legs starting from the three segments of the thorax.",
      "caption": "All six legs start from the thorax, one pair from each of its three segments."
     },
     {
-     "at": 2,
+     "at": 3,
      "art": "The human backbone and ribs seen from the side, with one bone of the backbone and one rib labelled.",
-     "caption": "The bones of your backbone repeat in a row, and in the chest each carries a pair of ribs."
+     "caption": "The bones of your backbone repeat in a row, and in the chest each one carries a pair of ribs. Only the ribs on one side are drawn."
     }
    ]
   },
@@ -384,7 +384,7 @@
     {
      "at": 1,
      "art": "The same coiled shell at three sizes, small, medium and large. The tip is labelled oldest part, and the edge of the opening newest part.",
-     "caption": "The same shell at three ages. New shell is added only at the opening, so the first small shell stays in the middle."
+     "caption": "The same shell as the snail grows. New shell is added only at the opening, so the first small shell stays in the middle."
     },
     {
      "at": 2,
@@ -414,7 +414,7 @@
     {
      "at": 2,
      "art": "Five long muscle cells side by side, first long and then shorter and fatter.",
-     "caption": "The same five cells, resting and then pulling. They get shorter and fatter, and they don't lose any part of themselves."
+     "caption": "The same five cells, resting and then pulling. They get shorter and fatter, but they stay whole."
     }
    ]
   },
@@ -429,7 +429,7 @@
     "In a fish curry, the flesh of the fish is muscle tissue and the skin is mostly covering and connecting tissue."
    ],
    "perspectives": [],
-   "art": "A hand with four labels: covering tissue on the skin, muscle tissue below the thumb, connecting tissue in a tendon and a bone, and nerve tissue along a finger.",
+   "art": "A hand with four labels: covering tissue on the skin, muscle tissue below the thumb, a tendon as connecting tissue, and nerve tissue along a finger.",
    "tier": "req",
    "more": [
     "Covering tissue makes sheets. It's on the outside of your skin, and it also lines the inside of your mouth and your stomach. Scientists call it epithelial tissue. Muscle tissue shortens and pulls, and the soft mound below your thumb is full of it.",
@@ -466,7 +466,7 @@
    ],
    "pics": [
     {
-     "at": 2,
+     "at": 3,
      "art": "Three dishes in order: separate sponge cells, small clumps of cells, and small new sponges.",
      "caption": "What Wilson saw over some days: separate cells, then clumps, then small sponges."
     }
@@ -486,7 +486,7 @@
    "art": "A chank shell held in an open hand with the tip up. The opening is on the right.",
    "tier": "opt",
    "more": [
-    "The shell in the photograph is a chank, the shell of a sea snail who lives in the sea around India and Sri Lanka. In Tamil it's called a sangu and in Hindi a shankh, and people blow it at temples. Chanks are right-handed in the same way.",
+    "The photograph shows a sea snail's shell with the opening on the right. A shell you may know well is the chank, the shell of a sea snail who lives in the sea around India and Sri Lanka. In Tamil it's called a sangu and in Hindi a shankh, and people blow it at temples. Chanks are right-handed in the same way.",
     "Very rarely, a chank grows who coils the opposite way, with the opening on the left. In Tamil this is a valampuri sangu, and people prize it. The name is confusing, because \"valampuri\" means turning to the right! At temples the shell is held with the tip pointing down, so what scientists call left becomes right. The shell is the same, and only the way of holding it has changed.",
     "What decides the direction? In pond snails it's one gene, and it's the mother's gene that counts, not the young snail's own. But nobody knows yet why nearly all kinds of snails ended up right-handed."
    ],
@@ -777,7 +777,7 @@
      "do": "Cut out the 20 cards and the answer sheet with your child, and shuffle the cards. Read the names of the four families aloud, with what each one means.",
      "say": "Each card tells you about the body of one animal. Five animals who share a pattern make a family.",
      "kid": "Cut out the 20 animal cards and the answer sheet, and keep the answer sheet face down. Shuffle the cards. There are four families with five animals each: rings, two halves with a backbone, a spiral shell, and a row of segments.",
-     "know": "What the four families mean:\n- **Rings:** the parts stand around a middle, like the spokes of a wheel.\n- **Two halves with a backbone:** a head end, matching left and right sides, and a row of bones down the back.\n- **A spiral shell:** a shell that winds round and round.\n- **A row of segments:** a part that repeats again and again along the body.",
+     "know": "What the four families mean.\n\nRings: the parts stand around a middle, like the spokes of a wheel.\n\nTwo halves with a backbone: a head end, matching left and right sides, and a row of bones down the back.\n\nA spiral shell: a shell that winds round and round.\n\nA row of segments: a part that repeats again and again along the body.",
      "context": "This is the first step of Plan Families. You set up the cards and learn the four families."
     },
     {
@@ -882,7 +882,7 @@
     "The beans are only for counting. Raw rajma makes people very ill if they eat it, and beans and nuts can choke a small child, so keep them out of reach of little ones. Leave out groundnuts if anyone is allergic.",
     "There are four rounds: each animal plays in each sea. A round is 12 turns, and it starts with the animal on the middle square.",
     "Drifting sea: the animals stay where they are and the food comes to them. On each turn, roll the die. 1 brings food from N (north), 2 from E (east), 3 from S (south) and 4 from W (west). 5 and 6 bring nothing.",
-    "In the drifting sea, the ring animal eats every piece that comes, because she has arms on every side. The front animal eats only if the food comes from the side she is facing. Choose which side she faces before you start, and after each roll you may turn her.",
+    "In the drifting sea, the ring animal eats every piece that comes, because she has arms on every side. The front animal eats only if the food comes from the side she is facing. You may turn her to face any side before you roll the die, but not after it has landed.",
     "Still sea: the food stays where it is. Put 8 beans on the board, one on each corner square and one on the middle square of each edge.",
     "In the still sea, the front animal does one thing on each turn. She moves one square forwards, or she turns to face another side. She eats a bean when she lands on its square. You don't need the die for her.",
     "In the still sea, the ring animal can only creep. Roll the die on each turn, and she moves one square, in any direction, only when you roll a 6.",
@@ -903,7 +903,7 @@
      "mins": 5,
      "do": "Play 12 turns of the drifting sea with the ring animal, then 12 with the front animal. Write both scores.",
      "say": "Which side did the food come from? Did your animal get it? For the front animal, choose which way she faces next.",
-     "kid": "Play the drifting sea. Roll the die 12 times for the ring animal, and then 12 times for the front animal. 1 brings food from N, 2 from E, 3 from S and 4 from W, and 5 and 6 bring nothing. The ring animal eats whatever comes. The front animal eats only what comes from the side she's facing. Write both scores.",
+     "kid": "Play the drifting sea. Roll the die 12 times for the ring animal, and then 12 times for the front animal. 1 brings food from N, 2 from E, 3 from S and 4 from W, and 5 and 6 bring nothing. The ring animal eats whatever comes. The front animal eats only what comes from the side she's facing. You may turn her before a roll, but not after it. Write both scores.",
      "after": "The ring animal eats on every 1, 2, 3 and 4, so on four of the six numbers. That's about 8 times in 12 rolls. The front animal eats on only one number each time, so about 2 times in 12. Luck can move both a little.",
      "context": "In this step of Sit or Seek you play the drifting sea, where food comes from any side."
     },
@@ -1044,7 +1044,7 @@
      "do": "Show your child a pencil and two lumps of dough, one large and one small. Ask for the guess and the reason, and write both down.",
      "say": "We'll put a ball of dough on each end of a pencil and let it roll. Which one will go straightest? Will a lopsided one turn towards its big ball or its small ball?",
      "kid": "You'll make three rollers, each a pencil with a ball of dough on both ends. In the first the balls are the same size, 4 and 4 centimetres wide. In the second they're 4 and 3, and in the third 4 and 2. Which one will stay closest to a straight line? And if one turns, will it go towards the big ball or the small ball? Write down your guess and your reason.",
-     "know": "**Lopsided** means that one side is bigger or heavier than the other. The sizes here are how wide each ball is, from one side to the other.",
+     "know": "Lopsided means that one side is bigger or heavier than the other. The sizes here are how wide each ball is, from one side to the other.",
      "ask": [
       {
        "q": "Why do you think it will turn that way?",
@@ -1246,7 +1246,7 @@
      "do": "Show your child a snail shell or a picture of one, and a lump of dough. Ask for the guess and the reason, and write both down.",
      "say": "A snail's shell is like a long cone wound into a coil. Which of our dough shells will fall first when the board tilts?",
      "kid": "Look at a snail's shell, or at a picture of one. It's like a long cone that has been wound up. You're going to make straight cones of dough, 6, 9 and 12 centimetres tall, and one coil, and stand them on a board while one end is lifted. Which one will fall over first, and which will stay the longest? Write down your guess and your reason.",
-     "know": "A **cone** is the shape of an ice-cream cone or a birthday cap: wide and round at one end, with a point at the other. Here it stands on its wide end.",
+     "know": "A cone is the shape of an ice-cream cone or a birthday cap: wide and round at one end, with a point at the other. Here it stands on its wide end.",
      "context": "This is the first step of Tall Cone or Coil. You make a guess before you test."
     },
     {
@@ -1264,7 +1264,7 @@
      "mins": 6,
      "do": "Tape the strip across the board and stand the cone against it, on the side of the end that will be lifted. Your child lifts that end slowly. You hold the ruler upright beside it and read the height when the cone falls. Test each cone 3 times.",
      "say": "Lift slowly, about one finger-width in a second. Stop as soon as the cone tips, and I'll read the height.",
-     "kid": "Tape the strip of cardboard flat across the middle of the board. It stops the cone from sliding. Stand the 6 centimetre cone just above the strip, touching it. A grown-up holds the ruler upright beside the other end of the board. Lift that end slowly and stop when the cone falls. Read how high the end is and write it down. Do it 3 times, and then test the 9 and the 12 centimetre cone in the same way.",
+     "kid": "Tape the strip of cardboard flat across the middle of the board. It stops the cone from sliding. Stand the 6 centimetre cone touching the strip, on the side nearest the end you'll lift. Then the strip will be just below the cone when that end goes up. A grown-up holds the ruler upright beside the other end of the board. Lift that end slowly and stop when the cone falls. Read how high the end is and write it down. Do it 3 times, and then test the 9 and the 12 centimetre cone in the same way.",
      "know": "The higher the end of the board is when a cone falls, the steeper the board was, and the steadier that cone is.",
      "parent": "If a cone creeps over the strip, tape a second strip on top of the first. Press the cone back into shape if the fall has bent it.",
      "context": "In this step of Tall Cone or Coil you tilt the board under each straight cone."
@@ -1302,7 +1302,7 @@
      "do": "Help your child find the middle number for each shape and put the four shapes in order.",
      "say": "Which shape fell when the board was lowest? Which one stayed the longest?",
      "kid": "For each shape, put your three numbers in order and circle the middle one. Then write the four shapes in a list, from the one that fell first to the one that stayed the longest.",
-     "know": "**Why the middle number?** One try can go wrong, for example if the board shook. The middle number of the three isn't spoilt by one odd try.",
+     "know": "Why the middle number? One try can go wrong, for example if the board shook. The middle number of the three isn't spoilt by one odd try.",
      "context": "In this step of Tall Cone or Coil you put the four shapes in order."
     },
     {
@@ -1390,7 +1390,7 @@
      "do": "Help your child draw a table with three rows and three columns.",
      "say": "A body has a top and a bottom, a front and a back, and a left and a right. We'll check which of these match.",
      "kid": "Draw a table with three rows: me, another animal, and the tumbler. Give it three columns: top and bottom, front and back, left and right. In each box you'll write 'match' if the two sides look the same, or 'differ' if they don't.",
-     "know": "Two sides **match** when one looks like the other seen in a mirror. Your left hand and your right hand match.",
+     "know": "Two sides match when one looks like the other seen in a mirror. Your left hand and your right hand match.",
      "context": "This is the first step of Three Pairs of Sides. You draw the table."
     },
     {
@@ -1510,7 +1510,7 @@
      "do": "Look at the back of the hand closely together, and put one drop of water on the skin.",
      "say": "Your skin is a sheet that covers you. What does the drop of water do?",
      "kid": "Look closely at the back of your hand, with a magnifying glass if you have one. Can you see fine lines? Now put one drop of water on your skin and watch it. Does it soak in, or does it stay on top?",
-     "know": "A **tissue** is a group of cells of the same kind doing one job together. A tissue that makes a sheet over something, as on the outside of your skin, is called **covering tissue**.",
+     "know": "A tissue is a group of cells of the same kind doing one job together. A tissue that makes a sheet over something, as on the outside of your skin, is called covering tissue.",
      "after": "The drop stays on top. The outside of your skin is many layers of flat cells packed closely together, and they keep most water out.",
      "context": "This is the first step of Four Tissues in Your Hand. You look at your skin, which is covering tissue."
     },
@@ -1520,7 +1520,7 @@
      "do": "Your child presses the mound at the base of the thumb, then pinches the thumb and first finger together hard, and presses again.",
      "say": "Press the soft mound. Now pinch hard and press again. What happened to it?",
      "kid": "Rest one hand on the table with the palm up. With the other hand, press the soft mound at the base of your thumb. Now pinch your thumb and first finger together hard, and press the mound again. What has changed?",
-     "know": "**Muscle tissue** is made of long cells that can get shorter. When they do, they pull on a part of the body and move it.",
+     "know": "Muscle tissue is made of long cells that can get shorter. When they do, they pull on a part of the body and move it.",
      "ask": [
       {
        "q": "What changed when you pinched?",
@@ -1540,7 +1540,7 @@
      "do": "Your child wiggles the fingers and looks for cords moving under the skin on the back of the hand. Then they press a knuckle and feel the bone.",
      "say": "See those cords that move? Now press a knuckle. What's that hard part?",
      "kid": "Put your hand flat on the table, palm down, and wiggle your fingers as if you were playing a keyboard. Look at the back of your hand. What moves under the skin? Then press one knuckle and feel how hard it is.",
-     "know": "**Connecting tissue** holds parts of the body together and supports them. Bone is one kind. A **tendon** is another: a strong cord that ties a muscle to a bone.",
+     "know": "Connecting tissue holds parts of the body together and supports them. Bone is one kind. A tendon is another: a strong cord that ties a muscle to a bone.",
      "parent": "Cords are easier to see on some hands than on others. If none show, lift the fingers up while the palm stays on the table, or look at a grown-up's hand.",
      "after": "The cords are tendons. The muscles that straighten your fingers are in your arm, below the elbow. Hold that part of your arm, wiggle your fingers again, and you'll feel them working.",
      "context": "In this step of Four Tissues in Your Hand you find tendons and bone, which are connecting tissues."
@@ -1551,7 +1551,7 @@
      "do": "Your child closes their eyes. Touch one fingertip very lightly with the feather or thread, and ask which finger it was. Then they press a fingernail for 3 seconds and let go.",
      "say": "Which finger did I touch? How could you tell with your eyes closed? Now press your nail, let go and watch.",
      "kid": "Close your eyes. Ask someone to touch one of your fingertips very lightly with a feather or a thread. Which finger was it? Then open your eyes, press on one fingernail for 3 seconds and let go. Watch its colour.",
-     "know": "**Nerve tissue** carries signals quickly from one part of the body to another.",
+     "know": "Nerve tissue carries signals quickly from one part of the body to another.",
      "after": "You knew which finger it was because nerve tissue carried a signal from your fingertip to your brain. And under the nail, pressing pushed the blood away, so the nail looked paler. When you let go the blood came back. Blood is counted as a connecting tissue, although it flows: its cells float in a watery liquid.",
      "context": "In this step of Four Tissues in Your Hand you test nerve tissue with a light touch."
     },
@@ -1643,7 +1643,7 @@
      "do": "Your child draws an oval on the top layer that touches both folded edges, with a small leg above and a small leg below.",
      "say": "The oval has to touch the folds on both sides.",
      "kid": "Draw one segment on the top layer: an oval wide enough to touch both folded edges. Add one small leg above it and one below it.",
-     "know": "A **segment** is one of a row of repeated parts along a body, all built on the same pattern.",
+     "know": "A segment is one of a row of repeated parts along a body, all built on the same pattern.",
      "context": "In this step of One Segment, Many Times you draw one segment."
     },
     {
@@ -1950,7 +1950,7 @@
      "say": "Will one thread hold the bag? Lift slowly, and keep your feet back.",
      "kid": "Put 2 kilograms in the cloth bag: a packet of rice, or two full 1 litre bottles. Cut one thread 30 centimetres long and tie it from the middle of the rolling pin to both handles of the bag. Hold the pin at both ends and lift very slowly, until the bag is just above the floor. Does one thread hold? Keep your feet back.",
      "adult": true,
-     "know": "Thin threads that lie side by side in a tendon are called **fibres**. In this model, one sewing thread stands for one fibre.",
+     "know": "Thin threads that lie side by side in a tendon are called fibres. In this model, one sewing thread stands for one fibre.",
      "parent": "Threads differ a lot. Many snap at about 1 kilogram or less, and a knot makes them weaker still. If one thread does hold, add another kilogram. Keep the bag close to the floor so that it can't fall far.",
      "context": "This is the first step of Many Threads, One Lift. You test a single thread."
     },
@@ -3322,7 +3322,7 @@
   "three": {
    "who_am_i": "Your face is at your front, and that comes from ancestors who travelled head first. The bones in your back repeat like the segments of a worm, and your hand is made of the same four kinds of tissue as a frog's foot.",
    "what_is_life": "Life builds millions of different bodies from a few layouts and four main kinds of tissue, and each layout suits a way of living.",
-   "what_is_this_world": "Gravity, water and the direction of travel have shaped every body. So you can find out something about an animal's world by looking at the animal."
+   "what_is_this_world": "Gravity, water and the direction of travel have shaped every body. So when you look at an animal, you can often tell where she finds her food and which way she travels."
   },
   "thread": "The first animals were small groups of cells. Their descendants became ring animals, two-sided swimmers, snails with coiled shells and worms with long rows of segments. And the same family of genes still marks head from tail in flies, mice and children. Many teachers in many places have taught that one life takes many forms. The science here says something more exact: all animals come from the same early ancestors, and the genes we share still show it.",
   "teachings": [

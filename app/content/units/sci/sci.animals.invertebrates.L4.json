@@ -9,10 +9,10 @@
  "intro": {
   "hook": "Pick up an earthworm after rain and look for her nose. She doesn't have one, and she has no lungs inside either. The oxygen she needs goes in through her thin, wet skin, all over her body, and that's enough for her. Your skin touches the air all day too, but if your lungs stopped working, your skin could not keep you alive. A crab couldn't manage with just her outside either. So why can a thin worm breathe through her skin, when a thick body like a crab's or yours can't? And what does a thick body need instead?",
   "again": "Why can a thin earthworm breathe through her skin alone, when a thick animal can't? And what does a thick body need instead?",
-  "answer": "Oxygen gets into a body by drifting, and drifting is quick only over a very short distance. An earthworm is thin, and her blood runs just under her wet skin, so oxygen has only a tiny way to drift. In a thick body the middle is too far from the outside. So a thick animal needs a big, thin, wet surface folded up inside, with air or water brought right to it. A crab has gills, an ant has air tubes, a spider has book lungs, and you have lungs.",
+  "answer": "Oxygen gets into a body by drifting, and drifting is quick only over a very short distance. An earthworm is thin, with blood just under her wet skin, so oxygen has only a tiny way to drift. The middle of a thick body is too far from the outside. So a thick animal needs a big, thin, wet surface inside, and air or water brought to it. A crab has gills, an ant air tubes, a spider book lungs, and you have lungs.",
   "text": "Your body is made of very many tiny living parts called cells, and every one of them needs oxygen all the time, even while you sleep. In you, blood carries the oxygen from your lungs to your cells. But an ant has no lungs, and her blood doesn't carry most of her oxygen. So how does it reach the cells in her legs? We'll start with a bowl of colour and some jelly, because jelly shows how slowly things drift, and once you know that, the worm, the crab, the ant and the spider all start to make sense.",
   "art": "An earthworm on wet ground after rain.",
-  "hook_art": "An earthworm on wet soil and a mud crab beside her. Each is cut across to show the middle, and short blue arrows show oxygen going in from the outside: to the middle of the worm, but not to the middle of the crab."
+  "hook_art": "An earthworm and a mud crab, each cut across to show the middle, with blue arrows for oxygen at the outside and a question mark in the middle."
  },
  "outcomes": [
   "I can explain that colour and oxygen drift slowly, and that going twice as far takes about four times as long.",
@@ -153,7 +153,7 @@
    "more": [
     "Scientists have worked out the rule, and measured it too. Twice as far takes about 4 times as long, which is 2 times 2. Three times as far takes about 9 times as long, 3 times 3. And ten times as far? That's 10 times 10, so 100 times as long.",
     "Let's see what that does with real sizes. Say colour takes half an hour to creep 2 millimetres into jelly. Then 4 millimetres takes about 2 hours. And 2 centimetres, which is ten times as far as 2 millimetres, takes about 50 hours, which is more than two days. So when a big cube of jelly sits in colour for 40 minutes, its middle stays clear. The colour is on its way, but the middle is too far from the edge to be reached in that time.",
-    "Oxygen drifts through an animal's body by the same rule. It can cross 1 millimetre of flesh in about five minutes. To cross 1 centimetre it would need more than 8 hours, and a cell can't wait that long. So every living cell has to be very close to some oxygen, much less than a millimetre away in most animals. That one fact decides how all the bodies in this lesson are built."
+    "Oxygen drifts through an animal's body by the same rule. Scientists have measured how fast it drifts, and from that you can work out that it crosses 1 millimetre of flesh in about five minutes. To cross 1 centimetre it would need more than 8 hours, and a cell can't wait that long. So every living cell has to be very close to some oxygen, much less than a millimetre away in most animals. That one fact decides how all the bodies in this lesson are built."
    ],
    "pics": [
     {
@@ -316,7 +316,7 @@
    ],
    "pics": [
     {
-     "at": 1,
+     "at": 2,
      "art": "A diving beetle under water, head down, with a silver bubble of air at the tip of her wing covers.",
      "caption": "A diving beetle with her bubble of air."
     }
@@ -365,7 +365,7 @@
    "perspectives": [],
    "concept": "The crab who would drown",
    "definition": "A coconut crab lives on land. The space where other crabs have large gills works as a lung in her, so she breathes air.",
-   "description": "Coconut crabs live on islands in the Indian and Pacific Oceans, including some of the Andaman and Nicobar Islands in India. They are the largest animals with jointed legs living on land, and they climb palms and open coconuts with their claws. They're crabs, but if you held one under water for long, she would drown.",
+   "description": "Coconut crabs live on islands in the Indian and Pacific Oceans, including some of the Andaman and Nicobar Islands in India. They are the largest animals without a backbone living on land, and they climb palms and open coconuts with their claws. They're crabs, but if you held one under water for long, she would drown.",
    "more": [
     "She still has gills, but they're small and couldn't keep her alive. The space around them is big, though, and its lining is folded and full of blood vessels, so oxygen from the air can drift in there. It does the work of a lung. She has to keep it damp, so she wets her last pair of legs, which are very small, and strokes the water onto the lining.",
     "She starts life in the sea. Her mother lets the eggs go into the water, and the tiny young swim there for some weeks before they come out on land and don't go back. In some places so many coconut crabs have been caught for food that few are left, and in India the law protects them."
@@ -829,7 +829,7 @@
      "mins": 3,
      "do": "Draw a strip of nine squares and number them 0 to 8. Give each player a small token and a coin. Ask for a guess and write it down.",
      "say": "Your token is one particle of oxygen. It can't steer. Heads, it goes one step in. Tails, it goes one step back. How many flips do you think it will need to reach square 2, square 4 and square 8?",
-     "kid": "Draw nine squares in a row and number them 0 to 8. Square 0 is the air outside, and the bigger the number, the deeper you are in the body. Put your token on 0. The token is one particle of oxygen, and it can't choose where to go, so a coin decides: heads is one step in, tails is one step back. How many flips do you think it'll take to reach square 2, square 4 and square 8? Write your three guesses down.",
+     "kid": "Draw nine squares in a row and number them 0 to 8. Square 0 is the air outside, and the bigger the number, the deeper you are in the body. Put your token on 0. The token is one particle of oxygen. Other particles keep bumping into it and knocking it about, so a coin decides where it goes: heads is one step in, tails is one step back. How many flips do you think it'll take to reach square 2, square 4 and square 8? Write your three guesses down.",
      "ask": [
       {
        "q": "How many flips do you think it takes to reach square 2, and how many for 4 and 8?",
@@ -2033,7 +2033,7 @@
      ],
      "check": {
       "t": "mcq",
-      "q": "Your counts should be 24, 28, 34 and 48. Which shape has 24 faces in the air?",
+      "q": "Which shape has the fewest faces touching the air?",
       "options": [
        "The block",
        "The long line",
@@ -2252,7 +2252,7 @@
       }
      ],
      "adult": true,
-     "parent": "A crab's gills are grey to cream and lie in rows on both sides under the shell. A fish's are red, because the blood in them is red and close to the surface. Nobody should touch the claws of a living crab, even a tied one. With more children, each takes one animal and draws it.",
+     "parent": "A crab's gills are grey to cream and lie in rows on both sides under the shell. A fish's are red, because the blood in them is red and close to the surface. Nobody should touch the claws of a living crab, even a tied one. With more children, each takes one animal and draws her.",
      "context": "You look at real gills, or a good picture.",
      "after": "The gills are under the shell, at the sides. The shell keeps the thin leaves from being torn, and the water comes in under its edge, near her legs. There are so many leaves because oxygen can get in only where the gill touches the water, so more leaves take in more oxygen."
     },
@@ -3719,7 +3719,7 @@
    "explain": "14 and 22 and 19 make 55, and 55 divided by 3 is about 18. 61 and 88 and 52 make 201, and 201 divided by 3 is 67. And 67 divided by 18 is a little less than 4.",
    "math_unit": "math.data.reading-data.L4",
    "how": "g1",
-   "context": "These numbers are from one real-sized game. Yours will be different.",
+   "context": "You could get numbers like these in Wobbly Walk. Yours will be different.",
    "why_maths": "One try can be lucky or unlucky. An average of several tries lets you compare the two animals more fairly."
   },
   {
@@ -4035,7 +4035,9 @@
    "Tattvartha Sutra of Umasvati, chapter 2, verse 23",
    "Prashna Upanishad, chapter 2",
    "Chandogya Upanishad 6.11",
-   "Dejours, P., Principles of Comparative Respiratory Physiology, 1981 (dissolved oxygen in water and air, and diffusion in water against air)"
+   "Dejours, P., Principles of Comparative Respiratory Physiology, 1981 (dissolved oxygen in water and air, and diffusion in water against air)",
+   "Snelling and others, study of the finest air tubes (tracheoles) in the flight muscle of 44 insect species, Nature, 2026, as reported by ScienceDaily (April 2026) and Wits University",
+   "Study of two earthworm species, their oxygen use and coming up in rain (Taiwan), Invertebrate Biology, 2008, as reported by The Nature Conservancy's Cool Green Science, 2019"
   ]
  },
  "how_we_found_out": {

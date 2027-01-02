@@ -46,7 +46,7 @@
   {
    "term": "Numerosity",
    "meaning": "How many things there are in a group. Scientists use this word when they test animals.",
-   "example": "A card with three dots and a card with five dots have different numerosity.",
+   "example": "A card with three dots and a card with five dots have a different numerosity.",
    "art": "Two cards, one with three dots and one with five dots."
   },
   {
@@ -257,7 +257,7 @@
   {
    "concept": "Bees who found the third stripe",
    "status": "defined",
-   "description": "When you tell somebody the way to your house, you might say, 'Turn after the third shop.' Could a bee follow that? Marie Dacke and Mandyam Srinivasan, who studied in Bengaluru before he began working with bees, tried it in 2008.",
+   "description": "When you tell somebody the way to your house, you might say, 'Turn after the third shop.' Could a bee follow that? Marie Dacke and Mandyam Srinivasan tried it in 2008. (Srinivasan had studied in Bengaluru before he began working with bees.)",
    "examples": [
     "A bee looks by the third stripe, even when the stripes have moved.",
     "You get off at the fourth bus stop.",

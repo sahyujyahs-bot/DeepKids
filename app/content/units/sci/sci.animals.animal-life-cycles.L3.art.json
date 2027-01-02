@@ -89,7 +89,7 @@
  },
  "expl.5.1": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/expl.5.1.webp",
-  "credit": "Ravuri Krishna Chaitanya, CC BY, via iNaturalist"
+  "credit": "Rejoice Gassah, CC BY, via iNaturalist"
  },
  "expl.6": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/expl.6.webp",
@@ -129,14 +129,7 @@
  },
  "flow.a2": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/flow.a2.webp",
-  "drawn": true,
-  "ar": 1.032,
-  "crop": [
-   0.0188,
-   0.0312,
-   0.9625,
-   0.9325
-  ]
+  "drawn": true
  },
  "flow.a3": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/flow.a3.webp",
@@ -172,25 +165,11 @@
  },
  "flow.c1": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/flow.c1.webp",
-  "drawn": true,
-  "ar": 1.045,
-  "crop": [
-   0.0975,
-   0.0988,
-   0.875,
-   0.8375
-  ]
+  "drawn": true
  },
  "flow.c2": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/flow.c2.webp",
-  "drawn": true,
-  "ar": 1.382,
-  "crop": [
-   0.0,
-   0.2762,
-   1.0,
-   0.7238
-  ]
+  "drawn": true
  },
  "flow.e1": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/flow.e1.webp",
@@ -228,14 +207,7 @@
  },
  "flow.p1": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/flow.p1.webp",
-  "drawn": true,
-  "ar": 0.923,
-  "crop": [
-   0.11,
-   0.0912,
-   0.78,
-   0.845
-  ]
+  "drawn": true
  },
  "hook": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/hook.webp",
@@ -243,8 +215,7 @@
  },
  "intro": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/intro.webp",
-  "credit": "sunnyjosef, CC BY, via iNaturalist",
-  "ar": 1.401
+  "credit": "Jyotsna Nag, CC BY, via iNaturalist"
  },
  "roots.0": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/roots.0.webp",
@@ -646,14 +617,7 @@
  },
  "term.12": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/term.12.webp",
-  "drawn": true,
-  "ar": 1.578,
-  "crop": [
-   0.0,
-   0.2962,
-   0.99,
-   0.6275
-  ]
+  "drawn": true
  },
  "term.13": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/term.13.webp",

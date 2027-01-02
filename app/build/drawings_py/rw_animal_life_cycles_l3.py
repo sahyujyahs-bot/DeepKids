@@ -274,6 +274,27 @@ save('setup.p1.5', table(470) + rect(50, 130, 260, 330, '#fffdf6', 8) + ''.join(
 # covers that gave the answer away, and worksheet pictures
 save('flow.a1', plate(400, 340, 1.5) + f'<g transform="translate(160 130) rotate(20)">{half(0, 0, 1.6)}</g><g transform="translate(650 130) rotate(-25)">{half(0, 0, 1.6)}</g>')
 save('flow.e1', table(470) + two(.82, .82) + t(400, 90, 'Can air get through the shell?', 32))
+# covers: the materials only, each with its name
+def need(items, cols):
+    w = 760 / cols; n = math.ceil(len(items) / cols); h = 560 / n
+    return rect(20, 20, 760, 560, '#f3e6c6', 18) + ''.join(g(b, 20 + w * (k % cols + .5), 20 + h * (k // cols) + h * .42, 1) + t(20 + w * (k % cols + .5), 20 + h * (k // cols) + h * .88, n_, 25) for k, (b, n_) in enumerate(items))
+PENS = ''.join(rect(-50 + 21 * i, -46, 14, 78, c, 3) + poly([(-50 + 21 * i, -46), (-36 + 21 * i, -46), (-43 + 21 * i, -66)], '#f3d9b0') for i, c in enumerate((RED, '#f5a623', '#f5d547', GREEN, '#3f83c4')))
+SPLIT = ''.join(line([(x - 2, 0), (x - 12, 44)], 5) + line([(x + 2, 0), (x + 12, 44)], 5) + circ(x, -4, 13, '#d9a441') for x in (-46, 0, 46))
+PLATES = ''.join(circ(x, y, 52, '#fffdf8') + circ(x, y, 37, '#f7f3e8') for x, y in ((-46, -14), (46, -14), (0, 22)))
+RULE = rect(-95, -18, 190, 38, '#f5c75a', 4) + ''.join(thin(-84 + k * 12, -18, -84 + k * 12, -2 if k % 5 == 0 else -9, INK, 2.5) for k in range(15))
+NOTE = rect(-48, -58, 96, 112, '#fffdf6', 4) + rect(-48, -58, 16, 112, '#3f83c4', 3) + ''.join(thin(-20, y, 36, y, '#b9ad90', 3) for y in (-30, -8, 14, 36))
+PAPERS = f'<g transform="rotate(-8)">{rect(-58, -48, 104, 88, "#fff", 3)}</g>' + rect(-44, -44, 104, 88, '#fffdf6', 3)
+POTS = ''.join(poly([(x - 28, -30), (x + 28, -30), (x + 20, 36), (x - 20, 36)], '#f3ede0') + el(x, -30, 28, 7, '#d9d0bb') for x in (-66, 0, 66))
+MAGN = mag(-14, -14, 36, 45).replace('stroke-width="18"', 'stroke-width="14"').replace('stroke-width="10"', 'stroke-width="7"').replace(f'x2="{-14 + 116 * math.cos(math.radians(45))}" y2="{-14 + 116 * math.sin(math.radians(45))}"', 'x2="48" y2="48"')
+save('flow.a2', need([(PLATES, '3 paper plates'), (SPLIT, '3 split pins'), (rect(-62, -44, 124, 84, '#e0b98a', 3), 'card for the arrows'), (PENS, 'crayons'), (RULE, 'a ruler')], 3))
+save('flow.c1', need([(shape(66, 84, '#fdf3e2', 0), 'a raw egg'), (shape(66, 84, SHELL, 0), 'a boiled egg'), (PAPERS, 'paper'), (circ(-26, 4, 30, '#fff') + circ(24, 6, 32, '#fff') + circ(0, -20, 30, '#fff'), 'cotton wool'),
+    (''.join(line([(-40 + 18 * i, 44), (-30 + 18 * i, -48)], 12) + line([(-40 + 18 * i, 44), (-30 + 18 * i, -48)], 7, f'stroke="{c}"') for i, c in enumerate((RED, '#f5d547', GREEN, '#3f83c4', RED))), 'straws'), (''.join(path(f'M{x-28},{y} a28,18 0 1 0 56,0 a28,18 0 1 0 -56,0', 'none', 6, c) for x, y, c in ((-24, -14, RED), (26, -6, GREEN), (-2, 20, '#3f83c4'))), 'rubber bands'),
+    (circ(0, 0, 42, '#f2dfa0') + circ(0, 0, 21, '#f3e6c6'), 'sticky tape'), (circ(-30, 0, 38, '#f5c542') + circ(-30, 0, 10, '#8a8f9c') + rect(4, 20, 92, 18, '#fffdf6', 2) + ''.join(thin(16 + 14 * k, 20, 16 + 14 * k, 30, INK, 2) for k in range(6)), 'measuring tape'), (path('M-86,-26 L86,-26 L72,26 L-72,26 Z', '#9aa7b8') + path('M-66,-14 L66,-14 L58,14 L-58,14 Z', '#c3ccd8'), 'a tray')], 3))
+save('flow.c2', need([(PAPERS, 'paper'), (PENS, 'colour pencils'), (POTS, 'paper cups for pots')], 2) + g(plant(0, 46, n=5), 590, 420, .68) + t(590, 546, 'a plant, if you have one', 25))
+save('flow.p1', need([(leaf(0, 14, 78, 30, -10) + g(cater(), -4, -12, .55), 'a small caterpillar'), (rect(-62, -66, 124, 124, '#eef3ee', 6) + ''.join(thin(-62 + 20.7 * k, -66, -62 + 20.7 * k, 58, '#9fb0a6', 1.5) + thin(-62, -66 + 20.7 * k, 62, -66 + 20.7 * k, '#9fb0a6', 1.5) for k in range(1, 6)) + rect(-68, -74, 136, 14, '#8a92a3', 4), 'a mesh cage'),
+    (g(plant(0, 88, n=7, pot=False), 0, 0, .62), 'fresh curry leaves'), (rect(-32, -40, 64, 92, GLASS, 8) + f'<rect x="-29" y="-4" width="58" height="53" rx="6" fill="{WATER}"/>' + circ(-12, -46, 17, '#fff') + circ(14, -46, 17, '#fff'), 'water and cotton'), (g(RULE, -12, 34, .8) + g(MAGN, 0, -20, .8), 'ruler, magnifier'), (NOTE, 'a notebook')], 3))
+# the larva card: each wriggler hangs head down, with the breathing tube at the top of the water
+save('term.12', table(470) + leaf(210, 330, 165, 62, -8) + g(cater(), 205, 262, 1.6) + t(210, 440, 'caterpillar', 30) + t(210, 545, 'young of a butterfly', 27) + glass(600, 500, 290, 400, .72) + ''.join(f'<g transform="translate({x} {y}) rotate({r}) scale(1.35)">{wriggler()}</g>' for x, y, r in ((535, 236, 14), (668, 226, -18))) + rim(600, 500, 290, 400) + t(600, 60, 'wrigglers', 30) + t(600, 545, 'young of a mosquito', 27))
 save('flow.e2', table(490) + jar(400, 490, .75) + g(shape(84, 106, SHELL), 400, 415, 1.3) + f'<rect x="290" y="245" width="220" height="243" fill="#f2e9bd" opacity=".35"/>' + rim(400, 490, 240, 330) + t(400, 80, 'What is under the shell?', 32) + t(400, 555, 'an egg in vinegar', 28))
 save('flow.e3', tub(400, 480, 520, 330) + ''.join(g(tadpole(), x, y, .5) for x, y in ((330, 350), (470, 370), (560, 330))) + t(400, 80, 'What will happen to the tail?', 32))
 def boxes(cx, cy, r, n, w, h): return ''.join(rect(cx + r * math.sin(k * 2 * math.pi / n) - w / 2, cy - r * math.cos(k * 2 * math.pi / n) - h / 2, w, h, '#fff', 8) for k in range(n))

@@ -22,7 +22,7 @@
 - **Number sense**: A quick feeling for how many there are, or which group has more, without counting and without number words. *e.g.* A chick walks to the group with more balls.
 - **Subitising**: Knowing how many there are in one look, without counting one by one. Most people can do it for up to about four things. *e.g.* You see three dots on a die and you know it's three.
 - **Counting**: Giving one number to each thing, always in the same order, and knowing that the last number you say is how many there are. *e.g.* You touch five bananas and say one, two, three, four, five, so there are five.
-- **Numerosity**: How many things there are in a group. Scientists use this word when they test animals. *e.g.* A card with three dots and a card with five dots have different numerosity.
+- **Numerosity**: How many things there are in a group. Scientists use this word when they test animals. *e.g.* A card with three dots and a card with five dots have a different numerosity.
 - **Ratio**: How big one number is compared with another. 4 and 8 have a ratio of 1 to 2, because for every 1 in the first group there are 2 in the second. *e.g.* 6 beans and 12 beans also have a ratio of 1 to 2.
 - **Self-control**: Not taking a small reward now, so that you can have a bigger or better one later. Scientists also call it delay of gratification. *e.g.* You leave one raisin on the plate so that you can have two in three minutes.
 - **Planning ahead**: Choosing what to do now because of something you'll need later. *e.g.* You pack your school bag the night before.
@@ -101,7 +101,7 @@ Can an animal learn to use number words? A grey parrot called Alex did. Irene Pe
 ### Bees who found the third stripe · *defined*
 **Definition:** Honeybees can learn to find food after a certain number of landmarks, up to about four. A landmark is a thing you remember on the way, like the temple before your turning.
 
-When you tell somebody the way to your house, you might say, 'Turn after the third shop.' Could a bee follow that? Marie Dacke and Mandyam Srinivasan, who studied in Bengaluru before he began working with bees, tried it in 2008.
+When you tell somebody the way to your house, you might say, 'Turn after the third shop.' Could a bee follow that? Marie Dacke and Mandyam Srinivasan tried it in 2008. (Srinivasan had studied in Bengaluru before he began working with bees.)
 
 They let honeybees fly into a long tunnel with stripes across the walls, and put a dish of sugar water by one of the stripes, say the third. After many visits, the bees knew where the food was. Then the scientists took the sugar away and watched where the bees went looking.
 

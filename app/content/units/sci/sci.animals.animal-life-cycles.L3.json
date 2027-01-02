@@ -12,7 +12,7 @@
   "again": "A fresh egg has a yolk and a white, and no chick anywhere. So where does the chick's body come from?",
   "answer": "The chick's body is built inside the egg, out of the yolk and the white. It starts from a tiny pale spot on the yolk. When the hen keeps the egg warm, that spot grows into a heart, eyes, legs and feathers, one part after another, for 21 days. A tadpole and a caterpillar also build a new body from what is already there. The tadpole uses the material of the tail to help build a frog, and the caterpillar's body becomes a butterfly.",
   "text": "When the monsoon comes, ponds and puddles all over India fill up with tadpoles. A tadpole has a long tail and no legs. Come back a few weeks later and the same animal is a frog, with four legs and no tail at all. In this lesson you'll open a hen's egg and look for everything a chick needs, you'll test whether air can get through an eggshell, and you'll find out where a tadpole's tail goes.",
-  "art": "A monsoon puddle with black tadpoles wriggling in it, and on a stone at the edge, a tiny froglet with a stub of a tail.",
+  "art": "Four black tadpoles with long tails, on a fallen leaf under the water.",
   "context": "This is the start of the lesson: a question about how a new animal's body gets made.",
   "hook_art": "A cracked hen's egg on a plate, with a yolk, a white and no chick, and beside the plate a fluffy chick with a question mark."
  },
@@ -373,8 +373,8 @@
     },
     {
      "at": 2,
-     "art": "A photograph of a green lime butterfly chrysalis held to a stem in a jar.",
-     "caption": "A real lime butterfly caterpillar, big and green, on a stick in a jar."
+     "art": "A photograph of a green lime butterfly chrysalis held to a stem by a thin loop of silk.",
+     "caption": "A real lime butterfly chrysalis, green like the leaves, held to a stem by a thin loop of silk."
     }
    ]
   },

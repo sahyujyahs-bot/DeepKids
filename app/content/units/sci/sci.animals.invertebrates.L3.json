@@ -337,7 +337,7 @@
    "perspectives": [],
    "art": "A crab in four numbered pictures: new soft covering under the old armour, old armour splitting, the crab climbing out backwards, and the crab swelling up and hardening.",
    "context": "This card explains moulting, the way animals with armour grow.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Insect, spider, crab or centipede? Count the legs",
@@ -3627,7 +3627,8 @@
      "kid": "What do earthworms do all day under the ground? You're building a home for them which you can look into. A grown-up cuts the top off a big, clear bottle. Put in 4 cm of damp soil, then 2 cm of light sand, then soil again and sand again, like stripes, until 5 cm are left at the top. The soil should be damp, like a squeezed-out cloth. Put a few dead leaves and vegetable peels on top.",
      "adult": true,
      "context": "Building a bottle with stripes of soil and sand.",
-     "know": "The stripes are there so that you can see if anything moves. If a bit of dark soil turns up in the light sand, somebody must have carried it there."
+     "know": "The stripes are there so that you can see if anything moves from one place to another, because each stripe has its own colour and a sharp edge.",
+     "after": "If a bit of dark soil turns up later in the light sand, somebody must have carried it there."
     },
     {
      "id": "s2",

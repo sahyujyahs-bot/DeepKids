@@ -1408,7 +1408,7 @@
      "mins": 4,
      "do": "1. Lay out the four slips. 2. Guess the two pairs of sisters. 3. Guess whether the letters will agree with the bodies. 4. Write both guesses down.",
      "say": "Two pairs of these are sisters. Who belongs with whom, do you think? What makes you say so?",
-     "kid": "Lay the four slips in front of you, Being 1 to Being 4. Two of them are sisters, which means their messages were copied from the same parent, and the other two are sisters as well. Look at the bodies and guess who belongs with whom. Then guess whether counting the letters will give you the same pairs. Write both guesses down before you count anything.",
+     "kid": "Lay the four slips in front of you, Being 1 to Being 4. Two of them are sisters, which means their messages were copied from the same parent, and the other two are sisters as well. Look at the bodies and guess who belongs with whom. Then guess whether counting the letters will give you the same pairs. Write both guesses down before you count anything. Then fill in the \"Do they look alike?\" column of your table: yes or no for each of the six pairs.",
      "ask": [
       {
        "q": "Why do you think so?",
@@ -1543,12 +1543,12 @@
     {
      "day": 3,
      "mins": 5,
-     "what": "Look at all four quickly and write what you see. Add a teaspoon of water to each saucer of seeds."
+     "what": "Look at all four quickly and write what you see. Give both saucers of seeds the same amount of water, as you do every day so the cotton stays wet."
     },
     {
      "day": 5,
      "mins": 5,
-     "what": "Look again and write what you see. Add a teaspoon of water to each saucer of seeds."
+     "what": "Look again and write what you see. Give both saucers of seeds the same amount of water, as you do every day so the cotton stays wet."
     },
     {
      "day": 7,
@@ -1559,7 +1559,7 @@
    "record": "Fill in the table on days 3, 5 and 7. For the mould write: none, a few specks, about a quarter, about half or nearly all. For the seedlings write the colour and the height of five of them. At the end write what you thought would happen, what you saw, and why you think it happened.",
    "example_chart": {
     "type": "table",
-    "title": "How to fill in the table (a made-up example for day 2)",
+    "title": "How to fill in the table (a made-up example for day 1)",
     "cols": [
      "",
      "In the light",
@@ -1582,7 +1582,7 @@
       "0 cm"
      ]
     ],
-    "note": "On day 2 nothing much has happened yet. Yours will change after that. To get the mean height, add the five heights and divide by 5."
+    "note": "On day 1 nothing has happened yet. Yours will change after that. To get the mean height, add the five heights and divide by 5."
    },
    "setup": [
     {
@@ -1599,7 +1599,7 @@
     },
     {
      "art": "A table with the columns Day, Mould light, Mould dark, Seedlings light, Seedlings dark, with only the day numbers 3, 5 and 7 filled in, and a teaspoon of water.",
-     "caption": "Write what you see on day 3, and give each saucer a teaspoon of water."
+     "caption": "Write what you see on day 3, and keep both saucers wet."
     },
     {
      "art": "The box being lifted off the saucer and pouch, drawn from outside, with a magnifying glass and a notebook.",
@@ -1630,7 +1630,7 @@
      "mins": 6,
      "do": "1. Put wet cotton wool on two saucers, 3 teaspoons of water on each. 2. Spread 20 seeds on each. 3. Put one pouch and one saucer in the light. 4. Put the others beside them under a box.",
      "say": "Both sets get the same water and the same warmth. Only one of them gets light.",
-     "kid": "Put a pad of cotton wool on each of two saucers and wet each pad with 3 teaspoons of water. Spread 20 methi seeds on each. Put the Light pouch and one saucer on a bright shelf, but not where the sun shines on them. Put the Dark pouch and the other saucer right beside them, and turn a box upside down over those two. The edge of the box must touch the shelf all the way round, so that no light gets in.",
+     "kid": "Put a pad of cotton wool on each of two saucers and wet each pad with 3 teaspoons of water. Spread 20 methi seeds on each. Put the Light pouch and one saucer on a bright shelf, but not where the sun shines on them. Put the Dark pouch and the other saucer right beside them, and turn a box upside down over those two. The edge of the box must touch the shelf all the way round, so that no light gets in. Every day after this, check that the cotton in both saucers is still wet. If it is drying, give both the same amount of water, so that it stays wet but not swimming.",
      "parent": "Lift the box only to look and to add water, and put it back straight away.",
      "context": "This is step 2 of 7 of Light or Dark. Here you set up the seeds and place one set in the light and one in the dark."
     },
@@ -1655,9 +1655,9 @@
     {
      "id": "s4",
      "mins": 5,
-     "do": "1. Lift the box. 2. Look at both pouches, closed, and at both saucers. 3. Write it in the table. 4. Add a teaspoon of water to each saucer. 5. Put the box back.",
+     "do": "1. Lift the box. 2. Look at both pouches, closed, and at both saucers. 3. Write it in the table. 4. Give both saucers the same amount of water. 5. Put the box back.",
      "say": "What has changed on each chapati? What do the seeds look like in each saucer?",
-     "kid": "It's day 3. Lift the box. Look at both pieces of chapati through the pouch, without opening it, and at both saucers. Write in your table what you see. Add one teaspoon of water to each saucer, and put the box back over the same two.",
+     "kid": "It's day 3. Lift the box. Look at both pieces of chapati through the pouch, without opening it, and at both saucers. Write in your table what you see. Give both saucers the same amount of water, enough to keep the cotton wet, and put the box back over the same two.",
      "wait": "Do this on day 3",
      "parent": "There may be no mould to see yet. Seeds should have sprouted in both saucers, since methi needs water and warmth to sprout, and not light.",
      "context": "This is step 4 of 7 of Light or Dark. Here you make the first check, on day 3."
@@ -1665,9 +1665,9 @@
     {
      "id": "s5",
      "mins": 5,
-     "do": "1. Look at all four. 2. Write what you see. 3. Add a teaspoon of water to each saucer. 4. Put the box back.",
+     "do": "1. Look at all four. 2. Write what you see. 3. Give both saucers the same amount of water. 4. Put the box back.",
      "say": "Is there more mould on one than on the other? How do the two lots of seedlings differ?",
-     "kid": "It's day 5. Look at all four again. Is there mould now? Is there more of it on one piece than on the other? How are the seedlings in the two saucers different? Write it all in your table. Give each saucer a teaspoon of water and put the box back.",
+     "kid": "It's day 5. Look at all four again. Is there mould now? Is there more of it on one piece than on the other? How are the seedlings in the two saucers different? Write it all in your table. Water both saucers as before and put the box back.",
      "wait": "Do this on day 5",
      "context": "This is step 5 of 7 of Light or Dark. Here you make the second check, on day 5."
     },

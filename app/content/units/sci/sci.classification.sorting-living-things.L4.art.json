@@ -172,8 +172,7 @@
  },
  "roots.0": {
   "src": "media/img/sci.classification.sorting-living-things.L4/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.classification.sorting-living-things.L4/setup.a1.0.webp",
@@ -199,14 +198,7 @@
  },
  "setup.a1.2": {
   "src": "media/img/sci.classification.sorting-living-things.L4/setup.a1.2.webp",
-  "drawn": true,
-  "ar": 0.967,
-  "crop": [
-   0.0475,
-   0.0375,
-   0.91,
-   0.9412
-  ]
+  "drawn": true
  },
  "setup.a1.3": {
   "src": "media/img/sci.classification.sorting-living-things.L4/setup.a1.3.webp",

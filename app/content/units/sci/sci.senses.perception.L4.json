@@ -292,7 +292,7 @@
     {
      "at": 2,
      "art": "Two pictures of the same shelf with a plain grey picture between them. In the second one the clock on the wall has gone.",
-     "caption": "One thing on this shelf is different after the grey. Did you have to compare? (Look at the wall.)"
+     "caption": "One thing on this shelf is different after the grey. Did you find it at once, or did you have to compare the two shelves thing by thing?"
     }
    ],
    "examples": [
@@ -526,7 +526,7 @@
    "concept": "Every kind of animal has a world of their own",
    "status": "defined",
    "definition": "Each kind of animal senses only a part of the world, and acts in that part. That part is called the umwelt.",
-   "description": "A yellow flower looks plain yellow to you. For a honeybee who comes to the same flower, the middle is dark and the tips are bright, like a target. How can one flower look like two?",
+   "description": "Many flowers look plain yellow to you. For a honeybee who comes to one of these flowers, the middle is dark and the tips are bright, like a target. How can one flower look like two?",
    "more": [
     "Your eyes have cells that catch three kinds of light, which are roughly red, green and blue, and your brain mixes their signals into all the colours you know. Bees have three kinds too, but theirs are for green, for blue and for ultraviolet, a kind of light that is in sunshine and that our eyes can't catch. In many flowers the tips of the petals send ultraviolet back and the middle soaks it up. So a bee gets a pattern that leads her to the nectar, the sweet liquid she has come for, and we don't get that pattern at all. (Red, on the other hand, looks very dark to a bee.)",
     "It isn't only about eyes. A dog sees fewer colours than most people do, but can follow the smell of somebody who walked past long ago. Many bats call and listen for the echo, and so they find a moth in the dark. A pit viper (one of them, the Malabar pit viper, lives in the Western Ghats) has a small pit on each side of her face that feels the warmth of a mouse, even at night.",
@@ -858,7 +858,7 @@
    "So Thatha stopped looking for a bug, and looked at one leaf after another instead, the way a policeman looks at suspects. And at last, near his own shoulder, he came to a leaf that was just like the others, except for a narrow brown edge, as if somebody had nibbled at it. A breeze came and all the leaves shook. When they had stopped, this one was still swaying a little from side to side.",
    "\"Her?\" he whispered.",
    "\"Her,\" said Leela Chithi.",
-   "Close up, she had lines like the veins of a leaf and a brown edge. She also had a small head with two feelers, and six legs, some of them flat and wide like little pieces of leaf. She was a leaf insect, and she looks like this all her life.",
+   "Close up, she had lines like the veins of a leaf and a brown edge. She also had a small head with two feelers, and six legs, some of them flat and wide like little pieces of leaf. She was a leaf insect, and she hides like this every day of her grown life.",
    "Thatha stared for a long time. \"Forty years in the forest,\" he said at last, \"and I must have looked at her a dozen times.\"",
    "\"You did,\" said Chithi. \"You looked straight at her, again and again. But you were looking for a bug, and she doesn't look like one. I think birds have the same trouble. A bird who has eaten ten green caterpillars goes on looking for green ones, and a brown one can walk right past her beak.\"",
    "\"And you, Thatha,\" said Sowmya, \"only saw what you expected to see.\"",
@@ -3194,7 +3194,7 @@
        "Pit viper"
       ],
       [
-       "red and green look much alike",
+       "fewer colours than most people see",
        "Dog"
       ],
       [

@@ -261,14 +261,7 @@
  },
  "setup.a3.1": {
   "src": "media/img/sci.seeds-and-life-cycles.seeds-and-germination.L4/setup.a3.1.webp",
-  "drawn": true,
-  "ar": 1.504,
-  "crop": [
-   0.0,
-   0.335,
-   1.0,
-   0.665
-  ]
+  "drawn": true
  },
  "setup.a3.2": {
   "src": "media/img/sci.seeds-and-life-cycles.seeds-and-germination.L4/setup.a3.2.webp",

@@ -155,7 +155,7 @@
    "description": "Think of a hen. She hatches, grows for about five months, lays her first egg, and then goes on laying for years. So we can write down three things about her life: how long she takes to grow up, when she first breeds (that means has young), and how many times she does it. Put together, those three are the timetable of her life.",
    "more": [
     "Now do the same for other animals and the answers are very different. A human body can have children from about 14, and many people live to 70 or more. An elephant mother has her first calf at about 15, and then another every four or five years. But a 17-year cicada spends seventeen years growing up and about four weeks as an adult, and a mayfly is young for about a year and an adult for a day or two.",
-    "To us it looks as if the cicadas have it the wrong way round, doesn't it? That's because we are comparing them with ourselves. No timetable is the normal one. Each of these works in the place where that animal lives, or there would be no such animals today. So whenever a life looks strange, we can ask two things: what is dangerous there, and what is there to eat?"
+    "To us that looks strange, as if the cicadas spend their whole life getting ready, doesn't it? That's because we are comparing them with ourselves. No timetable is the normal one. Each of these works in the place where that animal lives, or there would be no such animals today. So whenever a life looks strange, we can ask two things: what is dangerous there, and what is there to eat?"
    ],
    "examples": [
     "A hen can lay her first egg at about five months and may live six years or more, so most of her life is adult life.",
@@ -169,7 +169,7 @@
     {
      "at": 0,
      "art": "A line for the life of one hen: she hatches, lays her first egg at 5 months, lays again and again, and dies at about 6 years. Three labels show growing up, first young, and how often.",
-     "caption": "One hen's timetable: how long she grows, when she first lays, and how often."
+     "caption": "One hen's timetable. Blue is growing up, and yellow is being an adult."
     },
     {
      "at": 1,
@@ -320,7 +320,7 @@
    "concept": "What can rajma on a towel tell us about real birds?",
    "status": "defined",
    "definition": "A model is something simple that stands for something real, so that we can test one idea. It shows that the idea can work, and real animals must then be counted to see whether it's what really happens.",
-   "description": "In the Crowd Test, one of this lesson's experiments, rajma on a towel stand for cicadas, a hand stands for a hungry bird, and ten seconds stand for one evening. We can't bring in a million cicadas, so we use a model. What makes it a fair test is that we change only one thing, the size of the crowd. The hand, the towel and the ten seconds stay the same. If we changed the time as well, and the result came out different, how would we know which of the two did it?",
+   "description": "In the Crowd Test, one of this lesson's experiments, rajma on a towel stand for cicadas, a hand stands for a hungry bird, and ten seconds stand for one evening. We can't bring in a million cicadas, so we use a model, which is something simple that stands for something real. What makes it a fair test is that we change only one thing, the size of the crowd. The hand, the towel and the ten seconds stay the same. If we changed the time as well, and the result came out different, how would we know which of the two did it?",
    "more": [
     "But is a rajma really like a cicada? Only in one way: both can be picked up and eaten. A real cicada can fly off. A real bird gets full, while a hand only runs out of time. And when there's a feast, other birds come from far away to join in, but nobody else joins in at our towel.",
     "So a model can show us that an idea works, but it can't prove that real birds behave like that. For that, somebody has to go out and count real cicadas and real birds, and scientists have done that too, for many days under the trees."
@@ -397,7 +397,7 @@
    "more": [
     "After a year or two in a lake they turn silver, and something in their bodies changes so that salt water doesn't harm them. Now they are called smolts, and they swim down the river to the sea. There is much more to eat in the ocean than in a cold stream. They feed there for two or three years, travel thousands of kilometres and grow about as long as your arm.",
     "And then they turn back. A mother salmon finds the mouth of the very river she came from, stops eating, and swims up against the current, leaping up waterfalls on the way. Her body turns red. Some sockeye in Idaho, in the United States, swim about 1,400 kilometres like this and climb about 2,000 metres, and all that time they live on the fat they saved up at sea.",
-    "In the stream where she hatched, or very near it, she digs a nest in the stones with her tail and lays about 3,000 eggs. A male lets his sperm out over them, so that the eggs can start to grow. Within days or weeks both of them are dead."
+    "In the stream where she hatched, or very near it, she digs a nest in the stones with her tail and lays about 3,000 eggs. A male lets his sperm out over them (sperm are the tiny cells from a father), so that the eggs can start to grow. Letting eggs or sperm out into the water like this is called spawning. Within days or weeks both of them are dead."
    ],
    "examples": [
     "India has no wild salmon, but the hilsa makes a similar journey. They live in the Bay of Bengal and swim up the Godavari, the Hooghly and the Padma in the monsoon to spawn. In Andhra Pradesh the ones caught in the river are called pulasa.",
@@ -428,7 +428,7 @@
    "more": [
     "Young salmon learn the smell of their stream around the time they turn into smolts. They learn it fast and never forget it, and that kind of learning is called imprinting. Years later, whenever the river splits in two, they take the side that smells of home.",
     "But how do we know it's the smell, and not what they see? In 1954 Warren Wisby and Arthur Hasler tested it at a creek in Washington State, in the United States, where the creek splits into two branches. They caught salmon who had already chosen a branch, and plugged the noses of about half of them with cotton. Then they let all of them go again below the split. Most of the fish with open noses went back into the same branch as before. The fish with plugged noses went into the two branches almost at random, as if they were tossing a coin. Only the smelling was different between the two groups, so it must be the smell they use.",
-    "There's no stream smell far out in the ocean. There salmon may be using the Earth's magnetism, a bit like a compass. Scientists have found some evidence for that, but it isn't settled."
+    "There's no stream smell far out in the ocean. There salmon may be using the Earth's magnetism, the pull that makes a compass needle point north. Scientists have found some evidence for that, but it isn't settled."
    ],
    "examples": [
     "In the 1970s Hasler's team raised young salmon in water with a tiny amount of one chemical in it, a smell no stream has. Years later they dripped that chemical into one stream, and the grown salmon swam into it.",
@@ -508,7 +508,7 @@
    "definition": "The bodies of salmon who die after spawning bring food from the sea into rivers and forests.",
    "description": "A salmon grows nearly all of her body in the ocean, out of what she eats there. When she dies in a stream high up in the mountains, that body stays in the mountains. Bears and eagles carry salmon into the forest and leave half of them lying there. Insects eat some of what is left, and fungi and bacteria break down the rest until it's part of the soil, where the roots of trees can take it up.",
    "more": [
-    "How can anyone know that a bit of a tree was once a salmon? Every living being needs nitrogen to build a body. Nitrogen atoms come in two kinds, one a tiny bit heavier than the other, and food from the sea has more of the heavy kind than food from the land. When scientists measured trees beside salmon streams, they found extra heavy nitrogen in them. Trees beside streams without salmon didn't have it.",
+    "How can anyone know that a bit of a tree was once a salmon? Every living being needs nitrogen to build a body. Atoms are the tiny bits that everything is made of. Nitrogen atoms come in two kinds, one a tiny bit heavier than the other, and food from the sea has more of the heavy kind than food from the land. When scientists measured trees beside salmon streams, they found extra heavy nitrogen in them. Trees beside streams without salmon didn't have it.",
     "The young salmon gain from it too. The small water animals they eat do well in a stream that's been fed by so many big fish."
    ],
    "examples": [
@@ -616,6 +616,7 @@
     "People call her the immortal jellyfish. Immortal means never dying. But can she really never die? Of course she can. Fish, sea slugs and other jellyfish eat them, and some fall ill. What they can escape is dying of old age. And so far we have seen it only in tanks. Nobody has been able to follow one of these tiny animals through the change in the open sea."
    ],
    "examples": [
+    "The photograph at the top shows a close relative of the immortal jellyfish, who lives near New Zealand.",
     "Shin Kubota in Japan kept one colony that went from medusa back to polyp ten times in two years.",
     "A few other jellyfish, such as the moon jellyfish, have since been seen doing something like it in the laboratory."
    ],
@@ -668,7 +669,7 @@
    "concept": "How do we know that a cell keeps every instruction?",
    "status": "defined",
    "definition": "John Gurdon showed it with frogs in 1962: the genes from a tadpole's gut cell could still build a whole tadpole.",
-   "description": "For a long time many scientists thought that a cell who had become a gut cell or a skin cell had lost the instructions for everything else. How could you find out? John Gurdon, a young scientist in England, took the nucleus out of a gut cell of a tadpole. The nucleus is the round part in the middle of a cell, where the genes are. Then he put it into a frog's egg whose own nucleus had been destroyed. Now the only instructions in that egg were the ones from a gut cell.",
+   "description": "For a long time many scientists thought that once a cell has become a gut cell or a skin cell, the instructions for everything else are lost. How could you find out? John Gurdon, a young scientist in England, took the nucleus out of a gut cell of a tadpole. The nucleus is the round part in the middle of a cell, where the genes are. Then he put it into a frog's egg whose own nucleus had been destroyed. Now the only instructions in that egg were the ones from a gut cell.",
    "more": [
     "If the gut cell had lost the rest, nothing much could grow. Most of the eggs didn't grow well. But some became whole swimming tadpoles, with eyes and a tail and a heart, and later experiments gave grown frogs too. So the instructions for all those parts must still have been in the gut cell, only switched off.",
     "In 2006 Kazutoshi Takahashi and Shinya Yamanaka in Japan went a step further. They added just four genes to skin cells from a mouse, and the cells went back to a state where they can become nearly any kind of cell. Gurdon and Yamanaka shared a Nobel Prize in 2012."
@@ -725,7 +726,7 @@
    "description": "Once you start looking, there are surprises everywhere. Take the axolotl, a salamander from lakes near Mexico City. Most salamanders lose their gills as they grow up and walk out on to land, as frogs do. Axolotls keep their feathery gills, stay in the water, and have young while they still look like big babies.",
    "more": [
     "Aphids are the tiny green insects you find sucking sap under young leaves. In warm months a mother aphid doesn't need a father for her young. She gives birth to live daughters who have the same genes as she does, and a daughter can already have her own daughters growing inside her when she's born.",
-    "Clownfish, the orange ones with white stripes, start their adult life as males. In each group there is one female, the biggest. When she dies, the biggest male turns into a female. In many fish, sex can change during life.",
+    "Clownfish, the orange ones with white stripes, start their adult life as males. In each group there is one female, the biggest. When she dies, the biggest male turns into a female. In many kinds of fish, males can become females, or females males.",
     "And some killifish live in pools that dry up every year. All the adults die then, but their eggs wait in the dry mud for months, until the rain comes back."
    ],
    "examples": [
@@ -797,12 +798,12 @@
    "context": "This card is about why Pacific salmon die within days of laying their eggs."
   },
   {
-   "claim": "An animal that lays a million eggs and loses nearly all of them is wasting them.",
+   "claim": "An animal who lays a million eggs and loses nearly all of them is wasting them.",
    "who": "Something many of us think at first",
    "for": "Almost every egg dies, so it looks as if it had all been for nothing.",
    "against": "About two of the young grow up, and that's as many as an elephant pair leaves with a few calves. And the eggs that are eaten feed small fish, crabs and many others in the sea.",
    "status": "rejected",
-   "context": "This card is about fish and other animals that lay huge numbers of eggs and give no care."
+   "context": "This card is about fish and other animals who lay huge numbers of eggs and give no care."
   },
   {
    "claim": "Cicadas use prime numbers to hide from their predators.",
@@ -830,7 +831,7 @@
   {
    "q": "A polyp grows out of an old medusa and has the same genes. Is this polyp the same animal as before, or her child?",
    "kind": "deep",
-   "hint": "What would have to stay the same for you to call it the same animal? The body? The genes? The memories?"
+   "hint": "What would have to stay the same for you to call the polyp and the medusa the same animal? The body? The genes? The memories?"
   },
   {
    "q": "Suppose you could become a baby again, but you would lose every memory. Would you be living longer?",
@@ -1409,7 +1410,7 @@
     {
      "id": "s7",
      "mins": 4,
-     "do": "1. Ask your child for the three sentences. 2. Ask what is different for real cicadas and real birds. 3. Only then read the card 'Safety in a crowd' together.",
+     "do": "1. Ask your child for the three sentences. 2. Ask what is different for real cicadas and real birds. 3. Only then read the card 'Why is it safer in a crowd?' together.",
      "say": "Tell me what you thought, what you saw and why. Then tell me one thing that's different with real birds.",
      "kid": "Say three things: what you thought would happen, what you saw, and why you think it happened. Then look at your shares. In which crowd would you rather be a cicada? And last, our towel isn't a real forest. What is different about real birds and real cicadas?",
      "ask": [
@@ -1602,7 +1603,7 @@
     {
      "id": "s5",
      "mins": 4,
-     "do": "1. Ask your child for the three sentences. 2. Ask how a salmon's task is like this test, and how it differs. 3. Only then read the card 'How a salmon finds home' together.",
+     "do": "1. Ask your child for the three sentences. 2. Ask how a salmon's task is like this test, and how it differs. 3. Only then read the card 'How do salmon find their way home?' together.",
      "say": "Tell me what you guessed, what you found, and why a nose has a limit. Then tell me how a salmon's task is like yours.",
      "kid": "Say three things: what you guessed, what you found, and why you think a nose can't go on for ever. Then think of a salmon at a place where the river splits in two. What is the same about her task and yours, and what is different?",
      "ask": [
@@ -2151,7 +2152,7 @@
     {
      "id": "s5",
      "mins": 2,
-     "do": "1. Ask your child for the three sentences. 2. Ask where the water in the limp strip went. 3. Only then read the card 'From fresh water to salt water' together.",
+     "do": "1. Ask your child for the three sentences. 2. Ask where the water in the limp strip went. 3. Only then read the card 'How can one fish live in a river and in the sea?' together.",
      "say": "Tell me what you guessed, what you saw and why. Then tell me what this means for a fish in the sea.",
      "kid": "Say what you guessed, what you saw, and why you think it happened. Something must have gone out of the soft strip, or into it. What was it, and where did it go? And now think of a fish in the salty sea, whose body is made of living cells too. What would the sea do to her?",
      "ask": [
@@ -2633,7 +2634,7 @@
       ],
       [
        "Brood",
-       "all the cicadas that come out in one year in one region"
+       "all the cicadas who come out in one year in one region"
       ]
      ],
      "a": "pairs as given",
@@ -3491,7 +3492,7 @@
   },
   {
    "q": "Could cells inside a living mouse or human be turned back safely, as the jellyfish's cells are?",
-   "why_open": "When scientists switched on the turning-back genes in mice for a short time, some old tissues worked better. When they were left on for too long, the mice got tumours."
+   "why_open": "When scientists switched on the turning-back genes in mice for a short time, some old tissues worked better. When they were left on for too long, the mice got tumours (lumps of cells that grow when they shouldn't)."
   },
   {
    "q": "Does a polyp keep anything that the medusa learned before the change?",
@@ -3622,7 +3623,7 @@
    "answer": "250 million frogs.",
    "explain": "First generation: 1,000 frogs, which is 500 pairs. Second generation: 500 × 1,000 = 500,000 frogs, which is 250,000 pairs. Third generation: 250,000 × 1,000 = 250,000,000 frogs.",
    "math_unit": "math.number-sense.big-numbers.L5",
-   "context": "This is about the card 'If every egg lived'. It asks what would happen if no young animals died.",
+   "context": "This is about the card 'What if every egg lived?'. It asks what would happen if no young animals died.",
    "why_maths": "It shows why nearly all the young must die. After three rounds there would already be far more frogs than any pond could hold."
   }
  ],
@@ -3803,7 +3804,7 @@
    "a": "To let eggs or sperm out into the water."
   },
   {
-   "q": "Name an animal that breeds once and dies.",
+   "q": "Name an animal who has young only once and then dies.",
    "a": "A Pacific salmon, a mayfly, an octopus or a periodical cicada."
   },
   {
@@ -3850,7 +3851,7 @@
     "Hilsa swim up the Godavari, the Hooghly and the Padma in the monsoon."
    ],
    [
-    "A fish that lays a million eggs leaves a million adults.",
+    "A fish who lays a million eggs leaves a million adults.",
     false,
     "Nearly all are eaten. About two per pair live to breed."
    ],
@@ -4082,7 +4083,7 @@
    }
   ],
   "other_view": {
-   "who": "Many biologists who study evolution",
+   "who": "Many biologists who study how living beings change over many generations",
    "view": "The adults matter most, because only they can have young. Natural selection keeps a way of living only if there are living young at the end of it. Seen like this, the nymph's seventeen years are there for the adult's four weeks, even though they are so much longer."
   },
   "practice": {

@@ -9,7 +9,7 @@
  "intro": {
   "hook": "Touch the tip of your thumb to the tip of your little finger, and bend your wrist a little towards you. Look at the middle of your wrist. In many people a thin cord stands up there, like a string under the skin. Other people have no such cord, in one wrist or in both, and when scientists measured how hard they could grip, they were just as strong. So why would a body have a part that it can do without?",
   "again": "Some people have a thin cord in the wrist, some have none, and both grip just as strongly. So why would a body have a part that it can do without?",
-  "answer": "Because nobody's body is made new. You got yours from your parents, they got theirs from their parents, and so on, back to ancestors who climbed trees and used that wrist muscle much more. When a part isn't needed any more, it doesn't vanish at once. Over many generations it may shrink, and some people are born without it. A part like that, which has lost most of its old job, is called vestigial. Every animal's body is an older body that has been changed.",
+  "answer": "Nobody's body is made new. You got yours from your parents, they got theirs from their own parents, back to ancestors who climbed trees and used that wrist muscle much more. When a part isn't needed any more, it doesn't vanish at once. Over many generations it may shrink, and some people are born without it. A part like that, which has lost most of its old job, is called vestigial. Every animal's body is an older body that has been changed.",
   "text": "The cord is a tendon, a tough string that joins a muscle to a bone. This one belongs to a small muscle in your forearm. In this lesson you look at bodies the way scientists do, by comparing them part by part. You test the wrists in your family, look for other parts like this one in a mirror, and find out why a dolphin is a closer relative of a cow than of a shark.",
   "art": "A forearm lying palm up with the skin drawn see-through: a thin muscle near the elbow and its long tendon running down the middle of the wrist into the palm.",
   "hook_art": "Two forearms lying palm up, each with the thumb touching the little finger. One wrist has a thin cord standing up in the middle and the other has none."
@@ -171,9 +171,9 @@
   {
    "concept": "Why do body plans hardly change?",
    "status": "defined",
-   "description": "Over thousands of generations, the colour, size and shape of animals can change a lot. The ancestors of today's huge whales were about as big as a dog. But the layout underneath has stayed almost the same for about 500 million years, with the backbone, the head end and the four limbs still there. Why would a layout be so much harder to change than a colour?",
+   "description": "Over thousands of generations, the colour, size and shape of animals can change a lot. The ancestors of today's huge whales were about as big as a dog. But the layout underneath has stayed almost the same for about 500 million years, with the head at one end, the backbone and the nerve cord along the back still there. Why would a layout be so much harder to change than a colour?",
    "more": [
-    "It has to do with when each of them is made. An embryo is a very young animal who is just starting to form, in an egg or inside the mother. The layout is made right at the start, when there are still few cells, and every later part finds its place by the parts that are already there. Muscles fasten to bones, nerves grow out to the muscles, and so on. The colour of the fur or feathers comes near the end, when hardly anything else depends on it.",
+    "It has to do with when each of them is made. An embryo is a very young animal who is just starting to form, in an egg or inside the mother. The layout is made right at the start, when there are still few cells, and every later part finds its place by the parts that are already there. Muscles fasten to bones, and nerves grow out to the muscles. The colour of the fur or feathers comes near the end, when hardly anything else depends on it.",
     "So if a young one is born with a small change in colour, everything else still works, and the change can be passed on. But if something changes at the start, all the later steps that depend on it can go wrong too, and that embryo usually doesn't live. So big changes in the layout are hardly ever passed on.",
     "You could compare it with a house. Painting a wall is easy, but to move the foundation you would have to take down everything standing on it. (A house doesn't build itself, though, and an embryo does.) This is the explanation most scientists give, and they are still testing how much of the story it tells."
    ],
@@ -190,7 +190,7 @@
    "concept": "Two layers of cells, or three",
    "status": "defined",
    "definition": "Germ layers are the first sheets of cells in an embryo. 'Germ' here means a start, as when a seed germinates. It has nothing to do with the germs that make you ill.",
-   "description": "You, a crow and an earthworm each began as one cell. That cell divided into two, then four, then eight, until there was a tiny clump of cells. Then the cells began to move, some of them to the inside, and they settled into sheets, one under the other. These sheets are called germ layers. In jellyfish, corals and sea anemones there are two. In nearly all other animals there are three.",
+   "description": "You, a crow and an earthworm each began as one cell. That cell divided into two, then four, then eight, until there was a tiny clump of cells. At this stage, when an animal is only starting to form, we say embryo. Then the cells began to move, some of them to the inside, and they settled into sheets, one under the other. These sheets are called germ layers. In jellyfish, corals and sea anemones there are two. In nearly all other animals there are three.",
    "examples": [
     "The part of a fish or a chicken that people eat as meat is muscle, so it grew from the middle layer.",
     "A jellyfish is mostly the jelly that lies between the two thin layers."
@@ -513,7 +513,7 @@
    "concept": "What embryos show",
    "status": "defined",
    "definition": "Embryos of related animals look much more alike than the grown-ups do, and they can show parts that the grown-up no longer has.",
-   "description": "Imagine you have three tiny embryos under a microscope, a fish, a chick and a human. Each one is curled up, with a big head end, a row of folds at the throat and a tail. You would find it hard to say who is who. Some weeks later one has fins, one has wings and one has fingers.",
+   "description": "Imagine you have three tiny embryos (very young animals who are just starting to form) under a microscope, a fish, a chick and a human. Each one is curled up, with a big head end, a row of folds at the throat and a tail. You would find it hard to say who is who. Some weeks later one has fins, one has wings and one has fingers.",
    "examples": [
     "The grown-up starfish has five arms, but the young starfish who swims in the sea has matching left and right sides, like you.",
     "The tail of a human embryo is easiest to see at about five weeks, and then it shrinks."
@@ -525,13 +525,13 @@
     "Why are they so alike at the start? Because all three families come from the same ancestors and inherited the same early steps for building a body. The later steps are different in each family, so the longer they grow, the less alike they look.",
     "Embryos can also show you something the grown-up hides. A dolphin embryo starts to grow two small buds where hind legs would be, and then the buds shrink away again. What does that tell you about the dolphin's ancestors? That they had hind legs.",
     "So was your embryo a fish for a while? No. Your throat folds never had gills, and you were a human embryo from the first day. You looked like a fish's embryo because fish are your relatives, although very distant ones.",
-    "Someone did once say that we pass through a fish stage. In 1866 the German biologist Ernst Haeckel claimed that every embryo goes through the grown-up forms of its ancestors, one after another. That was wrong, and the drawings Haeckel made showed the embryos more alike than they really are. Even so, the idea was in school books for about a hundred years."
+    "Someone did once say that we pass through a fish stage. In 1866 the German biologist Ernst Haeckel claimed that every embryo goes through the grown-up forms of the ancestors, one after another. That was wrong, and the drawings Haeckel made showed the embryos more alike than they really are. Even so, the idea was in school books for about a hundred years."
    ],
    "pics": [
     {
      "at": 2,
      "art": "A dolphin embryo with a small bud marked where a hind leg would be.",
-     "caption": "A dolphin embryo at about five weeks. The small bud near the tail will shrink away."
+     "caption": "A very early dolphin embryo. The small bud near the tail will shrink away."
     }
    ],
    "fold": 4
@@ -577,7 +577,7 @@
    "art": "A fruit fly with normal red eyes and a small extra red eye on a leg and on a wing.",
    "tier": "opt",
    "more": [
-    "A gene is one piece of the DNA, with one instruction. In 1995 Georg Halder, Patrick Callaerts and Walter Gehring in Switzerland took a gene that a fly needs for making eyes, called eyeless (without it, flies grow no eyes), and switched it on in other places in young flies who were still growing. Extra eyes grew there, on wings, on legs and on feelers.",
+    "In 1995 Georg Halder, Patrick Callaerts and Walter Gehring in Switzerland took a gene that a fly needs for making eyes, called eyeless (without it, flies grow no eyes), and switched it on in other places in young flies who were still growing. Extra eyes grew there, on wings, on legs and on feelers.",
     "Mice have a matching gene, called Pax6. So they tried the mouse's gene in a fly, and eyes grew again. Would you expect mouse eyes or fly eyes? They were fly eyes. So this gene doesn't tell the body how an eye is built. It only says 'make an eye here', and each animal then makes the kind of eye that flies or mice make.",
     "Why would a mouse's gene work in a fly at all? The best explanation is that both got it from one ancestor, who lived more than 500 million years ago and probably already used it for sensing light. When parts look unrelated but are started by the same inherited genes, scientists call it deep homology."
    ]
@@ -690,7 +690,7 @@
    "context": "This idea sorts animals by where they live and how they look from outside."
   },
   {
-   "claim": "An embryo replays the adult forms of its ancestors, so a human embryo passes through a fish stage.",
+   "claim": "An embryo replays the adult forms of the ancestors, so a human embryo passes through a fish stage.",
    "who": "Ernst Haeckel, a German biologist, in 1866.",
    "for": "Human embryos do have folds in the throat and a tail, as fish embryos do.",
    "against": "The folds never become gills. Our embryos look like the embryos of our relatives, and never like grown-up fish. Haeckel's drawings also made the embryos look more alike than they are.",
@@ -759,7 +759,7 @@
   {
    "q": "Body plans have hardly changed in 500 million years. Is that because they are the best possible, or because they are too hard to change?",
    "kind": "deep",
-   "hint": "Think of the house again, where the paint is easy to change and the foundation isn't. Could both reasons be true?"
+   "hint": "Think of a house, where the paint is easy to change and the foundation isn't. Could both reasons be true?"
   },
   {
    "q": "If nobody's body was made new, can there be such a thing as a 'perfect' animal?",
@@ -1436,7 +1436,7 @@
      "caption": "3. The sock: in and out through the top. Each ball stays in for ten counts."
     },
     {
-     "art": "The sock drawn see-through with four balls inside and a question mark beside the opening.",
+     "art": "The sock drawn see-through with one ball inside and the other balls waiting beside it.",
      "caption": "4. Think of a faster plan for the sock. Watch which ball comes out first."
     },
     {
@@ -1475,7 +1475,8 @@
      "say": "Make twelve balls and number them. Then roll a tube that holds five balls in a row.",
      "kid": "Crumple twelve sheets of scrap paper into balls about as big as a lemon, and write the numbers 1 to 12 on them, so you can see later which one comes out first. Now make the tube. Roll the newspaper into a tube that is a little wider than a ball, and tape it. The balls should slide through without falling out on their own. Lay five balls in a row beside the tube and cut the tube to that length, so that it holds five balls.",
      "context": "In this step of Sac or Tube you make the twelve food balls and the paper tube.",
-     "parent": "Five balls matters, because later one ball goes in every two counts. The sixth ball pushes the first one out, and by then the first has been inside for five pushes, which is ten counts. If the balls stick, roll the tube a little wider."
+     "parent": "Five balls matters, because later one ball goes in every two counts. The sixth ball pushes the first one out, and by then the first has been inside for five pushes, which is ten counts. If the balls stick, roll the tube a little wider.",
+     "adult": true
     },
     {
      "id": "s3",
@@ -2112,7 +2113,7 @@
      "kid": "Today you test six people, first those at home and then by phone. For each person do three things. First the wrist test on both sides: palm up, thumb tip to little finger tip, wrist bent a little, and look for a thin, sharp cord in the middle. Then ask them to move their ears without touching them. And ask the grown-ups how many wisdom teeth have come through or been taken out. Write on the tree, beside each name: 0, 1 or 2 for the wrists with a cord, E if they can move their ears, and 0 to 4 for the wisdom teeth, or a question mark if they don't know.",
      "context": "This is day 2 of the Family Leftover Map. You test the first six people and mark the tree.",
      "parent": "Many grown-ups won't be sure how many wisdom teeth they had. A question mark is the honest thing to write.",
-     "know": "Wisdom teeth are the last back teeth, four at most, one in each corner of the mouth. They usually come through after the age of seventeen. In some people one or more of them never form at all."
+     "know": "Wisdom teeth are the last back teeth, four at most, one in each corner of the mouth. They usually come through after the age of seventeen. In some people one or more of them never form at all. Our ancestors chewed tougher food and had bigger jaws, with room for these teeth. In many people today the jaw has no room for them, so they are counted as a kind of leftover."
     },
     {
      "id": "s3",
@@ -2121,7 +2122,7 @@
      "say": "Who is still missing? Let's test them in the same way as the others.",
      "kid": "Call the relatives who are still missing from your tree, and test them in exactly the same way as yesterday: wrists, ears, wisdom teeth. Write the marks beside each name. If you can't see a wrist well on the screen, write a question mark there and don't guess.",
      "context": "This is day 3 of the Family Leftover Map. You finish testing and marking.",
-     "parent": "A wrist on a small screen is hard to read. Write 'not sure' beside it and leave the mark empty with a dot."
+     "parent": "A wrist on a small screen is hard to read. Let your child write a question mark there rather than guess."
     },
     {
      "id": "s4",

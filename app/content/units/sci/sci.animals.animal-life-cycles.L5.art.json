@@ -23,17 +23,6 @@
   "src": "media/img/sci.animals.animal-life-cycles.L5/expl.10.1.webp",
   "drawn": true
  },
- "expl.11": {
-  "src": "media/img/sci.animals.animal-life-cycles.L5/expl.11.webp",
-  "drawn": true,
-  "ar": 1.607,
-  "crop": [
-   0.0075,
-   0.0333,
-   0.9725,
-   0.8067
-  ]
- },
  "expl.11.0": {
   "src": "media/img/sci.animals.animal-life-cycles.L5/expl.11.0.webp",
   "drawn": true
@@ -57,6 +46,17 @@
  "expl.14.1": {
   "src": "media/img/sci.animals.animal-life-cycles.L5/expl.14.1.webp",
   "drawn": true
+ },
+ "expl.15": {
+  "src": "media/img/sci.animals.animal-life-cycles.L5/expl.15.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.463,
+  "crop": [
+   0.0115,
+   0.0997,
+   0.9885,
+   0.9003
+  ]
  },
  "expl.15.0": {
   "src": "media/img/sci.animals.animal-life-cycles.L5/expl.15.0.webp",
@@ -85,6 +85,17 @@
  "expl.18.0": {
   "src": "media/img/sci.animals.animal-life-cycles.L5/expl.18.0.webp",
   "drawn": true
+ },
+ "expl.19": {
+  "src": "media/img/sci.animals.animal-life-cycles.L5/expl.19.webp",
+  "drawn": true,
+  "ar": 1.315,
+  "crop": [
+   0.08,
+   0.0333,
+   0.85,
+   0.8617
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.animals.animal-life-cycles.L5/expl.2.webp",
@@ -460,8 +471,7 @@
  },
  "summary": {
   "src": "media/img/sci.animals.animal-life-cycles.L5/summary.webp",
-  "credit": "Clinton & Charles Robertson from Del Rio, Texas & College… · CC BY 2.0 · Wikimedia Commons",
-  "ar": 0.856
+  "credit": "Jake McCumber, CC BY, via iNaturalist"
  },
  "term.0": {
   "src": "media/img/sci.animals.animal-life-cycles.L5/term.0.webp",
