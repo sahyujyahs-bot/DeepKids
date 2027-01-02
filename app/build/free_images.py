@@ -62,7 +62,9 @@ def fetch_url(url):
 
 
 def get(params):
-    return json.loads(fetch_url(API + '?' + urllib.parse.urlencode({**params, 'format': 'json'})))
+    d = json.loads(fetch_url(API + '?' + urllib.parse.urlencode({**params, 'format': 'json'})))
+    if 'error' in d: raise SystemExit('The picture site is busy: ' + d['error'].get('info', ''))  # never "nothing found"
+    return d
 
 
 def strip(h):
