@@ -833,7 +833,7 @@
        "f": "Make a shadow that points to the door.",
        "b": "Hint: a shadow points away from the light. Stand a thing on the floor and put the torch on the side of it that is away from the door.",
        "img": {
-        "src": "media/cards/card.g1.5.webp",
+        "src": "media/cards/shadows-L2-g1-0-05b.jpg",
         "credit": "drawn for DeepKids",
         "ar": 1.333
        }
