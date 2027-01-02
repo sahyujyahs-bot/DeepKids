@@ -1,728 +1,898 @@
 # More than five senses: balance, body position, warmth, cold and pain
 `sci.senses.more-senses.L3`
 
-**Summary.** Why does a steel plate feel colder than a wooden board when both are the same temperature? In this lesson you will race ice cubes on steel and wood, spin round to feel dizzy, and try tricks that show how your body senses position and cold.
+**Summary.** A steel plate and a wooden board have been in the same room all day, but the steel feels colder. Is it really colder, or is your hand fooling you? In this lesson you'll put ice on both and find out. You'll also spin until you're dizzy, and find your own thumb with your eyes shut. All of these use senses that are not on the usual list of five.
 
-**Intro.** *Spin round slowly five times, then sit down. The room still seems to be turning. But you have stopped, and the room never moved. So why do you still feel that you are turning?* In this lesson you find five senses that are not on the list of five. They are the senses of balance, of where your body parts are, of warmth and cold, and of pain, and the senses inside you. You test them with ice, steel plates, a mint sweet and a bowl of water. Then you meet animals with senses people do not have.
+**Intro.** *Spin round slowly five times on a mat, and then sit down. You have stopped, and the room never moved at all, but it looks as if the room is going round you, and it goes on like that for some seconds. So why do you still feel that you are turning?* You may have learnt an old list of five senses: sight, hearing, smell, taste and touch. But you have more than five. One tells you that you're tipping over, one tells you where your hands are in the dark, and others tell you about warmth, cold, pain and hunger. You'll test them with ice, a bowl of water, a mint sweet and your own two thumbs, and then meet some animals who sense things that no person can.
 
-**The big question, asked again at the end.** After you spin and then stop, why does the room seem to keep turning?
+**The big question, asked again at the end.** Why do you still feel that you are turning, when you have already stopped?
 
-**The idea a true answer holds (only IAm sees this).** Deep in each inner ear are three loops full of liquid, part of a balance sense that is not on the list of five. When you spin, the liquid starts to move with you. When you stop, the liquid keeps swirling for a few seconds, like water in a bowl that has stopped turning. The moving liquid bends tiny hairs, and they send signals to the brain. So the brain thinks you are still turning.
+**The idea a true answer holds (only IAm sees this).** Deep in each ear are three loops full of liquid. They belong to your balance sense, which isn't on the list of five. Inside each loop is a soft flap with tiny hairs in it. When you stop, the liquid keeps going for a moment and pushes the flap over, and the flap needs several seconds to come upright again. All that time the bent hairs are telling your brain that you're turning.
 
 ## Learning outcomes
 0. I can name at least four senses that are not on the list of five, and say what each one tells me.
-1. I can explain why I feel dizzy after spinning, using the liquid in the loops of my inner ear.
-2. I can explain why a steel plate feels colder than a wooden board at the same temperature, using the Ice Race as evidence.
+1. I can explain why I feel dizzy after spinning, using the liquid and the soft flap in the loops of my inner ear.
+2. I can explain why a steel plate feels colder than a wooden board when both are at the same temperature, and say how the Ice Race shows it.
 3. I can say how my muscles and joints tell my brain where my hands and feet are, without my eyes.
 4. I can explain how pain protects the body, and what happens to people who have lost it.
-5. I can describe a sense that people lack but another animal has. I can say what problem the animal faces, and how the sense helps them live.
+5. I can describe a sense that another animal has and people don't, and say what it helps that animal to do.
 6. I can plan a fair test of a sense, say what I think will happen and why, and use what I saw to explain the result.
 
 ## Terms
-- **Sense**: A way your body detects something and tells your brain about it. *e.g.* Your balance sense tells you when you are tipping over, even with your eyes shut.
-- **Receptor**: A special cell, or the end of a nerve, that detects one kind of thing, such as cold, stretch or a turn of the head. *e.g.* Cold receptors in your skin send a signal when your hand touches an ice cube.
-- **Nerve**: A long, thin bundle that carries signals between the brain and every part of the body. *e.g.* A nerve carries the signal from your fingertip to your brain when you touch a hot tumbler.
-- **Balance sense**: The sense that tells you which way is down, and when your head turns, tilts or speeds up. Its organs are deep inside each inner ear. Scientists call it the vestibular sense. *e.g.* Your balance sense tells you the lift has started to go up, even when the doors are shut.
-- **Semicircular canals**: Three tiny loops of tube in each inner ear, filled with liquid. When your head turns, the liquid lags behind and bends tiny hairs, and the hairs send signals to your brain. *e.g.* When you shake your head to say no, the liquid in one loop moves and tells your brain your head is turning.
-- **Ear crystals**: Tiny crystals, made of the same stuff as chalk and seashells, that sit on a jelly over hair cells in your inner ear. Gravity pulls on them, so they tell you which way is down. Scientists call them otoliths. *e.g.* When you tilt your head to one side, the ear crystals slide a little and your brain knows you are tilted.
-- **Proprioception**: The sense of where your body parts are and how they are moving. Stretch sensors in your muscles, tendons and joints tell the brain. *e.g.* You can scratch your ear in the dark because proprioception tells you where your hand is.
-- **Temperature sense**: The sense of warmth and cold. Separate receptors in the skin feel warming and cooling. *e.g.* When you step from a hot balcony into a room with the AC on, your skin feels the cold at once.
-- **Conductor of heat**: A material that lets heat pass through it quickly. Metals are good conductors of heat. Wood, cloth and plastic are poor conductors. *e.g.* A steel spoon left in hot payasam gets hot all the way up its handle. A wooden ladle does not.
-- **Pain**: The sense that warns you something is damaging, or about to damage, your body. Pain receptors detect strong heat, cuts, crushing and harmful chemicals. *e.g.* A pinch from a tight chappal strap hurts, so you loosen it before it makes a blister.
-- **Reflex**: A quick movement your body makes without you choosing it, to protect you. The signal goes to your spinal cord and straight back to the muscle. *e.g.* Your hand jerks away from a hot vessel before you have time to think.
-- **Interoception**: The senses inside your body. They tell you when you are hungry, thirsty, full, short of breath, or need the toilet. *e.g.* Your tummy rumbling and the empty feeling before lunch are interoception at work.
-- **Lateral line**: A line of tiny sensors along each side of a fish's body. They feel the water moving around the fish. *e.g.* A rohu in a muddy pond feels another fish swimming close by through their lateral line, even when they cannot see that fish.
-- **Statocyst**: A small balance pit in animals such as prawns, crabs and octopuses. Tiny grains or crystals rest on sensing hairs inside it, and show which way is down. *e.g.* A prawn has a statocyst at the base of each of their short feelers, holding grains of sand.
+- **Sense**: A way for your body to notice something and tell your brain about it. *e.g.* Your balance sense tells you that you're tipping over, even when your eyes are shut.
+- **Receptor**: A cell, or the end of a nerve, that notices just one kind of thing, such as cold, or a muscle being stretched. *e.g.* Cold receptors in the skin of your fingers send a signal when you pick up an ice cube.
+- **Nerve**: A long, thin bundle of living threads that carries signals between your brain and the rest of your body. *e.g.* When you touch a hot tumbler, a nerve carries the signal from your fingertip up your arm, and it goes on to your brain.
+- **Balance sense**: The sense that tells you which way is down, and when your head is turning, tilting or speeding up. Its receptors are deep inside your ears. Scientists call it the vestibular sense. *e.g.* The doors of the lift are shut and you can't see out, but you feel it when the lift starts to go up.
+- **Semicircular canals**: Three tiny loops of tube in each inner ear, full of liquid, that feel your head turning. The liquid pushes on a soft flap with hairs in it, and the hairs send the signal. *e.g.* When you shake your head to say no, the liquid in one of the loops pushes on the flap there.
+- **Ear crystals**: Thousands of tiny crystals in each inner ear, made of the same material as chalk and seashells. They lie on a layer of jelly with hairs under it, and help you to know which way is down. Scientists call them otoliths. *e.g.* Tilt your head to one side. Gravity pulls the crystals towards the low side, and the hairs under them bend.
+- **Proprioception**: The sense that tells you where the parts of your body are and how they're moving. You say it pro-pree-oh-SEP-shun. Its receptors are in your muscles, tendons and joints. *e.g.* You can scratch your ear in the dark, because you know where your hand is and where your ear is.
+- **Temperature sense**: The sense of warmth and cold. Some receptors in your skin notice it getting warmer, and others notice it getting colder. *e.g.* You come in from a hot balcony to a room with the AC on, and your skin feels the cold at once.
+- **Conductor of heat**: A material that lets heat go through it. Metals let heat through quickly, so they are good conductors. Wood, cloth and plastic let it through slowly, so they are poor conductors. *e.g.* Leave a steel spoon and a wooden ladle in hot payasam. After a few minutes the top of the steel spoon is hot, and the top of the ladle isn't.
+- **Pain**: The sense that warns you when something is damaging your body, or is about to. Its receptors notice strong heat, strong cold, cuts, hard squeezing and some chemicals. *e.g.* The strap of your chappal pinches, so you loosen it before it makes a blister.
+- **Reflex**: A quick movement that your body makes before you have decided anything. The signal goes to the spinal cord in your back, and from there straight to the muscles. *e.g.* Your hand jumps back from a hot vessel before you've had time to think.
+- **Interoception**: The senses that tell you what's going on inside your body. You say it in-ter-oh-SEP-shun. They tell you that you're hungry, thirsty, full, short of breath, or that you need the toilet. *e.g.* Before lunch your tummy feels empty, and you know it's time to eat.
+- **Lateral line**: A line of tiny receptors along each side of a fish's body. They notice water moving around the fish. *e.g.* The water in a pond is muddy, but rohu can still feel another fish swimming close by.
+- **Statocyst**: A tiny balance pit in animals such as prawns, crabs and octopuses. Something heavy, like grains of sand, rests on hairs inside it and shows the animal which way is down. *e.g.* Prawns have one at the bottom of each short feeler, with grains of sand inside.
 
 ## Explanations
-### Many more senses than five · *defined*
-**Definition:** A sense is a way the body detects something and tells the brain. Besides sight, hearing, smell, taste and touch, people have a balance sense, a sense of body position, a temperature sense, a pain sense, and senses inside the body.
+### What a sense is · *defined*
+**Definition:** A sense is a way for the body to notice something and tell the brain about it. It needs receptors, nerves and a brain.
 
-Each sense has its own receptors. Some sit where you can see them, like the eyes. Many are hidden. The balance organs are inside your head. The body-position sensors are inside your muscles and joints. Warm, cold and pain receptors are nerve endings in your skin and inside your body. Each kind of receptor turns what it detects into nerve signals. Your brain puts all the signals together. That is why you can walk down a dark staircase, feel that the bath water is too hot, and know when you are hungry.
-- e.g. Walking down stairs in a power cut uses your balance sense and your body-position sense, because your eyes help very little.
-- e.g. Feeling that the tea in your tumbler is too hot to drink uses your temperature sense and your pain sense.
-- e.g. Knowing you need the toilet uses a sense inside your body.
-### How your balance sense feels turning · *defined*
-**Definition:** Each inner ear has three liquid-filled loops called semicircular canals. When the head turns, the liquid lags behind and bends tiny hairs, which send signals to the brain.
+Hold an ice cube for a moment. How do you know it's cold? In the skin of your fingers there are tiny nerve endings with just one job, which is to notice when the skin is getting colder. Something in the body that notices one kind of thing like this is called a receptor. You have receptors for light in your eyes and for sound in your ears, and many more in places you may not expect.
 
-The three loops sit at right angles to each other, like the floor and two walls in the corner of a room. So one loop feels nodding, one feels shaking your head, and one feels tipping your head towards a shoulder. When you start to spin, the loops turn with your head, but the liquid inside is slow to start moving. It pushes against the hairs, and the brain knows you are turning. If you keep spinning, the liquid catches up and turns along with you. When you stop, the liquid keeps swirling for a few seconds. It bends the hairs the other way, and the brain thinks you are spinning in the opposite direction. That is dizziness. In Spin and Stop, the same thing happened in the bowl of water: the water kept turning after the bowl stopped.
-- e.g. After a ride on a giant wheel at a temple festival, you may feel the ground sway for a moment.
-- e.g. Dancers who spin, such as Kathak dancers, fix their eyes on one spot and whip their head round, so they get less dizzy.
-- e.g. After spinning, a grown-up can see your eyes flick from side to side for a few seconds. The brain moves the eyes because it thinks the head is still turning.
-### Ear crystals: which way is down · *defined*
-**Definition:** Two small pouches in each inner ear hold tiny crystals of calcium carbonate on a layer of jelly. Gravity and speeding up make the crystals press or slide, and the hair cells below tell the brain.
+When the ice cools the skin, the cold receptors send a signal. The signal is a tiny pulse of electricity, and it travels along a nerve, which is a bundle of long, thin living threads. This one goes from your finger up your arm to your back. From there the signal goes up to your brain, and only when it gets there do you feel the cold.
 
-Calcium carbonate is the same stuff as chalk and seashells. The crystals are heavier than the jelly around them. When you tilt your head, gravity pulls the crystals down a little, and they bend the hairs under them. When a lift starts to go up, the crystals lag behind for a moment and press down harder. So you feel the lift start, even with the doors shut. When it stops, you feel a moment of lightness. Your balance sense works only for changes. In a smooth lift moving at a steady speed, or a plane flying smoothly, you feel nothing at all.
-- e.g. You feel the lift start and stop, but not the steady part of the ride.
-- e.g. Lying on your side, you still know which way is up with your eyes shut.
-- e.g. In space, there is no feeling of down, and many astronauts feel sick for the first few days.
-### Knowing where your hands are · *defined*
-**Definition:** Proprioception is the sense of where your body parts are and how they move. Stretch sensors in muscles, and sensors in tendons and joints, send signals to the brain all the time.
+So there are three things working together here. The receptors notice something, the nerves carry the signal, and the brain works out what it means. If any one of them stops working, you don't feel that thing any more, even if the ice cube is right there in your hand.
+- e.g. When you press your finger on a table, touch receptors in the fingertip send the signal.
+- e.g. When your mouth goes numb at the dentist, the medicine has stopped the nerves there from carrying signals for a while. So you don't feel the tooth being fixed.
+### Senses that are not on the list of five · *defined*
+**Definition:** Besides sight, hearing, smell, taste and touch, people sense balance, body position, warmth and cold, pain, and what is happening inside the body.
 
-Every muscle has tiny stretch sensors inside it. When your elbow bends, some muscles stretch and others get shorter, and the sensors report it. Sensors in your tendons feel how hard a muscle is pulling. Your brain puts these signals together into a picture of where each part of you is. That is how you can eat idli without looking at your hand, or type on a phone while looking at the screen. In Find the Dot, your pencil landed close to the dot with your eyes shut, but not exactly on it. Without your eyes to check, the body-position sense is good but not perfect.
-- e.g. You can put a spoon of rice into your mouth while looking at the TV.
-- e.g. When your foot 'falls asleep' after sitting cross-legged, you have lost the feeling of where it is, so it is hard to stand on.
-- e.g. In 2021, Ardem Patapoutian shared the Nobel Prize for finding Piezo2, a tiny gate in nerve endings that opens when they are stretched. People born without working Piezo2 have very poor body-position sense.
+Hold the back of a chair, shut your eyes and lift one foot off the floor. You can feel yourself tipping a little, and you know where your lifted foot is, though you can't see it. Which of the five senses told you that? Touch helps a bit, because you can feel the floor under your other foot. But the lifted foot isn't touching anything, so how do you know where it is?
+
+You have just used two senses that aren't on the list. Your balance sense tells you which way is down, and whether your head is turning or tilting. Its receptors are deep inside your ears. Your body-position sense tells you where your arms, legs and the rest of you are, and its receptors are inside your muscles and joints.
+
+And there are more. Your skin has some receptors for warmth, some for cold and some for pain, and they're not the same ones that feel a light touch. Inside your body there are receptors that tell your brain when you're hungry, thirsty or short of breath, or when you need the toilet.
+
+So how did people ever settle on five? It's a very old list, and it counts the parts we can point to: eyes, ears, nose, tongue and skin. The receptors for balance and body position are hidden inside us, so they were easy to miss.
+- e.g. In a power cut you go down the stairs holding the rail. Balance, body position and touch get you down, and your eyes can hardly help.
+- e.g. You know that the bath water is too hot because of the heat receptors and the pain receptors in your skin.
+### Three loops in each ear feel your head turning · *defined*
+**Definition:** Each inner ear has three loops full of liquid, called semicircular canals. When the head turns, the liquid pushes on a soft flap with hairs in it, and the hairs send a signal to the brain.
+
+Deep inside your head, further in than the part of the ear you can see, there are three tiny loops of tube on each side. Each loop is smaller than a pea, and it's full of liquid. They're right next to the part of the ear that hears, but they do nothing for hearing. They tell your brain when your head is turning. Scientists call them the semicircular canals, and semicircular just means shaped like half a circle.
+
+Why three of them? Because your head can turn in three ways. You can nod it for yes, shake it for no, or tip it towards your shoulder. The three loops face three different ways too, like the floor and the two walls in a corner of your room. So whichever way your head turns, at least one of the loops will feel it.
+
+But how can a loop of liquid feel anything? At one place in each loop there's a soft flap of jelly, standing across the tube like a little door, and it has tiny hairs inside it. The loop is fixed in the bone, so when your head starts to turn, the loop turns along with it. The liquid is slow to start, just like the water in the bowl in Spin and Stop, so it gets left behind and pushes on the flap. The flap bends, and the hairs bend with it. The cells holding those hairs then send a signal to your brain, and that's how you know your head is turning.
+- e.g. You shake your head for no with your eyes shut, and you can still feel the turning.
+- e.g. The car goes round a bend while you're lying on the back seat, and you can tell it's turning without looking out.
+### Why the room seems to keep turning · *defined*
+**Definition:** When you stop, the moving liquid pushes the flap in each loop over. The flap takes several seconds to come upright, and all that time the brain is told that the head is turning.
+
+You start to spin. The liquid in your loops gets left behind and the flap bends, so you feel that you're turning. Now you go on turning at the same speed. Slowly the liquid catches up, until it's going round together with the loop, and then there's nothing left to push on the flap. So the flap comes upright again, but it's soft jelly, and it takes several seconds to do it.
+
+Then you stop. Your head stops, and the loops in it stop too. But the liquid was moving, so it keeps going for a moment, and this time it pushes the flap over to the other side. The liquid itself stops very soon, because the tube is so narrow. The flap is the slow one. It's bent now, and it again needs several seconds to come upright.
+
+As long as the flap is bent, the hairs in it are bent, and they go on sending the signal for turning. Your brain has no reason to doubt them. So you feel that you're turning, and the room seems to go round, while you're really sitting still on the mat. Your brain even moves your eyes to follow the turning, so a person sitting in front of you can see your eyes flick from side to side. Then the flap is upright, the signal stops, and a few seconds later the room is still again.
+
+How far is the bowl of water in Spin and Stop like your ear? The water was late to start, and it kept going after the bowl had stopped, and the liquid in your loops does both. But the bowl is wide, so its water can go round for a long time. Each loop in your ear is only about as wide as a few hairs side by side, so there the liquid stops almost at once, and it's the bent flap that takes time.
+
+Kathak dancers can spin many times without falling. They look at one spot for as long as they can, and then turn the head round quickly to find the same spot again. So the head stays still for most of each turn, and with years of practice the brain also learns to take less notice of the signal.
+- e.g. After you get off a fast merry-go-round, the ground seems to go round for a while.
+- e.g. If you spin and then stand up at once, you may fall, because your legs are trying to balance you for a turn that isn't happening. That's why you sit down.
+### The crystals that tell you which way is down · *defined*
+**Definition:** Two small pouches in each inner ear hold tiny, heavy crystals on a layer of jelly. When the head tilts or speeds up, they slide a little and bend the hairs under the jelly.
+
+Shut your eyes and tilt your head towards one shoulder, and keep it there. It isn't turning any more, so the loops have nothing to tell you, but you still know that it's tilted. That comes from another part of your inner ear. Next to the loops are two small pouches. Each has a layer of jelly with hairs under it, and on top of the jelly are thousands of tiny crystals. Your own body made them, out of calcium carbonate, which is also what chalk and seashells are made of.
+
+The crystals are heavier than the jelly they lie on. So when you tilt your head, gravity (the pull of the Earth) brings them towards the low side. The jelly slides a little with them, the hairs underneath bend, and your brain is told which way is down.
+
+They also notice when you speed up or slow down. Think of a lift starting to go up. The crystals are heavy, so they get left behind for a moment, the hairs bend, and you feel the lift start even though the doors are shut. Once the lift is going at one steady speed, the crystals are going along with it, and you feel nothing at all until it slows down.
+
+In a space station, the astronauts and everything around them are falling round the Earth together, so the crystals aren't pulled to any side. The ears say nothing about down, while the eyes see a floor and a ceiling. Many astronauts feel sick for the first few days, until the brain gets used to it.
+- e.g. Lying on your side in bed with your eyes shut, you still know which way is up.
+- e.g. You feel a plane speed up before it takes off. When it's flying smoothly, it can feel as if it isn't moving.
+### How you know where your hands are · *defined*
+**Definition:** Proprioception is the sense of where the parts of your body are and how they move. Its receptors are in muscles, tendons and joints.
+
+Shut your eyes and touch the tip of your nose with one finger. Your finger found it, and your eyes did nothing. So something else was telling your brain where your hand was, all the way up. Those receptors aren't on your skin. They're inside your arm.
+
+Bend your elbow slowly, and hold your upper arm with your other hand. The muscle at the front gets shorter and fatter, and the one at the back gets stretched. Inside every muscle there are tiny receptors that notice how much it's being stretched. There are more in your joints, and in your tendons, which are the strong cords that tie muscles to bones. (You can feel a big tendon at the back of your ankle.)
+
+All of these send signals all the time, and your brain puts them together and works out where each part of you is. We call this your body-position sense, and scientists call it proprioception. It's what lets you eat idli while you're looking at someone's face, or climb stairs without watching your feet.
+
+When you sit cross-legged for a long time, your foot can 'fall asleep'. Nerves in the leg have been squeezed, so they stop carrying signals for a while. Then you stand up, and you can't tell where your foot is, so you wobble. It comes back in a few minutes. But how exact is this sense when it's working well? You can measure that in Find the Dot.
+
+In 2010, scientists in the laboratory of Ardem Patapoutian found a tiny gate in nerve endings that opens when it's stretched. It's called Piezo2. A few people are born without one that works. They can learn to walk by watching their legs, but with their eyes shut they find it very hard even to stand.
+- e.g. You can put a spoon of rice into your mouth while you're looking out of the window.
+- e.g. You can button the back of a dress or tie a knot behind you, where you can't see.
+### Heat goes through some things faster than others · *defined*
+**Definition:** Heat moves from a warmer thing to a cooler one. Good conductors of heat, such as metals, let it through quickly. Poor conductors, such as wood, let it through slowly.
+
+Before we can say why steel feels cold, we need to know how heat moves. Heat always goes from a warmer thing to a cooler thing. When you hold an ice cube, heat goes out of your hand and into the ice. When you pour hot dal into a steel bowl, heat goes from the dal into the bowl, and the bowl gets hot too.
+
+But heat doesn't go through everything at the same speed. Imagine a steel spoon and a wooden ladle standing in the same pot of hot payasam. After a few minutes the top of the steel spoon is too hot to hold, and the top of the wooden ladle is hardly warm. Heat goes quickly through steel, so we call steel a good conductor of heat. All metals are good conductors, though some are better than others. Wood, cloth, plastic and air let heat through slowly, so they're poor conductors.
+
+Now think of a steel plate and a wooden board lying on a table. Nobody heats them, and they're not in the sun. If one of them is warmer than the air, heat goes out of it into the air, and if it's cooler, heat goes in. After an hour or so, both are as warm as the air in the room. So they're at the same temperature as each other, and a thermometer would show the same number on both.
+
+You're different, because your body makes heat all the time. The skin of your hand is usually at about 33 degrees, which is warmer than most rooms. So when you touch things in the room, heat goes out of your hand and into them.
+- e.g. A kadai is made of metal so that heat reaches the food quickly, and its handle is often wood or plastic so that heat doesn't reach your hand.
+- e.g. A cotton quilt keeps you warm because it's full of air, and heat leaves your body slowly through it.
 ### Why steel feels colder than wood · *defined*
-**Definition:** Your skin feels warmth and cold by how fast heat flows out of it or into it. Metals are good conductors of heat, so they draw heat from your skin quickly and feel colder.
+**Definition:** Steel carries heat away from your skin faster than wood does, so your skin cools faster and you feel cold, though both are at the same temperature.
 
-Heat always flows from a warmer thing to a cooler thing. The skin of your hand is warmer than most rooms. Touch a steel plate, and the steel carries heat away from the skin very fast, so the skin cools quickly. Your cold receptors fire strongly, and you feel cold. Touch a wooden board at the same temperature, and the wood carries heat away slowly. The skin stays almost as warm, so the wood feels only a little cool. The Ice Race shows that the steel plate is not really colder than the wooden board. An ice cube was put on each, and the ice was colder than both. Steel carried heat into the ice fast, so that cube melted first. Wood carried heat in slowly, so that cube lasted longer.
-- e.g. The steel railing on a balcony feels colder than the wooden door in the morning, though both are at the temperature of the air.
-- e.g. A steel tumbler of tea feels hotter in your hand than a clay cup with the same tea, because steel carries heat into your skin fast.
-- e.g. A tiled floor feels colder to bare feet than a cotton mat on the same floor.
-### Warm spots and cold spots · *defined*
-**Definition:** The skin has separate receptors for cold and for warmth. They are not spread evenly, and there are many more cold spots than warm spots.
+The steel plate and the wooden board are at the same temperature, say 28 degrees, and your hand is warmer than both. So heat goes out of your hand into whichever one you touch. In the steel, that heat spreads quickly through the plate, so more heat can follow it, and your skin cools fast. In the wood, the heat stays just under your palm. That bit of wood soon becomes nearly as warm as you are, and after that very little heat leaves your hand.
 
-In 1882, a Swedish scientist, Magnus Blix, touched the skin with a thin metal tip, point by point. Some points felt cold, some felt warm, and some felt only a touch. In 1884, Alfred Goldscheider in Germany found the same on his own. So warmth and cold are sensed by different receptors in different places. Cold receptors are the more common kind. That is why, in the Cold Spot Map, some squares on the back of your hand felt cold and others felt only like a touch. The same receptors can be fooled by chemicals. Menthol, in mint, switches on cold receptors, so your breath feels icy after a peppermint sweet. Capsaicin, in chilli, switches on heat receptors, so chilli feels hot. David Julius and Ardem Patapoutian shared the 2021 Nobel Prize for finding these receptors.
-- e.g. After sucking a peppermint sweet, a sip of room-temperature water feels cold.
-- e.g. Green chilli makes your mouth feel hot, though the chilli is no warmer than the rest of the food.
-- e.g. Some balms for aches contain menthol, and they feel cool on the skin.
-### Pain is a guard · *defined*
-**Definition:** Pain receptors detect things that damage the body: strong heat, deep cold, cuts, crushing and harmful chemicals. Pain makes you stop, pull away and look after the hurt part.
+Your cold receptors are in your skin, so they can only notice what's happening to your skin. They have no way to measure the plate. When the skin cools quickly they send a strong signal, and you say that the plate is cold. What you really felt was how fast heat was leaving your hand.
 
-Pain is unpleasant on purpose. It makes you take your hand off the hot tawa, loosen a tight strap and rest a sprained ankle. Some protection is faster than feeling. When you touch something very hot, the signal goes to your spinal cord and straight back to your arm muscles. Your hand pulls away, often before you feel the pain. This is a reflex. A very small number of children are born unable to feel pain. They often get hurt without noticing: they bite their tongues, burn their hands and walk on broken bones. In the 1940s and 1950s, the surgeon Paul Brand found the same in people with leprosy in Vellore, as the how-we-found-out card tells. So pain, though unpleasant, protects the body.
-- e.g. A small pebble in your shoe hurts, so you stop and shake it out before it makes a wound.
-- e.g. A sore throat makes you rest your voice.
-- e.g. Your hand jerks away from a hot vessel before you have even said 'ouch'.
-### Animals with senses people lack · *defined*
-**Definition:** Many animals have senses that people do not have. Each one helps that animal with a problem in their own life.
+But how can we be sure that the steel isn't really colder? That's what the Ice Race is for. Ice is colder than the plate and the board, so heat goes from both of them into the ice. If the steel had been colder than the wood, the ice on it should have lasted longer. Instead it melted first, because heat from the plate and the room reached the ice quickly through the steel.
 
-A fish in a muddy river cannot see far. They need to know where other fish and hunters are. Their lateral line, a row of sensors along each side, feels the water moving. So a shoal of sardines can turn together without bumping, even at night. A prawn lives in dark, moving water and must know which way is up. They keep grains of sand in a small pit at the base of each short feeler. When a prawn moults, which means wriggling out of their old shell, they lose the grains and pick up new sand. A female mosquito needs blood to make her eggs, and must find someone in the dark. She senses the carbon dioxide in your breath from metres away, then your warmth and smell. A python hunts warm-bodied animals at night. Pits along their lips sense the heat from a rat's body. A spider's eyes see little, but the hairs and slits on their legs feel every shake of their web, so they know where an insect is caught.
-- e.g. A shoal of sardines (mathi) off the Kerala coast turns all at once, using their lateral lines and eyes.
-- e.g. A mosquito finds you in a dark room by your breath and warmth.
-- e.g. A garden spider rushes to the exact spot where a fly hit the web.
+Why did the cubes have to be the same size, and go down at the same moment, in the same room? Because we wanted only one thing to be different, which was the surface under the ice. Then, if one cube melts first, we know it's because of the surface. A test like this is called a fair test. It works for anything you want to find out. To see if 10 spins make you dizzier than 5, you'd change only the number of spins. You'd keep the same speed and the same place, and rest until you feel normal again before the second try.
+
+What happens on a balcony in the hot afternoon? The steel railing in the sun can be much hotter than your hand. Now heat goes from the railing into your skin, and it goes quickly, because steel is a good conductor. So the railing feels hotter than a wooden door that's just as warm, and it can even burn you. Steel isn't cold or hot by itself. It just moves heat quickly, and your skin notices.
+- e.g. A tiled floor feels colder to bare feet than a cotton mat lying on the same floor.
+- e.g. Hot tea in a steel tumbler is harder to hold than the same tea in a clay cup, because steel brings the heat to your fingers faster.
+### Warm spots and cold spots on your skin · *defined*
+**Definition:** Warmth and cold have separate receptors, spread in small spots over the skin, and there are many more cold spots than warm ones.
+
+If you touch the back of your hand with the tip of a cold key, and then move the tip a little and touch again, you may notice that the two places don't feel the same. In 1882 a Swedish scientist, Magnus Blix, tested skin like this, one tiny point after another, with a thin metal tip. Some points felt cold, some felt warm, and at many points he could feel only a touch. Two years later Alfred Goldscheider, in Germany, found the same thing without knowing about Blix's work.
+
+Why should that be? Because warmth and cold have different receptors, and each receptor looks after only a small spot of skin. Between the spots are gaps where a tiny cold tip is felt as a touch and nothing more. There are many more cold spots than warm spots, so cold ones are easier to find.
+
+Then why don't you notice gaps when you hold a cold tumbler? Because your whole palm is touching it, and hundreds of cold spots are sending signals together.
+- e.g. Your lips and face have many cold spots close together, so a cold wind is felt there first.
+- e.g. The soles of your feet have fewer, and the skin there is thick, but cold tiles still cover a lot of them at once.
+### How mint and chilli fool your mouth · *defined*
+**Definition:** Menthol in mint switches on cold receptors, and capsaicin in chilli switches on heat receptors, though nothing has become colder or hotter.
+
+Suck a peppermint sweet and then drink some water from the tap. The water feels icy, but it's the same water that was in the glass before, and a thermometer would show the same number. So where does the cold come from?
+
+Mint has a chemical in it called menthol. It fits on to the cold receptors in your mouth and switches them on, and they send the same signal that they send for real cold. Your brain can't tell what switched them on. So any water or air that is even a little cool now feels very cold.
+
+Chilli does this with heat. It has a chemical called capsaicin, which switches on the receptors that notice strong, painful heat. That's why we say a green chilli is 'hot', even when it has just come out of the fridge. In 2021, David Julius and Ardem Patapoutian were given the Nobel Prize for finding the receptors that we use to sense heat, cold and touch. Chilli and menthol had helped them to find some of them.
+- e.g. Some balms for aches feel cool on the skin because they have menthol in them.
+- e.g. Birds can eat chillies without any burning, because their heat receptors don't react to capsaicin. Then they drop the seeds far away.
+### Pain is a warning · *defined*
+**Definition:** Pain receptors notice things that damage the body, or are about to. Pain makes you stop, pull away and look after the hurt part.
+
+A small stone has got into your shoe. It hurts, so you stop walking, take off the shoe and shake the stone out, and your foot is fine. Now imagine that it hadn't hurt at all. You'd have walked on it all day, and by the evening it would have made a wound.
+
+Pain has receptors of its own. They're in your skin, and also inside you, in your teeth, your joints and your belly. They send a signal when something is damaging your body or is about to do it, such as strong heat, strong cold, a cut, a hard squeeze or some chemicals. A warm tumbler doesn't set them off. A hot tawa does, at once.
+
+The pain first makes you pull away. Then the hurt place stays sore for some time, and that's useful too. When your ankle is twisted and it hurts to stand, you rest it, and the ankle gets time to heal.
+
+Not all pain is a useful warning like this. Some people have pain that goes on for months, even after the hurt part has healed, and they need a doctor's help with it. You should tell a grown-up when something hurts a lot, when the pain doesn't go away, or when you don't know why it's there.
+- e.g. The strap of a new chappal rubs, so you change it before the skin breaks.
+- e.g. A sore throat makes you talk less, so your throat gets some rest.
+### Why your hand jumps back before you say ouch · *defined*
+**Definition:** A reflex is a quick movement that the body makes without deciding. The signal goes to the spinal cord and straight back to the muscles.
+
+If your finger touches a hot tawa, your hand jumps back, and only after that do you feel the burning and say 'ouch'. How can your hand move before you've even felt the pain?
+
+The signal from your finger runs along a nerve to your spinal cord. That's the thick bundle of nerves inside your backbone. From there it goes up to your brain, but that takes a little time. The spinal cord doesn't wait. It sends a signal of its own straight back to the muscles of your arm, and they pull your hand away. A quick movement like this, which you didn't decide to make, is called a reflex.
+
+Meanwhile the first signal reaches your brain, and now you feel the pain. All this is over in less than a second. But the longer skin stays on hot metal, the worse the burn gets, so even a part of a second is worth saving. (If you do get a burn, hold it under cool running water for 20 minutes, and call a grown-up.)
+- e.g. You step on something sharp and your foot lifts up by itself.
+- e.g. You blink when something comes flying towards your face, and you didn't decide to.
+### What happens when pain can't be felt · *defined*
+**Definition:** People who can't feel pain get hurt without noticing. Some are born this way, and some lose the feeling because an illness has damaged their nerves.
+
+A very small number of children are born without being able to feel pain. It may sound nice never to have anything hurt, but their lives are difficult. They bite their tongues while eating and don't notice. They lean on something hot and don't move away, and some have walked on a broken bone. So their families look them over every day for cuts, burns and swelling, because nothing else will tell them.
+
+People can also lose the feeling later in life. Leprosy is an illness caused by bacteria, living beings far too small to see, who damage the nerves in the hands, the feet and the face. When those nerves stop working, pain signals can't get to the brain. A person may hold a hot pan or walk on a sharp stone and not know it. Nobody rests a hand that doesn't hurt, so a small cut is used again and again and becomes a deep wound. Some people lost parts of their fingers and toes like this.
+
+For a very long time everybody thought that the illness itself ate the fingers away. In the late 1940s, doctors at a hospital in Vellore, in Tamil Nadu, looked carefully and saw that the flesh was healthy. It was the pain that was missing. So they taught people to wear soft shoes, to look at their hands and feet every day, and to rest every small wound, and then the fingers and toes stayed.
+
+Leprosy can be cured now. The medicine is free in India, and once someone is taking it they don't pass the illness on, so there's no reason to keep away from them. But nerves that are already badly damaged may not get better. Some people who have had diabetes for many years also lose the feeling in their feet, and they look at their feet every day for the same reason.
+- e.g. A person who can't feel heat in their feet tests the bath water with an elbow first.
+- e.g. Someone with diabetes shakes out each shoe before putting it on, in case there's a stone in it.
+### The senses inside your body · *defined*
+**Definition:** Interoception means sensing what is happening inside your body, such as hunger, thirst, a full bladder or being short of breath.
+
+How do you know that you need the toilet? Your urine collects in a bag inside your lower belly, called the bladder. As it fills, its wall gets stretched, and stretch receptors in the wall tell your brain. The more it's stretched, the stronger the feeling.
+
+Other receptors are busy in other places. Some notice how stretched your stomach is, so you feel full. Some notice that your blood has become a little too salty, so you feel thirsty and drink. And some check the carbon dioxide in your blood, which is a gas your body has to breathe out. When you run, more of it collects, and you breathe faster without having to think about it.
+
+All of these together have one long name, interoception. Feelings like fear and excitement are felt in the body too, as a thumping heart or a funny tummy. Some people notice these messages easily, and others hardly notice them until they're very strong. Autistic people, for example, often say that they notice them much more or much less than others do.
+- e.g. Your heart thumps after you run up the stairs, and you can feel it without touching your chest.
+- e.g. You stop eating because you feel full, even though there's still food on the plate.
+### How mackerel and prawns sense what we can't · *defined*
+**Definition:** Mackerel feel water moving with the lateral line along each side. Prawns feel which way is down with grains of sand in two tiny pits.
+
+Imagine you're a mackerel (bangda), a sea fish living in a shoal of thousands. It's night, so you can hardly see, and all of a sudden everybody turns. How do you turn with them and not bump into anyone? Fish have a sense for this that people don't have. Along each side of the body runs a row of tiny receptors called the lateral line, and it feels the water move. When the fish next to you turns, she pushes the water, and you feel that push on your side.
+
+Prawns have a different problem. They live near the bottom, in water that's often dark and always moving, and they need to know which way is up. At the bottom of each of their two short feelers there's a tiny pit with hairs inside, and a few grains of sand lie on the hairs. When a prawn tips to one side, the sand presses on the hairs on that side, and so the prawn knows which way is down.
+
+Where does the sand come from? The prawns pick it up themselves. A prawn's shell can't grow, so from time to time they wriggle out of the old one and a new one hardens. This is called moulting. The lining of the pit comes off with the old shell, and the sand goes with it. So after moulting they have to put new grains in.
+
+Do we have anything like this? We have no lateral line at all. But we do have crystals in our ears, which our own bodies make, and they press on hairs just as the prawn's sand does. So the prawn is solving the same problem as we are, which is how to know where down is.
+- e.g. Rohu in a muddy pond can feel another fish coming close before they can see them.
+- e.g. Crabs and octopuses have balance pits too, each in their own way.
+### How mosquitoes, pythons and spiders find what they need · *defined*
+**Definition:** Mosquitoes smell the carbon dioxide in breath, pythons feel the heat of warm bodies, and spiders feel their webs shake.
+
+How does a mosquito find you when the room is dark? It's only the females who bite, because they need blood to make their eggs. Each time you breathe out, you let out a gas called carbon dioxide. We can't smell it, but a mosquito can, from several metres away. She flies towards it, and when she's close she also follows the smell and the warmth of your skin.
+
+A python hunts rats at night. Along a python's lips there's a row of small pits that feel heat coming through the air. A rat's body is warmer than the ground around it, so the python can tell where the rat is without seeing anything. You can feel this kind of heat as well, if you hold your palm near a hot tumbler of tea without touching it, but a python can feel far weaker heat than that.
+
+Most spiders who make webs can't see well. They sit with their legs on the threads, and tiny slits and hairs on the legs feel the smallest shaking. So when a fly gets caught, the spider knows which way to run, and can often tell a fly from a leaf.
+- e.g. A mosquito net keeps her out, but she may still sit on it, because she can smell your breath through it.
+- e.g. Blow very softly on a garden spider's web from the side, without touching it, and see what the spider does.
 ### Why some people feel sick in a car or a boat · *debated*
-Many children feel sick reading in a moving car, or on a ferry. Nobody is completely sure why. The best-known idea is that the senses disagree. The ears feel the car turning and bumping. The eyes, looking at a book inside the car, see no movement at all. Another idea says the sickness comes from the body struggling to keep steady when the ground moves in an unfamiliar way. Both ideas agree on what helps: look out at the horizon, sit where the ride is smoothest, and get fresh air.
-- e.g. Reading a book in a car on the ghat road to Ooty makes many children feel sick.
-- e.g. Looking out of the front window at the road often helps.
+You're reading in the back of a car on a road full of bends, and after a while you feel sick. The book isn't doing it, and neither is your tummy. So what is? Scientists are not completely sure.
+
+Most of them think it happens because your senses disagree. The loops and crystals in your ears feel the car turning and bumping. But your eyes are on the book, and the book is moving along with you, so your eyes say that nothing is moving. The brain gets two messages that don't fit together, and somehow that makes you feel sick.
+
+Other scientists think it has more to do with keeping your body steady. In a car or on a boat, the floor moves in ways you aren't used to, so your muscles keep making small mistakes, and the sickness comes from that.
+
+The same things help, whichever idea is right. Look out at the road far ahead, or at the line where the sea meets the sky. Sit where it bumps least, and let in some fresh air. Put the book away, and tell a grown-up early.
+- e.g. Many people feel sick on the ghat road up to Ooty, and the driver hardly ever does. The driver is looking at the road.
 - e.g. Sailors often stop feeling seasick after a few days at sea.
-- **Sensory conflict idea (James Reason and others, 1970s):** The balance sense and the eyes send signals that do not match. The brain is confused by the mismatch, and the confusion makes you feel sick.
-- **Body-steadiness idea (Gary Riccio and Thomas Stoffregen, 1991):** Sickness comes when the body cannot keep itself steady in a new kind of moving place. People who sway more before the trip are more likely to feel sick.
+- **The senses disagree (James Reason and others, 1970s):** Your balance sense and your eyes send messages that don't fit together, and the brain's confusion makes you feel sick.
+- **The body can't stay steady (Gary Riccio and Thomas Stoffregen, 1991):** You feel sick when your body can't keep steady in a place that moves in a new way. Their evidence is that people who sway more before they get sick are more likely to get sick.
 ### How many senses are there? · *debated*
-Scientists do not agree on one number. It depends on how you count. If you count by kind of receptor, you find many: warmth, cold, pain, stretch, the three loops of the ear, the ear crystals, light, sound, the five basic tastes, many kinds of smell, and sensors that check your blood and your breath. If you count by what you experience, and put together the senses that feel alike, you get fewer. Some scientists say about 10, some say over 30.
-- e.g. Is touch one sense, or several, since light touch, vibration, warmth, cold and pain each have their own receptors?
-- e.g. Is balance one sense, or two, since the loops feel turning and the crystals feel tilting?
-- **Count by receptor:** Each kind of receptor is a separate sense, because each detects something different. This gives more than 20.
-- **Count by organ or experience:** Senses that feel alike, such as warmth and cold, are one sense. This gives about 10.
+So if it isn't five, how many is it? Scientists don't agree on a number, and it's because they don't all count in the same way.
+
+You could count every kind of receptor. Then warmth is one and cold is another, pain is one more, and stretch in the muscles, the loops in the ear, the crystals, and the receptors that check your blood all count too. People who count like this get more than 20, and some get more than 30.
+
+Or you could count by what it feels like to you. Warmth and cold are both about temperature, so you could call them one sense. Turning and tilting are both about balance, so that's one more. Then you get about 10.
+
+Neither way is a mistake. It's a bit like asking how many colours there are in a box of crayons, where light blue and dark blue may be two colours or one. How would you count?
+- e.g. Is touch one sense? Light touch, shaking and stretching of the skin each have their own receptors.
+- e.g. Is balance one sense or two? The loops feel turning, and the crystals feel tilting.
+- **Count by receptor:** Each kind of receptor notices something different, so each one is a sense. This gives more than 20.
+- **Count by what we feel:** If two things feel alike, such as warmth and cold, they belong to one sense. This gives about 10.
 
 ## Mostly agreed
-- People have many more than five senses, including balance, body position, warmth, cold, pain and senses inside the body. *How we know:* Scientists have found a separate kind of receptor for each, and people who lose one of them, through illness or a rare gene, lose that sense only.
-- The semicircular canals in the inner ear sense the head turning, and the ear crystals sense tilting and speeding up. *How we know:* In the 1820s, Pierre Flourens found that damaging the canals in pigeons upset their balance. Today doctors test the canals by watching the eyes after spinning or after warm or cool water is put in the ear.
-- The skin feels how fast heat flows in or out of it, so good conductors of heat feel colder or hotter than poor conductors at the same temperature. *How we know:* A thermometer shows a steel plate and a wooden board in the same room are at the same temperature. Yet ice melts faster on the steel, and the steel feels colder.
-- Pain protects the body, and people who have lost the sense of pain get injured far more often. *How we know:* Doctors have followed children born unable to feel pain, and people with leprosy whose nerves were damaged. Both get burns, cuts and broken bones without noticing.
-- Fish feel water movement through their lateral line, and prawns and crabs sense which way is down using grains in a balance pit. *How we know:* Fish with a blocked lateral line swim less well in a shoal. In 1893, Alois Kreidl gave freshly moulted shrimps iron filings (tiny bits of iron) instead of sand, and the shrimps tilted when he held a magnet near them.
+- People have many more senses than five. Balance, body position, warmth, cold, pain and the senses inside the body are some of them. *How we know:* Scientists have found separate receptors for each of these. There are people who have lost one of them, because of an illness or a rare gene, and still have the others.
+- The loops in the inner ear feel the head turning, and the crystals feel it tilting and speeding up. *How we know:* In the 1820s Pierre Flourens hurt the loops of pigeons, and the pigeons could no longer keep their balance. We wouldn't want to do that to pigeons today. Doctors now test the loops by watching a person's eyes after a turn.
+- Our skin feels how fast heat goes in or out. So at the same temperature, good conductors of heat feel colder or hotter than poor conductors. *How we know:* A thermometer shows the same number on a steel plate and a wooden board left in one room. The steel still feels colder, and ice melts faster on it.
+- Pain protects the body, and people who can't feel it get hurt far more often. *How we know:* Doctors have followed children born without pain, and people whose nerves were damaged by leprosy. Both get burns, cuts and broken bones without noticing.
+- Fish feel water moving with their lateral line, and prawns and crabs feel which way is down with grains in a balance pit. *How we know:* Fish whose lateral line was blocked found it harder to keep their place in a shoal. In 1893 Alois Kreidl gave shrimps tiny bits of iron in place of sand, and they tilted when he held a magnet near them.
 
 ## How we found out
-**Paul Brand, a surgeon, and Margaret Brand, an eye doctor, at the Christian Medical College, Vellore, The late 1940s to the 1960s.** For thousands of years, people believed that leprosy itself made fingers and toes rot and fall off. People with leprosy lost parts of their hands and feet, and many were pushed out of their towns. In the late 1940s, Paul Brand, a British surgeon at the Christian Medical College in Vellore, began to look closely. He noticed that his patients often hurt their hands while working, and did not seem to notice. He tested the hands of many patients. Their flesh was healthy, but the nerves had stopped carrying pain. So their hands were being hurt in daily life. A patient could hold a hot cooking pot, walk all day with a sharp stone in a shoe, or keep using a cut hand, and never notice it. The wounds got worse because nobody rested them. His wife, Margaret Brand, an eye doctor, found that the same thing harmed the eyes. Patients who could not feel their eyes did not blink enough to protect them. With soft shoes, careful habits and checking hands and feet every day, people with leprosy kept their fingers and toes. Leprosy can now be cured with medicines that are free in India.  
-*What people believed before:* People thought the disease itself ate away fingers and toes. Paul Brand showed that leprosy damages the nerves, so people stop feeling pain, and the injuries come from everyday use that nobody feels.
+**Paul Brand, a surgeon, and Margaret Brand, an eye doctor, at the Christian Medical College, Vellore, The late 1940s to the 1960s.** For thousands of years, people thought that leprosy made fingers and toes rot and fall off. Many people with leprosy were sent away from their villages, because others were afraid of catching it. In the late 1940s a surgeon called Paul Brand came to work at the Christian Medical College in Vellore, in Tamil Nadu. He noticed that his patients often had fresh cuts and burns on their hands and didn't seem to mind. So he looked closely at many hands. The flesh was healthy, and could heal like anyone else's. But the nerves no longer carried pain. People picked up hot pots, walked all day with a stone in the shoe and went on working with a cut hand, and nothing told them to stop. So the wounds got deeper, week after week. Margaret Brand, an eye doctor who was married to him, found that something like this was happening to eyes. People who couldn't feel their eyes getting dry didn't blink enough, and the eyes were damaged. The patients then did the hardest part themselves. They looked at their hands and feet every day, wore soft shoes and rested every small wound, and so they kept their fingers and toes. Today leprosy can be cured with medicines that are free in India.  
+*What people believed before:* People believed that the illness itself ate away the fingers and toes.
 
 ## Challenging perspectives
 - **People have exactly five senses.** (Aristotle, about 2,350 years ago, and many school books since; *rejected*)  
-  For: Each of the five best-known senses has an organ you can point to, so the list is easy to teach.  
-  Against: Balance, body position, warmth, cold and pain each have their own receptors. Anyone can test them, as you did in Spin and Stop, Find the Dot and the Ice Race.
+  For: Each of the five has a part of the body that you can point to, so the list is easy to teach and easy to remember.  
+  Against: Balance, body position, warmth, cold and pain have receptors of their own. You can test them yourself with your eyes shut, as you do in the Thumb Hunt.
 - **Metal is colder than wood.** (A very common idea, because metal feels colder; *rejected*)  
-  For: When you touch them, the steel really does feel colder than the wood.  
-  Against: Left in the same room, both reach the same temperature, as a thermometer shows. Ice melts faster on the steel, which could not happen if the steel were colder.
+  For: When you touch them, the metal really does feel colder.  
+  Against: If both have been in the same room for an hour, a thermometer shows the same number on both. And ice melts faster on the steel, which wouldn't happen if the steel were colder.
 - **Pain is bad, and life would be better without it.** (Many people, when they are hurting; *rejected*)  
-  For: Pain is unpleasant, and long-lasting pain from an illness can make life very hard.  
-  Against: People who have lost the sense of pain get badly hurt without knowing. Short, sharp pain is a warning that protects the body. Long-lasting pain is different and needs a doctor's help.
-- **Feeling dizzy means something is wrong with you.** (Some children, the first time they get dizzy; *rejected*)  
-  For: Dizziness feels strange and can make you fall.  
-  Against: Dizziness after spinning is your balance sense working correctly: the liquid in the loops keeps moving after you stop. Dizziness that comes for no reason, again and again, should be checked by a doctor.
+  For: Pain feels horrible, and pain that goes on for months can make life very hard.  
+  Against: People who can't feel pain get badly hurt without knowing it. Short pain is a warning. Pain that stays for a long time is different, and a doctor should help with it.
+- **If you feel dizzy, something is wrong with you.** (Some children, the first time they get dizzy; *rejected*)  
+  For: Being dizzy feels strange, and you can fall.  
+  Against: After spinning it's normal, because the flap in each loop of your ear needs some seconds to come upright. But if you get dizzy when you haven't been spinning, tell a grown-up, and a doctor should find out why.
+- **People can sense the Earth's magnetic field without knowing it.** (Joseph Kirschvink, Connie Wang and others, in California, 2019; *debated*)  
+  For: The Earth is like a weak, giant magnet, and some birds and turtles use it to find their way. In one laboratory test, when the scientists turned a weak magnetic field round people sitting in the dark, the brain waves of some of them changed.  
+  Against: The people themselves felt nothing at all. Nobody has found a receptor for it in people, and other laboratories still have to test whether they get the same result.
 
 ## Roots
-We have tested our balance, our body sense, warmth, cold and pain. Now we ask what these senses tell us about ourselves and the world.
+You've tested balance, body position, warmth and cold. What do these senses tell us about ourselves, and about the world?
 
-**Deep truth.** The steel plate felt colder than the wooden board, though both sat in one room all morning. Yet the ice melted faster on the steel. Steel carries heat fast, out of your hand and into the ice. So your skin feels heat moving in or out, not how hot a thing is.  
-*Habit it breaks:* We think our hand reads temperature like a thermometer, so whatever feels colder must be colder. But the skin reports the flow of heat through it. Two things at the same temperature can feel very different.  
-*Evidence:* In the Ice Race, the steel plate felt colder to the touch. The ice cube on the steel melted much faster than the one on the wooden board. Both had been in the same room for at least an hour, so both were at room temperature.
+**Deep truth.** The steel plate felt colder than the wooden board, though both had been in one room for an hour. But the ice melted faster on the steel, so the steel wasn't colder. Steel moves heat quickly, out of your hand or into the ice. So what your skin feels is heat moving, and not how hot or cold a thing is.  
+*Habit it breaks:* We think that our hand works like a thermometer, so if something feels colder, we're sure that it is colder. But the hand feels how fast heat goes in or out of the skin. Two things at the same temperature can feel quite different.  
+*Evidence:* In the Ice Race the steel plate felt colder. Then the ice cube on the steel melted much faster than the one on the wood. Both surfaces had been in the same room for at least an hour, so they were at the same temperature.
 
-- *who am i:* Heat is always moving between you and everything you touch, and your skin feels it moving.
-- *what is life:* A prawn uses sand from the sea floor to find down, and you use crystals your body made. Every living being builds senses for the life they live.
-- *what is this world:* The world is full of things that mosquitoes, fish and spiders sense and we cannot. What we feel is only part of what is there.
+- *who am i:* Heat is going in and out of you all the time, through everything you touch and through the air, and your skin feels it moving.
+- *what is life:* Prawns find out which way is down with sand from the sea floor, and you do it with crystals that your body made. Living beings have the senses that help them to live where they live.
+- *what is this world:* Mosquitoes, fish and spiders notice things that we can't. So there's more in the world than what we feel of it.
 
-Heat flows from warmer things to cooler things everywhere: from the Sun to the Earth, from hot tea to the air, from your hand to a steel plate. Your skin is part of that flow. When heat leaves your skin quickly, you feel cold. In the Ice Race, the same quick flow of heat through the steel melted the ice. So the cold feeling and the melting ice were two signs of one thing: heat moving.
+Heat goes from warmer things to cooler things everywhere, from the Sun to the Earth, from hot tea to the air, and from your hand to a steel plate. Your skin is one of the places it goes through. When it leaves your skin quickly, you feel cold. In the Ice Race the steel also brought heat quickly to the ice, and the ice melted. So the cold that you felt and the melting that you saw both came from heat moving fast through steel.
 
-- **Bhagavad Gita 2.14:** “मात्रास्पर्शास्तु कौन्तेय शीतोष्णसुखदुःखदाः। / आगमापायिनोऽनित्यास्तांस्तितिक्षस्व भारत।।” Krishna tells Arjuna that the touch of the senses with things brings cold and heat, pleasure and pain. These come and go, and do not last. He asks Arjuna to bear them steadily. (The Gita calls cold and heat a meeting of the senses with things. The Ice Race showed the same. The steel plate felt cold because heat was moving between your hand and the steel. The cold was in that meeting, and it changed when the meeting changed.)
-- **Satipatthana Sutta, Majjhima Nikaya 10:** “Puna caparaṁ, bhikkhave, bhikkhu gacchanto vā gacchāmī pajānāti, ṭhito vā ṭhitomhī pajānāti, nisinno vā nisinnomhī pajānāti, sayāno vā sayānomhī pajānāti.” The Buddha teaches that when walking, one knows 'I am walking'. When standing, sitting or lying down, one knows that too. One stays aware of the body as it moves. (Knowing how your body is placed, without looking, is the sense of body position. The Buddha asked people to notice this sense, which works quietly all day.)
-- Science (settled): Heat always flows from a warmer thing to a cooler thing, and it flows faster through metals than through wood, cloth or air.
-- Science (settled): Separate receptors in the skin detect cooling and warming. Some of them were found only in the last 30 years, and the work won the 2021 Nobel Prize.
-- Science (open): How signals from cold receptors become the feeling of cold is not known.
-- Other view, Many physiologists: Cold is just the name we give to signals from cold receptors. Saying the feeling is a meeting with the world adds nothing to the science of how heat flows and how nerves fire.
-- Practice, Feel the heat moving (3 min): Close your eyes. Rest one palm on a steel tumbler and the other on a wooden spoon or a cloth. Keep them still for one minute. Notice how the cold under the steel fades. Your skin is giving its warmth to the steel, and the steel is getting warmer. Now lift both hands, and breathe slowly three times. Which palm feels cooler now, the one that was on the steel or the one that was on the cloth?
-- Ask: Your skin feels heat moving, not temperature. After you spin, the room seems to turn. Is the room really turning? What does that feeling really show?
-- Ask: In Feel the heat moving, the steel tumbler took warmth from your palm until the cold feeling faded. Where does your warmth go when you touch things all day?
-- Ask: A prawn uses sand from outside their body to sense. Can something from outside you become part of how you sense?
+- **Bhagavad Gita 2.14:** “मात्रास्पर्शास्तु कौन्तेय शीतोष्णसुखदुःखदाः। / आगमापायिनोऽनित्यास्तांस्तितिक्षस्व भारत।।” Krishna tells Arjuna that when the senses touch things, they bring cold and heat, pleasure and pain. These come and go and don't last, and he asks Arjuna to bear them. (Here cold and heat are said to come from the senses touching things. That fits with the Ice Race. The plate by itself wasn't any colder than the board. You felt the cold when your warm hand touched the steel and heat began to move, and after a while the feeling faded.)
+- **Satipatthana Sutta, Majjhima Nikaya 10:** “Puna caparaṁ, bhikkhave, bhikkhu gacchanto vā gacchāmī pajānāti, ṭhito vā ṭhitomhī pajānāti, nisinno vā nisinnomhī pajānāti, sayāno vā sayānomhī pajānāti.” The Buddha teaches that when you're walking, you can know 'I am walking'. When you're standing, sitting or lying down, you can know that too. (How can you know it with your eyes shut? Through your body-position sense and your balance. They work all day, and we hardly ever notice them. The Buddha asked people to notice.)
+- Science (settled): Heat goes from a warmer thing to a cooler one, and it goes faster through metals than through wood, cloth or air.
+- Science (settled): The skin has separate receptors for getting colder and getting warmer. Some of them were found only in the last 30 years, and that work was given the Nobel Prize in 2021.
+- Science (open): Nobody knows how the signals from cold receptors become the feeling of cold.
+- Other view, Many physiologists: Cold is simply our name for the signals from cold receptors. We can explain heat and nerves completely without saying that the feeling happens 'between' us and the world.
+- Practice, Feel the heat moving (3 min): Close your eyes. Put one palm on a steel tumbler and the other on a folded cloth, and keep them there for one minute. Notice how cold the steel is at first, and how the cold slowly fades. Your hand is giving heat to the steel, and the steel is getting warmer. Now lift both hands and take three slow breaths. Which palm feels cooler now?
+- Ask: Your skin feels heat moving, and not how hot a thing is. And when you've stopped spinning, you feel a turning that isn't there. What else might you be feeling differently from how it is?
+- Ask: When you held the steel tumbler, heat went out of your palm until the cold faded. Where does your heat go when you touch things all day?
+- Ask: Prawns use sand from outside their bodies to find out which way is down. Can something from outside you become part of how you sense?
 
 ## Deep and big questions
-- *deep:* In the Ice Race, your skin said the steel plate was colder than the wooden board. But the ice melted faster on the steel, so the steel was not colder. When a sense and a test disagree, which one tells you the truth? (hint: Think about what each one really measured: the heat leaving your hand, or the temperature of the plate.)
-- *deep:* When you stop spinning, the room seems to turn. Where is that turning: in the room, in your ears, or in your mind? (hint: Think about the liquid that keeps swirling in the loops, and what your brain does with the signal.)
-- *big:* A prawn feels which way is down using sand grains they picked up. Is the sand part of the prawn? (hint: The sand came from the sea floor, and it does a job inside the prawn's body.)
-- *big:* A fish feels the water move, and a mosquito senses your breath. What might be all around us that no person can sense? (hint: Think of all the senses people lack, and what each one picks up.)
-- *big:* Pain hurts, but it keeps us safe. Can something unpleasant also be a kind of care? (hint: Think about the children and adults who could not feel pain, and what happened to their hands and feet.)
-- *deep:* You feel your hand even with your eyes shut. How do you know a hand is yours? (hint: Think about the stretch sensors in your muscles and the signals they send all the time.)
+- *deep:* In the Ice Race, your hand said that the steel plate was colder than the wood. The ice said that it wasn't. When a sense and a test disagree, which one is telling you the truth? (hint: What did each of them really measure? One of them was about your hand, and the other was about the plate.)
+- *deep:* You've stopped spinning, and the room seems to go round. Where is that turning happening: in the room, in your ears or in your mind? (hint: Think of the bent flap in your ear, and then of what your brain does with its signal.)
+- *big:* Prawns feel which way is down with sand that they picked up from the sea floor. Is the sand part of the prawn? (hint: It came from outside, but it's doing a job inside their bodies. What about the food you ate yesterday?)
+- *big:* Fish feel the water move, and mosquitoes can smell your breath. What might be all around us right now that no person can sense? (hint: Think about what each animal notices that you can't. Could there be things that no animal has ever noticed?)
+- *big:* Pain hurts, and it also keeps us safe. Can something unpleasant be a kind of care? (hint: Think of the people who couldn't feel pain, and what happened to their hands and feet.)
+- *deep:* You can feel your hand even when your eyes are shut. How do you know that it's yours? (hint: Think of all the signals coming from your muscles and joints. Would a hand that sends no signals still feel like yours?)
 
 ## Story: The Prawn Who Picked Up Sand
-*The story is made up, and the people in it are not real. The science is true: prawns and shrimps keep sand grains in a balance pit at the base of their short feelers, lose them when they moult and pick up new ones. Alois Kreidl's iron filings test was done in Austria in 1893. Looking at the horizon helps many people with seasickness, though not everyone.*
+*The story is made up, and so are the people in it, except Alois Kreidl. The science is true: prawns and shrimps keep sand grains in balance pits at the bottom of their short feelers, lose them when they moult and put in new ones. Kreidl did his test with iron in Austria in 1893. Looking at the horizon helps many people who feel seasick, but not everyone.*
 
-The ferry from Ernakulam to Vypin was crowded and loud. Arjun was eight, and he had been looking forward to this trip all week. His aunt, Reshma Chechi, studied prawns at a laboratory on the island. Today she was taking him to see them.
+The ferry from Ernakulam to Vypin was crowded and noisy. Arjun was eight, and he had been waiting for this trip all week. His aunt, Reshma Chechi, studied prawns at a laboratory on the island. Today she was taking him to see them.
 
-But the ferry rocked. Arjun had brought his comic, and he was reading it on the bench. After a few pages his tummy began to feel strange. His mouth filled with spit. His forehead was cold and damp.
+The ferry rocked. Arjun was sitting on the bench, reading the comic he had brought, and after a few pages his tummy began to feel strange. There was too much spit in his mouth, and his forehead was cold and damp.
 
 "Chechi," he said, "I think I'm going to be sick."
 
-Reshma Chechi took the comic gently out of his hands. "Look out there," she said, and pointed at the line where the grey water met the sky. "Keep your eyes on that line. Breathe slowly."
+Reshma Chechi took the comic out of his hands. "Look out there," she said, and pointed at the line where the grey water met the sky. "Keep looking at that line, and breathe slowly."
 
-Arjun looked. The ferry went up and down, and the far line stayed still. Slowly, his tummy settled.
+Arjun looked. The ferry went up and down, but the far line stayed where it was, and after a while his tummy felt better.
 
 "Why did that help?" he asked.
 
-"Inside your ears you have balance organs," his aunt said. "They felt the boat rocking. But your eyes were on the comic, which was rocking with you. So your eyes said 'nothing is moving', and your ears said 'everything is moving'. Many scientists think that kind of disagreement is what makes people feel sick. When you looked at the horizon, your eyes saw the rocking too. Your eyes and ears agreed again."
+"Inside your ears you have balance organs," his aunt said. "They felt the boat rocking. But you were looking at the comic, and the comic was rocking along with you, so your eyes said that nothing was moving. Many scientists think people feel sick when their ears and eyes disagree like that. Then you looked at the horizon, that far line, and your eyes could see the rocking too. So now they agreed."
 
-At the lab there were long rows of glass tanks, bubbling softly. Reshma Chechi led him to one with sand at the bottom. Small, see-through prawns hung in the water, their long feelers waving.
+At the lab there were long rows of glass tanks with air bubbling through them. Reshma Chechi led him to one with sand at the bottom. Small, see-through prawns hung in the water, their long feelers waving.
 
 "Look at that one," she said. In the corner of the tank lay something that looked like a whole prawn, but empty and thin as paper.
 
-"Is it dead?" Arjun whispered.
+"Is that prawn dead?" Arjun whispered.
 
-"That is a shell," she said. "A prawn's shell does not grow. So when a prawn gets too big, they wriggle out of the old shell and grow a new one. This is called moulting. The prawn who left that shell is over there, soft and new."
+"That's only a shell," she said. "A prawn's shell can't grow. So when prawns get too big for the old one, they wriggle out of it, and the new shell underneath is soft at first and then gets hard. We call it moulting. The prawn who left that shell is over there."
 
-She pointed at a prawn near the sand. The prawn was tilting oddly, leaning to one side, then the other.
+She pointed at a prawn near the sand. She was leaning to one side, and then to the other.
 
 "Why is she wobbling?" asked Arjun.
 
-"Because she has lost her balance stones," said his aunt. "At the base of a prawn's short feelers there is a tiny pit. Inside it are hairs, and on the hairs sit a few grains of sand. When the prawn tips, the grains roll and press on the hairs. That tells her which way is down. But the pit is part of the shell. When she moulted, the old pit went away with the old shell, sand and all."
+"Because she has lost her sand," said his aunt. "At the bottom of each short feeler, a prawn has a tiny pit with hairs in it, and a few grains of sand lie on the hairs. When she tips over to one side, the grains press on the hairs on that side, and that's how she knows which way is down. But the lining of the pit is part of the shell. So when she moulted, it came off with the old shell, and the sand went with it."
 
-"So how does she get new ones?"
+"So how does she get new sand?"
 
 "Watch."
 
-The prawn dipped her head to the sand. Her tiny front legs moved quickly, picking at the grains. A few minutes later she was swimming straight and steady.
+The prawn dipped her head to the sand. Her tiny front legs moved quickly, picking up grains. Some time later, when they came back to the tank, she was swimming straight.
 
 Arjun's mouth fell open. "She put sand in her own head!"
 
-Reshma Chechi laughed. "More or less. In 1893, a scientist in Austria called Alois Kreidl had a clever idea. He put freshly moulted shrimps in a tank with no sand at all, only tiny bits of iron, called iron filings. The shrimps picked up the iron and put it in their balance pits. Then Kreidl held a magnet above them."
+Reshma Chechi laughed. "She did, more or less. And in 1893 a scientist in Austria, Alois Kreidl, used that to test what the pits are for. He put shrimps who had just moulted in a tank with no sand, only tiny bits of iron. So they put iron in their pits. Then he held a magnet near them, on one side."
 
 "What happened?"
 
-"The magnet pulled the iron towards it. So the shrimps felt as if down had moved, and they tipped over to one side."
+"The magnet pulled the iron, so the iron pressed on the hairs on that side. To the shrimps it felt as if down had moved, and they tilted their bodies to match."
 
 Arjun laughed out loud. Then he stopped. "Chechi, I don't have sand in my ears. Do I?"
 
-"Not sand," said his aunt. "But very close. In each of your inner ears there are two little pouches. They hold thousands of tiny crystals, made of the same stuff as chalk and seashells. They rest on a jelly, on top of hairs. When you tilt your head, the crystals slide a little, and the hairs tell your brain. Your body made those crystals itself. The prawn borrows hers from the sea floor."
+"Not sand," said his aunt. "But very close. In each of your inner ears there are two little pouches. They hold thousands of tiny crystals, made of the same stuff as chalk and seashells, lying on a layer of jelly with hairs under it. When you tilt your head, the crystals slide a little and the hairs bend. Your body made those crystals by itself, and the prawn has to find hers on the sea floor."
 
 "And the rocking on the ferry?"
 
-"That is a different part. You also have three tiny loops full of liquid in each ear. They feel your head turning, and the boat kept turning you this way and that."
+"The crystals feel some of that, when the boat goes up and down. And you also have three tiny loops full of liquid in each ear, which feel your head turning. The boat kept turning you a little, this way and that."
 
-On the ferry home, the sun was low and orange. The ferry rocked just as much as before. Arjun did not open his comic. He sat at the rail and kept his eyes on the line where the water met the sky.
+On the ferry home, the sun was low and orange, and the ferry rocked just as much as before. This time Arjun left his comic in the bag. He sat by the rail and looked at the line where the water met the sky.
 
-He tilted his head slowly to one side, and then to the other. He imagined thousands of tiny crystals sliding on their jelly, and the hairs underneath sending their signals.
+He tilted his head slowly to one side, and then to the other. He thought about the thousands of crystals inside his ears, sliding a little each time.
 
 "Chechi," he said, "the prawn and I are doing the same thing."
 
-"Yes," said Reshma Chechi. "With different stones."
+"Yes," said Reshma Chechi. "Only, your stones are your own."
 
-**For the parent:** For the parent: balance comes from something heavy resting on sensing hairs. When the head tips, gravity pulls the heavy bits, they press on the hairs, and the brain knows which way is down. A prawn uses grains of sand. People use tiny crystals of calcium carbonate made by the body. Seasickness is not fully understood, but the best-known idea is that the eyes and the balance sense disagree, and looking at the horizon helps them agree.
+**For the parent:** For the parent: prawns and people find out which way is down in the same way. Something heavy lies on hairs, gravity pulls it to the low side, and the bent hairs send a signal. Prawns use grains of sand, and we use tiny crystals that our own bodies make. Scientists don't fully understand seasickness. Most of them think it comes from the eyes and the balance sense disagreeing, and looking at the horizon helps many people.
 
-- Ask: Why did Arjun feel sick while reading his comic on the ferry?
+- Ask: Why did Arjun feel sick while he was reading on the ferry?
 - Ask: Why did the prawn wobble after she moulted?
-- Ask: What did the shrimps do when Alois Kreidl held a magnet above them? Why?
-- Ask: What is in your own ears that does the same job as the prawn's sand?
-- Ask: Arjun said he and the prawn were doing the same thing. Do you agree? What is the same, and what is different?
+- Ask: What did the shrimps do when Alois Kreidl held a magnet near them? Why did they do that?
+- Ask: What do you have in your own ears that does the same job as the prawn's sand?
+- Ask: Arjun said that he and the prawn were doing the same thing. Do you agree? What is the same, and what is different?
 
 ## Games
 ### g1 · Animal Sense Trios: problem, sense, animal (20 min)
-- **rules:** Cut out the 24 cards. Lay them all face up in rows. Keep the answer sheet face down.; On your turn, choose an animal card. Then pick the problem card and the sense card that go with it.; Say aloud how the sense solves the problem. Then turn the answer sheet over and check. If the three belong together, keep them and score 1 point. If not, put the three cards back.; If you are stuck, read one problem card aloud and guess the sense before you look for the animal.; When all 24 cards are taken, the player with the most trios wins. If it is a tie, both win.; Playing alone, time yourself making all 8 trios. Then explain each one aloud.
-- **Printable cards: 24 cards: 8 animals, 8 problems, 8 senses:** ANIMAL: Sardine (mathi) [picture]; ANIMAL: Prawn [picture]; ANIMAL: Female mosquito [picture]; ANIMAL: Python [picture]; ANIMAL: Spider [picture]; ANIMAL: Cat [picture]; ANIMAL: Bat [picture]; ANIMAL: You; PROBLEM: Swims in a big shoal and must turn with the others without bumping, even at night; PROBLEM: Lives in dark, moving water and must know which way is up; PROBLEM: Needs blood to make her eggs, and must find someone in the dark; PROBLEM: Hunts rats at night, when nothing can be seen; PROBLEM: Sees very little, but must know where an insect is caught in the web; PROBLEM: Hunts in the dark and squeezes through narrow gaps; PROBLEM: Catches flying insects in the dark; PROBLEM: Must stay upright while walking, running and climbing stairs; SENSE: Lateral line, sensors along each side that feel the water move; SENSE: Sand grains in a balance pit at the base of the short feelers; SENSE: Smells the carbon dioxide in breath from metres away, then feels warmth; SENSE: Pits along the lips that sense the heat of a warm body; SENSE: Sensors on the legs that feel each shake of the web; SENSE: Whiskers that feel air moving and touch things before the body does; SENSE: Echolocation: makes high calls and listens to the echoes; SENSE: Balance loops and ear crystals in the inner ear
-- **Printable answer sheet: Answer sheet for the trios (keep it face down):** Sardine: turning with the shoal; lateral line; Prawn: knowing which way is up; sand grains in a balance pit; Female mosquito: finding someone to bite in the dark; smells breath, then feels warmth; Python: hunting rats at night; heat pits on the lips; Spider: knowing where an insect is caught; sensors on the legs; Cat: hunting and squeezing through gaps in the dark; whiskers; Bat: catching insects in the dark; echolocation; You: staying upright; balance loops and ear crystals
+- **rules:** Cut out the 24 cards and lay them all face up in rows. There are 8 animal cards, 8 problem cards and 8 sense cards. Keep the answer sheet face down.; On your turn, choose an animal card. Then find the problem that this animal has, and the sense that helps with it. These three cards are called a trio.; Say aloud how the sense helps with the problem. Then turn over the answer sheet and check that animal's line. If all three cards are right, keep them and write 1 point. If not, put all three back.; If you get stuck, start from a problem card. Read it aloud, and think which sense could help with that.; The game ends when all 24 cards are taken. The player with the most trios wins, and if two have the same number, both win.; If you're playing alone, see how long you take to make all 8 trios. Then explain each one aloud.
+- **Printable cards: 24 cards: 8 animals, 8 problems, 8 senses:** ANIMAL: Mackerel (bangda) [picture]; ANIMAL: Prawn [picture]; ANIMAL: Female mosquito [picture]; ANIMAL: Python [picture]; ANIMAL: Spider [picture]; ANIMAL: Cat [picture]; ANIMAL: Bat [picture]; ANIMAL: You; PROBLEM: Swims in a big shoal and must turn with the others without bumping, even at night; PROBLEM: Lives in dark, moving water and must know which way is up; PROBLEM: Needs blood to make her eggs, and must find someone in the dark; PROBLEM: Hunts rats at night, when nothing can be seen; PROBLEM: Sees very little, but must know where an insect is caught in the web; PROBLEM: Hunts in the dark and squeezes through narrow gaps; PROBLEM: Catches flying insects in the dark; PROBLEM: Must stay upright while walking, running and climbing stairs; SENSE: Lateral line, sensors along each side that feel the water move; SENSE: Sand grains in a balance pit at the base of the short feelers; SENSE: Smells the carbon dioxide in breath from metres away, then feels warmth; SENSE: Pits along the lips that sense the heat of a warm body; SENSE: Sensors on the legs that feel each shake of the web; SENSE: Whiskers that feel air moving and touch things before the body does; SENSE: Echolocation: makes high calls and listens to the echoes; SENSE: Balance loops and ear crystals in the inner ear
+- **Printable answer sheet: Answer sheet for the trios (keep it face down):** Mackerel: turning with the shoal; lateral line; Prawn: knowing which way is up; sand grains in a balance pit; Female mosquito: finding someone to bite in the dark; smells breath, then feels warmth; Python: hunting rats at night; heat pits on the lips; Spider: knowing where an insect is caught; sensors on the legs; Cat: hunting and squeezing through gaps in the dark; whiskers; Bat: catching insects in the dark; echolocation; You: staying upright; balance loops and ear crystals
 - **Printable score sheet: Score sheet:** Player name; Trios collected; Reasons given
 - **s1 (3 min)**  
-  *Parent does:* Cut out the cards and lay them face up in rows. Keep the answer sheet face down.  
-  *Parent says:* Every animal has a problem in their life, and a sense that helps. Let's find the trios.  
-  *Child mode:* Lay the cards face up. Pick an animal. Find the problem and the sense that go with that animal.
+  *Parent does:* Cut out the 24 cards together and lay them face up in rows. Keep the answer sheet face down.  
+  *Parent says:* Each animal here has a problem, and a sense that helps with it. Can you find the three cards that go together?  
+  *Child mode:* Lay all 24 cards face up in rows. There are animal cards, problem cards and sense cards. Your job is to find three that belong together: an animal, the problem that animal has, and the sense that helps with it. The player who finds the most trios wins.
 - **s2 (14 min)**  
-  *Parent does:* Play the game by the rules. Each time someone makes a trio, ask how the sense solves the problem.  
-  *Parent says:* You found a trio. How does the sense solve the animal's problem?  
-  *Child mode:* Hold up your trio. Tell what the animal's problem is.
-  - Ask: How does the lateral line help a sardine? (good: They feel the water move when the other fish turn, so they turn too.; They can feel a hunter coming in the dark.)
+  *Parent does:* Take turns. Each time someone makes a trio, ask how the sense helps, and then check the answer sheet.  
+  *Parent says:* You've found a trio. How does the sense help with the problem?  
+  *Child mode:* Take turns. Choose an animal, find the problem and the sense, and hold up all three. Say how the sense helps with the problem, and then check the answer sheet. If you're right, keep the trio and write 1 point. If not, put the three cards back.
+  - Ask: How does the lateral line help a mackerel? (good: She can feel the water move when the others turn, so she turns too.; She can feel a hunter coming in the dark.)
 - **s3 (3 min)**  
-  *Parent does:* At the end, pick one trio and talk about it.  
-  *Parent says:* Pick one trio. What would happen to that animal if they lost that sense?  
-  *Child mode:* Pick one trio. Imagine that animal without their sense.
-  - Note: A good answer says the animal could not solve their problem. For example, a prawn without sand grains would not know which way is up, and a python could not find a rat in the dark.
-  - Check: A female mosquito finds people in a dark room. Which sense helps her most? → **Smelling the carbon dioxide in breath**
+  *Parent does:* When all the cards are taken, count the trios. Then choose one trio and talk about it.  
+  *Parent says:* Choose one of your trios. What would happen to that animal if the sense stopped working?  
+  *Child mode:* Count your trios. Then choose one, and think what would happen to that animal if the sense stopped working.
+  - Note: A good answer goes back to the problem. Without sand in the pits, a prawn wouldn't know which way is up. A python couldn't find a rat in the dark.
+  - Check: It's dark. Which sense helps a female mosquito to find a person from several metres away? → **Smelling the carbon dioxide in breath**
 ### g2 · Which Sense Told You? (15 min)
-- **rules:** Each player has the 5 sense cards in their hand. Shuffle the moment cards and stack them with the moment side up.; One player is the reader. The reader reads the top moment card aloud, but keeps the back hidden.; Everyone except the reader holds up the sense card they think noticed it.; The reader turns the card over. Each right card scores 1 point. Some moments use two senses, so two cards held up together can both score.; If people disagree, each one gives a reason. A good reason scores 1 extra point.; Pass the reader job on after each card. When the stack is finished, the player with the most points wins.; Playing alone, read each card, choose a sense, then turn it over and check.
+- **rules:** Each player holds 5 sense cards: balance, body position, warm and cold, pain, and inside senses. Shuffle the 16 moment cards and stack them with the moment on top and the answer underneath.; One player is the reader. The reader reads the top card aloud and doesn't show the back.; Everyone else holds up the sense that they think noticed it.; The reader turns the card over and reads the answer. If you held up the right card, you get 1 point. Some moments use two senses, so you may hold up two cards, and each right one gets a point.; If you don't agree with the answer, say why. If the others think it's a good reason, you get 1 more point.; After each card, the next player becomes the reader. When the cards are finished, the player with the most points wins.; If you're playing alone, read a card, choose a sense, and then turn the card over to check.
 - **Printable cards: 5 sense cards (print this page once for each player):** BALANCE; BODY POSITION; WARM AND COLD; PAIN; INSIDE SENSES
 - **Printable cards: 16 moment cards:** You feel the lift start to go up. (back: Balance) [picture]; You scratch your back in the dark. (back: Body position) [picture]; The bathroom tiles feel cold under your feet. (back: Warm and cold) [picture]; A thorn pricks your finger as you pick a flower. (back: Pain); Your tummy rumbles before lunch. (back: Inside senses) [picture]; The boat rocks on the river at Guwahati and you hold the side. (back: Balance); You put a spoon of curd rice in your mouth without looking. (back: Body position); The steel railing is hot in the afternoon sun. (back: Warm and cold); You bite your tongue by mistake. (back: Pain) [picture]; You are thirsty after playing in the sun. (back: Inside senses) [picture]; You stand on one foot to put on a sock. (back: Balance and body position); Your leg 'falls asleep' after sitting cross-legged. (back: Body position) [picture]; A peppermint sweet makes your breath feel cool. (back: Warm and cold) [picture]; Your heart thumps after running up the stairs. (back: Inside senses) [picture]; You pull your hand back from a hot tawa. (back: Pain, and a reflex); You lean into the bend when the bus turns. (back: Balance)
 - **Printable score sheet: Score sheet:** Player name; Points
 - **s1 (2 min)**  
-  *Parent does:* Give each player the 5 sense cards. Shuffle the moment cards and stack them.  
-  *Parent says:* I will read a moment. Hold up the sense that noticed it.  
-  *Child mode:* Hold your 5 sense cards. Listen to the moment. Which sense noticed it?
+  *Parent does:* Give each player the 5 sense cards. Shuffle the moment cards and stack them with the answers underneath.  
+  *Parent says:* I'll read out a moment. You hold up the sense that noticed it.  
+  *Know this first:* Balance notices turning, tilting and speeding up. Body position tells you where your arms and legs are. Warm and cold is about your skin getting warmer or colder. Pain warns you that something is hurting you. Inside senses are messages from inside you, such as hunger.  
+  *Child mode:* Take your 5 sense cards and hold them so that you can see them all. One person will read out a moment from an ordinary day, and you hold up the sense that noticed it. Each right card gets 1 point, and the most points wins.
 - **s2 (11 min)**  
-  *Parent does:* Read the moment cards one by one. Score them.  
-  *Parent says:* 'You lean into the bend when the bus turns.' Which sense?  
-  *Child mode:* Listen. Hold up a sense card. Were you right?
-  - Ask: Why is 'my leg fell asleep' about body position? (good: Because I have lost the feeling of where my leg is.; Because the leg stops sending its signals to the brain.)
+  *Parent does:* Read the cards one by one, and change the reader after each card. Write the points.  
+  *Parent says:* 'You lean into the bend when the bus turns.' Which sense noticed that?  
+  *Child mode:* Listen to the moment and hold up a sense card. If you think two senses noticed it, hold up two. Then the reader turns the card over. You get 1 point for each right card.
+  - Ask: Why does 'my leg fell asleep' belong to body position? (good: Because I can't feel where my leg is.; Because my leg has stopped sending signals to my brain.)
 - **s3 (2 min)**  
-  *Parent does:* Add up the points.  
-  *Parent says:* Which moments used two senses at once? Why did each one need both?  
-  *Child mode:* Add up your points. Who has the most?
-  - Note: Standing on one foot to put on a sock uses balance and body position. Pulling your hand back from a hot tawa uses pain, and a reflex.
-  - Check: You feel the lift start to go up, though the doors are shut. Which sense noticed? → **Balance**
+  *Parent does:* Add up the points, and talk about the moments that used two senses.  
+  *Parent says:* Which moments used two senses together? Why did they need both?  
+  *Child mode:* Add up your points. Then look through the cards for a moment that used two senses. Why did it need both?
+  - Note: To put on a sock while you stand on one foot, you need balance so that you don't fall, and body position so that you know where the lifted foot is. When your hand jumps back from a hot tawa, pain receptors notice the heat, and the quick pulling away is called a reflex.
+  - Check: You feel the lift start to go up, and the doors are shut. Which sense noticed? → **Balance**
 
 ## Experiments
 ### e1 · The Ice Race: steel feels colder than wood, so does ice last longer on it? (30 min)
-- **question:** A steel plate feels colder than a wooden board. If we put an ice cube on each, which one melts first?
-- **predict:** Touch the steel plate and the wooden board. Which feels colder? Now guess: on which one will the ice cube melt first? Why do you think so?
-- **fair test:** Leave both surfaces in the same room for at least an hour, out of the sun and away from the fan, so they reach the same temperature. Use two ice cubes of the same size from the same tray. Put them down at the same moment. Only the surface changes. A thin steel plate and a thick board are not exactly alike. So the test tells you about this plate and this board, not about all steel and all wood.
-- **record:** Fill in the table. Then take a photo of the two cubes after 10 minutes, or draw them. Say which puddle was bigger.
+- **question:** A steel plate feels colder than a wooden board. If we put an ice cube on each of them, which one melts first?
+- **predict:** Put your hand on the steel plate and then on the wooden board. Which feels colder? Now guess which ice cube will melt first, and say why you think so.
+- **fair test:** We want only one thing to be different, which is what the ice is standing on. So both things stay in the same room for at least an hour, away from the sun and the fan, until they're at the same temperature. The two ice cubes are the same size, from the same tray, and we put them down at the same moment. The plate is thinner than the board, though, and that's a difference we can't take away. So the result is about this plate and this board, and we can't be sure about all steel and all wood.
+- **record:** Fill in the table while you watch. After 10 minutes, take a photo of the two cubes or draw them, and write which puddle was bigger.
 - **results table:** Surface | How it felt to my hand | My guess: melts first or last? | After 5 minutes | After 10 minutes | After 15 minutes | Which melted first?
 - **s1 (4 min)**  
-  *Parent does:* 1. An hour before, put the steel plate and the wooden board side by side on a table. 2. Keep them out of the sun and away from the fan. 3. Now your child presses one palm flat on each for 5 seconds.  
-  *Parent says:* The steel plate and the wooden board have been sitting in the same room for an hour. Put one hand flat on each. Which one feels colder?  
-  *Child mode:* Put one hand on the steel and the other on the wood. Keep them there for 5 seconds. Feel the difference.
-  - Ask: Does the steel or the wood feel colder? Do you think it really is colder? (good: The steel feels colder.; The steel is colder.; I am not sure, they have been in the same room.)
-  - Note: Almost everyone says the steel feels colder. Accept whatever your child says about why. Do not explain yet.
+  *Parent does:* 1. An hour before, put the plate and the board next to each other on a table, away from the sun and the fan. 2. Now your child presses one palm flat on each for 5 seconds.  
+  *Parent says:* These two have been next to each other for an hour. Put one hand flat on each. Which one feels colder?  
+  *Child mode:* The steel plate and the wooden board have been next to each other in the same room for an hour. Put one hand flat on the steel and the other flat on the wood, and keep them there for 5 seconds. Which one feels colder? Write it in the table.
+  - Ask: Which feels colder? Do you think it really is colder? (good: The steel feels colder.; I think the steel is colder.; I'm not sure, because they've been in the same room.)
+  - Note: Almost everyone says that the steel feels colder. Listen to your child's reason and don't correct it yet, because the ice will test it.
 - **s2 (3 min)**  
-  *Parent does:* Ask for a guess and a reason. Write both in the table.  
-  *Parent says:* Now we will put one ice cube on the steel plate and one on the wooden board. On which one will the ice melt first? Why do you think so?  
-  *Child mode:* One ice cube goes on the steel plate and one on the wooden board. Which one will melt first? Why?
-  - Note: Many children say the ice will last longer on the steel, because the steel feels colder. That is a good guess with a good reason. Let the test answer it.
+  *Parent does:* Ask for a guess and a reason, and write both in the table.  
+  *Parent says:* We'll put one ice cube on the steel and one on the wood. Which will melt first? Why do you think so?  
+  *Child mode:* Soon one ice cube will go on the steel plate and one on the wooden board. Which cube do you think will melt first? Write your guess in the table, and say why you think so.
+  - Note: Many children say that the ice will last longer on the steel, because steel feels colder. That's a good guess with a good reason behind it, so let the test answer it.
 - **s3 (16 min)**  
-  *Parent does:* 1. Take two ice cubes from the same tray. 2. Put one in the middle of the plate and one in the middle of the board, at the same moment. 3. Look every 5 minutes. 4. Write what you see each time.  
-  *Parent says:* Both cubes go down together. Now we watch. Every 5 minutes, tell me how big each cube is and how big its puddle is.  
-  *Child mode:* Put both cubes down at the same time. Look every 5 minutes. Which cube is getting smaller faster?
-  - Note: Expect a clear difference within 10 to 15 minutes: the cube on the steel is smaller and sits in a bigger puddle, while the cube on the wood is still bigger. The exact times depend on how warm your room is. A thin steel thali gives a smaller difference than a thick piece of metal. If the difference is small, add a third cube on an aluminium vessel or lid, which carries heat even faster than steel. While you wait, you can play a round of Which Sense Told You?, but do not explain the result yet. If the two cubes melt at about the same time, write that down: the plate may have been warmer, or in the sun.
-  - Check: The ice on the steel plate melted first. The steel had felt colder. What does this tell you? → **The steel was not really colder than the wood**
+  *Parent does:* 1. Take two ice cubes from the same tray. 2. Put one in the middle of the plate and one in the middle of the board, at the same moment. 3. Look every 5 minutes, and write what you see.  
+  *Parent says:* Both go down together, now. Every 5 minutes, tell me how big each cube is and how big its puddle is.  
+  *Child mode:* Take two ice cubes of the same size. Put one in the middle of the steel plate and one in the middle of the wooden board, at the same moment, and start the clock. Look at them after 5, 10 and 15 minutes. Each time, write how big each cube is and how big its puddle is.
+  - Tried it? See why: The cube on the steel usually melts first. If the steel were really colder than the wood, the ice on it would have lasted longer. So the steel can't be colder. It only feels colder.
+  - Note: You should see a clear difference in 10 to 15 minutes, and how soon depends on how warm the room is. A thin steel plate shows a smaller difference than thick metal. If you can't see much difference, put a third cube on an aluminium vessel or lid. If both cubes melt together, write that down. Perhaps one surface had been in the sun, or near the stove. While you wait, you can play Which Sense Told You?
+  - Check: The ice on the steel melted first, though the steel had felt colder. What does that tell you? → **The steel wasn't really colder than the wood**
 - **s4 (2 min)**  
-  *Parent does:* Touch the steel plate where the ice was, and the wooden board where its ice was.  
-  *Parent says:* Touch the steel under the puddle. Now touch the wood under its cube. What do you feel now?  
-  *Child mode:* Touch the steel, then the wood. Is the cold only under the ice, or all around it?
-  - Note: The steel feels icy all around the puddle, because it gave its heat to the ice. The wood is cold only right under the cube. Heat moves through steel quickly, and through wood slowly.
+  *Parent does:* Touch the steel a few centimetres from the cube, and then the wood at the same distance from its cube.  
+  *Parent says:* Touch the steel a little way from the ice. Now do the same on the wood. What do you notice?  
+  *Child mode:* Touch the steel plate close to the ice, and then a little further away, about as far as your finger is long. Now do the same on the wooden board. On which one has the cold spread further?
+  - Tried it? See why: The steel is cold even some way from the ice, and the wood is cold only right beside it. Heat moves quickly through steel. So heat came to the ice from the whole plate, and that left the whole plate colder. In wood, heat moves slowly, so only the wood next to the ice gave its heat away.
+  - Note: If all the ice on the steel has gone, touch the plate near the puddle.
 - **s5 (5 min)**  
-  *Parent does:* Ask your child to say or write three things: what they think, what they saw, and why they think it happened.  
-  *Parent says:* Tell me three things. What do you think now? What did you see that shows it? And why did it happen?  
-  *Child mode:* Say or write three things: what you think, what you saw, and why it happened.
-  - Note: This is called claim, evidence and reasoning. A strong answer: What I think: the steel was not colder than the wood, it only felt colder. What I saw: the ice melted faster on the steel. Why: steel carries heat fast. It takes heat out of my hand fast, so it feels cold. It gives heat to the ice fast, so the ice melts. My skin feels heat leaving, not the temperature.
+  *Parent does:* Ask your child to say or write three things: what they think now, what they saw, and why it happened.  
+  *Parent says:* What do you think now? What did you see that makes you think so? And why did it happen?  
+  *Child mode:* Say or write three things. First, was the steel really colder than the wood? Second, what did you see that tells you? Third, why do you think the steel felt colder to your hand?
+  - Tried it? See why: Your skin can't measure the temperature of the plate. It notices how fast heat is leaving your hand. Heat goes quickly into steel and slowly into wood, so the steel feels colder.
+  - Note: A strong answer could be: 'The steel wasn't colder, it only felt colder. I know because the ice melted faster on the steel. Steel moves heat quickly, so it took heat out of my hand quickly, and it also brought heat to the ice quickly.' Scientists call these three parts the claim, the evidence and the reasoning.
   - Check: Why did the steel feel colder to your hand? → **It carried heat away from your hand faster**
 ### e2 · Find the Dot: how well do your hands know where they are? (25 min)
-- **question:** With your eyes shut, how close can your pencil come to a dot you have just seen? Is your writing hand better than your other hand?
-- **predict:** Will your pencil land on the dot with your eyes shut? Will your writing hand do better than your other hand? Why do you think so?
-- **fair test:** Use the same kind of dot, the same chair and the same starting place each time. Rest your hand in your lap before every try. Do 5 tries with each hand, because one try can be luck. Measure every miss with a ruler. Practice helps, so if you do the test again, start with the other hand.
+- **question:** Look at a dot and then shut your eyes. How close to the dot can your pencil land? And is your writing hand better at this than your other hand?
+- **predict:** Will your pencil land on the dot? Will your writing hand come closer than your other hand? Say why you think so.
+- **fair test:** The two hands should have the same chance. So use dots of the same size, sit in the same place, and start each time with your hand in your lap. Do 5 tries with each hand, because one try can be just luck. Practice helps too, so the second hand may have it a little easier. If you do the test again, start with the other hand.
 - **safety:** Use a blunt pencil, and keep the other hand away from the paper.
-- **record:** Fill in the table. Circle your smallest miss. Write the total miss for each hand.
+- **record:** Write each miss in the table, in centimetres. Then add up the 5 misses for each hand.
 - **results table:** Try | Writing hand: miss in cm | Other hand: miss in cm
 - **s1 (3 min)**  
-  *Parent does:* 1. Put a piece of paper with a dot on it on the table. Hold it flat by two corners, away from the dot. 2. Your child sits facing it, with the pencil in their writing hand, resting in their lap. 3. Ask for a guess and a reason.  
-  *Parent says:* You will look at the dot, shut your eyes, and try to touch it with your pencil. Will you hit it? Which hand will do better? Why do you think so?  
-  *Child mode:* Look at the dot. Then shut your eyes. Can you touch the dot with your pencil? Which hand will do better? Why?
+  *Parent does:* 1. Put a paper with a dot on the table and hold it flat by two corners. 2. Your child sits facing it, with the pencil in their writing hand and that hand in their lap. 3. Ask for a guess and a reason.  
+  *Parent says:* You'll look at the dot, shut your eyes, and try to touch it with your pencil. Will you hit it? Which hand will do better, and why?  
+  *Child mode:* Sit at the table with a dot paper in front of you. Hold the pencil in your writing hand and rest that hand in your lap. In a moment you'll look at the dot, shut your eyes and try to touch it. How close do you think you'll get? Which hand will do better, and why?
 - **s2 (8 min)**  
-  *Parent does:* 1. Your child looks at the dot for 3 seconds, then shuts their eyes. 2. They lift the pencil from their lap and touch the paper once, pressing enough to leave a small mark. 3. Write the try number and W (writing hand) beside the mark, and turn the paper face down so the mark cannot be seen. 4. Your child puts the pencil back in their lap, and you put a fresh paper with a dot in front of them. Do 5 tries.  
-  *Parent says:* Look at the dot. Now shut your eyes. Lift your pencil and touch the paper once. Put your hand back in your lap. Now do it again.  
-  *Child mode:* Look at the dot. Shut your eyes. Touch the paper once with your pencil. Put your hand back in your lap. Do this 5 times.
-  - Note: Do not say how close they are until all 5 tries are done, or they will correct their aim. Turning each paper face down also hides the earlier marks.
+  *Parent does:* 1. Your child looks at the dot for 3 seconds and shuts their eyes. 2. They touch the paper once with the pencil and make a small mark. 3. Write W (for writing hand) and the number of the try beside the mark, and turn the paper face down. 4. Put a new dot paper in the same place. Do 5 tries.  
+  *Parent says:* Look at the dot. Shut your eyes. Touch the paper once. Now put your hand back in your lap.  
+  *Child mode:* Look at the dot for 3 seconds, and then shut your eyes. Lift your hand from your lap and touch the paper once, hard enough to leave a small mark. Put your hand back in your lap. A grown-up turns that paper over and gives you a new one. Do this 5 times.
+  - Note: Don't say how close the marks are until all the tries are done, or your child will correct their aim. That's also why you turn each paper face down.
 - **s3 (8 min)**  
-  *Parent does:* Do 5 tries with the other hand on five more papers, writing O (other hand) by each mark. Then turn all the papers over. Measure each miss from the middle of the dot to the pencil mark, and write it in the table.  
-  *Parent says:* Now the other hand, 5 times. Then we will measure how far each mark is from the dot.  
-  *Child mode:* Now use your other hand, 5 times. Then measure each miss with the ruler.
-  - Note: Most children land within 1 to 4 centimetres of the dot. The writing hand is often a little closer, but not always. Some children find no difference, and that is a real result too.
+  *Parent does:* Do 5 tries with the other hand on five new papers, and write O (for other hand) by each mark. Then turn all the papers over, measure from the middle of the dot to the mark, and write each miss in the table.  
+  *Parent says:* Now the other hand, 5 times. Then we'll measure.  
+  *Child mode:* Do the same 5 times with your other hand, on 5 new papers. Then turn all the papers over. On each one, measure from the middle of the dot to your pencil mark with the ruler. That distance is your miss. Write it in the table.
+  - Note: Most children miss by 1 to 4 centimetres. The writing hand is often a little closer, but not always. If there's no difference, that's your result, so write it down.
 - **s4 (6 min)**  
-  *Parent does:* Add up the misses for each hand. Ask your child to say three things: what they think, what they saw, and why it happened.  
-  *Parent says:* Your eyes were shut, but your pencil still came close. How did your hand know where to go? What did you see, and why did it happen?  
-  *Child mode:* Look at your total misses. Which hand came closer to the dot?
-  - Ask: How did your hand get close to the dot without your eyes? (good: My arm knows where it is.; Stretch sensors in my muscles told my brain where my hand was.; I remembered where the dot was, and my body sense moved my hand there.)
-  - Note: A strong answer: my pencil landed about 2 centimetres from the dot, so my body knows where my hand is even without my eyes. The sense is called proprioception. Stretch sensors in my muscles and joints told my brain. It was not perfect, because my eyes usually help to check.
-  - Check: A girl shuts her eyes and touches her pencil to the paper. It lands 2 centimetres from the dot. What does this show? → **Her body can sense where her hand is without her eyes, but not perfectly**
+  *Parent does:* Add up the 5 misses for each hand. Ask what your child thinks, what they saw, and why it happened.  
+  *Parent says:* Your eyes were shut, and your pencil still came close. How did your hand know where to go?  
+  *Child mode:* Add up the 5 misses for each hand. The smaller total is the hand that came closer. Your eyes were shut, so how did your hand get near the dot at all?
+  - Ask: How did your hand get close to the dot without your eyes? (good: I remembered where the dot was.; My arm knows where it is.; Receptors in my muscles told my brain where my hand was.)
+  - Tried it? See why: Your brain remembered where the dot was. Receptors in the muscles and joints of your arm kept telling it where your hand was, so you got close. Usually your eyes watch the last bit of the way and correct your hand. This time they couldn't, so you missed by a little.
+  - Note: A strong answer could be: 'I missed by about 2 centimetres each time, so my brain knows where my hand is even when I can't see it, but not exactly.'
+  - Check: A girl shuts her eyes and touches the paper with her pencil, 2 centimetres from the dot. What does this show? → **Her brain knows where her hand is without her eyes, but not exactly**
 ### e3 · The Dizzy Timer: does more spinning mean longer dizziness? (20 min)
-- **question:** If you spin 10 times instead of 5, does the dizzy feeling last longer?
-- **predict:** Will the dizziness after 10 turns last longer than after 5 turns, the same, or shorter? Why do you think so?
-- **fair test:** Spin at the same speed each time, about one turn every 2 seconds, in the same direction. Sit down straight after. Rest 3 minutes between tries, until you feel completely normal. Time each try the same way. The second try may feel different just because it comes second. So if you do the whole test again, do the 10 turns first.
-- **safety:** A grown-up stands close the whole time. Spin slowly, on a mat, away from furniture and stairs. Sit down straight after spinning. Stop at once if your child feels sick. Children who get headaches or feel sick easily should only watch, or time a grown-up instead.
-- **record:** Fill in the table. Then lay out one coin or bean for every second of dizziness, in one row for 5 turns and one row for 10. You can draw two bars instead.
+- **question:** If you spin 10 times and not just 5, does the dizzy feeling last longer?
+- **predict:** Will you be dizzy for a longer time after 10 turns than after 5, for the same time, or for a shorter time? Say why you think so.
+- **fair test:** Only the number of turns should be different. So spin at the same speed both times, about 2 seconds for each turn, and in the same direction. Sit down straight after. Rest for at least 3 minutes in between, until you feel completely normal. The second try might still be different just because it's the second. So if you do the whole test again on another day, do the 10 turns first.
+- **safety:** A grown-up stands close all the time. Spin slowly on a mat, away from furniture, stairs and the edge of a bed, and sit down straight after. Stop at once if you feel sick. If you often get headaches or feel sick easily, don't spin. You can time a grown-up. Keep beans and coins away from small children, who could choke on them.
+- **record:** Write the seconds in the table. Then put down one bean or coin for each second, in one row for 5 turns and another row for 10 turns, and see how the two rows compare.
 - **results table:** Number of turns | Seconds until the room stops spinning | Did the eyes flick? For how many seconds?
 - **s1 (3 min) · grown-up needed**  
   *Parent does:* Clear a space and put down a mat. Ask for a guess and a reason.  
-  *Parent says:* You will spin 5 times, sit down, and tell me when the room stops spinning. Then you will try 10 times. Which will last longer? Why?  
-  *Child mode:* You will spin 5 times, then 10 times. Which dizziness lasts longer? Why?
+  *Parent says:* You'll spin 5 times, sit down, and tell me when the room is still. Later you'll do it with 10. Which time will be longer? Why?  
+  *Child mode:* Put a mat on the floor, away from furniture. First you'll spin 5 times, sit down, and time how long the room seems to go round. After a rest you'll spin 10 times and time it again. Which time will be longer, do you think? Why?
 - **s2 (5 min) · grown-up needed**  
-  *Parent does:* 1. Your child spins slowly 5 times, about 2 seconds a turn, with arms out. 2. They sit down at once. 3. Start the stopwatch. 4. Look at their eyes. 5. Stop the watch when they say the room is still.  
-  *Parent says:* Spin slowly, 5 times. Now sit. Look straight at my face. Say 'stop' when the room stops moving.  
-  *Child mode:* Spin slowly 5 times. Sit down. Look at a grown-up's face. Say stop when the room is still.
-  - Note: Watch your child's eyes closely. For a few seconds they flick from side to side by themselves. The brain moves the eyes because it thinks the head is still turning. Write down how long the flicking lasts too.
+  *Parent does:* 1. Your child spins 5 times with arms out, about 2 seconds for each turn. 2. They sit down at once, and you start the stopwatch. 3. Look at their eyes. 4. Stop the watch when they say 'stop'.  
+  *Parent says:* Spin slowly, 5 times. Now sit, and look at my face. Say 'stop' when the room is still.  
+  *Child mode:* Spin slowly 5 times with your arms out. Count 'one-and-two' for each turn, so that all the turns are at the same speed. Sit down at once and look at the grown-up's face while they start the stopwatch. Say 'stop' when the room is still, and write the seconds in the table.
+  - Note: Look closely at your child's eyes. For some seconds they flick from side to side by themselves, because the brain is moving them to follow a turn that has already stopped. Write down how long that lasts too.
 - **s3 (7 min) · grown-up needed**  
-  *Parent does:* Rest 3 minutes. Then do the same with 10 turns, at the same speed.  
-  *Parent says:* Rest until you feel normal. Now spin 10 times, at the same speed. Sit, look at my face, and say 'stop' when the room stops moving.  
-  *Child mode:* Rest first. Now spin 10 times, at the same speed. Sit down. Say 'stop' when the room is still.
-  - Note: Most children feel dizzy for longer after 10 turns, by anything from a few seconds to 20 seconds. After more turns the liquid in the ear loops has had longer to catch up with the head, so more of it is swirling when you stop. Every body is different, so results vary. If the times are the same, write that down: 10 turns may be too few to show a difference.
+  *Parent does:* Rest for at least 3 minutes, until your child feels completely normal. Then do the same with 10 turns at the same speed.  
+  *Parent says:* Do you feel normal again? Then spin 10 times at the same speed, sit, and look at my face.  
+  *Child mode:* Rest for at least 3 minutes, until you feel completely normal. Then spin 10 times, at the same speed and in the same direction as before. Sit down at once, look at the grown-up's face, and say 'stop' when the room is still. Write the seconds in the table.
+  - Note: Most children stay dizzy for longer after 10 turns, sometimes by only a few seconds and sometimes by 20. If the times are the same, write that down too. Everybody's body is different, and one try can't tell you everything.
 - **s4 (5 min)**  
-  *Parent does:* Compare the two times. Ask your child to say three things: what they think, what they saw, and why it happened.  
-  *Parent says:* Which time was longer? What do you think is still moving after you stop?  
-  *Child mode:* Compare the two times. Which dizziness lasted longer?
-  - Note: A strong answer: after 10 turns, the dizziness lasted longer. The liquid in the loops of my inner ear had longer to catch up, so it was swirling faster when I stopped and took longer to slow down. While it was still swirling, my brain thought I was turning.
-  - Check: Why does the room seem to spin after you stop? → **The liquid in your ear loops keeps swirling for a few seconds**
+  *Parent does:* Compare the two times. Ask what your child thinks, what they saw, and why it happened.  
+  *Parent says:* Which time was longer? You had stopped both times, so what in you was still telling your brain that you were turning?  
+  *Child mode:* Look at your two times. Which one was longer, and by how many seconds? You had stopped turning both times. So what inside you was still telling your brain that you were turning?
+  - Tried it? See why: When you start to spin, the flap in each loop of your ear bends one way, and then slowly comes upright while you go on turning. When you stop, it's pushed the other way. After only 5 turns the flap hadn't come all the way up yet, so the push took it only a little way over to the other side. After 10 turns it was nearly upright, so the push took it further over, and it needed longer to come back.
+  - Note: A strong answer could be: 'I was dizzy for longer after 10 turns. The liquid in the loops in my ears pushed the flaps over when I stopped, and it took time for them to come upright.'
+  - Check: You've stopped spinning. Why does the room still seem to go round? → **The flaps in the loops of your ears are still bent, and they tell your brain that you're turning**
 
 ## Activities
-### a1 · Spin and Stop: the water that keeps turning (15 min)
-- **problem:** Why does the room seem to keep turning after you stop spinning? Deep in each ear are loops full of liquid. A bowl of water will be a model of one loop. You will turn the bowl, stop it, and watch what the water does.
-- **safety:** Spin slowly on a mat, away from furniture, with a grown-up close. Sit down straight after spinning.
-- **record:** Take two photos of the bowl with the paper arrow: one while you turn it and one just after it stops. You can draw them instead. Tell your grown-up what the arrow did.
+### a1 · Spin and Stop: why does the room go on turning? (15 min)
+- **problem:** You stop spinning, but the room seems to go on turning. Why? Deep in each ear you have tiny loops full of liquid. We can't see into them, so we'll use a bowl of water, which also holds liquid and can be turned and stopped. Something made to show how another thing works, like this bowl, is called a model.
+- **safety:** Spin slowly on a mat, away from furniture, with a grown-up close by, and sit down straight after. If you feel sick easily, don't spin. Just do the bowl.
+- **record:** Take two photos of the bowl with the paper arrow, one while you're turning it and one just after it stops, or draw them. Write what the arrow did each time.
 - **s1 (3 min) · grown-up needed**  
-  *Parent does:* Your child spins slowly 5 times on the mat, then sits down.  
-  *Parent says:* Spin slowly 5 times, then sit down. What do you notice?  
-  *Child mode:* Spin slowly 5 times. Sit down. Feel what the room does.
-  - Ask: What did you notice when you sat down? (good: The room kept turning.; I felt like I was still spinning.; I felt wobbly.)
+  *Parent does:* Your child spins slowly 5 times on the mat, and then sits down.  
+  *Parent says:* Spin slowly 5 times, and sit down. What do you notice?  
+  *Child mode:* Stand on the mat with your arms out. Spin slowly 5 times, and then sit down at once. Keep still and look at the wall. What does the room seem to do?
+  - Ask: What did you notice when you sat down? (good: The room was still going round.; I felt as if I was still turning.; I felt wobbly.)
 - **s2 (4 min)**  
-  *Parent does:* 1. Stand the bowl of water on the steel plate, on a table. 2. Float the paper arrow in the middle. 3. Wait until the water is still. 4. Hold the bowl by its rim and turn it a quarter turn, quickly, so it slides on the plate. Watch the arrow.  
-  *Parent says:* I will turn the bowl quickly, a little bit. Watch the arrow. Does the water turn with the bowl?  
-  *Child mode:* Watch the paper arrow as the bowl turns. Does the arrow turn with the bowl?
-  - Note: The bowl turns, but the water and the arrow follow a little late. Water is slow to start moving. The liquid in the loops of the inner ear lags behind in the same way when your head starts to turn. That lag bends tiny hairs, and the brain knows you are turning.
+  *Parent does:* 1. Stand the bowl, half full of water, on the steel plate. 2. Float the paper arrow in the middle. 3. Wait until the water is still. 4. Hold the rim and turn the bowl a quarter of the way round, quickly.  
+  *Parent says:* I'll turn the bowl just a little, but quickly. Watch the arrow. Does it turn with the bowl?  
+  *Child mode:* Stand the bowl of water on the steel plate, so that it can turn easily. Float the paper arrow in the middle and wait until the water is still. Now hold the rim and quickly turn the bowl a quarter of the way round. Watch the arrow. Does it turn together with the bowl?
+  - Tried it? See why: The bowl turned, and the arrow stayed almost where it was. Water is slow to start moving, so it gets left behind. The liquid in the loops of your ears gets left behind too when your head starts to turn, and it pushes on a soft flap in the loop. That's how your brain finds out that your head is turning.
+  - Note: If the arrow sinks, use a dry bit of paper or a small dry leaf.
 - **s3 (5 min)**  
-  *Parent does:* 1. Now turn the bowl round and round by its rim, steadily, for 20 seconds. 2. Then stop the bowl suddenly and hold it still. 3. Watch the arrow.  
-  *Parent says:* Now I keep turning the bowl for a while. Then I stop it. Watch the arrow when I stop.  
-  *Child mode:* The bowl turns and turns, then stops. What does the arrow do?
-  - Note: After 20 seconds the water turns along with the bowl. When the bowl stops, the water keeps swirling for several seconds. This is what happens in your ears after you stop spinning, and it is why the room seems to keep turning.
-  - Check: The bowl stopped, but the water kept turning. What in your body is like that water? → **The liquid in the loops of your inner ear**
+  *Parent does:* 1. Turn the bowl round and round by its rim, about 2 seconds for each turn, for 20 seconds. 2. Stop it suddenly and hold it still. 3. Watch the arrow.  
+  *Parent says:* I'll keep turning the bowl for a while, and then stop it. Watch the arrow when I stop.  
+  *Child mode:* Now keep turning the bowl round and round by its rim, not too fast, while someone counts to 20. Then stop it suddenly and hold it still with both hands. What does the arrow do?
+  - Tried it? See why: While you kept turning the bowl, the water slowly began to go round with it. When the bowl stopped, the water went on. The same thing happens in your ears when you stop spinning. The liquid goes on for a moment and pushes the soft flap over, and the flap takes several seconds to come upright again. All that time, your brain is told that you're turning.
+  - Check: The bowl stopped, but the water kept going. What in your body is like that water? → **The liquid in the loops of your inner ear**
 - **s4 (3 min)**  
-  *Parent does:* Talk about what the model shows.  
-  *Parent says:* Your head is like the bowl, and the liquid in your ear is like the water. When you stopped spinning, what was still turning?  
-  *Child mode:* Your head is like the bowl. Point to the part of you that is like the water.
-  - Note: A good answer: my head stopped, but the liquid in my ears kept swirling, so my brain thought I was still spinning.
-### a2 · The Floating Arm and the Thumb Hunt (10 min)
-- **problem:** Your muscles send signals to your brain about where your arms are. This is your body-position sense. First you will fool it, so your arms rise by themselves. Then you will find your own thumb with your eyes shut.
-- **safety:** Stand in the middle of the doorway, and keep your fingers away from the door hinge.
-- **record:** Write how high your arms floated: to your waist, to your shoulder, or not at all. Then write how many times out of 5 you found your thumb the first time.
-- **s1 (4 min)**  
-  *Parent does:* 1. Your child stands in a doorway with arms straight down. 2. They press the backs of both hands outwards against the door frame, firmly, for 30 seconds. 3. Then they step forward out of the doorway and let their arms relax.  
-  *Parent says:* Press the backs of your hands out against the door frame. Keep pressing while I count to 30. Now step forward and let your arms go loose. What happens?  
-  *Child mode:* Press the backs of your hands out against the door frame while you count to 30. Then step forward and let your arms go loose. Watch your arms!
-  - Note: For most people, the arms float up by themselves, as if they were light. This is called the Kohnstamm effect. Scientists still study exactly why it happens, but the idea is that the brain keeps sending the 'press' message for a short time after you stop pressing. Your body-position sense tells you the arms are rising, though you did not decide to lift them. It does not work for everyone. If nothing happens, try pressing for 45 seconds. If there is still nothing, move on to the Thumb Hunt.
+  *Parent does:* Talk about which part of the body each part of the model stands for.  
+  *Parent says:* If your head is the bowl, what is the water? And when you stopped spinning, what hadn't stopped yet?  
+  *Child mode:* The bowl was our model. If your head is like the bowl, which part of you is like the water? Point to where it is. Then say why the room seemed to go on turning after you stopped.
+  - Tried it? See why: The water is like the liquid in the loops, deep inside each ear. The model isn't exactly like your ear. Water in a wide bowl can go round for a long time. The loops are so narrow that the liquid stops almost at once, and it's the soft flap that takes several seconds to come upright.
+  - Note: A good answer: 'My head stopped, but the liquid in my ears went on for a moment, so my brain thought I was still turning.'
+### a2 · Doorway Arms and the Thumb Hunt (10 min)
+- **problem:** How do you know where your arms are when you aren't looking at them? You'll test that in two ways, and the first one is a trick that you play on your own muscles.
+- **safety:** Stand in the middle of the doorway and keep your fingers away from the hinge side of the door. Somebody should hold the door open, so that it can't swing shut. Stop if your arms hurt.
+- **record:** Write what your arms did after you stepped out of the doorway. Then write how many times out of 5 you found your thumb at the first try.
+- **s1 (3 min)**  
+  *Parent does:* 1. Your child stands in a doorway with arms straight down. 2. They press the backs of both hands outwards against the door frame, firmly, for 30 seconds.  
+  *Parent says:* Press the backs of your hands out against the frame, as if you wanted to make the doorway wider. Keep pressing while I count to 30.  
+  *Child mode:* Stand in the middle of a doorway with your arms straight down. Press the backs of both hands out against the two sides of the door frame, as if you wanted to push the sides apart. Keep pressing hard while someone slowly counts to 30.
+  - Note: If the doorway is too wide, your child can stand sideways against a wall and press out with the back of one hand.
+- **s3 (1 min)**  
+  *Parent does:* Your child steps forward out of the doorway and lets both arms hang loose.  
+  *Parent says:* Now step forward and let your arms go loose. Don't help them and don't stop them. What happens?  
+  *Child mode:* Now step forward, out of the doorway, and let your arms hang loose. Don't lift them, and don't hold them down. What do they do?
+  - Tried it? See why: For many people, the arms float up by themselves. This is called the Kohnstamm effect, after the doctor who first wrote about it. Scientists are still working out exactly why it happens. It seems that the brain goes on telling the muscles to push for a short time after you've stopped. And you could feel your arms going up, even though you hadn't decided to lift them. Receptors in your muscles and joints told you.
+  - Note: This doesn't work for everyone. If nothing happens, press for 45 seconds and try once more. If there's still nothing, go on to the Thumb Hunt.
 - **s2 (6 min)**  
-  *Parent does:* 1. Your child shuts their eyes. 2. Gently move their left arm to a new place in the air and leave it there. 3. They touch their left thumb with their right pointing finger, in one go. 4. Do 5 different places.  
-  *Parent says:* Eyes shut. I will move your left hand somewhere. Now find your left thumb with your right finger, in one go.  
-  *Child mode:* Shut your eyes. A grown-up moves your left hand. Touch your left thumb with your right pointing finger, in one go.
-  - Ask: You could not see your left hand. How did your finger find the thumb? (good: My arm knew where it was.; The muscles in my arm told my brain.; I could feel where my hand was.)
-  - Note: Most children find the thumb almost every time. The stretch sensors in the muscles of the moved arm told the brain where the hand was. This sense is called proprioception.
-### a3 · Cool Breath: mint fools your cold sense (10 min)
-- **problem:** Your skin has cold receptors. They send a signal when something cold touches you. Can a sweet make that signal when nothing is colder? You will sip the same water before and after a mint.
-- **safety:** Sit still while you suck the sweet. If you use toothpaste, use only a tiny dab and do not swallow it.
-- **record:** Write how the air and the water felt before and after the mint.
+  *Parent does:* 1. Your child shuts their eyes. 2. Move their left arm to a new place in the air and ask them to keep it there. 3. They touch their left thumb with their right pointing finger, in one go. 4. Do it 5 times, with the arm in a different place each time.  
+  *Parent says:* Shut your eyes. I'll move your left hand somewhere. Now touch your left thumb with your right finger, in one go.  
+  *Child mode:* Shut your eyes and stick out your left thumb. A grown-up moves your left arm to a new place, and you keep it there. Now touch your left thumb with your right pointing finger, in one go, without feeling around for it. Do this 5 times, with your arm in a new place each time, and count how often you hit the thumb.
+  - Ask: You couldn't see your left hand. How did your finger find the thumb? (good: My arm knew where it was.; My muscles told my brain.; I could feel where my hand was.)
+  - Tried it? See why: Receptors in the muscles and joints of your left arm told your brain where that hand was, even though somebody else had moved it. Your right arm was sending the same kind of signals. So your brain could bring the two together. This is your body-position sense, and its long name is proprioception.
+  - Note: Most children find the thumb nearly every time.
+### a3 · Cool Breath: what does mint do to your cold sense? (10 min)
+- **problem:** Your mouth has cold receptors, and they send a signal to your brain when something cold touches them. Will they say the same about the same glass of water after you've had a mint?
+- **safety:** Sit still while you suck the sweet, so that you don't choke on it. Small children should use the toothpaste. If you use toothpaste, take only a tiny dab, and spit it out. Keep mint away from your eyes.
+- **record:** Write four numbers from 1 to 5: the air and the water before the mint, and the air and the water after it.
 - **s1 (3 min)**  
-  *Parent does:* Your child takes a deep breath in through the mouth and a sip of water. Ask how cold each feels, from 1 (not cold) to 5 (very cold).  
-  *Parent says:* Breathe in through your mouth. Now take a sip. How cold is each, from 1 to 5?  
-  *Child mode:* Breathe in through your mouth. Sip the water. How cold, from 1 to 5?
+  *Parent does:* Your child breathes in through the mouth, and then takes a sip of water. Ask for a score for each, from 1 (not cold at all) to 5 (very cold).  
+  *Parent says:* Breathe in through your mouth. How cold is the air, from 1 to 5? Now sip the water. How cold is that?  
+  *Child mode:* Breathe in slowly through your mouth, and notice how cold the air feels. Then take a sip of water. Give each of them a score from 1 to 5, where 1 means not cold at all and 5 means very cold. Write both scores down. Keep the rest of the water.
 - **s2 (4 min)**  
-  *Parent does:* 1. Your child sucks the peppermint sweet for 30 seconds. (With toothpaste, rub a tiny dab on the tongue for 30 seconds, then spit it out. With pudina leaves, chew 3 leaves for 30 seconds and spit them out.) 2. They breathe in through the mouth again. 3. Then they take another sip.  
-  *Parent says:* Suck the sweet for 30 seconds. Now breathe in through your mouth. Now sip. How cold now, from 1 to 5?  
-  *Child mode:* Suck the mint sweet. Breathe in. Sip the water. How cold now?
-  - Note: The air and the water feel much colder, though nothing has changed temperature. Peppermint contains menthol. Menthol switches on the cold receptors in your mouth, the same ones that fire when something cold touches you. Pudina leaves have less menthol, so the effect may be weak.
+  *Parent does:* Your child sucks the sweet for 30 seconds. (With toothpaste, rub a tiny dab on the tongue for 30 seconds and spit it out. With pudina, chew 3 washed leaves for 30 seconds and spit them out.)  
+  *Parent says:* Suck the sweet for 30 seconds, and sit still while you do it.  
+  *Child mode:* Sit down, and suck the mint sweet while someone counts to 30. Move it round your mouth so that the mint gets everywhere. Then take it out.
+  - Note: Pudina leaves have much less menthol than a strong sweet, so with them you may notice only a little.
 - **s3 (3 min)**  
-  *Parent does:* Talk about what this shows.  
-  *Parent says:* The water came from the same glass. Was it really colder after the mint? What changed?  
-  *Child mode:* Compare your two scores. Was the water really colder?
-  - Check: After the mint, the same water felt colder. Why? → **Menthol in mint switches on your cold receptors**
+  *Parent does:* Your child breathes in through the mouth again, sips water from the same glass, and gives two new scores. Then compare.  
+  *Parent says:* Breathe in again. Now sip from the same glass. How cold now, from 1 to 5?  
+  *Child mode:* Breathe in slowly through your mouth again. Then sip water from the same glass as before. Give each a new score from 1 to 5, and put them next to your first two scores. Did anything change? Is the water in the glass really any colder than it was?
+  - Tried it? See why: The air and the water probably felt much colder, but nobody had cooled them. Mint has a chemical in it called menthol, and menthol switches on the cold receptors in your mouth. Your brain gets the same signal as it gets for real cold, and it can't tell the difference.
+  - Check: After the mint, the same water felt colder. Why? → **Menthol in the mint switches on your cold receptors**
 ### a4 · Cold Spot Map: is all your skin the same? (15 min)
-- **record:** On the paper grid, colour each square blue if it felt cold and leave it white if it felt only like a touch. Then count the blue squares and say the number.
+- **safety:** Use the round end or a blunt tip of the key, and touch very lightly.
+- **record:** On the paper grid, colour a square blue if it felt cold, and leave it white if it felt like a touch and nothing more. Then count the blue squares.
 - **s1 (3 min)**  
-  *Parent does:* Draw a small grid of 16 squares on the back of your child's hand, each square about as wide as a pencil.  
-  *Parent says:* I am drawing a grid on your hand. We will test each square with a cold key. Will every square feel cold? Why do you think so?  
-  *Child mode:* A grid is drawn on your hand. A cold key will touch each square. Will every square feel cold? Why?
+  *Parent does:* Draw a grid of 16 squares, 4 across and 4 down, on the back of your child's hand. Each square is about as wide as a pencil. Draw a bigger grid of 16 squares on paper.  
+  *Parent says:* I'm drawing 16 squares on your hand, and 16 on this paper. Will every square feel a cold key as cold? What do you think?  
+  *Child mode:* A grown-up draws 16 small squares on the back of your hand, 4 across and 4 down. Draw the same 16 squares, bigger, on paper. Each square on the paper stands for one square on your hand, so that you can write down what you felt there. Soon a cold key will touch every square. Do you think they'll all feel cold? Why?
 - **s2 (10 min)**  
-  *Parent does:* 1. Dip the tip of the key in the ice water for 10 seconds. 2. Wipe it dry. 3. Your child shuts their eyes. 4. Touch the tip of the key lightly to the middle of one square. Go through the squares in a mixed-up order. 5. They say 'cold' or 'just touch'. 6. Mark it on the paper. Dip the key in the ice water again after every 3 squares.  
-  *Parent says:* Eyes shut. I will touch you with the key. Tell me: cold, or just touch?  
-  *Child mode:* Shut your eyes. Each time the key touches you, say 'cold' or 'just touch'.
-  - Note: Some squares feel clearly cold, and some feel only like a touch. Cold receptors are spread in small spots, with gaps between. If every square feels cold, use a thinner tip, such as the end of an opened steel paper clip, and smaller squares. Once or twice, touch with the key at room temperature, not dipped. Your child should say 'just touch'. If not, the answers are guesses, so repeat the squares. The map will not be perfect. In 1882, Magnus Blix mapped cold and warm spots in the same way.
+  *Parent does:* 1. Hold the tip of the key in ice water for 10 seconds, and wipe it dry. 2. Your child shuts their eyes. 3. Touch the middle of one square lightly with the tip. 4. They say 'cold' or 'just touch', and you mark the same square on the paper. 5. Go on to another square, in a mixed-up order. Cool the key again after every 3 squares.  
+  *Parent says:* Eyes shut. When the key touches you, tell me: cold, or just touch?  
+  *Child mode:* Shut your eyes. A grown-up cools the tip of a key in ice water for 10 seconds, wipes it dry, and touches one square very lightly. Say 'cold' if you feel cold, and 'just touch' if you feel only a touch. The grown-up marks it on the paper. Go on until all 16 squares are done.
+  - Note: If every square feels cold, the tip is too wide. Try the end of an opened steel paper clip, touching very lightly. Once or twice, use a key that hasn't been in the ice water, and your child should say 'just touch'. If they say 'cold', they may be guessing, so do those squares again. Your map won't be perfect, and that's fine.
 - **s3 (2 min)**  
-  *Parent does:* Look at the map together.  
-  *Parent says:* Look at your map. Is your skin the same everywhere?  
-  *Child mode:* Look at your map. Where are your cold spots?
-  - Note: A good answer: no, some spots feel cold and others do not. My skin has cold receptors in some places and not in others.
+  *Parent does:* Count the blue squares, and look at the map together.  
+  *Parent says:* Count the blue squares. Is your skin the same everywhere?  
+  *Child mode:* Count the blue squares on your map, and then the white ones. Is the back of your hand the same everywhere? What could be different about the skin under a blue square and under a white one?
+  - Tried it? See why: You feel cold with cold receptors, and each of them looks after only a small spot of your skin. Between the spots there are gaps, and there you feel the key only as a touch. In 1882 Magnus Blix, a scientist in Sweden, made maps like yours.
+  - Note: A good answer: 'Some squares felt cold and some didn't, so there may be something in some places and not in others.'
 ### a5 · Feel Like a Fish: sensing water move (10 min)
-- **problem:** A fish has a row of sensors along each side of their body. It is called the lateral line, and it feels the water move. You will try to feel water move with one hand, and point to where it came from.
+- **problem:** Fish can feel the water around them move. They do it with a row of receptors along each side of the body, called the lateral line. You don't have one, but you do have skin that feels touch. How well can your hand do the job?
+- **safety:** A grown-up stays close to the water all the time, and empties the bucket straight after. A small child can drown even in a bucket. Wipe up spills, so that nobody slips.
 - **record:** Write how many times out of 6 you pointed to the right side.
-- **s1 (6 min)**  
-  *Parent does:* 1. Your child puts one hand flat in the middle of the water, eyes shut, and keeps very still. 2. Wait until the water is still. 3. Dip the spoon into the water quickly and quietly on one side of the hand, about 10 cm away, without touching the hand. 4. They point to where the movement came from. 5. Do 6 tries: left, right, front, back, then left and right again. Walk round the basin so your footsteps do not give it away.  
-  *Parent says:* Keep your hand still in the water, eyes shut. When you feel the water move, point to where it came from.  
-  *Child mode:* Keep your hand still in the water, with your eyes shut. When you feel the water move, point to where it came from.
-  - Note: Water in a basin bounces off the sides, so this is harder than for a fish in open water. Many children point to the right side 2 to 4 times out of 6. Just guessing among four sides would give about 1 or 2. A fish has a lateral line, a row of sensors along each side, that does this much better. It helps them feel a hunter coming or a shoal turning, even in muddy water.
+- **s1 (1 min)**  
+  *Parent does:* Your child puts one hand flat in the middle of the water, shuts their eyes and keeps very still. Wait until the water is still.  
+  *Parent says:* Put your hand flat in the water and shut your eyes. Now wait until the water is quite still.  
+  *Child mode:* Put one hand flat in the middle of the water, just under the top. Shut your eyes, and keep your hand as still as you can. Wait until you can't feel the water moving at all.
+- **s3 (5 min)**  
+  *Parent does:* 1. Dip the spoon quickly and quietly into the water about 10 cm from the hand, on one side. Don't touch the hand. 2. Your child points to where the movement came from. 3. Wait until the water is still. 4. Do 6 tries: left, right, front, back, and then two more in any order. Walk round the bucket every time, so that your footsteps don't give it away.  
+  *Parent says:* When you feel the water move, point to where it came from.  
+  *Child mode:* A grown-up dips a spoon quickly into the water near your hand, without touching you. When you feel the water move, point to the side it came from: left, right, front or back. Then wait for the water to get still again. Do this 6 times, and count how often you're right.
+  - Tried it? See why: This is harder for you than for a fish. Waves bounce off the sides of the bucket and come at your hand from everywhere. A fish in a pond has far more room, and has receptors all along both sides of the body to compare.
+  - Note: Many children get 2 to 4 right out of 6. If you only guessed among four sides, you'd get 1 or 2 right.
 - **s2 (4 min)**  
-  *Parent does:* Talk about why a fish needs this sense.  
-  *Parent says:* A fish in a muddy river cannot see far. Why would feeling the water move help them?  
-  *Child mode:* Imagine you are a fish in muddy water. What can you not see? What can you still feel?
+  *Parent does:* Talk about why fish need this sense.  
+  *Parent says:* You're a fish in a muddy river, and you can hardly see. What could you find out just by feeling the water move?  
+  *Child mode:* Imagine that you're a fish in a muddy river, and you can see only as far as your own tail. What could you find out just by feeling the water move? Try to think of three things.
   - Ask: How does feeling the water move help a fish? (good: They can feel a big fish coming to eat them.; They can swim with the other fish without bumping.; They can find food that is moving.)
 
 ## Projects
 ### p1 · My Body Messages Diary (25 min, 5 days)
-- **safety:** If something hurts a lot, or for a long time, tell a grown-up at once.
-- **record:** A table with five columns: balance, body position, warm and cold, pain, and inside senses. Under each, write the message and what you did about it.
-- **schedule:** day 1: Start the diary. Write every message your hidden senses gave you today. (5 min); day 2: Add today's messages. (5 min); day 3: Add today's messages. (5 min); day 4: Add today's messages. (5 min); day 5: Count the messages for each sense and talk about what they did for you. (5 min)
+- **safety:** If something hurts a lot, or goes on hurting, tell a grown-up at once. Don't just write it in the diary.
+- **record:** A table with five columns: balance, body position, warm and cold, pain, and inside senses. In each column, write the message and what you did about it.
+- **schedule:** day 1: Draw the five columns, and write down today's messages. (5 min); day 2: Add today's messages. (5 min); day 3: Add today's messages. (5 min); day 4: Add today's messages. (5 min); day 5: Add today's messages, count each column, and talk about what you found. (5 min)
 - **s1 (5 min)**  
-  *Parent does:* Draw five columns in the notebook: balance, body position, warm and cold, pain, inside senses. Talk about one example for each.  
-  *Parent says:* For five days we will catch the messages your hidden senses send you. Feeling hungry is one. A pebble in your chappal is another. What happened today?  
-  *Child mode:* Make five columns. Write each message your body sent you today.
+  *Parent does:* Help your child to draw five columns in the notebook, and find one example for each.  
+  *Parent says:* Feeling hungry is a message from your body, and so is a stone in your chappal. What messages did you get today?  
+  *Know this first:* Balance notices turning, tilting and tipping over. Body position tells you where your arms and legs are. Warm and cold is about your skin. Pain warns you that something is hurting you. Inside senses are things like hunger, thirst or needing the toilet.  
+  *Child mode:* Draw five columns in your notebook, and write these names on top: balance, body position, warm and cold, pain, inside senses. Now think about today. When did your body tell you something? Write each message in its column. For example, under inside senses you could write: 'I felt thirsty, so I drank water.'
 - **s2 (15 min)**  
-  *Parent does:* Each evening for days 2 to 4, add the messages from that day.  
-  *Parent says:* What messages did your body send today? What did you do about each one?  
-  *Child mode:* Write today's messages in the right columns. Write what you did about each one.
-  - Note: Examples: dizzy after a swing, foot asleep after sitting cross-legged, the tiles cold under bare feet, a scraped knee, thirst after playing, needing the toilet.
+  *Parent does:* On the evenings of days 2, 3 and 4, add that day's messages.  
+  *Parent says:* What did your body tell you today? What did you do about it?  
+  *Child mode:* On each of the next three evenings, think back over the day, and write your new messages in the right columns. Write what you did about each one.
+  - Note: If your child can't think of any, ask about these: dizzy after a merry-go-round, a foot that fell asleep, cold tiles under bare feet, a scraped knee, thirst after playing, needing the toilet.
   - Wait: Add to the diary each evening for 3 days.
 - **s3 (5 min)**  
-  *Parent does:* Count the messages in each column. Talk about which sense sent the most, and what each message did for your child.  
-  *Parent says:* Which sense sent you the most messages? Which message kept you safe?  
-  *Child mode:* Count each column. Circle the column with the most messages.
+  *Parent does:* On day 5, add the last messages, and count each column.  
+  *Parent says:* Which sense sent the most messages? Was there one that kept you safe?  
+  *Child mode:* On the last day, add today's messages and then count how many there are in each column. Circle the column with the most. Why do you think that sense sends so many? And which message kept you safe?
 
 ## Challenges
 ### c1 · Guard the Feet: help someone who has lost the sense of pain in their feet (30 min)
-- **problem:** Some people have lost the sense of pain in their feet. This can happen with leprosy, or after many years of the illness diabetes. They do not notice a sharp stone, a blister or a burn from hot sand. Design something that helps them find a hurt before it gets worse.
-- **your turn:** Now design your own foot guard. Make it, or draw it. Say what each part does and which danger it catches.
-- **constraints:** It must work every day, without needing the person to feel pain.; It must be cheap and easy to make in an Indian home.; It must be safe and gentle on the skin.
-- **general:** A daily foot check with a mirror, morning and night, looking for red marks, cuts and blisters.; Soft, closed shoes that are checked inside for stones before putting them on.; Testing bath water with an elbow, which can still feel heat, before stepping in.
-- **creative:** A chappal with a bright white lining, so a drop of blood or a wet blister shows at once.; A family checklist chart on the bathroom door, ticked every evening.; A small cloth-covered tray by the door. Tip each shoe out over it before wearing it.
+- **problem:** Some people can't feel pain in their feet. It can happen after leprosy, or after many years with an illness called diabetes, because the nerves in the feet have been damaged. So they don't notice a sharp stone, a blister or a burn from hot sand. Design something that helps them to find a small hurt before it becomes a big one.
+- **your turn:** Now design your own. Make it or draw it, and say what each part does and which danger it finds.
+- **constraints:** It has to work every day, for a person who feels no pain in their feet.; It has to be cheap, and easy to make at home.; It has to be soft on the skin, with nothing sharp or tight.
+- **general:** Look at the top, the sides and the bottom of both feet every morning and night, with a mirror for the parts you can't see.; Wear soft, closed shoes, and shake them out before putting them on.; Test the bath water with an elbow, which can still feel heat, before stepping in.
+- **creative:** Line a chappal with white cloth, so that even one drop of blood shows at once.; Make a checklist for the bathroom door that somebody ticks every evening.; Keep a tray by the door, and tip out each shoe over it before wearing it.
 - **s1 (5 min)**  
-  *Parent does:* Read the problem together. List the dangers for a foot that has lost the sense of pain.  
-  *Parent says:* Pain usually tells us when something is wrong. If someone has lost it in their feet, what could hurt their feet without them knowing?  
-  *Child mode:* Suppose your feet could not feel pain. What could hurt them without you knowing?
+  *Parent does:* Read the problem together. Make a list of things that could hurt a foot that feels no pain.  
+  *Parent says:* If you couldn't feel pain in your feet, what could hurt them without you knowing?  
+  *Child mode:* We want to help a person who can't feel pain in their feet. First, make a list of everything that could hurt their feet at home and outside, without them knowing. Try to find at least five things.
+  - Note: If the list is short, think about the kitchen, the bathroom, the road, the beach, and the shoes themselves.
 - **s2 (20 min)**  
-  *Parent does:* Talk through two ideas, choose one, and make a model or a chart.  
-  *Parent says:* Tell me two ideas. Which one would catch more dangers? Let's make that one.  
-  *Child mode:* Think of two ideas. Pick the best one. Make it.
+  *Parent does:* Talk about two ideas, choose one, and make a model or a chart. A grown-up helps with cutting.  
+  *Parent says:* Tell me your two ideas. Which one would find more of the dangers on your list?  
+  *Child mode:* Think of two different things that could help the person to find a hurt, or to stop it from happening. Draw both. Check each against your list, and choose the one that deals with more of the dangers. Then make it from paper, cardboard, cloth or an old chappal. It has to be cheap, and soft on the skin.
 - **s3 (5 min)**  
-  *Parent does:* Test the idea: hide a small pebble in a shoe, and see if the design finds it.  
-  *Parent says:* Let's test it. I hid a pebble in this shoe. Does your design find it?  
-  *Child mode:* A pebble is hiding in a shoe. Does your design find it?
+  *Parent does:* Test it. Hide a small pebble in a shoe, or make a small red dot with a pen on the bottom of a foot. See if the design finds it.  
+  *Parent says:* There's something for your design to find. Does it find it?  
+  *Child mode:* Now test it. Without showing you, a grown-up hides a small pebble in a shoe, or draws a tiny red dot on the bottom of your foot as a pretend cut. Use what you made. Does it find the pebble or the dot? If it doesn't, what would you change?
 ### c2 · Build a Prawn's Balance Pit: a tilt detector (30 min)
-- **problem:** A prawn knows which way is down because sand grains roll and press on sensing hairs in a small pit. Build a tilt detector that shows which way it is tipped, using something that rolls.
-- **your turn:** Now build your own tilt detector. Test it with your eyes shut, and explain how it is like a prawn's balance pit and like your ear crystals.
-- **constraints:** It must show at least four directions: forward, back, left and right.; It must use only things from home.; You must be able to tell the direction with your eyes shut, by sound or touch.
-- **general:** Put a marble in a round lid. Tape a different texture to each side. With eyes shut, feel which side the marble has rolled to.; Hang four small bells round the inside edge of a box, so the rolling bead rings the bell on the low side.
-- **creative:** Use four different sounds on four sides, so you know the direction by ear.; Use a few grains of rice instead of one marble, like the prawn's sand grains.; Make two detectors, one for each side, like a prawn's two pits.
+- **problem:** Prawns know which way is down because grains of sand press on the hairs on the low side of a tiny pit. Build something that works in the same way: a box with something rolling in it that shows which way the box is tipped.
+- **safety:** Keep marbles, beads and dried chana away from small children and from your own mouth and ears. A child can choke on them.
+- **your turn:** Now build your own. Test it with your eyes shut, and say how it is like the prawn's pit.
+- **constraints:** It has to show four directions: forward, back, left and right.; Use only things that you have at home.; You have to be able to tell the direction with your eyes shut, by listening or by touching.
+- **general:** Put a marble in a round lid and stick something different on each of the four sides. With your eyes shut, feel which side the marble has rolled to.; Fix small bells round the inside of a box, so that the marble hits the bell on the low side.
+- **creative:** Use four things that sound different, so that you can tell the side by listening.; Use a few grains of rice in place of one marble, like the sand in the prawn's pit.; Make two and compare them, because a prawn has two pits.
 - **s1 (5 min)**  
-  *Parent does:* Read the problem together. Talk about how the prawn's sand works.  
-  *Parent says:* In the prawn's pit, the sand rolls to the low side and presses on hairs. How could a marble in a box tell us which way it is tipped?  
-  *Child mode:* Sand rolls to the low side. How can a marble show which way is down?
+  *Parent does:* Read the problem together, and talk about the sand in the prawn's pit.  
+  *Parent says:* When a prawn tips, the sand presses on the low side. How could a marble in a box show us which side is low?  
+  *Child mode:* A prawn has a few grains of sand in a tiny pit with hairs in it. When the prawn tips to one side, the sand presses on the hairs on the low side, and the prawn feels which side it is. Put a marble in a round box or lid and tip it slowly. Where does the marble go? How could you find out where it went with your eyes shut?
 - **s2 (20 min)**  
-  *Parent does:* Think of an idea, then build it.  
-  *Parent says:* Tell me your idea first. What will show you which side is low?  
-  *Child mode:* Tell your idea. Then build it.
+  *Parent does:* Let your child explain the idea first, and then build it together.  
+  *Parent says:* Tell me your idea first. How will you know which side the marble is on?  
+  *Child mode:* Put something different on each of the four sides inside the box: front, back, left and right. It could be foil, cotton wool, paper or small bells. Choose things that you can tell apart by touch, or by the sound when the marble hits them. Mark the front on the outside of the box, so that you always hold it the same way.
 - **s3 (5 min)**  
-  *Parent does:* Test it: your child shuts their eyes while you tip the detector. Can they tell the direction?  
-  *Parent says:* Eyes shut. I will tip it. Which way is it tipped?  
-  *Child mode:* Shut your eyes. A grown-up tips it. Which way?
+  *Parent does:* Your child shuts their eyes and holds the box with you. Tip it one way, and ask which way it went. Do 8 tries, 2 for each direction, in a mixed-up order.  
+  *Parent says:* Shut your eyes. I'll tip it. Which side is low?  
+  *Child mode:* Shut your eyes. A grown-up tips the box forward, back, left or right, 8 times in a mixed-up order. Each time, listen or feel where the marble is, and say which side is low. How many did you get right out of 8? What would you change to get more?
+  - Note: Your child can also feel the tilt in their own hands. To make it a real test of the box, hold it yourself and let them only listen, or only touch the inside.
 
 ## Worksheets
 ### Hidden Senses Detective (core) (core, 15 questions)
 1. (match) Match each sense to what it tells you.  
-   **Answer:** Balance → when your head turns or tilts; Body position → where your hands and feet are; Temperature sense → warmth and cold; Pain → that something is hurting your body; Inside senses → hunger, thirst and needing the toilet. *Why:* These five senses are not on the list of five, and each has its own receptors.
-2. (fill) The three tiny loops of liquid in each inner ear are called the semicircular ____.  
-   **Answer:** ['canals']. *Why:* The semicircular canals feel the head turning, because the liquid inside lags behind and bends tiny hairs.
-3. (fill) The word for the senses inside your body, such as hunger and thirst, is ____.  
-   **Answer:** ['interoception']. *Why:* Interoception means sensing what is happening inside the body: hunger, thirst, being full, being short of breath and needing the toilet.
+   **Answer:** Balance → your head is turning or tilting; Body position → where your hands and feet are; Temperature sense → your skin is getting warmer or colder; Pain → something is hurting your body; Inside senses → you're hungry or thirsty, or need the toilet. *Why:* None of these five is on the old list, and each has receptors of its own.
+2. (fill) The three tiny loops full of liquid in each inner ear are called the semicircular ____.  
+   **Answer:** ['canals']. *Why:* They feel your head turning. The liquid is left behind and pushes on a soft flap with hairs in it.
+3. (fill) Hunger, thirst and needing the toilet are messages from inside your body. The long name for sensing them is ____.  
+   **Answer:** ['interoception']. *Why:* Interoception means sensing what's going on inside the body.
 4. (mcq) Which of these is the best conductor of heat?  
    Options: A cotton towel / A wooden spoon / A plastic plate / A steel tumbler  
-   **Answer:** A steel tumbler. *Why:* Metals such as steel carry heat quickly. Cloth, wood and plastic carry heat slowly, so they are poor conductors.
+   **Answer:** A steel tumbler. *Why:* Steel is a metal, and heat goes through metals quickly. Cloth, wood and plastic let heat through slowly.
 5. (sort) Sort these moments by the sense that noticed them.  
-   **Answer:** feeling the lift start → Balance; touching your nose with eyes shut → Body position; cold tiles under bare feet → Warm and cold; a thorn in your finger → Pain; the room spinning after a swing → Balance; eating without looking at your hand → Body position. *Why:* Each moment uses a different hidden sense. Balance feels turning and speeding up. Body position feels where your parts are.
-6. (write) In the Ice Race, the steel felt colder, but its ice melted first. Explain why, using the words 'heat' and 'conductor'.  
-   **Answer:** Steel is a good conductor of heat. It carries heat away from my warm hand fast, so it feels cold. It also carries heat from the room into the ice fast, so the ice melts first. Wood is a poor conductor, so it does both slowly.. *Why:* A strong answer explains both results with the same idea: steel moves heat quickly, in both directions.
-7. (draw) A bowl of water with a paper arrow floating on it is spun round, then stopped suddenly. Draw the bowl just after it stops. Show with arrows what the water is doing.  
-   **Answer:** A still bowl, with curved arrows showing the water and the paper arrow still turning.. *Why:* The water keeps turning after the bowl stops, just as the liquid in your ear loops keeps swirling after you stop spinning.
-8. (mcq) Why can you still walk down the stairs in a power cut?  
-   Options: Your eyes work in the dark / Stairs are always easy / Your balance and body-position senses keep working without light / Your ears hear the steps  
-   **Answer:** Your balance and body-position senses keep working without light. *Why:* The balance organs and the stretch sensors in your muscles need no light. They tell you where your feet are and whether you are tipping.
-9. (odd) Which one is the odd one out, and why? Stretch sensors in muscles, ear crystals, semicircular canals, taste buds.  
-   **Answer:** taste buds. *Why:* Taste buds are part of taste, one of the old five senses. The others are parts of the balance sense or the body-position sense.
+   **Answer:** feeling the lift start → Balance; touching your nose with your eyes shut → Body position; cold tiles under your bare feet → Warm and cold; a thorn in your finger → Pain; the room going round after a merry-go-round → Balance; eating without looking at your hand → Body position. *Why:* Balance notices turning and speeding up, and body position tells you where your hands are. The tiles make your skin colder, and the thorn hurts it.
+6. (write) In the Ice Race, the steel felt colder than the wood, but the ice on the steel melted first. Explain both of these. Use the words 'heat' and 'conductor'.  
+   **Answer:** Steel is a good conductor, so heat moves through it quickly. It takes heat out of my warm hand quickly, so it feels cold. It also brings heat to the ice quickly, so the ice melts first. Wood is a poor conductor, so it does both slowly.. *Why:* A strong answer uses one idea for both: steel moves heat quickly, whether it's out of your hand or into the ice.
+7. (draw) A bowl of water with a paper arrow floating in it has been turning for 20 seconds. Now somebody stops the bowl. Draw the bowl from above, just after it has stopped. Use curved arrows to show what the water is doing.  
+   **Answer:** The bowl is still, and curved arrows show the water and the paper arrow going on round.. *Why:* The water goes on after the bowl stops. In your ear, the liquid goes on for a moment too, and pushes the soft flap over.
+8. (mcq) The lights have gone out. Why can you still walk down the stairs, slowly and holding the rail?  
+   Options: Your eyes work well in the dark / Stairs are always easy / Your balance and body-position senses don't need light / Your ears hear the steps  
+   **Answer:** Your balance and body-position senses don't need light. *Why:* The loops and crystals in your ears and the receptors in your muscles work in the dark too. They tell you whether you're tipping, and where your feet are.
+9. (odd) Which one is the odd one out, and why? Receptors in muscles, crystals in the ears, loops in the ears, taste buds.  
+   **Answer:** taste buds. *Why:* Taste is on the old list of five. The other three belong to balance or body position, which aren't on that list.
 10. (truefalse) Pain is always bad for the body.  
-   **Answer:** False. *Why:* False. Short, sharp pain warns you to stop doing something harmful. People who have lost the sense of pain get hurt much more often.
-11. (label) Label the parts of the inner ear on the drawing: semicircular canals, the pouch with ear crystals, the nerve to the brain.  
-   **Answer:** ['semicircular canals', 'pouch with ear crystals', 'nerve to the brain']. *Why:* The canals feel turning, the crystals feel tilting and speeding up, and the nerve carries both signals to the brain.
-12. (order) Put these in order: what happens when you touch a hot tawa?  
-   **Answer:** ['pain receptors in your fingertip fire', 'the signal reaches your spinal cord', 'your hand jerks away', "you feel the pain and say 'ouch'"]. *Why:* The reflex goes from the spinal cord straight back to the muscles, so the hand often moves before the brain feels the pain.
-13. (fill) The sense of where your body parts are is called ____.  
-   **Answer:** ['proprioception']. *Why:* Proprioception comes from stretch sensors in muscles, tendons and joints.
-14. (write) Name one animal with a sense people do not have. What problem does the animal have, and how does the sense help?  
-   **Answer:** A prawn lives in dark, moving water and needs to know which way is up. Sand grains in their balance pits roll to the low side and press on hairs, so the prawn knows which way is down.. *Why:* A strong answer says the animal's own problem first, then how the sense solves it.
-15. (perspective) A girl and her brother touch the steel railing and the wooden door on their balcony in the morning. They say different things.  
-   **Answer:** A strong answer agrees that the railing and the door are at the same temperature. It uses the evidence that ice melts faster on steel, which could not happen if the steel were colder. It also says the other person is right about the feeling: the railing really does feel colder.. *Why:* Both are partly right. The feeling is real, but it measures heat leaving the hand, not temperature.
+   **Answer:** False. *Why:* False. Pain that comes when something hurts you is a warning, and it makes you stop. People who can't feel it get hurt much more often.
+11. (label) Look at the picture of the inner ear. What are the parts A, B and C? Choose from: semicircular canals, pouches with crystals, nerve to the brain.  
+   **Answer:** ['A: semicircular canals', 'B: pouches with crystals', 'C: nerve to the brain']. *Why:* The canals are the three loops, and they feel turning. The pouches below them feel tilting. The nerve carries the signals from both to the brain.
+12. (order) Your finger touches a hot tawa. Put these in the order in which they happen.  
+   **Answer:** ['pain receptors in your fingertip send a signal', 'the signal gets to your spinal cord', 'your hand jumps back', "you feel the pain and say 'ouch'"]. *Why:* The spinal cord sends a signal straight back to the arm muscles. So the hand often moves before the brain feels the pain.
+13. (fill) The sense of where the parts of your body are is called ____.  
+   **Answer:** ['proprioception']. *Why:* Proprioception comes from receptors in your muscles, tendons and joints.
+14. (write) Choose an animal with a sense that people don't have. What does the animal need to find out, and how does the sense help?  
+   **Answer:** Prawns live in dark, moving water and need to know which way is up. They have grains of sand in tiny pits with hairs. When a prawn tips, the sand presses on the hairs on the low side.. *Why:* A strong answer starts with what the animal needs, and then says how the sense helps with that.
+15. (perspective) A girl and her brother touch the steel railing and the wooden door on their balcony in the morning. They don't agree.  
+   **Answer:** I agree with the sister. Ice melted faster on the steel, and that couldn't happen if steel were colder than wood. But the brother is right that the railing feels colder.. *Why:* What the brother feels is real. But his hand feels how fast heat is leaving it, and not the temperature of the railing.
 ### Senses at Work (stretch) (stretch, 15 questions)
-1. (write) A lift starts going up, and you feel heavier for a moment. Then it moves smoothly, and you feel normal. Explain why, using the ear crystals.  
-   **Answer:** When the lift speeds up, the crystals lag behind and press down harder on the hairs, so I feel heavier. At a steady speed nothing presses extra, so I feel normal. My balance sense feels changes in speed, not steady movement.. *Why:* A strong answer explains that the crystals respond to speeding up and slowing down, not to steady movement.
-2. (mcq) Kathak dancers spin many times without falling. What do they do with their eyes and head?  
-   Options: Fix their eyes on one spot and turn the head quickly at the end of each spin / Close their eyes / Look at the floor / Look at the ceiling  
-   **Answer:** Fix their eyes on one spot and turn the head quickly at the end of each spin. *Why:* Fixing the eyes on one spot, called spotting, keeps the head still for most of each turn. The ear loops get less steady spinning, so the dancer gets less dizzy.
-3. (write) In Find the Dot, your pencil landed 2 cm from the dot with your eyes shut, but right on it with your eyes open. What does this tell you about how the senses work together?  
-   **Answer:** My body-position sense got my hand close, but my eyes made the last correction. Senses check each other, and with both, the hand is more exact.. *Why:* A strong answer says each sense does part of the job, and the brain puts them together.
-4. (mcq) On a hot afternoon, a steel railing in the sun feels hotter than a wooden door in the sun. Why?  
-   Options: Steel makes its own heat / Steel carries heat into your skin faster than wood / Wood is always cool / The sun shines more on steel  
-   **Answer:** Steel carries heat into your skin faster than wood. *Why:* When the steel is warmer than your skin, it carries heat into your skin fast, so it feels hotter. It is the same idea as the Ice Race, the other way round.
-5. (truefalse) You feel the steady part of a smooth lift ride just as strongly as the start.  
-   **Answer:** False. *Why:* False. The balance sense feels changes: starting, stopping and turning. At a steady speed, you feel nothing extra.
-6. (draw) Draw two hands: one on a steel plate and one on a wooden board. Use arrows to show the heat leaving each hand. Make the arrows bigger where more heat leaves.  
-   **Answer:** Big arrows from the hand into the steel, small arrows from the hand into the wood.. *Why:* More heat leaves the skin into the steel, so that hand cools faster and feels colder.
-7. (match) Match each animal to their problem.  
-   **Answer:** Python → finding a warm rat in the dark; Spider → knowing where an insect hit the web; Female mosquito → finding someone to bite for blood for her eggs; Sardine → turning with the shoal without bumping. *Why:* The python uses heat pits, the spider feels web shakes with her legs, the mosquito senses breath, and the sardine uses the lateral line.
-8. (fill) The chemical in mint that switches on cold receptors is called ____.  
-   **Answer:** ['menthol']. *Why:* Menthol switches on the same receptors that fire when something cold touches you. It does not change the temperature.
-9. (perspective) Sneha feels sick reading in the car on the ghat road to Munnar. Her grandmother and her cousin give advice.  
-   **Answer:** A strong answer explains the eyes-and-ears idea with the balance organs, and says the other idea is also studied by scientists. Both pieces of advice help, so trying both is sensible.. *Why:* Scientists still argue about the cause of car sickness, so a good answer weighs both ideas.
+1. (write) A lift starts to go up and you feel it, though you can't see out. Then it goes up at one steady speed, and you feel nothing. Explain why, using the crystals in your ears.  
+   **Answer:** When the lift speeds up, the heavy crystals are left behind for a moment, so the hairs under them bend and I feel it. At a steady speed the crystals move along with me, so nothing bends.. *Why:* A strong answer says that the crystals notice a change of speed, and not the moving itself.
+2. (mcq) Kathak dancers can spin many times without falling. What do they do with their eyes and head?  
+   Options: Look at one spot as long as they can, then turn the head round quickly / Keep their eyes shut / Look at the floor / Look at the ceiling  
+   **Answer:** Look at one spot as long as they can, then turn the head round quickly. *Why:* This way the head stays still for most of each turn, so the loops in the ears have less to feel. Years of practice help the brain too.
+3. (write) In Find the Dot, suppose your pencil landed 2 cm from the dot with your eyes shut, and right on the dot with your eyes open. What does that tell you about how your senses work together?  
+   **Answer:** My body-position sense brought my hand close to the dot, and my eyes corrected the last bit. Together they're better than either one alone.. *Why:* A strong answer says what each sense did.
+4. (mcq) A steel railing and a wooden door have been in the hot sun until both are hotter than your hand. The railing feels hotter than the door. Why?  
+   Options: Steel makes its own heat / Steel brings heat into your skin faster than wood does / Wood is always cool / Sunlight can't warm wood  
+   **Answer:** Steel brings heat into your skin faster than wood does. *Why:* Now heat goes from the railing into your hand, and steel moves it quickly. In the cool morning, steel moved heat quickly out of your hand, so it felt colder.
+5. (truefalse) When a lift is going up smoothly at a steady speed, you feel the movement as strongly as when it started.  
+   **Answer:** False. *Why:* False. Your balance sense notices starting, stopping, turning and tilting. At a steady speed nothing in your ear is being bent.
+6. (draw) Draw two hands, one lying on a steel plate and one on a wooden board. Draw arrows for the heat leaving each hand, with more arrows where more heat leaves.  
+   **Answer:** Many arrows from the hand into the steel, and a few from the hand into the wood.. *Why:* More heat leaves the hand on the steel, so that hand gets colder faster.
+7. (match) Match each animal to what they need to find out.  
+   **Answer:** Python → where a warm rat is in the dark; Spider → where an insect has hit the web; Female mosquito → where there is somebody to bite, to get blood for her eggs; Mackerel → when the rest of the shoal is turning. *Why:* Pythons feel heat with the pits on their lips, spiders feel the web shake, mosquitoes smell breath, and mackerel feel the water move.
+8. (fill) The chemical in mint that switches on your cold receptors is called ____.  
+   **Answer:** ['menthol']. *Why:* Menthol switches on the same receptors that real cold does. It doesn't change the temperature of anything.
+9. (perspective) Sneha feels sick when she reads in the car on the ghat road to Munnar. Her grandmother and her cousin both have advice.  
+   **Answer:** I think Paati's fits better, because the loops in Sneha's ears feel the bends while her eyes see a book that isn't moving. But Rohan's idea is studied by scientists too, and sitting where it bumps less also helps.. *Why:* Scientists haven't settled this yet, so a good answer takes both ideas seriously.
 10. (odd) Which one is the odd one out, and why? A steel tumbler, an aluminium lid, a copper vessel, a cotton napkin.  
-   **Answer:** a cotton napkin. *Why:* Cotton is a poor conductor of heat. The others are metals and good conductors, so they feel colder to the touch.
-11. (write) Your leg 'falls asleep' after sitting cross-legged, and you wobble when you stand up. Which sense is not working properly, and why do you wobble?  
-   **Answer:** My body-position sense. The squeezed nerves stop sending signals from my leg for a while, so my brain does not know where my foot is, and I cannot balance on it.. *Why:* A strong answer links the missing signals to the wobble.
-12. (write) Hunger is a message from inside the body. Name two other messages from inside the body, and say what each one makes you do.  
-   **Answer:** Thirst makes me drink. Needing the toilet makes me go. Being short of breath after running makes me slow down and rest.. *Why:* A strong answer names two different inside messages and links each to something the body needs.
-13. (sort) Sort these: does each one feel colder or warmer than you would expect, and why?  
-   **Answer:** a steel spoon in a cool room → Feels colder; a cotton mat on a cold floor → Feels warmer; the air after chewing mint → Feels colder; a mouthful of green chilli → Feels warmer. *Why:* Steel takes heat fast, and mint fools the cold receptors. Cotton takes heat slowly, and chilli fools the heat receptors.
-14. (label) Label the senses on the drawing of a girl climbing stairs: balance in her ears, body position in her legs, touch in her hand on the rail.  
-   **Answer:** ['balance', 'body position', 'touch']. *Why:* Climbing stairs uses several senses together. The brain puts them into one picture.
-15. (write) Suppose that in the Dizzy Timer you felt dizzy for 6 seconds after 5 spins and 14 seconds after 10 spins. Explain the difference.  
-   **Answer:** After 10 spins, the liquid in my ear loops was swirling more, so it took longer to slow down and stop. While it swirled, my brain thought I was still turning.. *Why:* A strong answer links the number of spins to how much the liquid was moving.
+   **Answer:** a cotton napkin. *Why:* Cotton is a poor conductor of heat. The other three are metals, which are good conductors, so they feel colder when you touch them in a cool room.
+11. (write) You've been sitting cross-legged and your leg has 'fallen asleep'. You stand up and wobble. Which sense isn't working properly, and why does that make you wobble?  
+   **Answer:** My body-position sense. Nerves in my leg were squeezed, so they stopped carrying signals for a while. My brain can't tell where my foot is, so it's hard to stand on it.. *Why:* A strong answer connects the missing signals with the wobbling.
+12. (write) Hunger is a message from inside your body. Write two other messages from inside you, and what each one makes you do.  
+   **Answer:** Thirst makes me drink water. A full bladder makes me go to the toilet. When I'm short of breath after running, I slow down.. *Why:* A strong answer has two different messages and says what each one is useful for.
+13. (sort) Sort these. Does each one feel colder than it really is, or warmer than it really is?  
+   **Answer:** a steel spoon in a cool room → Feels colder than it is; a cotton mat on a cold floor → Feels warmer than it is; air breathed in after a mint → Feels colder than it is; green chilli straight from the fridge → Feels warmer than it is. *Why:* Steel takes heat from your skin quickly, and cotton takes it slowly. Mint switches on cold receptors, and chilli switches on heat receptors.
+14. (label) Look at the picture of the girl climbing the stairs. Which sense is working at each letter? Choose from: balance, body position, touch.  
+   **Answer:** ['A: balance', 'B: touch', 'C: body position']. *Why:* A points to her ear, where the balance receptors are. B points to her hand on the rail, and C to the muscles of her leg. Her brain puts all three together.
+15. (write) In the Dizzy Timer, a girl was dizzy for 6 seconds after 5 spins and for 14 seconds after 10 spins. Why might it have lasted longer after 10? Use the soft flap in the loops of her ears.  
+   **Answer:** When she stopped, the liquid pushed the flap over to the other side. After 10 spins the flap had had time to come nearly upright, so it was pushed further over and needed longer to come back.. *Why:* A strong answer says that the brain gets the signal for turning as long as the flap is bent.
 ### Think Like a Sense Scientist (challenge) (challenge, 15 questions)
-1. (write) Many people think metal is colder than wood. Design a test, different from the Ice Race, to show whether they are right.  
-   **Answer:** Leave a steel tumbler and a wooden cup in the same room. Put a thermometer against each and wait. Both show the same reading. Or put a dab of butter on each in a warm room and see which melts first.. *Why:* A strong answer changes only one thing, uses a measurement or a result that does not depend on the hand, and says what each result would mean.
-2. (perspective) Scientists still count the senses differently.  
-   **Answer:** A strong answer uses the map, which showed separate cold spots, to support counting receptors, or argues that what matters is how it feels. It names one strength of the other view.. *Why:* There is no single right answer. The number of senses depends on how you choose to count.
-3. (write) In 1893, Alois Kreidl gave freshly moulted shrimps iron filings (tiny bits of iron) instead of sand, and held a magnet above them. The shrimps tipped over. A friend says the shrimps could see the magnet. What test could show that the iron in their balance pits made them tip?  
-   **Answer:** Give other freshly moulted shrimps sand and hold the same magnet above them. If they stay upright and only the shrimps with iron tip over, the iron in the pits is the reason, not their eyes.. *Why:* A strong answer changes one thing, iron or sand, and keeps the magnet the same.
-4. (mcq) Astronauts in space often feel sick for the first few days. Which is the best explanation?  
-   Options: With almost no feeling of down, their ear crystals send strange signals that do not match their eyes / Space is cold / They miss home / The food is different  
-   **Answer:** With almost no feeling of down, their ear crystals send strange signals that do not match their eyes. *Why:* In orbit, the ear crystals no longer rest towards one side, so the balance sense and the eyes disagree. Most astronauts get used to it within a few days.
-5. (write) A child is born unable to feel pain. Write three rules the family could follow to keep the child safe.  
-   **Answer:** Check the child's skin, hands and feet every day for cuts, burns and bruises. Test bath water and food temperature for them. Teach them to look carefully at what they touch and to rest a hurt part even when it does not hurt.. *Why:* A strong answer replaces each job pain does with a check the family can do.
-6. (mcq) In the Ice Race, the two cubes melted at almost the same time. Which is the most likely reason?  
-   Options: The steel plate had just come out of a hot sink, or the board was in the sun / Steel is a poor conductor / Ice is the same everywhere / Nobody watched closely  
-   **Answer:** The steel plate had just come out of a hot sink, or the board was in the sun. *Why:* If the two surfaces did not start at the same temperature, the test is not fair. Leaving both in the same shady spot for an hour fixes it. A thicker metal, such as an aluminium lid, gives a bigger difference.
-7. (draw) Draw a cartoon strip of four pictures showing how a fish's lateral line helps them escape a hunter in muddy water.  
-   **Answer:** 1. A fish in muddy water. 2. A bigger fish coming from behind, out of sight. 3. Water pushed ahead of the hunter reaching the fish's side. 4. The fish darting away.. *Why:* A strong strip shows the fish's problem, the water movement, the sense, and the escape, in order.
+1. (write) Many people think that metal is colder than wood. Think of a test that isn't the Ice Race and that could show whether they're right.  
+   **Answer:** Leave a steel tumbler and a wooden cup in one room for an hour, and hold a thermometer against each. If the numbers are the same, the metal isn't colder. Or put the same small dab of butter on each in a warm room, and see which one melts first.. *Why:* A strong answer changes only one thing, doesn't use a hand to measure, and says what each result would mean.
+2. (perspective) Two scientists (made up for this question) count the senses differently.  
+   **Answer:** I'd count receptors, because my map had cold spots with gaps between them, so there must be something special at those spots. But Dr. Ravi's way is closer to how it feels, because I don't notice two separate senses.. *Why:* Both ways are used by real scientists, so there isn't one right answer. What matters is the reason you give.
+3. (write) In 1893 Alois Kreidl gave shrimps tiny bits of iron in place of sand, and held a magnet near them. The shrimps tilted. A friend says: 'They just saw the magnet and got scared.' What test would show whether your friend is right?  
+   **Answer:** Give sand to some other shrimps who have just moulted, and hold the same magnet in the same place. If those shrimps stay straight and only the ones with iron tilt, then it's the iron in the pits and not their eyes.. *Why:* A strong answer keeps the magnet the same and changes only what's in the pits.
+4. (mcq) Many astronauts feel sick for the first few days in space. Which explanation fits best with what you know?  
+   Options: The crystals in their ears aren't pulled to any side, so ears and eyes don't agree / Space is cold / They miss home / The food is different  
+   **Answer:** The crystals in their ears aren't pulled to any side, so ears and eyes don't agree. *Why:* In a space station the crystals no longer tell the brain which way is down, but the eyes see a floor and a ceiling. Most astronauts get used to it in a few days.
+5. (write) A baby is born who can't feel pain. Write three rules that the family could follow to keep the child safe.  
+   **Answer:** Look at the child's whole skin every day for cuts, burns and swelling. Test bath water and food before the child touches them. Teach the child to look at what they're touching, and to rest a hurt part even if it doesn't hurt.. *Why:* A strong answer finds somebody or something else to do each job that pain does.
+6. (mcq) Somebody did the Ice Race, and the two cubes melted at almost the same time. What is the most likely reason?  
+   Options: The board had been in the sun just before / Steel is a poor conductor / All ice is the same / They used a clock  
+   **Answer:** The board had been in the sun just before. *Why:* If the board starts warmer than the plate, it isn't a fair test. Leaving both in the same shady place for an hour puts that right.
+7. (draw) Draw a comic of four pictures that shows how the lateral line helps a fish to get away from a hunter in muddy water.  
+   **Answer:** 1. A fish in muddy water. 2. A bigger fish comes from behind, where she can't see. 3. The water pushed by the hunter reaches her side. 4. She swims away fast.. *Why:* A strong comic shows what the fish can't see, what she feels, and what she does.
 8. (truefalse) A thermometer and your hand measure the same thing.  
-   **Answer:** False. *Why:* False. A thermometer measures temperature. Your hand feels how fast heat moves in or out of the skin, which also depends on what the thing is made of.
-9. (write) Your hand jerks away from a hot tawa before you feel the pain. Why is it useful that the reflex does not wait for the brain?  
-   **Answer:** The signal only has to go to the spinal cord and back, which is quicker. Every bit of time the hand stays on the tawa burns it more, so moving first saves skin.. *Why:* A strong answer links speed to less damage.
-10. (order) Put these in order: what happens in your ear when you start spinning, keep spinning, and stop?  
-   **Answer:** ['the liquid lags behind and bends the hairs one way', 'the liquid catches up and turns with you', 'the liquid keeps swirling and bends the hairs the other way', 'the liquid slows and stops, and the dizziness ends']. *Why:* This is why you feel turning at the start, feel little while spinning steadily, and feel turning the other way after you stop.
-11. (match) Match each test to the sense it tested.  
-   **Answer:** Spin and Stop → balance; Find the Dot → body position; Cold Spot Map → cold receptors in the skin; Cool Breath → cold receptors fooled by menthol. *Why:* Each test in this lesson picked out one hidden sense.
-12. (write) Some people say our senses show us the world exactly as it is. Steel feels colder than wood, but ice melts faster on steel. Do you agree? What does your sense of cold really show you?  
-   **Answer:** Partly. The sense of cold does tell me about the world, but not the temperature. It shows how fast heat is leaving my hand, which depends on me and on what I touch.. *Why:* A strong answer uses the ice on steel and wood to say what the sense actually reports.
-13. (sort) Sort these senses: do people have them, or only some other animals?  
-   **Answer:** balance → People have it; lateral line → Only some other animals; sensing heat with pits on the lips → Only some other animals; body position → People have it; sand grains in a balance pit → Only some other animals; warm and cold → People have it. *Why:* People share many senses with other animals, but fish, pythons and prawns have some we lack.
+   **Answer:** False. *Why:* False. A thermometer measures temperature. Your hand feels how fast heat is moving in or out of your skin, and that also depends on what you're touching.
+9. (write) Your hand jumps back from a hot tawa before you feel the pain. Why is it useful that the spinal cord doesn't wait for the brain?  
+   **Answer:** The way to the spinal cord and back is shorter than the way to the brain and back, so the hand moves sooner. The less time it's on the tawa, the smaller the burn.. *Why:* A strong answer connects moving sooner with a smaller burn.
+10. (order) What happens in one loop of your ear when you start to spin, keep spinning and then stop? Put these in order.  
+   **Answer:** ['the liquid is left behind, and the flap bends one way', 'you keep turning, and the flap slowly comes upright', 'you stop, and the liquid pushes the flap the other way', 'the flap is upright again, and the room is still']. *Why:* You feel the turning while the flap is bent. That's at the start of the spin, and again for some seconds after you stop.
+11. (match) Match each test to what it tested.  
+   **Answer:** Spin and Stop → balance; Find the Dot → body position; Cold Spot Map → where the cold receptors are in the skin; Cool Breath → what mint does to cold receptors. *Why:* Each test was about one sense that isn't on the list of five.
+12. (write) Some people say that our senses show us the world exactly as it is. But steel feels colder than wood, and ice melts faster on steel. Do you agree with them? What does your sense of cold really tell you?  
+   **Answer:** I agree only partly. My sense of cold tells me something true, which is how fast heat is leaving my hand. But that isn't the temperature of the plate.. *Why:* A strong answer says what the sense really notices, and uses the ice to explain it.
+13. (sort) Sort these senses. Do people have them, or only some other animals?  
+   **Answer:** balance → People have it; lateral line → Only some other animals; pits on the lips that feel heat → Only some other animals; body position → People have it; sand in a balance pit → Only some other animals; warmth and cold → People have it. *Why:* We share balance, body position, and warmth and cold with many other animals. Fish, pythons and prawns each have a sense that we don't.
 14. (odd) Which one is the odd one out, and why? The lateral line of a fish, the whiskers of a cat, the eyes of an owl, the heat pits of a python.  
-   **Answer:** the eyes of an owl. *Why:* Owls' eyes are very good, but people have eyes too. The others sense things people cannot: water flow, air movement through whiskers, and the heat of a body in the dark.
-15. (write) Make up a new test of a hidden sense, one that is not in this lesson. Say what you would change, what you would keep the same, and what you would measure.  
-   **Answer:** For example: does standing on one foot get easier after a week of practice? Change the day, keep the same foot, the same floor and eyes open, and measure seconds with a stopwatch.. *Why:* A strong answer changes one thing, keeps the rest the same, and measures a number.
+   **Answer:** the eyes of an owl. *Why:* People have eyes too, though an owl sees much better in the dark. We have no lateral line, no whiskers like a cat's, and no heat pits.
+15. (write) Make up your own test of a sense that isn't on the list of five. Say what you'd change, what you'd keep the same and what you'd measure.  
+   **Answer:** For example: does it get easier to stand on one foot after a week of practice? I'd change the day, keep the same foot and the same floor, and measure the seconds with a stopwatch.. *Why:* A strong answer changes one thing, keeps the rest the same, and measures something that you can write as a number.
 
 ## Videos
-- **Why Do We Get Dizzy?** (SciShow Kids, 4 min) id `dOGAQTwCMdM`: A short, friendly video about the liquid in the inner ear and why spinning makes us dizzy. Good after Spin and Stop. *Check:* Id, title and channel confirmed through YouTube's public oEmbed lookup. Not watched from here, so the length is a guess: a parent should preview it.
-- **Misconceptions About Temperature** (Veritasium, 4 min) id `vqDbMEdLiCs`: Shows people guessing whether ice melts faster on metal or on plastic, and why metal feels colder. The same idea as the Ice Race. Watch after doing the test, not before. *Check:* Id, title and channel confirmed through YouTube's public oEmbed lookup. Not watched from here: a parent should preview it.
-- **Do we have more than 5 senses?** (SciShow Psych, 6 min) id `m6BALyClWyg`: For the parent and older children: how scientists count the senses, with balance, body position and the senses inside us. *Check:* Id, title and channel confirmed through YouTube's public oEmbed lookup. Not watched from here: a parent should preview it.
+- **Why Do We Get Dizzy?** (SciShow Kids, 4 min) id `dOGAQTwCMdM`: A short video about the liquid in the inner ear and why spinning makes us dizzy. Watch it after Spin and Stop. *Check:* Id, title and channel confirmed through YouTube's public oEmbed lookup. Not watched from here, so the length is a guess: a parent should preview it.
+- **Misconceptions About Temperature** (Veritasium, 4 min) id `vqDbMEdLiCs`: People guess whether ice melts faster on metal or on plastic, and then find out. Watch it after your own Ice Race, because it shows the result. *Check:* Id, title and channel confirmed through YouTube's public oEmbed lookup. Not watched from here: a parent should preview it.
+- **Do we have more than 5 senses?** (SciShow Psych, 6 min) id `m6BALyClWyg`: For parents, and for children who want more: how scientists count the senses. *Check:* Id, title and channel confirmed through YouTube's public oEmbed lookup. Not watched from here: a parent should preview it.
 
 ## Quiz
-1. (mcq) Which of these is a sense that is NOT on the list of five?  
+1. (mcq) Which of these senses is NOT on the old list of five?  
    Options: Sight / Taste / Balance / Hearing  
-   **Answer:** Balance. *Why:* Balance has its own organs in the inner ear. Sight, taste and hearing are on the old list of five. Many more senses exist, such as body position, warmth, cold and pain.
-2. (mcq) A girl spins round 10 times and sits down. The room seems to keep turning. What is really still moving?  
-   Options: The room / Her eyes, by themselves / The liquid in the loops of her inner ear / The floor  
-   **Answer:** The liquid in the loops of her inner ear. *Why:* The liquid in her semicircular canals keeps swirling after she stops, so her brain thinks she is still turning. Her eyes do flick for a moment, but because the brain thinks the head is turning, not by themselves.
-3. (mcq) A steel plate and a wooden board have been in the same room all day. Which is true?  
-   Options: They are at the same temperature, but the steel feels colder / The steel is colder / The wood is colder / They are at the same temperature, and they feel the same  
-   **Answer:** They are at the same temperature, but the steel feels colder. *Why:* Things left in one room all reach room temperature. The steel feels colder because it carries heat away from your skin faster. 'The steel is colder' is the most common answer, but the Ice Race shows it is not: ice melts faster on the steel.
-4. (mcq) In the Ice Race, you put one ice cube on a steel plate and one on a wooden board. Which melts first?  
-   Options: The one on the wooden board / Both at the same time / The one on the steel plate / Neither, because the steel keeps it frozen  
-   **Answer:** The one on the steel plate. *Why:* Steel carries heat from the room into the ice quickly, so that cube melts first. Wood carries heat slowly. If the steel were really colder, its ice would last longer.
+   **Answer:** Balance. *Why:* The old list has sight, hearing, smell, taste and touch. Balance has receptors of its own, deep inside the ears. Body position, warmth, cold and pain aren't on the list either.
+2. (mcq) A girl spins 10 times and sits down. The room seems to go on turning. What is telling her brain that she's turning?  
+   Options: The room, which really moves / Her feet on the floor / Bent flaps in the loops of her inner ears / Wind blowing on her face  
+   **Answer:** Bent flaps in the loops of her inner ears. *Why:* When she stopped, the liquid in the loops kept going for a moment and pushed the flaps over. They take several seconds to come upright, and until then the bent hairs in them send the signal for turning. The room, the floor and the air were still.
+3. (mcq) A steel plate and a wooden board have been in the same room all day. Which of these is true?  
+   Options: They're at the same temperature, but the steel feels colder / The steel is colder / The wood is colder / They're at the same temperature and feel the same  
+   **Answer:** They're at the same temperature, but the steel feels colder. *Why:* Things left in one room end up at the temperature of the room. The steel feels colder because it takes heat out of your hand faster. If it were really colder, ice would last longer on it, and the Ice Race shows that it doesn't.
+4. (mcq) You put one ice cube on a steel plate and one on a wooden board. Which melts first?  
+   Options: The one on the wooden board / Both at the same time / The one on the steel plate / Neither, because steel keeps ice frozen  
+   **Answer:** The one on the steel plate. *Why:* Steel is a good conductor, so heat from the plate and the room reaches the ice quickly through it. Wood is a poor conductor, so its cube gets heat slowly and lasts longer.
 5. (mcq) You scratch your ear in the dark. How does your hand find your ear?  
-   Options: Your hand can see in the dark / Stretch sensors in your muscles and joints tell your brain where your hand is / You hear your hand moving / It is luck  
-   **Answer:** Stretch sensors in your muscles and joints tell your brain where your hand is. *Why:* This sense is called proprioception. The stretch sensors send signals all the time, so your brain knows where every part of you is, without your eyes.
+   Options: Your hand can see in the dark / Receptors in your muscles and joints tell your brain where your hand is / You hear your hand moving / It's just luck  
+   **Answer:** Receptors in your muscles and joints tell your brain where your hand is. *Why:* This is your body-position sense, proprioception. The receptors notice how much each muscle is stretched, and your brain works out from that where your hand is.
 6. (mcq) You touch a hot tawa, and your hand jumps back before you even say 'ouch'. What is this quick movement called?  
    Options: A habit / A dream / A choice / A reflex  
-   **Answer:** A reflex. *Why:* A reflex is a quick movement your body makes without you choosing it. The signal goes to the spinal cord and straight back to the arm muscles, so it is faster than thinking.
-7. (mcq) Doctors in Vellore found why people with leprosy lost parts of their fingers. What was the main reason?  
-   Options: The disease ate the fingers away / Their nerves stopped carrying pain, so they got hurt without noticing / They did not wash their hands / Their bones were too soft  
-   **Answer:** Their nerves stopped carrying pain, so they got hurt without noticing. *Why:* Paul Brand showed that the flesh was healthy. Without pain, people kept using burnt or cut hands, and the wounds got worse. Daily checks and soft shoes protected them.
-8. (mcq) A sardine is a small sea fish. She swims in a dark sea in a big shoal. How does she turn with the others without bumping?  
-   Options: Her lateral line feels the water move as they turn / She hears their hearts / She smells their food / She follows the Moon  
-   **Answer:** Her lateral line feels the water move as they turn. *Why:* The lateral line is a row of sensors along each side of a fish. It feels the water push as nearby fish move, so the shoal can turn together, even in the dark.
-9. (mcq) A prawn has just moulted, wriggling out of their old shell. Why do they pick up grains of sand?  
-   Options: To eat them / To put them in the balance pits at the base of their short feelers / To build a nest / To clean their legs  
-   **Answer:** To put them in the balance pits at the base of their short feelers. *Why:* The balance pits are part of the shell, so the old sand goes away with it. New sand grains rest on the sensing hairs and show the prawn which way is down.
-10. (mcq) After sucking a peppermint sweet, you sip water and it feels very cold. Why?  
-   Options: Menthol in peppermint switches on your cold receptors / The mint cools the water / Your mouth is burnt / The water came from the fridge  
-   **Answer:** Menthol in peppermint switches on your cold receptors. *Why:* Menthol switches on cold receptors, so they send 'cold' signals though the water's temperature has not changed.
-11. (mcq) You want to test whether you get dizzier after 10 spins than after 5. What makes it a fair test?  
-   Options: Spin faster for 10 than for 5 / Spin at the same speed and rest until normal between tries / Do 5 spins on the bed and 10 on the floor / Only do one try  
-   **Answer:** Spin at the same speed and rest until normal between tries. *Why:* In a fair test, only the number of spins changes. The speed, the place and the rest between tries stay the same, so any difference comes from the number of spins.
-12. (mcq) Why do many children feel sick reading a book in a moving car?  
-   Options: Books are heavy / Their ears feel the car moving, but their eyes, on the book, see no movement / The car is too cold / Reading uses up their energy  
-   **Answer:** Their ears feel the car moving, but their eyes, on the book, see no movement. *Why:* The best-known idea is that the balance sense and the eyes disagree. Scientists still argue about it. Looking out at the road usually helps.
+   **Answer:** A reflex. *Why:* In a reflex, the signal goes to the spinal cord and straight back to the arm muscles, so the hand moves before you've decided anything. A choice or a habit needs your brain to act first.
+7. (mcq) Why did people with leprosy lose parts of their fingers?  
+   Options: The illness ate the fingers away / Their nerves stopped carrying pain, so they got hurt and didn't notice / They didn't wash their hands / Their bones were too soft  
+   **Answer:** Their nerves stopped carrying pain, so they got hurt and didn't notice. *Why:* People used to think that the illness ate the fingers. Doctors in Vellore saw that the flesh was healthy. Without pain, nobody rests a burnt or cut hand, so the wounds got worse and worse.
+8. (mcq) It's dark, and a mackerel is swimming in a big shoal. How does she turn with the others and not bump into them?  
+   Options: Her lateral line feels the water move when they turn / She hears their hearts beating / She smells their food / She follows the Moon  
+   **Answer:** Her lateral line feels the water move when they turn. *Why:* The lateral line is a row of receptors along each side of a fish. When the fish next to her turns, the water moves, and she feels that on her side.
+9. (mcq) A prawn has just moulted, which means coming out of the old shell. Now the prawn picks up grains of sand. What for?  
+   Options: To eat them / To put them in the balance pits / To build a nest / To clean the new shell  
+   **Answer:** To put them in the balance pits. *Why:* The lining of the balance pits came off with the old shell, and the sand went with it. New grains have to lie on the hairs, so that the prawn can feel which way is down.
+10. (mcq) After a peppermint sweet, water from the tap feels very cold. Why?  
+   Options: Menthol in the mint switches on your cold receptors / Mint cools the water down / Your mouth is burnt / The water came from the fridge  
+   **Answer:** Menthol in the mint switches on your cold receptors. *Why:* The water is as warm as it was before. Menthol switches on the same receptors that real cold does, so your brain gets the signal for cold.
+11. (mcq) You want to know if 10 spins make you dizzier than 5. How do you make the test fair?  
+   Options: Spin faster when you do 10 / Spin at the same speed both times, and rest until you feel normal in between / Do 5 spins on the grass and 10 on the floor / Do it once and stop  
+   **Answer:** Spin at the same speed both times, and rest until you feel normal in between. *Why:* Only the number of spins should be different. If the speed or the place changes too, you can't tell which of them made the difference.
+12. (mcq) Why do many children feel sick when they read in a moving car? Choose the idea that most scientists hold.  
+   Options: Books are too heavy for a car / Their ears feel the car moving, but their eyes see a book that isn't moving / The car is too cold / Reading uses up their energy  
+   **Answer:** Their ears feel the car moving, but their eyes see a book that isn't moving. *Why:* Most scientists think that the sickness comes when the ears and the eyes disagree. It isn't settled yet, and some think it's about keeping the body steady. Looking out at the road helps many people.
 
 ## Applications
-- Doctors test the balance sense by watching a patient's eyes after they turn their head, or after warm or cool water is put gently in the ear.
-- Pilots train in spinning chairs to learn that their balance sense can fool them in cloud, so they trust their instruments.
-- Cooking vessels have wooden or plastic handles, because these carry heat slowly and do not burn the hand.
-- Mint and menthol are used in toothpaste, sweets and balms to make the mouth or skin feel cool.
-- People with diabetes or leprosy check their feet every day, because they may not feel a wound.
-- Engineers have built robot boats and underwater robots with flow sensors that copy a fish's lateral line.
-- Physiotherapists help people recover their body-position sense after an injury, with balance boards and eyes-shut exercises.
-- Mosquito traps use carbon dioxide and warmth to attract mosquitoes, copying the signals they follow to find people.
+- If somebody is often dizzy, a doctor can test the loops in their ears. The doctor turns the person's head, or puts warm or cool water into the ear, and watches how the eyes move.
+- Pilots practise in a chair that spins, so that they find out how their balance sense can fool them. In thick cloud they have to trust the plane's instruments and not their ears.
+- Cooking pots have wooden or plastic handles, because heat goes through those slowly and the handle doesn't burn your hand.
+- Menthol is put in toothpaste, sweets and balms, so that your mouth or skin feels cool.
+- People who have lost the feeling in their feet after leprosy or diabetes look at their feet every day, because pain won't tell them about a cut.
+- Engineers have built underwater robots with a row of sensors along the side, copied from the lateral line of fish. The robots can feel water moving even where it's too muddy for a camera.
+- After a knee or ankle injury, a physiotherapist may ask you to stand on a wobbly board. It trains your balance and body-position senses again.
+- Some mosquito traps give out carbon dioxide and warmth. Mosquitoes fly to them, because those are the things they follow to find a person.
 
 ## Spotted around us
-- The steel railing on a balcony feels colder in the morning than the wooden door next to it.
-- A giant wheel at a temple festival, a mela or a Durga Puja fair, and the wobbly feeling when you step off.
-- A Kathak or Bharatanatyam dancer spinning, with her eyes fixed on one spot.
-- A shoal of fish in a temple tank turning all at once.
-- Prawns at the fish market, with their long and short feelers.
-- A mosquito finding you in a dark bedroom, though you cannot see her.
-- The wooden or plastic handle on a steel kadai or a pressure cooker.
+- A steel railing and a wooden door on a balcony in the morning. Touch both, and see which one feels colder.
+- A merry-go-round at a mela or in a park. Watch how people walk for the first few steps after they get off.
+- A Kathak dancer spinning. Watch her head: it stays still for a moment, looking at one spot, and then goes round quickly.
+- A shoal of fish in a temple tank or a pond, turning all together.
+- Prawns at the fish market. Look for the two long feelers and the short ones, where the balance pits are.
+- A mosquito who finds you in a dark bedroom. She smelled your breath.
+- The wooden or plastic handle on a steel kadai or a pressure cooker. Look, but don't touch if the stove is on.
 
 ## Open questions
-- **How do signals from cold receptors become the feeling of cold?** Scientists can follow the signals into the brain, but nobody knows how signals become a feeling.
-- **Exactly why do some people get car sick or seasick, and others never do?** There are several ideas, such as the senses disagreeing or the body struggling to stay steady. None of them explains every case.
-- **How many senses do people really have?** It depends on how you count, by receptor or by experience. Scientists have not agreed on one way.
-- **Do elephants hear through their feet?** Elephants make very low rumbles that travel through the ground. Some studies, such as Caitlin O'Connell-Rodwell's, found that elephants react to these ground rumbles. How far and how well they use them is still being studied.
+- **How do signals from cold receptors turn into the feeling of cold?** Scientists can follow the signals all the way into the brain. But nobody knows how a signal becomes something that you feel.
+- **Why do some people get sick in cars or on boats, and others never do?** There are several ideas, such as ears and eyes disagreeing, or the body not being able to keep steady. None of them explains every person.
+- **How many senses do people have?** It depends on whether you count receptors or feelings, and scientists haven't agreed on one way.
+- **Do elephants listen through their feet?** Elephants make very low rumbles that travel through the ground as well as the air. Caitlin O'Connell-Rodwell and others found that elephants react to rumbles in the ground. How much elephants use this, and from how far away, is still being studied.
 
 ## Questions to ask kids
-- Which feels colder, the floor tiles or the doormat? Are they really different temperatures?
-- How do you know where your feet are under the blanket?
-- Why does the room spin after you get off a swing?
-- What do you think a fish feels when you put your hand in the fish tank?
-- If you could have one animal's sense, which would you choose?
-- What did pain warn you about this week?
-- Can you stand on one foot with your eyes shut while I count to ten?
-- Why does a steel tumbler of hot milk feel hotter than a clay cup of the same milk?
+- Which feels colder, the floor tiles or the doormat? Do you think they're really at different temperatures?
+- How do you know where your feet are when they're under the blanket?
+- Why does everything seem to go round when you get off a merry-go-round?
+- What do you think fish feel when you put your hand in the water?
+- If you could borrow one animal's sense for a day, which would you choose?
+- Did anything hurt this week? What was it telling you?
+- Can you stand on one foot with your eyes shut while I count to ten? I'll stand next to you.
+- Hot milk in a steel tumbler is harder to hold than hot milk in a clay cup. Why?
 - How does a mosquito find you at night?
-- Is hunger a sense? What tells you that you are hungry?
+- Is hunger a sense? How do you know that you're hungry?
 
 ## Jokes
-- Why did the steel plate feel so cold? *It kept taking all the heat.*
-- What did one ear say to the other after the giant wheel? *Stop spinning, I'm getting dizzy!*
-- Why did the mint go to school? *To be the coolest one in class.*
-- What did the spider say when the web shook? *Lunch is ringing the bell!*
-- Why didn't the ice cube sit on the steel plate? *It didn't want to melt down.*
-- What does a python say when a rat walks by? *I can feel you're hot stuff.*
-- Why did the foot fall asleep? *It was tired of being stood on.*
-- What's a mosquito's favourite smell? *Your breath, sadly.*
-- Why was the wooden spoon so calm? *It never takes the heat.*
-- What did the tummy say to the brain at noon? *This is your inside sense calling: lunch!*
+- Why does nobody lend anything to the steel plate? *It takes your heat and doesn't give it back.*
+- What did one ear say to the other on the merry-go-round? *Hold on, my liquid hasn't stopped yet!*
+- Why did the mint get invited to every party? *It makes everyone feel cool, and it doesn't even do anything.*
+- What did the spider say when the web shook? *Coming! Is that lunch, or just the wind?*
+- Why did the ice cube ask to sit on the wooden board? *It wanted to stay for longer.*
+- Why can't a rat win at hide-and-seek with a python? *The rat is always getting warmer.*
+- Why was the foot late for school? *It had fallen asleep.*
+- What did the mosquito say to the girl who was holding her breath? *Take your time. I can wait.*
+- Why did the prawn bring a bucket of sand to the party? *In case she changed her dress and lost her balance.*
+- What did the tummy say to the brain in the maths class? *Here's a message from inside: how many minutes until lunch?*
 
 ## Connected maths
-- In the Dizzy Timer, the dizziness lasted 6 seconds after 5 turns and 14 seconds after 10 turns. How many more seconds did it last after 10 turns? If the pattern goes on, guess how long it would last after 15 turns, and say why it is only a guess. **8 more seconds. A guess for 15 turns is about 22 seconds, but it is only a guess.**. 14 - 6 = 8. Each extra 5 turns added 8 seconds, so 14 + 8 = 22. It is only a guess, because the liquid in the ear may stop speeding up after a while, and we have not tested 15 turns. (queues `math.patterns.number-patterns.L3`)
-- In Find the Dot, the writing hand missed by 2, 1, 3, 1 and 2 cm. The other hand missed by 4, 3, 2, 3 and 3 cm. Which hand did better? By how much in total? **The writing hand did better, by 6 cm in total.**. Writing hand: 2 + 1 + 3 + 1 + 2 = 9 cm. Other hand: 4 + 3 + 2 + 3 + 3 = 15 cm. 15 - 9 = 6. A smaller total miss means the hand landed closer. (queues `math.addition-subtraction.mental-strategies.L3`)
-- In the Ice Race, the cube on the steel plate melted in 15 minutes. The cube on the wooden board took 45 minutes. How many times as long did the wooden board's cube last? **3 times as long.**. 45 divided by 15 is 3. So the cube on the wood lasted 3 times as long as the cube on the steel. These are made-up numbers, and your own times will depend on the room. (queues `math.division.division-facts.L3`)
-- On a Cold Spot Map, 16 squares were tested. 10 felt cold and the rest felt only like a touch. How many felt only like a touch? What fraction of the squares felt cold? **6 felt only like a touch. 10 out of 16 felt cold, which is the same as 5 out of 8.**. 16 - 10 = 6. 10 sixteenths is the same as 5 eighths, because both numbers can be halved. (queues `math.fractions.fractions-of-a-whole.L3`)
-- A Body Messages Diary kept for 5 days had 4 balance messages, 7 body-position messages, 5 warm-and-cold messages, 2 pain messages and 12 inside-sense messages. Draw a bar chart. Which sense sent the most messages? Why do you think so? **The inside senses sent the most, 12 messages.**. The tallest bar is inside senses, 12. That makes sense: we feel hungry, thirsty and need the toilet several times every day, but we rarely get hurt. (queues `math.data.bar-charts.L3`)
+- A girl did the Dizzy Timer. She was dizzy for 6 seconds after 5 turns and for 14 seconds after 10 turns. How many more seconds was it after 10 turns? If it went up by the same amount again, how long would it be after 15 turns? Why is that only a guess? **8 seconds more. After 15 turns it would be 22 seconds, if it went up by the same amount again.**. 14 - 6 = 8. So 5 more turns added 8 seconds, and 14 + 8 = 22. It's a guess because nobody tested 15 turns. The flap in the ear comes upright while you go on spinning, and once it's upright, more turns can't add much. (queues `math.patterns.number-patterns.L3`)
+- In Find the Dot, a boy's writing hand missed by 2, 1, 3, 1 and 2 cm. His other hand missed by 4, 3, 2, 3 and 3 cm. Which hand came closer, and by how many centimetres in all? **The writing hand came closer, by 6 cm in all.**. Writing hand: 2 + 1 + 3 + 1 + 2 = 9 cm. Other hand: 4 + 3 + 2 + 3 + 3 = 15 cm. 15 - 9 = 6. A smaller total means that the hand landed closer to the dots. (queues `math.addition-subtraction.mental-strategies.L3`)
+- In one Ice Race, the cube on the steel plate melted in 15 minutes, and the cube on the wooden board in 45 minutes. How many times as long did the cube on the wood last? **3 times as long.**. 45 ÷ 15 = 3. So the cube on the wood lasted 3 times as long. Your own times will be different, because they depend on the room and on the size of the cubes. (queues `math.division.division-facts.L3`)
+- On one Cold Spot Map, 16 squares were tested. 10 of them felt cold, and the rest felt only like a touch. How many felt only like a touch? What fraction of the squares felt cold? **6 felt only like a touch. 10 out of 16 felt cold, and that's the same as 5 out of 8.**. 16 - 10 = 6. Put the 16 squares in pairs and you get 8 pairs, and the 10 cold squares make 5 pairs. So 10 sixteenths is the same as 5 eighths. (queues `math.fractions.fractions-of-a-whole.L3`)
+- After 5 days, a Body Messages Diary had 4 balance messages, 7 body-position messages, 5 warm-and-cold messages, 2 pain messages and 12 messages from the inside senses. Draw a bar chart. Which sense sent the most, and why might that be? **The inside senses sent the most, with 12 messages.**. The tallest bar is the one for inside senses. That makes sense, because you get hungry and thirsty and need the toilet several times every day, and you don't get hurt that often. (queues `math.data.bar-charts.L3`)
 
 ## Song
 The World Comes In (sci.senses.L3): Topic-level song for Senses L3
 
 ## Links
-- [Neuroscience for Kids](https://faculty.washington.edu/chudler/neurok.html) · interactive: A free website by a brain scientist, Eric Chudler, with simple experiments on the senses, including balance, touch and temperature.
-- [KidsHealth: Your Ears](https://kidshealth.org/en/kids/ears.html) · interactive: A short, clear page for children about the parts of the ear, including the balance organs.
+- [Neuroscience for Kids](https://faculty.washington.edu/chudler/neurok.html) · interactive: A free website by Eric Chudler, a brain scientist, with simple experiments on balance, touch, temperature and other senses.
+- [KidsHealth: Your Ears](https://kidshealth.org/en/kids/ears.html) · interactive: A short page for children about the parts of the ear, with the loops for balance too.
 - [Visvesvaraya Industrial and Technological Museum](https://www.vismuseum.gov.in) · place · Bengaluru: A science museum with hands-on galleries, including the human body.
 - [Science City](https://www.sciencecitykolkata.org.in) · place · Kolkata: A large science centre with exhibits on the senses and the human body.
 
 ## Things to buy
-- [A digital stopwatch (optional)](https://www.amazon.in/s?k=digital+stopwatch) (tool): Used in The Dizzy Timer: does more spinning mean longer dizziness?. About ₹150 to ₹400. A phone stopwatch works well. Used in e3. Get it before The Dizzy Timer: does more spinning mean longer dizziness?.
-- [A 30 centimetre ruler with millimetres](https://www.amazon.in/s?k=30+cm+ruler) (tool): Used in Find the Dot: how well do your hands know where they are?. About ₹10 to ₹30. Any school ruler is fine. Used in e2. Get it before Find the Dot: how well do your hands know where they are?.
+- [A digital stopwatch (optional)](https://www.amazon.in/s?k=digital+stopwatch) (tool): Used in The Dizzy Timer: does more spinning mean longer dizziness? About ₹150 to ₹400. A phone stopwatch works well. Used in e3. Get it before The Dizzy Timer: does more spinning mean longer dizziness?
+- [A 30 centimetre ruler with millimetres](https://www.amazon.in/s?k=30+cm+ruler) (tool): Used in Find the Dot: how well do your hands know where they are? About ₹10 to ₹30. Any school ruler is fine. Used in e2. Get it before Find the Dot: how well do your hands know where they are?
 - [A small hand mirror](https://www.amazon.in/s?k=small+hand+mirror) (material): Used in Guard the Feet: help someone who has lost the sense of pain in their feet. About ₹20 to ₹80. A shiny steel plate shows reflections too. Used in c1. Get it before Guard the Feet: help someone who has lost the sense of pain in their feet.
 - [Chart paper or card (a few sheets)](https://www.amazon.in/s?k=chart+paper+sheets) (material): Used in Guard the Feet: help someone who has lost the sense of pain in their feet. About ₹10 to ₹25 a sheet. Cut open an old cardboard box. Used in c1. Get it before Guard the Feet: help someone who has lost the sense of pain in their feet.
 - [Cotton wool](https://www.amazon.in/s?k=cotton+wool+roll) (material): Used in Guard the Feet: help someone who has lost the sense of pain in their feet, Build a Prawn's Balance Pit: a tilt detector. About ₹20 to ₹50. Torn clean cloth works. Used in c1, c2. Get it before Guard the Feet: help someone who has lost the sense of pain in their feet.
@@ -731,20 +901,20 @@ The World Comes In (sci.senses.L3): Topic-level song for Senses L3
 - [Printed pages for the game cards and the worksheets]() (material): The game pieces and the worksheets are meant to be printed. A copy shop charges about ₹1 to ₹2 a page. Plain paper is fine. Used in g1, g2, ws-core, ws-stretch, ws-challenge. Print the game and the core worksheet before the first session.
 
 ## Warm-up
-- Where is your balance sense? → Inside your inner ears.
-- What is the sense of where your body parts are called? → Proprioception.
-- Which melts ice faster, a steel plate or a wooden board? → The steel plate.
-- Why do you feel dizzy after spinning? → The liquid in the loops of your inner ear keeps swirling.
-- What does a fish's lateral line feel? → Water moving around the fish.
-- What does a prawn keep in their balance pits? → Grains of sand.
-- What does pain do for the body? → It warns you, so you stop and protect the hurt part.
+- Where are the receptors for your balance sense? → Deep inside your ears.
+- What is the long name for the sense of where your hands and feet are? → Proprioception.
+- Where does ice melt faster, on a steel plate or on a wooden board? → On the steel plate.
+- Why do you feel dizzy after you stop spinning? → The soft flaps in the loops of your ears are still bent, so your brain thinks that you're turning.
+- What does a fish feel with the lateral line? → The water moving around them.
+- What do prawns have in their balance pits? → Grains of sand.
+- What is pain good for? → It warns you that something is hurting you, so you stop and look after that part.
 - What in mint makes your mouth feel cold? → Menthol.
-- How does a mosquito find you in the dark? → By the carbon dioxide in your breath, then your warmth and smell.
-- What is a reflex? → A quick movement your body makes without you choosing it.
+- How does a mosquito find you in the dark? → She smells the carbon dioxide in your breath, and then follows your warmth and smell.
+- What is a reflex? → A quick movement that your body makes before you've decided anything.
 
 ## Plan
 - Start options: a1, e1, story, g1, big_questions, cards
-- Default order: intro → a1 → summary → terms → e1 → explanations → story → a2 → e2 → a3 → a4 → g2 → p1 → videos → ws-core → e3 → a5 → g1 → agreed → challenging → ws-stretch → c1 → c2 → big_questions → ws-challenge → open_questions → quiz
+- Default order: intro → a1 → summary → terms → e1 → a2 → a3 → a4 → explanations → story → e2 → g2 → p1 → videos → ws-core → e3 → a5 → g1 → agreed → challenging → ws-stretch → c1 → c2 → big_questions → ws-challenge → open_questions → quiz
 - Core: a1, e1, a2, a3, g2, ws-core
 
 ## Sources
@@ -761,3 +931,5 @@ The World Comes In (sci.senses.L3): Topic-level song for Senses L3
 - Reviews of the fish lateral line by Sheryl Coombs and others
 - McMeniman and others, 'Multimodal integration of carbon dioxide and other sensory cues drives mosquito attraction to humans', Cell 156, 2014
 - O'Connell-Rodwell and others, 'Wild African elephants discriminate between familiar and unfamiliar conspecific seismic alarm calls', Journal of the Acoustical Society of America 122, 2007
+- Wang and others, 'Transduction of the Geomagnetic Field as Evidenced from alpha-Band Activity in the Human Brain', eNeuro, 2019
+- Reviews of the semicircular canals: the liquid stops soon after the head, the bent cupula (the flap) returns in about 4 to 7 seconds, and the brain makes the signal last longer (velocity storage), PMC3060364 and PMC2774407
