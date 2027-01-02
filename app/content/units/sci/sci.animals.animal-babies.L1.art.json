@@ -7,28 +7,199 @@
  "expl.1": {
   "src": "media/img/sci.animals.animal-babies.L1/expl.1.webp",
   "drawn": true,
-  "ar": 1.0
+  "ar": 1.333
+ },
+ "expl.1.0": {
+  "src": "media/img/sci.animals.animal-babies.L1/expl.1.0.webp",
+  "drawn": true,
+  "ar": 1.221,
+  "crop": [
+   0.0638,
+   0.06,
+   0.8288,
+   0.905
+  ]
+ },
+ "expl.10": {
+  "src": "media/img/sci.animals.animal-babies.L1/expl.10.webp",
+  "drawn": true,
+  "ar": 1.481,
+  "crop": [
+   0.0,
+   0.0,
+   1.0,
+   0.9
+  ]
+ },
+ "expl.10.0": {
+  "src": "media/img/sci.animals.animal-babies.L1/expl.10.0.webp",
+  "credit": "Teja Yantrapalli, CC BY, via iNaturalist",
+  "ar": 1.333
+ },
+ "expl.11": {
+  "src": "media/img/sci.animals.animal-babies.L1/expl.11.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "expl.12": {
+  "src": "media/img/sci.animals.animal-babies.L1/expl.12.webp",
+  "credit": "Morten Ross, CC BY, via iNaturalist",
+  "ar": 1.501
  },
  "expl.2": {
   "src": "media/img/sci.animals.animal-babies.L1/expl.2.webp",
   "drawn": true,
-  "ar": 1.412,
-  "crop": [
-   0.0188,
-   0.18,
-   0.9638,
-   0.6825
-  ]
+  "ar": 1.0
  },
  "expl.3": {
   "src": "media/img/sci.animals.animal-babies.L1/expl.3.webp",
-  "credit": "Morten Ross, CC BY, via iNaturalist",
-  "ar": 1.501
+  "drawn": true,
+  "ar": 1.663,
+  "crop": [
+   0.0,
+   0.1983,
+   1.0,
+   0.8017
+  ]
+ },
+ "expl.3.0": {
+  "src": "media/img/sci.animals.animal-babies.L1/expl.3.0.webp",
+  "drawn": true,
+  "ar": 1.515,
+  "crop": [
+   0.0488,
+   0.1217,
+   0.93,
+   0.8183
+  ]
+ },
+ "expl.3.1": {
+  "src": "media/img/sci.animals.animal-babies.L1/expl.3.1.webp",
+  "drawn": true,
+  "ar": 1.384,
+  "crop": [
+   0.0725,
+   0.135,
+   0.87,
+   0.8383
+  ]
+ },
+ "expl.3.2": {
+  "src": "media/img/sci.animals.animal-babies.L1/expl.3.2.webp",
+  "credit": "payalm, CC BY, via iNaturalist",
+  "ar": 0.674
+ },
+ "expl.3.3": {
+  "src": "media/img/sci.animals.animal-babies.L1/expl.3.3.webp",
+  "credit": "Ramesh Shenai, CC BY, via iNaturalist",
+  "ar": 1.498
+ },
+ "expl.4": {
+  "src": "media/img/sci.animals.animal-babies.L1/expl.4.webp",
+  "drawn": true,
+  "ar": 1.349,
+  "crop": [
+   0.1212,
+   0.2,
+   0.7825,
+   0.7733
+  ]
+ },
+ "expl.4.0": {
+  "src": "media/img/sci.animals.animal-babies.L1/expl.4.0.webp",
+  "drawn": true,
+  "ar": 1.239,
+  "crop": [
+   0.0838,
+   0.0517,
+   0.8488,
+   0.9133
+  ]
+ },
+ "expl.4.1": {
+  "src": "media/img/sci.animals.animal-babies.L1/expl.4.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "expl.5": {
+  "src": "media/img/sci.animals.animal-babies.L1/expl.5.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "expl.5.0": {
+  "src": "media/img/sci.animals.animal-babies.L1/expl.5.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "expl.6": {
+  "src": "media/img/sci.animals.animal-babies.L1/expl.6.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "expl.6.0": {
+  "src": "media/img/sci.animals.animal-babies.L1/expl.6.0.webp",
+  "drawn": true,
+  "ar": 1.338,
+  "crop": [
+   0.045,
+   0.0933,
+   0.91,
+   0.9067
+  ]
+ },
+ "expl.7": {
+  "src": "media/img/sci.animals.animal-babies.L1/expl.7.webp",
+  "drawn": true,
+  "ar": 1.584,
+  "crop": [
+   0.0,
+   0.1583,
+   1.0,
+   0.8417
+  ]
+ },
+ "expl.8": {
+  "src": "media/img/sci.animals.animal-babies.L1/expl.8.webp",
+  "drawn": true,
+  "ar": 2.105,
+  "crop": [
+   0.0,
+   0.3317,
+   1.0,
+   0.6333
+  ]
+ },
+ "expl.8.0": {
+  "src": "media/img/sci.animals.animal-babies.L1/expl.8.0.webp",
+  "drawn": true,
+  "ar": 1.547,
+  "crop": [
+   0.0,
+   0.1383,
+   1.0,
+   0.8617
+  ]
+ },
+ "expl.9": {
+  "src": "media/img/sci.animals.animal-babies.L1/expl.9.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "expl.9.0": {
+  "src": "media/img/sci.animals.animal-babies.L1/expl.9.0.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a1": {
   "src": "media/img/sci.animals.animal-babies.L1/flow.a1.webp",
   "drawn": true,
-  "ar": 1.0
+  "ar": 1.287,
+  "crop": [
+   0.095,
+   0.1767,
+   0.745,
+   0.7717
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.animals.animal-babies.L1/flow.a2.webp",
@@ -66,18 +237,29 @@
  "flow.e1": {
   "src": "media/img/sci.animals.animal-babies.L1/flow.e1.webp",
   "drawn": true,
-  "ar": 1.481,
+  "ar": 1.384,
   "crop": [
    0.0188,
-   0.285,
-   0.9625,
-   0.65
+   0.0767,
+   0.9375,
+   0.9033
   ]
  },
  "flow.p1": {
   "src": "media/img/sci.animals.animal-babies.L1/flow.p1.webp",
   "drawn": true,
-  "ar": 1.0
+  "ar": 1.631,
+  "crop": [
+   0.05,
+   0.16,
+   0.9238,
+   0.755
+  ]
+ },
+ "hook": {
+  "src": "media/img/sci.animals.animal-babies.L1/hook.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "intro": {
   "src": "media/img/sci.animals.animal-babies.L1/intro.webp",
@@ -86,13 +268,19 @@
  },
  "roots.0": {
   "src": "media/img/sci.animals.animal-babies.L1/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true,
+  "ar": 1.591,
+  "crop": [
+   0.0138,
+   0.17,
+   0.9788,
+   0.82
+  ]
  },
  "setup.a1.0": {
   "src": "media/img/sci.animals.animal-babies.L1/setup.a1.0.webp",
   "drawn": true,
-  "ar": 1.0
+  "ar": 1.333
  },
  "setup.a1.1": {
   "src": "media/img/sci.animals.animal-babies.L1/setup.a1.1.webp",
@@ -114,6 +302,11 @@
    1.0,
    0.855
   ]
+ },
+ "setup.a2.2": {
+  "src": "media/img/sci.animals.animal-babies.L1/setup.a2.2.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a3.0": {
   "src": "media/img/sci.animals.animal-babies.L1/setup.a3.0.webp",
@@ -137,18 +330,51 @@
    0.83
   ]
  },
+ "setup.a3.2": {
+  "src": "media/img/sci.animals.animal-babies.L1/setup.a3.2.webp",
+  "drawn": true,
+  "ar": 1.481,
+  "crop": [
+   0.0,
+   0.1,
+   1.0,
+   0.9
+  ]
+ },
  "setup.c1.0": {
   "src": "media/img/sci.animals.animal-babies.L1/setup.c1.0.webp",
   "drawn": true,
-  "ar": 1.0
+  "ar": 1.537,
+  "crop": [
+   0.0575,
+   0.1267,
+   0.9375,
+   0.8133
+  ]
  },
  "setup.c1.1": {
   "src": "media/img/sci.animals.animal-babies.L1/setup.c1.1.webp",
   "drawn": true,
   "ar": 1.0
  },
+ "setup.c1.2": {
+  "src": "media/img/sci.animals.animal-babies.L1/setup.c1.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.e1.0": {
   "src": "media/img/sci.animals.animal-babies.L1/setup.e1.0.webp",
+  "drawn": true,
+  "ar": 1.278,
+  "crop": [
+   0.095,
+   0.045,
+   0.81,
+   0.845
+  ]
+ },
+ "setup.e1.1": {
+  "src": "media/img/sci.animals.animal-babies.L1/setup.e1.1.webp",
   "drawn": true,
   "ar": 0.889,
   "crop": [
@@ -158,38 +384,20 @@
    0.8238
   ]
  },
- "setup.e1.1": {
-  "src": "media/img/sci.animals.animal-babies.L1/setup.e1.1.webp",
-  "drawn": true,
-  "ar": 0.911,
-  "crop": [
-   0.1013,
-   0.0175,
-   0.8788,
-   0.965
-  ]
- },
  "setup.e1.2": {
   "src": "media/img/sci.animals.animal-babies.L1/setup.e1.2.webp",
   "drawn": true,
-  "ar": 0.641,
-  "crop": [
-   0.185,
-   0.0088,
-   0.63,
-   0.9825
-  ]
+  "ar": 1.333
  },
  "setup.e1.3": {
   "src": "media/img/sci.animals.animal-babies.L1/setup.e1.3.webp",
   "drawn": true,
-  "ar": 0.665,
-  "crop": [
-   0.1988,
-   0.0375,
-   0.64,
-   0.9625
-  ]
+  "ar": 1.333
+ },
+ "setup.e1.4": {
+  "src": "media/img/sci.animals.animal-babies.L1/setup.e1.4.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.g1.0": {
   "src": "media/img/sci.animals.animal-babies.L1/setup.g1.0.webp",
@@ -201,31 +409,70 @@
   "drawn": true,
   "ar": 1.0
  },
+ "setup.g1.2": {
+  "src": "media/img/sci.animals.animal-babies.L1/setup.g1.2.webp",
+  "drawn": true,
+  "ar": 1.149,
+  "crop": [
+   0.095,
+   0.06,
+   0.81,
+   0.94
+  ]
+ },
  "setup.g2.0": {
   "src": "media/img/sci.animals.animal-babies.L1/setup.g2.0.webp",
   "drawn": true,
-  "ar": 1.0
+  "ar": 1.587,
+  "crop": [
+   0.0,
+   0.16,
+   1.0,
+   0.84
+  ]
  },
  "setup.g2.1": {
   "src": "media/img/sci.animals.animal-babies.L1/setup.g2.1.webp",
   "drawn": true,
   "ar": 1.0
  },
+ "setup.g2.2": {
+  "src": "media/img/sci.animals.animal-babies.L1/setup.g2.2.webp",
+  "drawn": true,
+  "ar": 1.343,
+  "crop": [
+   0.0325,
+   0.0433,
+   0.935,
+   0.9283
+  ]
+ },
  "setup.p1.0": {
   "src": "media/img/sci.animals.animal-babies.L1/setup.p1.0.webp",
   "drawn": true,
-  "ar": 1.153,
-  "crop": [
-   0.0,
-   0.1325,
-   1.0,
-   0.8675
-  ]
+  "ar": 1.333
  },
  "setup.p1.1": {
   "src": "media/img/sci.animals.animal-babies.L1/setup.p1.1.webp",
   "drawn": true,
-  "ar": 1.0
+  "ar": 1.487,
+  "crop": [
+   0.0,
+   0.1033,
+   1.0,
+   0.8967
+  ]
+ },
+ "setup.p1.2": {
+  "src": "media/img/sci.animals.animal-babies.L1/setup.p1.2.webp",
+  "drawn": true,
+  "ar": 1.341,
+  "crop": [
+   0.0325,
+   0.0267,
+   0.935,
+   0.93
+  ]
  },
  "story.0": {
   "src": "media/img/sci.animals.animal-babies.L1/story.0.webp",
@@ -245,12 +492,12 @@
  "summary": {
   "src": "media/img/sci.animals.animal-babies.L1/summary.webp",
   "drawn": true,
-  "ar": 1.802,
+  "ar": 2.089,
   "crop": [
    0.0,
-   0.445,
+   0.3617,
    1.0,
-   0.555
+   0.6383
   ]
  },
  "term.0": {
@@ -267,12 +514,12 @@
  "term.1": {
   "src": "media/img/sci.animals.animal-babies.L1/term.1.webp",
   "drawn": true,
-  "ar": 2.062,
+  "ar": 2.036,
   "crop": [
    0.0,
-   0.515,
+   0.345,
    1.0,
-   0.485
+   0.655
   ]
  },
  "term.2": {
@@ -295,6 +542,33 @@
    0.49,
    1.0,
    0.51
+  ]
+ },
+ "ws.ws-core.5": {
+  "src": "media/img/sci.animals.animal-babies.L1/ws.ws-core.5.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "ws.ws-stretch.3": {
+  "src": "media/img/sci.animals.animal-babies.L1/ws.ws-stretch.3.webp",
+  "drawn": true,
+  "ar": 1.632,
+  "crop": [
+   0.0938,
+   0.215,
+   0.8362,
+   0.6833
+  ]
+ },
+ "ws.ws-stretch.8": {
+  "src": "media/img/sci.animals.animal-babies.L1/ws.ws-stretch.8.webp",
+  "drawn": true,
+  "ar": 1.487,
+  "crop": [
+   0.0,
+   0.1033,
+   1.0,
+   0.8967
   ]
  }
 }

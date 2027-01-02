@@ -582,6 +582,11 @@
      "at": 2,
      "art": "A drawing of an X-ray picture of a chest, with a rib, a lung and the heart named.",
      "caption": "A drawing of an X-ray picture of a chest. The two dark patches are the lungs, and the pale shape between them is the heart."
+    },
+    {
+     "at": 0,
+     "art": "A real X-ray photograph of a chest. Look for the two dark lungs, the pale heart between them and the ribs going round.",
+     "caption": "A real X-ray photograph of a chest. Look for the two dark lungs, the pale heart between them and the ribs going round."
     }
    ],
    "quiz": [

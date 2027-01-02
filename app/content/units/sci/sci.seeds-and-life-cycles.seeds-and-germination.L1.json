@@ -3,15 +3,16 @@
  "title": "Seeds: how a seed grows into a new plant",
  "level": 1,
  "summary": {
-  "text": "A planted seed shows nothing above the soil for days. Is anything happening underneath? In this lesson you will feel different seeds, plant one in a clear cup to peek at it each day, and play a root down, shoot up game.",
-  "art": "A cup of soil cut away like a cross-section, showing a chana seed with a long white root going down and a small curled shoot just reaching the top of the soil."
+  "text": "You plant a seed, and for days there's nothing to see on top of the soil. So is anything happening underneath? In this lesson you'll feel different seeds with your fingers, plant some chana and dig one up each day to look, and play a game where you move like a seed that is starting to grow.",
+  "art": "A cup of soil on a windowsill with nothing growing on top, and a child looking at it."
  },
  "intro": {
-  "hook": "You push a chana seed into a cup of soil and water it. One day goes by, then two, then three. Nothing shows on top of the soil. What do you think the seed is doing down there all this time? And why does a leaf not come up straight away?",
-  "again": "A planted seed shows nothing above the soil for days. What is the seed doing under the soil, and why does a leaf not come up first?",
-  "answer": "A seed is alive, with a tiny baby plant and a store of food inside the seed coat. When the seed gets water, the seed swells and starts to grow. The root nearly always comes out first and grows down, to drink water and hold the plant in place. The shoot comes later and grows up. So for the first days the seed is busy growing under the soil, where we cannot see.",
-  "text": "Many plants you know, from the tulsi on the balcony to the big neem tree on the road, began as a seed. Seeds look like small stones. But put a seed in damp soil, and a new plant grows out of the seed. In this lesson we plant seeds and watch. We also peek under the soil, to find out what a seed does before we can see anything.",
-  "art": "A child's open palm holding a few dry chana seeds, with a pot of tiny green chana plants in front."
+  "hook": "You push a chana seed into a cup of soil and give it some water. One day goes by, then two, then three, and there's still nothing on top of the soil. What is the seed doing down there all this time? And why doesn't a leaf come up straight away?",
+  "again": "You planted a seed, and nothing shows on top of the soil for days. What is the seed doing down there, and why doesn't a leaf come up first?",
+  "answer": "The seed is growing, only you can't see it from the top. Inside every seed there's a tiny baby plant, with some food packed next to them. When water gets in, the baby plant starts to grow, and the root nearly always comes out first. The root grows down, drinks water and holds on to the soil. A leaf can't grow without water, so the leaves have to wait. After some days the shoot grows up, and that's when you see green.",
+  "text": "The tulsi on your balcony and the big neem tree on the road both began as a seed, smaller than your fingernail. Dry seeds look a lot like little stones. But if you put a stone in damp soil, it stays a stone, and if you put a seed there, a new plant grows. (Damp means a little wet, like a cloth after you've squeezed the water out.) In this lesson we'll plant some seeds and dig them up again to see what happens before there's anything to see on top.",
+  "art": "A tulsi in a pot and a big neem tree, each with their small seed next to them.",
+  "hook_art": "A cup of soil with a finger pushing a chana seed in on day 1, and the same cup on day 3 with nothing showing on top."
  },
  "outcomes": [
   "By the end I can say that a seed grows into a new plant.",
@@ -25,201 +26,471 @@
  "terms": [
   {
    "term": "Seed",
-   "meaning": "A seed is a tiny living plant packed with food, inside a hard coat.",
+   "meaning": "A seed is a baby plant with some food packed next to them, inside a thin coat.",
    "example": "Chana, rajma, moong and the black seeds in a papaya are all seeds.",
    "art": "A row of seeds on a steel plate: chana, rajma, moong, a mango stone and black papaya seeds."
   },
   {
    "term": "Sprout",
-   "meaning": "To sprout is to start growing. A sprout is also the young plant that comes out of a seed.",
-   "example": "Moong soaked overnight and kept on a wet cloth sprout in a day.",
-   "art": "A handful of moong seeds, each with a little white tail coming out."
+   "meaning": "To sprout means to start growing out of a seed. We also call the very young plant a sprout.",
+   "example": "If you leave whole moong on a wet cloth, they start to sprout in a day or two.",
+   "art": "Small green plants coming up out of the soil in a cup."
   },
   {
    "term": "Root",
-   "meaning": "The root is the part of a plant that grows down into the soil. A root drinks water and holds the plant in place.",
-   "example": "Pull up a weed gently, and the thin white threads at the bottom are the roots.",
+   "meaning": "The root is the part of a plant that grows down into the soil, drinks water and holds on.",
+   "example": "Pull a small weed out of a pot, and the thin white threads at the bottom are the roots.",
    "art": "A small plant lifted out of the soil, showing white roots at the bottom."
   },
   {
    "term": "Shoot",
-   "meaning": "The shoot is the part of a plant that grows up into the light. The stem and leaves grow from the shoot.",
-   "example": "A new chana plant pushes a curled green shoot up out of the soil.",
+   "meaning": "The shoot is the part of a plant that grows up into the light. The stem and the leaves grow from the shoot.",
+   "example": "The green part of a young chana plant that you see above the soil is the shoot.",
    "art": "A curled green shoot pushing up through soil, like a bent finger."
   },
   {
    "term": "Seed leaves",
-   "meaning": "Seed leaves are the first leaves that open on a young plant. They often look different from the plant's later leaves.",
-   "example": "A young pumpkin plant opens two round, smooth seed leaves first.",
+   "meaning": "Seed leaves are the first leaves of a plant. They're already there inside the seed, and they often look different from the leaves that come later.",
+   "example": "A young pumpkin plant opens two smooth, rounded seed leaves first. The leaves after that are big and rough.",
    "art": "A young pumpkin seedling with two round seed leaves and a tiny new leaf in the middle."
   }
  ],
  "explanations": [
   {
-   "concept": "A seed is a tiny living plant",
+   "concept": "What is inside a seed?",
    "status": "defined",
-   "context": "This card says what is inside a seed.",
-   "definition": "A seed holds a tiny baby plant and a store of food, wrapped in a seed coat.",
-   "description": "A seed looks like a small stone, but the seed is alive. Inside the hard coat there is a tiny baby plant, with a store of food next to the baby plant. A dry seed waits, sometimes for years. When the seed gets water, the seed swells and starts to grow.",
+   "context": "This card opens up a chana seed to see what is in there.",
+   "definition": "A seed has a baby plant inside, with some food packed next to them, and a thin coat around both.",
+   "description": "Leave some whole chana in water for a night, and in the morning they're so soft that you can open one with your fingernails. First a thin brown skin slips off. That's the seed coat, and it keeps everything inside safe. Under the coat there are two fat, yellow halves, and if you push a little with your thumb, they come apart.",
+   "more": [
+    "Now look at the edge, where the two halves were joined. Can you find something tiny and pale there, like a small bent hook? That's a baby plant, already alive. One end of this baby plant will grow into the root, which is the part that goes down into the soil. The other end will grow into the shoot, which is the part that goes up and gets leaves.",
+    "And what are the two fat halves for? They're food. Plants make their own food with their leaves, in sunlight, but a baby plant under the soil has no open leaves and no light down there. So the big plant that made the seed packed some food in with the baby, enough for the first days."
+   ],
    "examples": [
-    "A dry chana seed in a jar stays the same for months. Soaked overnight, the chana is fat and soft by morning.",
-    "Rice, wheat, chana and dal are seeds that people eat.",
-    "A mango stone has the mango tree's seed inside."
+    "A rajma opens in the same way, and the baby plant inside is bigger, so you can see them better.",
+    "Rice and wheat are seeds too, with a baby plant and food inside, but they don't come apart in two halves.",
+    "When you eat chana, rajma or rice, you're eating the food that was packed for the baby plant.",
+    "A mango stone is a hard shell, and the seed is inside that shell."
    ],
    "perspectives": [
     {
-     "who": "Botanists",
-     "explanation": "Say that a seed holds a plant embryo and a store of food, asleep until it has water and warmth."
+     "who": "Scientists who study plants",
+     "explanation": "They call the baby plant an embryo. They say that the embryo in a dry seed is resting, until there's enough water and warmth to grow."
     },
     {
-     "who": "Seed-saving farmers of India",
-     "explanation": "In groups such as Navdanya, farmers keep and share old seeds as a living inheritance of their villages. A seed is the memory of generations of care."
+     "who": "Farmers in India who save seeds",
+     "explanation": "In groups such as Navdanya, farmers keep old kinds of seeds and share them with each other. For them a seed also holds all the care of the grandparents who grew that plant before them."
     }
    ],
-   "art": "A big drawing of a chana seed opened up, with the seed coat, a tiny baby plant at one edge, and the two big halves full of food.",
+   "art": "A chana seed opened into two halves, with the tiny baby plant at the edge of one half, and the seed coat lying next to it. Labels: baby plant, food, seed coat.",
+   "pics": [
+    {
+     "at": 0,
+     "art": "Three steps: a soaked chana, the seed coat slipping off, and the two halves coming apart.",
+     "caption": "Soak the chana, slip off the seed coat, and push the two halves apart."
+    }
+   ],
+   "tier": "req"
+  },
+  {
+   "concept": "A dry seed is alive, and waiting",
+   "status": "defined",
+   "context": "This card is about how a seed can be alive without moving.",
+   "definition": "A dry seed is alive. The baby plant inside is resting, and waits for water.",
+   "description": "Look at the chana in the kitchen jar. They're hard and dry, they don't move, and they look just the same as they did last month. But a little stone in a jar would do all of that too, so how do we know that the chana are alive?",
+   "more": [
+    "Put a stone and a chana in damp soil, and look again after ten days. The stone is still the same stone. The chana has grown a root and a green shoot. But the soil didn't bring the chana to life. The baby plant inside was alive in the jar all along, and was resting.",
+    "While they rest, baby plants use up only a tiny bit of their food. That's why a seed can wait in a dry jar for months, and many kinds can wait for years. And what are they waiting for? Mostly for water.",
+    "Can a seed die? Yes. Roasted groundnuts never grow, because the heat has killed the baby plant. The chana dal in your kitchen won't grow either. Dal is made by splitting chana in a machine, and the baby plant breaks when the two halves are pulled apart. So if you want a plant, you need a whole seed that nobody has roasted or cooked."
+   ],
+   "examples": [
+    "The moong in a packet from the shop may be many months old, and most of them still grow when they get water.",
+    "Seeds that fall on dry ground in summer often wait there until the monsoon rain comes.",
+    "Popcorn is made from seeds too. After they've popped, they can't grow any more."
+   ],
+   "perspectives": [
+    {
+     "who": "People who keep seed banks",
+     "explanation": "They store seeds of many plants in cold, dry rooms, because most seeds can wait much longer when it's cold and dry."
+    },
+    {
+     "who": "Farmers",
+     "explanation": "Many farmers test some seeds on a wet cloth before sowing. They count how many grow, because a few seeds in every bag have died."
+    },
+    {
+     "who": "Scientists who ask what life is",
+     "explanation": "They don't all agree on what the word 'alive' should mean. A dry seed is a hard one, because nearly everything inside has stopped. Most of them still call the seed alive, because the baby plant can start again."
+    }
+   ],
+   "art": "Two rows. A small stone in damp soil on day 1 and on day 10, still a stone. A chana in damp soil on day 1, and on day 10 with a long root and a green shoot.",
+   "pics": [
+    {
+     "at": 3,
+     "art": "Three seeds on a wet cloth: a whole raw chana with a small root, a split chana dal and a roasted groundnut, both unchanged.",
+     "caption": "The whole chana grows. The split dal and the roasted groundnut don't."
+    }
+   ],
+   "tier": "req"
+  },
+  {
+   "concept": "Water starts a seed growing",
+   "status": "defined",
+   "context": "This card is about what water does for a seed, and how much water is enough.",
+   "definition": "A seed needs water to start growing. Damp soil is best, because seeds need air too.",
+   "description": "A dry chana is hard because there's almost no water inside. If you put some chana in a bowl of water in the evening, the water slowly goes in through the seed coat. By morning they're fat and soft, and much bigger than the dry ones.",
+   "more": [
+    "Why does the baby plant need water to begin? There's food in the seed, but in a dry seed that food is hard and stuck, and the baby plant can't use any of it. When water gets in, the food slowly changes into sugar that mixes with the water, and now it can reach the baby plant. The water also fills up the baby plant, a little like air fills a balloon, so the baby plant gets longer and starts to push.",
+    "So should we pour in lots of water, to make them grow faster? No, because seeds need air too. In damp soil there are small gaps with air in them. If you pour in so much water that the soil turns into mud, water fills all those gaps and the seeds can't get air. Then they rot, which means they go brown and mushy, and die.",
+    "So how do you look after a seed in a cup? Touch the soil every two or three days. If the top feels dry, give a few spoons of water, and if it's still damp, wait. Make small holes in the bottom of the cup, so that extra water can run out. Seeds need to be warm enough too, so in a cold room you may have to wait some days longer."
+   ],
+   "examples": [
+    "Farmers often sow rice, ragi and cotton just when the first monsoon rains have made the soil damp.",
+    "Whole moong kept on a wet cloth start to grow without any soil at all, because the water is what they need to begin."
+   ],
+   "perspectives": [
+    {
+     "who": "A gardener",
+     "explanation": "Many gardeners push a finger into the soil before they water. They say more pot plants die from too much water than from too little."
+    },
+    {
+     "who": "Scientists who study seeds",
+     "explanation": "They call the first step soaking up. Even a dead seed can soak up water and swell, so they wait until they see something grow before they say that the seed is alive."
+    }
+   ],
+   "art": "A small dry wrinkly chana on the left, an arrow with a night in water, and a big fat soaked chana on the right.",
+   "pics": [
+    {
+     "at": 2,
+     "art": "Two cups of soil cut open. In the damp one there are small gaps with air around the seed. In the other one water fills all the gaps.",
+     "caption": "On the left the seed gets water and air. On the right the soil is full of water, and the seed gets no air."
+    }
+   ],
    "tier": "req"
   },
   {
    "concept": "The root comes out first",
    "status": "defined",
-   "context": "In Peek Under the Soil, you dug up one chana seed each day. This card says what you saw.",
-   "definition": "When a seed sprouts, the root nearly always comes out first and grows down. The shoot comes later and grows up.",
-   "description": "The root comes out first, through the seed coat. The root grows down into the soil, drinks water and holds the plant in place. Then the shoot grows up, curled like a bent finger so the soil does not scrape the tender tip. So for the first days, most of the growing happens under the soil, where we cannot see it.",
+   "context": "This card says what a seed does under the soil in the first days. You can see it for yourself in Peek Under the Soil.",
+   "definition": "The root nearly always comes out of the seed first, and grows down. The shoot comes later, and grows up.",
+   "description": "A chana lies in damp soil and has grown fat with water. Now the seed coat cracks, and something thin and white comes out. Is that a leaf? No, it's the root, and the root grows down.",
+   "more": [
+    "After a day or two you can see only a small white tip. A day later the root is about as long as your fingernail, and after that it's longer than the seed, with smaller roots growing out at the sides. By then a shoot is starting to grow too, and the shoot goes up.",
+    "Why not a leaf first? A leaf can't grow without water, and the seed has only the water that went in at the beginning. To grow bigger, the baby plant has to drink more. The root is the part that drinks, so the root has to be out first.",
+    "Now think of the cup where you saw nothing for days. The seed was growing all that time, but downwards, where you couldn't see it. When the first green comes up, there's already a long root under the soil.",
+    "Nearly all seeds do it in this order. Rice is one that can change it: when rice seeds lie under water, the shoot can come out before the root."
+   ],
    "examples": [
-    "In Peek Under the Soil, the chana grew a white root before any green showed above the soil.",
-    "Moong sprouts in the kitchen have a white tail. That tail is the root.",
-    "A young peepal plant growing out of a wall crack sends roots deep into the crack."
+    "The white tails on the moong sprouts in your kitchen are roots.",
+    "When a young peepal grows out of a crack in a wall, there's already a long root deep in the crack."
    ],
    "perspectives": [
     {
-     "who": "Charles Darwin (1880)",
-     "explanation": "Watched root tips and said the tip works like the brain of a lower animal, steering the root."
+     "who": "Scientists who study seeds",
+     "explanation": "They say a seed has sprouted on the day the tip of the root comes out, even if there's no green yet."
     },
     {
-     "who": "Plant scientists today",
-     "explanation": "Found tiny heavy grains in the root tip that settle and sense which way is down. Some say a plant has a kind of intelligence, and some call it automatic."
+     "who": "Someone who sprouts moong to eat",
+     "explanation": "They look for the white tail too. They like the tail short, because then the sprouts are still crunchy."
     }
    ],
-   "art": "Four chana seeds in a row on a plate, from left to right: a fat seed, a seed with a short root, a seed with a long root, and a seed with a long root and a curled shoot.",
+   "art": "Four chana seeds in a row: day 1 a fat seed, day 2 a small white tip, day 3 a root as long as a fingernail, day 4 a long root with side roots and a small bent shoot.",
+   "pics": [
+    {
+     "at": 3,
+     "art": "A cup of soil cut open from the side. Nothing shows on top, but under the soil a chana has a long root.",
+     "caption": "From the top you see only soil. From the side you would see this."
+    }
+   ],
+   "tier": "req",
+   "fold": 4
+  },
+  {
+   "concept": "What does the root do?",
+   "status": "defined",
+   "context": "This card is about the two jobs of a root.",
+   "definition": "The root drinks water from the soil, and holds the plant in its place.",
+   "description": "Try to pull a small weed (a wild plant that nobody planted) out of a pot. Not so easy, is it? You can feel something holding on, and that's the roots. They've grown in between the bits of soil in many directions, so wind and rain can't push the plant over or wash them away.",
+   "more": [
+    "The roots also drink. Near the tip of each root there are lots of tiny hairs, so thin that you can hardly see them. Water from the damp soil goes in through these hairs, then into the root, and then up through the stem to all the leaves.",
+    "That's why we pour water on the soil and not only on the leaves. And it's why the root keeps growing longer while the plant gets bigger, because a bigger plant needs more water and has to hold on better."
+   ],
+   "examples": [
+    "If you forget to water a tulsi, the roots find no water and the leaves hang down.",
+    "A carrot is a root, and so is a radish (mooli). They're fat because the plant keeps food in them.",
+    "After heavy rain, the roots of grass and trees keep the soil from washing away."
+   ],
+   "perspectives": [
+    {
+     "who": "Farmers on hill slopes",
+     "explanation": "They like plants with many roots at the edges of their fields, because the roots hold the soil when it rains hard."
+    },
+    {
+     "who": "Scientists who study soil",
+     "explanation": "They say roots don't work alone. Threads of fungus and tiny living beings in the soil grow around the roots and help them to get water and other things the plant needs."
+    }
+   ],
+   "art": "A young plant with the soil cut away. Arrows show wind pushing at the leaves and roots spread out in the soil. Labels: holds on, drinks.",
+   "pics": [
+    {
+     "at": 1,
+     "art": "The tip of a root, drawn very big, with tiny root hairs and drops of water in the soil going into the hairs.",
+     "caption": "The tip of a root, drawn much bigger than it is. Water goes in through the tiny hairs."
+    }
+   ],
    "tier": "req"
   },
   {
-   "concept": "A seed grows into the same kind of plant as the plant that made the seed",
+   "concept": "The shoot comes up bent",
+   "status": "defined",
+   "context": "This card is about the part that grows up, and why it is bent.",
+   "definition": "The shoot grows up into the light, and the stem and the leaves grow from the shoot. A new shoot comes up bent, to keep the soft tip safe.",
+   "description": "After the root, the shoot grows out of the seed. The shoot is the part that goes up, out of the soil and into the light. All the leaves, and the whole stem, will grow from there. But if you look at a shoot that is just coming up, it's bent over, like your finger when you bend it. Why would a shoot do that?",
+   "more": [
+    "At the tip of the shoot there are very small, soft leaves, folded together. If the tip went up first, the hard bits of soil would scrape the tip and break off the leaves. So the shoot bends over, and pushes up with the bend first. The bend is strong, and the soft tip comes up behind and stays safe.",
+    "When the bend comes out of the soil and meets the light, the shoot stands up straight and the small leaves open. In the light they turn green, and now they can make food from air, water and sunlight. It's just in time too, because the food that was packed in the seed is nearly finished."
+   ],
+   "examples": [
+    "Look at a pot where chana, moong or pumpkin is coming up, and you'll find some shoots that are still bent.",
+    "Put a cloth over your hand and push up with a bent finger. Your knuckle does the pushing, and your fingertip stays out of the way."
+   ],
+   "perspectives": [
+    {
+     "who": "A gardener",
+     "explanation": "When the first bent shoots come up, gardeners don't pull them straight. They wait, because the light will do that in a day or so."
+    },
+    {
+     "who": "Scientists who study plants",
+     "explanation": "They found that plants can sense light without any eyes. When light reaches the bent shoot, the inner side of the bend grows faster, and so the shoot straightens."
+    }
+   ],
+   "art": "Three pictures in a row under and above the soil: a bent shoot under the soil, the bend coming out of the soil first, and the shoot standing straight with open leaves.",
+   "pics": [],
+   "tier": "req"
+  },
+  {
+   "concept": "Where do seeds come from?",
+   "status": "defined",
+   "context": "This card is about the plant that made the seed.",
+   "definition": "Plants make seeds. Many of them make the seeds inside a fruit.",
+   "description": "When somebody at home cuts a pumpkin, look inside. There are lots of flat, pale seeds in the middle, often a few hundred in one pumpkin. Nobody put them there. The pumpkin plant made them.",
+   "more": [
+    "First the plant grows big yellow flowers, and some of these flowers slowly grow into pumpkins. While the pumpkin gets bigger, the seeds grow inside, each one with a baby pumpkin plant and some food. If you plant one of those seeds, a new pumpkin plant can grow, with flowers and pumpkins and seeds again.",
+    "Why does one plant make so many? Because most seeds never grow. Animals eat some of them, and we eat some too. Others fall on a dry road, or in a place that's too dark for a young plant. If there are hundreds, a few will probably land where there's soil, water and light."
+   ],
+   "examples": [
+    "Chana seeds grow in small green pods, mostly one or two in each pod.",
+    "A tomato, a papaya and a chilli all have seeds inside, so a scientist calls all three of them fruits.",
+    "Birds eat peepal figs, and the tiny seeds come out in their droppings. That's how a peepal gets to the top of a wall."
+   ],
+   "perspectives": [
+    {
+     "who": "A cook",
+     "explanation": "Many cooks say a tomato or a pumpkin is a vegetable, because we eat it in sabzi and sambar."
+    },
+    {
+     "who": "Scientists who study plants",
+     "explanation": "They call it a fruit, because it grew from a flower and has the seeds inside. Both words are fine, they're only used for different things."
+    }
+   ],
+   "art": "A pumpkin cut in half, with many flat pale seeds in the middle. Labels: pumpkin, seeds.",
+   "pics": [
+    {
+     "at": 1,
+     "art": "A circle with arrows: a pumpkin seed, a young plant, a big plant with a yellow flower, a pumpkin with seeds inside, and back to the seed.",
+     "caption": "From a seed to a plant, to a flower, to a pumpkin, and to new seeds."
+    }
+   ],
+   "tier": "req"
+  },
+  {
+   "concept": "A seed grows into the same kind of plant",
    "status": "defined",
    "context": "This card is about why a mango seed never grows into a coconut palm.",
    "definition": "A seed grows into the same kind of plant as the plant that made the seed.",
-   "description": "Plant a pumpkin seed, and you get a pumpkin plant. Plant a chana seed, and you get a chana plant. The size of the seed does not decide the plant. The kind of seed does.",
+   "description": "If you plant a pumpkin seed, can a mango tree come up? It can't. From a pumpkin seed you get a pumpkin plant, from a chana seed a chana plant, and from a tamarind seed a tamarind tree, every time.",
+   "more": [
+    "Why is that? Think of what's inside the seed. The baby plant in a pumpkin seed is already a baby pumpkin plant, because a pumpkin plant made them. Inside every living being there's a kind of plan for how to grow, far too small to see, and parents pass it on to their young. So a cat has kittens and never puppies, and it's the same with plants.",
+    "The same kind doesn't mean exactly the same. One mango tree may give sweeter mangoes than the tree that the seed came from, or smaller ones. You're a human like the people you were born from, and you don't look exactly like them either.",
+    "And does a big seed always give a big plant? No. A banyan seed is about as big as a full stop on this page, and a banyan grows into a huge tree. A rajma is much bigger, but a rajma plant stays thin and low, or climbs up a stick. How big the plant gets depends on what kind of seed it is."
+   ],
    "examples": [
-    "Seeds from a pumpkin grow into pumpkin plants.",
-    "A tamarind seed grows into a tamarind tree.",
-    "A mango stone grows into a mango tree, never a coconut palm."
+    "A seed from a red chilli grows into a chilli plant.",
+    "A mango stone grows into a mango tree, and never into a coconut palm."
    ],
    "perspectives": [
     {
      "who": "Gregor Mendel",
-     "explanation": "Showed that plants pass on features by rules, so a pea seed grows into a pea."
+     "explanation": "He grew thousands of pea plants in a garden more than 150 years ago, and counted how the young plants were like their parents. He found rules for what gets passed on."
     },
     {
-     "who": "Farmers with hybrid seed",
-     "explanation": "Know that seeds saved from a hybrid crop do not grow true. They give plants unlike the parent, so the same kind of plant is not always the same."
+     "who": "Farmers who buy hybrid seeds",
+     "explanation": "A hybrid has two parents of different sorts, such as two sorts of tomato. Farmers know that seeds saved from a hybrid tomato still give tomatoes, but the new plants can be quite different from the one before."
     }
    ],
-   "art": "Three pairs side by side: a pumpkin seed and a pumpkin plant, a tamarind seed and a tamarind tree, and a mango stone and a mango tree.",
-   "tier": "rec"
+   "art": "Three rows: a pumpkin seed and a pumpkin plant, a tamarind seed and a tamarind tree, a mango stone and a mango tree.",
+   "pics": [
+    {
+     "at": 3,
+     "art": "On the left a tiny banyan seed and a huge banyan tree. On the right a big rajma seed and a small rajma plant.",
+     "caption": "The tiny banyan seed gives the huge tree. The big rajma gives the small plant. (Not to scale.)"
+    }
+   ],
+   "tier": "req"
+  },
+  {
+   "concept": "The first leaves look different",
+   "status": "defined",
+   "context": "This card is about the seed leaves. You can see them in Plant a Seed from Your Plate.",
+   "definition": "The first leaves were already inside the seed. They're called seed leaves.",
+   "description": "When a pumpkin plant comes up, two smooth, rounded leaves open first. Some days later a new leaf grows in the middle, and it looks quite different, big and rough, with a wavy edge. Did the plant make a mistake with the first two?",
+   "more": [
+    "Those first two were already there inside the seed, folded flat. They're called seed leaves, and they held the food that was packed for the baby plant. When they come up into the light they turn green and make some food too. After a few weeks they go yellow and fall off, because the newer leaves do that work now.",
+    "Chana has two seed leaves too, and you've met them already. They're the two fat halves that you can pull apart. But they never come up. They stay under the soil, and the young plant uses up the food in them, so the first green leaves that you see on a chana are already the later kind."
+   ],
+   "examples": [
+    "Moong, tomato and chilli plants all open two seed leaves above the soil.",
+    "Rice, wheat and coconut have only one seed leaf."
+   ],
+   "perspectives": [
+    {
+     "who": "Scientists who study plants",
+     "explanation": "They put flowering plants into groups partly by whether the seed has one seed leaf or two."
+    },
+    {
+     "who": "A gardener",
+     "explanation": "Many gardeners wait for the later leaves before they move a young plant to a bigger pot, because by then the roots are strong enough."
+    }
+   ],
+   "art": "A young pumpkin plant with two smooth rounded seed leaves and a small rough new leaf in the middle. Labels: seed leaves, new leaf.",
+   "pics": [],
+   "tier": "opt"
+  },
+  {
+   "concept": "How does a root know which way is down?",
+   "status": "defined",
+   "context": "This card is about how a root finds the way in the dark.",
+   "definition": "The tip of a root has tiny heavy grains that sink to the lowest side, and the root grows that way.",
+   "description": "It's dark under the soil, and nobody tells the root where to go. You can plant a chana upside down, and the root still turns and grows down. How?",
+   "more": [
+    "In the tip of the root there are very tiny grains, too small to see, and they're heavy. Imagine some marbles in a bottle. However you hold the bottle, the marbles roll to the lowest side. The grains in the root tip do that too. They sink, and the plant can sense on which side they're lying, so the root bends and grows that way.",
+    "Roots sense more than that. They can also sense where the soil is wetter, and when they touch a stone they grow around it. What is that like for the plant? We don't know yet."
+   ],
+   "examples": [
+    "If a pot falls on its side and lies there for a few days, the shoot bends up and the roots inside bend down."
+   ],
+   "perspectives": [
+    {
+     "who": "Charles Darwin and his son Francis, in 1880",
+     "explanation": "They did many tests with the tips of roots. They wrote that the tip works a bit like the brain of a simple animal, because it senses things and steers the rest of the root."
+    },
+    {
+     "who": "Plant scientists today",
+     "explanation": "Some say that plants have a kind of intelligence of their own. Others say that a root bends without choosing anything, the same way each time."
+    }
+   ],
+   "art": "A chana planted upside down, with the root coming out at the top, bending over and growing down.",
+   "pics": [
+    {
+     "at": 1,
+     "art": "Two root tips drawn very big. In the one pointing down the grains lie at the bottom. In the one lying sideways the grains lie along the lower side, and an arrow shows the root bending down.",
+     "caption": "The grains always sink to the lowest side, and the root bends that way. (Drawn much bigger than it is.)"
+    }
+   ],
+   "tier": "opt"
   }
  ],
  "agreed": [
   {
-   "text": "Seeds are alive. Each seed holds a tiny baby plant.",
-   "evidence": "Open a soaked chana or rajma and you can see the baby plant at one edge. Dry seeds kept for months still sprout when they get water."
+   "text": "Seeds are alive, and each one has a tiny baby plant inside.",
+   "evidence": "Open a soaked chana or rajma and you can see the baby plant at the edge. And seeds that have been dry for months still grow when they get water."
   },
   {
    "text": "Seeds need water to start growing.",
-   "evidence": "Dry seeds in a jar never sprout. The same seeds sprout within a few days once they are kept damp."
+   "evidence": "Dry chana in a jar stay the same for months. If you take some from the same jar and keep them damp, most of them grow a root within a few days."
   },
   {
    "text": "In almost all seeds, the root comes out first.",
-   "evidence": "People who study seeds watch thousands of them sprout. The root comes out first and grows down. Scientists even use the root coming out as the sign that a seed has sprouted."
+   "evidence": "People who study seeds have watched many thousands of them. They see the root come out first so often that they use it as the sign that a seed has sprouted."
   }
  ],
  "challenging": [
   {
-   "claim": "Seeds are not alive. They are like little stones.",
+   "claim": "Seeds are not alive. They're like little stones.",
    "who": "A very common idea, among children and grown-ups",
-   "context": "This card is about a common mistake: that seeds are not alive.",
-   "for": "A dry seed does not move, eat or grow. A dry seed looks and feels like a small stone.",
-   "against": "A pebble in damp soil stays a pebble. A seed in damp soil swells, grows a root and becomes a plant. Seeds are alive, and they wait until they get water.",
+   "context": "This card is about whether seeds are alive.",
+   "for": "A dry seed doesn't move, and it doesn't seem to eat or grow. It looks and feels like a small stone.",
+   "against": "Put a pebble in damp soil and it stays a pebble. Put a chana there, and a root and a shoot grow out. So the chana was alive, and was waiting for water.",
    "status": "rejected"
   },
   {
    "claim": "A big seed grows into a big plant.",
    "who": "A common guess",
-   "context": "This card is about a common guess: that big seeds make big plants.",
-   "for": "Some big seeds, like a coconut, do grow into tall plants.",
-   "against": "A banyan seed is tiny, smaller than a grain of rai, and a banyan becomes a huge tree. A rajma seed is big, and a rajma plant stays small. The kind of seed decides, not the size.",
+   "context": "This card is about whether big seeds make big plants.",
+   "for": "A coconut is big, and a coconut palm is very tall. So it's easy to think that it's always like that.",
+   "against": "A banyan seed is smaller than a grain of rai, and a banyan becomes a huge tree. A rajma is much bigger than that, and a rajma plant stays small. The kind of seed decides it, not the size.",
    "status": "rejected"
   },
   {
    "claim": "Leaves grow first, and roots come later.",
    "who": "A common guess, because leaves are what we see first",
-   "context": "This card is about a common guess: that leaves come before roots.",
-   "for": "When we plant a seed, the first thing we see is a green shoot coming up.",
-   "against": "Under the soil, the root came out days before. Dig up a sprouting chana and you see a long root and no leaves yet.",
+   "context": "This card is about what grows first, leaves or roots.",
+   "for": "When we plant a seed, the first thing that we see is a green shoot. So it looks as if the plant starts there.",
+   "against": "The root came out days before, under the soil, where we weren't looking. If you dig up a chana on the third day, you find a root and no leaves.",
    "status": "rejected"
   }
  ],
  "big_questions": [
   {
-   "q": "In Peek Under the Soil, nothing showed above the soil for days, but the seed was busy growing a root. Can you name something else that is busy where we cannot see?",
+   "q": "In Peek Under the Soil, nothing showed on top for days, but the seed was busy growing a root. What else is busy in a place where we can't see?",
    "kind": "big",
-   "hint": "Think about your own body, with your heart beating inside you. Think about ants under the ground."
+   "hint": "Think of your own body, where your heart is beating right now. Or think of the ground, and who lives down there."
   },
   {
-   "q": "How does a root know which way is down, in the dark under the soil?",
+   "q": "How does a root know which way is down, when it's dark under the soil?",
    "kind": "deep",
    "hint": "You know which way is down even with your eyes shut. How do you know?"
   },
   {
-   "q": "A dry seed can wait in a jar for a year. Is a seed in a jar asleep, or awake and waiting?",
+   "q": "A dry seed can wait in a jar for a year. Would you say that the seed is asleep, or awake and waiting?",
    "kind": "deep",
-   "hint": "What wakes you up in the morning? What wakes a seed?"
+   "hint": "What wakes you up in the morning? And what gets a seed started?"
   },
   {
-   "q": "Every tree you know started as one small seed. Where did all the wood come from?",
+   "q": "Every big tree that you know was once one small seed. So where did all that wood come from?",
    "kind": "big",
-   "hint": "The seed was tiny. A tree takes in air through the leaves and water through the roots, every day, for years."
+   "hint": "The seed was tiny, so it wasn't in there. What goes into a tree every day, through the leaves and through the roots?"
   }
  ],
  "story": {
   "title": "The Tree on the Terrace Wall",
   "mins": 5,
   "read_aloud": true,
-  "note": "Leela, Varun and Paati are made up. Peepal and banyan plants really do sprout from cracks in walls in Indian cities, from seeds dropped by birds, and their roots grow deep into the cracks.",
+  "note": "Leela, Varun and Paati are made up. But peepal and banyan plants really do grow out of cracks in walls in Indian cities, from seeds that birds have dropped, and their roots do grow deep into the cracks.",
   "text": [
-   "Leela lived in a flat in Chennai, at the top of an old building. She was six. Her little brother Varun was four. Every evening, they went up to the terrace with their grandmother, Paati, to take the dry clothes off the line.",
-   "One evening, Leela saw something green on the wall of the water tank. A tiny plant was growing out of a crack in the cement. The plant had three small leaves. Each leaf was shaped like a heart, with a long pointed tip.",
+   "Leela was six, and she lived at the top of an old building in Chennai with her family. Her little brother Varun was four. Every evening they went up to the terrace with their grandmother, Paati, to take the dry clothes off the line.",
+   "One evening Leela saw something green on the wall of the water tank. A tiny plant was growing out of a crack in the cement. The plant had three small leaves, each shaped like a heart with a long pointed tip.",
    "'Paati, look! Who planted a plant up here?' asked Leela.",
-   "Paati bent down and looked. 'Nobody planted this one,' she said. 'This is a peepal. A peepal grows into a very big tree.'",
-   "Varun laughed. 'A big tree? That's tiny! And there's no soil here. Only a wall.'",
-   "Paati pointed to the old peepal tree down on the road. The tree's branches were full of small round figs. Crows and koels sat in the branches, eating them. 'Every fig is full of tiny seeds,' said Paati. 'The birds eat the figs. Then they fly away and leave droppings, and the seeds come out in the droppings. One seed fell into this crack. The rain came. And the seed began to grow.'",
-   "Leela looked at the tiny plant again. 'How can such a little seed hold on to a wall?' she asked.",
-   "'Let's look,' said Paati. She took a hairpin out of her bun. Very gently, she scraped away some of the loose dust from the crack. Leela and Varun leaned in close.",
-   "Down in the crack, there was a thin white root. The root went down and down, much further than the plant was tall. Then the root turned a corner and went deeper still.",
+   "Paati bent down to look. 'Nobody did,' she said. 'This is a peepal. A peepal grows into a very big tree.'",
+   "Varun laughed. 'A big tree? But it's so tiny! And there's no soil here, only a wall.'",
+   "Paati pointed down at the old peepal tree on the road. The branches were full of small round figs, and crows and koels were sitting there, eating them. 'Every fig is full of tiny seeds,' she said. 'The birds eat the figs and fly away, and the seeds come out in their droppings. One of those seeds fell into this crack, and when the rain came, the seed began to grow.'",
+   "Leela looked at the plant again. 'But how can such a little plant hold on to a wall?' she asked.",
+   "'Let's look,' said Paati. She took a hairpin out of her bun, and very slowly she scraped some of the loose dust out of the crack. Leela and Varun leaned in close.",
+   "Inside the crack there was a thin white root. The root went down and down, much further than the plant was tall, and then turned a corner and went in even deeper.",
    "'The root is longer than the whole plant!' said Leela.",
-   "'Yes,' said Paati. 'When a seed wakes up, the root comes out first. The root finds water and holds on tight. Only then does the shoot grow up into the light. So most of this little peepal is hidden inside the wall.'",
-   "Varun was quiet for a moment. Then he said, 'If the root keeps going, will the wall crack?'",
-   "'It might,' said Paati. 'Peepal roots are strong. In a few years, a peepal root can split a wall.'",
-   "Leela did not want the peepal to break their tank. But she did not want to pull out the little plant either. 'Can we move the peepal to a pot?' she asked.",
-   "So the next morning, they filled an old paint tin with soil. Paati worked the little plant out of the crack, very slowly, so the long root came out whole. Leela held the pot, and Varun poured water from a steel tumbler.",
-   "Every evening after that, Leela checked the peepal. For a week, nothing changed on top. 'Is she sad?' asked Varun.",
-   "'She is busy underneath,' said Leela. 'The root comes first. You'll see.'",
-   "On the ninth day, a new red leaf unrolled at the top. Varun ran to tell Paati. 'The peepal is growing up now!' he shouted."
+   "'Yes,' said Paati. 'When a seed starts to grow, the root comes out first. The root has to find water and hold on tight, and only after that does the shoot grow up into the light. So most of this little peepal is inside the wall, where we can't see.'",
+   "Varun thought about that. 'If the root keeps growing, will the wall crack?' he asked.",
+   "'It might,' said Paati. 'Peepal roots get thick and strong. In some years they can split a wall.'",
+   "Leela didn't want the peepal to break their tank, but she didn't want to pull out the little plant either. 'Can we move the peepal to a pot?' she asked.",
+   "So the next morning they filled an old paint tin with soil. Paati worked the little plant out of the crack, very slowly, so that the long root came out whole. Leela held the tin, and Varun poured in water from a steel tumbler.",
+   "Every evening after that, Leela went to look at the peepal. For a week, nothing changed on top. 'Is she sad?' asked Varun.",
+   "'I think she's busy underneath,' said Leela. 'She has to grow her roots first. You'll see.'",
+   "On the ninth day a new red leaf opened at the top, and Varun ran to tell Paati. 'The peepal is growing up now!' he shouted."
   ],
   "epiphany": "Leela sees that the little peepal's root is much longer than the plant above, and understands that a seed grows down first, to find water and hold on, before the shoot grows up.",
   "ask": [
-   "Who planted the peepal on the terrace wall?",
+   "How did the peepal get to the terrace wall?",
    "Why was the root longer than the plant?",
-   "For a week, nothing changed on top of the pot. What do you think the peepal was doing?"
+   "For a week, nothing changed on top of the tin. What do you think the peepal was doing?"
   ],
   "art": [
    "A girl, a small boy and their grandmother on a city terrace with washing on a line, looking at a tiny heart-leafed plant growing out of a crack in a water tank wall.",
@@ -233,7 +504,7 @@
    "title": "Whose Seed? A memory game",
    "mins": 15,
    "players": "2 to 4 players. Anyone who cannot read yet asks another player to read the card.",
-   "context": "This is a memory game. Half the cards are seeds and half are the plants they grow into. You will find out which tiny seed grows into the biggest plant.",
+   "context": "A memory game with 16 cards. Eight of them show seeds, and the other eight show the plants that grow from those seeds. You try to find the two that belong together, and at the end you find out which tiny seed gives the biggest plant.",
    "printables": [
     {
      "kind": "cards",
@@ -302,14 +573,14 @@
       {
        "f": "A tamarind seed",
        "img": {
-        "src": "media/cards/seeds-and-germination-L1-g1-0-06.jpg",
+        "src": "media/cards/seeds-and-germination-L1-g1-0-06c.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.092,
+        "ar": 1.048,
         "crop": [
-         0.2262,
-         0.2,
-         0.5612,
-         0.685
+         0.2562,
+         0.195,
+         0.49,
+         0.6233
         ]
        }
       },
@@ -346,14 +617,14 @@
       {
        "f": "A sunflower seed",
        "img": {
-        "src": "media/cards/seeds-and-germination-L1-g1-0-10.jpg",
+        "src": "media/cards/seeds-and-germination-L1-g1-0-10c.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 0.633,
+        "ar": 0.551,
         "crop": [
-         0.3,
-         0.0783,
-         0.4138,
-         0.8717
+         0.32,
+         0.1117,
+         0.3262,
+         0.79
         ]
        }
       },
@@ -368,14 +639,14 @@
       {
        "f": "A tiny banyan seed",
        "img": {
-        "src": "media/cards/seeds-and-germination-L1-g1-0-12.jpg",
+        "src": "media/cards/seeds-and-germination-L1-g1-0-12c.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.164,
+        "ar": 2.483,
         "crop": [
-         0.2075,
-         0.1133,
-         0.6838,
-         0.7833
+         0.0,
+         0.26,
+         0.8938,
+         0.48
         ]
        }
       },
@@ -390,14 +661,14 @@
       {
        "f": "A chilli seed",
        "img": {
-        "src": "media/cards/seeds-and-germination-L1-g1-0-14.jpg",
+        "src": "media/cards/seeds-and-germination-L1-g1-0-14c.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.133,
+        "ar": 1.221,
         "crop": [
-         0.1838,
-         0.225,
-         0.6175,
-         0.7267
+         0.155,
+         0.1117,
+         0.6988,
+         0.7633
         ]
        }
       },
@@ -413,54 +684,60 @@
     }
    ],
    "rules": [
-    "Cut out the 16 cards. Colour the border of each card: brown for seeds and green for plants.",
-    "Mix the cards and lay them face down in rows.",
-    "On your turn, turn over one brown card and one green card. Read them out loud.",
-    "If the seed grows into that plant, keep the pair and have another turn.",
-    "If not, turn both cards back over. The next player has a turn.",
-    "When all the pairs are found, each player counts their pairs. The player with the most pairs wins, or everyone wins together if it is a tie. Then lay the pairs out and look: which tiny seed made the biggest plant?"
+    "Cut out the 16 cards. Draw a brown border around each seed card and a green border on each plant card, on the back as well, so that you can tell them apart when they lie face down.",
+    "Mix the cards and lay them face down in four rows of four.",
+    "When it's your turn, turn over one brown card and one green card, and read both names out loud.",
+    "If that seed grows into that plant, you keep both cards and have another turn.",
+    "If not, turn both cards face down again in the same place, and the next player has a turn. Try to remember where each card is.",
+    "When all the cards are gone, count your pairs. Whoever has the most pairs wins, and if it's a tie you both win. Then lay out all the pairs and look: which tiny seed gives the biggest plant?"
    ],
    "setup": [
     {
-     "art": "Sixteen small cards with names on them lying on a floor mat, half with brown borders and half with green borders.",
-     "caption": "1. Colour the borders brown and green. Lay the cards face down."
+     "art": "Sixteen cards face down in four rows, half with brown borders and half with green borders.",
+     "caption": "1. Brown for seeds, green for plants. Lay them face down."
     },
     {
-     "art": "A child turning over a card with a mango stone and a card with a mango tree, smiling.",
-     "caption": "2. Turn one seed card and one plant card. Is it a pair?"
+     "art": "One brown card and one green card turned over, a mango stone and a coconut palm, with a question mark between them.",
+     "caption": "2. Turn over one brown card and one green card. Is it a pair?"
+    },
+    {
+     "art": "Pairs of cards, one brown and one green, lying side by side in rows on the floor.",
+     "caption": "3. Lay all the pairs side by side and look at them."
     }
    ],
    "flow": [
     {
      "id": "s1",
      "mins": 4,
-     "do": "1. Cut out the 16 cards. 2. Colour the borders: brown for seeds, green for plants. 3. Mix the cards and lay them face down.",
-     "say": "Each brown card is a seed. Each green card is a plant. Can you match each seed to the plant that grows from that seed?",
-     "kid": "Look at the cards. Which ones are seeds? Which ones are plants?"
+     "do": "1. Cut out the 16 cards. 2. Mark the backs too: brown for seeds, green for plants. 3. Look at every card together once. 4. Mix them and lay them face down in four rows of four.",
+     "say": "Eight cards are seeds, and eight are plants. Let's look at all of them once before we turn them over.",
+     "kid": "Look at all the cards. Which ones are seeds, and which ones are plants? Mark the seeds brown and the plants green, on the back too. Then mix them and lay them face down in four rows of four.",
+     "know": "A mango stone is the big hard thing in the middle of a mango, and the mango's seed is inside. A coconut has a seed inside too, in the hard shell."
     },
     {
      "id": "s2",
      "mins": 8,
-     "do": "Take turns. Each player turns one brown and one green card. Read both out loud.",
-     "say": "What did you turn over? Does this seed grow into this plant? How do you know?",
-     "kid": "Turn one brown card and one green card. Say both names out loud.",
+     "do": "Take turns. Each player turns over one brown card and one green card, and reads both out loud. A pair stays with the player, who goes again. If it isn't a pair, both cards go back face down.",
+     "say": "What did you turn over? Does this plant grow from this seed? How do you know?",
+     "kid": "Turn over one brown card and one green card, and say both names out loud. Does that plant grow from that seed? If yes, keep both and go again. If no, turn them back and remember where they were.",
      "ask": [
       {
        "q": "Can a mango stone grow into a coconut palm?",
        "good": [
-        "No. A mango seed grows into a mango tree.",
-        "Every seed grows into the same kind of plant as the plant that made the seed."
+        "No, a mango stone grows into a mango tree.",
+        "No, it has to be the same kind of plant."
        ]
       }
      ],
-     "parent": "Let the child say why before you check. If they are unsure, ask what fruit the seed came from."
+     "parent": "Let your child say why before you check. If they aren't sure, ask which fruit the seed came from.",
+     "after": "The baby plant inside a mango stone is already a baby mango tree. So a seed can only grow into the same kind of plant as the one that made the seed."
     },
     {
      "id": "s3",
      "mins": 3,
-     "do": "Lay out all the pairs. Count each player's pairs. Look at the banyan pair.",
-     "say": "Look at the banyan seed and the banyan tree. Which seed is smallest? Which plant is biggest?",
-     "kid": "Find the banyan seed and the banyan tree. Put them side by side.",
+     "do": "Count each player's pairs. Then lay out all eight pairs, and look at the banyan pair together.",
+     "say": "Which of these seeds is the smallest, do you think? And which plant gets the biggest?",
+     "kid": "Count your pairs. Then lay all the pairs side by side and find the banyan seed. What grew from that tiny seed?",
      "check": {
       "t": "mcq",
       "q": "A banyan seed is tiny. What does a banyan seed grow into?",
@@ -470,9 +747,9 @@
        "A huge tree"
       ],
       "a": 2,
-      "why": "A banyan seed is smaller than a grain of rai, but a banyan grows into a huge tree. The kind of seed decides, not the size."
+      "why": "A banyan seed is smaller than a grain of rai, and a banyan grows into a huge tree. How big the plant gets depends on the kind of seed, and not on how big the seed is."
      },
-     "parent": "The banyan pair is the surprise. Banyan seeds are tiny, about a millimetre across."
+     "parent": "A banyan seed is only about a millimetre across. The pictures on the cards are not to scale, so say that out loud: on the cards, the seed looks as big as the tree."
     }
    ]
   },
@@ -481,7 +758,7 @@
    "title": "Root Down, Shoot Up: a moving game",
    "mins": 10,
    "players": "1 or more players and a caller",
-   "context": "This is a moving game about how a seed sprouts. The caller reads a card, and the players move the way that part of the plant grows. You will find out what each part of a sprouting seed does.",
+   "context": "A moving game about how a seed starts to grow. One person is the caller and reads a card, and everybody else moves in the way that the card says. You'll feel with your own body what each part of a young plant does.",
    "printables": [
     {
      "kind": "cards",
@@ -489,16 +766,22 @@
      "items": [
       {
        "f": "Dry seed",
-       "b": "Curl up small and keep still. A dry seed waits.",
+       "b": "Curl up small and keep still. A dry seed is waiting.",
        "img": {
-        "src": "media/cards/seeds-and-germination-L1-g2-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.332
+        "src": "media/cards/seeds-and-germination-L1-g2-0-00c.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.367,
+        "crop": [
+         0.2262,
+         0.23,
+         0.5588,
+         0.545
+        ]
        }
       },
       {
        "f": "Water!",
-       "b": "Puff out your cheeks and stretch a little. The seed soaks up water and swells.",
+       "b": "Puff out your cheeks and get a bit bigger. Water goes into the seed, and the seed gets fat.",
        "img": {
         "src": "media/cards/seeds-and-germination-L1-g2-0-01.jpg",
         "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
@@ -507,7 +790,7 @@
       },
       {
        "f": "Root!",
-       "b": "Push one foot down and out. The root comes out first and grows down.",
+       "b": "Push one foot out along the floor. The root comes out first, and grows down.",
        "img": {
         "src": "media/cards/seeds-and-germination-L1-g2-0-02.jpg",
         "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
@@ -534,7 +817,7 @@
       },
       {
        "f": "Shoot!",
-       "b": "Bend your back and push up slowly, head down, like a bent finger. The shoot comes up curled.",
+       "b": "Keep your head down, bend your back and push up slowly. The shoot comes up bent, like a finger.",
        "img": {
         "src": "media/cards/seeds-and-germination-L1-g2-0-05.jpg",
         "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
@@ -543,7 +826,7 @@
       },
       {
        "f": "Into the light",
-       "b": "Straighten up and lift your head. The shoot reaches the light.",
+       "b": "Now stand up straight and lift your head. The shoot has reached the light.",
        "img": {
         "src": "media/cards/seeds-and-germination-L1-g2-0-06.jpg",
         "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
@@ -558,7 +841,7 @@
       },
       {
        "f": "Seed leaves",
-       "b": "Open both hands wide above your head. The seed leaves open.",
+       "b": "Open both hands wide above your head. The first leaves open.",
        "img": {
         "src": "media/cards/seeds-and-germination-L1-g2-0-07.jpg",
         "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
@@ -573,22 +856,22 @@
       },
       {
        "f": "No water",
-       "b": "Droop down slowly. A young plant with no water wilts.",
+       "b": "Hang down slowly, arms and head too. A young plant who gets no water goes soft.",
        "img": {
-        "src": "media/cards/seeds-and-germination-L1-g2-0-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.569,
+        "src": "media/cards/seeds-and-germination-L1-g2-0-08c.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.713,
         "crop": [
          0.0,
-         0.0,
+         0.2217,
          1.0,
-         0.8491
+         0.7783
         ]
        }
       },
       {
        "f": "Rain",
-       "b": "Stand up tall again. A drink helps the young plant stand up.",
+       "b": "Stand up tall again. The roots have had a drink, and the young plant stands up.",
        "img": {
         "src": "media/cards/seeds-and-germination-L1-g2-0-09.jpg",
         "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
@@ -605,44 +888,49 @@
     }
    ],
    "rules": [
-    "The caller puts the ten cards in the order they are printed, with Dry seed on top.",
-    "The caller reads the front of the top card out loud.",
-    "Everyone moves the way the back of the card says. The caller reads the back if needed.",
-    "After a few cards, the caller says 'Freeze!' Everyone stays still. The caller asks one player what their body is doing, and which part of the plant does that.",
-    "Swap callers after all ten cards, and play again. This time the players say what comes next before the caller reads the card."
+    "The caller holds the ten cards in the order in which they're printed, with Dry seed on top.",
+    "The caller reads the front of the top card out loud, and then the back, which says how to move.",
+    "Everybody moves like that, and stays like that until the next card.",
+    "After a few cards, the caller says 'Freeze!' and everybody stays still. The caller asks one player: which part of the plant are you now, and what does that part do?",
+    "When all ten cards are done, somebody else is the caller and you play again. This time the players try to say what comes next, before the caller reads the card."
    ],
    "setup": [
     {
-     "art": "A child curled up small on the floor like a seed, with a grown-up holding a card.",
+     "art": "A child curled up small on the floor, and a grown-up holding a card that says Dry seed.",
      "caption": "1. Start curled up, like a dry seed."
     },
     {
-     "art": "The same child pressing their feet into the floor with arms stretched up and hands open wide.",
-     "caption": "2. Root down, shoot up, leaves open."
+     "art": "A child standing with feet pressed on the floor and arms up, with arrows down at the feet and up at the hands.",
+     "caption": "2. Listen to each card and move like that part."
+    },
+    {
+     "art": "A child standing still in the middle of a move, with a speech bubble that says Freeze!",
+     "caption": "3. At 'Freeze!', stay still. Which part are you?"
     }
    ],
    "flow": [
     {
      "id": "s1",
      "mins": 2,
-     "do": "Clear a space on the floor. Put the cards in order, with the Dry seed card on top.",
-     "say": "We will play a game about how a seed sprouts. I will read a card, and you move.",
-     "kid": "Curl up small, like a dry seed."
+     "do": "Clear some space on the floor, so that nobody bumps into anything. Put the cards in order, with Dry seed on top.",
+     "say": "I'll read a card, and you move like the card says. At the start you're all dry seeds.",
+     "kid": "Curl up small on the floor and keep still, like a dry seed that is waiting for water.",
+     "know": "Two words that you need: the root is the part of a plant that grows down and drinks, and the shoot is the part that grows up and gets leaves."
     },
     {
      "id": "s2",
      "mins": 6,
-     "do": "Read the cards one at a time. Do the moves together the first time.",
-     "say": "Which way does a root grow? Show me with your feet.",
-     "kid": "Listen to the card. Move like that part of the plant.",
-     "parent": "If the child shoots up before the root, say 'Root first!' and let them try again."
+     "do": "Read the cards one at a time, front and back. The first time, do all the moves together with your child.",
+     "say": "Which way does a root grow? Show me with your feet. And which way does a shoot grow?",
+     "kid": "Listen to each card, and move like that part of the plant. Stay like that until you hear the next card.",
+     "parent": "If your child shoots up before the root, say 'Root first!' and let them try again. Anyone who can't stand or get down on the floor can do all of it with one arm: the fingers are the root, and the other hand is the shoot."
     },
     {
      "id": "s3",
      "mins": 2,
-     "do": "Say 'Freeze!' Ask each player what their body is doing, and which part of the plant does that.",
-     "say": "Freeze! What is your body doing? Which part of the plant does that?",
-     "kid": "Stay frozen. Tell your grown-up which part of the plant you are.",
+     "do": "Say 'Freeze!' in the middle of the game. Ask each player which part of the plant they are, and what that part does.",
+     "say": "Freeze! Which part of the plant are you now? And what does that part do for the plant?",
+     "kid": "Stay still, like a statue. Tell everybody which part of the plant you are, and what that part does.",
      "check": {
       "t": "mcq",
       "q": "What does the root do for a young plant?",
@@ -652,7 +940,7 @@
        "Drinks water and holds on"
       ],
       "a": 2,
-      "why": "The root grows down into the soil. The root drinks water and holds the plant in place."
+      "why": "The root grows down into the soil. There it drinks water, and holds on so that the plant doesn't fall over."
      }
     }
    ]
@@ -664,10 +952,10 @@
    "title": "Peek Under the Soil: what does a seed do first?",
    "mins": 33,
    "days": 6,
-   "context": "In this experiment you plant five chana seeds in a box of soil. Each day you gently dig one up, look at the seed, and put the seed back. You find out what a seed does under the soil before you can see anything.",
+   "context": "You plant five chana seeds in a box of soil. Each day you dig up one of them, look closely, and put the seed back. So you get to see what happens under the soil, in the days when there's nothing to see on top.",
    "question": "After we plant a seed, what happens under the soil before anything shows on top?",
-   "predict": "Guess first. Under the soil, what will the seed grow first: a root, a leaf, or nothing yet? Why do you think so?",
-   "fair_test": "All five seeds come from one packet, are soaked together, and are planted in the same soil at the same depth. The only difference is how many days each seed has had in the soil.",
+   "predict": "What do you think the seed will grow first under the soil: a root, a leaf, or nothing yet? Why do you think so?",
+   "fair_test": "All five seeds come from the same packet, are soaked together, and go into the same soil at the same depth. Only one thing is different: how many days each seed has been in the soil. So if seed 3 looks different from seed 1, we know that the extra days did it.",
    "results_table": [
     "Seed",
     "Day we looked",
@@ -685,7 +973,7 @@
      "qty": 1
     },
     {
-     "item": "a small plastic box, a cut-off milk packet or a pot, with a few holes poked in the bottom, on a plate or tray",
+     "item": "a plastic box or a wide pot, about as long as a pencil, with a few holes poked in the bottom, on a plate or tray",
      "qty": 1
     },
     {
@@ -693,7 +981,7 @@
      "qty": "enough for 3 fingers deep"
     },
     {
-     "item": "5 toothpicks or ice-cream sticks, numbered 1 to 5",
+     "item": "ice-cream sticks or toothpicks, numbered 1 to 5",
      "qty": 5,
      "buy": "b-wooden-ice-cream-sticks--a-p"
     },
@@ -706,11 +994,11 @@
     {
      "day": 0,
      "mins": 2,
-     "what": "In the evening, soak 6 chana seeds in a bowl of water."
+     "what": "In the evening, put 6 chana seeds in a bowl of water."
     },
     {
      "day": 1,
-     "mins": 10,
+     "mins": 12,
      "what": "Plant 5 seeds, each next to a numbered stick. Guess what will happen."
     },
     {
@@ -731,177 +1019,204 @@
     {
      "day": 5,
      "mins": 5,
-     "what": "Dig up seed 4. Look at seed 5 from the top. Put all your records in a row."
+     "what": "Dig up seed 4. Put all your records in a row."
     },
     {
      "day": 6,
      "mins": 4,
-     "what": "Look for seed 5's shoot coming up. If the shoot is not up, look again each day."
+     "what": "Look for a green shoot from seed 5. If there isn't one yet, look again each day."
     }
    ],
-   "record": "On days 2 and 4, draw the seed you dug up, as big as your hand, or take a photo. On day 3, say what you see and your grown-up writes it in the table. On day 5, put your records in a row.",
+   "record": "On days 2, 4 and 5, draw the seed that you dug up, as big as your hand, or take a photo. On day 3, say what you see and your grown-up writes it in the table. On day 5, put all your records in a row.",
    "example_chart": {
     "type": "table",
-    "title": "Made-up example results. Your seeds may be a day faster or slower.",
+    "title": "How to fill in your table: what to look for each day",
     "cols": [
      "Seed",
-     "Day",
-     "What we saw"
+     "Day we looked",
+     "What to look for"
     ],
     "rows": [
      [
       "1",
       "Day 2",
-      "Fat and soft. A tiny white tip poking out."
+      "Is the seed fat or thin? Is the skin whole, or has it cracked? Is anything coming out?"
      ],
      [
       "2",
       "Day 3",
-      "A white root as long as a fingernail, going down."
+      "What is different from seed 1? What colour is the new part, and which way does it point?"
      ],
      [
       "3",
       "Day 4",
-      "A long root with little side roots. A curled shoot starting."
+      "What has got longer? Is there anything that wasn't there on seed 2?"
      ],
      [
       "4",
       "Day 5",
-      "A long root. A curled shoot, growing up."
+      "How many different parts can you find now?"
      ],
      [
       "5",
       "Day 6",
-      "A green shoot, or a small bump, showing above the soil."
+      "Don't dig this one up. Can you see anything on top of the soil?"
      ]
     ]
    },
    "setup": [
     {
-     "art": "Five soaked chana seeds being pushed into a box of soil, each next to a numbered ice-cream stick.",
-     "caption": "1. Plant five soaked seeds, each next to a numbered stick."
+     "art": "A bowl of water with six chana seeds lying in it, and a moon in the window.",
+     "caption": "1. Cover 6 chana with water and leave them all night."
     },
     {
-     "art": "A child's fingers gently lifting soil with a spoon next to stick number 2, showing a chana seed with a short white root.",
-     "caption": "2. Each day, dig up one seed gently with a spoon."
+     "art": "A box of soil with five numbered sticks in a row and a chana next to each, with a finger pushing one seed in. Labels: two fingers apart, one finger joint deep.",
+     "caption": "2. One seed next to each stick, one finger joint deep."
     },
     {
-     "art": "Four drawings in a row on a table: a fat seed, a seed with a short root, a seed with a long root, and a seed with a long root and a curled shoot.",
-     "caption": "3. Record each seed. Put the records in a row."
+     "art": "Three drawings with a question mark: a root, a leaf, and a seed with nothing.",
+     "caption": "3. Guess: a root, a leaf, or nothing yet?"
+    },
+    {
+     "art": "A spoon lifting soil next to stick 1, and a damp cloth ready on a plate.",
+     "caption": "4. Lift the soil next to stick 1 and lay the seed on the damp cloth."
+    },
+    {
+     "art": "Drawing 1 on paper next to a damp cloth for seed 2, with a question mark on the cloth.",
+     "caption": "5. Lay seed 2 next to your record of seed 1."
+    },
+    {
+     "art": "The box with sticks, and the spoon at stick 3.",
+     "caption": "6. Dig next to stick 3. Look for what is new."
+    },
+    {
+     "art": "Four sheets of paper in a row, numbered 1 to 4, each with a question mark.",
+     "caption": "7. Put your records in a row, from seed 1 to seed 4."
+    },
+    {
+     "art": "The box from the side with the soil whole, and an eye looking at the top of the soil next to stick 5.",
+     "caption": "8. Look at the top of the soil next to stick 5."
     }
    ],
    "flow": [
     {
      "id": "s1",
      "mins": 2,
-     "do": "In the evening, put 6 whole chana seeds in a bowl. Cover them with water.",
-     "say": "We are going to plant chana seeds tomorrow. Tonight they soak in water. Feel how hard they are now.",
-     "kid": "Feel the hard chana. Put them in the water. They soak all night.",
-     "parent": "Use whole chana, not dal. Split dal is damaged where the baby plant sits, so dal does not sprout.",
-     "wait": "Plant the seeds tomorrow morning."
+     "do": "In the evening, put 6 whole chana seeds in a bowl and cover them with water. They should have twice as much water as chana, because they drink a lot.",
+     "say": "Tomorrow we'll plant these. Tonight they lie in water. Feel how hard they are now, and remember it for tomorrow.",
+     "kid": "Feel 6 dry chana with your fingers. Are they hard or soft? Now put them in a bowl, cover them with water and leave them there all night.",
+     "parent": "Use whole chana, not dal. In split dal the tiny baby plant is broken, so dal doesn't grow. Stay close if there's a small child in the house, since dry chana can choke them.",
+     "wait": "Plant the seeds tomorrow morning.",
+     "know": "We use whole chana with the brown or cream skin on. Don't put raw seeds in your mouth, nose or ears, because they can get stuck there."
     },
     {
      "id": "s2",
      "mins": 8,
-     "do": "1. Fill the box with soil, 3 fingers deep. 2. Push 5 sticks into the soil, in a row, a hand apart. 3. Next to each stick, push one seed down one finger-joint deep. 4. Cover with soil. 5. Sprinkle water until the soil is damp. 6. Put the box by a bright window, out of hot afternoon sun.",
-     "say": "Feel the chana now. Then we plant each seed next to a stick.",
-     "kid": "Feel the soaked chana. Then plant one seed next to each stick.",
+     "do": "1. Fill the box with soil, 3 fingers deep. 2. Push the 5 sticks into the soil in a row, two fingers apart. 3. Next to each stick, push one seed down, as deep as the first joint of your child's finger. 4. Cover the seeds with soil. 5. Sprinkle water until the soil is damp, but not muddy. 6. Put the box near a bright window, out of the hot afternoon sun.",
+     "say": "Feel the chana now. Are they the same as yesterday? Then we'll plant one next to each stick.",
+     "kid": "Feel the chana again. What has changed? Fill the box with soil, 3 fingers deep, and push in the 5 sticks in a row, two fingers apart. Next to each stick, push one seed down as deep as your first finger joint. Cover them with soil and sprinkle water until the soil is damp.",
      "ask": [
       {
        "q": "What changed after the night in water?",
        "good": [
         "They got bigger.",
-        "They are soft now.",
+        "They're soft now.",
         "They drank the water."
        ]
       }
      ],
-     "parent": "The sticks tell you where each seed is, so you can dig up the right one. Keep the spare seed in the bowl to compare."
+     "parent": "Keep the spare seed in the fridge in a wet cloth, in case one gets lost. Wash your hands after you've touched soil.",
+     "know": "The numbers on the sticks tell you which seed is where. Seed 1 is the one that you dig up first, tomorrow, and seed 5 stays in the soil to the end.",
+     "after": "The chana got fat because water went in through the skin, all night long. That water is what a seed needs to begin."
     },
     {
      "id": "s3",
      "mins": 4,
-     "do": "Ask your child to guess, and to say why. Write the guess down.",
-     "say": "Tomorrow we dig up seed 1. What will the seed have done under the soil?",
-     "kid": "Guess: a root, a leaf, or nothing yet?",
+     "do": "Ask your child to guess, and to say why. Write the guess down with the date.",
+     "say": "Tomorrow we dig up seed 1. What do you think the seeds are doing down there?",
+     "kid": "Guess what the seed will grow first under the soil. A root, which goes down? A leaf? Or nothing yet? Say why you think so, and your grown-up writes it down.",
      "ask": [
       {
        "q": "Why do you think so?",
        "good": [
-        "Nothing, because the soil is dark.",
+        "Nothing, because it's dark in the soil.",
         "A leaf, because plants have leaves.",
         "A root, because roots go in the soil."
        ]
       }
      ],
-     "parent": "Any guess is fine. Many children guess that a leaf comes first, or that nothing happens in the dark. Don't tell them what will happen.",
+     "parent": "Any guess is fine. Many children say a leaf, or nothing because it's dark. Don't tell them what will happen.",
      "wait": "Come back tomorrow, on day 2."
     },
     {
      "id": "s4",
      "mins": 4,
-     "do": "1. Next to stick 1, lift the soil gently with a spoon. 2. Lay seed 1 on the damp cloth. 3. Look closely. Draw it or take a photo. 4. Put the seed back in the hole, cover the seed with soil and water a little.",
-     "say": "Let's dig up seed 1 very gently. Hold the seed by the sides.",
-     "kid": "Look closely at the seed. Is anything coming out?",
+     "do": "1. Next to stick 1, lift the soil slowly with a spoon. 2. Lay seed 1 on the damp cloth. 3. Look closely, and draw the seed or take a photo. 4. Put the seed back into the hole, cover them with soil and sprinkle a little water.",
+     "say": "Let's dig up seed 1, very slowly. What do you see?",
+     "kid": "Lift the soil next to stick 1 slowly with a spoon, and lay seed 1 on the damp cloth. Is the skin whole or cracked? Is anything coming out? Draw the seed as big as your hand, then put the seed back and cover them with soil.",
      "ask": [
       {
        "q": "What does seed 1 look like?",
        "good": [
         "Fat and soft.",
         "The skin is cracking.",
-        "A tiny white tip is coming out."
+        "Something tiny and white is coming out.",
+        "The same as yesterday."
        ]
       }
      ],
-     "parent": "Handle the seed by the sides, not the white tip. Put the seed back quickly, root down. Most replanted seeds keep growing.",
-     "wait": "Come back tomorrow, on day 3."
+     "parent": "On day 2 you may see a tiny white tip, or only a fat seed, and both are normal. Put the seed back quickly, with any white tip pointing down. Most of them go on growing.",
+     "wait": "Come back tomorrow, on day 3.",
+     "know": "Hold the seed by the fat part. If anything is sticking out of the seed, don't touch that, because it breaks easily. The cloth is damp so that the seed doesn't dry out while you look."
     },
     {
      "id": "s5",
      "mins": 4,
-     "do": "On day 3, dig up seed 2 the same way. Lay seed 2 on the cloth. Write what your child says in the results table.",
-     "say": "Here is seed 2. Look at it next to your record of seed 1.",
-     "kid": "Find the white part. Which way does it point?",
+     "do": "On day 3, dig up seed 2 in the same way, and lay the seed on the cloth next to the record of seed 1. Write what your child says in the results table. Then put the seed back.",
+     "say": "Here's seed 2. Hold them next to your drawing of seed 1. What is different?",
+     "kid": "Dig up seed 2 in the same way. What is different from seed 1? Is there a new part? Look at which way the new part was pointing in the soil. Tell your grown-up, who writes it in the table, and put the seed back.",
      "ask": [
       {
-       "q": "What is the white part?",
+       "q": "What do you think the new part is?",
        "good": [
         "The root.",
-        "The root, going down."
+        "The root, because it goes down."
        ]
       }
      ],
-     "parent": "On day 3 the root is usually as long as a fingernail. In a cold room the root may be a day slower.",
-     "wait": "Come back tomorrow, on day 4."
+     "parent": "On day 3 the root is usually about as long as your child's fingernail. In a cold room everything can be a day or two slower.",
+     "wait": "Come back tomorrow, on day 4.",
+     "know": "Hold the seed by the fat part and not by the new part, which breaks easily."
     },
     {
      "id": "s7",
      "mins": 4,
-     "do": "On day 4, dig up seed 3 the same way. Draw the seed or take a photo, and add it to the row.",
-     "say": "Here is seed 3. Is the root longer than yesterday? Is anything new coming out?",
-     "kid": "Dig up seed 3. Look for what is new.",
-     "parent": "On day 4 the root is usually long, with little side roots, and a curled shoot may be starting. Everything may be a day slower in a cold room.",
-     "wait": "Come back tomorrow, on day 5."
+     "do": "On day 4, dig up seed 3 in the same way. Draw the seed or take a photo, put the record next to the others, and put the seed back.",
+     "say": "Here's seed 3. What has got longer since yesterday? Is there anything new?",
+     "kid": "Dig up seed 3. What has got longer? Can you find anything that seed 2 didn't have? Draw the seed or take a photo, and put the seed back.",
+     "parent": "On day 4 the root is usually long, with little side roots, and a small bent shoot may be starting. In a cold room it may take a day or two more.",
+     "wait": "Come back tomorrow, on day 5.",
+     "know": "Hold the seed by the fat part and not by the new part, which breaks easily."
     },
     {
      "id": "s8",
      "mins": 5,
-     "do": "1. On day 5, dig up seed 4. 2. Look at the top of the soil by stick 5. 3. Put your records of seeds 1 to 4 in a row, from seed 1 to seed 4.",
-     "say": "Look at the top of the soil by stick 5. Nothing may show yet. Now look at your records, from seed 1 to seed 4.",
-     "kid": "Look at your records in order. Point to the part that came out first.",
+     "do": "1. On day 5, dig up seed 4, draw them or take a photo, and put the seed back. 2. Look at the top of the soil next to stick 5. 3. Put your records of seeds 1 to 4 in a row.",
+     "say": "Look at the top of the soil next to stick 5 first. And now look at your records, from seed 1 to seed 4.",
+     "kid": "Dig up seed 4, draw the seed or take a photo, and put the seed back. Now lay all your records in a row, from seed 1 to seed 4. Point to the part that came out first. What came after that?",
      "ask": [
       {
        "q": "What came out first, the root or the shoot?",
        "good": [
         "The root came first.",
-        "The root, then the shoot."
+        "The root, and then the shoot."
        ]
       },
       {
-       "q": "Above the soil, what could we see?",
+       "q": "And what could we see on top of the soil in those days?",
        "good": [
         "Nothing, or only a tiny bump.",
-        "Nothing, but underneath there was a long root."
+        "Nothing, but there was a long root underneath."
        ]
       }
      ],
@@ -914,28 +1229,31 @@
        "A flower"
       ],
       "a": 0,
-      "why": "A seed grows a root first. The root grows down, drinks water and holds on. The shoot comes later."
+      "why": "The root comes out first and grows down, where it drinks water and holds on. The shoot comes later."
      },
-     "parent": "Ask your child what they found out (the root comes first), how they know (the records in a row) and why it is so (the root needs to drink and hold on). Chana can need 6 to 10 days to show above the soil, so if seed 5 is not up, wait a few more days.",
-     "wait": "Come back on day 6."
+     "parent": "Ask how they know: the records in a row are the proof. Chana can need 6 to 10 days to show above the soil, so don't worry if there's nothing at stick 5 yet.",
+     "wait": "Come back on day 6.",
+     "know": "A record is what you drew, photographed or said about each seed. In a row they show you what one seed does day after day.",
+     "after": "A leaf can't grow without water. The seed has only the water from the first night, so the part that can drink has to come out first, and that's the root. It also holds the young plant in the soil, so that the shoot has something to push against."
     },
     {
      "id": "s9",
      "mins": 4,
-     "do": "On day 6, look at the top of the soil by stick 5 for a green shoot. If the shoot is not up yet, look again each day. Ask your child to say what they found out.",
-     "say": "Look at seed 5. Is a green shoot up yet? For days nothing showed on top.",
-     "kid": "Think back to seeds 1 to 4. Was seed 5 busy under the soil before we saw anything?",
+     "do": "On day 6, look at the top of the soil next to stick 5 for a green shoot. If there isn't one yet, look again each day, and keep the soil damp.",
+     "say": "Is there a green shoot from seed 5 yet? For days we saw nothing here at all.",
+     "kid": "Look at the soil next to stick 5. Is there any green yet? If not, look again tomorrow. You never dug up this seed, so what do you think seed 5 was doing under the soil all these days? How can you know?",
      "ask": [
       {
        "q": "What did you find out?",
        "good": [
         "The root comes first, under the soil.",
         "The seed was growing before we could see anything.",
-        "First the root goes down, then the shoot comes up."
+        "First the root goes down, and then the shoot comes up."
        ]
       }
      ],
-     "parent": "Ask your child what they found out (the root comes first), how they know (the records in a row) and why it is so (the root needs to drink and hold on). Chana can take 6 to 10 days to show above the soil, so wait a few days if seed 5 is not up."
+     "parent": "Chana can take 6 to 10 days to show above the soil. When the plant is up, you can move them to a bigger pot.",
+     "after": "Nobody saw seed 5 under the soil. But seeds 1 to 4 came from the same packet and lay in the same soil, and all of them grew a root first. So seed 5 was very probably doing that too."
     }
    ],
    "art": "A tidy flat-lay on a plain table of everything for \"Peek Under the Soil: what does a seed do first?\": whole chana seeds, bowl of water, small plastic box, soil from a pot plant, 5 toothpicks or ice-cream sticks, spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
@@ -945,10 +1263,10 @@
    "title": "Big Seed, Small Seed: who sprouts first?",
    "mins": 20,
    "days": 3,
-   "context": "In this experiment you put rajma, moong and rai seeds on wet tissue, side by side. You find out whether the big seed sprouts faster than the small ones.",
+   "context": "You put rajma, moong and rai next to each other on a wet tissue, and look every day to see which ones start to grow first. Rai is the small, round, dark mustard seed that pops in hot oil.",
    "question": "Does a big seed sprout faster than a small seed?",
-   "predict": "Guess first. Which seed will show a root first: the big rajma, the middle moong, or the tiny rai? Why do you think so?",
-   "fair_test": "All three kinds soak for the same time, sit on the same wet tissue on one plate, and get the same water in the same place. Only the kind of seed is different.",
+   "predict": "Which seed will show a root first: the big rajma, the middle-sized moong, or the tiny rai? Why do you think so?",
+   "fair_test": "All three kinds are soaked for the same time, lie on the same wet tissue, and get the same water in the same place. Only the kind of seed is different. (The kinds differ in more than size, so for a surer answer you would try more kinds of big and small seeds.)",
    "results_table": [
     "Seed",
     "Day 2: root?",
@@ -956,11 +1274,11 @@
    ],
    "materials": [
     {
-     "item": "6 rajma, 6 moong and 6 rai (mustard) seeds from the kitchen",
+     "item": "rajma, moong and rai (mustard) seeds, whole, from the kitchen",
      "qty": "6 of each"
     },
     {
-     "item": "3 small bowls for soaking",
+     "item": "small bowls for soaking",
      "qty": 3
     },
     {
@@ -981,88 +1299,100 @@
     {
      "day": 0,
      "mins": 3,
-     "what": "In the evening, soak each kind of seed in a separate bowl."
+     "what": "In the evening, soak each kind of seed in its own bowl."
     },
     {
      "day": 1,
      "mins": 8,
-     "what": "Lay the seeds on wet tissue in three rows. Guess which will show a root first."
+     "what": "Lay the seeds on a wet tissue in three rows. Guess which kind will show a root first."
     },
     {
      "day": 2,
      "mins": 4,
-     "what": "Look at each row. Count the seeds with a root. Wet the tissue."
+     "what": "Count the seeds with a root in each row. Wet the tissue again."
     },
     {
      "day": 3,
      "mins": 5,
-     "what": "Look again. Which row showed roots first? In all three rows, did the root come out of the seed first?"
+     "what": "Count again. Which row was first? And what came out first on each kind of seed?"
     }
    ],
-   "record": "Each day, put a tick next to every seed that has a root.",
+   "record": "Each day, count the seeds with a root in each row, and write the three numbers in the table.",
    "setup": [
     {
-     "art": "Three small bowls with rajma, moong and tiny round rai seeds soaking in water.",
-     "caption": "1. Soak each kind overnight."
+     "art": "Three small bowls of water with rajma, moong and tiny round rai.",
+     "caption": "1. Soak each kind in its own bowl for a night."
     },
     {
-     "art": "A steel plate with wet tissue and three rows of seeds: big rajma, green moong and tiny rai, a few with white tails.",
-     "caption": "2. Lay them in three rows on wet tissue. Watch for roots."
+     "art": "A steel plate with wet tissue and three rows of six seeds: big rajma, green moong, tiny rai. No roots.",
+     "caption": "2. Three rows on wet tissue, 6 of each kind."
+    },
+    {
+     "art": "The plate with three rows, and a table next to it with an empty box for each kind for day 2 and day 3.",
+     "caption": "3. Count the seeds with a root and write the numbers down."
+    },
+    {
+     "art": "A magnifying glass over one seed in a row, with a question mark.",
+     "caption": "4. Look closely at one seed of each kind."
     }
    ],
    "flow": [
     {
      "id": "s1",
      "mins": 3,
-     "do": "In the evening, put 6 rajma, 6 moong and 6 rai in three small bowls. Cover each with water.",
-     "say": "Here are three kinds of seed: rajma, moong and rai. Which is the biggest? Which is the smallest?",
-     "kid": "Point to the biggest seed. Point to the smallest seed.",
+     "do": "In the evening, put 6 rajma, 6 whole moong and 6 rai in three small bowls. Cover each kind with water.",
+     "say": "Here are three kinds of seed. Which one is the biggest, and which one is the smallest?",
+     "kid": "Count 6 rajma, 6 moong and 6 rai, and put each kind in its own bowl. Which seed is the biggest? Which is the smallest? Cover them with water and leave them all night.",
      "wait": "Lay the seeds on wet tissue tomorrow morning.",
-     "parent": "Do not eat these seeds raw: raw rajma is poisonous. Small seeds must stay out of mouths and noses, so keep the plate away from small children. Soaked rai goes slimy. That is normal."
+     "parent": "Rajma is safe only after it has boiled well. Keep the plate away from small children, and throw these seeds away at the end, don't cook them. Soaked rai goes slimy, which is normal.",
+     "know": "Raw rajma is poisonous and can make you very sick, so don't put any of these seeds in your mouth. Keep them out of your nose and ears too."
     },
     {
      "id": "s2",
      "mins": 8,
-     "do": "1. Wet the tissue on the plate. 2. Pour each bowl through a tea strainer to drain the seeds. 3. Lay the seeds in three rows, one row for each kind. 4. Ask your child to guess which kind will show a root first, and to say why.",
-     "say": "Which kind of seed will show a root first?",
-     "kid": "Lay the seeds in three rows, one row for each kind.",
+     "do": "1. Put 2 layers of tissue on the plate and wet them. 2. Pour each bowl through a tea strainer, so that the water runs out. 3. Lay the seeds in three rows, one kind in each row. 4. Ask your child to guess which kind will show a root first, and why.",
+     "say": "Which kind do you think will show a root first? Why?",
+     "kid": "Wet the tissue on the plate. Lay the seeds on it in three rows: 6 rajma, 6 moong, 6 rai. Now guess which row will show a root first, and say why.",
      "ask": [
       {
        "q": "Why do you think so?",
        "good": [
-        "The rajma, because rajma are biggest and strongest.",
-        "The rai, because they are small and quick."
+        "The rajma, because they're big and strong.",
+        "The rai, because they're small and quick."
        ]
       }
      ],
-     "parent": "Many children guess the big rajma, because big seems strong. Don't say what will happen. Keep the tissue wet, with no puddle.",
-     "wait": "Come back tomorrow."
+     "parent": "Many children guess the rajma, because big seems strong. Don't say what will happen. The tissue should be wet, without a puddle, or the seeds rot.",
+     "wait": "Come back tomorrow.",
+     "know": "When a seed starts to grow, a small white root comes out. That's the sign that we're looking for."
     },
     {
      "id": "s3",
      "mins": 4,
-     "do": "Look at each row. Count the seeds with a white root. Sprinkle water on the tissue.",
-     "say": "Look for white tails coming out of the seeds. Which row has the most?",
-     "kid": "Count the seeds with a white root in each row. Say the numbers out loud.",
-     "parent": "Moong and rai usually show roots first, often within a day. Rajma are usually a day or two slower. If rajma win in your home, that is a real result too.",
+     "do": "Count the seeds with a white root in each row, and write the numbers down. Sprinkle water on the tissue until it's wet again.",
+     "say": "How many in this row have a root? And in this one?",
+     "kid": "In each row, count the seeds with a small white root. Say the three numbers, and your grown-up writes them down. Then sprinkle a little water, so that the tissue stays wet.",
+     "parent": "Moong and rai usually show roots within a day or two. Rajma usually need a day or two more. If your rajma are first, then that's your result, so write it down. In a hot room, wet the tissue morning and evening.",
      "wait": "Come back tomorrow."
     },
     {
      "id": "s4",
      "mins": 5,
-     "do": "Look again. Talk about which kind of seed showed a root first, and what came out first on every seed.",
-     "say": "Look at all three rows again. Which kind of seed showed a root first?",
-     "kid": "On every kind of seed, point to what came out first.",
+     "do": "Count again and compare with yesterday. Talk about which kind was first, and about what came out first on each kind.",
+     "say": "Let's count again. Which kind was the first to show a root?",
+     "kid": "Count again. Which kind of seed was first? Now look closely at one seed from each row. What came out first on all of them?",
      "ask": [
       {
        "q": "Did the biggest seed sprout first?",
        "good": [
         "No, the small ones were faster.",
-        "No, the rajma was slow."
+        "No, the rajma were slow.",
+        "Yes, in our house the rajma were first."
        ]
       }
      ],
-     "parent": "A big seed takes longer to soak up enough water, which is probably part of why rajma are slower. The kind of seed matters too."
+     "parent": "If no rajma has a root on day 3, keep the tissue wet and look again on days 4 and 5.",
+     "after": "A big seed like rajma needs a lot more water before they can start, and it takes longer until that water has gone all the way in. That's probably one reason why small seeds are often faster. But the kind of seed matters too: some tiny seeds are very slow."
     }
    ],
    "art": "A tidy flat-lay on a plain table of everything for \"Big Seed, Small Seed: who sprouts first?\": 6 rajma, 3 small bowls, steel plate with 2 layers of kitchen tissue or an old cotton hanky, spoon and a cup of water, tea strainer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
@@ -1074,14 +1404,14 @@
    "title": "The Seed Feely Bag",
    "mins": 10,
    "days": 1,
-   "context": "In this activity you put kitchen seeds in a cloth bag. You feel one seed at a time without looking, and guess which kind of seed you are holding. You will find out how much your fingers can tell you about a seed.",
+   "context": "You put some seeds from the kitchen in a bag, and take one in your hand without looking. Can your fingers tell you which seed it is?",
    "materials": [
     {
      "item": "a cloth bag, a clean sock or a pillow cover",
      "qty": 1
     },
     {
-     "item": "whole seeds: rajma, chana, groundnut, moong, and a tamarind seed or a mango stone if you have one",
+     "item": "whole seeds: rajma, chana, groundnut and moong, and a tamarind seed if you have one",
      "qty": "2 of each",
      "buy": "b-whole-seeds-for-sprouting--m"
     },
@@ -1094,62 +1424,68 @@
     {
      "day": 1,
      "mins": 10,
-     "what": "Feel the seeds without looking. Guess each one."
+     "what": "Feel the seeds without looking, and guess each one."
     }
    ],
-   "record": "Tell your grown-up which seed was hardest to guess and why. Or draw that seed.",
+   "record": "Tell your grown-up which seed was the hardest to guess, and why. Or draw that seed.",
    "setup": [
     {
-     "art": "A steel plate with rajma, chana, groundnuts, moong and a tamarind seed, and a cloth bag next to the plate.",
-     "caption": "1. Look at the seeds on the plate first."
+     "art": "A steel plate with two each of rajma, chana, groundnut, moong and tamarind seeds, and a cloth bag next to it.",
+     "caption": "1. First look at the seeds and feel them."
     },
     {
-     "art": "A child with a hand inside a cloth bag, eyes closed, feeling a seed.",
-     "caption": "2. Feel one seed in the bag. Guess which it is."
+     "art": "A child with closed eyes and one hand inside a cloth bag.",
+     "caption": "2. Feel one seed in the bag. Which one is it?"
+    },
+    {
+     "art": "A plate of seeds, an arrow from one seed to a pot of soil, and a question mark above the pot.",
+     "caption": "3. What would grow if you planted this one?"
     }
    ],
    "flow": [
     {
      "id": "s1",
      "mins": 3,
-     "do": "Put two of each seed on the plate. Let your child look at and touch each one.",
-     "say": "These are all seeds. Each one has a tiny baby plant inside. Look at each kind and feel it.",
-     "kid": "Which seed is smooth? Which is wrinkly? Which is the biggest?",
-     "parent": "Chana is wrinkly, rajma is smooth and shiny, groundnut has a thin papery skin, moong is small and smooth."
+     "do": "Put two of each kind of seed on the plate. Let your child look at each kind and feel it.",
+     "say": "These all came from the kitchen, and all of them are seeds. Feel each kind with your fingers. How is this one different from that one?",
+     "kid": "Look at the seeds on the plate and feel each kind with your fingers. Which one is smooth, and which one is wrinkly? Which one is the biggest?",
+     "parent": "Chana are wrinkly, with a small pointed end. Rajma are smooth and shiny. Groundnuts have a thin papery skin, and moong are small and smooth. Leave out the groundnuts if anybody at home is allergic to them.",
+     "know": "A seed has a tiny baby plant inside, and a new plant can grow from it. Don't put these seeds in your mouth, nose or ears, because they can get stuck there, and raw rajma can make you very sick."
     },
     {
      "id": "s2",
      "mins": 5,
-     "do": "Put one of each seed in the bag. Your child reaches in, picks one, feels the seed and guesses, then pulls the seed out to check.",
-     "say": "Pick one seed. Don't look. Is it big or small, smooth or wrinkly?",
-     "kid": "Guess which kind of seed it is. Then pull it out to check.",
+     "do": "Put one of each kind in the bag. Your child reaches in without looking, takes one, feels it and guesses, and then pulls it out to check. Go on until the bag is empty.",
+     "say": "Take one, but don't look. Is it big or small? Is it smooth or wrinkly?",
+     "kid": "Put one of each kind in the bag and close your eyes. Reach in, take one seed, and feel it all over. Which one is it? Say your guess, then pull it out and look.",
      "ask": [
       {
        "q": "How did you know?",
        "good": [
-        "Wrinkly, so chana.",
+        "It was wrinkly, so it was chana.",
         "Big and smooth, so rajma."
        ]
       }
      ],
-     "parent": "Small seeds can choke a young child. Stay beside your child, and keep the seeds out of mouths and noses."
+     "parent": "Small seeds can choke a young child, so stay with your child, count the seeds before and after, and put them away at the end."
     },
     {
      "id": "s3",
      "mins": 2,
      "do": "Ask your child what would grow if each seed were planted.",
-     "say": "All of these are seeds. What would happen if we planted each one?",
-     "kid": "Pick a seed from the plate. Tell your grown-up what would grow from it.",
+     "say": "What would happen if we planted each of these?",
+     "kid": "Pick one seed from the plate. What do you think would grow if you planted it? Tell your grown-up.",
      "ask": [
       {
        "q": "What would grow from the groundnut?",
        "good": [
         "A groundnut plant.",
-        "A new groundnut plant, the same kind as the plant the seed came from."
+        "The same kind of plant that the seed came from."
        ]
       }
      ],
-     "parent": "Raw groundnuts sprout. Roasted ones do not, because heat kills the baby plant inside."
+     "parent": "Raw groundnuts can grow. Roasted ones can't, because the heat has killed the baby plant inside.",
+     "after": "From a groundnut you get a groundnut plant, and from a rajma a rajma plant. The baby plant inside each seed is already of that kind, because that kind of plant made the seed."
     }
    ],
    "art": "A tidy flat-lay on a plain table of everything for \"The Seed Feely Bag\": cloth bag, whole seeds: rajma, steel plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
@@ -1159,10 +1495,10 @@
    "title": "Line Up the Seeds: smallest to biggest",
    "mins": 10,
    "days": 1,
-   "context": "In this activity you put seeds in a line from the smallest to the biggest. Then you talk about which plant each one grows into. You will find out if a bigger seed always grows into a bigger plant.",
+   "context": "You put seeds in a line, from the smallest to the biggest. Then you think about the plants that grow from them. Does a bigger seed always give a bigger plant?",
    "materials": [
     {
-     "item": "a few of each seed: rai, moong, chana, rajma, groundnut, and a mango stone or a tamarind seed if you have one",
+     "item": "rai, moong, chana, rajma and groundnut, and a mango stone or a tamarind seed if you have one",
      "qty": "a few of each"
     },
     {
@@ -1177,41 +1513,44 @@
      "what": "Line up the seeds by size. Talk about the plants they grow into."
     }
    ],
-   "record": "Take a photo of your line, or leave the seeds on the strip. Tell your grown-up which seed is smallest and which is biggest.",
+   "record": "Take a photo of your line. Tell your grown-up which seed is the smallest and which is the biggest.",
    "setup": [
     {
-     "art": "A paper strip on the floor with seeds in a line: tiny rai, moong, chana, rajma, a groundnut and a big mango stone.",
-     "caption": "1. Put the seeds in a line, smallest to biggest."
+     "art": "A mixed heap of seeds, and an empty paper strip with the words smallest and biggest at the two ends.",
+     "caption": "1. Put one of each kind on the strip, in order."
     },
     {
-     "art": "A child pointing at the tiny rai at one end and the big mango stone at the other.",
-     "caption": "2. Point to the smallest seed and the biggest seed."
+     "art": "A child standing in front of a strip with seeds in a line from tiny rai to a big mango stone.",
+     "caption": "2. Look at your line. What grows from each one?"
     }
    ],
    "flow": [
     {
      "id": "s1",
      "mins": 5,
-     "do": "Mix the seeds on the floor. Your child lines them up on the strip, smallest to biggest.",
-     "say": "Can you put these seeds in a line, from the smallest to the biggest?",
-     "kid": "Put the seeds in a line. Smallest first. Biggest last.",
-     "parent": "Rai is smallest, then moong, then chana. Rajma and groundnut are close in size, so either order is fine. A mango stone is the biggest."
+     "do": "Put all the seeds in one heap. Your child lays one of each kind on the paper strip, from the smallest to the biggest.",
+     "say": "Can you put these in a line, with the smallest here and the biggest at the other end?",
+     "kid": "Take one seed of each kind. Lay them in a line on the paper, with the smallest at one end and the biggest at the other.",
+     "parent": "Rai is the smallest, then moong, then chana. Rajma and groundnut are nearly the same, so both orders are fine. A mango stone is the biggest. Leave out groundnuts if anybody is allergic.",
+     "know": "Rai is the mustard seed that pops in hot oil in the kitchen. A mango stone is the big hard part in the middle of a mango, with the seed inside. Keep all the seeds out of your mouth, nose and ears, because they can get stuck."
     },
     {
      "id": "s2",
      "mins": 5,
-     "do": "Talk about the plant each seed grows into.",
-     "say": "A mango stone grows into a big tree. A rajma grows into a small plant. A banyan seed is even smaller than rai, and a banyan grows into a huge tree. Does a bigger seed always make a bigger plant?",
-     "kid": "Think about the banyan seed. It is smaller than your smallest seed.",
+     "do": "Point to each seed and talk about the plant that grows from it. Ask your child the question before you open the answer.",
+     "say": "A mango stone grows into a big tree. A rajma grows into a thin plant that isn't even as tall as a grown-up, or climbs up a stick. And a banyan seed is even smaller than this rai. What grows from that one?",
+     "kid": "Point to your smallest seed. A banyan seed is even smaller than that one. Have you seen a banyan tree? Now what do you think: does a big seed always give a big plant?",
      "ask": [
       {
        "q": "Does a big seed always make a big plant?",
        "good": [
         "No. The banyan seed is tiny and the tree is huge.",
-        "No. It depends on the kind of seed."
+        "No, it depends on the kind of seed."
        ]
       }
-     ]
+     ],
+     "know": "A banyan is the tree with roots hanging down from the branches, like ropes. People often sit in the shade under one.",
+     "after": "No, it doesn't. A banyan is one of the biggest trees in India, and the seed is only about as big as a full stop in a book. How big a plant gets depends on the kind of seed, and not on how big the seed is."
     }
    ],
    "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a few seeds of different sizes laid in a row from smallest to biggest, such as rai, moong and a bean, and a strip of paper marked as a ruler."
@@ -1221,14 +1560,14 @@
    "title": "What's in the Pumpkin? Save seeds to plant",
    "mins": 10,
    "days": 1,
-   "context": "In this activity you take the seeds out of a pumpkin, a melon or a watermelon from the kitchen. You wash and count some, and keep the best ones to plant. You will find out how many seeds hide inside one fruit.",
+   "context": "When somebody cuts a pumpkin or a melon in the kitchen, you take out the seeds, wash them and count ten. Then you dry them, so that you can plant some. How many seeds are there inside one fruit?",
    "materials": [
     {
-     "item": "the seeds scooped out of a pumpkin, an ash gourd, a muskmelon or a watermelon, on cooking day",
+     "item": "a pumpkin, an ash gourd, a muskmelon or a watermelon, on the day when it's cut for cooking or eating",
      "qty": 1
     },
     {
-     "item": "a sieve or a steel plate, and water",
+     "item": "a sieve, and water from the tap",
      "qty": 1
     },
     {
@@ -1240,53 +1579,60 @@
     {
      "day": 1,
      "mins": 10,
-     "what": "Wash the seeds. Count ten. Spread them to dry for two days."
+     "what": "Wash the seeds, count ten, and spread them out. They need two days to dry."
     }
    ],
-   "record": "Tell your grown-up which fruit the seeds came from and what will grow from them. Or draw one seed and its fruit.",
+   "record": "Tell your grown-up which fruit the seeds came from, and what will grow from them. Or draw one seed and the fruit.",
    "setup": [
     {
-     "art": "A cut pumpkin with seeds being scooped into a steel sieve.",
+     "art": "A cut pumpkin, and seeds being scooped with a spoon into a steel sieve.",
      "caption": "1. Scoop the seeds into a sieve and wash them."
     },
     {
-     "art": "Flat pale pumpkin seeds drying on a newspaper by a window.",
-     "caption": "2. Spread the seeds on newspaper to dry."
+     "art": "Ten pale pumpkin seeds in one line, numbered 1 to 10.",
+     "caption": "2. Count ten seeds into a line."
+    },
+    {
+     "art": "Pale pumpkin seeds spread out on a newspaper by a window.",
+     "caption": "3. Spread the seeds on newspaper to dry for two days."
     }
    ],
    "flow": [
     {
      "id": "s1",
      "mins": 4,
-     "do": "When you cook a pumpkin or cut a melon, scoop the seeds into a sieve. Your child washes off the stringy bits under the tap.",
-     "say": "Look how many seeds were inside one pumpkin. Each seed holds a tiny baby pumpkin plant.",
-     "kid": "Wash the seeds. Rub off the stringy bits.",
+     "do": "When you cut the pumpkin or melon, let your child scoop the seeds into a sieve with a spoon and wash off the stringy bits under the tap.",
+     "say": "Look at all these seeds inside one pumpkin! Let's wash them.",
+     "kid": "Look inside. Are there few seeds or many? Scoop them into the sieve with a spoon. Wash them under the tap and rub off the soft, stringy bits.",
      "adult": true,
-     "parent": "A grown-up cuts the fruit. The child only scoops and washes."
+     "parent": "The child only scoops and washes. Pumpkin seeds can choke a small child, so keep them out of reach.",
+     "know": "A grown-up cuts the fruit, because the knife is sharp and a pumpkin is hard and can slip."
     },
     {
      "id": "s2",
      "mins": 3,
-     "do": "Count ten seeds out loud together, into a line.",
-     "say": "Let's count ten seeds. If all ten grew, how many pumpkin plants would we have?",
-     "kid": "Count ten seeds. Put them in a line.",
+     "do": "Count ten seeds together out loud, and lay them in a line.",
+     "say": "Let's count ten. If all ten grew, how many plants would we have?",
+     "kid": "Count ten seeds out loud and lay them in a line. If every one of them grew, how many plants would you have? And which plant would it be?",
      "ask": [
       {
        "q": "What will grow from a pumpkin seed?",
        "good": [
         "A pumpkin plant.",
-        "A new pumpkin plant."
+        "The same kind of plant that made the seed."
        ]
       }
-     ]
+     ],
+     "after": "Ten seeds could give ten plants, because each seed has one baby plant inside. They would all be pumpkin plants, because a pumpkin plant made them."
     },
     {
      "id": "s3",
      "mins": 3,
-     "do": "Spread the seeds on newspaper to dry for two days. Keep some for the project 'Plant a Seed from Your Plate'.",
-     "say": "We will dry these for two days. Then we will plant some.",
-     "kid": "Spread the seeds out to dry. Soon we will plant them.",
-     "parent": "Fresh seeds can also be planted straight away. Seeds from a store-bought pumpkin or melon usually sprout well."
+     "do": "Spread the seeds on newspaper, so that they don't touch each other, and let them dry for two days in the shade. Keep some for the project 'Plant a Seed from Your Plate'.",
+     "say": "They need two days to dry. After that we can keep them, or plant some.",
+     "kid": "Spread the seeds on a newspaper so that they don't touch each other. Leave them for two days to dry. Then put them in a paper packet and write the name on it.",
+     "parent": "You can also plant fresh seeds straight away, without drying them. If the pumpkin was a hybrid, the new pumpkins may look different from the old one.",
+     "know": "Wet seeds that lie in a heap get mould, which is soft grey or green fuzz. That's why we dry them before we keep them."
     }
    ],
    "art": "A tidy flat-lay on a plain table of everything for \"What's in the Pumpkin? Save seeds to plant\": seeds scooped out of a pumpkin, sieve or a steel plate, newspaper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
@@ -1298,10 +1644,10 @@
    "title": "Plant a Seed from Your Plate",
    "mins": 30,
    "days": 14,
-   "context": "In this two-week project you plant seeds from a fruit or vegetable you ate, in a cup of soil. You look after them and watch a new plant grow.",
+   "context": "You take seeds from a fruit or vegetable that you ate, plant them in a cup of soil, and look after them for two weeks. What will come up, and what will the first leaves look like?",
    "materials": [
     {
-     "item": "4 seeds from a pumpkin, a melon, a watermelon or a tomato",
+     "item": "seeds from a pumpkin, a melon, a watermelon or a tomato",
      "qty": 4
     },
     {
@@ -1321,91 +1667,118 @@
     {
      "day": 1,
      "mins": 8,
-     "what": "Fill the cup with soil. Plant 4 seeds, one finger-joint deep. Water. Give each plant a name."
+     "what": "Fill the cup with soil. Plant 4 seeds, one finger joint deep, and water them. Give each one a name."
     },
     {
      "day": 3,
      "mins": 3,
-     "what": "Touch the soil. If dry, sprinkle water. Look for any change."
+     "what": "Touch the soil. If the top feels dry, give 3 spoons of water. Do this every two or three days."
     },
     {
      "day": 6,
      "mins": 5,
-     "what": "Look for curled shoots coming up. Take a photo of the cup, or draw it."
+     "what": "Look for shoots that are coming up. Take a photo of the cup, or draw it."
     },
     {
      "day": 9,
      "mins": 4,
-     "what": "Look at the seed leaves. Is there a tiny new leaf in the middle yet? Is the new leaf the same shape as the seed leaves?"
+     "what": "Look at the first leaves. Is there a tiny new leaf in the middle yet?"
     },
     {
      "day": 14,
      "mins": 10,
-     "what": "Look at your plants. Compare the seed leaves with the newer leaves. Tell someone at home the story of your seed, from plate to plant."
+     "what": "Look at the newer leaves and at the first ones. Tell somebody at home the story of your seed, from plate to plant."
     }
    ],
    "record": "On day 1, day 6 and day 14, take a photo of your cup, or draw it.",
    "setup": [
     {
-     "art": "A child pushing pale pumpkin seeds into a paper cup of soil on a saucer.",
-     "caption": "1. Plant 4 seeds, one finger-joint deep."
+     "art": "A hand pushing pale pumpkin seeds into a paper cup of soil on a saucer.",
+     "caption": "1. Push in 4 seeds, one finger joint deep."
     },
     {
-     "art": "The same paper cup on a windowsill with two young pumpkin plants, each with two round seed leaves.",
-     "caption": "2. Water a little. Watch the shoots come up."
+     "art": "A finger touching the top of the soil in the cup, and a spoon of water next to it.",
+     "caption": "2. Touch the soil. Is it dry or damp?"
+    },
+    {
+     "art": "The cup of soil, and an eye looking at the top of the soil from close.",
+     "caption": "3. Look from very close. Is anything coming up?"
+    },
+    {
+     "art": "A young pumpkin plant with two seed leaves, and a dashed circle with a question mark in the middle between them.",
+     "caption": "4. Look in the middle, between the first two leaves."
+    },
+    {
+     "art": "A row of pictures with arrows: a plate with a slice of pumpkin, a seed, a cup of soil, and a young plant.",
+     "caption": "5. Tell the story, from your plate to the plant."
     }
    ],
    "flow": [
     {
      "id": "s1",
      "mins": 8,
-     "do": "1. Fill the cup with soil. 2. Push 4 seeds in, one finger-joint deep, flat side down. 3. Cover and sprinkle water until the soil is damp. 4. Put the cup on a saucer by a bright window.",
-     "say": "These seeds came from a fruit we ate. Let's plant them. What do you think will grow?",
-     "kid": "Push 4 seeds into the soil. Cover them. Sprinkle water. Give each plant a name.",
-     "parent": "Poke holes in the bottom of the cup so extra water drains out. Soggy soil makes seeds rot."
+     "do": "1. Fill the cup with soil, up to two fingers below the top. 2. Push in 4 seeds, one finger joint deep, lying flat. 3. Cover them and sprinkle water until the soil is damp. 4. Put the cup on a saucer near a bright window.",
+     "say": "These seeds came out of something we ate. What do you think will grow from them?",
+     "kid": "Fill the cup with soil. Push in 4 seeds, as deep as your first finger joint, and cover them. Sprinkle water until the soil is damp. Then put the cup on a saucer near a window, and give each seed a name.",
+     "parent": "Poke the holes yourself, with a thick needle or a nail. We plant 4, because some seeds never come up. Tomato seeds are tiny, so cover them with only a thin layer of soil.",
+     "know": "There are 3 small holes in the bottom of the cup, so that extra water can run out. Seeds need air as well as water, and in soil that's full of water they rot.",
+     "wait": "Look again in two days."
     },
     {
      "id": "s2",
      "mins": 3,
      "do": "Every two or three days, touch the soil. If the top feels dry, sprinkle 3 spoons of water.",
-     "say": "Touch the soil. Is the soil dry or damp? Does your seed need a drink?",
-     "kid": "If the soil is dry, give it some water. If it is damp, wait.",
-     "wait": "Check every two or three days."
+     "say": "Touch the soil. Does it feel dry or damp? Do the seeds need a drink?",
+     "kid": "Touch the soil with one finger, every two or three days. If the top feels dry, give 3 spoons of water. If it's still damp, don't give any, and wait.",
+     "wait": "Check every two or three days.",
+     "parent": "Too much water kills more seeds than too little. Empty the saucer if water stays in it, because mosquitoes lay eggs in standing water."
     },
     {
      "id": "s3",
      "mins": 5,
-     "do": "Look for curled shoots coming up. Take a photo of the cup, or draw it.",
-     "say": "Look! What is coming up? Why do you think the shoot is curled over?",
-     "kid": "Find a curled shoot and point to it.",
-     "parent": "The shoot is curled like a bent finger, so the soil does not scrape the soft tip. Pumpkin and melon seeds usually come up in 4 to 8 days in warm weather. Tomato seeds can take up to 2 weeks. In a cold room, they take longer.",
-     "wait": "Come back on day 9."
+     "do": "Around day 6, look for shoots that are coming up. Take a photo of the cup, or draw it.",
+     "say": "Is anything coming up? What shape is it?",
+     "kid": "Look at the top of the soil from very close. Is a shoot coming up? Is it straight or bent? Draw the cup or take a photo.",
+     "parent": "Pumpkin and melon seeds usually come up in 4 to 8 days when it's warm. Tomatoes can take up to 2 weeks, and in a cold room everything takes longer.",
+     "wait": "Come back on day 9.",
+     "ask": [
+      {
+       "q": "Why do you think a new shoot comes up bent?",
+       "good": [
+        "So that the soft end doesn't get hurt.",
+        "It pushes better like that."
+       ]
+      }
+     ],
+     "after": "At the tip of the shoot there are tiny soft leaves. If the tip went up first, the hard bits of soil would scrape them. So the shoot bends over and pushes up with the bend, like your knuckle when you bend a finger, and the tip comes up behind."
     },
     {
      "id": "s4",
      "mins": 4,
-     "do": "Look at the seed leaves. Then look in the middle for a tiny new leaf. The new leaf may not have come yet.",
-     "say": "Look at the first two leaves, the seed leaves. Is there a tiny new leaf in the middle yet? If there is, is the new leaf the same shape as the seed leaves?",
-     "kid": "Look at the first two leaves. Count them. Are they round or pointy?",
-     "parent": "Pumpkin seed leaves are smooth and round. The true leaves come a little later and are big, rough and wavy at the edges. If you cannot see one yet, look again on day 14.",
-     "wait": "Come back on day 14."
+     "do": "Look at the first two leaves, which are called seed leaves. Then look in the middle for a tiny new leaf. There may not be one yet.",
+     "say": "These first leaves are called seed leaves. Do you see anything new between them?",
+     "kid": "Count the leaves on one plant. Feel one with a fingertip, is it smooth or rough? Then look right in the middle, between the leaves. Is a tiny new leaf coming?",
+     "parent": "Pumpkin and melon seed leaves are smooth and rounded. The next leaves are rough and wavy at the edge. If there's no new leaf yet, look again on day 14.",
+     "wait": "Come back on day 14.",
+     "know": "The very first leaves of a plant are called seed leaves, because they were already there, folded up, inside the seed."
     },
     {
      "id": "s5",
      "mins": 10,
-     "do": "Your child compares the seed leaves with the newer leaves. Then your child tells someone at home the story, from plate to plant.",
-     "say": "Tell your story. Where did the seed come from? What came out first? What happened next? Are the newer leaves the same shape as the seed leaves?",
-     "kid": "Tell someone at home the story of your seed.",
+     "do": "Your child compares the first leaves with the newer ones, and then tells somebody at home the whole story, from plate to plant.",
+     "say": "Tell us the story of your seed. Where did the seed come from? What happened under the soil, and what came up after that?",
+     "kid": "Look at the first two leaves and at a newer one. How are they different? Then tell somebody at home the whole story of your seed, from your plate to this plant.",
      "ask": [
       {
        "q": "What kind of plant grew from the pumpkin seed?",
        "good": [
         "A pumpkin plant.",
-        "The same kind as the plant the seed came from."
+        "The same kind as the plant that the seed came from."
        ]
       }
      ],
-     "parent": "If you have a balcony or a big pot, move one plant to a bigger pot. Pumpkin plants climb and spread, and need space."
+     "parent": "If you have a balcony or a terrace, move one plant to a bucket-sized pot. Pumpkin plants spread a long way and need space and sun.",
+     "after": "The first two leaves were already inside the seed, and their job was to feed the young plant at the beginning. The newer leaves grew later, and they make food in the sunlight for as long as they live. That's why the two kinds look so different."
     }
    ],
    "art": "A tidy flat-lay on a plain table of everything for \"Plant a Seed from Your Plate\": 4 seeds from a pumpkin, paper cup or a cut-off plastic bottle with 3 small holes poked in the bottom, soil from a pot plant, saucer under the cup. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
@@ -1416,12 +1789,12 @@
    "id": "c1",
    "title": "Water While We Sleep",
    "mins": 20,
-   "context": "This is a making challenge. Seeds on tissue dry out if nobody waters them. Can you keep them wet for three days without pouring any water?",
-   "problem": "Your family is going away for three days. You want your moong seeds to keep sprouting. Make something that keeps the tissue wet, with nobody pouring water.",
+   "context": "Here you build something. Seeds on a wet tissue dry out if nobody gives them water. Can you keep them wet for three days without pouring any?",
+   "problem": "Imagine your family is going away for three days, and you have moong seeds on a wet tissue that are just starting to grow. Nobody will be there to pour water. What can you build, so that the tissue stays wet by itself?",
    "constraints": [
-    "Use only things from home.",
-    "Nobody adds water for three days.",
-    "The seeds must not sit under water."
+    "Use only things that you have at home.",
+    "After you've built it, nobody adds water for three days.",
+    "The seeds have to be damp, but they mustn't lie under water, because they need air too."
    ],
    "materials": [
     "moong seeds, soaked overnight",
@@ -1434,67 +1807,72 @@
     "a plate or a lid"
    ],
    "general": [
-    "Stand a cotton strip in a tumbler of water and lay the other end under the tissue. The cloth draws water up.",
-    "Put the seeds on wet tissue in a box with a loosely closed lid, so the water does not dry away."
+    "Stand one end of a cotton strip in a tumbler of water, and lay the other end under the tissue. Water creeps along the threads to the tissue.",
+    "Put the wet tissue and the seeds in a box, and lay the lid on top without closing it tightly. Then the water can't dry away so fast, and the seeds still get air."
    ],
    "creative": [
-    "Put a wet sponge under the tissue, like a water tank.",
-    "Cut a plastic bottle in half. Turn the top half upside down into the bottom half, with a cloth strip going down into the water.",
-    "Cover the plate loosely with a clear plastic bag. The water that dries off the tissue collects on the bag and drips back."
+    "Lay a wet sponge under the tissue, so that there's more water stored.",
+    "Ask a grown-up to cut a plastic bottle in half. Turn the top half upside down and put it into the bottom half, with a cloth strip hanging down into the water.",
+    "Lay a clear plastic bag loosely over the plate. Water that dries off the tissue collects on the plastic and drips back down. (Plastic bags are for the plate, and never go over anybody's head or face, because then you can't breathe.)"
    ],
-   "your_turn": "Now invent your own way. Make it, and test it for three days. Sketch it first if you like. Did the tissue stay wet? Did the seeds sprout?",
+   "your_turn": "Now think of your own way. Draw it first if you like, then build it and test it for three days. Was the tissue still wet at the end? Did the seeds grow?",
    "setup": [
     {
-     "art": "A steel tumbler of water with a strip of cotton cloth hanging over the rim and lying under a wet tissue with moong seeds on a plate.",
-     "caption": "1. A cloth strip goes from the water to the tissue."
+     "art": "Two plates with a tissue each: one wet in the morning sun, and the same one in the evening with a question mark.",
+     "caption": "1. Wet in the morning. And in the evening?"
     },
     {
-     "art": "The same set-up three days later, with the moong showing long white roots and the tissue still damp.",
-     "caption": "2. Three days later: is the tissue still wet?"
+     "art": "Things on a table: a tumbler of water, a cotton strip, a box with a lid, a sponge, a plate with tissue and moong, and a question mark.",
+     "caption": "2. Which of these will you use, and how?"
+    },
+    {
+     "art": "A finger touching the tissue on a plate, and three boxes for day 1, day 2 and day 3.",
+     "caption": "3. Touch the tissue once a day for three days."
     }
    ],
    "flow": [
     {
      "id": "s1",
      "mins": 4,
-     "do": "Show a dry tissue and a wet tissue. Leave a wet tissue on a plate and come back in the evening.",
-     "say": "Here is a wet tissue and a dry one. If nobody waters the seeds, what happens to the tissue?",
-     "kid": "Think of a way to keep the tissue wet without pouring water.",
-     "parent": "On a warm day, a thin wet tissue can dry in a few hours. For step 2, soak a handful of moong the evening before."
+     "do": "In the morning, leave a wet tissue on a plate. Look at it together again in the evening.",
+     "say": "This morning the tissue was wet. Feel it now. What would happen to seeds that were lying on it?",
+     "kid": "Wet a tissue, lay it on a plate in the morning, and feel it again in the evening. Where did the water go? Now think of a way to keep a tissue wet for three days without pouring.",
+     "parent": "On a warm day a thin wet tissue dries in a few hours. For step 2, soak a handful of whole moong the evening before.",
+     "know": "Water dries away into the air, a little all the time, and faster when it's hot or windy. So you can bring new water to the tissue, or stop the water from getting away."
     },
     {
      "id": "s2",
      "mins": 10,
-     "do": "Your child picks an idea, or invents one, and builds it with your help, using the moong soaked the night before.",
-     "say": "Which idea will you try?",
-     "kid": "Pick an idea and build it.",
+     "do": "Your child chooses an idea, or thinks of one, and builds it with your help. Use the moong that were in water overnight.",
+     "say": "Which idea do you want to try? Why do you think it will work?",
+     "kid": "Choose an idea, or use your own, and build it. Lay the soaked moong on the wet tissue. Say why you think the tissue will stay wet.",
      "ask": [
       {
        "q": "Why will your idea work?",
        "good": [
-        "The cloth drinks the water and takes it to the tissue.",
-        "The lid stops the water drying away."
+        "The cloth takes the water to the tissue.",
+        "The lid stops the water from drying away."
        ]
       }
      ],
-     "parent": "A grown-up cuts any plastic bottle. Do not eat these sprouts. They are for looking."
+     "parent": "A grown-up cuts any plastic bottle, since the edges are sharp. Don't eat these sprouts. Germs grow well when seeds lie warm and wet for days."
     },
     {
      "id": "s3",
      "mins": 6,
-     "do": "Check once a day for three days. Do not add water. Look at the seeds and touch the tissue.",
-     "say": "Is the tissue still damp? Are the seeds sprouting?",
-     "kid": "Touch the tissue and look at the seeds. What came out first?",
+     "do": "Look once a day for three days, and don't add any water. Touch the tissue, and look at the seeds.",
+     "say": "Is the tissue still wet? What are the seeds doing?",
+     "kid": "Touch the tissue once a day for three days. Is it still wet? What are the seeds doing? Don't add any water. If the tissue is dry, think about what you could change, and try again.",
      "check": {
       "t": "mcq",
       "q": "A cotton strip stands in water and touches the tissue. What does the strip do?",
       "options": [
-       "Carries water up to the tissue",
+       "Carries water to the tissue",
        "Nothing",
        "Makes the seeds dry"
       ],
       "a": 0,
-      "why": "Water creeps along cotton threads. The strip carries water from the tumbler to the tissue, so the seeds stay damp."
+      "why": "Cotton cloth is made of thin threads with tiny gaps between them, and water creeps along those gaps. So the strip carries water from the tumbler to the tissue."
      },
      "wait": "Check every day for three days."
     }
@@ -1523,11 +1901,11 @@
     },
     {
      "t": "draw",
-     "p": "Draw a chana seed under the soil on day 4. Show what is growing out of the seed.",
-     "a": "A seed with a long white root going down, and maybe a small curled shoot.",
-     "why": "A strong drawing shows the root going down and longer than the shoot, all under the soil.",
+     "p": "The picture shows a chana seed under the soil. Draw what has grown out of the seed by day 4.",
+     "a": "A seed with a long white root going down, and maybe a small bent shoot.",
+     "why": "A good drawing has the root going down, longer than the shoot, and all of it under the soil line.",
      "how": "e1",
-     "art": "An empty box of soil drawn from the side, with a line for the top of the soil."
+     "art": "An empty box of soil seen from the side, with a line for the top of the soil and stick 3."
     },
     {
      "t": "match",
@@ -1547,25 +1925,25 @@
       ]
      ],
      "a": "pairs as given",
-     "why": "Each seed grows into the same kind of plant as the plant the seed came from.",
+     "why": "A seed grows into the same kind of plant as the plant that made the seed.",
      "art": "A mango stone, a pumpkin seed and a coconut on one side, and a mango tree, a pumpkin plant and a coconut palm on the other."
     },
     {
      "t": "truefalse",
      "p": "A dry seed is not alive.",
      "a": false,
-     "why": "False. A dry seed is alive and waiting. Give the seed water, and the seed grows."
+     "why": "False. A dry seed is alive and waiting. When the seed gets water, the baby plant inside starts to grow."
     },
     {
      "t": "label",
-     "p": "Colour the root brown and the shoot green.",
-     "a": "The white part going down is the root. The curled part going up is the shoot.",
-     "why": "The root grows down to drink and hold on. The shoot grows up into the light.",
-     "art": "A large drawing of a sprouting chana with a root going down and a curled shoot going up, both uncoloured."
+     "p": "Look at the picture of the young chana. Colour the root brown and the shoot green.",
+     "a": "The part that goes down is the root, so it's brown. The bent part that goes up is the shoot, so it's green.",
+     "why": "The root grows down to drink and to hold on. The shoot grows up into the light.",
+     "art": "A large outline drawing of a sprouting chana, with a root going down and a bent shoot going up, not coloured."
     },
     {
      "t": "order",
-     "p": "Put the pictures in order, from first to last.",
+     "p": "What happens first, and what happens last? Put these in order.",
      "items": [
       "A shoot comes up out of the soil",
       "A dry seed",
@@ -1578,15 +1956,15 @@
       "A root comes out",
       "A shoot comes up out of the soil"
      ],
-     "why": "First the seed drinks water and swells. Then the root comes out. Then the shoot grows up.",
+     "why": "The seed has to drink water first, and gets fat. Then the root comes out, and after that the shoot grows up.",
      "art": "Four small pictures in a mixed-up order: a shoot above the soil, a dry seed, a seed with a root, and a fat soaked seed."
     },
     {
      "t": "write",
-     "p": "Say it to a grown-up, who writes it down: feel a dry chana and a soaked chana. How are they different? Why?",
+     "p": "Feel a dry chana and a soaked chana. How are they different, and why? Say it to a grown-up, who writes it down.",
      "lines": 2,
-     "a": "The soaked chana is fat and soft, because the seed drank water. The dry chana is hard and small.",
-     "why": "A strong answer says what the child felt and says that the seed took in water.",
+     "a": "The soaked chana is fat and soft, because water went in. The dry chana is small and hard.",
+     "why": "A good answer says what the child felt, and that water went into the seed.",
      "how": "e1"
     },
     {
@@ -1599,7 +1977,7 @@
       "A mango stone"
      ],
      "a": 1,
-     "why": "A pebble is a small stone. Planted in damp soil, a pebble stays a pebble. The others are seeds and can grow."
+     "why": "A pebble is a small stone, and in damp soil it stays a pebble. The others can all grow into a plant. (A mango stone isn't really a stone. It's a hard shell with the seed inside.)"
     },
     {
      "t": "mcq",
@@ -1610,11 +1988,11 @@
       "The seed stays the same"
      ],
      "a": 2,
-     "why": "A seed needs water to start growing. In dry soil the seed waits and does not grow."
+     "why": "A seed needs water to start growing. In dry soil the seed stays as it was, and waits."
     },
     {
      "t": "perspective",
-     "p": "Two friends in Guwahati look at a pot where they planted seeds three days ago. Nothing shows on top.",
+     "p": "Two friends in Guwahati look at a pot. They planted seeds in it three days ago, and there's nothing to see on top.",
      "views": [
       {
        "who": "The first child, aged 6",
@@ -1622,18 +2000,18 @@
       },
       {
        "who": "The second child, aged 7",
-       "says": "The seeds might be growing roots underneath. Let's wait."
+       "says": "Maybe they're growing roots under the soil. Let's wait."
       }
      ],
-     "ask": "Which friend do you agree with? Say what you saw in Peek Under the Soil. Then say one thing the other friend got right.",
-     "a": "The second child, because our chana grew roots under the soil for days before anything showed. The first child is right that a seed can die, for example if the soil stays too wet.",
-     "why": "A strong answer uses the dug-up seeds as evidence, and fairly says that sometimes a seed does not grow."
+     "ask": "Which friend do you agree with, and what did you see in Peek Under the Soil that helps you decide? Is there anything right in what the other friend says?",
+     "a": "The second child, because our chana grew roots under the soil for days before we saw anything on top. But the first child is right that seeds can die, for example when the soil is too wet.",
+     "why": "A good answer uses the seeds that were dug up, and is fair to the other friend too."
     },
     {
      "t": "count",
-     "p": "Count the seeds in the picture that have a root. How many have no root yet?",
+     "p": "Look at the plate of moong in the picture. How many seeds have a root? How many have no root yet?",
      "a": "4 seeds have a root. 2 have no root yet.",
-     "why": "Seeds sprout at different times. 6 seeds take away 4 with roots leaves 2.",
+     "why": "There are 6 seeds, and 4 of them have a root. 6 take away 4 is 2. Seeds from the same packet don't all start on the same day.",
      "art": "A plate of 6 moong seeds: 4 with white tails and 2 without."
     }
    ]
@@ -1653,31 +2031,31 @@
       "None of them"
      ],
      "a": 1,
-     "why": "Small seeds like moong and rai usually sprout first. A big seed usually takes longer to soak up enough water.",
+     "why": "Small seeds like moong and rai usually sprout first. A big seed needs more water before it can start, and that takes longer.",
      "how": "e2"
     },
     {
      "t": "write",
-     "p": "Say it to a grown-up, who writes it down: why do you think the root comes out before the shoot?",
+     "p": "Why do you think the root comes out before the shoot? Say it to a grown-up, who writes it down.",
      "lines": 2,
-     "a": "The root has to drink water and hold the seed in place before the shoot can grow up.",
-     "why": "A strong answer gives a job of the root: drinking water, or holding on."
+     "a": "The plant needs water before the shoot and the leaves can grow, and the root is the part that drinks. The root also holds the plant in the soil.",
+     "why": "A good answer gives at least one job of the root: drinking water, or holding on."
     },
     {
      "t": "draw",
      "p": "Draw a young plant. Show the root and the shoot, with an arrow for the way each one grows.",
      "a": "The root with an arrow pointing down, the shoot with an arrow pointing up.",
-     "why": "Roots grow down into the soil and shoots grow up into the light."
+     "why": "Roots grow down into the soil, and shoots grow up into the light."
     },
     {
      "t": "truefalse",
      "p": "Split dal can sprout, just like whole moong.",
      "a": false,
-     "why": "False. Splitting the seed damages the baby plant's root tip, so split dal does not sprout. Whole, raw seeds can."
+     "why": "False. When dal is split, the tiny baby plant inside breaks, so split dal can't sprout. Whole, raw seeds can."
     },
     {
      "t": "sort",
-     "p": "Sort these: will they sprout, or not?",
+     "p": "Which of these can sprout, and which can't?",
      "cats": [
       "Will sprout",
       "Will not sprout"
@@ -1709,26 +2087,26 @@
       ]
      ],
      "a": "as given",
-     "why": "Whole, raw seeds have a living baby plant inside. Roasting kills the baby plant, and splitting breaks off the root tip. A marble was never alive."
+     "why": "Whole, raw seeds have a living baby plant inside. Roasting kills the baby plant, and splitting breaks it. A marble was never alive."
     },
     {
      "t": "label",
-     "p": "Write these words next to the right part of the young pumpkin plant: root, shoot, seed leaves.",
-     "a": "Root at the bottom in the soil, shoot as the stem, seed leaves as the two round leaves at the top.",
-     "why": "The seed leaves are the first leaves to open. They look different from the later leaves.",
+     "p": "Look at the young pumpkin plant in the picture. Write these words next to the right parts: root, shoot, seed leaves.",
+     "a": "The root is at the bottom, in the soil. The shoot is the stem that goes up. The seed leaves are the two smooth, rounded leaves at the top.",
+     "why": "The seed leaves are the first leaves that open, and the later ones look different.",
      "how": "p1",
-     "art": "A young pumpkin plant in a cup, with the soil cut away to show the root, and three empty label lines."
+     "art": "A young pumpkin plant in a cup, with the soil cut away to show the root, and three lines with empty boxes."
     },
     {
      "t": "write",
      "p": "You want to grow a tamarind tree. You have a tamarind seed and a pumpkin seed. Which seed should you plant? Why?",
      "lines": 2,
-     "a": "The tamarind seed, because a seed grows into the same kind of plant as the plant the seed came from.",
-     "why": "A strong answer says that a seed grows into the same kind of plant as the plant the seed came from."
+     "a": "The tamarind seed, because a seed grows into the same kind of plant as the plant that made the seed.",
+     "why": "A good answer says that a pumpkin seed can only grow into a pumpkin plant, or that the seed has to come from a tamarind."
     },
     {
      "t": "order",
-     "p": "Put these in order: the story of a seed from your plate.",
+     "p": "Here is the story of a seed from your plate, all mixed up. Put it in order.",
      "items": [
       "Plant the seed in soil",
       "Eat the pumpkin",
@@ -1743,7 +2121,7 @@
       "A root grows down",
       "A shoot comes up"
      ],
-     "why": "The seeds come from the fruit. After planting, the root grows first, then the shoot.",
+     "why": "The seeds come out of the pumpkin. After you've planted them, the root grows first, and then the shoot.",
      "how": "p1"
     },
     {
@@ -1764,14 +2142,14 @@
       ]
      ],
      "a": "pairs as given",
-     "why": "Each part has a job. The seed coat protects the seed while the seed waits."
+     "why": "The root drinks and holds on, the shoot grows up, and the seed coat keeps the baby plant safe while the seed is waiting."
     },
     {
      "t": "write",
-     "p": "Say it to a grown-up, who writes it down: many people think a seed needs sunlight to start growing. How could you test this with two cups of damp soil and some chana?",
+     "p": "Many people think that a seed needs sunlight to start growing. How could you test that, with two cups of damp soil and some chana? Say it to a grown-up, who writes it down.",
      "lines": 3,
-     "a": "Plant soaked chana in two cups. Keep one cup in the light and one in a dark cupboard. Give both the same water. See which seeds grow a root.",
-     "why": "A strong answer changes only the light and keeps the seeds, soil and water the same."
+     "a": "Plant soaked chana in both cups. Put one cup in the light and the other one in a dark cupboard, and give both the same water. After four days, dig them up and see which seeds have a root.",
+     "why": "In a good test only one thing is different, the light. The seeds, the soil and the water are the same in both cups."
     }
    ]
   }
@@ -1782,7 +2160,7 @@
    "channel": "GPhase",
    "youtube": "w77zPAtVTuI",
    "mins": 3,
-   "why": "Shows in two minutes what the dug-up chana seeds in Peek Under the Soil showed over five days: the root first, then the curled shoot.",
+   "why": "A bean in soil, filmed from the side for 25 days and then made very fast. Watch this after Peek Under the Soil, because you can see in a few minutes what your chana did in days.",
    "check": "Found by search: \"Bean Time-Lapse - 25 days | Soil cross section\" by GPhase, 3 minutes, 10 seconds. A parent may preview it."
   },
   {
@@ -1790,7 +2168,7 @@
    "channel": "Seemingly Forever",
    "youtube": "6TQgHKmACq4",
    "mins": 3,
-   "why": "Real time-lapse of a pumpkin seed coming up, the round seed leaves opening, and the plant growing on. Watch the first part for the seedling.",
+   "why": "A real pumpkin plant, filmed for 120 days and made very fast. At the beginning you see the seed coming up and the first two leaves opening.",
    "check": "Found by search: \"Pumpkin Growing from Seed to Flowers 🎃 120 days Time Lapse\" by Seemingly Forever, 2 minutes, 58 seconds. A parent may preview it."
   },
   {
@@ -1798,7 +2176,7 @@
    "channel": "Peekaboo Kidz",
    "youtube": "JSe_VUMymjo",
    "mins": 6,
-   "why": "A simple cartoon explanation of how a seed wakes up and grows into a plant.",
+   "why": "A cartoon about how a seed starts to grow.",
    "check": "Found by search: \"What Is Seed Germination? | SEED GERMINATION | Plant Germination | Dr Binocs Show | Peekaboo Kidz\" by Peekaboo Kidz, 6 minutes, 28 seconds. A parent may preview it."
   }
  ],
@@ -1812,7 +2190,7 @@
     "Nothing ever"
    ],
    "a": 0,
-   "why": "A seed holds a tiny baby plant. With water, the seed grows into a new plant.",
+   "why": "There's a tiny baby plant inside every seed. When the seed gets water, the baby plant grows into a new plant.",
    "outcome": 0
   },
   {
@@ -1824,7 +2202,7 @@
     "Milk"
    ],
    "a": 1,
-   "why": "A seed needs water to start growing. A dry seed waits.",
+   "why": "Water has to go into the seed before the baby plant can grow. A dry seed just waits.",
    "outcome": 1
   },
   {
@@ -1836,7 +2214,7 @@
     "The flower"
    ],
    "a": 0,
-   "why": "The root comes out first and grows down.",
+   "why": "The root comes out first and grows down. The shoot and the leaves come later.",
    "outcome": 2,
    "how": "e1"
   },
@@ -1849,7 +2227,7 @@
     "Round in circles"
    ],
    "a": 1,
-   "why": "Roots grow down into the soil to drink water and hold on.",
+   "why": "Roots grow down into the soil, because that's where the water is, and where they can hold on.",
    "outcome": 3
   },
   {
@@ -1861,7 +2239,7 @@
     "Stays inside the seed"
    ],
    "a": 0,
-   "why": "The shoot grows up. The stem and leaves come from the shoot.",
+   "why": "The shoot grows up, out of the soil. The stem and the leaves grow from there.",
    "outcome": 3
   },
   {
@@ -1873,45 +2251,45 @@
     "A coconut palm"
    ],
    "a": 0,
-   "why": "A seed grows into the same kind of plant as the plant the seed came from.",
+   "why": "A seed grows into the same kind of plant as the plant that made the seed.",
    "outcome": 5
   },
   {
    "t": "mcq",
-   "p": "Why do we soak chana before planting?",
+   "p": "Why do we put chana in water before we plant them?",
    "opts": [
     "To make the chana taste nice",
     "So the seed can drink water and start growing",
     "To wash off the colour"
    ],
    "a": 1,
-   "why": "Soaking gives the seed water, so the seed swells and starts to grow sooner.",
+   "why": "The water goes in through the seed coat, and the baby plant can start to grow sooner.",
    "outcome": 1,
    "how": "e1"
   },
   {
    "t": "mcq",
-   "p": "You plant seeds in a cup. What should you do every few days?",
+   "p": "You've planted seeds in a cup. What should you do every few days?",
    "opts": [
-    "Touch the soil and water if dry",
+    "Touch the soil, and give water if it's dry",
     "Pour in water until the cup overflows",
     "Put the cup in the fridge"
    ],
    "a": 0,
-   "why": "Seeds need damp soil. Too much water makes them rot, so water only when the top is dry.",
+   "why": "Seeds need damp soil. In soil that's full of water they get no air and rot, so water them only when the top is dry.",
    "outcome": 4,
    "how": "p1"
   },
   {
    "t": "mcq",
-   "p": "The shoot comes up bent over, like a finger. Why?",
+   "p": "A new shoot comes up bent over, like a finger. Why?",
    "opts": [
     "So the shoot can hide from the sun",
     "So the soil does not scrape the soft tip",
     "Because the shoot is tired"
    ],
    "a": 1,
-   "why": "The bent shoot pushes up with its back first, so the soft tip stays safe.",
+   "why": "The bend pushes through the soil first. The soft tip comes up behind, so that it doesn't get scraped.",
    "outcome": 3
   },
   {
@@ -1923,129 +2301,129 @@
     "From the soil"
    ],
    "a": 0,
-   "why": "A pumpkin holds many seeds. Each seed has a tiny baby pumpkin plant inside.",
+   "why": "The pumpkin plant makes them, inside the pumpkin. There are often a few hundred in one.",
    "outcome": 0
   }
  ],
  "applications": [
-  "Farmers sow seeds of rice, ragi and cotton when the soil is damp, often just as the monsoon rains come.",
-  "Families sprout moong, chana and methi in the kitchen to eat.",
-  "People plant mango, jackfruit and tamarind seeds to grow trees that give fruit for many years.",
-  "Seed banks keep seeds of many crops dry and cold, so the crops can be grown again in the future."
+  "Farmers sow seeds of rice, ragi and cotton when the soil is damp, often just as the monsoon rains begin.",
+  "Many families soak moong, chana or methi and let them sprout, because the sprouts are good to eat.",
+  "People plant mango, jackfruit and tamarind seeds, and some years later there's a tree that gives fruit for a very long time.",
+  "Seed banks are cold, dry rooms where seeds of many crops are kept. If a crop is ever lost, it can be grown again from those seeds."
  ],
  "spotted": [
   {
-   "text": "A small peepal or banyan plant growing out of a crack in a wall or on an old building, in almost any Indian city.",
+   "text": "A small peepal or banyan growing out of a crack in a wall or an old building. You can find one in almost any Indian city.",
    "art": "A small peepal plant with heart-shaped leaves growing out of a crack in an old city wall."
   },
   {
-   "text": "Moong sprouts with white tails in a steel bowl at home, or at a sundal stall.",
+   "text": "Moong sprouts with white tails, in a steel bowl at home or on a chaat seller's cart.",
    "art": "A steel bowl full of moong sprouts with short white tails."
   },
   {
-   "text": "Seed packets and seedlings in small black bags at a plant nursery on the roadside.",
+   "text": "Seed packets, and young plants in small black bags, at a plant nursery by the road.",
    "art": "A roadside plant nursery with rows of small seedlings in black plastic bags."
   },
   {
-   "text": "Young green paddy seedlings in a nursery bed, before farmers plant them out in the fields.",
+   "text": "Young green rice plants growing close together in one corner of a field, before the farmers plant them out.",
    "art": "A thick bed of young green rice seedlings, with a woman farmer lifting a bundle of them."
   },
   {
-   "text": "A tomato or chilli plant coming up in a pot from a seed in the kitchen waste, though nobody planted a seed there.",
+   "text": "A tomato or chilli plant that comes up in a pot by itself, from a seed that was in the kitchen waste.",
    "art": "A balcony pot with a small tomato plant coming up next to the main plant."
   }
  ],
  "open_questions": [
   {
-   "q": "How does a seed know when the time is right to wake up?",
-   "why_open": "Scientists know that water, warmth and light can wake seeds. But how a seed weighs all of these together, and decides, is still being studied."
+   "q": "How does a seed know that it's the right time to start growing?",
+   "why_open": "Scientists know that water, warmth and, for some seeds, light all help a seed to start. How a seed puts all of these together is something they are still studying."
   },
   {
    "q": "How long can a seed stay alive and wait?",
-   "why_open": "Seeds can wait a very long time, but nobody knows the longest a seed can wait."
+   "why_open": "Some seeds have waited for 2,000 years and still grew. Nobody knows what the longest time is."
   },
   {
    "q": "What is it like for a root to feel the soil?",
-   "why_open": "Roots sense water, touch and which way is down, and they change where they grow. Nobody knows what that sensing is like for the plant."
+   "why_open": "Roots sense water, touch and which way is down, and then they change where they grow. Whether that feels like anything to the plant, nobody knows yet."
   }
  ],
  "ask_kids": [
-  "Which seeds did you eat today? Could any of them grow?",
-  "When you see a plant on a wall, how did the seed get there?",
-  "If you were a seed, would you grow your root or your shoot first? Why?",
-  "Is the root of a pot plant at home bigger or smaller than the part we can see?",
-  "Where do the seeds in a papaya or a tomato go if nobody eats them?"
+  "Which seeds did you eat today? Could any of them still grow?",
+  "When you see a plant high up on a wall, how do you think the seed got there?",
+  "If you were a seed, what would you grow first, and why?",
+  "Look at a pot plant at home. Do you think the root is bigger or smaller than the part that we can see?",
+  "What happens to the seeds in a papaya or a tomato if nobody eats them?"
  ],
  "jokes": [
   {
    "j": "Why did the seed stay in bed all morning?",
-   "a": "Nobody gave the seed a drink to wake up!"
+   "a": "Nobody had brought a glass of water!"
   },
   {
    "j": "Why did the root never get lost?",
    "a": "She always knew which way was down!"
   },
   {
-   "j": "Why was the seed so good at hide and seek?",
-   "a": "The seed grew a root where nobody could see!"
+   "j": "Why did the seed always win at hide and seek?",
+   "a": "Everybody only looked on top of the soil!"
   },
   {
-   "j": "Why did the chana stay in the bowl all night?",
-   "a": "They were having a long bath!"
+   "j": "Why did the chana come out of the bowl so fat?",
+   "a": "They were drinking all night!"
   },
   {
-   "j": "Why did the shoot come up bent over?",
-   "a": "To bow and say hello to the sunlight!"
+   "j": "What did the shoot say when she came out of the soil?",
+   "a": "Sorry I'm late, I got held up by my roots!"
   },
   {
    "j": "Why did the root go to every cricket match?",
    "a": "To root for the home team!"
   },
   {
-   "j": "Why did the little seed get a gold star?",
-   "a": "Because the seed came up with a great idea!"
+   "j": "What do you get if you plant a light bulb?",
+   "a": "A power plant!"
   },
   {
-   "j": "Where do seeds go to learn?",
-   "a": "Seed-ondary school!"
+   "j": "Where do seeds go after primary school?",
+   "a": "To seed-ondary school!"
   }
  ],
  "maths": [
   {
-   "problem": "You planted 5 chana seeds. You dug up one each day for 4 days. How many seeds were never dug up?",
-   "answer": "1 seed was never dug up.",
-   "explain": "5 take away 4 is 1. That was seed 5, left to grow in the soil.",
+   "problem": "You planted 5 chana seeds in Peek Under the Soil. You dug up one each day, for 4 days. How many seeds did you never dig up?",
+   "answer": "1 seed.",
+   "explain": "5 take away 4 is 1. That was seed 5, who stayed in the soil to the end.",
    "math_unit": "math.addition-subtraction.word-problems.L1",
    "how": "e1",
-   "context": "This is about the five chana seeds in the Peek Under the Soil test.",
-   "why_maths": "Counting the seeds tells us which one was left in the soil."
+   "context": "This is about the five chana seeds in Peek Under the Soil.",
+   "why_maths": "When you take away the ones you dug up, you know how many are still in the soil."
   },
   {
-   "problem": "Seed 2's root was 1 fingernail long. Seed 4's root was 5 fingernails long. How many fingernails longer was seed 4's root?",
-   "answer": "Seed 4's root was 4 fingernails longer.",
-   "explain": "Count on from 1 to 5: 2, 3, 4, 5. That is 4 more fingernails.",
+   "problem": "Imagine that the root of seed 2 was as long as 1 fingernail, and the root of seed 4 was as long as 5 fingernails. How many fingernails longer was the root of seed 4?",
+   "answer": "4 fingernails longer.",
+   "explain": "Start at 1 and count on to 5: 2, 3, 4, 5. That's 4 more.",
    "math_unit": "math.length.comparing-length.L1",
    "how": "e1",
-   "context": "This is about the chana roots in the Peek Under the Soil test.",
-   "why_maths": "Comparing two lengths shows how much the root grew."
+   "context": "This is about roots like the ones in Peek Under the Soil. The numbers are made up.",
+   "why_maths": "When you compare two lengths, you can say how much a root has grown."
   },
   {
-   "problem": "In a test like Big Seed, Small Seed, 6 moong had roots on day 2, but only 1 rajma did. Which kind sprouted faster? How many more moong had roots?",
-   "answer": "The moong sprouted faster. 5 more moong had roots.",
-   "explain": "6 is more than 1. 6 take away 1 is 5.",
+   "problem": "Imagine that on day 2, 6 moong have a root, but only 1 rajma has one. Which kind is faster? How many more moong have a root?",
+   "answer": "The moong are faster. 5 more moong have a root.",
+   "explain": "6 is more than 1, and 6 take away 1 is 5.",
    "math_unit": "math.number-sense.comparing-ordering.L1",
    "how": "e2",
-   "context": "This is about the Big Seed, Small Seed test.",
-   "why_maths": "Comparing two numbers tells us which kind of seed was first, without guessing."
+   "context": "This is about a test like Big Seed, Small Seed. The numbers are made up, so try it with your own numbers too.",
+   "why_maths": "When you count, you don't have to guess which kind was first."
   },
   {
-   "problem": "You counted 10 pumpkin seeds. You plant 4 of them in a cup. How many seeds are left to dry and keep?",
+   "problem": "You counted 10 pumpkin seeds, and you planted 4 of them in a cup. How many are left to dry and keep?",
    "answer": "6 seeds are left.",
-   "explain": "10 take away 4 is 6. You can check: 6 and 4 make 10.",
+   "explain": "10 take away 4 is 6. You can check it: 6 and 4 make 10.",
    "math_unit": "math.addition-subtraction.word-problems.L1",
    "how": "a3",
-   "context": "This is about the pumpkin seeds in What's in the Pumpkin? and the project Plant a Seed from Your Plate.",
-   "why_maths": "Taking away shows how many seeds we still have to plant later."
+   "context": "This is about the pumpkin seeds from What's in the Pumpkin? and Plant a Seed from Your Plate.",
+   "why_maths": "When you take away, you know how many seeds you still have for later."
   }
  ],
  "song": {
@@ -2058,28 +2436,28 @@
    "title": "iNaturalist",
    "url": "https://www.inaturalist.org/",
    "kind": "interactive",
-   "why": "For the parent: photograph a young plant growing out of a wall and find out their name."
+   "why": "For a parent: take a photo of a young plant growing out of a wall, and the site helps you to find the name."
   },
   {
    "title": "Lalbagh Botanical Garden",
    "url": "",
    "kind": "place",
    "where": "Bengaluru",
-   "why": "Old trees from all over the world, and a glass house. Look for seeds and seedlings under the big trees."
+   "why": "There are old trees from all over the world here, and a glass house. Look for seeds and young plants on the ground under the big trees."
   },
   {
    "title": "Acharya Jagadish Chandra Bose Indian Botanic Garden",
    "url": "",
    "kind": "place",
    "where": "Howrah, near Kolkata",
-   "why": "Home of the Great Banyan Tree, which began as one tiny seed and now looks like a small forest."
+   "why": "The Great Banyan Tree lives here. This tree began as one tiny seed, and now looks like a small forest."
   },
   {
    "title": "Jijamata Udyan (Veermata Jijabai Bhosale Udyan)",
    "url": "",
    "kind": "place",
    "where": "Mumbai",
-   "why": "A large old garden with many kinds of trees."
+   "why": "A large old garden with many kinds of trees. Look for seeds and pods on the ground."
   }
  ],
  "buy": [
@@ -2151,12 +2529,12 @@
  ],
  "warmup": [
   {
-   "q": "Name two seeds that people eat.",
+   "q": "Can you name two seeds that people eat?",
    "a": "For example chana, rajma, moong, rice or wheat."
   },
   {
-   "q": "What is inside a seed, besides the baby plant?",
-   "a": "A store of food."
+   "q": "What is inside a seed, next to the baby plant?",
+   "a": "Food for the baby plant."
   },
   {
    "q": "What will a mango stone grow into?",
@@ -2164,11 +2542,11 @@
   },
   {
    "q": "Can split dal sprout?",
-   "a": "No. Only whole, raw seeds can sprout."
+   "a": "No. The baby plant breaks when the dal is split. Only whole, raw seeds can sprout."
   },
   {
    "q": "Is a dry seed alive?",
-   "a": "Yes. A dry seed is alive and waits for water."
+   "a": "Yes. The baby plant inside is resting, and waits for water."
   }
  ],
  "plan": {
@@ -2235,23 +2613,23 @@
   ]
  },
  "roots": {
-  "context": "We planted chana, dug them up day by day, and saw what a seed does under the soil. Now we ask what that tells us about plants, and about ourselves.",
+  "context": "We planted some chana, dug them up day by day, and saw what they do under the soil. Now let's ask what that tells us about plants, and about ourselves.",
   "deep_truth": {
-   "truth": "In Peek Under the Soil, the chana showed nothing above the soil for days. Under the soil, each seed had already grown a root. A seed grows a root down first, to drink and hold on. Only then does the shoot come up into the light.",
-   "habit": "We judge whether something is growing by what we can see. Above the soil nothing seemed to happen, yet the first days of a plant's life were busy underground.",
-   "evidence": "In Peek Under the Soil, the dug-up seeds showed a root that got longer each day: a tiny tip on seed 1, a root as long as a fingernail on seed 2, and a long root on seed 3. A curled shoot came last."
+   "truth": "In Peek Under the Soil, there was nothing to see above the soil for days, but under the soil each seed had already grown a root. A seed grows a root down first, to drink and to hold on, and after that the shoot comes up into the light. So living beings can be growing when we can't see any of it.",
+   "habit": "We usually decide whether something is growing by what we can see. On top of the soil it looked as if nothing was happening, and it would have been easy to throw the seeds away.",
+   "evidence": "In Peek Under the Soil, the root got longer each day: a tiny tip on seed 1, a root about as long as a fingernail on seed 2, and a long root on seed 3. The bent shoot came last."
   },
   "three": {
-   "who_am_i": "You also grew out of sight, for nine months before you were born.",
-   "what_is_life": "A living seed senses water and which way is down, and chooses where to grow, even in the dark.",
-   "what_is_this_world": "Under every pot, field and forest, roots are growing where we cannot see. Much of the world's living happens out of sight."
+   "who_am_i": "You grew where nobody could see you too, for about nine months before you were born. And while you sleep tonight, you'll be growing again.",
+   "what_is_life": "A living seed senses water, and senses which way is down, and grows that way even in the dark.",
+   "what_is_this_world": "Under every pot, every field and every forest, roots are growing right now. A lot of the world's living happens where we don't see it."
   },
-  "thread": "A seed starts in the dark. The root senses which way is down and grows towards water. The shoot grows up towards the light. So from one tiny seed, a root grows down into the soil and a shoot grows up into the air.",
+  "thread": "A seed starts in the dark. The root senses which way is down and grows there, towards water, and the shoot grows up towards the light. So one tiny seed grows both ways, down into the soil and up into the air.",
   "teachings": [
    {
     "source": "Chandogya Upanishad 6.12",
-    "teaching": "Uddalaka asks his son Shvetaketu to break open a banyan fruit, and then one of its tiny seeds. Shvetaketu says he sees nothing inside. Uddalaka says the great banyan tree grows from that very fine thing which he cannot see.",
-    "link": "In Peek Under the Soil, the chana showed nothing on top for days, yet a whole root was growing. A big plant starts from something too small, or too hidden, to see.",
+    "teaching": "A father, Uddalaka, asks his son Shvetaketu to break open a banyan fruit, and then to break open one of the tiny seeds. 'What do you see inside?' he asks. 'Nothing,' says Shvetaketu. Uddalaka tells him that the whole big banyan tree grows from that very fine thing which he can't see.",
+    "link": "When we looked at the soil we also saw nothing, and a root was growing there. A very big plant can begin with something too small or too hidden for us to see.",
     "verse": [
      "किमत्र पश्यसीति । न किंचन भगव इति",
      "तं होवाच यं वै सोम्यैतमणिमानं न निभालयस एतस्य वै सोम्यैषोऽणिम्न एवं महान्यग्रोधस्तिष्ठति"
@@ -2260,8 +2638,8 @@
    },
    {
     "source": "Tao Te Ching 64",
-    "teaching": "A tree as wide as your arms can reach grows from a tiny shoot. A journey of a thousand miles begins with one step.",
-    "link": "Every big tree began as one small seed growing one small root. The teaching says that every big thing begins with something very small. A big tree is a small seed that kept growing.",
+    "teaching": "A tree so thick that you need both arms to go around it grew from a tiny shoot. A journey of a thousand miles begins with one step.",
+    "link": "Every big tree was once one small seed with one small root, and then grew a little every day for many years.",
     "verse": [
      "合抱之木，生於毫末。",
      "千里之行，始於足下。"
@@ -2271,37 +2649,37 @@
   ],
   "science": [
    {
-    "text": "In almost all flowering plants, the root comes out of the seed first. Scientists use the root coming out as the sign that a seed has sprouted.",
+    "text": "In almost all flowering plants, the root comes out of the seed first. Scientists use this as the sign that a seed has sprouted.",
     "status": "settled"
    },
    {
-    "text": "Roots sense which way is down, where water is, and what they touch, and they change where they grow. What that sensing is like for a plant, nobody knows yet.",
+    "text": "Roots sense which way is down, where water is, and what they touch, and then they change where they grow. What that is like for a plant, nobody knows yet.",
     "status": "open"
    }
   ],
   "other_view": {
    "who": "Many plant scientists",
-   "view": "Many plant scientists say a root grows down because of a fixed response to gravity that works the same way every time. They would not call this choosing."
+   "view": "Many plant scientists say that a root grows down because of the heavy grains in the tip, and that this works the same way each time. They wouldn't say that the root is choosing."
   },
   "practice": {
    "title": "Feel your roots",
    "mins": 2,
-   "say": "Stand still, with bare feet on the floor. Close your eyes. Press your feet down. Feel the floor pushing back. Now, very slowly, lift your arms up, like a shoot. Keep your feet pressed down. Breathe in, and breathe out. Your feet hold on, and your arms reach up.",
-   "kid": "Stand with bare feet. Close your eyes. Press your feet down. Slowly lift your arms up. Breathe in. Breathe out."
+   "say": "Stand still, with bare feet on the floor, and close your eyes. Press your feet down and feel how the floor pushes back. Now lift your arms up very slowly, like a shoot, and keep your feet pressed down. Breathe in, and breathe out. Your feet are holding on, and your arms are reaching up.",
+   "kid": "Stand with bare feet and close your eyes. Press your feet down, like roots. Then lift your arms up slowly, like a shoot, and breathe in and out a few times."
   },
   "ask": [
-   "In Peek Under the Soil, we dug up a seed each day. If we had waited five days before looking, what would we have missed?",
-   "A tulsi on the balcony has roots too. Where are they, and what are they doing right now?",
+   "In Peek Under the Soil we dug up one seed each day. If we had waited five days before looking, what would we have missed?",
+   "A tulsi in a pot has roots too. Where are they, and what do you think they're doing right now?",
    "What did your chana need from you, and what did the chana do without your help?"
   ],
   "art": "A child standing barefoot with arms raised, next to a cup of soil cut away to show a chana seedling with a long root going down and a shoot going up."
  },
  "how_we_found_out": {
-  "context": "How long can a seed stay alive? This card tells the true story of a very old seed.",
-  "story": "In the 1960s, archaeologists digging at Masada, an old fort on a hill in Israel, found date seeds in a jar. The seeds were about 2,000 years old. Most people thought seeds that old must be long dead. The seeds sat in a drawer for about 40 years. Then a doctor and scientist, Sarah Sallon, wondered if they could still grow. She asked a plant scientist, Elaine Solowey, to try. In January 2005, Elaine Solowey soaked three of the seeds and planted them. After about eight weeks, one seed sent up a shoot. The team named the young date palm Methuselah, after a very old man in the Bible. Scientists tested a small piece of a leftover seed from the same place, and found the seed was about 2,000 years old. In 2008 the team wrote about it in the journal Science. At that time, Methuselah was the oldest seed ever known to grow into a plant. The tiny baby plant inside had stayed alive and waited for water for 2,000 years.",
+  "context": "How long can a seed stay alive? This is the true story of a very old one.",
+  "story": "In the 1960s, people were digging at Masada, an old fort on a hill in Israel, to find out how people lived there long ago. In an old jar they found some date seeds. Dates are the sweet brown fruits that grow on date palms, and these seeds were about 2,000 years old. Nearly everybody thought that seeds as old as that had to be dead, so they were kept in a drawer for about 40 years. Then a doctor called Sarah Sallon began to wonder if they could still grow. She asked Elaine Solowey, a scientist who knows a lot about plants, to try. In January 2005, Elaine Solowey soaked three of the seeds and planted them. After about eight weeks a shoot came up from one of the three. They called the young date palm Methuselah, after a very, very old man in the Bible. But was the seed really so old? Scientists tested a small piece of the seed's shell, and yes, it was about 2,000 years old. So the baby plant inside had been alive for all that time, waiting for water.",
   "who": "Sarah Sallon, a doctor and scientist, and Elaine Solowey, a plant scientist, in Israel",
   "when": "The seeds were found in the 1960s. Planted in January 2005. Reported in the journal Science in 2008.",
-  "wrong_idea": "That seeds thousands of years old must be dead. One 2,000-year-old date seed planted by Elaine Solowey sprouted and grew into a palm.",
+  "wrong_idea": "People thought that seeds thousands of years old must be dead, and that there was no use in planting them.",
   "art": "A woman in a greenhouse kneeling beside a small young date palm in a pot, with an old clay jar of seeds on a bench behind her."
  },
  "playtest": "Walked the unit as a parent and a 6-year-old in a city flat. Fixed: the chana test now has one step per day, so steps (33 min), schedule, wait lines and dug-up seeds all agree and a step for digging up seed 3 was added; the seed-leaf day is checked gently. Memory game now has a winner; the moving game reads cards in order so shoot never comes before root. Removed repeated exercises (Farhan quiz, two same questions, repeated deep questions), unchecked video entries and weak jokes, and fixed pronouns, the sort list, maths numbers and the Masada seed-age line."

@@ -3,60 +3,61 @@
  "title": "Birds around us: feathers, beaks, nests and calls",
  "level": 1,
  "summary": {
-  "text": "A hen cannot fly far, and a bat can fly well. So which of them is a bird? In this lesson you will find out what makes a bird a bird, count bird calls with beans at three times of the day, and see how a beak fits the food a bird eats.",
-  "art": "A city balcony with a crow on the railing, a bulbul in a potted plant, a pigeon on an AC box, and a girl dropping beans into a steel cup."
+  "text": "A hen can only flap up to a low branch, and a bat can fly all night. So which of the two is a bird? Here you will find out what makes a bird a bird, why birds have such different beaks and nests, and what they are telling each other when they call. You will also sit at your window and count bird calls with beans.",
+  "art": "A hen and a bat side by side, with a question between them: which one is a bird?"
  },
  "intro": {
-  "hook": "Sit at the window early in the morning and listen. A crow calls. From far away, another crow calls back. A koel sings the same notes over and over. Why do birds call so much? And how could you tell whether another bird understands a call?",
-  "again": "Why do birds call? And how could you tell whether another bird understands a call?",
-  "answer": "Birds call to tell other birds things. One call can mean that a cat is near, and another can mean 'here is food' or 'where are you?'. Birds also sing to say 'this place is mine' and to find a partner. Other birds act on a call, and sometimes one bird answers another, so we can tell the calls are messages. Scientists still argue about whether this is a real language like ours.",
-  "text": "Even in a big city, birds call outside almost every window. You may hear a crow, a myna, a pigeon or a koel. Count the calls on your fingers. In this lesson we find out what birds are, and what their calls mean.",
-  "art": "A girl with her eyes shut at an open window, counting on her fingers, with a crow and a myna on a wire outside."
+  "hook": "Early one morning a girl sits at her window. A crow on the wire calls \"kaa\", and from a tree far away another crow calls \"kaa\" back. Then the first crow calls again. Are the two crows telling each other something? Why do birds call, and how could you find out whether another bird understands?",
+  "again": "Why do birds call? And how could you find out whether another bird understands a call?",
+  "answer": "Birds call to tell other birds things, like \"a cat is coming\", \"here is food\" or \"where are you?\" Many birds also sing to say \"this place is mine\", or to find a partner. We can't ask a bird what a call means, so we watch what the others do. When one bulbul calls and the other one hides, we know she understood. Scientists still argue about whether bird calls are a language like ours.",
+  "text": "You can hear birds from almost any window, even in a big city. It may be a crow, a myna, a pigeon or a koel. Stop for a minute now and count on your fingers how many calls you hear.",
+  "art": "A girl with her eyes shut at an open window, counting on her fingers, with a crow and a myna on a wire outside.",
+  "hook_art": "A girl at an open window listening. A crow on a wire close to her calls kaa, and a second crow in a tree far away calls kaa back."
  },
  "outcomes": [
-  "By the end I can say what makes a bird a bird: feathers.",
-  "By the end I can say two jobs that feathers do.",
-  "By the end I can say how a beak fits the food a bird eats.",
-  "By the end I can say why birds build nests, and name two kinds of nest.",
-  "By the end I can listen, count bird calls with beans, and say what I found.",
-  "By the end I can say how to feed and give water to birds safely."
+  "I can say what makes a bird a bird: feathers.",
+  "I can say two jobs that feathers do.",
+  "I can look at a bird's beak and say how the beak fits the food.",
+  "I can say why birds build nests, and how two different birds build theirs.",
+  "I can listen to birds, count their calls with beans, and say what a call can mean.",
+  "I can say how to give birds water and food safely."
  ],
  "cards_mins": 8,
  "terms": [
   {
    "term": "Bird",
-   "meaning": "A bird is an animal with feathers. Every bird has a beak, two wings and two legs, and lays eggs.",
-   "example": "A crow, a hen, a peacock and an ostrich are all birds.",
+   "meaning": "A bird is an animal with feathers. Every bird also has a beak, two wings and two legs, and baby birds come out of eggs.",
+   "example": "A crow, a hen, a peacock and an ostrich are all birds, though an ostrich can't fly.",
    "art": "A crow, a hen, a peacock and an ostrich standing in a row, with their feathers drawn clearly."
   },
   {
    "term": "Feather",
-   "meaning": "A feather is a light, strong part that grows out of a bird's skin, as hair grows out of yours.",
-   "example": "A pigeon has stiff feathers on the wings and soft, fluffy feathers close to the body.",
+   "meaning": "A feather is a light, strong part that grows out of a bird's skin, a bit like hair grows out of yours.",
+   "example": "A pigeon has long stiff feathers on the wings, and small fluffy ones close to the skin.",
    "art": "A long stiff wing feather next to a small fluffy feather, both grey, on a white page."
   },
   {
    "term": "Beak",
-   "meaning": "A beak is a bird's hard mouth. Birds have no teeth. The beak picks up, holds and breaks the food.",
-   "example": "A parakeet cracks a hard seed with a strong, hooked beak.",
+   "meaning": "A beak is a bird's hard mouth. Birds have no teeth, so they use the beak to pick up food, hold it and break it.",
+   "example": "A parakeet cracks a hard seed with her strong, hooked beak.",
    "art": "A green parakeet holding a seed in her red hooked beak."
   },
   {
    "term": "Nest",
-   "meaning": "A nest is a safe place a bird makes to lay eggs and keep the chicks.",
-   "example": "A crow builds a nest of sticks high in a tree.",
+   "meaning": "A nest is the place a bird makes for her eggs and chicks, to keep them safe and warm. Chicks are baby birds.",
+   "example": "A crow's nest is a pile of sticks, high up in a tree.",
    "art": "A crow sitting on a nest of sticks in the fork of a tree, with a bit of wire woven in."
   },
   {
    "term": "Call and song",
-   "meaning": "A call is a short sound a bird makes to send a message. A song is a longer string of sounds.",
-   "example": "A crow calls 'kaa' to other crows. A koel sings 'ku-oo, ku-oo', louder and louder.",
+   "meaning": "A call is a short sound a bird makes to tell other birds something. A song is longer, with many sounds one after another.",
+   "example": "A crow's \"kaa\" is a call. A male koel sings \"ku-oo, ku-oo\" again and again, each one louder.",
    "art": "A crow with a short sound line and a koel with a long wavy sound line coming from the beaks."
   },
   {
    "term": "Preening",
-   "meaning": "Preening is when a bird cleans and oils their feathers with their beak. The oil keeps the feathers tidy and helps them shed water.",
-   "example": "A crow on your balcony rail runs each wing feather through her beak, one by one, after the rain.",
+   "meaning": "Preening is when a bird cleans and tidies her feathers with her beak. Many birds also rub on a little oil, which they make in a small spot near the tail. The oil helps to keep the feathers in good shape and the water out.",
+   "example": "After the rain, a crow on the balcony rail pulls her wing feathers through her beak, one by one.",
    "art": "A crow on a railing pulling a wing feather through her beak."
   }
  ],
@@ -64,200 +65,559 @@
   {
    "concept": "What makes a bird a bird",
    "status": "defined",
-   "definition": "A bird is an animal with feathers. Today, only birds have feathers.",
-   "description": "Many people think a bird is any animal that flies. But a bat flies and has fur, not feathers. A bat is not a bird. A hen can only flap a short way, and an ostrich cannot fly at all, but both have feathers. So they are birds.",
+   "definition": "A bird is an animal with feathers.",
+   "description": "Think of a hen and a bat. The bat is a much better flyer, because a hen can only flap up to a low branch and come down again. So is the bat a bird? No, the hen is the bird.",
+   "more": [
+    "Look at their bodies and you can see why. The hen has feathers all over. The bat has fur, like a cat or a dog, and his wings are thin skin stretched between very long fingers.",
+    "No other animal alive today has feathers, only birds. So if you see feathers growing on an animal, you are looking at a bird, whether that bird can fly or not. An ostrich is taller than a grown-up, and much too heavy to fly with such small wings. An ostrich runs instead. But ostriches are covered in feathers, so they are birds too.",
+    "Why do we say \"alive today\"? Because a very long time ago, some dinosaurs had feathers as well. Scientists have found the marks of their feathers in old rocks, and the birds outside your window belong to the same family as those dinosaurs."
+   ],
+   "pics": [
+    {
+     "at": 1,
+     "art": "A hen with feathers labelled, and a bat with fur and skin wings labelled",
+     "caption": "The hen has feathers. The bat has fur, and wings made of skin."
+    }
+   ],
    "examples": [
-    "A hen is a bird. She has feathers.",
-    "A bat is not a bird. A bat has fur.",
-    "A butterfly is not a bird. A butterfly is an insect."
+    "A hen has feathers, so she is a bird, though she hardly flies.",
+    "A bat flies well, but he has fur, so he is not a bird.",
+    "A butterfly flies too. She is an insect with six legs and no feathers, so she is not a bird."
    ],
    "perspectives": [],
-   "context": "This card says what every bird has, and no other animal alive today has.",
-   "art": "A hen with feathers on one side, and a bat with furry body and thin skin wings on the other.",
+   "context": "What every bird has, and no other animal alive today has.",
+   "art": "A pigeon on a wall with both wings open, showing the feathers.",
+   "tier": "req",
+   "fold": 3
+  },
+  {
+   "concept": "Beak, wings, legs and eggs",
+   "status": "defined",
+   "definition": "Every bird has a beak, two wings and two legs, and hatches from an egg.",
+   "description": "Feathers are not the only thing birds share. Look at any crow and you will also find one beak, two wings and two legs. Birds have no teeth at all, so they can't chew as you do.",
+   "more": [
+    "Baby birds grow inside eggs, and the eggs have a hard shell. When a baby bird is ready, she breaks the shell from inside with her beak and comes out.",
+    "But could we use one of these to tell who is a bird? Not really, because other animals have them too. A bat has two wings and two legs, and a snake hatches from an egg. Only the feathers belong to birds alone."
+   ],
+   "pics": [
+    {
+     "at": 0,
+     "art": "A crow from the side with feathers, beak, wing and legs labelled",
+     "caption": "Find the beak, the wing, the legs and the feathers. The second wing is on the other side."
+    }
+   ],
+   "examples": [
+    "An ostrich has two wings, but uses them for balance when running, not for flying.",
+    "A penguin's two wings are flat and stiff, and push through water like paddles."
+   ],
+   "perspectives": [],
+   "context": "The other parts that all birds have.",
+   "art": "",
+   "tier": "opt"
+  },
+  {
+   "concept": "Feathers help a bird fly and keep warm",
+   "status": "defined",
+   "definition": "Stiff feathers help a bird fly. Fluffy feathers keep a bird warm.",
+   "description": "A pigeon has more than one kind of feather. The ones on the wings are long and stiff. When the pigeon flaps, these wide, stiff feathers push the air down, and that pushes the pigeon up. If the wings had only soft fluff on them, the air would slip through and the pigeon would stay on the ground.",
+   "more": [
+    "Under the outside feathers, close to the skin, there are small, soft, fluffy ones. Their job is to keep the bird warm. But how can a feather warm anyone? It doesn't make any heat. The pigeon's own body makes the heat, and that warms the air next to her skin. The fluff holds the warm air there, so it can't blow away. Your blanket does the same for you at night.",
+    "On a cold morning a pigeon lifts her feathers up a little, so that even more warm air fits in between. That's why she looks as round as a ball. On a hot day she keeps her feathers flat and looks thin, though she is the same pigeon."
+   ],
+   "pics": [
+    {
+     "at": 0,
+     "art": "A long stiff wing feather and a small fluffy feather, each with a job",
+     "caption": "The stiff feather is from the wing. The fluffy one is from close to the skin."
+    },
+    {
+     "at": 2,
+     "art": "The same pigeon fluffed up on a cold morning and sleek on a hot day",
+     "caption": "One pigeon on a cold morning and on a hot day. The feathers moved, and the body is the same size."
+    }
+   ],
+   "examples": [
+    "A crow's wing feathers are long and stiff, and push against the air.",
+    "A hen's belly has soft, fluffy feathers that keep her eggs warm."
+   ],
+   "perspectives": [],
+   "context": "Two kinds of feather and the job each one does.",
+   "art": "",
    "tier": "req"
   },
   {
-   "concept": "Feathers do many jobs",
+   "concept": "How a feather holds together",
    "status": "defined",
-   "definition": "Feathers help a bird fly, keep warm, keep dry and show colours.",
-   "description": "Stiff feathers on the wings push on the air, so the bird can fly. Soft, fluffy feathers near the skin hold warm air close to the body. Each feather is made of many thin strands. Tiny hooks hold the strands together, like the teeth of a zip. A bird runs her beak along her feathers every day, to hook the strands back together.",
+   "definition": "A feather is many thin strands, held together by tiny hooks.",
+   "description": "A wing feather looks like one flat piece, but it isn't. There is a stiff stem in the middle, and hundreds of thin strands grow out from both sides of it.",
+   "more": [
+    "Each strand has rows of tiny hooks, too small for your eyes to see. The hooks of one strand catch on to the next strand, and so the whole row holds together, a little like the teeth of a zip.",
+    "Sometimes the strands come apart, when a bird bumps into a branch or the wind is strong. Then there's a gap, and air slips through it when the bird flaps. So the bird pulls the feather through her beak, and that presses the hooks together again. Cleaning and tidying feathers like this is called preening, and birds spend a part of every day on it."
+   ],
+   "pics": [
+    {
+     "at": 1,
+     "art": "A feather, with a big round view of a few strands and their hooks",
+     "caption": "The round picture shows a few strands made very big, so you can see the hooks."
+    }
+   ],
    "examples": [
-    "A pigeon on a winter morning looks round and fat, because the feathers are fluffed up.",
-    "A peacock shows his long, shining tail feathers.",
-    "Birds drop old feathers and grow new ones. That is why we find feathers on the ground."
+    "A crow on a wire pulls one wing feather after another through her beak."
    ],
    "perspectives": [],
-   "context": "This card says what feathers do for a bird.",
-   "art": "A pigeon fluffed up round on a cold ledge, next to the same pigeon thin and sleek on a hot day.",
-   "tier": "rec"
+   "context": "The tiny hooks that hold a feather in one piece.",
+   "art": "",
+   "tier": "opt"
   },
   {
-   "concept": "A beak is a tool for the food",
+   "concept": "Dry feathers and bright feathers",
+   "status": "defined",
+   "definition": "Feathers also keep water out, and show colours or hide a bird.",
+   "description": "Have you seen a duck come out of a pond? The water rolls off her back in drops, and her skin is still dry. Her feathers lie close together like the tiles on a roof, and she rubs a little oil on them too, so the water can't get in.",
+   "more": [
+    "Feathers also have colours, and a bird can use them. A peacock is a male. He opens his long, shining feathers and shakes them so that the females will look at him and may choose him. The female is called a peahen, and she is mostly brown. When she sits on her eggs on the ground, the brown makes her hard to see.",
+    "Feathers get old and torn, and they can't be mended for ever. So a bird drops the old ones, a few at a time, and new ones grow in their place. That's how a feather ends up on your balcony, and mostly nobody was hurt."
+   ],
+   "pics": [
+    {
+     "at": 0,
+     "art": "A duck with water drops rolling off her back",
+     "caption": "The drops roll off the duck's feathers, and her skin stays dry."
+    }
+   ],
+   "examples": [
+    "A crow shakes herself after the rain, and the drops fly off.",
+    "A green parakeet is hard to find in a leafy tree."
+   ],
+   "perspectives": [],
+   "context": "More jobs that feathers do, and where the feathers on the ground come from.",
+   "art": "A peacock on a roof with his long feathers open.",
+   "tier": "opt"
+  },
+  {
+   "concept": "A bird's beak fits the food",
    "status": "defined",
    "definition": "The shape of a bird's beak fits the food that bird eats.",
-   "description": "A sparrow has a short, thick beak to crack small seeds. A sunbird has a long, thin, curved beak to reach the sweet juice deep in a flower. A kingfisher has a long, sharp beak to catch fish. A crow has a strong beak for almost any food. You can guess what a bird eats by looking at the beak.",
+   "description": "You eat with your hands, a spoon and your teeth. A bird has none of these, only a beak. So the beak has to be right for the food.",
+   "more": [
+    "A sparrow eats mostly seeds, and seeds are hard. Her beak is short and thick, and that makes it strong enough to crack them. A sunbird drinks nectar, the sweet juice that flowers make deep inside. His beak is long, thin and curved, so it goes right down into the flower. A sparrow's fat little beak would never reach.",
+    "And a kingfisher? He sits above the water, dives down and grabs a fish. His beak is long and has a sharp point, so he can grab and hold a fish who is slippery and quick. He uses it for insects and lizards too.",
+    "So when you see a bird you don't know, look at the beak first. You can often make a good guess about the food."
+   ],
+   "pics": [
+    {
+     "at": 1,
+     "art": "Three heads: sparrow with seeds, sunbird with a flower, kingfisher with a fish",
+     "caption": "Each beak with its food: seeds for the sparrow, nectar for the sunbird, a fish for the kingfisher."
+    }
+   ],
    "examples": [
-    "A sparrow cracks grains with a short, thick beak.",
-    "A purple sunbird sips nectar with a long, curved beak.",
-    "A kingfisher catches a fish with a long, sharp beak."
+    "A sparrow cracks grains of rice with a short, thick beak.",
+    "A purple sunbird puts a long, curved beak into a hibiscus flower.",
+    "A kingfisher comes up from the pond with a fish in a long, sharp beak."
    ],
    "perspectives": [],
-   "context": "This card says how a bird's beak fits the bird's food.",
-   "art": "Four bird heads side by side: a sparrow, a sunbird, a kingfisher and a crow, each with their food beside them.",
+   "context": "Why birds have such different beaks.",
+   "art": "A white-throated kingfisher on a branch, with a long, strong beak.",
    "tier": "req"
   },
   {
-   "concept": "Nests are for eggs and chicks",
+   "concept": "A beak for almost everything",
    "status": "defined",
-   "definition": "A bird builds a nest to keep the eggs and chicks safe and warm.",
-   "description": "Most birds do not live in a nest all year. They build one when it is time to lay eggs. Each kind of bird builds in their own way. A crow uses sticks, and in cities sometimes wire. A tailorbird stitches two leaves together with thread from plants or spider silk. A pigeon makes a small pile of twigs on a ledge. A baya weaver weaves a nest from long strips of grass. The nest hangs like a bag from a thin branch, often over water, where a snake cannot easily reach it. A woodpecker uses her strong beak to chisel a hole in a tree trunk. She lays her eggs inside, in the safe dark.",
+   "definition": "A crow's strong beak can handle many foods.",
+   "description": "What does a crow eat? Grain, fruit, insects, a mouse, eggs, and the roti somebody left on a plate. Her beak is strong and fairly long, and it isn't made for one special food, so it can peck, pull, tear and carry.",
+   "more": [
+    "That's useful in a city. If there is no fruit today, there may be rice near a shop, so a crow can go on living where many other birds can't.",
+    "A parakeet's beak is hooked, which means that the top part curves down over the bottom part. She holds a hard seed or a nut in it and presses till the shell cracks. She also uses it like a third foot, to hold on when she climbs."
+   ],
+   "pics": [
+    {
+     "at": 0,
+     "art": "A crow's head with five foods around: grain, fruit, an insect, an egg, a roti",
+     "caption": "Some of the things a crow's beak can pick up, tear or carry."
+    }
+   ],
    "examples": [
-    "A crow's nest of sticks sits high in a tree.",
-    "A tailorbird's nest hides inside two leaves stitched together.",
-    "A red-wattled lapwing lays her eggs on bare ground, and sometimes on a flat roof.",
-    "A baya weaver's nest hangs from a thin branch like a woven grass bag.",
-    "A woodpecker's nest is a round hole chiselled into a tree trunk."
+    "A crow holds a piece of roti under her foot and tears it with her beak.",
+    "A parakeet cracks open a hard green fruit to get the seed inside."
    ],
    "perspectives": [],
-   "context": "This card says why birds build nests, and how different birds build them.",
-   "art": "Five nests: a crow's stick nest in a tree, a tailorbird's leaf cone, a pigeon's few twigs on a window ledge, a baya weaver's hanging grass bag, and a woodpecker's round hole in a tree trunk.",
-   "tier": "rec"
+   "context": "Two more beaks you can see in the city.",
+   "art": "",
+   "tier": "opt"
   },
   {
-   "concept": "Bird calls are messages",
-   "status": "debated",
-   "description": "Birds call to tell other birds things. One call can mean 'danger, a cat is near'. Another can mean 'here is food' or 'where are you?'. Birds sing to say 'this place is mine' and to find a partner. Other birds act on these calls, so the calls are messages. Some scientists say only humans have a real language, and bird calls are simpler signals.",
+   "concept": "What a nest is for",
+   "status": "defined",
+   "definition": "A nest keeps the eggs and the chicks safe and warm.",
+   "description": "Where do birds sleep? Most people would say, in their nests. But most birds don't live in a nest. They sleep on a branch or a ledge, and they make a nest only when it is time to lay eggs.",
+   "more": [
+    "Why do eggs need a nest? An egg can roll away and break. And there's a baby bird growing inside, who will grow only if the egg stays warm. So a parent sits on the eggs, and the warmth of her belly goes into them.",
+    "When the chicks come out, many of them have no feathers yet. They get cold quickly, and they can't fly away from a cat or a snake. So they stay in the nest, and the parents bring food. After some days or weeks their feathers have grown and they fly off. Then the nest is empty, and most birds never come back to sleep in it."
+   ],
+   "pics": [
+    {
+     "at": 1,
+     "art": "A bird sitting on a nest cut open to show two eggs under her belly",
+     "caption": "The nest is drawn cut open, so you can see the eggs under the warm belly."
+    },
+    {
+     "at": 2,
+     "art": "A parent bird bringing an insect to two chicks with open beaks in a nest",
+     "caption": "These chicks have no feathers yet, so they wait in the nest for food."
+    }
+   ],
    "examples": [
-    "Crows call loudly together when they see a cat or an owl.",
-    "A koel calls again and again in the hot months before the rains.",
-    "A chick calls when hungry, and the parents bring food."
+    "A crow sits on her eggs for more than two weeks before the chicks come out.",
+    "A hen sits on her eggs for about 21 days."
+   ],
+   "perspectives": [],
+   "context": "Why birds make nests, and when.",
+   "art": "",
+   "tier": "req"
+  },
+  {
+   "concept": "How birds build without hands",
+   "status": "defined",
+   "definition": "Each kind of bird builds in its own way, using the beak.",
+   "description": "How would you make a nest if you had no hands? A bird carries each twig in her beak, flies back, pushes it into place and goes to get the next one. It takes hundreds of trips. Fitting in each piece, one at a time, is the hard part.",
+   "more": [
+    "Each kind of bird builds in their own way. A crow piles up sticks high in a tree, and in cities sometimes uses bits of wire too. Inside she puts soft things like grass and fibre, so the eggs don't crack and the chicks stay warm.",
+    "A pigeon puts a few twigs on a flat ledge, and that is enough to keep her eggs from rolling away.",
+    "A tailorbird is smaller than a sparrow, and she sews! She makes small holes along the edges of a big leaf with her sharp beak. Then she pulls threads from plants or from a spider's web through the holes, and so the edges join. Sometimes she joins two leaves. Now she has a green bag, and she makes her soft nest inside it, where it's hard for anyone to see."
+   ],
+   "pics": [
+    {
+     "at": 3,
+     "art": "Three nests: a crow's sticks in a tree, a pigeon's few twigs on a ledge, a tailorbird's stitched leaves",
+     "caption": "The crow's sticks, the pigeon's few twigs, and the tailorbird's stitched leaves. The crow is really much bigger than the tailorbird."
+    }
+   ],
+   "examples": [
+    "A crow's nest in a city tree may have pieces of wire among the sticks.",
+    "A tailorbird may sew her nest in a plant right on your balcony."
+   ],
+   "perspectives": [],
+   "context": "How a crow, a pigeon and a tailorbird make their nests.",
+   "art": "",
+   "tier": "req"
+  },
+  {
+   "concept": "A hanging nest and a hole in a tree",
+   "status": "defined",
+   "definition": "A baya weaver weaves a hanging nest. A woodpecker cuts a hole in a tree.",
+   "description": "A baya weaver is a small bird, about as big as a sparrow. The male tears long, thin strips of grass and weaves them over and under each other with his beak. The nest hangs like a bag from the end of a thin branch, often above water. A snake can't easily get to it there.",
+   "more": [
+    "The female looks at his nest, and if she likes it she lays her eggs inside. If she doesn't, he may start another one.",
+    "A woodpecker doesn't carry any sticks. She has a strong, pointed beak, and she and her partner hit the tree trunk with it again and again. Small chips of wood fall out until there is a round hole with a room behind it. She lays her eggs in that room, in the dark, where they are hard to reach."
+   ],
+   "pics": [
+    {
+     "at": 1,
+     "art": "A woodpecker on a trunk beside a round hole, with the trunk cut open to show eggs in the room inside",
+     "caption": "The trunk is drawn cut open, so you can see the room behind the hole."
+    }
+   ],
+   "examples": [
+    "Many baya weavers hang their nests in the same tree, often a palm or a thorny one.",
+    "Other birds, like mynas and parakeets, often move into an old woodpecker hole."
+   ],
+   "perspectives": [],
+   "context": "Two nests that are hard for a snake or a cat to get into.",
+   "art": "A baya weaver holding on to a nest of woven grass.",
+   "tier": "opt",
+   "quiz": [
+    11,
+    12
+   ]
+  },
+  {
+   "concept": "Birds who don't build a nest",
+   "status": "defined",
+   "definition": "Some birds lay their eggs without making a nest.",
+   "description": "Does every bird make a nest? No. A red-wattled lapwing lays her eggs on bare ground, and sometimes on a flat roof. The eggs are brown with dark spots, so they look like stones, and you could walk past without seeing them.",
+   "more": [
+    "A koel doesn't build either. She lays her egg in a crow's nest when the crows are away for a moment. The crows keep the egg warm with their own, and when the koel chick comes out, they feed the chick as well.",
+    "Is that unfair to the crows? It is hard work for them, and they chase koels away whenever they can. But koels have lived like this for a very long time, and a chick who is fed by crows still grows up to be a koel."
+   ],
+   "pics": [
+    {
+     "at": 0,
+     "art": "Spotted brown eggs among stones on the ground, with a lapwing standing near",
+     "caption": "Can you find the four eggs among the stones?"
+    }
+   ],
+   "examples": [
+    "If a lapwing shouts \"did-he-do-it\" and flies around your head, her eggs may be close, so walk away slowly."
+   ],
+   "perspectives": [],
+   "context": "Two birds from Indian cities who manage without building.",
+   "art": "",
+   "tier": "opt"
+  },
+  {
+   "concept": "A bird's call is a message",
+   "status": "defined",
+   "definition": "Birds call to tell other birds something.",
+   "description": "A crow sees a cat on the wall and begins to shout, \"kaa kaa kaa!\" Other crows look up. Some fly over, and soon they are all shouting at the cat together. So that first crow wasn't just making noise. The others heard, and they did something about it.",
+   "more": [
+    "That's how we find out what a call means. We can't ask a crow, but we can watch what the other birds do when they hear the call. If they hide or look around for a cat, the call meant \"danger\". If they come to eat, it meant \"here is food\".",
+    "Birds say other things too. Two birds who can't see each other among the leaves call \"where are you?\" and \"I'm here\". A hungry chick calls \"cheep cheep\", and a parent brings food.",
+    "Many birds also sing, and a song is longer than a call. Often it is the male who sings, and in many kinds of birds the female sings too. The song tells other birds \"this place is mine\", or it helps to find a partner to have chicks with."
+   ],
+   "pics": [
+    {
+     "at": 0,
+     "art": "One crow calling at a cat on a wall while two other crows fly in",
+     "caption": "The crow on the wire calls, and the other two come. The cat is on the wall below."
+    }
+   ],
+   "examples": [
+    "Crows shout together at a cat, an owl or a kite.",
+    "A koel sings again and again in the hot months before the rains.",
+    "A mother hen clucks over some grain, and her chicks come running."
+   ],
+   "perspectives": [],
+   "context": "What birds tell each other, and how we can find out.",
+   "art": "An oriental magpie-robin singing on a branch with an open beak.",
+   "tier": "req"
+  },
+  {
+   "concept": "Do birds have a language?",
+   "status": "debated",
+   "description": "We know that birds tell each other things. But is that talking, like you and your friends talk? Scientists don't agree about this yet.",
+   "more": [
+    "In Japan there is a small bird called the Japanese tit. She has one call that means \"look out for danger\" and another that means \"come here\". She can also put the two together, the first one first, and then the other tits look around and come closer. When scientists played the two calls in the wrong order, most of the tits didn't come. So the order matters to them, as it does in our sentences.",
+    "Some scientists say this is already a little like a language. Others say that a language must let you say new things that nobody has said before, like \"my red ball is under your chair\". As far as we know, birds don't do that. But we have listened closely to only a few kinds of birds, so there is a lot still to find out."
+   ],
+   "pics": [
+    {
+     "at": 1,
+     "art": "A tit with two speech bubbles in order, look out and then come here, and the other tits coming closer",
+     "caption": "The two calls one after the other. The words are ours, for what the other birds do."
+    }
+   ],
+   "examples": [
+    "A parrot can copy human words. Whether the parrot knows what they mean is another question scientists study."
    ],
    "perspectives": [
     {
-     "who": "Scientists who study bird calls",
-     "explanation": "Birds talk to each other. Japanese tits even put two calls together in a set order, and other tits understand the order."
+     "who": "Some scientists who study bird calls",
+     "explanation": "Japanese tits put two calls together in an order, and other tits understand it only in that order. That is a small piece of what a language does."
     },
     {
-     "who": "Many scientists who study language",
-     "explanation": "Bird calls carry a few messages, like danger or food. Only humans put words together to say endless new things."
+     "who": "Many scientists who study human language",
+     "explanation": "Birds have a few messages, like danger and food. People can join words to say endless new things, and nobody has found a bird who does that."
     }
    ],
-   "context": "This card asks what birds are saying when they call.",
-   "art": "Three crows on a wire calling loudly at a cat on a wall below, with sound lines from their beaks.",
-   "tier": "rec"
+   "context": "Something scientists still argue about.",
+   "art": "",
+   "tier": "opt"
   },
   {
-   "concept": "Feeding birds safely",
+   "concept": "When birds call the most",
    "status": "defined",
-   "definition": "Birds need clean water every day, and the right food if we feed them.",
-   "description": "In an Indian summer, city birds can find it hard to get water. A shallow bowl of clean water helps them drink and bathe. Change the water every day, so mosquitoes cannot breed in it. If you put out food, give grains, plain cooked rice or cut fruit. Never give salty, spicy, sugary or fried food. A simple bird bath is a shallow dish, about a finger deep. Put a flat stone in the middle, so small birds can stand and drink. Set it in a shady place, away from where a cat can jump.",
+   "definition": "Most birds call the most in the early morning, around sunrise.",
+   "description": "Birds call all day, but not the same amount all day. If you want to know when they call the most, you have to count. You can drop one bean into a cup for each call you hear, so one bean stands for one call. A cup with more beans means there were more calls.",
+   "more": [
+    "People who count birds find that most kinds call and sing the most around sunrise. So many birds sing together then that it has a name, the dawn chorus. Dawn is the time when it begins to get light, and a chorus is many voices together. In the hot afternoon it gets much quieter, because many birds rest in the shade. In the evening crows, mynas and parakeets get loud again when they come together in big trees to sleep.",
+    "Why in the early morning? Nobody is quite sure. It may still be too dark to find insects, so there's time to sing. The air is often still and the roads are quiet, so a song can be heard far away. Maybe it is a bit of both.",
+    "Your window may be different. If a big tree where mynas sleep is next to your house, your evening can be louder than your morning."
+   ],
+   "pics": [
+    {
+     "at": 1,
+     "art": "Three windows with many, few and some sound notes: early morning, afternoon, evening",
+     "caption": "Each small note is a bird calling. There are many in the early morning, few in the afternoon, and some in the evening."
+    }
+   ],
    "examples": [
-    "A clay bowl of water on a balcony in May.",
-    "A pinch of broken rice or millet on a ledge.",
-    "No namkeen, chips or biscuits for birds."
+    "A koel may sing even before the sun comes up, in April and May.",
+    "On a rainy morning you may hear very few birds."
    ],
    "perspectives": [],
-   "context": "This card says how to help birds near your home without harming them.",
-   "art": "A shallow clay bowl of water on a balcony floor with a myna drinking, and a small plate of grains beside it.",
-   "tier": "rec"
+   "context": "What time of day is the loudest, and how counting shows it.",
+   "art": "",
+   "tier": "req",
+   "fold": 2
+  },
+  {
+   "concept": "How to know a bird again",
+   "status": "defined",
+   "definition": "Colours, beak, legs and the way a bird moves tell you which kind she is.",
+   "description": "You saw a brown bird today. Tomorrow you see a brown bird again. Is she the same kind of bird? \"A nice brown bird\" won't help you, because so many birds are brown.",
+   "more": [
+    "So look at one part after another and say its colour: the head, the back, the wing, the throat (the front of the neck, just under the beak), the beak and the legs. Then watch how the bird moves. Does she hop, walk or run?",
+    "A common myna has a black head, a brown back, a yellow beak and yellow legs, and mostly walks on the ground, with a hop now and then. If all of that fits tomorrow, you've seen a myna again. But it may be another myna and not the same one, because most mynas look alike to us."
+   ],
+   "pics": [
+    {
+     "at": 1,
+     "art": "A common myna with head, beak, throat, back, wing and legs labelled with their colours",
+     "caption": "A common myna. Say the colour of each part, and you can find the same kind of bird again."
+    }
+   ],
+   "examples": [
+    "House crow: black, with a grey neck, and walks with big steps.",
+    "Purple sunbird: the male is shiny and dark, has a thin curved beak, and moves from flower to flower."
+   ],
+   "perspectives": [],
+   "context": "What to look at, so that you can say which kind of bird you saw.",
+   "art": "",
+   "tier": "opt",
+   "quiz": [
+    15
+   ]
+  },
+  {
+   "concept": "Water for birds",
+   "status": "defined",
+   "definition": "Birds need clean water every day, in a shallow dish.",
+   "description": "In the hot months, ponds and puddles dry up, and a bird in the city may have to fly far for a drink. Birds also bathe in water to clean their feathers. So a dish of clean water is the best thing you can put out on a hot day.",
+   "more": [
+    "Take a shallow dish, with water only about as deep as your finger is wide. Why so little? A sparrow is smaller than your hand, and she could drown in a bucket. Put a flat stone in the middle, so that small birds can stand on it. Set the dish in the shade, where the water stays cool, and not where a cat can hide and jump.",
+    "Every day, tip out the old water, rinse the dish and fill it again. Old water gets dirty and can make the birds ill. And mosquitoes lay their eggs in water that stands still for days, and mosquitoes can carry illnesses to people.",
+    "A grown-up puts the dish in its place, inside the railing, because leaning out of a window or over a railing is dangerous. Wash your hands after you touch the dish. If you find a bird who is ill or dead, don't touch her. Call a grown-up, because birds can carry germs that make people ill."
+   ],
+   "pics": [
+    {
+     "at": 1,
+     "art": "A shallow dish in the shade with a flat stone in the middle and a sparrow standing on it",
+     "caption": "Shallow water, a flat stone to stand on, and shade."
+    }
+   ],
+   "examples": [
+    "A clay saucer of water on a balcony in May.",
+    "A flat steel plate with a rim works as well."
+   ],
+   "perspectives": [],
+   "context": "How to put out water so that no bird or person gets hurt.",
+   "art": "A magpie-robin splashing in a clay dish of water.",
+   "tier": "req"
+  },
+  {
+   "concept": "Food for birds",
+   "status": "defined",
+   "definition": "Grains, plain cooked rice and cut fruit are fine. Salty, sweet, spicy and fried food is not.",
+   "description": "Can you share your snack with a crow? Better not, if it is chips, namkeen or a biscuit. A bird is small, so even a little salt is a lot for a body like that and can make the bird ill. Sweet and fried things fill up a bird's stomach and give almost nothing that a bird needs.",
+   "more": [
+    "If you want to put out food, give a pinch of plain grain, like broken rice, bajra or ragi, or some plain cooked rice, or a piece of cut fruit like banana. A pinch is enough. Food that lies around gets old and brings rats.",
+    "Birds find most of their own food, and that's good, because they need insects and seeds and not only rice. So you don't have to feed them. Water helps every kind of bird, and a plant with flowers or berries helps too."
+   ],
+   "pics": [
+    {
+     "at": 0,
+     "art": "Two papers: good for birds with rice, millet, banana; not good with chips, biscuit, namkeen",
+     "caption": "On the left, food that is fine for birds. On the right, food that can make them ill."
+    }
+   ],
+   "examples": [
+    "A pinch of bajra on a ledge in the morning.",
+    "A slice of banana for the bulbuls.",
+    "No chips, namkeen or biscuits."
+   ],
+   "perspectives": [],
+   "context": "Which food is good for birds and which food can hurt them.",
+   "art": "",
+   "tier": "req"
   }
  ],
  "agreed": [
   {
-   "text": "Only birds have feathers today.",
-   "evidence": "Scientists have looked at every kind of animal alive. Birds are the only ones with feathers. Bats, butterflies and flying insects fly without them."
+   "text": "Of all the animals alive today, only birds have feathers.",
+   "evidence": "Scientists have looked at animals all over the world and have found feathers on birds and on nobody else. Bats, butterflies and flies all fly without them."
   },
   {
-   "text": "Many birds learn their songs by listening, the way children learn to talk.",
-   "evidence": "In the 1950s, William Thorpe raised young chaffinches who never heard a grown-up chaffinch. They grew up singing only a simple, odd song."
+   "text": "Many birds learn their songs by listening, a little like children learn to talk.",
+   "evidence": "In the 1950s William Thorpe in England brought up young chaffinches who never heard a grown-up chaffinch. When they grew up, they sang only a simple, strange song."
   },
   {
-   "text": "Birds call and sing most in the early morning.",
-   "evidence": "Bird watchers all over the world hear the loudest singing around sunrise. It is called the dawn chorus."
+   "text": "Most birds call and sing the most in the early morning.",
+   "evidence": "People who watch and record birds in many countries hear the most singing around sunrise. They call it the dawn chorus."
   }
  ],
  "challenging": [
   {
    "claim": "A bird is any animal that flies.",
    "who": "A common idea, among children and grown-ups",
-   "for": "Most birds fly, and flying is the first thing we notice about them.",
-   "against": "A bat flies but has fur. An ostrich and a penguin cannot fly but have feathers. Feathers make a bird, not flying.",
+   "for": "Most birds do fly, and flying is the first thing we notice about them.",
+   "against": "A bat flies and has fur. An ostrich and a penguin can't fly and have feathers. So flying doesn't tell us who is a bird, but feathers do.",
    "status": "rejected",
-   "context": "This card is about a common idea: that flying makes an animal a bird."
+   "context": "Many people think that whoever flies is a bird."
   },
   {
    "claim": "If you touch a baby bird, the mother will leave the chick.",
    "who": "A very common belief",
-   "for": "People want to stop children from picking up chicks.",
-   "against": "Most birds do not leave a chick because a person touched them. But it is still best to leave a chick alone. A chick on the ground is often learning to fly, and the parents are close by.",
+   "for": "It keeps children from picking up chicks, and that is a good thing.",
+   "against": "Most birds don't leave a chick because a person touched them. They know their chick and go on feeding. It's still best not to pick a chick up. A chick with feathers who is hopping on the ground is often learning to fly, and the parents are close by.",
    "status": "rejected",
-   "context": "This card is about a belief many families have about baby birds."
+   "context": "Many families believe this about baby birds."
   },
   {
    "claim": "Feeding birds is always kind.",
    "who": "Many families, and some bird scientists who disagree",
-   "for": "Water and grain help birds in hot summers and in cities with few trees.",
-   "against": "Salty or sugary food can make birds ill. Feeding big flocks of pigeons in one place can push other birds away, and the droppings can make some people ill.",
+   "for": "Grain and water help birds in hot summers, and in cities with few trees.",
+   "against": "Salty and sweet food can make birds ill. And if many people put out grain in one place, hundreds of pigeons come. They can push other birds away, and breathing in the dust of their dry droppings can make people ill.",
    "status": "debated",
-   "context": "This card is about a real argument: does feeding birds always help them?"
+   "context": "People really do argue about this: does feeding birds always help them?"
   }
  ],
  "big_questions": [
   {
-   "q": "A bat flies and an ostrich cannot. Why do we call the ostrich a bird and not the bat?",
+   "q": "A bat flies and an ostrich can't. So why is the ostrich a bird, and the bat not?",
    "kind": "deep",
-   "hint": "What does an ostrich have that a bat does not have?"
+   "hint": "What does the ostrich have all over the body, and what does the bat have?"
   },
   {
    "q": "Why do birds call most in the early morning?",
    "kind": "deep",
-   "hint": "Scientists still argue about this. Think about what a bird can and cannot do in the dark."
+   "hint": "Nobody knows for sure. What can a bird do while it is still dark, and what can't a bird do?"
   },
   {
-   "q": "You learned to talk by listening. A young bird learns to sing by listening. Are we more alike than we look?",
+   "q": "You learned to talk by listening to people, and many young birds learn to sing by listening to birds. Are we more alike than we look?",
    "kind": "big",
-   "hint": "Think about who you listened to when you were a baby."
+   "hint": "Who did you listen to when you were a baby?"
   },
   {
-   "q": "The crows, the pigeons and your family all live in the same building. Whose home is it?",
+   "q": "Crows, pigeons and your family may all live in one building. Whose home is it?",
    "kind": "big",
-   "hint": "Who was here first? Who uses which part?"
+   "hint": "Who sleeps where? Who was living here before the building came?"
   }
  ],
  "story": {
   "title": "The Bulbuls in the Money Plant",
   "mins": 6,
   "read_aloud": true,
-  "note": "Thenmozhi, Arul and Paati are made up. Red-vented bulbuls really do nest in balcony plants in Indian cities, lay two or three spotted eggs, give sharp alarm calls when a cat comes near, and feed their chicks insects and fruit.",
+  "note": "Thenmozhi, Arul and Paati are made up. Red-vented bulbuls really do nest in balcony plants in Indian cities, lay two or three spotted eggs, call sharply when a cat comes near, and feed their chicks insects and fruit.",
   "text": [
-   "Thenmozhi lived on the third floor of a flat in Madurai. She was six. Her little brother Arul was four. Their Paati, their grandmother, kept a row of plants on the balcony.",
-   "One morning, Paati called softly. \"Come and look. But walk slowly.\"",
-   "In the money plant, two brown birds were hopping in and out. Each one had a black cap on the head and a patch of red under the tail. They were red-vented bulbuls.",
-   "One bulbul had a dry grass stem in her beak. She pushed the grass in between the leaves. Then she flew away and came back with a bit of soft root.",
-   "\"They are building a nest,\" said Paati. \"A nest is a cradle for their eggs.\"",
-   "Arul wanted to touch the nest. Thenmozhi held his hand. \"If we go too close, they will be frightened,\" she said. \"Let's watch from the door.\"",
-   "For three days the bulbuls worked. The nest became a small, neat cup, like a tiny katori made of grass. Then, one morning, there were two pink eggs inside, with dark spots.",
-   "Now one bulbul sat on the eggs almost all day. The other bulbul brought food. The family watered the plants very quietly, and only from the edge.",
-   "One afternoon, the neighbour's cat walked along the balcony wall. At once the bulbul on the railing called, sharp and fast. The bulbul on the nest pressed down flat and kept very still. A myna on the next balcony began to scold the cat too.",
+   "Thenmozhi was six, and she lived on the third floor of a building in Madurai with her little brother Arul, who was four. Their grandmother lived with them too. They called her Paati, and she had a row of plants on the balcony.",
+   "One morning Paati called them softly. \"Come and look. But walk slowly.\"",
+   "Two brown birds were hopping in and out of the money plant. Each had a black head and a patch of red under the tail. \"Red-vented bulbuls,\" said Paati.",
+   "One bulbul had a dry grass stem in her beak. She pushed the grass in between the leaves, flew away, and after a while she came back with a bit of soft root.",
+   "\"They are building a nest,\" said Paati. \"That's where they will lay their eggs.\"",
+   "Arul wanted to touch the nest, but Thenmozhi held his hand. \"If we go too close, we'll frighten them,\" she said. \"Let's watch from the door.\"",
+   "The bulbuls worked for three days. The nest became a small, neat cup, about as big as a tiny katori, and all of it was made of grass and roots. Then one morning there were two pink eggs in it, with dark spots.",
+   "Now one of the bulbuls sat on the eggs almost all day, and the other one stayed near and kept watch. When Paati watered the plants she did it very quietly, and only from the edge.",
+   "One afternoon the neighbour's cat came walking along the balcony wall. The bulbul on the railing saw her at once and called, sharp and fast. The bulbul on the nest pressed herself down flat and kept very still, and a myna on the next balcony began to scold the cat too.",
    "The cat looked up, looked around, and jumped down.",
-   "\"Did you hear that?\" said Thenmozhi. \"That was not singing. That bulbul was shouting, 'Danger! A cat!'\"",
+   "\"Did you hear that?\" said Thenmozhi. \"He wasn't singing. He was shouting, 'Danger! A cat!'\"",
    "\"How do you know?\" asked Arul.",
-   "\"Because the other bulbul hid as soon as she heard it,\" said Thenmozhi. \"And the myna understood too.\"",
-   "Paati smiled. \"Birds talk all day,\" she said. \"We just don't listen.\"",
-   "About two weeks later, the eggs hatched. Out came two tiny chicks with no feathers, only pink skin and big yellow mouths. Whenever a parent landed, the chicks opened their beaks wide and called, \"Cheep, cheep, cheep!\" That call meant, \"Feed me!\" The parents pushed small insects and bits of fruit into the open mouths.",
-   "Every day the chicks grew. Grey prickles came out on their skin, and the prickles opened into feathers. Soon the chicks filled the whole nest.",
-   "Arul made a rule. \"No loud music on the balcony,\" he said. \"The babies are sleeping.\" Thenmozhi said it was the best rule Arul had ever made.",
-   "Then one morning the chicks stood on the edge of the nest. They flapped their short wings. One chick fluttered to the railing. The other followed. The parents called from the neem tree below, again and again. The chicks called back. Then all four bulbuls were gone into the green.",
-   "The nest sat empty in the money plant. Arul looked sad.",
-   "\"Listen,\" said Thenmozhi. From the neem tree came a bulbul call, and then a small answer.",
+   "Thenmozhi thought about it. \"Because the other bulbul hid as soon as she heard him,\" she said. \"And the myna got angry with the cat too, so I think the myna understood as well.\"",
+   "Paati smiled. \"Birds tell each other things all day,\" she said. \"Mostly we don't listen.\"",
+   "About two weeks after the eggs were laid, two tiny chicks came out. They had no feathers, only pink skin and big yellow mouths. Whenever a parent landed on the nest, they opened their mouths wide and called, \"Cheep, cheep, cheep!\" That meant \"feed me\", and the parents pushed small insects and bits of fruit in.",
+   "The chicks grew every day. Grey prickles came out of their skin, and then the prickles opened and turned into feathers. Soon the two of them filled the whole nest.",
+   "Arul made a rule. \"No loud music on the balcony, because the babies are sleeping.\" Thenmozhi said it was the best rule he had ever made.",
+   "Then one morning the chicks stood on the edge of the nest and flapped their short wings. One of them fluttered to the railing, and the other came after. From the neem tree below, the parents called again and again, and the chicks called back. A little later all four bulbuls were in the neem tree, and nobody could see them among the leaves.",
+   "The nest in the money plant was empty. Arul looked sad.",
+   "\"Listen,\" said Thenmozhi. A bulbul called in the neem tree, and a small voice answered.",
    "\"They are still talking,\" said Arul.",
-   "That night Thenmozhi drew the nest, the two eggs, the cat and the four bulbuls. Under it she wrote, with Paati's help: \"Our balcony is their home too.\""
+   "That night Thenmozhi drew the nest, the two eggs, the cat and the four bulbuls. Paati helped her to write under it: \"Our balcony is their home too.\""
   ],
-  "epiphany": "The bulbul's sharp call was a message. The other bulbul and even the myna understood it.",
+  "epiphany": "The bulbul's sharp call was a message. We can tell, because the other bulbul hid when she heard it.",
   "ask": [
-   "How did Thenmozhi know the bulbul was saying 'danger'?",
-   "Why did the family stay away from the nest?",
-   "What did the chicks' 'cheep, cheep' mean?"
+   "How did Thenmozhi know that the bulbul was calling \"danger\"?",
+   "Why did the family watch from the door and not from close by?",
+   "What did the chicks want when they called \"cheep, cheep\"?"
   ],
   "art": [
    "Two bulbuls carrying grass into a money plant on a city balcony, with a girl and a small boy watching from the doorway.",
@@ -268,10 +628,10 @@
  "games": [
   {
    "id": "g1",
-   "title": "Bird or Not a Bird? Look for the feathers",
+   "title": "Bird or Not a Bird? A sorting game",
    "mins": 10,
    "players": "2 to 4 players: a grown-up and a child, or more",
-   "context": "This is a sorting card game. Each card names an animal or a thing that flies, walks or swims. Players decide if each one is a bird, and the back of the card says why. You will find out what really makes a bird a bird.",
+   "context": "Each card has the name of an animal or a thing. You decide whether it is a bird, and then you turn the card over to see if you were right. At the end you look at all the birds together and find out what every bird has.",
    "printables": [
     {
      "kind": "cards",
@@ -279,7 +639,7 @@
      "items": [
       {
        "f": "Hen",
-       "b": "A bird. She has feathers, even though she can hardly fly.",
+       "b": "A bird. She has feathers, though she can hardly fly.",
        "img": {
         "src": "media/cards/birds-g1-0-00.jpg",
         "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist",
@@ -297,7 +657,7 @@
       },
       {
        "f": "Ostrich",
-       "b": "A bird. An ostrich cannot fly, but has feathers.",
+       "b": "A bird. An ostrich can't fly, but has feathers.",
        "img": {
         "src": "media/cards/birds-g1-0-02.jpg",
         "credit": "Andrew Allen, CC BY, via iNaturalist",
@@ -306,7 +666,7 @@
       },
       {
        "f": "Butterfly",
-       "b": "Not a bird. A butterfly is an insect, with tiny scales on the wings.",
+       "b": "Not a bird. A butterfly is an insect, with tiny scales on the wings and no feathers.",
        "img": {
         "src": "media/cards/birds-g1-0-03.jpg",
         "credit": "Devin, CC BY, via iNaturalist",
@@ -315,7 +675,7 @@
       },
       {
        "f": "Crow",
-       "b": "A bird. Feathers, a beak, two wings, two legs.",
+       "b": "A bird. A crow has feathers, a beak, two wings and two legs.",
        "img": {
         "src": "media/cards/birds-g1-0-04.jpg",
         "credit": "avocat, CC BY, via iNaturalist",
@@ -339,7 +699,7 @@
       },
       {
        "f": "Penguin",
-       "b": "A bird. A penguin swims instead of flying, and has feathers.",
+       "b": "A bird. Penguins swim and can't fly, but they have feathers.",
        "img": {
         "src": "media/cards/birds-g1-0-06.jpg",
         "credit": "Seig, CC BY, via iNaturalist",
@@ -354,7 +714,7 @@
       },
       {
        "f": "Peacock",
-       "b": "A bird. His long tail is made of feathers.",
+       "b": "A bird. His long, shining train is made of feathers.",
        "img": {
         "src": "media/cards/birds-g1-0-07.jpg",
         "credit": "Parth Kansara, CC BY, via iNaturalist",
@@ -384,7 +744,7 @@
       },
       {
        "f": "Black kite (the brown bird circling over the city)",
-       "b": "A bird. This kite is a bird of prey with feathers. The paper kite is a different thing.",
+       "b": "A bird. This kite has feathers and hunts small animals. The paper kite only has the same name.",
        "img": {
         "src": "media/cards/birds-g1-0-09.jpg",
         "credit": "Tero Linjama, CC0, via iNaturalist",
@@ -402,7 +762,7 @@
       },
       {
        "f": "Aeroplane",
-       "b": "Not a bird. An aeroplane flies, but has no feathers and is a machine.",
+       "b": "Not a bird. An aeroplane is a machine and has no feathers.",
        "img": {
         "src": "media/cards/birds-L1-g1-0-11.jpg",
         "credit": "drawn for DeepKids",
@@ -420,29 +780,33 @@
    ],
    "rules": [
     "Put two sheets of paper on the floor. Write BIRD on one and NOT A BIRD on the other.",
-    "Mix the cards and put them in a pile, name side up.",
-    "Take turns. Take the top card. The grown-up reads the name aloud.",
-    "Put the card on BIRD or NOT A BIRD. Say why.",
-    "Turn the card over. The grown-up reads the back. If you were right, keep the card in front of you. If you were wrong, put it back at the bottom of the pile and try again later.",
-    "When the pile is finished, count your cards. The player with the most cards wins. If two players have the same number, they both win. Then find the two birds that cannot fly at all, and the animals that fly but are not birds."
+    "Mix the 12 cards and put them in a pile with the names facing up, so nobody sees the back.",
+    "Take turns. Take the top card, and a grown-up reads the name aloud.",
+    "Point to BIRD or NOT A BIRD, and say why you think so.",
+    "Turn the card over, and the grown-up reads the back. If you were right, put the card on its sheet and take one bean or button as your point. If you were wrong, put the card at the bottom of the pile, so it comes back later.",
+    "When the pile is finished, count your beans. Whoever has the most wins, and if two players have the same number, they both win. Then look at the two sheets together."
    ],
    "setup": [
     {
-     "art": "Two sheets on a floor, one labelled BIRD and one NOT A BIRD, with a pile of picture cards beside them.",
-     "caption": "1. Lay out the two sheets and the pile of cards."
+     "art": "Two sheets on a floor, BIRD and NOT A BIRD, with a pile of cards beside them.",
+     "caption": "Two sheets and one pile of cards."
     },
     {
-     "art": "A child putting a bat card on the NOT A BIRD sheet while a grown-up reads the back.",
-     "caption": "2. Sort each card and say why. Turn it over to check."
+     "art": "One card between the two sheets with a question mark and an arrow to each sheet.",
+     "caption": "Take one card. Which sheet does it go on?"
+    },
+    {
+     "art": "Seven name cards on the BIRD sheet and a question: what do they all have?",
+     "caption": "Look at all the birds together."
     }
    ],
    "flow": [
     {
      "id": "s1",
      "mins": 2,
-     "do": "1. Cut out the 12 cards. 2. Lay out the two sheets. 3. Ask your child how they will decide which animals are birds.",
-     "say": "We will sort animals into birds and not birds. First, think about what a bird is.",
-     "kid": "Think of a bird you know. Say what it has.",
+     "do": "1. Cut out the 12 cards. 2. Lay out the two sheets and put 12 beans or buttons beside them for points. 3. Ask how your child will decide who is a bird.",
+     "say": "We're going to sort these cards into birds and not birds. How will you decide?",
+     "kid": "Put down two sheets of paper, one that says BIRD and one that says NOT A BIRD. Put the 12 cards in a pile with the names facing up. Now think of a bird you know. What does that bird have that makes you say \"bird\"?",
      "ask": [
       {
        "q": "How will you decide if an animal is a bird?",
@@ -453,27 +817,27 @@
        ]
       }
      ],
-     "parent": "Most children say 'if it flies'. Don't correct them yet. The game will test that idea."
+     "parent": "Most children say \"a bird is someone who flies\". Don't correct it now, because the cards will test that idea. Keep the beans away from babies and toddlers, who could choke on them."
     },
     {
      "id": "s2",
      "mins": 6,
      "do": "Take turns with the cards. After each card, read the back aloud.",
-     "say": "Read the name on the card. Is it a bird? What makes you say so?",
-     "kid": "Take a card. Put it on BIRD or NOT A BIRD.",
+     "say": "Is this one a bird? What makes you think so?",
+     "kid": "Take the top card and listen to the name. Point to BIRD or NOT A BIRD, and say why. Then turn the card over. If you were right, put it on that sheet and take a bean. If not, put it at the bottom of the pile.",
      "ask": [
       {
-       "q": "Why is the bat not a bird?",
+       "q": "Why does the bat go on that sheet?",
        "good": [
         "The bat has fur.",
-        "No feathers."
+        "The bat has no feathers."
        ]
       },
       {
-       "q": "Why is the ostrich a bird?",
+       "q": "Why does the ostrich go on that sheet?",
        "good": [
-        "She has feathers.",
-        "She has a beak and feathers."
+        "The ostrich has feathers.",
+        "The ostrich has feathers and a beak."
        ]
       }
      ]
@@ -481,20 +845,21 @@
     {
      "id": "s3",
      "mins": 2,
-     "do": "Look at the two sheets together. Let your child study the animals on the BIRD sheet before answering.",
-     "say": "Look closely at every animal on the BIRD sheet. Look at their bodies.",
-     "kid": "Look at the BIRD sheet. Find what the birds share.",
+     "do": "Look at the two sheets together. Give your child time to look at the birds before answering.",
+     "say": "Look at every bird on this sheet. Some fly, some swim and some only run. What do they all have?",
+     "kid": "Count your beans to see who won. Then look at all the cards on the BIRD sheet. Two of these birds can't fly at all. Which two? And what is the one thing you can see on every bird's body?",
      "check": {
       "t": "mcq",
-      "q": "What do all the cards on the BIRD sheet have?",
+      "q": "What do all the animals on the BIRD sheet have?",
       "options": [
        "Fur",
        "Feathers",
        "Teeth"
       ],
       "a": 1,
-      "why": "Every bird has feathers, even a hen who can hardly fly, and an ostrich and a penguin who cannot fly at all. A bat has fur, so a bat is not a bird."
-     }
+      "why": "Every bird has feathers, even a hen who hardly flies, and an ostrich and a penguin who can't fly at all. A bat has fur, so a bat is not a bird. And no bird has teeth."
+     },
+     "after": "The ostrich and the penguin can't fly at all, and the hen only flaps a little way, but all of them have feathers. The bat, the butterfly and the housefly can fly, and none of them has a single feather. So flying doesn't tell us who is a bird."
     }
    ]
   },
@@ -503,7 +868,7 @@
    "title": "Danger Call: a running and freezing game",
    "mins": 10,
    "players": "2 or more players",
-   "context": "This is a moving game about alarm calls. Players are birds pecking for food. When the lookout bird gives the danger call, every bird flies to safety or freezes. You will find out why a bird needs a different call for each danger.",
+   "context": "You are birds picking up seeds. One player is the lookout, the bird who watches for danger while the others eat. When the lookout calls, you have to do the right thing at once. You will find out why one danger call is not enough.",
    "printables": [
     {
      "kind": "cards",
@@ -511,7 +876,7 @@
      "items": [
       {
        "f": "Danger! A cat!",
-       "b": "Call 'pit-pit-pit-pit' fast. Birds fly to the safe place.",
+       "b": "Call \"pit-pit-pit-pit\", fast. The birds go to the tree.",
        "img": {
         "src": "media/cards/birds-L1-g2-0-00.jpg",
         "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
@@ -520,7 +885,7 @@
       },
       {
        "f": "Danger! A hawk above!",
-       "b": "Call one long 'seeee'. Birds freeze and stay still.",
+       "b": "Call one long, thin \"seeee\". The birds stop and don't move at all.",
        "img": {
         "src": "media/cards/birds-L1-g2-0-01.jpg",
         "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
@@ -529,7 +894,7 @@
       },
       {
        "f": "Food here!",
-       "b": "Call 'chuk-chuk'. Birds come to the lookout.",
+       "b": "Call \"chuk-chuk\". The birds come to you.",
        "img": {
         "src": "media/cards/birds-L1-g2-0-02.jpg",
         "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
@@ -544,11 +909,11 @@
       },
       {
        "f": "Where are you?",
-       "b": "Call 'kaa'. Every bird calls 'kaa' back."
+       "b": "Call \"kaa\". Every bird calls \"kaa\" back."
       },
       {
        "f": "All safe now",
-       "b": "Sing a long, happy tune. Birds go back to pecking.",
+       "b": "Sing a long, happy tune. The birds go back to the seeds.",
        "img": {
         "src": "media/cards/birds-L1-g2-0-04.jpg",
         "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
@@ -557,7 +922,7 @@
       },
       {
        "f": "Feed me!",
-       "b": "Call 'cheep cheep'. The nearest bird brings you a paper scrap as a pretend worm.",
+       "b": "Call \"cheep cheep\". The nearest bird brings you a paper scrap, as if it were a worm.",
        "img": {
         "src": "media/cards/birds-L1-g2-0-05.jpg",
         "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
@@ -574,75 +939,71 @@
     }
    ],
    "rules": [
-    "Choose a safe place, like the sofa or a mat. This is the tree.",
-    "Tear newspaper into small scraps and scatter them on the floor. These are the seeds.",
-    "One player is the lookout bird. The others are birds, pecking up seeds with two fingers. With only two players, there is one lookout and one bird.",
-    "The lookout picks a call card and makes that call. The other birds do what the call means.",
-    "A bird who does the wrong thing says 'oops' and tries again at the next call.",
-    "Each lookout makes three calls, then passes the cards to the next player. Play until every player has been the lookout once."
+    "Choose a safe place, like a sofa or a mat. This is the tree. Move chairs and sharp things out of the way.",
+    "Tear a sheet of newspaper into small scraps and scatter them on the floor. These are the seeds. Play with bare feet, because socks and paper slip.",
+    "One player is the lookout. The others are birds, and pick up seeds with two fingers, like a beak. With two players there is one lookout and one bird.",
+    "The lookout takes a call card, doesn't show it, and makes that call. The birds do what the call means.",
+    "A bird who does the wrong thing says \"oops\" and goes on playing. Nobody is out.",
+    "Each lookout makes three calls and then gives the cards to the next player. The game ends when everyone has been the lookout once. Nobody loses this game: you win together if all the birds did the right thing for the last three calls."
    ],
    "setup": [
     {
-     "art": "Children crouching on a floor pecking paper scraps with two fingers, with a sofa marked as the tree.",
-     "caption": "1. Scatter paper seeds. The sofa is the tree."
+     "art": "Three children picking up paper scraps with two fingers, with a sofa as the tree.",
+     "caption": "Scatter the paper seeds. The sofa is the tree."
     },
     {
-     "art": "A girl holding a call card and calling, while the other children run to the sofa.",
-     "caption": "2. The lookout calls. The birds fly or freeze."
+     "art": "A lookout holds a call card and calls while the birds listen.",
+     "caption": "The lookout calls, and the birds do what the call means."
+    },
+    {
+     "art": "A small bird on a branch in the middle, a cat on the ground below and a hawk in the sky above.",
+     "caption": "The small bird is in the middle. Where is the cat, and where is the hawk?"
     }
    ],
    "flow": [
     {
      "id": "s1",
      "mins": 2,
-     "do": "1. Tear a sheet of newspaper into small scraps and scatter them. 2. Choose the tree. 3. Read the call cards aloud together.",
-     "say": "Each card has a call and a job for the birds. Read each one, then practise the sound.",
-     "kid": "Practise each call sound. Remember what the birds must do.",
-     "parent": "These calls are made-up sounds for the game. Real alarm calls differ between kinds of birds, but many small birds do use one call for a danger on the ground and another for a hawk in the sky."
+     "do": "1. Tear a sheet of newspaper into small scraps and scatter them. 2. Choose the tree. 3. Read the six call cards aloud and practise each sound.",
+     "say": "Each card has a call, and something the birds must do. Let's try them all once.",
+     "kid": "There are six cards. A grown-up reads each one. Make the sound yourself, and then do what the birds must do when they hear it. Do all six, so that you remember them in the game.",
+     "parent": "These sounds are made up for the game. Real alarm calls are different for each kind of bird, but many small birds do use one call for a danger on the ground and another for a hawk in the sky.",
+     "know": "A hawk is a big bird who hunts smaller birds from the sky. A cat hunts them on the ground."
     },
     {
      "id": "s2",
      "mins": 6,
-     "do": "Play. The grown-up is the first lookout, then the others take turns. Each lookout makes three calls.",
-     "say": "Peck, peck, peck. Listen for the lookout's call.",
-     "kid": "Peck the seeds. Listen for the lookout's call. Then act fast.",
-     "ask": [
-      {
-       "q": "Why did you freeze for the hawk call but run for the cat call?",
-       "good": [
-        "Staying still hides me from a hawk above.",
-        "Going up the tree keeps me away from a cat on the ground."
-       ]
-      }
-     ]
+     "do": "Play. A grown-up is the first lookout, then the others take turns. Each lookout makes three calls.",
+     "say": "Pick up your seeds and keep listening for the lookout.",
+     "kid": "Pick up paper seeds with two fingers and listen. When the lookout calls, do what that call means. Go quickly to the tree, but don't push. After three calls, the next player is the lookout."
     },
     {
      "id": "s3",
      "mins": 2,
-     "do": "Sit down together. Ask why a bird needs more than one danger call.",
-     "say": "Think about where a cat is, and where a hawk is. Would the same hiding place work for both?",
-     "kid": "Where is a cat? Where is a hawk?",
+     "do": "Sit down together and talk about the two danger calls.",
+     "say": "Think about where a cat is, and where a hawk is.",
+     "kid": "For the cat call you went to the tree, and for the hawk call you stood still. Think about where each hunter is. What would happen if a bird flew up when a hawk is in the sky?",
      "check": {
       "t": "mcq",
       "q": "Why do birds need more than one danger call?",
       "options": [
-       "Each danger needs a different thing to do",
+       "For each danger they must do a different thing",
        "Birds like to make noise",
        "Birds forget the first call"
       ],
       "a": 0,
-      "why": "A cat is on the ground, so birds fly up. A hawk is in the sky, so birds keep still. The call tells the other birds which thing to do."
+      "why": "A cat is on the ground, so the birds fly up. A hawk is in the sky, so they keep still. The call tells the others which of the two to do."
      },
      "ask": [
       {
-       "q": "What should a bird do when a cat is near? What about a hawk?",
+       "q": "What should a bird do when a cat is near, and what when a hawk is near?",
        "good": [
-        "A cat is on the ground, so birds fly up to the tree.",
-        "A hawk is in the sky, so birds keep still and hide.",
-        "Each danger needs a different thing to do."
+        "A cat is on the ground, so go up into the tree.",
+        "A hawk is in the sky, so stay still and hide."
        ]
       }
-     ]
+     ],
+     "after": "A hawk quickly sees anyone who moves, so a small bird who keeps still under the leaves is safer. But keeping still doesn't help much when a cat is coming on the ground, and then it's better to fly up. So two different calls are useful, because the birds know at once what to do."
     }
    ]
   }
@@ -653,10 +1014,10 @@
    "title": "A Bean for Every Call: when do birds call most?",
    "mins": 30,
    "days": 1,
-   "context": "In this experiment you sit at a window for 5 minutes at three times of one day: early morning, afternoon and evening. Each time you hear a bird call, you drop one bean into a cup. At the end you compare the three cups. You will find out when the birds call most.",
+   "context": "You sit at the same window three times in one day: early in the morning, in the afternoon and in the evening. Each time you listen for 5 minutes and drop one bean into a cup for every bird call. Then you compare the three cups and see when the birds outside your home call the most.",
    "question": "When do the birds outside our window call most: in the early morning, in the afternoon or in the evening?",
-   "predict": "Guess first. Which cup will have the most beans: morning, afternoon or evening? Why do you think so?",
-   "fair_test": "We listen at the same window each time, for the same 5 minutes, with the TV and music off. The same person drops the beans. One bean means one call, or one burst of calls when they come too fast.",
+   "predict": "Guess first. Which cup will have the most beans: Morning, Afternoon or Evening? Why do you think so?",
+   "fair_test": "Only the time of day changes. Everything else stays the same: the same window, 5 minutes each time, the same person dropping the beans, and the TV and music off. Otherwise you couldn't tell whether the birds were quieter or you just didn't hear them.",
    "results_table": [
     "Time",
     "Beans in the cup",
@@ -669,7 +1030,7 @@
      "qty": 3
     },
     {
-     "item": "dried beans such as rajma or chana, or buttons (about 70 beans in all)",
+     "item": "dried beans such as rajma or chana, or buttons (about 100)",
      "qty": "2 handfuls"
     },
     {
@@ -681,7 +1042,7 @@
      "qty": 1
     }
    ],
-   "safety": "A grown-up stays with the child at an open window or on the balcony. Keep the beans away from babies and toddlers, who could choke on them.",
+   "safety": "A grown-up stays with the child at an open window or on the balcony, and nobody leans out. Keep the beans away from babies and toddlers, who could choke on them, and don't put them in your nose, ears or mouth.",
    "schedule": [
     {
      "day": 1,
@@ -699,10 +1060,10 @@
      "what": "Evening, about an hour before dark: listen for 5 minutes, then line up the beans and compare."
     }
    ],
-   "record": "Line up the beans from each cup and take a photo, or draw the three lines. Then fill in the table with a grown-up: the beans in each cup, the birds you heard, and whether one bird answered another.",
+   "record": "Lay the beans from each cup in a line and take a photo, or draw the three lines. Then fill in the table with a grown-up: how many beans, which birds you heard, and whether one bird answered another.",
    "example_chart": {
     "type": "table",
-    "title": "Made-up example results from a flat in Chennai",
+    "title": "How to fill in a row (made-up, for a day in a park)",
     "cols": [
      "Time",
      "Beans",
@@ -711,46 +1072,46 @@
     ],
     "rows": [
      [
-      "Morning",
-      "38",
-      "Crow, myna, koel, bulbul",
-      "Yes, the koels called back and forth"
-     ],
-     [
-      "Afternoon",
-      "7",
-      "Crow, pigeon",
-      "One crow answered another"
-     ],
-     [
-      "Evening",
-      "24",
-      "Crow, myna, parakeets",
-      "Yes, many crows together"
+      "In the park",
+      "15",
+      "Crow, myna",
+      "Yes, one crow called and another called back"
      ]
     ]
    },
    "setup": [
     {
-     "art": "Three labelled steel cups on a window sill: Morning, Afternoon, Evening, with a small heap of rajma beans.",
-     "caption": "1. Label three cups. Put a heap of beans beside them."
+     "art": "Three steel cups labelled morning, afternoon and evening, with a heap of beans.",
+     "caption": "Three cups with labels, and a heap of beans."
     },
     {
-     "art": "A girl at an open window with her eyes half closed, dropping a bean into a cup while a grown-up watches a phone timer.",
-     "caption": "2. For 5 minutes, drop one bean for every bird call."
+     "art": "A hand dropping a bean into a cup at a window, and a phone timer.",
+     "caption": "One bean for every bird call, for 5 minutes."
     },
     {
-     "art": "Three lines of beans on a table, one long, one short and one in between, under the three cups.",
-     "caption": "3. Line up the beans from each cup and compare."
+     "art": "The same window with the sun high, a cup labelled afternoon and a timer for 5 minutes.",
+     "caption": "Afternoon: the same window, 5 minutes again."
+    },
+    {
+     "art": "The same window with the sun low and orange, a cup labelled evening and a timer for 5 minutes.",
+     "caption": "Evening: the same window, 5 minutes again."
+    },
+    {
+     "art": "Three rows marked morning, afternoon and evening. Two beans lie at the start of each row, with an arrow to go on.",
+     "caption": "Start all three lines at the same edge, and go on till each cup is empty."
+    },
+    {
+     "art": "An empty table with a row for morning, afternoon and evening and columns for beans, birds and answers.",
+     "caption": "Fill in one row for each cup."
     }
    ],
    "flow": [
     {
      "id": "s1",
      "mins": 3,
-     "do": "1. Label the three cups Morning, Afternoon and Evening. 2. Show your child the beans. 3. Ask for a guess and a reason. 4. Write the guess down.",
-     "say": "We will listen three times today: morning, afternoon and evening. Each bird call is one bean.",
-     "kid": "Pick the cup you think will get the most beans.",
+     "do": "1. Label the three cups Morning, Afternoon and Evening. 2. Put the beans beside them. 3. Ask for a guess and a reason, and write both on a slip of paper.",
+     "say": "We'll listen three times today. Which cup do you think will get the most beans?",
+     "kid": "Put three cups in a row: one for the morning, one for the afternoon and one for the evening. Today you will listen to birds at each of these times, and every time you hear a bird call, you drop one bean into the cup. Which cup do you think will have the most beans in the end? A grown-up writes your guess on a slip of paper, and you put it under that cup.",
      "ask": [
       {
        "q": "Why do you think that cup will get the most beans?",
@@ -761,14 +1122,14 @@
        ]
       }
      ],
-     "parent": "Write the guess and the reason on a slip of paper and put it under the cup. Don't say what usually happens."
+     "parent": "Don't say what usually happens, so that it stays a real guess. Keep a cup's beans in it until the evening."
     },
     {
      "id": "s2",
      "mins": 6,
-     "do": "1. Early morning, within an hour after sunrise, sit at the window. 2. Start a 5-minute timer. 3. Your child drops one bean in the Morning cup for every call. 4. Whisper the bird's name if you know it.",
-     "say": "Shh. Every time you hear a bird, drop a bean in the cup.",
-     "kid": "Listen. Drop one bean in the Morning cup each time a bird calls.",
+     "do": "1. Early in the morning, within an hour after sunrise, sit at the window. 2. Start a 5-minute timer. 3. Your child drops one bean in the Morning cup for every call. 4. Say the bird's name softly if you know it.",
+     "say": "Now we'll be very quiet. Every time you hear a bird, drop one bean in.",
+     "kid": "Sit at the window early in the morning and ask a grown-up to set a timer for 5 minutes. Keep quiet and listen. Each time you hear a bird call, drop one bean into the Morning cup. If the calls come too fast to count, drop one bean for each bunch of calls.",
      "ask": [
       {
        "q": "Did one bird call, and then another bird answer?",
@@ -778,85 +1139,89 @@
        ]
       }
      ],
-     "parent": "If calls come too fast, drop one bean for each burst of calls. Crows, mynas, pigeons, bulbuls, sparrows, parakeets and, in the hot months, koels are the usual voices. Count only sounds you are sure are birds."
+     "parent": "You may hear crows, mynas, pigeons, bulbuls, sparrows, parakeets and, in the hot months, koels. Count only the sounds you are sure are birds. Use the one-bean-for-a-bunch rule all three times if you use it once."
     },
     {
      "id": "s3",
      "mins": 6,
-     "do": "In the afternoon, between 1 and 3 o'clock, do the same at the same window with the Afternoon cup.",
-     "say": "Same window, same 5 minutes. Drop a bean for each call, just like this morning.",
-     "kid": "Sit at the same window for 5 minutes. Drop one bean in the Afternoon cup for each bird call.",
+     "do": "Between 1 and 3 o'clock, do the same at the same window with the Afternoon cup.",
+     "say": "Same window, same 5 minutes. One bean for each call, like this morning.",
+     "kid": "After lunch, between 1 and 3 o'clock, sit at the same window again for 5 minutes. Drop one bean into the Afternoon cup for each bird call, just as you did in the morning.",
      "ask": [
       {
-       "q": "Is it louder or quieter than the morning?",
+       "q": "Is it louder or quieter than in the morning?",
        "good": [
-        "Quieter.",
-        "Only a crow and a pigeon."
+        "It is quieter.",
+        "I heard only a crow and a pigeon.",
+        "It is about the same."
        ]
       }
      ],
-     "parent": "Afternoons are often quiet, especially in hot weather, when many birds rest in the shade."
+     "parent": "If you hear very few calls, or none, leave the cup nearly empty. That is a result too.",
+     "after": "In hot weather many birds rest in the shade in the afternoon, so it is often quiet then. On a cool or cloudy day it may not be."
     },
     {
      "id": "s4",
      "mins": 6,
-     "do": "About an hour before dark, listen again with the Evening cup.",
-     "say": "This is the last time we listen. Listen for birds going home to sleep. Are they calling together?",
-     "kid": "Listen one last time. Drop one bean in the Evening cup for each bird call.",
-     "parent": "In many Indian cities, crows, mynas and parakeets gather noisily in big trees before dark. Your evening cup may be fuller than you expect."
+     "do": "About an hour before dark, listen again at the same window with the Evening cup.",
+     "say": "This is the last time. Are any birds calling together?",
+     "kid": "About an hour before it gets dark, sit at the same window for the last 5 minutes. Drop one bean into the Evening cup for each bird call.",
+     "after": "In many Indian cities crows, mynas and parakeets come together in big trees before dark, and they are very noisy while they settle down to sleep."
     },
     {
      "id": "s5",
      "mins": 6,
-     "do": "1. Tip each cup out. 2. Help your child lay the beans from each cup in a straight line, side by side. 3. Count each line together.",
-     "say": "Tip out each cup. Put the beans in a straight line, one line for each cup.",
-     "kid": "Make one line of beans for each cup. Count each line.",
+     "do": "1. Tip out one cup at a time. 2. Help your child lay each cup's beans in a straight line, starting all three lines at the same edge. 3. Count each line together.",
+     "say": "Let's make one line of beans for each cup and see which line is the longest.",
+     "kid": "Tip out the Morning cup and lay its beans in a straight line, each bean touching the next one. Do the same for the Afternoon cup and the Evening cup, and start all three lines at the same edge. The longest line is the time with the most calls. Count the beans in each line too.",
      "ask": [
       {
        "q": "Which time had the most calls?",
        "good": [
-        "The morning. That line is the longest.",
-        "The evening had more than the afternoon."
+        "The line for the morning is the longest.",
+        "The evening had the most."
        ]
       },
       {
        "q": "Was your guess right?",
        "good": [
-        "Yes, I guessed morning.",
-        "No, I thought evening."
+        "Yes, I guessed that one.",
+        "No, I thought it would be another one."
        ]
       }
      ],
-     "parent": "Lining up the beans makes a picture graph your child can see at a glance. In most homes the morning line is longest. If your result is different, that is a real result. Talk about why: rain, traffic or a tree nearby can change the result."
+     "parent": "The lines make a graph your child can read at a glance. In many homes the morning line is the longest. If yours is different, it's still a real result, and you can talk about what was different: rain, traffic, or a big tree nearby."
     },
     {
      "id": "s6",
      "mins": 3,
-     "do": "Ask your child to say what they found, what they saw and why they think it happened.",
+     "do": "Ask your child what the three lines showed, and why they think it happened. Fill in the table together.",
      "say": "Tell me what the three lines of beans showed.",
-     "kid": "Tell your grown-up what the three lines showed.",
+     "kid": "Tell your grown-up which time had the most calls and which had the fewest. Why do you think it was like that? Then fill in the table together: the beans, the birds you heard, and whether one bird answered another.",
      "ask": [
       {
-       "q": "Why do you think the birds called most at that time?",
+       "q": "Why do you think the birds called the most at that time?",
        "good": [
-        "To say \"I am here\".",
-        "To find their friends after the night."
+        "They were telling the others \"I'm here\".",
+        "It wasn't hot then.",
+        "They were all coming to one tree to sleep."
        ]
       }
      ],
-     "think": "You may have heard one bird call and another answer. What might they have been saying to each other?",
+     "think": "If you heard one bird call and another one answer, what might they have been saying to each other?",
      "check": {
       "t": "mcq",
-      "q": "When do most birds call the most?",
+      "q": "People have counted bird calls in many places. When do most birds call the most?",
       "options": [
-       "Early morning",
+       "In the early morning",
        "In the hot afternoon",
        "In the middle of the night"
       ],
       "a": 0,
-      "why": "Most birds call and sing most around sunrise. Scientists call this the dawn chorus. Some city birds are noisy in the evening too."
+      "why": "Most birds call and sing the most around sunrise. Your own window can be different, because some city birds are very loud in the evening too."
      },
-     "parent": "Nobody can be sure what each call means. Good answers are 'Where are you?', 'I am here' or 'Danger'. Any answer that treats the call as a message is a good one."
+     "parent": "Nobody can be sure what each call means. \"Where are you?\", \"I'm here\" and \"danger\" are all good answers, because they treat the call as a message.",
+     "after": "Most kinds of birds call and sing the most around sunrise, all over the world. People who watch birds call this the dawn chorus. Scientists have some ideas about why, but nobody is sure yet."
     }
    ],
    "art": "A tidy flat-lay on a plain table of everything for \"A Bean for Every Call: when do birds call most?\": 3 steel cups or katoris, dried beans such as rajma or chana, phone or clock, window that opens. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
@@ -865,13 +1230,13 @@
  "activities": [
   {
    "id": "a1",
-   "title": "A Feather Up Close: unzip it and zip it back",
+   "title": "A Feather Up Close: open a gap and close it",
    "mins": 10,
    "days": 1,
-   "context": "In this activity you look closely at a real feather. You pull the strands apart and stroke them back together, the way a bird mends a feather with the beak. You will find out how a feather holds together. Do this if you have a feather.",
+   "context": "You look closely at a real feather and feel its parts. Then you pull a gap into it and try to close the gap again, as a bird does with her beak. You need a real feather for this.",
    "materials": [
     {
-     "item": "a clean feather, such as a craft feather from a stationery shop",
+     "item": "a clean feather: a pigeon's or crow's wing feather from the ground, washed by a grown-up, or a craft feather from a stationery shop",
      "qty": 1
     },
     {
@@ -880,39 +1245,44 @@
      "buy": "b-a-magnifying-glass"
     }
    ],
-   "safety": "A feather found outside can carry germs. Use a craft feather, or ask a grown-up to wash a found feather in soapy water and dry it. Wash your hands afterwards.",
+   "safety": "A feather from outside can carry germs, so let a grown-up wash it in soapy water and dry it first, and never take one from a sick or dead bird. Wash your hands afterwards. Keep the feather away from your eyes and mouth.",
    "schedule": [
     {
      "day": 1,
      "mins": 10,
-     "what": "Look at a feather. Unzip the strands, zip them back, and blow on the fluffy part."
+     "what": "Feel the three parts of a feather, open a gap and close it, and blow on the fluffy part."
     }
    ],
-   "record": "Tell your grown-up the three parts you found: the stiff middle, the soft strands and the fluffy bit. Or draw the feather and name its parts. A photo of your feather also works.",
+   "record": "Show your grown-up the stiff middle, the soft strands and the fluffy part. Or draw your feather and write the three names next to it. A photo is fine too.",
    "setup": [
     {
-     "art": "A child's fingers gently pulling apart the strands of a grey feather to make a gap.",
-     "caption": "1. Gently pull two strands apart to make a gap."
+     "art": "A feather with the stiff stem, the soft strands and the fluffy part labelled.",
+     "caption": "Feel these three parts."
     },
     {
-     "art": "A child's fingers stroking the feather from the stem to the tip, closing the gap.",
-     "caption": "2. Stroke from the stem to the tip. The gap closes."
+     "art": "A feather with a gap in the strands and an arrow from the stem out to the edge.",
+     "caption": "Stroke along the strands, from the stem out to the edge."
+    },
+    {
+     "art": "The fluffy part of a feather with lines of air blowing on it.",
+     "caption": "Blow gently on the fluffy part."
     }
    ],
    "flow": [
     {
      "id": "s1",
      "mins": 3,
-     "do": "Give your child the feather. Ask them to touch the stiff middle and the soft strands, and the fluffy part at the bottom.",
+     "do": "Give your child the feather. Ask them to feel the stiff middle, the soft strands on both sides, and the fluffy part near the bottom.",
      "say": "This feather has three parts. Feel each one and tell me what it is like.",
-     "kid": "Feel the feather. Find the stiff part, the soft part, the fluffy part."
+     "kid": "Hold the feather at the bottom. Feel the stiff stem in the middle. Now feel the soft strands that grow out on both sides of it. Near the bottom there may be a fluffy part too. Which part is the strongest, and which is the softest?",
+     "parent": "Some craft feathers are trimmed and have no fluffy part. Then look at a picture of one, or use a pigeon's feather."
     },
     {
      "id": "s2",
      "mins": 4,
-     "do": "1. Gently pull two strands apart to make a gap. 2. Ask your child to guess if the gap can be closed. 3. Stroke from the stem to the tip.",
-     "say": "I have made a gap. Do you think we can close it?",
-     "kid": "Pull two strands apart to make a gap. Then stroke the feather gently from the stem to the tip.",
+     "do": "1. Your child gently pulls two strands apart to make a gap. 2. Ask for a guess: can the gap be closed without glue? 3. Your child strokes the feather from the stem out to the edge, along the strands, a few times.",
+     "say": "There's a gap now. Do you think we can close it without glue?",
+     "kid": "Pull two strands gently apart, so that you get a gap. Guess: can you close it without glue? Now hold the two sides together between your finger and thumb, and stroke along the strands, from the stem out to the edge. Do it three or four times and look at the gap.",
      "ask": [
       {
        "q": "What happened to the gap?",
@@ -922,14 +1292,15 @@
        ]
       }
      ],
-     "parent": "Each strand has tiny hooks along the side, too small to see without a strong magnifier. Stroking hooks them together again. Birds do this with their beaks every day. Some craft feathers are cut or glued and zip poorly. A pigeon or crow feather picked up from the ground works best, once a grown-up has washed it in soapy water and dried it."
+     "parent": "Some craft feathers are cut or glued and won't close well. A washed pigeon or crow feather works best.",
+     "after": "Each strand has tiny hooks along its side, too small to see without a strong magnifier. When you stroke the strands, the hooks of one strand catch on to the next one again. A bird does this every day by pulling her feathers through her beak."
     },
     {
      "id": "s3",
      "mins": 3,
-     "do": "Hold the feather by the stem and blow gently on the fluffy part at the bottom.",
-     "say": "Blow on the fluffy part. Watch how it moves.",
-     "kid": "Blow on the fluffy part. Feel how soft it is.",
+     "do": "Hold the feather by the stem and let your child blow gently on the fluffy part. Then rest the fluffy part on the back of their hand.",
+     "say": "Blow on the fluffy part and watch how it moves.",
+     "kid": "Blow gently on the fluffy part near the bottom. Then lay it on the back of your hand for a little while. How does it feel?",
      "ask": [
       {
        "q": "Why do birds have fluffy feathers?",
@@ -939,8 +1310,8 @@
        ]
       }
      ],
-     "think": "A pigeon fluffs up her feathers on a cold morning. What is she doing, and why?",
-     "parent": "She is holding warm air close to her skin, to keep warm. The fluffed-up feathers trap the warm air, like the soft fluff you just blew on."
+     "think": "A pigeon lifts up her feathers on a cold morning and looks like a ball. What is she doing, and why?",
+     "after": "The fluff holds a little air and keeps it from moving away. The bird's body warms this air, so she has something like a warm blanket next to her skin. On a cold morning a pigeon lifts her feathers so that even more warm air fits in between."
     }
    ],
    "art": "A tidy flat-lay on a plain table of everything for \"A Feather Up Close: unzip it and zip it back\": clean feather, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
@@ -950,14 +1321,14 @@
    "title": "Be a Sunbird: reach the juice at the bottom",
    "mins": 10,
    "days": 1,
-   "context": "In this activity you try to drink juice from the bottom of a tall, narrow bottle, the way a sunbird reaches the sweet juice deep inside a flower. You will find out why a sunbird's beak is long and thin.",
+   "context": "There is a little juice at the bottom of a tall, narrow bottle, and you are not allowed to tip the bottle. A sunbird has the same problem with a flower, where the sweet juice is deep inside. What will help you to get at it?",
    "materials": [
     {
-     "item": "a tall, narrow bottle or a tall glass",
+     "item": "a clean, tall, narrow bottle, a little shorter than your straw (a small juice bottle is good)",
      "qty": 1
     },
     {
-     "item": "a little juice or water, about 2 spoons",
+     "item": "juice or water, about 2 big spoons",
      "qty": 1
     },
     {
@@ -973,27 +1344,31 @@
     {
      "day": 1,
      "mins": 10,
-     "what": "Try to reach the juice with your tongue, a spoon and a straw."
+     "what": "Try to get the juice out of a tall bottle without tipping it."
     }
    ],
-   "record": "Tell your grown-up how a sunbird's beak is like a straw. Or draw a sunbird with a long, curved beak reaching into a flower.",
+   "record": "Tell your grown-up how a sunbird's beak is like a straw, and how it is different. Or draw a sunbird with a long, curved beak in a flower.",
    "setup": [
     {
-     "art": "A tall narrow bottle with a little orange juice at the bottom, next to a spoon and a straw.",
-     "caption": "1. Pour a little juice into the bottom of a tall bottle."
+     "art": "A tall narrow bottle with a little juice at the bottom, a spoon and a straw.",
+     "caption": "A little juice at the bottom of a tall bottle."
     },
     {
-     "art": "A child sipping the juice through a straw from the bottle.",
-     "caption": "2. Try the spoon. Then try the straw, like a long beak."
+     "art": "A child trying the straw in the bottle.",
+     "caption": "Keep the bottle standing. Try the spoon, then the straw."
+    },
+    {
+     "art": "A cut-open flower with nectar deep inside, and a question mark above it.",
+     "caption": "The flower is drawn cut open. The nectar is right at the bottom."
     }
    ],
    "flow": [
     {
      "id": "s1",
      "mins": 3,
-     "do": "Pour about 2 spoons of juice into the bottle. Ask your child how they could drink it without tipping the bottle.",
-     "say": "The juice is at the very bottom of the bottle. We must not tip the bottle.",
-     "kid": "Look at the juice at the bottom. Think of ways to reach it.",
+     "do": "Check that the straw is a little longer than the bottle. Pour about 2 big spoons of juice into the bottle. Ask how your child could drink it without tipping the bottle.",
+     "say": "The juice is right at the bottom, and we can't tip the bottle. What could you do?",
+     "kid": "Put 2 big spoons of juice into a tall, narrow bottle. You may not tip the bottle or turn it over. How could you get the juice into your mouth? Say all the ways you can think of.",
      "ask": [
       {
        "q": "How can you reach the juice without tipping the bottle?",
@@ -1008,26 +1383,28 @@
     {
      "id": "s2",
      "mins": 5,
-     "do": "Let your child try a spoon first, then the straw.",
-     "say": "Try the spoon first. Does it reach? Now try the straw.",
-     "kid": "Which one reaches the juice?",
+     "do": "Let your child try the spoon and then the straw. No tongue or fingers go into the bottle.",
+     "say": "Try the spoon first, and then the straw.",
+     "kid": "Keep the bottle standing on the table. Look how far down the juice is. Could your tongue reach it? Don't try, because a tongue or a finger can get stuck in a bottle. Now try to get the juice with the spoon, and then with the straw. Which one works?",
      "ask": [
       {
-       "q": "Why did the straw work?",
+       "q": "Why did that one work, and not the others?",
        "good": [
-        "It is long and thin.",
-        "It reaches the bottom."
+        "The straw is long and thin.",
+        "The straw goes all the way down.",
+        "The spoon is too wide to go in."
        ]
       }
      ],
-     "parent": "A teaspoon should not reach the juice. If it does, use a taller, narrower bottle."
+     "parent": "The spoon should not be able to bring up the juice. If it does, use a taller, narrower bottle.",
+     "after": "The juice is far down, and the opening is narrow. So you need something long and thin. Your tongue is too short, and the spoon is too wide or can't scoop at the bottom."
     },
     {
      "id": "s3",
      "mins": 2,
-     "do": "Tell your child about the sunbird: she has a long, thin, curved beak and sips nectar from deep inside flowers. Ask how her beak is like the straw.",
-     "say": "A sunbird has a long, thin, curved beak. A flower keeps its sweet juice, called nectar, deep inside. Think about the straw.",
-     "kid": "Think about the straw and the bottle. Now think about the flower.",
+     "do": "Tell your child about the sunbird, and ask what kind of beak would work best for her food.",
+     "say": "A sunbird drinks nectar, the sweet juice deep inside a flower. What kind of beak would she need?",
+     "kid": "A sunbird drinks nectar, the sweet juice that a flower keeps deep inside. Think of the flower as your bottle. What kind of beak would a bird need to get at the nectar?",
      "check": {
       "t": "mcq",
       "q": "Which beak is best for sipping nectar deep inside a flower?",
@@ -1037,18 +1414,20 @@
        "Hooked"
       ],
       "a": 1,
-      "why": "A long, thin, curved beak reaches deep into a flower, like the straw reached the bottom of the bottle. A short, thick beak is for cracking seeds."
-     }
+      "why": "A long, thin beak goes deep into a flower, as your straw went to the bottom of the bottle. A short, thick beak is good for cracking seeds, and a hooked one for nuts and hard fruit."
+     },
+     "after": "A sunbird's beak is long, thin and curved, so it goes deep into the flower. But it isn't quite a straw. Inside the beak the sunbird has a long tongue shaped like a tube, and sucks the nectar up through the tongue."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Be a Sunbird: reach the juice at the bottom\": tall, little juice or water, drinking straw, spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A tidy flat-lay on a plain table of everything for \"Be a Sunbird: reach the juice at the bottom\": tall, little juice or water, drinking straw, spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly.",
+   "safety": "Use a clean bottle and a straw that only you drink from. Sit down while you drink, and don't walk or run with a straw in your mouth, because it can hurt you if you fall."
   },
   {
    "id": "a3",
    "title": "Bird Café: what is good for birds, and what is not?",
    "mins": 15,
    "days": 2,
-   "context": "In this activity you sort kitchen foods into good and bad for birds. Then you put out a bowl of water and a few grains, and check the next day who came. You will find out which foods are safe for birds.",
+   "context": "You sort some food from your kitchen into good and not good for birds. Then you put out a dish of water and a pinch of grain, and look the next day to see who came.",
    "materials": [
     {
      "item": "a shallow bowl, such as a clay saucer or a steel plate with a rim",
@@ -1067,37 +1446,41 @@
      "qty": 1
     }
    ],
-   "safety": "A grown-up places the bowl, inside the balcony railing or on a sill with a grill. Never lean out of a window.",
+   "safety": "A grown-up puts the dish in its place, inside the balcony railing or on a sill with a grill, because leaning out of a window is dangerous. Wash your hands after you touch the dish, the old grain or droppings. Don't touch a bird who is ill or dead.",
    "schedule": [
     {
      "day": 1,
      "mins": 10,
-     "what": "Sort the foods. Put out a shallow bowl of water and a pinch of grains."
+     "what": "Sort the food. Put out a shallow dish of water and a pinch of grain."
     },
     {
      "day": 2,
      "mins": 5,
-     "what": "Check the bowl and grains. Change the water. Who came?"
+     "what": "Look at the dish and the grain. Did anyone come? Change the water."
     }
    ],
-   "record": "Take a photo of your bird café, or draw the café. Tell your grown-up who came, or what sign you saw, like a feather or droppings.",
+   "record": "Take a photo of your bird café, or draw it. Tell your grown-up who came, or what the birds left behind, like a feather or droppings.",
    "setup": [
     {
-     "art": "Kitchen foods on a table in two groups: rice, banana and bajra on a green paper, a chip, a biscuit and salt on a red paper.",
-     "caption": "1. Sort the foods: good for birds, or not."
+     "art": "Two papers, GOOD and NOT GOOD for birds, and five foods waiting in front of them.",
+     "caption": "Five foods to sort. Which paper does each one go on?"
     },
     {
-     "art": "A shallow clay saucer of water and a few grains on a balcony floor inside the railing.",
-     "caption": "2. Put out water and a pinch of grains."
+     "art": "A shallow clay dish of water and a few grains on a balcony floor inside the railing.",
+     "caption": "Put the water and the grain inside the railing."
+    },
+    {
+     "art": "Old water being tipped out of the dish, then the dish filled again.",
+     "caption": "Tip out the old water, rinse, and fill it with clean water."
     }
    ],
    "flow": [
     {
      "id": "s1",
      "mins": 5,
-     "do": "Put a green paper and a red paper on the table. Your child sorts the foods: green for good for birds, red for not good.",
-     "say": "Look at each food. Is this good for a bird to eat, or could it make a bird ill?",
-     "kid": "Put good bird food on green. Put bad bird food on red.",
+     "do": "Put a green and a red paper on the table. Your child sorts the foods: green for good for birds, red for not good.",
+     "say": "Which of these would be good for a bird, and which could make a bird ill?",
+     "kid": "Put each food on a paper: green if it is good for a bird, and red if it isn't. This will help you: anything salty, sweet, spicy or fried is bad for birds. Plain grain and fruit are fine.",
      "ask": [
       {
        "q": "Why is the chip not good for a bird?",
@@ -1107,33 +1490,35 @@
        ]
       }
      ],
-     "parent": "Grains, plain cooked rice and cut fruit are fine in small amounts. Salty, spicy, sugary and fried foods are not. Biscuits and bread fill a bird up but give little of what a bird needs."
+     "parent": "Grain, plain cooked rice and cut fruit are fine in small amounts. Salty, sweet, spicy and fried food is not. Biscuits and bread fill a bird up but have little of what a bird needs."
     },
     {
      "id": "s2",
      "mins": 5,
-     "do": "Fill the shallow bowl with clean water. Put it and a small pinch of grains where birds can land and you can watch.",
-     "say": "Birds need water every day, to drink and to bathe. Where should we put the bowl?",
-     "kid": "Put the bowl where birds can land. Can you see it from inside?",
-     "adult": true
+     "do": "Fill the shallow dish with clean water, about as deep as a finger is wide. A grown-up puts the dish and a small pinch of grain in the shade, where birds can land and you can watch from inside.",
+     "say": "Birds need water every day, to drink and to bathe. Where shall we put the dish?",
+     "kid": "Pour a little clean water into a shallow dish, only about as deep as your finger is wide. Choose a shady place where a bird can land, where no cat can hide, and where you can watch from inside. A grown-up puts the dish there, with a pinch of grain next to it.",
+     "adult": true,
+     "after": "The water is shallow because a small bird could drown in deep water. It is in the shade so that it stays cool."
     },
     {
      "id": "s3",
      "mins": 5,
-     "do": "Next day, look at the bowl and the grains. Tip out the old water, rinse the bowl and fill it again.",
-     "say": "Look at the bowl. Did anyone come? Are the grains gone?",
-     "kid": "Look for who came. Then help change the water.",
+     "do": "The next day, look at the dish and the grain. Tip out the old water, rinse the dish and fill it again.",
+     "say": "Did anyone come? How can you tell?",
+     "kid": "Look at the dish and the grain. Is some grain gone? Is there a feather, or a dropping? Then tip out the old water, rinse the dish and fill it with clean water. Do this every day, and wash your hands afterwards.",
      "ask": [
       {
-       "q": "Why change the water every day?",
+       "q": "Why do we change the water every day?",
        "good": [
         "So it stays clean.",
-        "So mosquitoes don't lay eggs."
+        "So mosquitoes can't lay eggs in it."
        ]
       }
      ],
-     "parent": "Birds may take a few days to find a new bowl. If no bird comes on day 2, that is still a real result. Keep the bowl out and look again. Mosquitoes can breed in water left for a few days, so change it daily.",
-     "wait": "Come back tomorrow"
+     "parent": "Birds may need a few days to find a new dish. If nobody came on day 2, that's a real result. Keep the dish out and look again. If you can't change the water every day, take the dish in.",
+     "wait": "Come back tomorrow",
+     "after": "Old water gets dirty and can make birds ill. Mosquitoes also lay their eggs in water that stands still for some days, so we never leave it standing."
     }
    ],
    "art": "A tidy flat-lay on a plain table of everything for \"Bird Café: what is good for birds, and what is not?\": shallow bowl, pinch of grains such as broken rice, green paper and a red paper, few kitchen foods. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
@@ -1143,10 +1528,10 @@
    "title": "Build a Nest: with what a bird can find",
    "mins": 20,
    "days": 1,
-   "context": "In this activity you build a nest from things you can find outside, as a bird does. Then you test if it can hold two small eggs. You will find out why birds need soft, strong materials to make a nest.",
+   "context": "You build a nest with the things a bird could find outside, and you use only a clothes peg, because a bird has no hands. Then you test whether the nest can hold two eggs.",
    "materials": [
     {
-     "item": "dry grass, small twigs, thin dry leaves, coconut fibre or old cotton thread (collect what has already fallen on the ground)",
+     "item": "small twigs, dry grass, thin dry leaves, and coconut fibre or old cotton thread (only what has already fallen)",
      "qty": 1
     },
     {
@@ -1158,37 +1543,37 @@
      "qty": 1
     }
    ],
-   "safety": "Only pick up what is already lying on the ground. Never take anything from a real nest, and never go near a nest with eggs or chicks.",
+   "safety": "Pick up only what is already lying on the ground, and wash your hands afterwards. Never take anything from a real nest, and stay away from a nest with eggs or chicks. Small stones and chana are not for babies and toddlers, who could choke on them.",
    "schedule": [
     {
      "day": 1,
      "mins": 20,
-     "what": "Collect nest materials. Build a nest using only the peg as a beak. Test it with two eggs."
+     "what": "Collect things for a nest. Build it using only the peg as a beak. Test it with two eggs."
     }
    ],
-   "record": "Take a photo of your nest with the two eggs inside. Tell your grown-up which material was hardest to use.",
+   "record": "Take a photo of your nest with the two eggs in it. Tell your grown-up what was the hardest thing to do with the peg.",
    "flow": [
     {
      "id": "s1",
      "mins": 6,
-     "do": "Go outside with your child. Collect grass, twigs, leaves and fibre that have already fallen. A bird has no hands, so collect them in a pile.",
-     "say": "A bird must find all her nest materials. What can we find here?",
-     "kid": "Collect things from the ground. Choose soft things and strong things."
+     "do": "Go outside with your child. Collect twigs, grass, leaves and fibre that have already fallen.",
+     "say": "If you were a bird, what would you take for your nest?",
+     "kid": "Collect about two handfuls of things that have already fallen on the ground: thin twigs about as long as your hand, dry grass, thin leaves and soft fibre. Which ones are strong, and which ones are soft?"
     },
     {
      "id": "s2",
      "mins": 9,
-     "do": "Your child holds the peg like a beak and builds the nest with it, not with fingers. Twigs go first, to make a ring. Then grass and fibre go inside, to make a soft cup.",
-     "say": "A bird builds with her beak only. Which things go on the outside? Which go inside?",
-     "kid": "Build a ring of twigs. Make a soft cup inside. Use only the peg.",
-     "parent": "A bird can take hours or days to build a nest. If it falls apart, that is a real result. Try again with the grass woven in."
+     "do": "Your child holds the peg like a beak and builds with it. Twigs go first, in a ring about as big as a katori. Then grass and fibre go inside.",
+     "say": "A bird has only a beak. Your peg is the beak.",
+     "kid": "Hold the peg like a beak and pick things up only with the peg. Lay the twigs in a ring, about as big as a katori, and push their ends under each other so they hold. Then put grass and fibre inside the ring to make a soft cup.",
+     "parent": "A bird may need several days for one nest. If it falls apart, try again with the grass pushed in between the twigs. If a younger child's fingers get tired, let them use one hand to hold the ring."
     },
     {
      "id": "s3",
      "mins": 5,
-     "do": "Put two eggs in the nest. Tip it gently. See if the eggs stay in.",
-     "say": "Will the eggs stay in? What would make the nest stronger?",
-     "kid": "Put in the eggs. Tip the nest a little.",
+     "do": "Put two eggs in the nest and tip it a little. See whether they stay in.",
+     "say": "Will the eggs stay in?",
+     "kid": "Put your two eggs in the nest. Lift one side a little, about as high as your finger is wide. Do the eggs stay in? If one rolls out, change one thing and test again.",
      "check": {
       "t": "mcq",
       "q": "Why does a bird put soft grass and fluff inside the nest?",
@@ -1198,18 +1583,23 @@
        "To hide the nest from the sun"
       ],
       "a": 0,
-      "why": "A soft lining keeps the eggs from cracking and holds warmth next to the eggs and chicks. The sticks outside make the nest strong."
-     }
+      "why": "A soft inside keeps the eggs from cracking, and it holds warmth next to the eggs and chicks. The twigs outside make the nest strong."
+     },
+     "after": "Carrying and fitting in every piece with only a beak is slow work, and a bird does it hundreds of times. The twigs outside make the nest strong. The soft part inside keeps the eggs from cracking, and holds the warmth next to them."
     }
    ],
    "setup": [
     {
-     "art": "A girl picking up dry grass and twigs from the ground under a tree in a park.",
-     "caption": "1. Collect what has fallen on the ground."
+     "art": "A girl picking up dry grass and twigs from the ground under a tree.",
+     "caption": "Collect only what has already fallen."
     },
     {
-     "art": "A boy holding a clothes peg like a beak, building a small nest of twigs and grass on a mat.",
-     "caption": "2. Build the nest with the peg as your beak."
+     "art": "A boy holding a clothes peg like a beak and building a small nest on a mat.",
+     "caption": "Use only the peg, as a bird uses the beak."
+    },
+    {
+     "art": "A nest with two eggs, one side lifted a little.",
+     "caption": "Lift one side a little. Do the eggs stay in?"
     }
    ],
    "art": "A tidy flat-lay on a plain table of everything for \"Build a Nest: with what a bird can find\": dry grass, 2 small stones or 2 chana as eggs, clothes peg. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
@@ -1221,7 +1611,7 @@
    "title": "My Window Bird Book",
    "mins": 35,
    "days": 5,
-   "context": "In this five-day project you make a small book of the birds you see or hear from your home. Each day you add one page about a bird. You draw it, or tell a grown-up and they write your words. You will find out which birds live near your home and what they do.",
+   "context": "For five days you watch or listen at your window for a few minutes, and make one page about a bird each day. You draw, or you tell a grown-up what to write. On the last day you have a book of the birds who live around your home.",
    "materials": [
     {
      "item": "3 sheets of paper, folded in half and stapled (a grown-up staples) into a little book",
@@ -1236,55 +1626,59 @@
     {
      "day": 1,
      "mins": 10,
-     "what": "Make the book. Watch from a window for 5 minutes. Draw the first bird, or tell its colours and your grown-up writes them. Write the colours of the head, back, wing and throat."
+     "what": "Make the book. Watch from a window for 5 minutes. Draw the first bird you see, and write down the colours of the head, back, wing and throat (the front of the neck)."
     },
     {
      "day": 2,
      "mins": 5,
-     "what": "Watch for 5 minutes. Look at a bird's beak and say what shape the beak is. Your grown-up writes it on the page."
+     "what": "Watch for 5 minutes. Look at one bird's beak: is it short and thick, long and thin, or hooked? Draw the beak, and a grown-up writes the words."
     },
     {
      "day": 3,
      "mins": 5,
-     "what": "Watch for 5 minutes. Act out what a bird was doing: eating, calling, flying or resting. Your grown-up writes it on the page. Also write how the bird moves (hops, walks or flies) and where the bird sits."
+     "what": "Watch for 5 minutes. What is a bird doing: eating, calling, flying or resting? Does the bird hop, walk or fly, and where does the bird sit? Act it out, and a grown-up writes it down."
     },
     {
      "day": 4,
      "mins": 5,
-     "what": "Listen with eyes closed for 5 minutes. Count the different bird sounds you hear. Write the number on the page."
+     "what": "Close your eyes and listen for 5 minutes. How many different bird sounds do you hear? Write the number on the page."
     },
     {
      "day": 5,
      "mins": 10,
-     "what": "Finish the cover. Show your book to someone at home and tell them about each page."
+     "what": "Draw the cover. Show your book to someone at home and tell them about each page."
     }
    ],
-   "record": "One page for each day: the bird, the shape of its beak, what a bird was doing, and how many bird sounds you heard. Draw, or tell a grown-up who writes it down.",
+   "record": "One page for each day: the bird and its colours, the shape of the beak, what a bird was doing, and how many different bird sounds you heard. Draw, or tell a grown-up who writes it down.",
    "setup": [
     {
-     "art": "Three folded sheets stapled into a small book, with 'My Window Birds' written on the cover.",
-     "caption": "1. Fold and staple paper into a little book."
+     "art": "Three sheets folded and stapled into a small book with My Window Birds on the cover.",
+     "caption": "Fold 3 sheets and staple them on the fold."
     },
     {
-     "art": "A girl kneeling at a window adding a page to her little book, a grown-up beside her, and a myna on a wire outside.",
-     "caption": "2. Each day, add one bird to the book."
+     "art": "A girl at a window adding a page to her little book, with a grown-up beside her.",
+     "caption": "One page each day."
+    },
+    {
+     "art": "An open book with four pages: the bird's colours, the beak, what the bird did, and the number of sounds.",
+     "caption": "Your four pages: colours, beak, what the bird did, and how many sounds."
     }
    ],
    "flow": [
     {
      "id": "s1",
      "mins": 10,
-     "do": "1. Fold the book. A grown-up staples it. 2. Write the title together. 3. Watch from a window for 5 minutes. 4. Your child draws the first bird, or says its colours while you write them. 5. Look at the bird's head, back, wing and throat. Write the colour of each.",
-     "say": "This book will hold the birds you see and hear from our window. Look out. Which bird can you see?",
-     "kid": "Watch the window. Draw the first bird, or tell your grown-up its colours.",
-     "parent": "If you see no bird, draw one you heard, or a bird you have seen before from this window. Crows and pigeons are nearly always about."
+     "do": "1. Fold the 3 sheets together. A grown-up staples them on the fold. 2. Write the title together. 3. Watch from a window for 5 minutes. 4. Your child draws the first bird, or says the colours while you write: head, back, wing and throat.",
+     "say": "This book is for the birds around our window. Who can you see?",
+     "kid": "Fold 3 sheets of paper in the middle, and ask a grown-up to staple them on the fold. Now look out of the window for 5 minutes. Draw the first bird you see. What colour is the head? The back? The wing? The throat, which is the front of the neck? Colour them in, or tell a grown-up who writes them down.",
+     "parent": "If no bird comes, draw one you heard, or one your child has seen from this window before. Crows and pigeons are nearly always about."
     },
     {
      "id": "s2",
      "mins": 15,
-     "do": "1. Day 2: watch for 5 minutes. Ask if the beak is short and thick, long and thin, or hooked. Write the answer on the page. 2. Day 3: watch for 5 minutes. Your child acts out what a bird was doing. Write it on the page. 3. Day 4: listen with eyes closed for 5 minutes. Write how many different bird sounds your child heard. Also on day 3, ask how the bird moves (hops, walks or flies) and where the bird sits: a wire, a branch, a wall or the ground.",
-     "say": "Today's page needs one bird. Watch closely for 5 minutes.",
-     "kid": "Watch or listen. Tell your grown-up what to write on your page.",
+     "do": "Day 2: watch for 5 minutes, and write the shape of the beak. Day 3: watch for 5 minutes, and write what the bird did, how the bird moved (hopped, walked or flew) and where the bird sat (a wire, a branch, a wall or the ground). Day 4: listen with eyes closed for 5 minutes, and write how many different bird sounds your child heard.",
+     "say": "Today's page needs one bird. Let's watch closely for 5 minutes.",
+     "kid": "Make one page each day, and take 5 minutes for it. Day 2: look at a bird's beak. Is it short and thick, long and thin, or hooked? Day 3: what is a bird doing, and where? Act it out. Day 4: close your eyes. How many different bird sounds can you hear? Draw it, or tell a grown-up what to write.",
      "ask": [
       {
        "q": "What was the bird doing?",
@@ -1299,9 +1693,9 @@
     {
      "id": "s3",
      "mins": 10,
-     "do": "On day 5, your child makes the cover. Then they show the book to someone at home and tell them about each page.",
-     "say": "Tell me about your book. What did you find out about the birds at our window?",
-     "kid": "Show your book. Tell about each page."
+     "do": "On day 5 your child draws the cover. Then they show the book to someone at home and tell them about each page.",
+     "say": "Tell me about your book. What did you find out?",
+     "kid": "Draw a cover for your book. Then show it to someone at home and tell them about each page. Which bird did you see the most?"
     }
    ],
    "art": "A tidy flat-lay on a plain table of everything for \"My Window Bird Book\": 3 sheets of paper, pencil and crayons or colour pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
@@ -1310,57 +1704,61 @@
  "challenges": [
   {
    "id": "c1",
-   "title": "Stitch a Cradle Like a Tailorbird",
+   "title": "Stitch a Nest Like a Tailorbird",
    "mins": 20,
-   "context": "This is a design challenge. A tailorbird sews leaves together to hide the nest. You make a leaf cradle that holds two chana as eggs, using thread and no glue. You will find out if stitches can hold a cradle together.",
-   "problem": "Make a cradle from leaves or paper leaves that holds two chana 'eggs'. The eggs must not fall out when you tip the cradle a little. Use thread, not glue or tape.",
+   "context": "A tailorbird is a bird smaller than a sparrow who sews the edges of leaves together and makes her nest inside. You sew a leaf nest too, with thread and without glue, and test whether it can hold two eggs.",
+   "problem": "Join two paper leaves with thread, so that they hold two chana as eggs. The eggs must stay in when you tip the nest a little.",
    "constraints": [
-    "No glue and no tape.",
-    "The two chana must stay in the cradle when you tip it gently.",
-    "Use leaves, or leaf shapes cut from paper."
+    "No glue and no tape, only thread.",
+    "Use leaves, or leaf shapes cut from paper.",
+    "Both chana must stay in when you tip the nest a little, about as far as a slide in a playground."
    ],
    "materials": [
     "2 leaf shapes cut from paper (or 2 big leaves from a potted plant, if you can spare them)",
     "scissors",
     "wool or thick thread",
-    "a pencil, to poke holes",
-    "2 chana or small beans for eggs"
+    "a pencil, to make the holes, and a lump of soft dough to push it into",
+    "2 chana or small beans for eggs (keep them away from babies and toddlers, who could choke on them)"
    ],
    "general": [
-    "A tailorbird pokes holes along the edges of a leaf with her sharp beak.",
-    "She pulls plant thread or spider silk through the holes, and ties knots so the thread holds.",
-    "Inside the cone of leaves, she builds a soft cup of grass and fluff."
+    "A tailorbird makes small holes along the edge of a leaf with her sharp beak.",
+    "She pulls plant thread or spider silk through the holes. The threads are fluffy and rough, so they get stuck in the small holes and don't slip out.",
+    "Inside the leaves she makes a soft cup of grass and fluff for her eggs."
    ],
    "creative": [
     "Fold one big leaf into a cone and stitch only one side.",
     "Stitch three small leaves into a bowl.",
-    "Line the cradle with cotton wool, like the soft cup inside a real nest."
+    "Put cotton wool inside, like the soft cup in a real nest."
    ],
-   "your_turn": "Now make your own cradle. Test it by tipping it a little. If an egg falls out, change one thing and try again.",
+   "your_turn": "Make your own. If an egg falls out, change one thing and test again.",
    "setup": [
     {
-     "art": "Two green leaves with a row of pencil holes along one edge, and a strand of wool beside them.",
-     "caption": "1. Poke holes along the edges of two leaves."
+     "art": "Two paper leaves, wool, a pencil and two chana laid out.",
+     "caption": "Your things: two leaves, wool, a pencil and two chana."
     },
     {
-     "art": "Two leaves stitched together with wool into a cone, with two chana resting inside.",
-     "caption": "2. Stitch them together. Put in two chana eggs and tip gently."
+     "art": "Two leaves one on the other with holes along the edge and wool going in and out.",
+     "caption": "Wool goes in and out of the holes. The top stays open."
+    },
+    {
+     "art": "The stitched leaves being tipped to one side, with a question mark.",
+     "caption": "Tip it a little. Do the eggs stay in?"
     }
    ],
    "flow": [
     {
      "id": "s1",
      "mins": 4,
-     "do": "Tell your child how a tailorbird sews leaves into a cradle with her beak and thread.",
-     "say": "A tailorbird sews two leaves into a cradle for her eggs. Her sharp beak is the needle.",
-     "kid": "Think about how you could join two leaves with thread and no glue."
+     "do": "Tell your child how a tailorbird sews leaves together with her beak and thread. Ask how they would do it.",
+     "say": "A tailorbird sews leaves together for her nest, with her beak as the needle. How would you do it?",
+     "kid": "Here are your things: two paper leaves as big as your hand, some wool, a pencil and two chana. You may not use glue or tape. How could you join the leaves, so that there is a pocket for the eggs? Which sides must be closed, and which side must stay open?"
     },
     {
      "id": "s2",
      "mins": 12,
-     "do": "1. Cut two leaf shapes from paper. A grown-up helps poke holes with a pencil tip. 2. Your child pushes the wool through the holes. A grown-up ties the knots. 3. Put in two chana.",
-     "say": "Make a row of holes along the edge. Then push the wool through the holes.",
-     "kid": "Poke holes. Push the wool through. Ask for help with the knot.",
+     "do": "1. Cut two leaf shapes from paper, each as big as your child's hand. 2. Put one on the other. A grown-up holds the paper on a lump of dough and helps to push the pencil tip through. 3. Your child pulls the wool through the holes. 4. Knot both ends. 5. Put in two chana.",
+     "say": "Make a row of holes near the edge. Then pull the wool in and out of the holes.",
+     "kid": "Put one leaf exactly on top of the other. Lay them on a lump of dough and push the pencil tip through both, to make holes along the edge, about one finger-width from it. A grown-up helps, and your other hand stays away from the tip. Leave the top open. Now pull the wool in and out through the holes, all the way round to the other side. Ask a grown-up to tie a knot at both ends.",
      "ask": [
       {
        "q": "Why do you need knots?",
@@ -1370,14 +1768,15 @@
        ]
       }
      ],
-     "parent": "Paper tears if holes are too close to the edge. Put them about one finger-width in. Twist the end of the wool tight so it goes through a hole easily."
+     "parent": "Paper tears if the holes are too close to the edge. Twist the end of the wool tight, or wrap a bit of tape round the end like the tip of a shoelace, so that it goes through easily. That tape is only on the wool and holds nothing together."
     },
     {
      "id": "s3",
      "mins": 4,
-     "do": "Tip the cradle gently. If an egg falls out, ask your child what to change.",
-     "say": "Now we test it. Tip the cradle a little.",
-     "kid": "Do the chana stay in? If not, change one thing and try again."
+     "do": "Put in the two chana and tip the nest a little. If an egg falls out, ask your child what to change.",
+     "say": "Let's test it. What will you change if an egg falls out?",
+     "kid": "Put the two chana in and tip the nest a little to one side. Do they stay in? If one falls out, look where it came out. Change one thing there, and test again.",
+     "after": "You needed knots because wool is smooth and slips out. A tailorbird doesn't need to tie her thread like you did. Her threads are fluffy and the holes are tiny, so the threads get stuck in them."
     }
    ],
    "art": "A tidy flat-lay on a plain table of everything for \"Stitch a Cradle Like a Tailorbird\": 2 leaf shapes cut from paper, scissors, wool or thick thread, pencil, 2 chana or small beans. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
@@ -1424,12 +1823,12 @@
       ]
      ],
      "a": "see items",
-     "why": "Hens, peacocks and ostriches have feathers, so they are birds. A bat and a cat have fur, and a butterfly is an insect.",
+     "why": "A hen, a peacock and an ostrich have feathers, so they are birds. A bat and a cat have fur, and a butterfly is an insect.",
      "art": "Six small pictures: a hen, a bat, a peacock, a butterfly, an ostrich and a cat."
     },
     {
      "t": "match",
-     "p": "Draw a line from each beak to the food.",
+     "p": "Draw a line from each beak to the food it is good for.",
      "pairs": [
       [
        "Short, thick beak (sparrow)",
@@ -1445,59 +1844,59 @@
       ]
      ],
      "a": "pairs as given",
-     "why": "A thick beak cracks seeds, a long curved beak reaches into flowers, and a long sharp beak grabs slippery fish.",
+     "why": "A thick beak is strong and cracks seeds. A long, curved beak goes deep into a flower. A long, sharp beak can grab a slippery fish.",
      "art": "Three bird heads on the left, and seeds, a flower and a fish on the right."
     },
     {
      "t": "draw",
-     "p": "Draw a bird. Colour the feathers. Show the beak, two wings and two legs.",
+     "p": "Draw a bird with feathers, a beak, two wings and two legs. Colour the feathers.",
      "a": "A bird with feathers, a beak, two wings and two legs.",
-     "why": "A strong drawing shows all four parts every bird has: feathers, a beak, two wings and two legs.",
+     "why": "Check that you can find all four in your drawing: feathers, a beak, two wings and two legs. Every bird has them.",
      "art": "An empty box with a branch drawn at the bottom for the bird to sit on."
     },
     {
      "t": "mcq",
-     "p": "A bird sitting on her nest hears another bird's danger call. Why does she press down flat and stay still?",
+     "p": "A bulbul is sitting on her nest. Another bulbul gives the danger call. Why does she press herself down flat and keep still?",
      "opts": [
       "She is sleepy",
-      "To hide from the danger",
+      "So that the cat doesn't notice her",
       "She is looking for food"
      ],
      "a": 1,
-     "why": "The danger call warns that a cat or other hunter is near. Pressing flat and staying still makes her hard to see."
+     "why": "The danger call tells her that a cat or another hunter is near. If she is flat and still, she is hard to see."
     },
     {
      "t": "draw",
-     "p": "In the experiment A Bean for Every Call, you dropped a bean in a cup for every bird call. Draw the three cups. Draw the beans from each cup in a line underneath.",
-     "a": "Three lines of beans of different lengths, labelled morning, afternoon and evening.",
-     "why": "A strong drawing shows the longest line under the time with the most calls, as the child found.",
+     "p": "Think of the experiment with the beans. Draw your three cups: morning, afternoon and evening. Under each cup, draw its beans in a line.",
+     "a": "Three lines of beans, one under each cup. The longest line is under the time with the most calls.",
+     "why": "Your longest line should be under the time when you heard the most calls.",
      "how": "e1",
      "art": "Three empty cups drawn in a row with space under each one."
     },
     {
      "t": "truefalse",
-     "p": "A bird uses a nest to keep the eggs and chicks safe.",
+     "p": "Birds make nests to keep their eggs and chicks safe.",
      "a": true,
-     "why": "True. Most birds build a nest when it is time to lay eggs, and leave it when the chicks have flown."
+     "why": "True. Most birds make a nest when it's time to lay eggs, and leave it when the chicks can fly."
     },
     {
      "t": "label",
-     "p": "Write what each feather does: fly or keep warm.",
+     "p": "Look at the two feathers. Write under each one what it does for the bird: fly, or keep warm.",
      "labels": [
-      "a long, stiff wing feather",
-      "a soft, fluffy feather"
+      "the long, stiff wing feather",
+      "the small, fluffy feather"
      ],
      "a": [
       "wing feather: fly",
       "fluffy feather: keep warm"
      ],
-     "why": "Stiff wing feathers push on the air. Fluffy feathers hold warm air next to the bird's skin.",
+     "why": "The stiff wing feather pushes against the air. The fluffy one holds warm air next to the bird's skin.",
      "how": "a1",
      "art": "A long stiff feather and a small fluffy feather, each with an empty line beside it."
     },
     {
      "t": "match",
-     "p": "Draw a line from each bird to the nest.",
+     "p": "Draw a line from each bird to the nest that bird makes.",
      "pairs": [
       [
        "Crow",
@@ -1513,19 +1912,21 @@
       ]
      ],
      "a": "pairs as given",
-     "why": "Crows pile up sticks, tailorbirds stitch leaves, and pigeons make a small, loose pile of twigs.",
+     "why": "A crow piles up sticks, a tailorbird sews leaves, and a pigeon puts a few twigs on a ledge.",
      "art": "A crow, a tailorbird and a pigeon on the left, and three nests on the right."
     },
     {
      "t": "fill",
-     "p": "A woodpecker chisels a round hole in a tree ________ to make a safe place for her eggs.",
-     "a": ["trunk"],
-     "why": "A woodpecker's strong beak can cut wood. The hole is a safe, dark nest.",
+     "p": "A woodpecker makes a round hole in a tree ________ and lays her eggs inside.",
+     "a": [
+      "trunk"
+     ],
+     "why": "The trunk is the thick, woody part of the tree. A woodpecker's beak is strong enough to cut into it.",
      "art": "A woodpecker on a tree trunk next to a round hole."
     },
     {
      "t": "label",
-     "p": "Look at a bird, or at a picture of a bird. Write the colour of each part.",
+     "p": "Look at the bird in the picture, or at a real bird outside. Write the colour of each part. The throat is the front of the neck, just under the beak.",
      "labels": [
       "head",
       "back",
@@ -1538,34 +1939,34 @@
       "wing: a colour",
       "throat: a colour"
      ],
-     "why": "Colours of the head, back, wing and throat help you tell one kind of bird from another. The throat is the front of the neck, under the beak.",
+     "why": "If you know the colours of these parts, you can find out which kind of bird you saw. The bird in the picture is a common myna: black head, brown back, brown wing, black throat.",
      "how": "p1",
      "art": "A bird drawn from the side with four lines pointing to the head, back, wing and throat, each with an empty line."
     },
     {
      "t": "write",
-     "p": "A crow calls loudly and other crows fly to her. What might she be saying? Tell a grown-up, who writes your answer down.",
+     "p": "One crow calls loudly, and other crows fly to her. What might she be saying? Tell a grown-up, who writes your answer down.",
      "lines": 2,
-     "a": "She might be saying 'danger', or 'come here', or 'there is food'.",
-     "why": "A strong answer says the call is a message, and gives a reason from what the other crows did."
+     "a": "She might be saying \"danger\", \"come here\" or \"there is food\".",
+     "why": "A good answer treats the call as a message, and uses what the other crows did as the reason."
     },
     {
      "t": "perspective",
-     "p": "Two friends see a baby bird hopping on the ground under a tree.",
+     "p": "Two friends see a baby bird with feathers hopping on the ground under a tree.",
      "views": [
       {
        "who": "The first friend",
-       "says": "Let's pick the baby up and take the baby home to look after."
+       "says": "Let's pick up the baby bird and take care of the baby at home."
       },
       {
        "who": "The second friend",
-       "says": "Let's leave the baby. The parents are probably close by."
+       "says": "Let's leave the baby bird here. The parents are probably close by."
       }
      ],
      "ask": "Who do you agree with? Why? Then say one good thing about the other friend's idea.",
      "lines": 3,
-     "a": "A strong answer picks a side with a reason, such as 'The second friend, because the parents are still feeding the chick.' Then it is fair to the first friend, who wants to keep the chick safe from cats.",
-     "why": "A chick hopping on the ground is often learning to fly, and the parents still feed the chick. Watching from far away is usually best. If the chick is hurt, a grown-up can call a bird rescue group."
+     "a": "Choose one friend and say why, for example \"The second friend, because the parents are still feeding the chick.\" Then say something good about the other friend, who wants to keep the chick safe from cats.",
+     "why": "A chick with feathers who hops on the ground is often learning to fly, and the parents still bring food. It's usually best to watch from far away. If the chick is hurt, don't touch the chick, and tell a grown-up, who can call a bird rescue group."
     }
    ]
   },
@@ -1585,37 +1986,37 @@
       "Keep a bird dry"
      ],
      "a": 2,
-     "why": "Feathers help a bird fly, keep warm, keep dry and show colours. They do not help a bird see."
+     "why": "Feathers help a bird fly, and keep a bird warm and dry. A bird sees with her eyes, like you do."
     },
     {
      "t": "draw",
-     "p": "Draw a pigeon on a cold morning and a pigeon on a hot afternoon.",
-     "a": "A round, fluffed-up pigeon for the cold morning, and a thin, sleek pigeon for the hot afternoon.",
-     "why": "A strong drawing shows the fluffed-up feathers in the cold, because fluffing holds more warm air."
+     "p": "Draw the same pigeon twice: once on a cold morning and once on a hot afternoon.",
+     "a": "A round pigeon with lifted feathers on the cold morning, and a thin one with flat feathers on the hot afternoon.",
+     "why": "On a cold day the pigeon lifts her feathers, so that more warm air fits in between. Only the feathers change, not the size of her body."
     },
     {
      "t": "mcq",
-     "p": "Juice is at the bottom of a tall, thin bottle. Why can a straw reach it when a spoon cannot?",
+     "p": "There is juice at the bottom of a tall, narrow bottle. Why can a straw get to it when a spoon can't?",
      "opts": [
       "The straw is red",
       "The straw is soft",
       "The straw is long and thin"
      ],
      "a": 2,
-     "why": "A long, thin straw reaches deep into the bottle, as a sunbird's long, thin beak reaches deep into a flower.",
+     "why": "A long, thin straw goes all the way down through the narrow opening. In the same way a sunbird's long, thin beak goes deep into a flower.",
      "how": "a2"
     },
     {
      "t": "write",
-     "p": "When you count bird calls, why is it better to drop a bean for each call than just to remember? Tell a grown-up, who writes your answer down.",
+     "p": "When you count bird calls, why is it better to drop a bean for each call than to remember the number? Tell a grown-up, who writes your answer down.",
      "lines": 2,
      "how": "e1",
-     "a": "Because you can count the beans afterwards and compare the cups. Remembering is hard.",
-     "why": "A strong answer says the beans keep a true count we can see and compare later."
+     "a": "You can count the beans later and compare the cups. It's easy to forget a number.",
+     "why": "The beans stay in the cup, so nothing gets forgotten, and you can count them again if you aren't sure."
     },
     {
      "t": "sort",
-     "p": "Colour the good bird foods green and the bad ones red.",
+     "p": "Colour what is good for birds green, and what is bad for them red.",
      "cats": [
       "Good for birds",
       "Not good for birds"
@@ -1647,12 +2048,12 @@
       ]
      ],
      "a": "see items",
-     "why": "Water, grains and fruit are good. Salty, sugary and spicy foods can make birds ill.",
+     "why": "Water, plain grain and fruit are fine. Salty, sweet and spicy food can make birds ill.",
      "how": "a3"
     },
     {
      "t": "order",
-     "p": "Put the story The Bulbuls in the Money Plant in order.",
+     "p": "What happened first in the story The Bulbuls in the Money Plant? Put these in the right order.",
      "items": [
       "The chicks fly away",
       "The bulbuls build a nest",
@@ -1665,28 +2066,28 @@
       "The eggs hatch",
       "The chicks fly away"
      ],
-     "why": "Birds build the nest first, then lay eggs, then the eggs hatch, then the chicks grow feathers and fly.",
+     "why": "The bulbuls needed the nest before they could lay eggs in it. The chicks came out of the eggs, and they could fly only after their feathers had grown.",
      "art": "Four small pictures, mixed up: an empty grass nest, two spotted eggs, two pink chicks, chicks flying."
     },
     {
      "t": "count",
-     "p": "You drop beans for bird calls: 5 in the first minute and 3 in the next minute. How many calls did you hear in the two minutes?",
+     "p": "You drop 5 beans in the first minute and 3 beans in the next minute, one for each bird call. How many calls did you hear in the two minutes?",
      "a": 8,
-     "why": "5 and 3 more make 8. Each bean is one call.",
+     "why": "5 and 3 more make 8, and each bean is one call.",
      "how": "e1"
     },
     {
      "t": "write",
      "p": "A crow has a strong beak and eats almost anything. Why is that useful in a city? Tell a grown-up, who writes your answer down.",
      "lines": 2,
-     "a": "In a city a crow can find grain, scraps, insects and fruit, and her strong beak can eat all of them. She will not go hungry if one food is gone.",
-     "why": "A crow can eat many foods, so she can live where food changes. A strong beak is the tool that makes this work."
+     "a": "In a city there is grain, scraps, insects and fruit, and a crow can eat all of it. If one food is gone, she eats another.",
+     "why": "A bird who eats only one food goes hungry when it is gone. A crow with a strong beak can eat something else."
     },
     {
      "t": "truefalse",
-     "p": "Today, only birds have feathers.",
+     "p": "Of all the animals alive today, only birds have feathers.",
      "a": true,
-     "why": "True. Today no other animal has feathers. Bats and insects fly without them."
+     "why": "True. Bats and insects fly too, but without feathers."
     },
     {
      "t": "perspective",
@@ -1694,17 +2095,17 @@
      "views": [
       {
        "who": "The older sister",
-       "says": "Let's put out lots of grain every day, so the pigeons are never hungry."
+       "says": "Let's put out a lot of grain every day, so that the pigeons are never hungry."
       },
       {
        "who": "The younger sister",
-       "says": "Let's only put out water, so not too many pigeons come."
+       "says": "Let's put out only water, so that not too many pigeons come."
       }
      ],
      "ask": "Who do you agree with? Why? Then say one thing the other sister has right.",
      "lines": 3,
-     "a": "A strong answer picks a side with a reason. For the older sister: the grain helps the birds. For the younger sister: too many pigeons push other birds away, and the droppings can make people ill. Then the child is fair to the other side.",
-     "why": "This is a real argument. Feeding helps some birds, but feeding a lot in one place can bring huge flocks of one kind. Water in summer helps every kind of bird."
+     "a": "Choose one sister and say why. The older sister's grain helps hungry birds. The younger sister is right that too many pigeons push other birds away, and that the dust of their droppings can make people ill. Then say what the other sister has right.",
+     "why": "People really do argue about this. Grain helps some birds, but a lot of grain in one place brings huge flocks of pigeons. Water in summer helps every kind of bird."
     },
     {
      "t": "truefalse",
@@ -1714,7 +2115,7 @@
     },
     {
      "t": "match",
-     "p": "Draw a line from each bird to how she makes her nest.",
+     "p": "Draw a line from each bird to the way that bird makes a nest.",
      "pairs": [
       [
        "Baya weaver",
@@ -1722,15 +2123,15 @@
       ],
       [
        "Woodpecker",
-       "Chisels a hole in a tree trunk"
+       "Cuts a hole in a tree trunk"
       ],
       [
        "Tailorbird",
-       "Stitches two leaves together"
+       "Sews leaves together"
       ]
      ],
      "a": "pairs as given",
-     "why": "Each kind of bird builds in her own way, with her beak and what she can find.",
+     "why": "Each kind of bird builds in their own way, with the beak and with what they can find.",
      "art": "A weaver, a woodpecker and a tailorbird on the left, and three nests on the right."
     }
    ]
@@ -1750,7 +2151,7 @@
    "channel": "Life On Planet Earth",
    "youtube": "zGqCxZMb6_M",
    "mins": 3,
-   "why": "Shows how a tailorbird stitches leaves, which is hard to see in real life. The challenge Stitch a Cradle Like a Tailorbird copies this stitching.",
+   "why": "Shows how a tailorbird stitches leaves, which is hard to see in real life. The challenge Stitch a Nest Like a Tailorbird copies this stitching.",
    "check": "Found by search: \"Tailorbird nest sewing like pro\" by Life On Planet Earth, 3 min. A parent may preview it."
   },
   {
@@ -1772,7 +2173,7 @@
     "Teeth"
    ],
    "a": 1,
-   "why": "Every bird has feathers. Birds have no teeth, and fur belongs to animals like cats and bats.",
+   "why": "Every bird has feathers, and no other animal alive today has them. Birds have no teeth, and fur belongs to animals like cats and bats.",
    "outcome": 0
   },
   {
@@ -1784,19 +2185,19 @@
     "No, because a bat has no feathers"
    ],
    "a": 2,
-   "why": "A bat has fur, not feathers. Flying does not make an animal a bird.",
+   "why": "A bat has fur and no feathers. Flying doesn't make an animal a bird.",
    "outcome": 0
   },
   {
    "t": "mcq",
-   "p": "What do soft, fluffy feathers do for a bird?",
+   "p": "What do the small, fluffy feathers near the skin do for a bird?",
    "opts": [
     "Help the bird see",
     "Help the bird eat",
     "Keep the bird warm"
    ],
    "a": 2,
-   "why": "Fluffy feathers hold warm air close to the skin, like a blanket.",
+   "why": "The fluff holds warm air next to the skin, like a blanket does.",
    "outcome": 1
   },
   {
@@ -1808,19 +2209,19 @@
     "Nectar from flowers"
    ],
    "a": 0,
-   "why": "A short, thick beak is strong enough to crack seeds and grains.",
+   "why": "A short, thick beak is strong, so it can crack hard seeds and grains.",
    "outcome": 2
   },
   {
    "t": "mcq",
-   "p": "Why does a bird build a nest?",
+   "p": "Why do birds make nests?",
    "opts": [
     "To keep the eggs and chicks safe",
     "To store food for winter",
     "To hide from the rain every night of the year"
    ],
    "a": 0,
-   "why": "A nest is a cradle for eggs and chicks. Most birds sleep on branches when they are not nesting.",
+   "why": "Eggs can roll away and get cold, and small chicks can't fly. In the nest they are safe and warm. Most birds sleep on a branch or a ledge when they have no eggs or chicks.",
    "outcome": 3
   },
   {
@@ -1828,11 +2229,11 @@
    "p": "How does a tailorbird make a nest?",
    "opts": [
     "She digs a hole in the ground",
-    "She stitches leaves together",
-    "She uses mud only"
+    "She sews leaves together",
+    "She uses only mud"
    ],
    "a": 1,
-   "why": "A tailorbird pokes holes in leaves with her beak and stitches them with plant thread or spider silk.",
+   "why": "A tailorbird makes small holes along the edges of leaves with her beak, and pulls plant thread or spider silk through them.",
    "outcome": 3
   },
   {
@@ -1844,20 +2245,20 @@
     "One minute"
    ],
    "a": 0,
-   "why": "One bean drops for every call. So more beans means more calls.",
+   "why": "One bean goes into the cup for each call, so more beans means more calls. One bird can call many times.",
    "outcome": 4,
    "how": "e1"
   },
   {
    "t": "mcq",
-   "p": "A bulbul gives a fast, sharp call when a cat comes near. What does the call mean?",
+   "p": "A bulbul gives a fast, sharp call when a cat comes near, and the other bulbul hides. What did the call mean?",
    "opts": [
     "Danger!",
     "Good morning",
     "I am hungry"
    ],
    "a": 0,
-   "why": "A fast, sharp call when a cat comes near is an alarm call. Other birds hide when they hear it.",
+   "why": "The other bulbul hid when she heard it, so the call told her about danger.",
    "outcome": 4
   },
   {
@@ -1869,19 +2270,19 @@
     "Sweet biscuits"
    ],
    "a": 1,
-   "why": "Birds need water to drink and bathe. In summer, city birds can find it hard to get water. Salty and sweet snacks can make them ill.",
+   "why": "In the hot months ponds and puddles dry up, and birds need water to drink and to bathe. Salty and sweet food can make them ill.",
    "outcome": 5
   },
   {
    "t": "mcq",
-   "p": "Why should you change the water in a bird bowl every day?",
+   "p": "Why should you change the water in a bird's dish every day?",
    "opts": [
-    "So it stays cold",
-    "So it stays clean and mosquitoes cannot breed",
-    "So the bowl looks shiny"
+    "So that it stays cold",
+    "So that it stays clean and mosquitoes can't lay eggs in it",
+    "So that the dish looks shiny"
    ],
    "a": 1,
-   "why": "Old water gets dirty, and mosquitoes can lay eggs in still water left for days.",
+   "why": "Old water gets dirty, and mosquitoes lay eggs in water that stands still for days.",
    "outcome": 5
   },
   {
@@ -1893,110 +2294,113 @@
     "Long strips of grass, woven"
    ],
    "a": 2,
-   "why": "The baya weaver weaves long strips of grass into a hanging nest. A woodpecker chisels a hole in a tree, and a pigeon piles twigs on a ledge.",
-   "outcome": 3
+   "why": "The male baya weaver tears strips of grass and weaves them with his beak. A woodpecker cuts a hole in a tree, and a pigeon puts twigs on a ledge.",
+   "outcome": 3,
+   "card": 10
   },
   {
    "t": "mcq",
    "p": "A woodpecker lays her eggs inside a round hole in a tree trunk. How did the hole get there?",
    "opts": [
     "A snake made it",
-    "It grew there by itself",
-    "She chiselled it with her strong beak"
+    "The tree grew like that",
+    "She cut it with her strong beak"
    ],
    "a": 2,
-   "why": "A woodpecker has a strong beak and chisels a hole in the wood. The hole keeps her eggs safe in the dark.",
-   "outcome": 3
+   "why": "A woodpecker and her partner hit the wood with their beaks until there is a hole with a room inside.",
+   "outcome": 3,
+   "card": 10
   },
   {
    "t": "mcq",
-   "p": "You build a nest with only a clothes peg, as a bird uses her beak. Which job is hardest for the bird?",
+   "p": "A bird has no hands and builds her nest with her beak. Which part is hard work?",
    "opts": [
-    "Carrying and fitting each twig and blade of grass, one at a time",
+    "Carrying and fitting in every twig, one at a time",
     "Looking at the nest",
     "Sitting in the nest"
    ],
    "a": 0,
-   "why": "A bird has no hands. She carries and weaves every piece with her beak, one at a time. That is why a nest takes many trips and hours.",
+   "why": "She can carry only a little at a time, and she must fit in every piece with her beak. That takes hundreds of trips.",
    "outcome": 3
   },
   {
    "t": "mcq",
-   "p": "You make a bird bath for sparrows. Which one is best?",
+   "p": "You put out water for sparrows. Which is the best way?",
    "opts": [
     "A deep bucket of water in the sun",
-    "A dish of water on the ground next to a cat",
+    "A dish on the ground where a cat can hide",
     "A shallow dish with a flat stone in the middle, in the shade"
    ],
    "a": 2,
-   "why": "Small birds stand on the stone and drink, and a shallow dish is safe. Shade keeps the water cool. Cats can jump on a bird on the ground.",
+   "why": "In a shallow dish no small bird can drown, and sparrows can stand on the stone. In the shade the water stays cool.",
    "outcome": 5
   },
   {
    "t": "mcq",
-   "p": "Rani watches a myna. Which note in her bird diary will help her know the same bird tomorrow?",
+   "p": "Rani sees a myna and writes a note in her bird book. Which note will help her know the same kind of bird tomorrow?",
    "opts": [
     "A nice bird",
-    "Yellow beak and legs, brown back, black head, hops on the ground",
+    "Yellow beak and legs, brown back, black head, walks on the ground",
     "A bird in the tree"
    ],
    "a": 1,
-   "why": "A good note says the colours of the head, back, beak and legs, and how the bird moves. Notes like 'a nice bird' fit every bird.",
-   "outcome": 4
+   "why": "This note tells the colours of the parts and how the bird moves. \"A nice bird\" could be any bird.",
+   "outcome": 4,
+   "card": 15
   }
  ],
  "applications": [
-  "Bird watchers count birds every year to see which kinds are growing in number and which are going down.",
-  "Scientists study how young birds learn songs, to understand how children learn to talk.",
-  "Families put out clay bowls of water for birds in the hot months.",
-  "In Assam, the scientist Purnima Devi Barman and a group of village women protect the trees where greater adjutant storks nest."
+  "People all over India count birds on the same few days each year, and so they find out which kinds are getting more and which are getting fewer.",
+  "Scientists study how young birds learn their songs, and that also helps them to understand how children learn to talk.",
+  "In the hot months many families put out clay dishes of water for birds.",
+  "In Assam the scientist Purnima Devi Barman and thousands of village women take care of the tall trees where a rare stork, the greater adjutant, makes her nest."
  ],
  "spotted": [
   {
-   "text": "House crows on a wire calling to each other in the morning, in almost every Indian city.",
+   "text": "House crows on a wire, calling to each other in the morning, in almost every Indian city.",
    "art": "Five crows on an electric wire against a pale morning sky, beaks open."
   },
   {
-   "text": "A koel calling 'ku-oo' louder and louder from a tree in April and May.",
+   "text": "A koel in a tree in April or May, singing \"ku-oo\" again and again, each one louder.",
    "art": "A shiny black male koel with red eyes, half hidden in a mango tree."
   },
   {
-   "text": "Pigeons fluffed up into round balls on a ledge on a winter morning.",
+   "text": "Pigeons on a ledge on a cold morning, as round as balls because their feathers are lifted.",
    "art": "Three round, fluffed-up grey pigeons on a window ledge with mist behind them."
   },
   {
-   "text": "A purple sunbird sipping from hibiscus flowers on a balcony.",
+   "text": "A purple sunbird drinking from the hibiscus on a balcony.",
    "art": "A tiny shiny purple sunbird with a curved beak at a red hibiscus flower."
   },
   {
-   "text": "A big crowd of parakeets and mynas calling in a tree before dark.",
+   "text": "A tree full of parakeets and mynas just before dark, all of them calling.",
    "art": "A big tree at dusk full of green parakeets and brown mynas, with sound lines everywhere."
   },
   {
-   "text": "A big stork or heron nesting in a tall tree. Look at the long legs and the big beak.",
+   "text": "A big stork or heron on a nest in a tall tree. Look for the long legs and the big beak.",
    "art": "Huge grey storks with bare pink necks on a nest high in a tree, with village women looking up."
   }
  ],
  "open_questions": [
   {
    "q": "Why do birds sing most at dawn?",
-   "why_open": "Scientists have several ideas. Sound may carry far in the still morning air, or it may be too dark to find food, so birds sing instead. Nobody is sure."
+   "why_open": "Scientists have some ideas. In the still morning air a song may be heard far away. Or it may be too dark to find food, so the birds have time to sing. Nobody is sure yet."
   },
   {
-   "q": "What does a bird feel when singing?",
-   "why_open": "Birds sense, choose and remember. But nobody knows what singing feels like to a bird from the inside."
+   "q": "What does a bird feel when she sings?",
+   "why_open": "Birds notice things, choose and remember. But we have no way yet to find out how singing feels for the bird."
   },
   {
    "q": "How much do birds understand of each other's calls?",
-   "why_open": "We know birds react to some calls, even calls of other kinds of birds. We do not yet know how much they understand."
+   "why_open": "We have seen that birds act on some calls, even on the calls of other kinds of birds. But we can only see what they do, and not what they think."
   }
  ],
  "ask_kids": [
   "Which bird did you hear first today? What do you think that bird was saying?",
-  "Is that bird fluffed up or sleek today? Is the weather warm or cold?",
+  "Look at that pigeon. Is she round like a ball, or thin? Is it cold today or warm?",
   "What shape is that bird's beak? What do you think the bird eats?",
-  "Where could a bird build a nest in our building?",
-  "Which bird near our home is the loudest? Where does that bird sit?"
+  "Where could a bird make a nest in our building?",
+  "Which bird near our home is the loudest, and where does that bird sit?"
  ],
  "jokes": [
   {
@@ -2004,8 +2408,8 @@
    "a": "Because the early bird gets the worm!"
   },
   {
-   "j": "What do you call a bird who is afraid to fly?",
-   "a": "Chicken!"
+   "j": "Which bird gets scared very easily?",
+   "a": "A chicken!"
   },
   {
    "j": "Why did the crow sit on the phone wire?",
@@ -2013,11 +2417,11 @@
   },
   {
    "j": "Which bird is always out of breath?",
-   "a": "A puffin!"
+   "a": "A puffin, because she is huffin' and puffin'!"
   },
   {
-   "j": "Why did the pigeon fluff up?",
-   "a": "She forgot her sweater."
+   "j": "Why did the pigeon fluff herself up?",
+   "a": "She couldn't find a sweater in her size."
   },
   {
    "j": "What do you give a sick bird?",
@@ -2028,36 +2432,36 @@
    "a": "Home, tweet home!"
   },
   {
-   "j": "Why was the tailorbird so tidy?",
-   "a": "She always had things sewn up!"
+   "j": "Why did the other birds ask the tailorbird for help?",
+   "a": "Their plans were coming apart at the seams!"
   }
  ],
  "maths": [
   {
-   "problem": "In the bean test, you drop a bean in a cup for every bird call. The morning cup has 12 beans and the afternoon cup has 4 beans. Which time had more calls? Why do you think so?",
-   "answer": "The morning had more calls.",
-   "explain": "12 is more than 4. Many birds call most in the early morning, and rest in the afternoon heat.",
+   "problem": "You drop one bean into a cup for every bird call. The morning cup has 12 beans and the afternoon cup has 4. When did you hear more calls, and how do you know?",
+   "answer": "In the morning.",
+   "explain": "12 is more than 4, and each bean is one call. So there were more calls in the morning.",
    "math_unit": "math.number-sense.comparing-ordering.L1",
    "how": "e1",
-   "context": "This is about the bean test, where you dropped a bean for every bird call.",
-   "why_maths": "Comparing the two numbers tells us when the birds were busiest calling."
+   "context": "This is like the experiment where you dropped a bean for every bird call.",
+   "why_maths": "When we compare the two numbers, we know at which time the birds called more."
   },
   {
-   "problem": "A bulbul laid 2 eggs. A crow laid 4 eggs. How many eggs in all?",
+   "problem": "A bulbul laid 2 eggs and a crow laid 4 eggs. How many eggs are there in the two nests together?",
    "answer": "6 eggs.",
    "explain": "2 and 4 make 6.",
    "math_unit": "math.addition-subtraction.word-problems.L1",
-   "context": "This is about birds' eggs in their nests.",
-   "why_maths": "Adding tells us how many chicks might hatch in the two nests."
+   "context": "This is about eggs in two nests.",
+   "why_maths": "Adding tells us how many chicks there could be if every egg hatches, which means that a chick comes out of it."
   },
   {
-   "problem": "A tally of birds seen from a window shows: crows ||||, pigeons |||, a sunbird |. Which bird was seen most? If one more sunbird is seen, will sunbirds catch up with the crows?",
-   "answer": "Crows, 4 times. No: with one more, sunbirds would be 2, still less than 4.",
-   "explain": "4 tally marks for crows is the most. 1 and 1 more is 2, and 2 is less than 4.",
+   "problem": "You look out of the window and make one line for each bird you see. Crows: ||||. Pigeons: |||. Sunbirds: |. Which bird did you see the most? If one more sunbird comes, will there be as many sunbirds as crows?",
+   "answer": "Crows, 4 of them. No, with one more there are 2 sunbirds, and that is still less than 4.",
+   "explain": "Count the lines: 4 for crows, 3 for pigeons, 1 for sunbirds. 1 and 1 more is 2, and 2 is less than 4.",
    "math_unit": "math.data.sorting-and-tallies.L1",
    "how": "p1",
-   "context": "This is about watching birds from a window for the bird book.",
-   "why_maths": "A tally keeps count as birds come and go, and lets us predict what one more would change."
+   "context": "This is about watching birds from a window, as in the bird book.",
+   "why_maths": "Birds come and go quickly. If you make a line for each one, you don't have to remember them."
   }
  ],
  "song": {
@@ -2105,35 +2509,36 @@
    "id": "b-a-magnifying-glass",
    "item": "A magnifying glass",
    "kind": "tool",
-   "why": "Used in A Feather Up Close: unzip it and zip it back. About ₹30 to ₹120. A water drop on clear plastic magnifies a little.",
+   "why": "For A Feather Up Close. About ₹30 to ₹120. You can do without it.",
    "url": "https://www.amazon.in/s?k=magnifying+glass+kids",
    "used_in": [
     "a1"
    ],
-   "plan": "Get it before A Feather Up Close: unzip it and zip it back."
+   "plan": "Get it before A Feather Up Close."
   },
   {
-   "id": "b-modelling-clay-or-plasticine",
-   "item": "Modelling clay or plasticine",
+   "id": "b-clay-saucer",
+   "item": "A shallow clay saucer",
    "kind": "material",
-   "why": "Used in Bird Café: what is good for birds, and what is not?. About ₹40 to ₹120. Atta dough mixed with a little salt works.",
-   "url": "https://www.amazon.in/s?k=modelling+clay+plasticine",
+   "why": "For Bird Café, as the water dish. About ₹20 to ₹60. A steel plate with a rim works too.",
+   "url": "https://www.amazon.in/s?k=clay+saucer+plant+pot",
    "used_in": [
     "a3"
    ],
-   "plan": "Get it before Bird Café: what is good for birds, and what is not?."
+   "plan": "Get it before Bird Café."
   },
   {
    "id": "b-whole-seeds-for-sprouting--m",
-   "item": "Whole seeds for sprouting (moong, chana or beans)",
+   "item": "Dried rajma or chana (about 100 beans)",
    "kind": "material",
-   "why": "Used in A Bean for Every Call: when do birds call most?, Stitch a Cradle Like a Tailorbird. Less than ₹20. Use whole seeds from the grocery shop, never split dal.",
-   "url": "https://www.amazon.in/s?k=whole+moong+dal",
+   "why": "For A Bean for Every Call, and as eggs in the nests. Less than ₹20. Any whole beans from your kitchen, or buttons, work.",
+   "url": "https://www.amazon.in/s?k=whole+chana",
    "used_in": [
     "e1",
+    "a4",
     "c1"
    ],
-   "plan": "Get it before A Bean for Every Call: when do birds call most?."
+   "plan": "Get them before A Bean for Every Call."
   },
   {
    "id": "b-printing",
@@ -2152,28 +2557,28 @@
  ],
  "warmup": [
   {
-   "q": "What does every bird have?",
+   "q": "What does every bird have that no other animal has today?",
    "a": "Feathers."
   },
   {
-   "q": "Is a bat a bird?",
-   "a": "No. A bat has fur, not feathers."
+   "q": "Is a bat a bird? How do you know?",
+   "a": "No. A bat has fur and no feathers."
   },
   {
-   "q": "Why does a pigeon fluff up in the cold?",
-   "a": "To hold warm air close to the body."
+   "q": "Why does a pigeon look so round on a cold morning?",
+   "a": "She lifts her feathers, so that more warm air stays next to her skin."
   },
   {
    "q": "What is a nest for?",
-   "a": "To keep eggs and chicks safe."
+   "a": "To keep the eggs and chicks safe and warm."
   },
   {
    "q": "When do most birds call the most?",
-   "a": "In the early morning."
+   "a": "In the early morning, around sunrise."
   },
   {
-   "q": "What is the best thing to give birds in summer?",
-   "a": "A shallow bowl of clean water."
+   "q": "What is the best thing to put out for birds in summer?",
+   "a": "A shallow dish of clean water in the shade."
   }
  ],
  "plan": {
@@ -2188,9 +2593,9 @@
   "default_order": [
    "intro",
    "summary",
-   "terms",
    "g1",
    "e1",
+   "terms",
    "explanations",
    "story",
    "g2",
@@ -2241,27 +2646,29 @@
    "Margaret Morse Nice: song sparrow study on the Olentangy River floodplain, Columbus, Ohio, from 1928, with coloured leg bands; about 870 birds trapped (Bird Observer, 2020; The Nature Conservancy blog, 2016).",
    "Purnima Devi Barman and the Hargila Army protecting greater adjutant nesting trees in Assam (Whitley Award 2017, UNEP Champions of the Earth 2022).",
    "Most birds do not abandon chicks touched by people (widely stated by bird rescue and ornithology groups).",
-   "Mundaka Upanishad 3.1.1 (also Rig Veda 1.164.20): two birds on one tree. Farid ud-Din Attar, Mantiq al-Tayr (The Conference of the Birds), about 1177."
+   "Mundaka Upanishad 3.1.1 (also Rig Veda 1.164.20): two birds on one tree. Farid ud-Din Attar, Mantiq al-Tayr (The Conference of the Birds), about 1177.",
+   "Common tailorbird: the thread fluffs out on the outside of the leaf, so the stitches hold like rivets, without knots (Wikipedia, Common tailorbird; Wood).",
+   "Sunbirds suck nectar up through a tube-shaped tongue (Cuban et al., bioRxiv 2024; UC Berkeley News, April 2026)."
   ]
  },
  "roots": {
-  "context": "In the experiment A Bean for Every Call, we listened to the birds outside our window and counted their calls. Now we ask what all that calling tells us about birds, and about us.",
+  "context": "You listened to the birds outside your window and dropped a bean for every call. Now think about what all that calling says about birds, and about us.",
   "deep_truth": {
-   "truth": "When one crow calls loudly, other crows look, fly over or go quiet. The call changed what they did. So a bird call is a message, and the birds who hear it understand it.",
-   "habit": "We call bird sounds 'chirping' or 'noise', as if they meant nothing. But birds act on each other's calls. So the calls are messages from one living being to another.",
-   "evidence": "When one crow calls loudly at a cat, the other crows look, fly over or go quiet. In the experiment A Bean for Every Call, you also listened for one bird answering another."
+   "truth": "When one crow shouts at a cat, other crows look up, fly over or go quiet. So the call changed what they did. That's how we know a bird's call is a message, and that the birds who hear it understand something from it.",
+   "habit": "We often call it \"chirping\" or \"noise\", as if it meant nothing. But it is one living being telling another one something, and we just don't know how to listen.",
+   "evidence": "When a crow calls loudly at a cat, other crows look, fly over or go quiet. And when you counted calls with beans, you could listen for one bird answering another."
   },
   "three": {
-   "who_am_i": "You learned to talk by listening to the people around you. A young bird learns to sing by listening too.",
-   "what_is_life": "A bird's day is full: finding food, calling to friends, warning of danger and caring for chicks.",
-   "what_is_this_world": "The air outside your window is full of messages between birds. We hear only a few of them."
+   "who_am_i": "You learned to talk by listening to the people around you, and many young birds learn to sing by listening too. You are an animal who learns from others, and so are they.",
+   "what_is_life": "A bird finds food, looks for friends, watches out for danger and takes care of chicks. You and your family do all of these too, in your own way.",
+   "what_is_this_world": "Outside your window birds are telling each other things all day, and so are insects, frogs and other animals. We hear only some of it, and we understand very little so far."
   },
-  "thread": "Every bird has the same few parts: feathers, a beak, two wings and two legs. There are about 11,000 kinds of birds, and more than 1,300 of them live in India. Each kind has a different beak, nest and call, so each lives in a different way.",
+  "thread": "All birds have feathers, a beak, two wings and two legs. Yet there are about 11,000 kinds of birds in the world, more than 1,300 of them in India, and they have different beaks, nests and calls. So they can live in many different places and eat different things.",
   "teachings": [
    {
     "source": "Mundaka Upanishad 3.1.1 (also in Rig Veda 1.164.20)",
-    "teaching": "Two birds sit on the same tree. One bird eats the fruit. The other bird does not eat, and only watches.",
-    "link": "In the experiment A Bean for Every Call, you sat still and only listened, like the watching bird. Just listening let you notice the birds talking.",
+    "teaching": "Two birds sit in the same tree. One eats the fruit. The other doesn't eat, and only watches.",
+    "link": "You were like the second bird when you sat still at the window and only listened. Because you did nothing else, you could hear how many birds were calling.",
     "verse": [
      "द्वा सुपर्णा सयुजा सखाया समानं वृक्षं परिषस्वजाते",
      "तयोरन्यः पिप्पलं स्वाद्वत्त्यनश्नन्नन्यो अभिचाकशीति"
@@ -2270,43 +2677,43 @@
    },
    {
     "source": "Farid ud-Din Attar, The Conference of the Birds (Mantiq al-Tayr), about 1177",
-    "teaching": "In the Persian poem The Conference of the Birds, written by Attar, the birds of the world meet, talk together and set off on a long journey as one flock.",
-    "link": "Real birds call to each other and gather together too, as crows, mynas and parakeets do in big trees before dark."
+    "teaching": "The Persian poet Attar wrote a long poem called The Conference of the Birds. In it all the birds of the world meet, talk together, and then set off together to look for their king.",
+    "link": "Real birds also come together and call. You can hear crows, mynas and parakeets do it in a big tree before dark."
    }
   ],
   "science": [
    {
-    "text": "Many birds learn their songs by listening to grown-up birds, as human babies learn to talk.",
+    "text": "Many birds learn their songs by listening to grown-up birds, as human babies learn to talk by listening to people.",
     "status": "settled"
    },
    {
-    "text": "Japanese tits put two calls together in a set order, and other tits understand the order. Whether any bird has a language like ours is still argued about.",
+    "text": "Japanese tits put two calls together in an order, and other tits understand the order. Whether any bird has a language like ours is still argued about.",
     "status": "debated"
    }
   ],
   "other_view": {
    "who": "Many scientists who study language",
-   "view": "They say only humans have a true language. Bird calls carry a few messages, like danger or food, but birds cannot put calls together to say endless new things, as people do with words."
+   "view": "They say that only humans have a true language. Birds have a few messages, like danger or food, but nobody has found a bird who can put calls together to say endless new things, as people do with words."
   },
   "practice": {
-   "title": "Be the watching bird",
+   "title": "Listen like the watching bird",
    "mins": 3,
-   "say": "Sit by the window. Close your eyes. Breathe in slowly, and out slowly. Listen for the farthest bird you can hear. Now listen for the nearest one. Is any bird answering another? Open your eyes slowly.",
-   "kid": "Close your eyes. Breathe slowly. Find the farthest bird. Find the nearest bird. Is anyone answering?"
+   "say": "Sit by the window and close your eyes. Breathe in slowly, and breathe out slowly. Find the bird who is farthest away. Now find the one who is nearest. Is any bird answering another? When you're ready, open your eyes.",
+   "kid": "Sit by the window and close your eyes. Breathe slowly. Which bird is farthest away? Which one is nearest? Is anyone answering? Then open your eyes again."
   },
   "ask": [
-   "If birds are talking all day, what do you think they talk about?",
-   "Would a bird think our talking is just noise?",
+   "If birds tell each other things all day, what do you think they say?",
+   "Do you think our talking sounds like noise to a bird?",
    "Who taught you your first words? Who teaches a young bird to sing?"
   ],
   "art": "A child sitting very still by a window with eyes closed, and two birds on a branch outside, one eating a fruit and one watching."
  },
  "how_we_found_out": {
-  "context": "How did people find out that birds of one kind are not all alike? This card tells the true story of a woman who watched the birds near her home.",
-  "story": "About a hundred years ago, many bird experts studied dead birds kept in museum drawers. A small brown bird in a backyard seemed to have little to teach. Margaret Morse Nice thought differently. She lived in Columbus, a city in America, and had no job at a university. From 1928, she studied the song sparrows by the river below her home. She caught the birds gently and put tiny coloured rings on their legs. Each bird got a different set of colours, so she could tell them apart. Over about eight years she ringed hundreds of birds and watched them again and again. She found that each male sang his own set of songs, and guarded his own patch of ground. Some birds stayed all winter, and some flew away and came back. No two sparrows lived in the same way. Other scientists later said her work started a new way of studying birds: watching living birds, one by one.",
+  "context": "How did people find out that two birds of the same kind can live very different lives? This is the true story of a woman who watched the birds near her home.",
+  "story": "About a hundred years ago, many people who studied birds looked at dead birds in museum drawers. They thought the small brown birds in a garden had nothing much to teach them. Margaret Morse Nice didn't agree. She lived in Columbus, a city in America, and she had no job at a university.\n\nFrom 1928 she watched the song sparrows, small brown birds who lived by the river near her home. But how do you know which sparrow is which, when they all look alike? She caught each bird carefully, put small coloured rings on the legs and let the bird go. Every bird got different colours, so now she could say, \"There he is again!\"\n\nShe did this for about eight years, with hundreds of birds. She found that each male had his own set of songs and his own piece of ground, and he kept other males out of it. Some sparrows stayed all winter, and others flew away and came back in spring. So each of them lived in their own way. Later, other scientists said that she had shown people a new way to study birds, which is to watch living birds one by one.",
   "who": "Margaret Morse Nice, an American scientist who studied song sparrows from her home",
   "when": "From 1928, for about eight years; her books on the song sparrow came out in 1937 and 1943",
-  "wrong_idea": "People thought you could learn what you needed about a kind of bird from dead birds in a museum, as if every bird of that kind were the same. Nice put coloured rings on living birds and watched them for years. She showed that each male had his own songs and his own patch of ground, and lived a life different from the next.",
+  "wrong_idea": "People thought that they could learn all they needed from dead birds in a museum, as if every bird of one kind were the same as the next.",
   "art": "A woman in a 1930s dress kneeling by a river bank, gently holding a small brown sparrow with coloured rings on the legs."
  },
  "playtest": "Walked through both games with 2 and 4 players, each activity, the bean test and the bird book in a city flat. Fixed: game win and tie rule, wrong cards go to the bottom of the pile, bean rule agrees with the parent tip, morning timing in the steps, a guess that treated a debated idea as fact, 'read your book' for a child who cannot read yet, a maths question missing its morning cup, an unchecked claim about doctors, a repeated 'who answers' question, and a deep truth that leaned on the made-up story. Videos are still to find (the validator needs 3).",
@@ -2322,42 +2729,42 @@
    [
     "An animal that flies is always a bird.",
     false,
-    "A bat flies but has fur; feathers are what make a bird."
+    "A bat flies and has fur. Feathers are what make a bird."
    ],
    [
     "An ostrich cannot fly, but an ostrich is still a bird.",
     true,
-    "An ostrich has feathers, and feathers make a bird."
+    "An ostrich has feathers, so she is a bird."
    ],
    [
     "The shape of a bird's beak fits the food that bird eats.",
     true,
-    "Different foods need different beaks."
+    "A thick beak cracks seeds, and a long, curved one goes into a flower."
    ],
    [
     "Birds have teeth to chew their food.",
     false,
-    "Birds have no teeth; the beak picks up, holds and breaks the food."
+    "Birds have no teeth. They use the beak to pick up, hold and break their food."
    ],
    [
     "Most birds sleep in their nests all year.",
     false,
-    "Most birds use a nest only for eggs and chicks, and sleep on branches."
+    "Most birds use a nest only for eggs and chicks. They sleep on a branch or a ledge."
    ],
    [
     "Bird calls are only noise and mean nothing.",
     false,
-    "One call can mean danger, another food, and other birds act on them."
+    "A call can mean danger or food, and other birds do something when they hear it."
    ],
    [
     "If a person touches a baby bird, the mother will always leave the chick.",
     false,
-    "Most birds do not leave a chick for that, but it is best to leave the chick alone."
+    "Most birds don't leave a chick because of that. It's still best not to pick the chick up."
    ],
    [
     "Birds need clean water every day.",
     true,
-    "Water keeps birds healthy, in summer most of all."
+    "They drink it and bathe in it, and in summer they need it most of all."
    ],
    [
     "Many young birds learn their songs by listening, as children learn to talk.",
@@ -2367,7 +2774,7 @@
    [
     "Birds sing to tell other birds 'this place is mine'.",
     true,
-    "Singing also helps a bird find a partner."
+    "A song can also help a bird to find a partner."
    ]
   ],
   "odd": [
@@ -2425,7 +2832,7 @@
  },
  "did_you_know": [
   {
-   "text": "The greater adjutant stork nests in tall village trees in Assam. A group of village women called the Hargila Army protects the storks and their nests."
+   "text": "The greater adjutant is a stork about as tall as a twelve-year-old child, and she nests in tall village trees in Assam. The village women who take care of these storks call themselves the Hargila Army, because hargila is what the stork is called in Assam."
   }
  ]
 }
