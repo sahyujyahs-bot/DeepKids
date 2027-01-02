@@ -483,7 +483,7 @@
     "Once in a while a garden snail is born left-handed."
    ],
    "perspectives": [],
-   "art": "A chank shell held in an open hand with the tip up. The opening is on the right.",
+   "art": "A chank shell with the tip up. The opening is on the right.",
    "tier": "opt",
    "more": [
     "The photograph shows a sea snail's shell with the opening on the right. A shell you may know well is the chank, the shell of a sea snail who lives in the sea around India and Sri Lanka. In Tamil it's called a sangu and in Hindi a shankh, and people blow it at temples. Chanks are right-handed in the same way.",
@@ -848,12 +848,12 @@
      "caption": "The ring animal, the front animal, a die and the beans."
     },
     {
-     "art": "The front animal on the middle square facing N, with one rajma bean on the square in front of her.",
-     "caption": "In the drifting sea, the die says which side the food comes from."
+     "art": "The board for the still sea: eight rajma beans, one on each corner square and one on the middle square of each edge, and the front animal on the middle square.",
+     "caption": "In the still sea, put 8 beans on the corners and the middles of the edges. They stay where they are."
     },
     {
-     "art": "The grid with eight rajma beans on the corner squares and the middle squares of the edges, and the dough animal moving towards one.",
-     "caption": "In the still sea, the 8 beans stay where they are and the animal moves."
+     "art": "A score sheet with two rows, the ring animal and the front animal, and two columns, the drifting sea and the still sea. The four boxes are empty.",
+     "caption": "The score sheet: one box for each animal in each sea."
     }
    ],
    "printables": [

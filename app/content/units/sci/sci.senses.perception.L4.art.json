@@ -179,14 +179,7 @@
  },
  "flow.a4": {
   "src": "media/img/sci.senses.perception.L4/flow.a4.webp",
-  "drawn": true,
-  "ar": 1.189,
-  "crop": [
-   0.095,
-   0.0217,
-   0.7938,
-   0.89
-  ]
+  "drawn": true
  },
  "flow.a5": {
   "src": "media/img/sci.senses.perception.L4/flow.a5.webp",
@@ -684,8 +677,7 @@
  },
  "term.14": {
   "src": "media/img/sci.senses.perception.L4/term.14.webp",
-  "credit": "Morten Ross, CC BY, via iNaturalist",
-  "ar": 1.498
+  "drawn": true
  },
  "term.15": {
   "src": "media/img/sci.senses.perception.L4/term.15.webp",

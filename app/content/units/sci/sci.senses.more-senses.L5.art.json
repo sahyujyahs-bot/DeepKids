@@ -288,8 +288,7 @@
  },
  "intro": {
   "src": "media/img/sci.senses.more-senses.L5/intro.webp",
-  "credit": "Teja Yantrapalli, CC BY, via iNaturalist",
-  "ar": 1.333
+  "drawn": true
  },
  "roots.0": {
   "src": "media/img/sci.senses.more-senses.L5/roots.0.webp",
@@ -588,8 +587,7 @@
  },
  "term.27": {
   "src": "media/img/sci.senses.more-senses.L5/term.27.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true
  },
  "term.28": {
   "src": "media/img/sci.senses.more-senses.L5/term.28.webp",
@@ -597,8 +595,7 @@
  },
  "term.29": {
   "src": "media/img/sci.senses.more-senses.L5/term.29.webp",
-  "credit": "Karishma, CC BY, via iNaturalist",
-  "ar": 1.333
+  "credit": "Tejas M, CC BY, via iNaturalist; arrow and words added"
  },
  "term.3": {
   "src": "media/img/sci.senses.more-senses.L5/term.3.webp",

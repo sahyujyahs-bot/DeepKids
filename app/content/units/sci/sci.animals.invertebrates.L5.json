@@ -449,7 +449,7 @@
    "perspectives": [],
    "art": "A family tree: sponges branch off first, then cnidarians, then one fork holds molluscs and arthropods and the other holds echinoderms and animals with backbones.",
    "definition": "Echinoderms and animals with backbones belong to the same large branch of the animal family tree. Molluscs and arthropods belong to another branch.",
-   "tier": "rec"
+   "tier": "req"
   },
   {
    "concept": "Five ways to carry messages through a body",
@@ -505,7 +505,7 @@
    "status": "defined",
    "description": "You have one heart and an octopus has three. What would anyone do with three hearts? To see why, we have to follow her blood. Blood carries oxygen to every part of a body, and an octopus gets her oxygen from sea water, through her two gills.",
    "more": [
-    "Inside a gill the blood runs through a great many very fine tubes, with the water just outside, so that oxygen can pass across. But pushing a liquid through very fine tubes is hard work. Imagine pouring water into a funnel packed tightly with cotton. Very little comes out at the other end. So by the time blood has gone through a gill, it has lost most of its push, and now it still has to travel round the whole body.",
+    "Inside a gill the blood runs through a great many very fine tubes, with the water just outside, so that oxygen can pass across. But pushing a liquid through very fine tubes is hard work. Imagine sucking a drink through a very, very thin straw. You have to suck much harder, because the liquid rubs against the sides all the way along. So by the time blood has gone through a gill, it has lost most of its push, and now it still has to travel round the whole body.",
     "An octopus has a pump on each side of this problem. Blood coming back from the body goes first into the two small hearts, one beside each gill, and each of them pushes blood through one gill. Then the blood, now full of oxygen, flows into the big main heart, which gives it a new strong push out to the body. A fish has only one heart for both jobs, so fish blood reaches the body with little push left.",
     "And you? Your heart is one organ with two pumps in it. The right half pushes blood to your lungs, and the left half pushes it round your body. So you and an octopus solved the same problem in two separate ways.",
     "Her blood is also a different colour from yours. Oxygen doesn't just float in blood, it rides on a carrier. Our carrier is haemoglobin, which has iron in it and looks red. Hers is haemocyanin (say hee-mo-SY-a-nin), which has copper in it and turns blue when oxygen is on board. The same amount of octopus blood carries several times less oxygen than human blood, so hers has to keep moving well, and that is one more reason to have a strong main heart."
@@ -533,7 +533,7 @@
    "more": [
     "Each arm has a thick nerve cord down the middle, and along the cord there is a ganglion, a knot of nerve cells, for every sucker. The skin of a sucker has cells that sense touch and other cells that sense chemicals, a bit like tasting. So when an arm is deep in a crack where her eyes can't see, the sucker can still tell a crab from a stone.",
     "Your arm can bend at the shoulder, the elbow and the wrist, so your brain has only a few joints to think about. Her arm has no bones and can bend, twist, get shorter or go stiff anywhere. If the brain had to send an order for every bend in all eight arms, she would never catch anybody. So does the brain do that?",
-    "In 2001 Germán Sumbre, Binyamin Hochner and their team tested it. They used octopus arms in which the nerve link to the brain had been cut, and gave the nerve cord in the arm one small electrical signal. The arm reached out. A bend formed near the top and travelled smoothly down to the tip, exactly as it does when a whole octopus reaches for food. No brain was telling it how. So the pattern for reaching is kept in the nerve cord of the arm, and the brain probably sends only a short message, something like 'reach there'.",
+    "In 2001 Germán Sumbre, Binyamin Hochner and their team tested it. They used octopus arms in which the nerve link to the brain had been cut, and gave the nerve cord in the arm one small electrical signal. The arm reached out. A bend formed near the body end of the arm and travelled smoothly down to the tip, exactly as it does when a whole octopus reaches for food. No brain was telling it how. So the pattern for reaching is kept in the nerve cord of the arm, and the brain probably sends only a short message, something like 'reach there'.",
     "You have a small case of this too. When you touch a hot tawa, nerve cells in your spinal cord (the thick nerve cord inside your backbone) pull your hand away before your brain has felt the heat."
    ],
    "pics": [
@@ -667,9 +667,9 @@
    "claim": "Each octopus arm has a mind of its own, so an octopus has nine brains.",
    "who": "Many popular books and videos.",
    "for": "Two thirds of the nerve cells are in the arms. An arm cut off from the brain can still reach and grip.",
-   "against": "The brain chooses which arm to send and where, and learns from what one arm feels, as Tamar Gutnick's maze tests showed in 2011 and 2020. An arm's nerve cord is not built like a brain.",
+   "against": "The brain chooses which arm to send and where, and learns from what one arm feels, as Tamar Gutnick's maze tests showed in 2011 and 2020. An arm's nerve cord is not built like a brain. The scientists who study octopus arms don't describe them as nine brains.",
    "status": "debated",
-   "context": "'Nine brains' is easy to remember, so the line is repeated a lot. The scientists who study octopus arms don't describe them like that."
+   "context": "'Nine brains' is easy to remember, so the line is repeated a lot."
   },
   {
    "claim": "Comb jellies, and not sponges, were the first to branch off the animal family tree.",
@@ -683,9 +683,9 @@
    "claim": "An animal needs a brain to learn.",
    "who": "A common assumption.",
    "for": "The animals we watch learning tricks, such as dogs and parrots, all have large brains.",
-   "against": "Box jellyfish have no brain. They have a ring of nerves, and small groups of nerve cells beside their eyes. In 2023 Jan Bielecki and his team showed that after bumping into things a few times, they learn to steer around them.",
+   "against": "Box jellyfish have no brain. They have a ring of nerves, and small groups of nerve cells beside their eyes. In 2023 Jan Bielecki and his team showed that after bumping into things a few times, they learn to steer around them. So learning can happen in a few thousand nerve cells with no brain anywhere.",
    "status": "rejected",
-   "context": "So learning can happen in a few thousand nerve cells with no brain anywhere."
+   "context": "Learning means that what happened to you before changes what you do next time."
   },
   {
    "claim": "Invertebrates are simple animals, and animals with backbones are the advanced ones.",
@@ -819,7 +819,7 @@
    {
     "source": "Zhuangzi, chapter 3, the story of Cook Ding (paraphrased)",
     "teaching": "A cook who has cut up oxen for nineteen years says that he no longer looks with his eyes. His knowing and planning stop, and his hands follow the natural gaps in the ox.",
-    "link": "The cook describes skill that lives in the hands and works best when the planning mind stops giving orders. In the Boss or Hand test, your hand found the coin sooner when it was left to feel its own way.",
+    "link": "The cook describes skill that lives in the hands and works best when the planning mind stops giving orders. In the Boss or Hand test, the hand usually found the coin sooner when it was left to feel its own way.",
     "verse": [
      "今臣之刀，十九年矣，所解數千牛矣，而刀刃若新發於硎。",
      "彼節者有間，而刀刃者无厚，以无厚入有間，恢恢乎其於遊刃必有餘地矣"
@@ -956,7 +956,7 @@
        "b": "TRAP CARD. Cnidarian. Not a jellyfish. A floating colony of polyps with long stinging tentacles.",
        "img": {
         "src": "media/cards/invertebrates-L5-g1-0-08.jpg",
-        "credit": "Jan Ebr &amp; Ivana Ebrová, CC BY, via iNaturalist",
+        "credit": "Jan Ebr & Ivana Ebrová, CC BY, via iNaturalist",
         "ar": 1.584
        }
       },

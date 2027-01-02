@@ -263,3 +263,12 @@ save('flow.e1', floor(440) + fan(130, 520, 1.45) + at(open_box, 480, 420, .95) +
 save('ws.ws-core.8', floor(520, '#9cc77c') + rect(200, 260, 400, 262, '#fff3da', 0) + poly([(150, 265), (400, 80), (650, 265)], RED) + rect(260, 380, 90, 142, WOOD, 2) + rect(440, 320, 100, 100, '#cfe6f3', 2) + poly([(440, 320), (395, 300), (395, 440), (440, 420)], '#dff0f8') + poly([(540, 320), (585, 300), (585, 440), (540, 420)], '#dff0f8') +
      ''.join(rect(x, y, 62, 62, '#fff', 4) for x, y in ((369, 165), (208, 285), (459, 340))))
 save('ws.ws-stretch.9', big(400, 52, 'the wind box from above', 32) + fantop(100, 310, 1.3) + big(100, 430, 'fan', 32) + boxtop(320, 200, 230, 220, True, False) + big(670, 320, 'open side', 30))
+
+# the room before the game: a shawl over the back of the chair, a cap on the seat
+fan = rect(-34, 128, 68, 16, '#6d7480', 5) + rect(-5, 50, 10, 80, '#6d7480', 2) + circ(0, 0, 54, '#e6edf5') + ''.join(f'<ellipse cx="0" cy="-25" rx="13" ry="23" fill="#8fb4dd" stroke="{INK}" stroke-width="3" transform="rotate({a})"/>' for a in (0, 120, 240)) + circ(0, 0, 9, INK)
+sofa = rect(-130, -130, 260, 120, '#7a5bb5', 20) + rect(-112, -62, 224, 62, '#a48be0', 8) + rect(-150, -86, 46, 100, '#7a5bb5', 14) + rect(104, -86, 46, 100, '#7a5bb5', 14)
+seat = rect(-62, -186, 12, 316, WOOD, 3) + rect(50, -186, 12, 316, WOOD, 3) + rect(-74, 0, 148, 18, WOOD, 4) + rect(-74, 18, 12, 140, WOOD, 3) + rect(62, 18, 12, 140, WOOD, 3)
+shawl = path('M-84,-156 Q0,-170 84,-156 Q94,-96 88,-40 Q40,-28 0,-36 Q-46,-26 -90,-36 Q-94,-100 -84,-156 Z', RED) + ''.join(thin(x, -152, x * 1.06, -66, '#a93324', 3) for x in (-50, -16, 20, 54)) + path('M-88,-56 Q-44,-48 0,-56 Q44,-48 88,-58', 'none', 9, '#f6c744') + ''.join(thin(x, -33, x - 1, -17, RED, 4) for x in range(-84, 88, 14))
+cap = path('M-32,0 Q-30,-38 4,-38 Q34,-36 34,0 Z', BLUE) + path('M30,-4 Q66,-6 74,6 L28,4 Z', '#3a68a8')
+table = rect(-100, -110, 200, 20, '#e0b460', 5) + rect(-86, -90, 12, 110, WOOD, 3) + rect(74, -90, 12, 110, WOOD, 3)
+save('setup.g2.0', floor(330) + big(400, 52, 'Find these before you start', 33) + at(fan, 96, 236) + at(sofa, 300, 350) + at(table, 672, 372, 1.05) + at(seat + shawl + at(cap, 0, 0), 490, 400) + big(96, 156, 'table fan', 28) + big(290, 198, 'sofa = wall', 28) + big(672, 236, 'table = roof', 28) + big(250, 440, 'shawl', 28) + big(250, 474, 'on the chair', 28) + thin(300, 426, 418, 340, INK, 3) + big(690, 470, 'cap', 28) + thin(660, 460, 540, 396, INK, 3))

@@ -206,11 +206,11 @@ In the wind box test, the tissue flag hung still in a box with an open door, whe
 The wind outside and the breath in your chest are the same air. A wall doesn't use up that air or take it away, it only makes the air go around. A pigeon sits in the calm place behind a water tank, and people make such a place for themselves when they build a home.
 
 - **Tao Te Ching 11:** “鑿戶牖以為室，當其無，有室之用。” We cut doors and windows to make a room. But the part we live in is the empty space inside. (In the wind box, the tissue flag stood in the empty space. The walls made that space, and the space was the part that kept the flag still.)
-- **Taittiriya Upanishad 3.2:** “अन्नं ब्रह्मेति व्यजानात् / अन्नाद्ध्येव खल्विमानि भूतानि जायन्ते / अन्नेन जातानि जीवन्ति / अन्नं प्रयन्त्यभिसंविशन्तीति” Living beings are born from food, they live by food, and in the end they become food for others. (Your body keeps using up the food you eat, so you need more of it again and again. One day every body goes back to the soil, and plants grow from it.)
+- **Taittiriya Upanishad 3.2:** “अन्नं ब्रह्मेति व्यजानात् / अन्नाद्ध्येव खल्विमानि भूतानि जायन्ते / अन्नेन जातानि जीवन्ति / अन्नं प्रयन्त्यभिसंविशन्तीति” Living beings are born from food, they live by food, and in the end they go back into food. (Your body keeps using up the food you eat, so you need more of it again and again. One day every body goes back to the soil, and plants grow from it.)
 - **Thirukkural 11:** “வான்நின்று உலகம் வழங்கி வருதலால் / தான்அமிழ்தம் என்றுணரற் பாற்று.” The rain keeps the world alive, so we can call rain the drink that gives life. (Every person, crow and plant needs water. The water in our taps, wells and rivers first came down as rain.)
 - Science (settled): Wind flows around a wall or a row of trees, and the air just behind is calmer. Farmers use this when they plant windbreaks.
 - Science (open): How a pigeon or an ant feels which place is safe and calm, and how they choose it, is still being studied.
-- Other view, Many scientists: Some scientists say the wind alone could explain it. The pigeon moves about while the wind pushes her feathers, and when the pushing stops, she stays. Others say she notices where the wind comes from and looks for a place behind something. Both could be a part of the answer, and we don't know yet.
+- Other view, Some scientists: Some say that feeling the wind push may be enough to explain it. The pigeon moves about while the wind pushes her feathers, and when the pushing stops, she stays. Others say she notices where the wind comes from and looks for a place behind something. Both could be a part of the answer, and we don't know yet.
 - Practice, Be a wall for your breath (2 min): Hold one hand in front of your face, about as far away as a book, and blow softly on it. Can you feel your breath on your palm? Now put your other hand in between, like a wall, and blow again. What does the hand at the back feel now? Your breath is still moving, so where did it go? Sit for a moment and breathe as you always do.
 - Ask: Your breath met your hand and went around it. Where else have you seen something flow around a thing that stands in its way?
 - Ask: In the story The Tent on the Terrace, the pigeon sat behind the water tank. How do you think she found that calm place?
@@ -643,12 +643,12 @@ I held up a handful in the wind. It was so light that I had to close my fist to 
 ## Jokes
 - Why does nobody invite the wind to a picnic? *Because all the plates leave early!*
 - What did the roof say to the rain? *You can come over, but you can't come in!*
-- Why can't you breathe on Sunday for the whole week? *Because by Sunday lunch you would need another breath!*
+- Why can't you do all your breathing for the week on Sunday? *Because on Monday you would need another breath!*
 - Why does a snail never forget the house keys? *Because snails carry the whole house!*
 - What did one wall say to the other wall? *Let's meet at the corner!*
 - Why did the sweater stay home in Chennai in May? *It was too hot to go out!*
 - What do you call a house with no roof in the rain? *A shower!*
-- Why does a pigeon never lose a coat? *Because all the feathers are fixed on!*
+- Why does a pigeon never forget a coat at home? *Because a pigeon always has the feathers on!*
 
 ## Connected maths
 - In the wind box test you did 4 tests. Suppose the tissue flag moved in 3 of them. In how many tests did it hang still? **1 test.**. Start with the 4 tests and take away the 3 in which the flag moved. 1 test is left. (queues `math.addition-subtraction.word-problems.L1`)
