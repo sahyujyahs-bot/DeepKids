@@ -311,47 +311,53 @@
  },
  "flow.a1": {
   "src": "media/img/sci.animals.animal-life-cycles.L5/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a2": {
   "src": "media/img/sci.animals.animal-life-cycles.L5/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a3": {
   "src": "media/img/sci.animals.animal-life-cycles.L5/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a4": {
   "src": "media/img/sci.animals.animal-life-cycles.L5/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a5": {
   "src": "media/img/sci.animals.animal-life-cycles.L5/flow.a5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.c1": {
   "src": "media/img/sci.animals.animal-life-cycles.L5/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.c2": {
   "src": "media/img/sci.animals.animal-life-cycles.L5/flow.c2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e1": {
   "src": "media/img/sci.animals.animal-life-cycles.L5/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e2": {
   "src": "media/img/sci.animals.animal-life-cycles.L5/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.p1": {
   "src": "media/img/sci.animals.animal-life-cycles.L5/flow.p1.webp",
-  "drawn": true
- },
- "hook": {
-  "src": "media/img/sci.animals.animal-life-cycles.L5/hook.webp",
-  "credit": "Adam Kranz, CC0, via iNaturalist"
+  "drawn": true,
+  "ar": 1.333
  },
  "hook": {
   "src": "media/img/sci.animals.animal-life-cycles.L5/hook.webp",
@@ -920,7 +926,8 @@
  },
  "story.5": {
   "src": "media/img/sci.animals.animal-life-cycles.L5/story.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.6": {
   "src": "media/img/sci.animals.animal-life-cycles.L5/story.6.webp",

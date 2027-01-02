@@ -33,7 +33,8 @@
  },
  "expl.10": {
   "src": "media/img/sci.animals.insects.L4/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.11": {
   "src": "media/img/sci.animals.insects.L4/expl.11.webp",
@@ -416,15 +417,18 @@
  },
  "setup.a1.2": {
   "src": "media/img/sci.animals.insects.L4/setup.a1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a2.0": {
   "src": "media/img/sci.animals.insects.L4/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a2.1": {
   "src": "media/img/sci.animals.insects.L4/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a2.2": {
   "src": "media/img/sci.animals.insects.L4/setup.a2.2.webp",

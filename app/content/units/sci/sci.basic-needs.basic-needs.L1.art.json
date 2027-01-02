@@ -502,10 +502,6 @@
  },
  "setup.p1.1": {
   "src": "media/img/sci.basic-needs.basic-needs.L1/setup.p1.1.webp",
-  "drawn": true
- },
- "setup.p1.2": {
-  "src": "media/img/sci.basic-needs.basic-needs.L1/setup.p1.2.webp",
   "drawn": true,
   "ar": 1.685,
   "crop": [
@@ -570,10 +566,6 @@
  },
  "term.2": {
   "src": "media/img/sci.basic-needs.basic-needs.L1/term.2.webp",
-  "drawn": true
- },
- "term.3": {
-  "src": "media/img/sci.basic-needs.basic-needs.L1/term.3.webp",
   "drawn": true,
   "ar": 1.495,
   "crop": [

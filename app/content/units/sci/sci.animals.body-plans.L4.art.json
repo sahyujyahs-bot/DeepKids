@@ -649,10 +649,6 @@
  },
  "setup.e2.0": {
   "src": "media/img/sci.animals.body-plans.L4/setup.e2.0.webp",
-  "drawn": true
- },
- "setup.e2.1": {
-  "src": "media/img/sci.animals.body-plans.L4/setup.e2.1.webp",
   "drawn": true,
   "ar": 1.225,
   "crop": [
@@ -675,10 +671,6 @@
  },
  "setup.e2.2": {
   "src": "media/img/sci.animals.body-plans.L4/setup.e2.2.webp",
-  "drawn": true
- },
- "setup.e2.3": {
-  "src": "media/img/sci.animals.body-plans.L4/setup.e2.3.webp",
   "drawn": true,
   "ar": 1.597,
   "crop": [
@@ -764,11 +756,13 @@
  },
  "setup.g2.2": {
   "src": "media/img/sci.animals.body-plans.L4/setup.g2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.g2.3": {
   "src": "media/img/sci.animals.body-plans.L4/setup.g2.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.p1.0": {
   "src": "media/img/sci.animals.body-plans.L4/setup.p1.0.webp",

@@ -44,11 +44,8 @@
  },
  "expl.10": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/expl.10.webp",
-  "drawn": true
- },
- "expl.10.0": {
-  "src": "media/img/sci.classification.keys-and-kingdoms.L5/expl.10.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.10.0": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/expl.10.0.webp",
@@ -371,7 +368,8 @@
  },
  "flow.a3": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a4": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/flow.a4.webp",
@@ -390,7 +388,8 @@
  },
  "flow.c2": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/flow.c2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e1": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/flow.e1.webp",
@@ -399,7 +398,8 @@
  },
  "flow.e2": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.p1": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/flow.p1.webp",
@@ -599,7 +599,8 @@
  },
  "setup.e2.2": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e2.3": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/setup.e2.3.webp",

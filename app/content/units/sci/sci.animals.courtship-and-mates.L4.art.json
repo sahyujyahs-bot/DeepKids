@@ -94,7 +94,8 @@
  },
  "expl.2": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.2.0": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/expl.2.0.webp",
@@ -339,7 +340,8 @@
  },
  "setup.a2.0": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a2.1": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/setup.a2.1.webp",
@@ -532,7 +534,8 @@
  },
  "setup.g1.0": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.g1.1": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/setup.g1.1.webp",
@@ -561,7 +564,8 @@
  },
  "setup.g2.2": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/setup.g2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.p1.0": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/setup.p1.0.webp",
@@ -696,11 +700,13 @@
  },
  "term.3": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.4": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.5": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/term.5.webp",

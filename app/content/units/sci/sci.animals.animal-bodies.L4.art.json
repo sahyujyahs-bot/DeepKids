@@ -467,10 +467,6 @@
  },
  "setup.e1.4": {
   "src": "media/img/sci.animals.animal-bodies.L4/setup.e1.4.webp",
-  "drawn": true
- },
- "setup.e1.5": {
-  "src": "media/img/sci.animals.animal-bodies.L4/setup.e1.5.webp",
   "drawn": true,
   "ar": 1.584,
   "crop": [
@@ -525,10 +521,6 @@
  },
  "setup.e2.3": {
   "src": "media/img/sci.animals.animal-bodies.L4/setup.e2.3.webp",
-  "drawn": true
- },
- "setup.e2.4": {
-  "src": "media/img/sci.animals.animal-bodies.L4/setup.e2.4.webp",
   "drawn": true,
   "ar": 1.436,
   "crop": [

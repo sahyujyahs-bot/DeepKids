@@ -459,39 +459,18 @@
  },
  "setup.e1.0": {
   "src": "media/img/sci.classification.sorting-living-things.L4/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.1": {
   "src": "media/img/sci.classification.sorting-living-things.L4/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.2": {
   "src": "media/img/sci.classification.sorting-living-things.L4/setup.e1.2.webp",
-  "drawn": true
- },
- "setup.e1.3": {
-  "src": "media/img/sci.classification.sorting-living-things.L4/setup.e1.3.webp",
-  "drawn": true
- },
- "setup.e1.4": {
-  "src": "media/img/sci.classification.sorting-living-things.L4/setup.e1.4.webp",
-  "drawn": true
- },
- "setup.e1.5": {
-  "src": "media/img/sci.classification.sorting-living-things.L4/setup.e1.5.webp",
-  "drawn": true
- },
- "setup.e1.6": {
-  "src": "media/img/sci.classification.sorting-living-things.L4/setup.e1.6.webp",
-  "drawn": true
- },
- "setup.e1.7": {
-  "src": "media/img/sci.classification.sorting-living-things.L4/setup.e1.7.webp",
-  "drawn": true
- },
- "setup.e1.8": {
-  "src": "media/img/sci.classification.sorting-living-things.L4/setup.e1.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.3": {
   "src": "media/img/sci.classification.sorting-living-things.L4/setup.e1.3.webp",
@@ -537,10 +516,6 @@
  },
  "setup.e2.0": {
   "src": "media/img/sci.classification.sorting-living-things.L4/setup.e2.0.webp",
-  "drawn": true
- },
- "setup.e2.1": {
-  "src": "media/img/sci.classification.sorting-living-things.L4/setup.e2.1.webp",
   "drawn": true,
   "ar": 1.451,
   "crop": [
@@ -601,10 +576,6 @@
  },
  "setup.e3.1": {
   "src": "media/img/sci.classification.sorting-living-things.L4/setup.e3.1.webp",
-  "drawn": true
- },
- "setup.e3.2": {
-  "src": "media/img/sci.classification.sorting-living-things.L4/setup.e3.2.webp",
   "drawn": true,
   "ar": 1.251,
   "crop": [
@@ -726,7 +697,8 @@
  },
  "story.2": {
   "src": "media/img/sci.classification.sorting-living-things.L4/story.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.3": {
   "src": "media/img/sci.classification.sorting-living-things.L4/story.3.webp",
@@ -740,7 +712,8 @@
  },
  "story.5": {
   "src": "media/img/sci.classification.sorting-living-things.L4/story.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "summary": {
   "src": "media/img/sci.classification.sorting-living-things.L4/summary.webp",
