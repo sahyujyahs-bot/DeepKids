@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600"><rect width="800" height="600" fill="#DDF0F8"/><g stroke="#1B2440" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"><path d="M0 450 Q300 420 800 460 V600 H0Z" fill="#D9C07A" />
+<ellipse cx="400.0" cy="545.0" rx="200" ry="14" fill="#B59A55" stroke="none"/>
+<path d="M40 480 l-10 -40 M50 480 l4 -46 M60 480 l16 -36 M700 500 l-10 -40 M710 500 l4 -46 M720 500 l16 -36 M560 575 l-8 -30 M568 575 l8 -34" fill="none" stroke="#8FA84A" stroke-width="8"/>
+<g transform="translate(30 45) scale(.95)">
+<path d="M245 285 L150 340 L95 430" fill="none" stroke="#1B2440" stroke-width="27"/><path d="M245 285 L150 340 L95 430" fill="none" stroke="#B07E45" stroke-width="17"/>
+<path d="M500 300 L610 310 L660 390" fill="none" stroke="#1B2440" stroke-width="27"/><path d="M500 300 L610 310 L660 390" fill="none" stroke="#B07E45" stroke-width="17"/>
+<path d="M190 205 Q160 190 150 215 Q165 245 200 245Z" fill="#FFF8EA" />
+<path d="M190 250 Q190 190 290 190 Q400 200 490 180 Q540 160 560 110 L612 132 Q600 220 560 270 Q530 330 440 325 Q350 325 280 325 Q195 320 190 250Z" fill="#D9A867" />
+<path d="M230 312 Q350 290 540 292 Q510 332 440 326 Q350 325 280 325Z" fill="#FFF8EA" stroke="none"/>
+<path d="M255 290 L190 385 L150 480" fill="none" stroke="#1B2440" stroke-width="30"/><path d="M255 290 L190 385 L150 480" fill="none" stroke="#D9A867" stroke-width="20"/>
+<path d="M510 290 L600 350 L590 440" fill="none" stroke="#1B2440" stroke-width="30"/><path d="M510 290 L600 350 L590 440" fill="none" stroke="#D9A867" stroke-width="20"/>
+<path d="M138 474 l24 8 l-10 24 l-24 -10Z M579 438 h24 l2 24 h-26Z M84 424 l22 10 l-12 22 l-20 -10Z M650 386 l20 -4 l6 22 l-20 6Z" fill="#3A3038" stroke-width="4"/>
+<path d="M566 78 Q520 50 500 14 Q560 14 592 62Z" fill="#D9A867" />
+<path d="M592 66 Q590 20 620 -2 Q646 36 624 74Z" fill="#D9A867" />
+<path d="M555 120 Q550 66 606 60 Q640 64 672 104 Q708 122 700 142 Q680 160 640 150 Q590 158 555 120Z" fill="#D9A867" />
+<path d="M650 148 Q680 158 700 142 Q690 132 660 134Z" fill="#FFF8EA" stroke="none"/>
+<ellipse cx="614.0" cy="94.0" rx="17" ry="15" fill="#FFF8EA" stroke="none"/>
+<ellipse cx="614.0" cy="94.0" rx="10" ry="10" fill="#1B2440" stroke="none"/><ellipse cx="611.0" cy="90.5" rx="3.3000000000000003" ry="3.3000000000000003" fill="#fff" stroke="none"/>
+<ellipse cx="694.0" cy="122.0" rx="7" ry="6" fill="#1B2440" />
+<path d="M672 140 q12 4 22 0" fill="none" stroke="#1B2440" stroke-width="4"/>
+</g></g></svg>

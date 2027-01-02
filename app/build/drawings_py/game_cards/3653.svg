@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600"><rect width="800" height="600" fill="#FFF5DC"/><g stroke="#1B2440" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"><path d="M0 0 H800 V250 H0Z" fill="#DDF0F8" stroke="none"/>
+<path d="M0 250 Q100 190 200 240 Q330 180 470 240 Q620 190 800 250 V420 H0Z" fill="#8FBF6A" />
+<path d="M515 130 Q440 90 445 20 M460 80 Q420 70 405 35" fill="none" stroke="#1B2440" stroke-width="21"/><path d="M515 130 Q440 90 445 20 M460 80 Q420 70 405 35" fill="none" stroke="#A97B48" stroke-width="11"/>
+<path d="M560 125 Q630 90 630 20 M618 75 Q660 65 672 30" fill="none" stroke="#1B2440" stroke-width="21"/><path d="M560 125 Q630 90 630 20 M618 75 Q660 65 672 30" fill="none" stroke="#A97B48" stroke-width="11"/>
+<path d="M140 400 Q160 320 290 320 Q380 325 430 345 Q480 290 480 200 L575 215 Q580 330 560 420 H140Z" fill="#C98A4B" />
+<ellipse cx="210.0" cy="360.0" rx="9" ry="7" fill="#FFF0D8" stroke="none"/>
+<ellipse cx="250.0" cy="345.0" rx="9" ry="7" fill="#FFF0D8" stroke="none"/>
+<ellipse cx="290.0" cy="362.0" rx="9" ry="7" fill="#FFF0D8" stroke="none"/>
+<ellipse cx="330.0" cy="345.0" rx="9" ry="7" fill="#FFF0D8" stroke="none"/>
+<ellipse cx="370.0" cy="368.0" rx="9" ry="7" fill="#FFF0D8" stroke="none"/>
+<ellipse cx="250.0" cy="380.0" rx="9" ry="7" fill="#FFF0D8" stroke="none"/>
+<ellipse cx="420.0" cy="375.0" rx="9" ry="7" fill="#FFF0D8" stroke="none"/>
+<path d="M490 165 Q440 170 405 140 Q440 115 500 135Z" fill="#C98A4B" />
+<path d="M572 150 Q610 105 655 110 Q640 155 585 172Z" fill="#C98A4B" />
+<path d="M478 205 Q475 130 540 122 Q590 125 610 170 L675 215 Q690 240 670 255 Q620 270 575 255 Q490 270 478 205Z" fill="#C98A4B" />
+<path d="M600 258 Q650 268 672 254 Q680 240 660 236 Q625 240 600 258Z" fill="#FFF0D8" stroke="none"/>
+<ellipse cx="674.0" cy="222.0" rx="12" ry="10" fill="#1B2440" />
+<ellipse cx="570.0" cy="180.0" rx="11" ry="11" fill="#1B2440" stroke="none"/><ellipse cx="566.7" cy="176.2" rx="3.6300000000000003" ry="3.6300000000000003" fill="#fff" stroke="none"/>
+<path d="M640 246 q16 4 26 -4" fill="none" stroke="#1B2440" stroke-width="4"/>
+<path d="M0 400 q50 -18 100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 V600 H0Z" fill="#3F9CC4" />
+<path d="M110 412 Q130 388 200 392 M590 405 Q640 385 690 410 M560 420 Q640 400 730 430" fill="none" stroke="#E6FBFF" stroke-width="9"/>
+<path d="M80 480 h120 M300 460 h140 M560 500 h130 M200 550 h120 M460 560 h100" fill="none" stroke="#BFE8F5" stroke-width="7"/></g></svg>

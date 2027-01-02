@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600"><rect width="800" height="600" fill="#FFF5DC"/><g stroke="#1B2440" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"><rect x="210" y="25" width="380" height="550" rx="28" fill="#B9C0C7" />
+<rect x="235" y="50" width="330" height="500" rx="16" fill="#D6DBDF" stroke-width="4"/>
+<ellipse cx="320.0" cy="135.0" rx="58" ry="58" fill="#EEF1F2" /><ellipse cx="320.0" cy="135.0" rx="43" ry="43" fill="#FFF" stroke-width="4"/>
+<ellipse cx="480.0" cy="135.0" rx="58" ry="58" fill="#EEF1F2" /><ellipse cx="480.0" cy="135.0" rx="43" ry="43" fill="#FFF" stroke-width="4"/>
+<ellipse cx="320.0" cy="265.0" rx="58" ry="58" fill="#EEF1F2" /><ellipse cx="320.0" cy="265.0" rx="43" ry="43" fill="#FFF" stroke-width="4"/>
+<ellipse cx="480.0" cy="265.0" rx="58" ry="58" fill="#EEF1F2" /><ellipse cx="480.0" cy="265.0" rx="43" ry="43" fill="#FFF" stroke-width="4"/>
+<ellipse cx="320.0" cy="395.0" rx="58" ry="58" fill="#EEF1F2" /><ellipse cx="320.0" cy="395.0" rx="43" ry="43" fill="#FFF" stroke-width="4"/>
+<ellipse cx="480.0" cy="395.0" rx="58" ry="58" fill="#EEF1F2" /><ellipse cx="480.0" cy="395.0" rx="43" ry="43" fill="#FFF" stroke-width="4"/>
+<ellipse cx="400.0" cy="500.0" rx="38" ry="38" fill="#EEF1F2" />
+<ellipse cx="400.0" cy="500.0" rx="26" ry="26" fill="#fff" stroke-width="4"/></g></svg>

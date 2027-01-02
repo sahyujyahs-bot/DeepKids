@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600"><rect width="800" height="600" fill="#F2CF8E"/><g stroke="#1B2440" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"><path d="M0 420 Q200 330 430 410 Q620 350 800 420 V600 H0Z" fill="#E9BE72" /><path d="M0 500 Q300 450 800 510 V600 H0Z" fill="#DDA953" /><ellipse cx="385.0" cy="542.0" rx="210" ry="16" fill="#B98438" stroke="none"/>
+<path d="M285 330 L262 430 L272 525" fill="none" stroke="#1B2440" stroke-width="32"/><path d="M285 330 L262 430 L272 525" fill="none" stroke="#B98548" stroke-width="22"/><path d="M470 330 L482 430 L476 525" fill="none" stroke="#1B2440" stroke-width="32"/><path d="M470 330 L482 430 L476 525" fill="none" stroke="#B98548" stroke-width="22"/><ellipse cx="276.0" cy="530.0" rx="25" ry="13" fill="#B98548" /><ellipse cx="480.0" cy="530.0" rx="25" ry="13" fill="#B98548" /><path d="M205 285 Q160 330 172 395" fill="none" stroke="#1B2440" stroke-width="19"/><path d="M205 285 Q160 330 172 395" fill="none" stroke="#D9A867" stroke-width="9"/><path d="M164 388 L156 430 L184 428 L182 388Z" fill="#7A5230" /><path d="M200 300 Q195 245 265 225 Q300 130 360 120 Q420 130 450 225 Q510 235 525 270 Q560 290 575 250 Q590 180 590 120 L640 120 Q650 210 625 300 Q590 370 510 365 Q350 400 235 365 Q205 345 200 300Z" fill="#D9A867" /><path d="M235 352 Q350 385 505 352 Q350 345 240 325Z" fill="#B98548" stroke="none"/><path d="M322 165 Q360 135 400 168 M330 190 Q362 165 392 192" fill="none" stroke="#9A6A38" stroke-width="5"/><path d="M245 330 L228 430 L236 530" fill="none" stroke="#1B2440" stroke-width="36"/><path d="M245 330 L228 430 L236 530" fill="none" stroke="#D9A867" stroke-width="26"/><path d="M510 330 L520 430 L514 530" fill="none" stroke="#1B2440" stroke-width="36"/><path d="M510 330 L520 430 L514 530" fill="none" stroke="#D9A867" stroke-width="26"/><ellipse cx="241.0" cy="537.0" rx="29" ry="14" fill="#D9A867" /><ellipse cx="520.0" cy="537.0" rx="29" ry="14" fill="#D9A867" /><ellipse cx="229.0" cy="430.0" rx="19" ry="14" fill="#A9733C" stroke-width="4"/><ellipse cx="519.0" cy="430.0" rx="19" ry="14" fill="#A9733C" stroke-width="4"/><path d="M584 130 Q570 80 600 62 Q625 48 660 66 Q720 82 722 108 Q722 138 680 140 Q640 146 625 150 Q600 152 584 130Z" fill="#D9A867" /><path d="M590 70 Q570 40 588 34 Q606 44 610 62Z" fill="#D9A867" /><path d="M700 122 Q680 128 664 124" fill="none" stroke-width="4"/><path d="M634 88 q14 8 28 0 M636 94 l-4 8 M648 97 v8 M660 94 l4 8" fill="none" stroke="#1B2440" stroke-width="4"/><path d="M700 98 l10 6" fill="none" stroke="#1B2440" stroke-width="5"/>
+<path d="M20 110 H430 Q490 110 490 70 Q490 40 460 40 Q436 40 438 62" fill="none" stroke="#C9964A" stroke-width="11"/>
+<path d="M0 190 H190" fill="none" stroke="#C9964A" stroke-width="11"/>
+<path d="M640 240 H760 Q795 240 795 210" fill="none" stroke="#C9964A" stroke-width="11"/>
+<path d="M20 330 H150" fill="none" stroke="#C9964A" stroke-width="9"/>
+<path d="M540 440 H700 Q750 440 750 405 Q750 380 725 380" fill="none" stroke="#C9964A" stroke-width="11"/>
+<path d="M60 460 H210" fill="none" stroke="#C9964A" stroke-width="9"/>
+<path d="M20 60 H240" fill="none" stroke="#B98438" stroke-width="9"/>
+<ellipse cx="100.0" cy="150.0" rx="5" ry="5" fill="#A9733C" stroke="none"/>
+<ellipse cx="260.0" cy="70.0" rx="5" ry="5" fill="#A9733C" stroke="none"/>
+<ellipse cx="540.0" cy="90.0" rx="5" ry="5" fill="#A9733C" stroke="none"/>
+<ellipse cx="740.0" cy="180.0" rx="5" ry="5" fill="#A9733C" stroke="none"/>
+<ellipse cx="700.0" cy="320.0" rx="5" ry="5" fill="#A9733C" stroke="none"/>
+<ellipse cx="80.0" cy="270.0" rx="5" ry="5" fill="#A9733C" stroke="none"/>
+<ellipse cx="150.0" cy="420.0" rx="5" ry="5" fill="#A9733C" stroke="none"/>
+<ellipse cx="620.0" cy="480.0" rx="5" ry="5" fill="#A9733C" stroke="none"/>
+<ellipse cx="560.0" cy="30.0" rx="5" ry="5" fill="#A9733C" stroke="none"/>
+<ellipse cx="340.0" cy="70.0" rx="5" ry="5" fill="#A9733C" stroke="none"/>
+<ellipse cx="760.0" cy="60.0" rx="5" ry="5" fill="#A9733C" stroke="none"/>
+<ellipse cx="30.0" cy="400.0" rx="5" ry="5" fill="#A9733C" stroke="none"/>
+<ellipse cx="690.0" cy="500.0" rx="5" ry="5" fill="#A9733C" stroke="none"/></g></svg>
