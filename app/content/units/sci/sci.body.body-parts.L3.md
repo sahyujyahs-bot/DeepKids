@@ -207,9 +207,9 @@ Wear chappals or shoes outside, especially near drains and on wet, dirty soil. T
 - e.g. Shoes worn all day smell because tiny living things on your feet use the sweat and make smelly stuff.
 - e.g. At home on a clean floor, walking barefoot is fine, and your feet get to feel the floor.
 ### Your private parts and how to keep them clean · *defined*
-**Definition:** Private parts are the parts of the body covered by underwear. Boys have a penis and a scrotum, girls have a vulva, and everybody has a bottom.
+**Definition:** Private parts are the parts of the body covered by underwear. Boys have a penis and a scrotum, and girls have a vulva. The buttocks, the part you sit on, are private too.
 
-The parts of your body that your underwear covers are called your private parts. They have proper names, just like your elbow and your knee. Boys have a penis, and behind it a soft bag of skin called the scrotum. Girls have a vulva. A few children are born with private parts that look different from these, and that's part of how bodies come too. Everybody has a bottom, with an opening called the anus.
+The parts of your body that your underwear covers are called your private parts. They have proper names, just like your elbow and your knee. Boys have a penis, and behind it a soft bag of skin called the scrotum. Girls have a vulva. A few children are born with private parts that look different from these, and that's part of how bodies come too. Your buttocks, the part you sit on, are private too. Many people say bottom for short. Between them is an opening called the anus.
 
 What work do they do? Urine, which is water with waste in it, comes out through the penis or through a small opening in the vulva. Stool, which is what is left of your food, comes out through the anus. When people grow up, these parts can also help to make a baby.
 
@@ -592,7 +592,7 @@ Many years later, the government gave her uncle a reward and an honour for his w
   *Know this first:* A part of the body that has its own work is called an organ. The ones on the outside, which you can see, are called external organs.  
   *Child mode:* Look at yourself in a mirror, and also at your hands and feet. Name every part you can see on the outside, even small ones like eyebrows and nails. Write each name on its own label, or ask a grown-up to write it. How many can you find?
   - Ask: What do we call the parts we can see on the outside? (good: External organs.; The outside parts.)
-  - Note: Expect skin, hair, eyes, ears, nose, mouth, teeth, tongue, hands, nails and feet. Name the private parts in the same calm way: 'the parts covered by your underwear, the penis or the vulva, and the bottom'. Knowing the correct names helps children to stay safe.
+  - Note: Expect skin, hair, eyes, ears, nose, mouth, teeth, tongue, hands, nails and feet. Name the private parts in the same calm way: 'the parts covered by your underwear, the penis or the vulva, and the buttocks'. Knowing the correct names helps children to stay safe.
   - Check: Which of these is an external organ? → **Skin**
 - **s3 (8 min)**  
   *Parent does:* Stick each label on the outline with an arrow. Next to each, your child says one job that part does, and writes it. A grown-up can write it for them.  
@@ -666,7 +666,7 @@ Many years later, the government gave her uncle a reward and an honour for his w
 ### a4 · My Trusted Hand (15 min)
 - **record:** Stick the trusted hand on the wall next to the Outside-Me Map.
 - **s1 (4 min)**  
-  *Parent does:* Say the rules calmly, in the same voice as any other safety rule. Use the correct names: penis, vulva and bottom.  
+  *Parent does:* Say the rules calmly, in the same voice as any other safety rule. Use the correct names: penis, vulva and buttocks.  
   *Parent says:* Your body belongs to you, and you can always tell me anything about it. I won't be angry.  
   *Child mode:* Your body belongs to you. The parts covered by your underwear are your private parts, and nobody should touch them, look at them, or ask you to touch theirs. It's all right only when a parent is helping you to get clean, or when a doctor is checking you with your grown-up in the room. If any touch, anywhere on your body, feels wrong or confusing, say no, get away, and tell a grown-up you trust. It is never your fault. Is there anything here you want to ask about?
   - Note: Children learn this best when it's said like a road safety rule, without fear. Tell them that some people may try to trick a child with a secret, and that the person can be somebody the family knows. If your child tells you something worrying, stay calm, believe them, thank them for telling you, and get help. In India you can call Childline on 1098, or the police on 112.
@@ -836,8 +836,8 @@ Many years later, the government gave her uncle a reward and an honour for his w
    Options: The fridge gets warm / Sneezing makes the food go bad at once / Germs from your sneeze are now on the handle, and the next person can pick them up / There is no problem  
    **Answer:** Germs from your sneeze are now on the handle, and the next person can pick them up. *Why:* Your hand touches many things after a sneeze, and your germs go along. If you sneeze into your elbow, they stay there, because an elbow hardly touches anything.
 11. (mcq) A small child asks you, 'What are the parts under my underwear called?' Which answer is the best one?  
-   Options: Those are rude words. Don't ask. / They don't have names. / They are private parts. A boy has a penis, a girl has a vulva, and everyone has a bottom. / Only doctors can say.  
-   **Answer:** They are private parts. A boy has a penis, a girl has a vulva, and everyone has a bottom.. *Why:* These are the correct words, just like elbow and knee. A child who knows them can tell a doctor or a trusted grown-up clearly if something hurts or feels wrong.
+   Options: Those are rude words. Don't ask. / They don't have names. / They are private parts. A boy has a penis and a girl has a vulva. The buttocks, which you sit on, are private too. / Only doctors can say.  
+   **Answer:** They are private parts. A boy has a penis and a girl has a vulva. The buttocks, which you sit on, are private too.. *Why:* These are the correct words, just like elbow and knee. A child who knows them can tell a doctor or a trusted grown-up clearly if something hurts or feels wrong.
 12. (write) A birthday surprise is a secret that is fun, and it's over in a few days. A secret about touching is different. How is it different, and whom should you tell?  
    **Answer:** A birthday surprise makes everybody happy, and it ends when the present is opened. A secret about touching must never be kept, even if I promised. I say no, get away and tell a trusted grown-up, and I keep telling until somebody helps. It is never my fault.. *Why:* A good answer shows that some secrets are fun and soon shared, and that secrets about touching are never kept. It also says what to do: say no, get away, and tell.
 13. (label) Draw an eye, and label the parts that protect it: eyebrow, eyelashes, eyelid. Next to each, write one thing that it keeps out of the eye.  

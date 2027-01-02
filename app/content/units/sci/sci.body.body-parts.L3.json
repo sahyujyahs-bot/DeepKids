@@ -507,7 +507,7 @@
   {
    "concept": "Your private parts and how to keep them clean",
    "status": "defined",
-   "description": "The parts of your body that your underwear covers are called your private parts. They have proper names, just like your elbow and your knee. Boys have a penis, and behind it a soft bag of skin called the scrotum. Girls have a vulva. A few children are born with private parts that look different from these, and that's part of how bodies come too. Everybody has a bottom, with an opening called the anus.",
+   "description": "The parts of your body that your underwear covers are called your private parts. They have proper names, just like your elbow and your knee. Boys have a penis, and behind it a soft bag of skin called the scrotum. Girls have a vulva. A few children are born with private parts that look different from these, and that's part of how bodies come too. Your buttocks, the part you sit on, are private too. Many people say bottom for short. Between them is an opening called the anus.",
    "examples": [
     "'My vulva is itching' tells the doctor much more than 'it's itching down there'.",
     "Cotton underwear lets sweat dry better than shiny nylon."
@@ -515,7 +515,7 @@
    "perspectives": [],
    "art": "Things that help to keep private parts clean: a mug of water, a towel, clean dry underwear and a bar of soap for the hands.",
    "context": "This card is about the real names of your private parts, what they do, and how to keep them clean.",
-   "definition": "Private parts are the parts of the body covered by underwear. Boys have a penis and a scrotum, girls have a vulva, and everybody has a bottom.",
+   "definition": "Private parts are the parts of the body covered by underwear. Boys have a penis and a scrotum, and girls have a vulva. The buttocks, the part you sit on, are private too.",
    "tier": "req",
    "more": [
     "What work do they do? Urine, which is water with waste in it, comes out through the penis or through a small opening in the vulva. Stool, which is what is left of your food, comes out through the anus. When people grow up, these parts can also help to make a baby.",
@@ -1269,7 +1269,7 @@
      "opts": [
       "Those are rude words. Don't ask.",
       "They don't have names.",
-      "They are private parts. A boy has a penis, a girl has a vulva, and everyone has a bottom.",
+      "They are private parts. A boy has a penis and a girl has a vulva. The buttocks, which you sit on, are private too.",
       "Only doctors can say."
      ],
      "a": 2,
@@ -2358,7 +2358,7 @@
       "a": 1,
       "why": "External means outside. Your skin is on the outside, where you can see it, so it is an external organ, and the biggest one you have. The heart and the lungs are organs too, but they are inside your chest."
      },
-     "parent": "Expect skin, hair, eyes, ears, nose, mouth, teeth, tongue, hands, nails and feet. Name the private parts in the same calm way: 'the parts covered by your underwear, the penis or the vulva, and the bottom'. Knowing the correct names helps children to stay safe.",
+     "parent": "Expect skin, hair, eyes, ears, nose, mouth, teeth, tongue, hands, nails and feet. Name the private parts in the same calm way: 'the parts covered by your underwear, the penis or the vulva, and the buttocks'. Knowing the correct names helps children to stay safe.",
      "know": "A part of the body that has its own work is called an organ. The ones on the outside, which you can see, are called external organs."
     },
     {
@@ -2670,7 +2670,7 @@
     {
      "id": "s1",
      "mins": 4,
-     "do": "Say the rules calmly, in the same voice as any other safety rule. Use the correct names: penis, vulva and bottom.",
+     "do": "Say the rules calmly, in the same voice as any other safety rule. Use the correct names: penis, vulva and buttocks.",
      "say": "Your body belongs to you, and you can always tell me anything about it. I won't be angry.",
      "kid": "Your body belongs to you. The parts covered by your underwear are your private parts, and nobody should touch them, look at them, or ask you to touch theirs. It's all right only when a parent is helping you to get clean, or when a doctor is checking you with your grown-up in the room. If any touch, anywhere on your body, feels wrong or confusing, say no, get away, and tell a grown-up you trust. It is never your fault. Is there anything here you want to ask about?",
      "context": "This is the first step of My Trusted Hand. It is about your body, and who decides about it.",

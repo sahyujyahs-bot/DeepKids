@@ -122,19 +122,19 @@ The finished sperm cells wait in coiled tubes beside each testis. When they leav
 - e.g. If the testes are too hot for a long time, fewer sperm cells are made for a while.
 - e.g. Elephants and whales keep their testes inside the body, where it's warm. How their sperm cells manage that is still being studied.
 ### How sperm cells get to the egg cell · *defined*
-**Definition:** Sperm cells have to get from a man's body into a woman's body, and then travel to the egg tube. This can happen when two adults have sex, or with a doctor's help.
+**Definition:** Sperm cells have to get from a man's body into a woman's body, and then travel to the egg tube. This can happen when a man and a woman come close to each other to have a baby, or with a doctor's help.
 
-The egg cell is inside a woman's body, and the sperm cells are made in a man's body. So how do they ever get to the same place? This card says it in plain words, and you can read it with a parent if you like.
+The egg cell is inside a woman's body, and the sperm cells are made in a man's body. For a baby to begin, the sperm cells have to reach the egg cell.
 
-When a woman and a man want to make a baby, they lie very close together, and the man's penis goes into the woman's vagina. Semen, with the sperm cells in it, comes out there. This is called sexual intercourse, or just sex. Adults also have sex because they love each other and like being close, and mostly no baby begins.
+When a man and a woman want to have a baby, they come very close to each other in a private and loving way, and sperm cells from the man's body pass into the woman's body. This is called sex. It is something only adults do, and only when both of them want to.
 
-Sex is only for adults, and only when both of them want it. It is never for children. If anyone, a grown-up or another child, ever asks you to do something like this, or touches or wants to see your private parts, it's not your fault, and you should tell a grown-up you trust. You can also call Childline on 1098, which is free.
+It is never for children. If anyone, a grown-up or another child, touches your private parts, or asks to see them, or asks you to touch theirs, it's not your fault, and you should tell a grown-up you trust. In India you can also call Childline on 1098. It's a free phone line for children, open day and night.
 
-From the vagina, the sperm cells go through the narrow neck of the womb, across the womb, and into the egg tubes. That's about 15 to 20 centimetres, and for somebody so tiny it's very far. They swim with their tails, but they don't do it all alone. The muscle of the womb squeezes in small waves, and this carries them along much faster than they can swim.
+Inside the woman's body, the sperm cells go through the narrow neck of the womb, across the womb, and into the egg tubes. That's about 15 to 20 centimetres, and for somebody so tiny it's very far. They swim with their tails, but they don't do it all alone. The muscle of the womb squeezes in small waves, and this carries them along much faster than they can swim.
 
-Sometimes the cells can't meet this way, or there's no man and woman together who want the baby. Then doctors can help. They can place sperm cells in the womb with a thin tube, or bring the two kinds of cell together in a dish.
+Sometimes a man and a woman want a baby, but the sperm cells don't reach the egg cell, or the two don't join. And sometimes a woman wants to have a baby on her own, or two women want to have a baby together, so there is no man to give sperm cells. Then doctors can help. They can put sperm cells into the womb with a thin tube. Or they can take an egg cell out, let a sperm cell join it in a small glass dish, and then place it in the womb to grow.
 - e.g. Sperm cells can stay alive in the egg tube for a few days. So they can already be there, waiting, when the egg cell leaves the ovary.
-- e.g. Many couples who want a baby have sex for months before one begins, and for some it never happens. This is common, and it's nobody's fault.
+- e.g. Many couples try for months before a baby begins, and for some it never happens. This is common, and it's nobody's fault.
 ### Why millions set out when only one is needed · *defined*
 **Definition:** Each sperm cell has only a very small chance of reaching the egg cell. When more of them start, it's more likely that at least one gets there.
 
@@ -656,7 +656,7 @@ Thirty-four years after that Friday morning, in 1978, a baby girl was born in En
 - **s1 (8 min)**  
   *Parent does:* 1. Talk through three rules. Ask before you touch someone. Respect a no, from anyone, at once. Tell a trusted grown-up if a touch or a secret feels wrong. 2. Your child writes the three words large on the poster. 3. They draw one picture for each.  
   *Parent says:* Your body belongs to you. What do you think each of these three words asks us to do? Give me an example.  
-  *Know this first:* Your private parts are the parts under your underwear, and your chest too. Their names are penis, testes, vulva, vagina, breasts and bottom. Nobody should touch them or ask to see them, except to keep you clean or healthy, and then you can ask for a grown-up you trust to be with you. Nobody should ask you to look at theirs or show you pictures of them either. This is never a secret you have to keep, and it is never your fault.  
+  *Know this first:* Your private parts are the parts under your underwear, and your chest too. Their names are penis, testes, vulva, vagina, breasts and buttocks. Nobody should touch them or ask to see them, except to keep you clean or healthy, and then you can ask for a grown-up you trust to be with you. Nobody should ask you to look at theirs or show you pictures of them either. This is never a secret you have to keep, and it is never your fault.  
   *Child mode:* Your body belongs to you. Write three big words on a poster. ASK: ask before you touch or hug someone. RESPECT: if anyone says no, stop at once, and others must stop when you say no. TELL: if a touch or a secret feels wrong, tell a grown-up you trust, and keep telling until someone helps. Think of an example for each word and draw it beside the word.
   - Note: Use the real names calmly. A child who knows the words can tell you clearly if something is wrong.
 - **s2 (6 min)**  
