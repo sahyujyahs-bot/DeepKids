@@ -807,7 +807,8 @@
      "do": "Look at the four numbers in your table. Which way left no wet fingerprints? And was there a hand that felt dry and still left a mark?",
      "say": "Look at the four numbers in your table. Which way left no wet fingerprints? And was there a hand that felt dry and still left a mark?",
      "kid": "Look at the four numbers in your table. Which way left no wet fingerprints? And was there a hand that felt dry and still left a mark?",
-     "know": "Why can a hand feel dry when it isn't? When the water on your skin is very thin and as warm as your hand, you hardly feel it any more. The paper still soaks it up and goes dark. So for a switch we don't trust the feeling, we use a towel.",
+     "after": "When the water on your skin is very thin and as warm as your hand, you hardly feel it any more. The paper still soaks it up and goes dark. So for a switch we don't trust the feeling, we use a towel.",
+     "know": "Why can a hand feel dry when it isn't?",
      "parent": "Shaking usually leaves clear marks, and clothes often leave a few damp fingertips. A towel for a count of 10 usually leaves nothing. If the clothes worked well for you, write that down, because it's a real result. In a hurry, though, people rarely wipe for a count of 10.",
      "ask": [
       {
@@ -985,7 +986,8 @@
      "do": "Fold the old towel in two and spread it on the floor. Stand the glass on one end of it, half full again. Put the paper board two hand spans away, as before. Push the glass over and measure how far the wet part goes.",
      "say": "Fold the old towel in two and spread it on the floor. Stand the glass on one end of it, half full again. Put the paper board two hand spans away, as before. Push the glass over and measure how far the wet part goes.",
      "kid": "Fold the old towel in two and spread it on the floor. Stand the glass on one end of it, half full again. Put the paper board two hand spans away, as before. Push the glass over and measure how far the wet part goes.",
-     "know": "A towel is full of tiny spaces between the threads, and the water goes into them. Will it still run as far?"
+     "after": "A towel is full of tiny spaces between the threads, and the water goes into them.",
+     "know": "Will it still run as far?"
     },
     {
      "id": "s6",

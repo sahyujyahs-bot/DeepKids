@@ -593,9 +593,10 @@ Far below, something moved in the tea bushes, or perhaps it was the wind.
 - **a1s2 (3 min)**  
   *Parent does:* Let your child hold the packet in one hand and the bowl in the other, and say how the two feel.  
   *Parent says:* Close your eyes. Which hand has the quarks?  
-  *Know this first:* The rest isn't more pieces like these. The quarks rush about inside the proton at nearly the speed of light, and they're held together by particles called gluons. All that movement and pulling is energy. Albert Einstein found out that energy held inside something makes it heavier. In a proton there's so much of it, and the quarks are so light, that nearly all of the weight is energy.  
+  *Know this first:* The rest isn't more pieces like these.  
   *Child mode:* Hold the packet in one hand and the bowl in the other, and close your eyes. One hand has the whole proton, and the other has all the quarks that are in it. What could the rest be?
   - Ask: Where does the rest of the proton's weight come from? (good: From the energy of the quarks rushing about.; From energy in there, and the gluons.)
+  - Tried it? See why: The quarks rush about inside the proton at nearly the speed of light, and they're held together by particles called gluons. All that movement and pulling is energy. Albert Einstein found out that energy held inside something makes it heavier. In a proton there's so much of it, and the quarks are so light, that nearly all of the weight is energy.
 - **a1s3 (5 min)**  
   *Parent does:* Work out the same share for your child. Take the weight in kilograms and multiply it by 10, and that's one part in a hundred, in grams. For 30 kilograms it's 300 grams. Find something in the kitchen that weighs about that much.  
   *Parent says:* You're made of protons and neutrons too. How much of you is really quarks and electrons?  
@@ -626,8 +627,9 @@ Far below, something moved in the tea bushes, or perhaps it was the wind.
 - **a2s3 (4 min)**  
   *Parent does:* Ask why we don't feel any of it, and let your child write one reason.  
   *Parent says:* More than a lakh in a day, and you don't feel a single one. Why not?  
-  *Know this first:* A muon is far smaller than an atom, and it goes through you in far less than a millionth of a second. On the way it gives only a tiny push to some of the electrons in your atoms. That's much too little for your skin to notice. It has always been like this, for everyone on Earth, and our bodies are used to it.  
+  *Know this first:* It has always been like this, for everyone on Earth, and our bodies are used to it.  
   *Child mode:* So many particles, and you don't feel any of them. How can that be? Write down the reason in your own words.
+  - Tried it? See why: A muon is far smaller than an atom, and it goes through you in far less than a millionth of a second. On the way it gives only a tiny push to some of the electrons in your atoms. That's much too little for your skin to notice.
   - Note: Nobody has to worry about this. It's a small, normal part of what has always reached us from space.
   - Think: What else could be going through you right now without your noticing?
 ### a3 · A rope as a field: make one ripple, then two (15 min)

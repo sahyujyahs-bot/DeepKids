@@ -529,8 +529,9 @@ Devika picked up the uruli brush. The oil on the water had been there every nigh
 - **e1s4 (5 min)**  
   *Parent does:* Put the two rows of numbers next to each other. Is every soapy number smaller than every plain one? Then talk about what the numbers can't tell you. They don't say how many drops another coin would hold.  
   *Parent says:* Which water made the higher dome? Can you say why, in your own words?  
-  *Know this first:* Water is made of tiny pieces called water molecules, far too small to see, and they pull on each other. At the top there's no water above them, so they're pulled sideways and down, and the whole surface pulls itself together. That's what holds the dome. Soap has tiny pieces too, soap molecules. They collect at the top of the water, and they pull on each other much less, so the surface gets weaker.  
+  *Know this first:* Water is made of tiny pieces called water molecules, far too small to see, and they pull on each other. At the top there's no water above them, so they're pulled sideways and down, and the whole surface pulls itself together. That's what holds the dome.  
   *Child mode:* Look at your two rows of numbers. Which water made the bigger dome? Try to say why, using the word pull. Then say one thing that your test doesn't tell you, for example about other coins.
+  - Tried it? See why: Soap has tiny pieces too, soap molecules. They collect at the top of the water, and they pull on each other much less, so the surface gets weaker.
   - Note: A good answer is that plain water pulls itself together more strongly than soapy water. Any honest answer about what the test leaves open is fine.
   - Think: Nothing is holding the edge of the water, and still it doesn't run off. What would happen if the water molecules didn't pull on each other at all?
 - **e1s5 (4 min)**  
@@ -574,8 +575,8 @@ Devika picked up the uruli brush. The oil on the water had been there every nigh
 - **e2s5 (3 min)**  
   *Parent does:* Say one thing that your clay model shows truly, and one thing that it gets wrong or leaves out.  
   *Parent says:* If you were as small as a molecule, would you see balls and sticks?  
-  *Know this first:* Your model shows which atoms there are and what is joined to what, and that's true. But real atoms have no colour, and the colours are only a code. A real join isn't a stick, it's the place where the shared electrons mostly are. And a real molecule never stops moving.  
   *Child mode:* Say one thing your model shows truly about the real molecule. Then say one thing it gets wrong or leaves out.
+  - Tried it? See why: Your model shows which atoms there are and what is joined to what, and that's true. But real atoms have no colour, and the colours are only a code. A real join isn't a stick, it's the place where the shared electrons mostly are. And a real molecule never stops moving.
   - Note: Accept any sensible answer. That the real one is far, far smaller is a good one too.
   - Think: Both models have the same list of atoms. If the list is the same, what makes them two different things?
 
@@ -597,8 +598,9 @@ Devika picked up the uruli brush. The oil on the water had been there every nigh
 - **a1s3 (5 min)**  
   *Parent does:* Empty the plate, rinse all the soap off, and fill it with fresh water and pepper. Try it again. Then touch the water a second time without changing it, and see whether the pepper still runs.  
   *Parent says:* Why do we have to rinse the plate first? Where is the soap now?  
-  *Know this first:* Water is made of tiny pieces called molecules, and they pull on each other. At the top of the water this pull works like a stretched skin, and the pepper lies on it. Where you put soap, the pull gets weaker. But at the edge it's still strong, so the water there pulls the whole surface outwards, and the pepper goes along. After that there's soap all over the top, and nothing is left that pulls more strongly than the rest.  
+  *Know this first:* Water is made of tiny pieces called molecules, and they pull on each other. At the top of the water this pull works like a stretched skin, and the pepper lies on it. Where you put soap, the pull gets weaker. But at the edge it's still strong, so the water there pulls the whole surface outwards, and the pepper goes along.  
   *Child mode:* Rinse the plate well, so that no soap is left. Fill it again, put fresh pepper on, and touch it with a soapy finger once more. Then touch the same water a second time. Does the pepper still run away?
+  - Tried it? See why: After that there's soap all over the top, and nothing is left that pulls more strongly than the rest.
   - Note: The first time works well, and the second touch does almost nothing, because the soap has already spread over the whole surface.
   - Think: Did the soap push the pepper, or did the water pull it?
 ### a2 · The Floating Clip: a steel clip on water (15 min)
@@ -612,10 +614,11 @@ Devika picked up the uruli brush. The oil on the water had been there every nigh
 - **a2s2 (7 min)**  
   *Parent does:* Bend down and look from the side at the water around the clip. Then put a tiny dot of soap on your finger and touch the water on the other side of the bowl. Watch the clip.  
   *Parent says:* Look at the water next to the clip. Is it flat?  
-  *Know this first:* Soap has molecules too, and they spread over the top of the water very fast. They pull on each other much less than water molecules do. So where the soap goes, the skin gets weak.  
+  *Know this first:* Soap has molecules too, and they spread over the top of the water very fast. They pull on each other much less than water molecules do.  
   *Child mode:* Look from the side at the water around the clip. Is it flat there? Then put a tiny dot of soap on your finger and touch the water far away from the clip. Watch the clip.
   - Ask: What did the water look like next to the clip? (good: It was bent down, like a cushion under something heavy.)
   - Ask: What did the clip do when the soap came? (good: It slid away or sank.)
+  - Tried it? See why: Where the soap goes, the skin gets weak.
   - Think: You touched the water far from the clip. So how did the clip 'know' about the soap?
 ### a3 · Ice Takes More Room: mark the water, freeze it, look again (20 min, 2 days)
 - **record:** Write how high the water was on day 1, and how high the ice was on day 2. Draw the cup both times.
@@ -629,10 +632,11 @@ Devika picked up the uruli brush. The oil on the water had been there every nigh
 - **a3s2 (10 min)**  
   *Parent does:* Day 2. Measure how high the ice is now, and compare it with the mark. Then hold the cup under the tap until the ice comes loose, and put the ice into a bowl of water.  
   *Parent says:* Did the ice stay at the mark? Nothing was added, so where does that come from?  
-  *Know this first:* No water was added, so it's still the same number of water molecules (those are the tiny pieces that water is made of). In liquid water they move about and can get close to each other. When water freezes, every molecule holds on to four others in a fixed pattern with empty spaces in it. So the same molecules need more room. A thing that has the same weight but takes up more room is lighter for its size, and that's why ice floats.  
+  *Know this first:* No water was added, so it's still the same number of water molecules (those are the tiny pieces that water is made of). In liquid water they move about and can get close to each other. When water freezes, every molecule holds on to four others in a fixed pattern with empty spaces in it.  
   *Child mode:* Measure how high the ice is now. Is it at the mark? Then run some water over the outside of the cup until the ice comes loose, and put the ice in a bowl of water. Does it sink or float?
   - Ask: Where is the top of the ice, compared with the mark? (good: A little above it, by about 4 or 5 millimetres. Ice takes up about one tenth more room.)
   - Ask: Does the ice float? (good: Yes, because it's lighter than the same amount of water.)
+  - Tried it? See why: The same molecules need more room. A thing that has the same weight but takes up more room is lighter for its size, and that's why ice floats.
   - Note: The top is often uneven, with a bump in the middle, so measure at the edge and in the middle. In cold places like Ladakh the ice on a lake floats for the same reason, and fish live in the water underneath.
   - Think: Almost everything else shrinks when it freezes. What would happen to the fish in a cold lake if ice sank?
 ### a4 · Salt Cubes: look closely at a grain of salt (15 min)
@@ -651,8 +655,9 @@ Devika picked up the uruli brush. The oil on the water had been there every nigh
 - **a4s3 (5 min)**  
   *Parent does:* Read how the atoms sit in a grain of salt. Then say in your own words why the grain is a little box.  
   *Parent says:* If you stack boxes in neat rows, what shape does the whole pile get?  
-  *Know this first:* Everything is made of atoms, tiny pieces that are far too small to see, even with your magnifying glass. In salt there are two kinds, sodium and chlorine, and they sit in straight rows and take turns, up, down and sideways. Each one is held by all its neighbours. A grain of salt is a huge stack like this, so its sides are flat and its corners are square. Sugar is different. Its atoms are first joined into groups called molecules, and the molecules are stacked in another pattern.  
+  *Know this first:* Everything is made of atoms, tiny pieces that are far too small to see, even with your magnifying glass. In salt there are two kinds, sodium and chlorine, and they sit in straight rows and take turns, up, down and sideways. Sugar is different. Its atoms are first joined into groups called molecules, and the molecules are stacked in another pattern.  
   *Child mode:* Look at the picture of the inside of a grain of salt. Can you say why the grain is shaped like a box?
+  - Tried it? See why: Every atom in the salt is held by all its neighbours. A grain of salt is a huge stack like this, so its sides are flat and its corners are square.
   - Note: In most things we can name one small group of atoms, a molecule. In salt there's no such group, only the stack.
   - Think: When salt dissolves in water, you can't see it any more. What do you think happens to the stack?
 
@@ -699,9 +704,10 @@ Devika picked up the uruli brush. The oil on the water had been there every nigh
 - **c1s1 (10 min)**  
   *Parent does:* Fill a cup half full of water. Put the first cloth over it and fix it with a rubber band, so that it's tight. Wet the cloth. Hold the cup over the sink and turn it upside down in one go. Count to 10.  
   *Parent says:* Will the water stay in or come out? What do you think?  
-  *Know this first:* Water is made of tiny pieces, called water molecules, and they pull on each other. So the top of water acts like a stretched skin. In a wet cloth there's such a little skin across every hole. And the air under the cup pushes up on it. The water can only run out if air gets in to take its place, and as long as the little skins hold, air can't get in.  
+  *Know this first:* Water is made of tiny pieces, called water molecules, and they pull on each other. So the top of water acts like a stretched skin. In a wet cloth there's such a little skin across every hole. And the air under the cup pushes up on it.  
   *Child mode:* Fill a cup half full of water. Put the cloth with the smallest holes over it, pull it tight and fix it with a rubber band. Wet the cloth. Hold the cup over the sink and turn it upside down in one go. Count to 10. Does the water stay in?
   - Ask: Did the water stay in? (good: It depends on the cloth. With a fine, tight cloth a few drops come out and then it often stays.)
+  - Tried it? See why: The water can only run out if air gets in to take its place, and as long as the little skins hold, air can't get in.
   - Note: A few drops at the start are normal. Turn the cup quickly and hold it straight. If everything leaks, fold the cloth double, pull it tighter, or fill the cup nearly to the top.
 - **c1s2 (15 min)**  
   *Parent does:* Put your cloths in a row, from the smallest holes to the biggest. Test each one in the same way, with the same amount of water, and write down which ones hold for 10 seconds.  
@@ -711,9 +717,9 @@ Devika picked up the uruli brush. The oil on the water had been there every nigh
 - **c1s3 (10 min)**  
   *Parent does:* Put one drop of dish soap in the water and stir. Cover the cup with the best cloth again, and turn it over as before.  
   *Parent says:* Nothing has changed except the soap. What's your guess?  
-  *Know this first:* Soap molecules collect at the top of water, and they pull on each other much less than water molecules do. So the skin over each hole gets weaker.  
   *Child mode:* Stir one drop of dish soap into the water in the cup. Put your best cloth on again and turn the cup over, just like before. What happens now?
   - Ask: What did the soap do? (good: Much more water came out, because the skins over the holes broke.)
+  - Tried it? See why: Soap molecules collect at the top of water, and they pull on each other much less than water molecules do. So the skin over each hole gets weaker.
   - Think: An umbrella is made of cloth too, and cloth has holes. So why don't you get wet?
 
 ## Worksheets

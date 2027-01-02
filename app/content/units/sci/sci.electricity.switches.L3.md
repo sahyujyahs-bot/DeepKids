@@ -697,8 +697,9 @@ Electricity can get through to the lamp only if there's a way without a gap. If 
 - **a3s4 (3 min) · grown-up needed**  
   *Parent does:* Put the batteries back as they were and close the torch. Check that it works. Then draw the loop and compare it with the paper clip switch.  
   *Parent says:* How is this like a switch made from a paper clip?  
-  *Know this first:* Every switch you can press has the same three parts. There are two pieces of metal that have to be joined. Something joins them or takes them apart. And around them is something that doesn't let electricity through, like plastic or card.  
+  *Know this first:* Every switch you can press has the same three parts.  
   *Child mode:* Help to put the batteries back the same way as before. Does the torch work? Now draw the loop with a red line and mark the gap. Look at the switch made from a paper clip in the picture. What's the same?
+  - Tried it? See why: There are two pieces of metal that have to be joined. Something joins them or takes them apart. And around them is something that doesn't let electricity through, like plastic or card.
   - Note: If the torch doesn't light, a battery is the wrong way or the cap isn't screwed on far enough, and then there's a gap at the spring.
   - Think: You could also switch a torch off by taking out a battery. Why is a switch better?
 ### a4 · Count with four cups (15 min)
@@ -754,9 +755,10 @@ Electricity can get through to the lamp only if there's a way without a gap. If 
 - **p1s3 (20 min) · grown-up needed**  
   *Parent does:* Cut a second door and build a second peg switch. Let your child think about how to join the two, then build it and test each door alone and both together.  
   *Parent says:* The bulb should light if the one door or the other one opens. In a row or side by side?  
-  *Know this first:* There are two ways to join two switches. In a row, they're one after the other on the same path, and both must be closed for the bulb to light. Side by side, each has a path of its own, and one closed switch is enough. To join them side by side, you join the foil of the upper jaws of both pegs with one strip, and the foil of the lower jaws with another strip.  
+  *Know this first:* There are two ways to join two switches. To join them side by side, you join the foil of the upper jaws of both pegs with one strip, and the foil of the lower jaws with another strip.  
   *Child mode:* Build a second door with a second peg. The bulb should light if any one of the doors opens. Do you have to join the pegs in a row or side by side? Draw it first, then build it. Test the first door alone, then the second one alone, then both. What would you still make better?
   - Ask: Why did you join them like this? (good: Side by side, one open door is enough.; In a row, both doors would have to be open.)
+  - Tried it? See why: In a row, they're one after the other on the same path, and both must be closed for the bulb to light. Side by side, each has a path of its own, and one closed switch is enough.
   - Note: It has to be side by side. If the bulb is lit with both doors shut, one tab has slipped out or two strips of foil touch.
   - Think: The battery could be empty one day, and then the alarm says nothing. How could you notice that?
 

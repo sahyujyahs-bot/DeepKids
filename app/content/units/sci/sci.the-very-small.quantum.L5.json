@@ -1875,6 +1875,7 @@
      "do": "Look at the whole grid. What's the biggest number? Is there a 4 anywhere? Then look at the picture and go through it line by line to see why there can't be one. At the end write what you thought, what you saw, and why.",
      "say": "What's the biggest number in our grid? Let's find out why there's no 4.",
      "kid": "Look for the biggest number in your grid. Is there a 4? Now look at the picture. The first three lines each say that two of your words have to be the same. Put them together, and all the words are the same. But two heads need two different words, so that can't work. Write down what you thought, what you saw, and why.",
+     "after": "If each photon had its answers fixed beforehand, that would be a plan like yours, and the pair couldn't win more than 3 out of 4, which is 75 out of 100.",
      "adult": false,
      "ask": [
       {
@@ -1887,7 +1888,7 @@
      ],
      "parent": "What the grid shows is certain: no plan wins more than 3 out of 4. It doesn't tell us what links two photons, and physicists don't agree about that. Ask your child what else they'd like to test.",
      "think": "Linked photons do better than any plan. What does that tell you about how they get their answers?",
-     "know": "Now, what has this to do with light? Light comes in tiny packets called photons. People can make two photons together that are linked, and each of them can 'play' this game: it's tested in one place, its partner in another, far away, and each test has only two possible results, like your red and blue. If each photon had its answers fixed beforehand, that would be a plan like yours, and the pair couldn't win more than 3 out of 4, which is 75 out of 100. In labs people have measured such pairs, and they go past that. The theory says about 85 out of 100. So the photons don't have a plan like yours. You can't test that at home, and what the photons have instead, nobody has settled."
+     "know": "Now, what has this to do with light? Light comes in tiny packets called photons. People can make two photons together that are linked, and each of them can 'play' this game: it's tested in one place, its partner in another, far away, and each test has only two possible results, like your red and blue. In labs people have measured such pairs, and they go past that. The theory says about 85 out of 100. So the photons don't have a plan like yours. You can't test that at home, and what the photons have instead, nobody has settled."
     }
    ],
    "art": "A tidy flat-lay on a plain table of everything for \"The Three-in-Four Game: can any plan win more than 3 rounds in 4?\": 2 coins of the same kind, paper, 2 pencils, book or a cardboard sheet, clock or a phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
@@ -1975,10 +1976,11 @@
      "do": "Draw the ramp and the staircase, and put a dot at every height where the eraser stayed. Then talk about the electron: which of the two is it like, and in what way is it not like a staircase at all?",
      "say": "On which of the two can you count the heights? An electron's energy is like that one.",
      "kid": "Draw the ramp and the staircase. Put a dot at every height where the eraser stayed. Could you put more dots on the ramp if you tried more places? And on the staircase? Now think of the electron, which can have only certain amounts of energy. Is that like the ramp or like the staircase?",
+     "after": "On the ramp there's always another height between two heights. On the staircase there isn't. An electron in an atom is like the staircase.",
      "adult": false,
      "parent": "The electron's energy goes in steps, like the staircase. A swing's energy goes in steps too, but they're so tiny that it looks like a ramp to us.",
      "think": "If you push a swing, it looks as if it can go to any height, like the ramp. What if there are steps there too, and they're just too small to see? How could you find out?",
-     "know": "An amount that comes in steps like this is called a quantum amount. On the ramp there's always another height between two heights. On the staircase there isn't. An electron in an atom is like the staircase. But it isn't really standing anywhere up high. The steps are steps of energy, and we only use height to imagine them."
+     "know": "An amount that comes in steps like this is called a quantum amount. But it isn't really standing anywhere up high. The steps are steps of energy, and we only use height to imagine them."
     }
    ],
    "art": "A tidy flat-lay on a plain table of everything for \"Ramp or staircase: which heights can something rest at?\": hardback book or stiff cardboard, 4 books of the same thickness, small eraser or a small toy, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
@@ -2312,9 +2314,10 @@
      "do": "Draw a page with five rows and four columns: claim, where, pile, my question. Read the three questions aloud: Is there an experiment? Do physicists agree on it? Could others check it? Try them with one claim, 'quantum water heals the body'.",
      "say": "If someone tells us that something is quantum, we ask three things. Is there an experiment? Do physicists agree? Could others check it? Let's try it with quantum water.",
      "kid": "Draw a page with five rows. Make four columns: claim, where, pile, my question. Then try the three questions on this claim: 'Quantum water heals the body.' Is there an experiment? Do physicists agree on it? Could other people check it?",
+     "after": "For quantum water, nobody has an experiment that shows it, and nobody can measure any difference from tap water. So it goes on C.",
      "adult": false,
      "parent": "If you don't come across any claims this week, there are spare ones for day 4.",
-     "know": "'Quantum' is a real word from science. It's about how very small things behave, like atoms and packets of light. Because it sounds clever, people also use it to sell things. So there are three piles. A is for what has been measured and agreed. B is for what scientists still argue about. C is for what no experiment supports. The three questions help you to find the pile. For quantum water, nobody has an experiment that shows it, and nobody can measure any difference from tap water. So it goes on C."
+     "know": "'Quantum' is a real word from science. It's about how very small things behave, like atoms and packets of light. Because it sounds clever, people also use it to sell things. So there are three piles. A is for what has been measured and agreed. B is for what scientists still argue about. C is for what no experiment supports. The three questions help you to find the pile."
     },
     {
      "id": "p1s2",

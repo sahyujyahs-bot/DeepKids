@@ -486,8 +486,9 @@ Then the fan began to turn, and the lights came back on. Kavya switched the torc
 - **s4 (5 min)**  
   *Parent does:* Let your child explain both results with the cycle chain.  
   *Parent says:* How is our loop like a cycle chain?  
-  *Know this first:* A metal wire is full of tiny particles called electrons, far too small to see, and they can move along in the metal. They're in the wire all the time, also when it's lying in a drawer. The battery only pushes them. Think of a cycle chain: when you push the pedal, the links at the back wheel move at once, because all the links are there already and joined to each other.  
+  *Know this first:* A metal wire is full of tiny particles called electrons, far too small to see, and they can move along in the metal. The battery only pushes them.  
   *Child mode:* Use the cycle chain to explain your two results. Why did the bulb light at once, even with the long wire? And why did one gap stop everything, wherever it was? Say what you think, what you saw, and why it's like that.
+  - Tried it? See why: The electrons are in the wire all the time, also when it's lying in a drawer. Think of a cycle chain: when you push the pedal, the links at the back wheel move at once, because all the links are there already and joined to each other.
   - Note: A good answer could be: a gap anywhere puts the bulb out, because the electrons move together all round the loop, like the links of a chain. And the bulb doesn't wait, because the electrons are in the long wire already and all start together. For the thinking question: the electrons come back to the battery, so they don't run out. What the battery runs out of is the energy in its chemicals. Energy is what it needs for pushing.
   - Think: The electrons go round and come back to the battery. So what does a battery run out of when it's flat?
 ### e3 · Two Batteries: brighter, or nothing at all? (20 min)
@@ -505,8 +506,9 @@ Then the fan began to turn, and the lights came back on. Kavya switched the torc
 - **s2 (6 min) · grown-up needed**  
   *Parent does:* Join the red wire of one holder to the black wire of the other. Join the two wires that are left to the bulb.  
   *Parent says:* Both batteries push the same way now. What will the bulb do?  
-  *Know this first:* A battery has a plus end, the one with the bump, and a minus end, the flat one. It always pushes round the loop in the same direction, out at plus and in at minus. On most holders the red wire comes from plus and the black one from minus. If you join the plus of one battery to the minus of the other, both push in the same direction.  
+  *Know this first:* A battery has a plus end, the one with the bump, and a minus end, the flat one. It always pushes round the loop in the same direction, out at plus and in at minus. On most holders the red wire comes from plus and the black one from minus.  
   *Child mode:* Guess first: will two batteries make it brighter, or dimmer? Then take the red wire of one holder and the black wire of the other holder and twist them together. Now there's one red and one black wire left over. Join those two to the bulb holder. What does the bulb do?
+  - Tried it? See why: If you join the plus of one battery to the minus of the other, both push in the same direction.
   - Note: The bulb is clearly brighter. Two batteries in a line that face the same way push with 1.5 and 1.5 volts, and that's 3 volts together. It's a little more than the 2.5 V that the bulb is made for, and it can take that. Check where the red and the black wire come from in your holders, because not all are the same.
 - **s3 (6 min) · grown-up needed**  
   *Parent does:* Turn one battery in its holder so that it faces the other way, and look at the bulb.  
@@ -602,8 +604,8 @@ Then the fan began to turn, and the lights came back on. Kavya switched the torc
 - **s3 (5 min)**  
   *Parent does:* Put it together, switch it on and off, and let your child follow the loop from the outside.  
   *Parent says:* What does the switch do to the loop?  
-  *Know this first:* A switch has two pieces of metal inside. They can touch each other, or they can be apart with a little air in between, and electricity from a battery can't cross the air.  
   *Child mode:* Put the torch together again, with the bumps of the batteries towards the light. Switch it on and off a few times, and follow the loop with your finger on the outside of the torch. What do you think the switch does to the loop?
+  - Tried it? See why: A switch has two pieces of metal inside. They can touch each other, or they can be apart with a little air in between, and electricity from a battery can't cross the air.
   - Check: What happens inside a torch when you slide the switch off? → **Two metal parts move apart and make a gap in the loop**
 ### a5 · Make a Paper Clip Switch (20 min)
 - **safety:** Drawing pins are sharp, so a grown-up pushes them in. Use one ordinary AA battery. Never use a wall socket, a charger, a rechargeable battery or a lithium one, because those can give so much electricity that a wire burns you or a person gets hurt. Don't join the two ends of the battery with just a wire or foil and no bulb: it gets hot in a few seconds and can burn fingers. If anything feels warm, take the wire off and let it cool. A grown-up strips the wire ends and stays close.
@@ -647,8 +649,9 @@ Then the fan began to turn, and the lights came back on. Kavya switched the torc
 - **s3 (3 min)**  
   *Parent does:* Look at the string together and talk about what was used up.  
   *Parent says:* Did the bulb use up the string? What did the battery use up?  
-  *Know this first:* When you pull, run or carry something, your body needs energy for it, and you get that from your food. A battery needs energy for its pushing too, and it gets it from the chemicals inside.  
+  *Know this first:* When you pull, run or carry something, your body needs energy for it, and you get that from your food.  
   *Child mode:* Look at your string. Is there any less of it now? Then what got used up while you were playing? Think about who got tired.
+  - Tried it? See why: A battery needs energy for its pushing too, and it gets it from the chemicals inside.
   - Note: There are so many electrons that nobody could count them, and they fill the whole wire, not just a thin line in it. Nobody pulls them with hands. And in a string each part pulls the next one, while the electrons are pushed by the battery everywhere in the wire. Any fair difference is a good answer.
   - Check: In this game, what is the battery using up? → **Its own energy, from pulling**
   - Think: No game is exactly like the real thing. What is different between real electrons and your string?
@@ -704,8 +707,9 @@ Then the fan began to turn, and the lights came back on. Kavya switched the torc
 - **s1 (5 min)**  
   *Parent does:* Look at a doorbell or a fridge door and talk about what closes the gap and what opens it.  
   *Parent says:* What opens the gap again when we stop pressing?  
-  *Know this first:* A bulb lights only when the loop from the battery through the bulb and back has no gap. A switch is a gap that you can close. In a doorbell, a button closes the gap while you press it, and a spring opens it again when you let go. That's called a press switch.  
+  *Know this first:* A bulb lights only when the loop from the battery through the bulb and back has no gap. A switch is a gap that you can close. That's called a press switch.  
   *Child mode:* Find a press switch at home, like the doorbell, or the little button that the door of the fridge presses. What closes the gap, and what opens it again? Your step-on switch needs the same two things.
+  - Tried it? See why: In a doorbell, a button closes the gap while you press it, and a spring opens it again when you let go.
 - **s2 (18 min) · grown-up needed**  
   *Parent does:* Foil on two squares, a wire on each, the sponge with the hole in between. Join it in a loop with the battery and the bulb.  
   *Parent says:* What do the two foils do when you press? And when you let go?  

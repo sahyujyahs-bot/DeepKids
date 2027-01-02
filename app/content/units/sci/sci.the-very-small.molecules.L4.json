@@ -1532,10 +1532,11 @@
      "do": "Put the two rows of numbers next to each other. Is every soapy number smaller than every plain one? Then talk about what the numbers can't tell you. They don't say how many drops another coin would hold.",
      "say": "Which water made the higher dome? Can you say why, in your own words?",
      "kid": "Look at your two rows of numbers. Which water made the bigger dome? Try to say why, using the word pull. Then say one thing that your test doesn't tell you, for example about other coins.",
+     "after": "Soap has tiny pieces too, soap molecules. They collect at the top of the water, and they pull on each other much less, so the surface gets weaker.",
      "adult": false,
      "parent": "A good answer is that plain water pulls itself together more strongly than soapy water. Any honest answer about what the test leaves open is fine.",
      "think": "Nothing is holding the edge of the water, and still it doesn't run off. What would happen if the water molecules didn't pull on each other at all?",
-     "know": "Water is made of tiny pieces called water molecules, far too small to see, and they pull on each other. At the top there's no water above them, so they're pulled sideways and down, and the whole surface pulls itself together. That's what holds the dome. Soap has tiny pieces too, soap molecules. They collect at the top of the water, and they pull on each other much less, so the surface gets weaker."
+     "know": "Water is made of tiny pieces called water molecules, far too small to see, and they pull on each other. At the top there's no water above them, so they're pulled sideways and down, and the whole surface pulls itself together. That's what holds the dome."
     },
     {
      "id": "e1s5",
@@ -1677,10 +1678,10 @@
      "do": "Say one thing that your clay model shows truly, and one thing that it gets wrong or leaves out.",
      "say": "If you were as small as a molecule, would you see balls and sticks?",
      "kid": "Say one thing your model shows truly about the real molecule. Then say one thing it gets wrong or leaves out.",
+     "after": "Your model shows which atoms there are and what is joined to what, and that's true. But real atoms have no colour, and the colours are only a code. A real join isn't a stick, it's the place where the shared electrons mostly are. And a real molecule never stops moving.",
      "adult": false,
      "parent": "Accept any sensible answer. That the real one is far, far smaller is a good one too.",
-     "think": "Both models have the same list of atoms. If the list is the same, what makes them two different things?",
-     "know": "Your model shows which atoms there are and what is joined to what, and that's true. But real atoms have no colour, and the colours are only a code. A real join isn't a stick, it's the place where the shared electrons mostly are. And a real molecule never stops moving."
+     "think": "Both models have the same list of atoms. If the list is the same, what makes them two different things?"
     }
    ],
    "art": "A tidy flat-lay on a plain table of everything for \"Same Atoms, Two Molecules: build ethanol and dimethyl ether from clay\": clay or dough balls in three colours: 2 black, toothpicks cut in half by a grown-up, plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly.",
@@ -1778,9 +1779,10 @@
      "do": "Empty the plate, rinse all the soap off, and fill it with fresh water and pepper. Try it again. Then touch the water a second time without changing it, and see whether the pepper still runs.",
      "say": "Why do we have to rinse the plate first? Where is the soap now?",
      "kid": "Rinse the plate well, so that no soap is left. Fill it again, put fresh pepper on, and touch it with a soapy finger once more. Then touch the same water a second time. Does the pepper still run away?",
+     "after": "After that there's soap all over the top, and nothing is left that pulls more strongly than the rest.",
      "adult": false,
      "think": "Did the soap push the pepper, or did the water pull it?",
-     "know": "Water is made of tiny pieces called molecules, and they pull on each other. At the top of the water this pull works like a stretched skin, and the pepper lies on it. Where you put soap, the pull gets weaker. But at the edge it's still strong, so the water there pulls the whole surface outwards, and the pepper goes along. After that there's soap all over the top, and nothing is left that pulls more strongly than the rest.",
+     "know": "Water is made of tiny pieces called molecules, and they pull on each other. At the top of the water this pull works like a stretched skin, and the pepper lies on it. Where you put soap, the pull gets weaker. But at the edge it's still strong, so the water there pulls the whole surface outwards, and the pepper goes along.",
      "parent": "The first time works well, and the second touch does almost nothing, because the soap has already spread over the whole surface."
     }
    ],
@@ -1850,6 +1852,7 @@
      "do": "Bend down and look from the side at the water around the clip. Then put a tiny dot of soap on your finger and touch the water on the other side of the bowl. Watch the clip.",
      "say": "Look at the water next to the clip. Is it flat?",
      "kid": "Look from the side at the water around the clip. Is it flat there? Then put a tiny dot of soap on your finger and touch the water far away from the clip. Watch the clip.",
+     "after": "Where the soap goes, the skin gets weak.",
      "adult": false,
      "ask": [
       {
@@ -1866,7 +1869,7 @@
       }
      ],
      "think": "You touched the water far from the clip. So how did the clip 'know' about the soap?",
-     "know": "Soap has molecules too, and they spread over the top of the water very fast. They pull on each other much less than water molecules do. So where the soap goes, the skin gets weak."
+     "know": "Soap has molecules too, and they spread over the top of the water very fast. They pull on each other much less than water molecules do."
     }
    ],
    "art": "A tidy flat-lay on a plain table of everything for \"The Floating Clip: a steel clip on water\": small steel paper clip, bowl of water, fork, small square of tissue, dish soap. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
@@ -1939,6 +1942,7 @@
      "do": "Day 2. Measure how high the ice is now, and compare it with the mark. Then hold the cup under the tap until the ice comes loose, and put the ice into a bowl of water.",
      "say": "Did the ice stay at the mark? Nothing was added, so where does that come from?",
      "kid": "Measure how high the ice is now. Is it at the mark? Then run some water over the outside of the cup until the ice comes loose, and put the ice in a bowl of water. Does it sink or float?",
+     "after": "The same molecules need more room. A thing that has the same weight but takes up more room is lighter for its size, and that's why ice floats.",
      "adult": false,
      "ask": [
       {
@@ -1956,7 +1960,7 @@
      ],
      "parent": "The top is often uneven, with a bump in the middle, so measure at the edge and in the middle. In cold places like Ladakh the ice on a lake floats for the same reason, and fish live in the water underneath.",
      "think": "Almost everything else shrinks when it freezes. What would happen to the fish in a cold lake if ice sank?",
-     "know": "No water was added, so it's still the same number of water molecules (those are the tiny pieces that water is made of). In liquid water they move about and can get close to each other. When water freezes, every molecule holds on to four others in a fixed pattern with empty spaces in it. So the same molecules need more room. A thing that has the same weight but takes up more room is lighter for its size, and that's why ice floats."
+     "know": "No water was added, so it's still the same number of water molecules (those are the tiny pieces that water is made of). In liquid water they move about and can get close to each other. When water freezes, every molecule holds on to four others in a fixed pattern with empty spaces in it."
     }
    ],
    "art": "A tidy flat-lay on a plain table of everything for \"Ice Takes More Room: mark the water, freeze it, look again\": plastic cup with straight sides, water, ruler, marker pen, freezer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
@@ -2044,8 +2048,9 @@
      "do": "Read how the atoms sit in a grain of salt. Then say in your own words why the grain is a little box.",
      "say": "If you stack boxes in neat rows, what shape does the whole pile get?",
      "kid": "Look at the picture of the inside of a grain of salt. Can you say why the grain is shaped like a box?",
+     "after": "Every atom in the salt is held by all its neighbours. A grain of salt is a huge stack like this, so its sides are flat and its corners are square.",
      "adult": false,
-     "know": "Everything is made of atoms, tiny pieces that are far too small to see, even with your magnifying glass. In salt there are two kinds, sodium and chlorine, and they sit in straight rows and take turns, up, down and sideways. Each one is held by all its neighbours. A grain of salt is a huge stack like this, so its sides are flat and its corners are square. Sugar is different. Its atoms are first joined into groups called molecules, and the molecules are stacked in another pattern.",
+     "know": "Everything is made of atoms, tiny pieces that are far too small to see, even with your magnifying glass. In salt there are two kinds, sodium and chlorine, and they sit in straight rows and take turns, up, down and sideways. Sugar is different. Its atoms are first joined into groups called molecules, and the molecules are stacked in another pattern.",
      "parent": "In most things we can name one small group of atoms, a molecule. In salt there's no such group, only the stack.",
      "think": "When salt dissolves in water, you can't see it any more. What do you think happens to the stack?"
     }
@@ -2225,6 +2230,7 @@
      "do": "Fill a cup half full of water. Put the first cloth over it and fix it with a rubber band, so that it's tight. Wet the cloth. Hold the cup over the sink and turn it upside down in one go. Count to 10.",
      "say": "Will the water stay in or come out? What do you think?",
      "kid": "Fill a cup half full of water. Put the cloth with the smallest holes over it, pull it tight and fix it with a rubber band. Wet the cloth. Hold the cup over the sink and turn it upside down in one go. Count to 10. Does the water stay in?",
+     "after": "The water can only run out if air gets in to take its place, and as long as the little skins hold, air can't get in.",
      "adult": false,
      "ask": [
       {
@@ -2235,7 +2241,7 @@
       }
      ],
      "parent": "A few drops at the start are normal. Turn the cup quickly and hold it straight. If everything leaks, fold the cloth double, pull it tighter, or fill the cup nearly to the top.",
-     "know": "Water is made of tiny pieces, called water molecules, and they pull on each other. So the top of water acts like a stretched skin. In a wet cloth there's such a little skin across every hole. And the air under the cup pushes up on it. The water can only run out if air gets in to take its place, and as long as the little skins hold, air can't get in."
+     "know": "Water is made of tiny pieces, called water molecules, and they pull on each other. So the top of water acts like a stretched skin. In a wet cloth there's such a little skin across every hole. And the air under the cup pushes up on it."
     },
     {
      "id": "c1s2",
@@ -2259,6 +2265,7 @@
      "do": "Put one drop of dish soap in the water and stir. Cover the cup with the best cloth again, and turn it over as before.",
      "say": "Nothing has changed except the soap. What's your guess?",
      "kid": "Stir one drop of dish soap into the water in the cup. Put your best cloth on again and turn the cup over, just like before. What happens now?",
+     "after": "Soap molecules collect at the top of water, and they pull on each other much less than water molecules do. So the skin over each hole gets weaker.",
      "adult": false,
      "ask": [
       {
@@ -2268,8 +2275,7 @@
        ]
       }
      ],
-     "think": "An umbrella is made of cloth too, and cloth has holes. So why don't you get wet?",
-     "know": "Soap molecules collect at the top of water, and they pull on each other much less than water molecules do. So the skin over each hole gets weaker."
+     "think": "An umbrella is made of cloth too, and cloth has holes. So why don't you get wet?"
     }
    ],
    "general": [

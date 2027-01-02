@@ -526,11 +526,10 @@ What do packets do? A packet is the smallest amount of light that you can get, a
 - **s6 (3 min)**  
   *Parent does:* Read together why it happens. Then write three sentences: what you thought, what you saw and why.  
   *Parent says:* What did you think, what did you see, and why do you think it happens?  
-  *Know this first:* Why are there extra lamps at all? Light behaves like a wave here. It spreads out from every hole in the cloth, like a ripple, and the ripples from all the holes meet. In most directions they cancel, that means the high part of one meets the low part of another and nothing is left. In a few directions they all arrive in step, and there you see a spot.
-
-And why are the spots farther out with a fine cloth? In the first spot, the light from each hole has gone just one wave farther than the light from the hole next to it. If the holes are very close together, the light has to go off at a bigger slant before it's one whole wave farther.  
+  *Know this first:* Light behaves like a wave here.  
   *Child mode:* Write three sentences: what you thought before, what you saw, and why you think it happens. Then tell somebody what this test can't tell us about light.
   - Ask: Does this test tell us if light comes in packets? (good: No, it shows only that light spreads out and adds up.; For packets we need another kind of test, like a camera in the dark.)
+  - Tried it? See why: Why are there extra lamps at all? Light spreads out from every hole in the cloth, like a ripple, and the ripples from all the holes meet. In most directions they cancel, that means the high part of one meets the low part of another and nothing is left. In a few directions they all arrive in step, and there you see a spot. And why are the spots farther out with a fine cloth? In the first spot, the light from each hole has gone just one wave farther than the light from the hole next to it. If the holes are very close together, the light has to go off at a bigger slant before it's one whole wave farther.
   - Note: This test shows one side of light, the side that spreads. A camera or a glow star shows the other side.
   - Think: You chose this test. Would another test show you something else about the same light?
 
@@ -554,8 +553,9 @@ And why are the spots farther out with a fine cloth? In the first spot, the ligh
 - **a1s3 (5 min)**  
   *Parent does:* Draw three boxes, for a wide gap, a narrower gap and a gap that's nearly shut, and draw in each what the light looked like. Then write one sentence about what happened.  
   *Parent says:* You made the gap narrower, and the light got wider. Would little balls do that?  
-  *Know this first:* Little balls would only get fewer. But a wave spreads out behind a gap, and the narrower the gap, the more it spreads. You can see the same thing with ripples in water. So here light behaves like a wave. This spreading has a name, diffraction.  
+  *Know this first:* Little balls would only get fewer. You can see the same thing with ripples in water. This spreading has a name, diffraction.  
   *Child mode:* Draw three boxes, for a wide gap, a narrower gap and a gap that's nearly shut. Draw in each box what the tiny light turned into. Then write one sentence: when the gap got narrower, the light …
+  - Tried it? See why: A wave spreads out behind a gap, and the narrower the gap, the more it spreads. So here light behaves like a wave.
   - Think: Sound goes through an open door and spreads out behind it, so you can hear somebody you can't see. Light needs a gap as thin as a hair before you notice it. What could that tell us about how long the waves of light are?
 ### a2 · Colours in a soap film (20 min)
 - **safety:** Soapy water stings in the eyes, so keep your face away when the film pops. Wipe up what drips on the floor, because it's slippery.
@@ -581,10 +581,11 @@ And why are the spots farther out with a fine cloth? In the first spot, the ligh
 - **a2s4 (3 min)**  
   *Parent does:* Look at the picture of the film from the side and read how the colours come about. Then write one sentence about it in your own words.  
   *Parent says:* Two waves come back from the film. When do they add up, and when do they cancel?  
-  *Know this first:* Light is a wave, and white daylight has waves of all colours in it, long ones for red and short ones for violet. Some of the light bounces off the front of the film, that's wave 1. Some goes in and bounces off the back, that's wave 2, and it has gone a little farther.
+  *Know this first:* Light is a wave, and white daylight has waves of all colours in it, long ones for red and short ones for violet. Some of the light bounces off the front of the film, that's wave 1.
 
-When the two meet, they can be in step, so that the high parts come together. Then that colour gets stronger. Or the high part of one meets the low part of the other, and that colour is gone. Which colours get stronger depends on how thick the film is just there. So a thin place and a thick place have different colours.  
+When the two meet, they can be in step, so that the high parts come together. Then that colour gets stronger. Or the high part of one meets the low part of the other, and that colour is gone. So a thin place and a thick place have different colours.  
   *Child mode:* Look at the picture. Light comes from the left, and two waves go back, number 1 and number 2. With your finger, follow the way of wave 1 and then the way of wave 2. Which one has gone farther? Now write one sentence: the colours come from …
+  - Tried it? See why: Some light bounces off the front of the film, that's wave 1. Some goes in and bounces off the back, that's wave 2, and it has gone a little farther. Which colours get stronger depends on how thick the film is just there.
   - Think: A peacock's blue isn't paint either. What do you think its feathers might have in them?
 ### a3 · A rice camera: why dark photos look grainy (20 min)
 - **record:** Draw the grid twice, small. In the first one write how many of the 10 grains were in each square, in the second how many of the 100. Then shade both.
@@ -611,8 +612,9 @@ When the two meet, they can be in step, so that the high parts come together. Th
 - **a3s4 (4 min)**  
   *Parent does:* Shade both small grids with a pencil. The square with the most grains stays white. A square with 0 grains gets very dark. The others are in between, the fewer grains, the darker. Do this for each picture by itself. Then look at both from the other side of the room.  
   *Parent says:* Both are photos of the same plain wall. Which one looks more like a plain wall?  
-  *Know this first:* More packets of light make a brighter place in the photo, so a square with many grains is light and an empty one is dark. We start from the fullest square in each picture, because a phone does that too. It makes a dark photo brighter, and then you see the specks even better.  
+  *Know this first:* More packets of light make a brighter place in the photo, so a square with many grains is light and an empty one is dark. We start from the fullest square in each picture, because a phone does that too.  
   *Child mode:* Shade your two small grids. In each picture, leave the square with the most grains white. Make a square with 0 grains very dark. The others are in between, and the fewer grains, the darker. Now look at both from far away. Which one looks grainy, full of dark and light specks?
+  - Tried it? See why: A phone makes a dark photo brighter, and then you see the specks even better.
   - Note: The picture with 10 grains is a mix of black and white. The one with 100 is smoother, and with thousands of grains it would be nearly plain. If you have a phone, take a photo in a dark room and make it large on the screen. Some phones smooth out the grain, so you may not see it.
   - Think: If light came smoothly, like water from a tap, would a dark photo still be grainy?
 
@@ -636,16 +638,18 @@ When the two meet, they can be in step, so that the high parts come together. Th
 - **p1s3 (15 min)**  
   *Parent does:* Look for three things whose colour changes when you tilt them, like a feather, the shiny side of a CD or a soap bubble. Tilt each one in the light and write what happens. Compare it with something painted.  
   *Parent says:* Does a painted thing change its colour when you tilt it?  
-  *Know this first:* Paint takes in some colours and sends back the others, and it looks the same from every side. Thin layers and fine grooves make colours in another way. They let some waves add up and others cancel. When you tilt them, the light goes a slightly different way, and so other colours add up.  
+  *Know this first:* Thin layers and fine grooves make colours in another way. They let some waves add up and others cancel. When you tilt them, the light goes a slightly different way, and so other colours add up.  
   *Child mode:* Find three things whose colour changes when you tilt them. Try a feather, the shiny side of a CD or a soap bubble. Write what happens to each. Then tilt something painted, like a toy. Does its colour change too?
   - Ask: Why does the colour change when you tilt it? (good: The light goes another way through the thin layers, and then other colours add up.; So it's a clue for waves.)
+  - Tried it? See why: Paint takes in some colours and sends back the others, and it looks the same from every side.
   - Note: A feather that lies on the ground is fine to look at, but wash your hands after you've touched it. Don't take feathers from a nest.
 - **p1s4 (15 min)**  
   *Parent does:* If you have a glow sticker, leave it in a closed drawer for half an hour. Then hold it near a phone screen that shows a white page, for about 10 seconds, and look at it in the dark. If you have a solar calculator, switch it on and slowly cover the dark strip with a finger. Write what you see.  
   *Parent says:* What does the sticker do with the light? What does the calculator do without it?  
-  *Know this first:* Light is always caught in whole packets, and how big a packet is depends on its colour. In the sticker, one blue packet from the screen is big enough to lift an electron, a tiny piece of an atom, up to a higher energy. Later it drops down again, and you see a glow. A red packet is too small for that, even if many of them come. In the calculator's strip each packet sets one electron free, and these electrons are the electricity that it needs.  
+  *Know this first:* Light is always caught in whole packets, and how big a packet is depends on its colour. A red packet is too small for that, even if many of them come.  
   *Child mode:* Put a glow sticker into a closed drawer for half an hour. Then hold it close to a bright phone screen for 10 seconds and look at it in the dark. Or switch on a solar calculator and slowly cover its dark strip with your finger. What happens? Write it down.
   - Ask: Why can a little blue light do something that a lot of red light can't? (good: Each blue packet is big enough by itself.; The red ones are too small, and they don't add up.)
+  - Tried it? See why: In the sticker, one blue packet from the screen is big enough to lift an electron, a tiny piece of an atom, up to a higher energy. Later it drops down again, and you see a glow. In the calculator's strip each packet sets one electron free, and these electrons are the electricity that the calculator needs.
   - Note: Some calculators also have a battery, and then they don't stop when you cover the strip. If you have neither of the two, take a photo in a dark room and look for specks. They come partly from single packets of light.
 - **p1s5 (15 min)**  
   *Parent does:* Make two lists, wave clues on the left and packet clues on the right, with everything you saw this week. Then write what you think light is, and why. In the last line write what you still want to find out.  

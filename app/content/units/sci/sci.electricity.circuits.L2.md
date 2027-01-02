@@ -346,8 +346,9 @@ On the first night of Navaratri the neighbours came to see the golu, and there w
 - **s5 (5 min)**  
   *Parent does:* Ask for a guess, move the wire from the bump to the flat end, next to the other one, look and write. Move it back. Then ask for a guess, turn the bulb one turn out of the holder, look and write. Screw it in again.  
   *Parent says:* Both wires are still on the battery. So will the bulb shine or not?  
-  *Know this first:* Inside the holder there's a small metal strip under the bulb. When the bulb is screwed in, the metal tip at its bottom presses on this strip. If you turn the bulb out a little, the tip comes up with it.  
+  *Know this first:* Inside the holder there's a small metal strip under the bulb. When the bulb is screwed in, the metal tip at its bottom presses on this strip.  
   *Child mode:* Two more tests. First guess what happens if both wires are on the flat end of the battery. Take the wire off the bump and push it under the rubber band at the flat end, next to the other one. Look, and write L or D. Put it back on the bump. Now guess what happens if the bulb is a little loose. Turn it one turn out of its holder, look, and write L or D. Then screw it in again.
+  - Tried it? See why: If you turn the bulb out a little, the metal tip at its bottom comes up with it, and it doesn't touch the strip any more.
   - Note: The bulb is dark both times. If it still shines after one turn, turn it out a little more. Let it cool for a moment before you touch the glass.
 - **s6 (5 min)**  
   *Parent does:* Count the Ls and the Ds. Ask your child what was different in the tests where the bulb was dark, and wait for the answer.  
@@ -368,9 +369,10 @@ On the first night of Navaratri the neighbours came to see the golu, and there w
 - **s1 (4 min) · grown-up needed**  
   *Parent does:* Build the circuit with the rubber band and check that the bulb shines. Write down the first result and ask for a guess about the second test.  
   *Parent says:* What do you think the bulb will do if the electricity comes from the opposite side?  
-  *Know this first:* A battery pushes electricity from one of its ends, through the ring, to the other end. We draw this with arrows from plus, the bump, to minus, the flat end. So if you swap the two wires on the battery, the electricity goes round the opposite way, and it goes through the bulb in the opposite direction.  
+  *Know this first:* A battery pushes electricity from one of its ends, through the ring, to the other end. We draw this with arrows from plus, the bump, to minus, the flat end.  
   *Child mode:* Build your circuit. Push one wire under the rubber band at the bump and the other at the flat end, and join each to one screw of the holder. When the bulb shines, write it in your table. Now guess. If you swap the two wires on the battery, will the bulb shine, shine less, or stay dark?
   - Ask: Why do you think so? (good: It'll be dark, because the battery is the wrong way.; It'll shine, because there's still a wire on each end.)
+  - Tried it? See why: If you swap the two wires on the battery, the electricity goes round the opposite way, and it goes through the bulb in the opposite direction.
 - **s2 (6 min)**  
   *Parent does:* Take both wires off the battery. Put the one that was on the bump on the flat end, and the other on the bump. Look and write. Put them back, then swap the two wires on the screws of the holder. Look and write again.  
   *Parent says:* Look closely. Is it as bright as before?  
@@ -386,9 +388,10 @@ On the first night of Navaratri the neighbours came to see the golu, and there w
 - **s4 (4 min)**  
   *Parent does:* Ask your child to compare the bulb and the remote. Then look at the picture with the two rows of batteries together.  
   *Parent says:* We turned things around in both of them. Why did the bulb go on shining, and the remote stopped?  
-  *Know this first:* Think of two children pushing a heavy box. If they push from the same side, it moves. If they stand on opposite sides and push equally hard, nothing moves. Two batteries are like that as well. In the remote, the battery you turned pushed against the other one.  
+  *Know this first:* Think of two children pushing a heavy box. If they push from the same side, it moves. If they stand on opposite sides and push equally hard, nothing moves. Two batteries are like that as well.  
   *Child mode:* In the bulb circuit you had one battery, and after the swap it pushed the opposite way, but nothing was pushing against it. What was different in the remote? Look at the picture with the two rows, and explain it to somebody.
   - Ask: Why did the bulb shine both times? (good: There was still a wire on each end of the battery.; The thin wire gets hot from both sides.)
+  - Tried it? See why: In the remote, the battery you turned pushed against the other one.
   - Note: Turning one of the two makes them push against each other, so there's nothing left to work the remote. Even if both were turned, most remotes wouldn't work, because some parts inside let electricity through in only one direction. An LED is one of these parts. Don't try that one out, because it can damage a remote.
   - Check: You swap the two wires on the battery of a bulb circuit. What happens? → **The bulb shines just the same**
 
@@ -412,9 +415,10 @@ On the first night of Navaratri the neighbours came to see the golu, and there w
 - **s3 (4 min)**  
   *Parent does:* Your child follows the ring with a finger. Then lift one wire off the battery, look at the bulb, and put the wire back.  
   *Parent says:* Put your finger on the bump and follow the wire. Where do you get to in the end?  
-  *Know this first:* A ring that electricity can go round is called a circuit. It goes out of one end of the battery, through the bulb and back in at the other end. If the ring is open somewhere, so that metal doesn't touch metal, we call that place a gap. There's only air in a gap, and our battery can't push electricity across air.  
+  *Know this first:* A ring that electricity can go round is called a circuit. It goes out of one end of the battery, through the bulb and back in at the other end.  
   *Child mode:* Put your finger on the bump of the battery. Go along the wire to the bulb, then out on the other side and along the second wire. Where does your finger end up? Now lift one wire off the battery, just a little, and watch the bulb. Then put the wire back.
   - Ask: Why did the bulb go dark when you lifted the wire? (good: There was a gap.; The electricity couldn't go all the way round any more.)
+  - Tried it? See why: If the ring is open somewhere, so that metal doesn't touch metal, we call that place a gap. There's only air in a gap, and our battery can't push electricity across air.
   - Note: The finger ends at the flat end, so it has come back to the battery. If your child says 'the electricity ran out', put the wire back and let them see the bulb light up again.
 - **s4 (3 min)**  
   *Parent does:* Your child draws the circuit with arrows. A child who doesn't like drawing can show the way with a finger and tell you about it.  
@@ -435,9 +439,9 @@ On the first night of Navaratri the neighbours came to see the golu, and there w
 - **s2 (4 min) · grown-up needed**  
   *Parent does:* Screw the bulb back into the holder and join the circuit again. Look for a few seconds only. After one minute, touch the glass gently with a fingertip.  
   *Parent says:* Which part is shining, the whole glass or only something inside?  
-  *Know this first:* Electricity has a hard time getting through the filament, because it's so very thin. Whatever is that hard to get through grows hot. Our other wires are much thicker, so they stay cool.  
   *Child mode:* Screw the bulb in and light it up like in your first circuit, with one wire from each end of the battery. Look at it for a few seconds. Which part is glowing? Leave it on for one minute, and then touch the glass gently with one fingertip. What do you feel?
   - Ask: Why is the glass warm? (good: The thin wire is very hot, and the heat comes out to the glass.)
+  - Tried it? See why: Electricity has a hard time getting through the filament, because it's so very thin. Whatever is that hard to get through grows hot. Our other wires are much thicker, so they stay cool.
   - Note: Only the filament glows, and it glows because it's so hot. The glass of a small bulb on one battery gets a little warm and not hot. If you can't feel any warmth, that's all right too, because the bulb is very small.
 - **s3 (4 min)**  
   *Parent does:* Your child draws the bulb and writes the names, or points to each part of the real bulb and says what it's called.  
@@ -453,15 +457,17 @@ On the first night of Navaratri the neighbours came to see the golu, and there w
 - **s1 (4 min)**  
   *Parent does:* Draw the table with two columns. Look at the battery and the bulb together, count the metal places, and write them down.  
   *Parent says:* Where on the battery can electricity go in or out? And where on the bulb?  
-  *Know this first:* Electricity goes through metal and not through plastic or glass. So it can get into a thing and out of it only where there's metal on the outside. On a battery these places are the bump and the flat end. On a bulb it's the small tip at the bottom and the metal side, and the ring between them isn't metal. In your table, draw one short line for each place. That's an easy way to count, and it's called a tally.  
+  *Know this first:* Electricity goes through metal and not through plastic or glass. So it can get into a thing and out of it only where there's metal on the outside. In your table, draw one short line for each place. That's an easy way to count, and it's called a tally.  
   *Child mode:* Draw a table with two columns. Write 'Thing' over the first and 'How many metal parts' over the second. Now look at the battery. How many metal places can you find where electricity could go in or out? Draw one short line for each. Then do the same for the bulb.
   - Ask: Why do you think the battery has two of them? (good: The electricity goes out at one and comes back in at the other.)
+  - Tried it? See why: On a battery these places are the bump and the flat end. On a bulb it's the small tip at the bottom and the metal side, and the ring between them isn't metal.
   - Note: Both have two. If your child counts the whole metal side of the bulb as several places, run a finger around it together. It's all one piece.
 - **s2 (6 min) · grown-up needed**  
   *Parent does:* Switch off each thing at the wall and pull out the plug yourself. Hold the plug so that your child can count the metal pins.  
   *Parent says:* I've pulled this one out, so you can look at it. How many pins does it have?  
-  *Know this first:* The metal legs of a plug are called pins. Small plugs have two. Bigger ones, like the plug of a mixie, often have a third pin that's thicker and longer. That's the earth pin, and it's only for safety. If something breaks inside the mixie and electricity gets onto its metal parts, it goes away through this pin, down into the ground, and not through the person who's touching the mixie.  
+  *Know this first:* The metal legs of a plug are called pins. That's the earth pin, and it's only for safety. If something breaks inside the mixie and electricity gets onto its metal parts, it goes away through this pin, down into the ground, and not through the person who's touching the mixie.  
   *Child mode:* Wait until a grown-up has pulled out the plug. Then count its metal pins and draw a short line for each one in your table. Do this for the charger and for the other plugs. Never touch the socket in the wall.
+  - Tried it? See why: Small plugs have two. Bigger ones, like the plug of a mixie, often have a third pin that's thicker and longer.
   - Note: A charger has two pins. A mixie or an iron often has three, and some lamps have two. The two pins that are the same size are the way in and the way back. The thick one isn't used when everything works as it should.
 - **s3 (4 min)**  
   *Parent does:* Look at the table together and find the number that comes up most. Talk about the reason.  

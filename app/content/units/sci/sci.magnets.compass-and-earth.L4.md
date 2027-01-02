@@ -562,9 +562,9 @@ On your strips, dark is for rock that points like today and light is for rock th
 - **a2s2 (8 min)**  
   *Parent does:* Lay the strips left and right of the ridge line, each with its 'ridge' end at the line. Find the newest and the oldest stripe and say how you know. Then measure 10 centimetres to both sides and compare the colours there. Do the same at 4 centimetres.  
   *Parent says:* Where is the newest rock, and where is the oldest? How can you tell?  
-  *Know this first:* New rock comes up only at the ridge, in the middle, and the older rock moves away to make room. It's like people coming out of a door one after another and walking on slowly: whoever came out first is the furthest away by now.  
   *Child mode:* Lay one strip to the left of the ridge line and one to the right, both with the end marked 'ridge' at the line. Which stripe has the newest rock, and which has the oldest? How do you know? Then measure 10 centimetres from the ridge to the left and make a small mark, and do the same to the right. Which colour is under each mark? Try 4 centimetres too.
   - Ask: Where is the newest rock? (good: At the ridge, because that's where new rock comes up.; In the middle.)
+  - Tried it? See why: New rock comes up only at the ridge, in the middle, and the older rock moves away to make room. It's like people coming out of a door one after another and walking on slowly: whoever came out first is the furthest away by now.
   - Note: The newest rock is at the ridge and the oldest is furthest away. At 10 centimetres both sides are dark and at 4 centimetres both are light, because rock that cooled at the same time went to both sides. Scientists found stripes like these when ships pulled instruments over the sea floor.
 - **a2s3 (9 min)**  
   *Parent does:* Count the colour changes on one strip. That's the number of flips. Write one thing the stripes tell you and one thing they don't, for example why the field flips. Talk about what else a scientist would have to measure.  
@@ -579,8 +579,9 @@ On your strips, dark is for rock that points like today and light is for rock th
 - **a3s1 (7 min)**  
   *Parent does:* Write a list of ten things: a steel spoon, a plastic cup, a copper or brass pot, a door latch, a food tin, a wooden spoon, a stone, a key and two more that your child chooses. Write a guess beside each one.  
   *Parent says:* Which of these do you think a magnet will stick to? Why?  
-  *Know this first:* Magnets stick to iron and to most kinds of steel, because steel is mostly iron. Other metals, like copper, brass, gold and aluminium, don't stick, and wood, plastic and most stones don't either. You can't always see what a thing is made of, so we have to test it.  
+  *Know this first:* You can't always see what a thing is made of, so we have to test it.  
   *Child mode:* Write down ten things in your home. Take a steel spoon, a plastic cup, a copper or brass pot, a door latch, a food tin, a wooden spoon, a stone, a key and two things that you choose. Write your guess beside each: will the magnet stick or not?
+  - Tried it? See why: Magnets stick to iron and to most kinds of steel, because steel is mostly iron. Other metals, like copper, brass, gold and aluminium, don't stick, and wood, plastic and most stones don't either.
   - Note: Keep small magnets away from little children. If somebody swallows a magnet, go to a hospital at once, even if they feel fine, because two magnets can pull together through the wall of the gut and hurt it. Keep the magnet away from phones, cards and watches.
 - **a3s2 (7 min)**  
   *Parent does:* Hold the magnet to each thing. Tick it if the magnet sticks. Check your guesses against your ticks.  
@@ -661,9 +662,10 @@ A bowl that's 15 centimetres wide is 7.5 centimetres from the middle to the rim.
 - **ch1s3 (10 min)**  
   *Parent does:* Try something unusual. Fill the bottle with cooking oil in place of water. Or hang the needle from a thread inside a jar, so that it swings in the air. Or float the needle on oil poured over water. Test one of these three times.  
   *Parent says:* What do you think oil will do to the needle?  
-  *Know this first:* Oil is thicker than water. Anything that moves in it is slowed down more, so it can stop a swinging needle sooner. Many compasses for walking are filled with a thin, clear oil.  
+  *Know this first:* Oil is thicker than water. Many compasses for walking are filled with a thin, clear oil.  
   *Child mode:* Now try something unusual, and choose one. Fill the jar with cooking oil and not with water. Or tie a thread around the middle of the needle and hang it inside the empty jar from the lid. Or pour a layer of oil on the water and float the cork on it. Shake, and time it three times. Is it better than your best one so far?
   - Ask: Which version settled fastest? (good: Whichever has the smallest time in your table.; Often the oil, because it stops the swinging.)
+  - Tried it? See why: Anything that moves in oil is slowed down more, so it can stop a swinging needle sooner.
   - Note: A needle in oil also starts to turn more slowly, so it isn't better in every way. A hanging needle may swing for a long time, because air slows it very little.
 - **ch1s4 (10 min)**  
   *Parent does:* Design your own. Draw your compass and mark where the needle floats, where the north end is and where you will put the letters. Carry it in a bag for a short walk or a bus ride, then check that it still points the same way. Compare it with another person's design.  

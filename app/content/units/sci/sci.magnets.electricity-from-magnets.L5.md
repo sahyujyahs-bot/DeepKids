@@ -601,9 +601,10 @@ Padma did not answer. The water went on falling.
 - **e2s4 (4 min)**  
   *Parent does:* Take the two wires off motor B and put each one where the other one was. What do you think B will do now? Then wind the thread on A in the same direction as before, and pull. Which way does B turn?  
   *Parent says:* We change only the two wires. What will B do now?  
-  *Know this first:* When you swap the wires, the electricity goes through B in the opposite direction. And the coil in B is a magnet while electricity flows through it. Which of its ends is the north pole depends on the direction of the flow.  
+  *Know this first:* And the coil in B is a magnet while electricity flows through it. Which of its ends is the north pole depends on the direction of the flow.  
   *Child mode:* Take the two wires off motor B and put each one where the other one was. What do you think B will do now? Then wind the thread on A in the same direction as before, and pull. Which way does B turn?
   - Ask: Why does swapping the wires change what B does? (good: The electricity goes through it the other way.; The poles of its coil have changed places, so the magnets push it the other way.)
+  - Tried it? See why: When you swap the wires, the electricity goes through B in the opposite direction.
   - Note: B should turn the other way now.
 - **e2s5 (6 min)**  
   *Parent does:* Hold the shaft of motor B still with two fingers, and let somebody else pull the thread on A. Then let go of B and pull again. Change places, so that both of you feel the pull. When is the thread heavier?  
@@ -614,8 +615,9 @@ Padma did not answer. The water went on falling.
 - **e2s6 (3 min)**  
   *Parent does:* Draw the two motors and the two wires. Write 'generator' under the one that you spun, and 'motor' under the one that followed. What would happen if you put the thread on B? Try it if you like.  
   *Parent says:* Is there really a difference between a motor and a generator?  
-  *Know this first:* Why was it harder to pull when B was held? While B turns, it's a generator too, and its own push works against the electricity that comes from A, so not so much can flow. If you hold B still, it can't push against it, and more flows. And the more electricity A gives, the harder A is to turn.  
+  *Know this first:* Why was it harder to pull when B was held? If you hold B still, it can't push against it, and more flows. And the more electricity A gives, the harder A is to turn.  
   *Child mode:* Draw the two motors and the two wires. Write 'generator' under the one that you spun, and 'motor' under the one that followed. What would happen if you put the thread on B? Try it if you like.
+  - Tried it? See why: While B turns, it's a generator too, and its own push works against the electricity that comes from A, so not so much can flow.
   - Think: If a motor and a generator are the same machine, where else could there be a generator that nobody has noticed?
 
 ## Activities
@@ -644,9 +646,10 @@ Padma did not answer. The water went on falling.
 - **a3s4 (5 min)**  
   *Parent does:* Now turn the magnet around, so that S is in front, and play both moves again, coming in and going out. Write all four moves into your table. Then play one round where the two ends of the coil's wire aren't joined. What can the coil do then?  
   *Parent says:* What would happen if the coil helped the magnet and didn't work against it?  
-  *Know this first:* Electricity can flow only in a closed ring. If the two ends of the coil's wire aren't joined, the ring has a gap.  
+  *Know this first:* Electricity can flow only in a closed ring.  
   *Child mode:* Now turn the magnet around, so that S is in front, and play both moves again, coming in and going out. Write all four moves into your table. Then play one round where the two ends of the coil's wire aren't joined. What can the coil do then?
   - Ask: What can the coil do when its ends aren't joined? (good: Nothing. No electricity flows, so it isn't a magnet.)
+  - Tried it? See why: If the two ends of the coil's wire aren't joined, the ring has a gap.
   - Note: The four answers: N comes in, the coil shows N. N goes out, S. S comes in, S. S goes out, N. With the ends apart nothing flows, so the coil isn't a magnet. The coil player puts the strip down and does nothing.
   - Think: If a coil pulled the magnet in, the magnet would get faster and faster all by itself. Who would be giving it the energy?
 ### a1 · Torch with a crank: feel what the light costs (20 min)

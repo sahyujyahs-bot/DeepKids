@@ -392,10 +392,11 @@ Amma and Ammamma looked at each other and smiled.
 - **s7 (5 min)**  
   *Parent does:* Look at the four numbers in your table. Which way left no wet fingerprints? And was there a hand that felt dry and still left a mark?  
   *Parent says:* Look at the four numbers in your table. Which way left no wet fingerprints? And was there a hand that felt dry and still left a mark?  
-  *Know this first:* Why can a hand feel dry when it isn't? When the water on your skin is very thin and as warm as your hand, you hardly feel it any more. The paper still soaks it up and goes dark. So for a switch we don't trust the feeling, we use a towel.  
+  *Know this first:* Why can a hand feel dry when it isn't?  
   *Child mode:* Look at the four numbers in your table. Which way left no wet fingerprints? And was there a hand that felt dry and still left a mark?
   - Ask: What did you find? (good: Shaking still left wet marks.; My hand felt dry after the clothes, but some fingers left a mark.; The towel left nothing.)
   - Ask: So what will you do before you press a switch? (good: Dry my hands with a towel first.; Rub between the fingers too.)
+  - Tried it? See why: When the water on your skin is very thin and as warm as your hand, you hardly feel it any more. The paper still soaks it up and goes dark. So for a switch we don't trust the feeling, we use a towel.
   - Note: Shaking usually leaves clear marks, and clothes often leave a few damp fingertips. A towel for a count of 10 usually leaves nothing. If the clothes worked well for you, write that down, because it's a real result. In a hurry, though, people rarely wipe for a count of 10.
   - Check: You have wiped your hands on your clothes and they feel dry. You want to switch on the light. What do you do? → **Dry them with a towel first**
 ### e2 · The Spill Test: how far does half a glass of water run? (21 min)
@@ -428,8 +429,9 @@ Amma and Ammamma looked at each other and smiled.
 - **s5 (4 min)**  
   *Parent does:* Fold the old towel in two and spread it on the floor. Stand the glass on one end of it, half full again. Put the paper board two hand spans away, as before. Push the glass over and measure how far the wet part goes.  
   *Parent says:* Fold the old towel in two and spread it on the floor. Stand the glass on one end of it, half full again. Put the paper board two hand spans away, as before. Push the glass over and measure how far the wet part goes.  
-  *Know this first:* A towel is full of tiny spaces between the threads, and the water goes into them. Will it still run as far?  
+  *Know this first:* Will it still run as far?  
   *Child mode:* Fold the old towel in two and spread it on the floor. Stand the glass on one end of it, half full again. Put the paper board two hand spans away, as before. Push the glass over and measure how far the wet part goes.
+  - Tried it? See why: A towel is full of tiny spaces between the threads, and the water goes into them.
 - **s6 (4 min)**  
   *Parent does:* Look at your two numbers. On which one did the water go further, the floor or the towel? Now look around your home and choose a good place for your glass or your water bottle.  
   *Parent says:* Look at your two numbers. On which one did the water go further, the floor or the towel? Now look around your home and choose a good place for your glass or your water bottle.  

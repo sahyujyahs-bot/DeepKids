@@ -3260,10 +3260,11 @@
      "do": "Put the batteries back as they were and close the torch. Check that it works. Then draw the loop and compare it with the paper clip switch.",
      "say": "How is this like a switch made from a paper clip?",
      "kid": "Help to put the batteries back the same way as before. Does the torch work? Now draw the loop with a red line and mark the gap. Look at the switch made from a paper clip in the picture. What's the same?",
+     "after": "There are two pieces of metal that have to be joined. Something joins them or takes them apart. And around them is something that doesn't let electricity through, like plastic or card.",
      "adult": true,
      "parent": "If the torch doesn't light, a battery is the wrong way or the cap isn't screwed on far enough, and then there's a gap at the spring.",
      "think": "You could also switch a torch off by taking out a battery. Why is a switch better?",
-     "know": "Every switch you can press has the same three parts. There are two pieces of metal that have to be joined. Something joins them or takes them apart. And around them is something that doesn't let electricity through, like plastic or card."
+     "know": "Every switch you can press has the same three parts."
     }
    ],
    "art": "A tidy flat-lay on a plain table of everything for \"Open a torch: find the loop inside\": torch that uses AA or D batteries, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
@@ -3496,6 +3497,7 @@
      "do": "Cut a second door and build a second peg switch. Let your child think about how to join the two, then build it and test each door alone and both together.",
      "say": "The bulb should light if the one door or the other one opens. In a row or side by side?",
      "kid": "Build a second door with a second peg. The bulb should light if any one of the doors opens. Do you have to join the pegs in a row or side by side? Draw it first, then build it. Test the first door alone, then the second one alone, then both. What would you still make better?",
+     "after": "In a row, they're one after the other on the same path, and both must be closed for the bulb to light. Side by side, each has a path of its own, and one closed switch is enough.",
      "adult": true,
      "ask": [
       {
@@ -3508,7 +3510,7 @@
      ],
      "parent": "It has to be side by side. If the bulb is lit with both doors shut, one tab has slipped out or two strips of foil touch.",
      "think": "The battery could be empty one day, and then the alarm says nothing. How could you notice that?",
-     "know": "There are two ways to join two switches. In a row, they're one after the other on the same path, and both must be closed for the bulb to light. Side by side, each has a path of its own, and one closed switch is enough. To join them side by side, you join the foil of the upper jaws of both pegs with one strip, and the foil of the lower jaws with another strip."
+     "know": "There are two ways to join two switches. To join them side by side, you join the foil of the upper jaws of both pegs with one strip, and the foil of the lower jaws with another strip."
     }
    ],
    "art": "A tidy flat-lay on a plain table of everything for \"A door alarm with a clothes-peg switch\": clothes pegs, kitchen foil strips, fresh AA cell and a 1.5 volt bulb in a holder, cardboard box or a shoebox with a flap lid, stiff card, thread. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."

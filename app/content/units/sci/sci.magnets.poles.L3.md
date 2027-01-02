@@ -450,9 +450,10 @@ But one more train stood on the bench. Paati had made it for Lakshmi, and under 
 - **s4 (6 min) · grown-up needed**  
   *Parent does:* 1. A grown-up cuts a strip about 1 cm wide off one magnet. 2. Test the strip on the fridge, and then the big piece. 3. Ask the question below.  
   *Parent says:* If we cut a strip off, will it still be a magnet?  
-  *Know this first:* If you cut any magnet, each piece has its own north poles and south poles, so each piece is a magnet again. This magnet is soft, like thick rubber, so scissors can cut it. Hard magnets must never be cut or broken, because sharp bits fly off.  
+  *Know this first:* This magnet is soft, like thick rubber, so scissors can cut it. Hard magnets must never be cut or broken, because sharp bits fly off.  
   *Child mode:* Say what you think first: will a thin strip still stick to the fridge? Now a grown-up cuts a strip off one magnet, about as wide as your finger. Hold the strip to the fridge, and then the big piece.
   - Ask: How many poles do you think there are on the whole fridge magnet? (good: Many, because it bumped again and again. Each bump is one N stripe and one S stripe.; More than two. A bar magnet wouldn't bump like that.)
+  - Tried it? See why: If you cut any magnet, each piece has its own north poles and south poles, so each piece is a magnet again.
   - Think: Your magnet bumped in one direction and not in the other. How must the poles lie on the dark side for that to happen?
 
 ## Activities
@@ -469,8 +470,8 @@ But one more train stood on the bench. Paati had made it for Lakshmi, and under 
 - **s2 (4 min)**  
   *Parent does:* 1. Lay one magnet on the table. 2. Your child slides the other one towards it on the table, end to end, without touching it. 3. See if they can move it all the way to the edge of the table.  
   *Parent says:* Can you move the magnet on the table without touching it? Which end of your magnet must go in front?  
-  *Know this first:* One end of your magnet pulls the end of the magnet on the table, and the other end pushes it. To make it run away, you need the end that pushes.  
   *Child mode:* Lay one magnet on the table. Slide the other one slowly towards it, end to end. Can you make it run away from you, all the way to the edge of the table, without ever touching it? If it jumps onto your magnet, swap the ends of yours and try again.
+  - Tried it? See why: One end of your magnet pulls the end of the magnet on the table, and the other end pushes it. To make it run away, you need the end that pushes.
   - Note: The magnet on the table often spins and jumps onto the one in your child's hand. That isn't a mistake. The next experiment, Magnet Boats, looks at just that.
 - **s3 (2 min)**  
   *Parent does:* Tell your child the three words, and let them show you each one with the magnets.  
@@ -550,8 +551,9 @@ But one more train stood on the bench. Paati had made it for Lakshmi, and under 
 - **s1b (12 min)**  
   *Parent does:* 1. Tape one bar magnet along the top of the box, with its N end at the back. 2. Hold the other magnet at the same height behind the car, and try one end and then the other.  
   *Parent says:* The back of the car is a north pole. Which end of your magnet will push it?  
-  *Know this first:* Every magnet has a north pole, N, and a south pole, S. Two poles of the same kind push each other away. So if the back of the car is an N, you can push it with another N, and if you hold an S behind it, the car comes to you.  
+  *Know this first:* Every magnet has a north pole, N, and a south pole, S. Two poles of the same kind push each other away.  
   *Child mode:* Tape a bar magnet along the top of the car, with its N end at the back. (You found the N end in Magnet Boats.) Guess first which end of your other magnet will push the car away. Then hold it behind the car, just as high as the magnet on top, and try both ends.
+  - Tried it? See why: If the back of the car is an N, you can push it with another N, and if you hold an S behind it, the car comes to you.
   - Note: If the car doesn't move, hold the magnet at the same height as the one on the car, and check that the wheels turn freely.
 - **s2a (8 min)**  
   *Parent does:* 1. Lay two rows of books on a smooth floor or a long table, 1 metre long. 2. Leave just a little more space between them than the car is wide.  
@@ -576,8 +578,9 @@ But one more train stood on the bench. Paati had made it for Lakshmi, and under 
 - **s1 (5 min)**  
   *Parent does:* Lay one magnet flat on the table. Hold the other one just above it, N over N and S over S, and take your fingers away.  
   *Parent says:* Can you make it stay there just by letting go?  
-  *Know this first:* A magnet has a north pole, N, and a south pole, S. Two poles of the same kind push each other away. So if you hold N above N, and S above S, the lower magnet pushes the upper one up.  
+  *Know this first:* A magnet has a north pole, N, and a south pole, S. Two poles of the same kind push each other away.  
   *Child mode:* Lay one magnet on the table. Hold the other one above it, with N over N and S over S, until you feel the push. Now let go. What does the upper magnet do? Try it a few times.
+  - Tried it? See why: If you hold N above N, and S above S, the lower magnet pushes the upper one up.
   - Note: It slips off to the side, or it flips over and sticks. The boats did the same in Magnet Boats.
 - **s2 (5 min)**  
   *Parent does:* Ask for three ideas before anyone builds.  
