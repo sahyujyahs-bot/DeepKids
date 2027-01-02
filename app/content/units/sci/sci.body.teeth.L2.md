@@ -1,558 +1,665 @@
 # Teeth: two sets for a lifetime, and what wears them away
 `sci.body.teeth.L2`
 
-**Summary.** Enamel is the hardest part of your body, so how can a sour drink wear it away? In this lesson you will drop eggshell into five kitchen liquids to see which ones make it go soft, find out why a milk tooth wobbles, and make a tooth in layers from dough.
+**Summary.** The white outside of your teeth is the hardest part of your body, and still teeth can get holes in them. In this lesson you put pieces of eggshell into five liquids from the kitchen to see what each one does to a hard shell. You find out why a milk tooth wobbles, which tooth does which job when you eat, and what is inside a tooth. You also make a tooth in layers from dough.
 
-**Intro.** *Hold a clean piece of eggshell. Press it gently with your thumb. It is hard. Your tooth enamel is even harder. Could a drink from your kitchen make something so hard go soft?* Enamel is the white outside layer of your teeth. It is the hardest part of your whole body, harder than bone. An eggshell is hard too, and it is made with calcium, like enamel. So an eggshell is a good stand-in for a tooth in a test. Before you read on, guess. Which drink would harm a hard shell: sugar water, or lemon juice? Say why you think so. You are going to find out.
+**Intro.** *Tap a front tooth gently with your fingernail. Can you feel how hard it is? Now think of a laddu or a toffee, which is so soft that your teeth go right through. But children who eat sweets many times a day can get holes in those same hard teeth. How can a soft sweet make a hole in a hard tooth?* The white outside of your teeth is called enamel, and it is the hardest part of your whole body, harder than your bones. We can't put your teeth in a glass to test them, so we will use an eggshell in their place. An eggshell is hard too, and both are made with calcium, a material that is also in bones and chalky rocks. Before you read on, make a guess. Which one could harm a hard shell, sugar water or lemon juice? Say why you think so, and then you can test it.
+
+**The big question, asked again at the end.** Your teeth are much harder than any sweet. So how can eating sweets often make holes in them?
+
+**The idea a true answer holds (only IAm sees this).** The sweet doesn't make the hole. Tiny living beings called bacteria live in the sticky layer on your teeth, and when you eat something sweet, they eat the sugar too and make acid. Acid is what makes a lemon sour. It can slowly dissolve hard things made with calcium, like an eggshell or the outside of a tooth, however hard they are. If this happens many times a day, the tooth loses more and more, until there is a hole.
 
 ## Learning outcomes
-0. By the end I can say that children have 20 milk teeth, and grown-ups have up to 32 adult teeth that grow in the jaw underneath.
-1. By the end I can name incisors, canines, premolars and molars, and say the job of each one.
-2. By the end I can name the enamel, dentine, pulp and root of a tooth.
-3. By the end I can test which kitchen liquids make an eggshell fizz and go soft, and say what that shows about acid and teeth.
-4. By the end I can say where acid in the mouth comes from, and three ways to look after my teeth.
-5. By the end I can guess first, give a reason, and then say what my test showed.
+0. I can say that children have 20 milk teeth, that grown-ups have up to 32 adult teeth, and that the adult teeth grow inside the jaw first.
+1. I can name incisors, canines, premolars and molars, and say the job of each one.
+2. I can name the enamel, dentine, pulp and root of a tooth.
+3. I can test which kitchen liquids make an eggshell fizz and go soft, and say what that shows about acid and teeth.
+4. I can say where acid in the mouth comes from, and three ways to look after my teeth.
+5. I can guess first, give a reason, and then say what my test showed.
 
 ## Terms
-- **Milk teeth**: The first set of teeth. A child has 20 of them. They fall out one by one, usually between about age 6 and age 12. *e.g.* Most children lose their two bottom front milk teeth first, at about age 6 or 7.
-- **Adult teeth**: The second set of teeth. They grow in the jaw under the milk teeth and come through as the milk teeth fall out. A grown-up has up to 32. These teeth are never replaced. *e.g.* A new adult front tooth is bigger than the milk tooth it replaced, and its edge has three tiny bumps.
-- **Incisors**: The thin, flat teeth at the front of the mouth. Their sharp edge bites and cuts food. *e.g.* You bite a piece off a guava with your incisors.
-- **Canines**: The pointed teeth at each corner of the front teeth. They grip and tear food. *e.g.* You hold a piece of chewy dosa with your canines and pull to tear it.
-- **Premolars**: The two teeth on each side just behind the canines, in grown-ups. They have two points on top and help to crush food. Children do not have them yet. *e.g.* When a child's back milk teeth fall out, premolars grow in their place.
-- **Molars**: The wide, bumpy teeth at the back of the mouth. They grind and crush food into a soft paste. *e.g.* Your molars grind a mouthful of rice and sambar before you swallow.
-- **Enamel**: The hard, white, shiny outside layer of a tooth. It is the hardest material in the human body. *e.g.* When you tap your teeth together, enamel is what clicks.
-- **Dentine**: The pale yellow layer under the enamel. It is softer than enamel and makes up most of a tooth. *e.g.* Grown-up teeth often look a little more yellow than milk teeth, because the dentine shows through.
-- **Pulp**: The soft, living middle of a tooth. It has blood vessels and nerves. Nerves carry feelings, such as cold or pain, to the brain. *e.g.* When you drink very cold water and a tooth tingles, the nerves in the pulp are sensing the cold.
-- **Root**: The part of a tooth hidden inside the jaw, under the gum. It holds the tooth in place. *e.g.* An adult molar has two or three long roots, like the legs of a stool.
-- **Gum**: The soft pink skin that covers the jaw bone round the bottom of each tooth. *e.g.* If you brush too hard, your gums can get sore.
-- **Acid**: A kind of substance that tastes sour. Strong acids can wear away hard things made with calcium, like eggshell and tooth enamel. *e.g.* Lemon juice, vinegar, tamarind and raw mango are sour because they have acids in them.
-- **Plaque**: A soft, sticky, pale layer that builds up on teeth. It is full of tiny living beings called bacteria, too small to see one by one. *e.g.* The fuzzy feeling on your teeth in the morning is plaque.
-- **Cavity**: A hole in a tooth, made when acid wears away the enamel and the dentine. *e.g.* A dentist can see a cavity as a dark spot and fill it.
-- **Saliva**: The watery juice your mouth makes all day. It washes food away, and it slowly washes acid away too. *e.g.* Your mouth waters when you smell hot pakoras. That water is saliva.
-- **Fluoride**: A substance found in small amounts in water, tea and most toothpaste. A little of it makes enamel harder for acid to wear away. *e.g.* The tube of toothpaste at home probably says 'fluoride' on the side.
-- **Dentist**: A doctor for teeth and gums. *e.g.* A dentist uses a small round mirror on a stick to see the back of your teeth.
+- **Milk teeth**: Your first set of teeth. There are 20 of them, and they fall out one by one, usually between about age 6 and age 12. *e.g.* The two bottom front teeth are usually the first to fall out, at about age 6 or 7.
+- **Adult teeth**: Your second set of teeth. They grow inside the jaw first, and come out as the milk teeth fall. A grown-up can have up to 32, and no new ones come after them. *e.g.* A new adult front tooth is bigger than the milk tooth that was there before, and has three tiny bumps along the edge.
+- **Incisors**: The thin, flat teeth at the front of your mouth, four on top and four below. Their sharp edge bites and cuts food. *e.g.* When you bite a piece off a guava, you use your incisors.
+- **Canines**: The pointed teeth next to the incisors, one on each side, top and bottom. They hold food tightly and tear it. *e.g.* When you bite a chewy dosa and pull, your canines hold it and tear it.
+- **Premolars**: The two teeth just behind each canine in a grown-up. They have two points on top and crush food. Children don't have them yet. *e.g.* Premolars come in where a child's back milk teeth were, at about age 10 to 12.
+- **Molars**: The wide, bumpy teeth at the back of your mouth. They grind food, which means they rub it between them until it is a soft paste. *e.g.* You chew a mouthful of rice and sambar with your molars before you swallow.
+- **Enamel**: The hard, white, shiny outside layer of a tooth. It is the hardest material in the human body. *e.g.* Tap your top and bottom teeth together gently. The click you hear is enamel touching enamel.
+- **Dentine**: The pale yellow layer under the enamel. It is softer than enamel, and most of a tooth is made of dentine. *e.g.* Adult teeth often look a little yellow. That is the dentine showing through the enamel, and it is normal.
+- **Pulp**: The soft, living middle of a tooth. It has thin tubes that bring blood, and nerves, which carry feelings like cold or pain to the brain. *e.g.* If a tooth tingles when you drink very cold water, the nerves in the pulp have sensed the cold.
+- **Root**: The part of a tooth you can't see, because it is down in the jaw bone. It holds the tooth in place. *e.g.* An adult molar usually has two or three long roots.
+- **Gum**: The soft pink skin that covers the jaw bone and goes round the bottom of each tooth. *e.g.* If you brush too hard, your gums can get sore.
+- **Acid**: Something in sour food that makes it taste sour. Acid can slowly dissolve hard things made with calcium, which means it breaks them into bits too tiny to see. *e.g.* Lemon juice, vinegar, tamarind and raw mango all have acid in them, and that is why they are sour.
+- **Plaque**: A soft, sticky layer that grows on teeth all the time. It is full of bacteria, living beings so tiny that you can't see them one by one. *e.g.* Run your tongue over your teeth when you wake up. If they feel a bit furry, that is plaque.
+- **Cavity**: A hole in a tooth, made when acid has dissolved the enamel in one place, and sometimes the dentine under it too. *e.g.* A dentist can clean out a cavity and close it with a filling.
+- **Saliva**: The watery liquid your mouth makes all day, also called spit. It washes food and acid off your teeth. *e.g.* When you smell hot pakoras and your mouth waters, that water is saliva.
+- **Fluoride**: A material found in small amounts in some water, in tea and in most toothpaste. A little of it makes enamel harder for acid to dissolve. *e.g.* Look for the word 'fluoride' on the side of your toothpaste tube.
+- **Dentist**: A doctor who looks after teeth and gums. *e.g.* A dentist uses a small round mirror on a stick to see the backs of your teeth.
 
 ## Explanations
 ### Two sets of teeth · *defined*
-**Definition:** Humans grow two sets of teeth: 20 milk teeth, and later up to 32 adult teeth.
+**Definition:** You get two sets of teeth in your life: 20 milk teeth first, and then up to 32 adult teeth.
 
-A baby's milk teeth start to come through the gums at about 6 months old. By about age 3, all 20 are in. A small jaw only has room for small teeth. As you grow, your jaw gets bigger. Adult teeth are bigger, so they fit the bigger jaw. The adult teeth form inside the jaw, under the milk teeth, years before they come out. Between about age 6 and 12, the milk teeth fall out one by one, and adult teeth take their place. Most grown-ups end up with 28 to 32 teeth.
-- e.g. A child of 4 usually has all 20 milk teeth.
-- e.g. A child of 7 often has a gap at the front, and a new, bigger tooth coming up in it.
-- e.g. At about age 6, the first adult molars come in at the very back, behind the milk teeth. No milk tooth falls out to make room for them.
-- e.g. Wisdom teeth are the last molars. They may come in at about 17 to 25 years old, or never.
+When you were born, you probably had no teeth that anyone could see. At about 6 months old the first ones came through your gums, which are the soft pink skin in your mouth, and by about age 3 you had 20. These are your milk teeth.
+
+So why don't you just keep them? Because your jaw, the bone that holds your teeth, is growing along with the rest of you, but a tooth that has come out can't get any bigger. Small teeth fitted your small jaw. In a grown-up's jaw there is room for bigger teeth, and for more of them.
+
+So your body makes a second set, called adult teeth. They don't start growing on the day a milk tooth falls out. They form inside your jaw years before that, under the milk teeth, where nobody can see them (a dentist can, with an X-ray picture). Between about age 6 and age 12 the milk teeth fall out one by one and the adult teeth come up in their places.
+
+But 20 places and up to 32 teeth? The extra ones come in at the very back, behind all the milk teeth, where the jaw has grown longer. The first of these come at about age 6, and many families don't notice because nothing fell out. The last ones, called wisdom teeth, come at about 17 to 25, and some people never get them. So a grown-up can have 28 teeth, or 32, or a number in between, and all of these are normal.
+- e.g. At age 4, most children have all 20 milk teeth and no gaps.
+- e.g. At age 7, many children have a gap in front and a bigger tooth coming up in it. Some get their first gap at 5 and some at 8, and both are fine.
 ### How a milk tooth falls out · *defined*
-**Definition:** As an adult tooth grows up from inside the jaw, the body slowly dissolves the root of the milk tooth above it. With almost no root left, the milk tooth wobbles and falls out.
+**Definition:** As an adult tooth moves up inside the jaw, the body dissolves the root of the milk tooth above. With almost no root left, the milk tooth wobbles and falls out.
 
-A milk tooth has a root that holds it in the jaw. Under it, an adult tooth is growing. As the adult tooth moves up, the body slowly takes away the milk tooth's root. Dissolve means to break down into tiny pieces that are carried away. A milk tooth with only a short root left cannot stay firm, so it wobbles. That is why a fallen milk tooth has hardly any root. The root did not break off. It was taken away, bit by bit, to make room.
-- e.g. Look at a fallen milk tooth, if your family kept one. The bottom is short and rough, with no long root.
-- e.g. Sometimes the adult tooth comes up behind the milk tooth instead of under it. Then a child has two rows for a while, and a dentist may help the milk tooth come out.
+A tooth goes down further than you can see. The part hidden in your jaw is called the root, and it holds the tooth in place, like the part of a fence post that is under the ground. At age 4 your milk teeth had long roots, so they didn't move at all when you pushed them.
+
+Then the adult tooth under a milk tooth starts to move up, and the milk tooth is in the way. What does your body do? Cells near the root of the milk tooth begin to dissolve it (cells are the tiny living parts your whole body is made of). To dissolve something means to break it into bits so small that they can't be seen, and your blood carries these bits away. This goes on slowly, for many months, and you don't feel it.
+
+So the root gets shorter and shorter, and a tooth with a short root is not held well. First it moves a little when you push it with your tongue, then it wobbles a lot, and one day it comes out while you are eating or brushing.
+
+If you look at the bottom of a milk tooth that fell out, you will see that it is short and rough. Some children worry that the root broke off and is stuck inside. In most cases it isn't, the body has dissolved it. If a gap hurts a lot or keeps bleeding, tell a grown-up.
+- e.g. If your family kept one of your milk teeth, look at the bottom. Is there a long root?
+- e.g. Sometimes the adult tooth comes up behind the milk tooth, and for a while the child has two rows. This is common. If the milk tooth doesn't get loose, a dentist can help.
 ### Four kinds of teeth, four jobs · *defined*
-**Definition:** Incisors bite and cut, canines grip and tear, premolars crush, and molars grind.
+**Definition:** Incisors bite and cut, canines hold and tear, premolars crush, and molars grind.
 
-Each kind of tooth does its job in turn as you eat. The flat front incisors bite a piece off. The pointed canines grip and tear tough food. Your tongue pushes the piece to the back, where the wide, bumpy molars grind it into a soft paste. Grown-ups also have premolars, between the canines and the molars. A child of 7 does not have them yet. They grow in when the back milk molars fall out.
-- e.g. When you bite a piece off a banana, you use your incisors.
-- e.g. When you tear a piece off a chewy roti or dosa, you use your canines.
-- e.g. When you grind roasted chana, you use your molars. A grown-up uses premolars too.
+Feel your teeth with your tongue, from the front to the back. They are not all the same shape, because eating has different jobs in it and one shape can't do all of them well.
+
+The four flat teeth in the front, on top and below, are your incisors. They have a thin edge like a knife, so they bite a piece off. Next to them, on each side, is a pointed tooth called a canine. The point sinks into tough food and holds it, so that when you pull, the food tears.
+
+Then your tongue pushes the piece to the back, to the molars. They are wide, with little bumps on top, and they grind. Grinding means rubbing the food between the top and bottom teeth until it is a soft wet paste that you can swallow. Could you grind chana with your front teeth? Try it with something soft one day, and you'll find that the food keeps slipping away, because a thin edge has nothing to rub against.
+
+Grown-ups have a fourth kind, the premolars, just behind the canines. They have two points each and they crush food, which means they squeeze it until it breaks. You don't have any yet. They will come in at about age 10 to 12, where your back milk teeth are now, and until then your molars do the crushing too.
+- e.g. To bite a piece off a banana, you use your incisors.
+- e.g. To tear a piece off a chewy roti, you use your canines.
+- e.g. To turn roasted chana into paste, you use your molars.
 ### Inside a tooth · *defined*
-**Definition:** A tooth has a hard outer layer of enamel, a layer of dentine under it, and soft living pulp in the middle. The root holds it in the jaw.
+**Definition:** A tooth has hard enamel on the outside, dentine under that, and soft living pulp in the middle. The root holds the tooth in the jaw.
 
-The part of a tooth you can see is called the crown. Its outside is enamel, made mostly of hard minerals with calcium in them. Under the enamel is dentine, which is softer and pale yellow. In the middle is the pulp, which is alive. It has blood vessels that bring food, and nerves that sense heat, cold and pain. The cells that made the enamel are gone once a tooth comes out, so a deep hole in enamel cannot grow back. A dentist has to fill it.
-- e.g. A tooth tingles when you drink something very cold, because the nerves in the pulp sense it.
-- e.g. A chipped front tooth stays chipped, because enamel does not grow back.
-### What wears teeth away: acid · *defined*
-**Definition:** Acids can dissolve hard materials made with calcium, like eggshell and tooth enamel, a little at a time.
+From outside, a tooth looks like one hard white stone. If you could cut one from top to bottom, you would see three layers.
 
-In the eggshell test, vinegar and lemon juice made tiny bubbles on the shell. By the next day, the shell in vinegar had gone soft. An eggshell is made of a material with calcium in it. The acid in vinegar breaks that material down, and the bubbles are a gas that comes out as it breaks. Tooth enamel is a different material from eggshell, and harder. But it has calcium in it too, and acid can dissolve it slowly. Enamel does not make bubbles as it dissolves. Water, milk and sugar water did not make the shell fizz.
-- e.g. Vinegar and lemon juice made bubbles on the eggshell.
-- e.g. Sour foods and drinks, such as lemon juice, tamarind, raw mango and fizzy drinks, have acids in them.
-- e.g. Nobody leaves a tooth in vinegar for a whole day. But think about sipping something sour every hour. Each sip puts acid on your teeth again. Each time, the acid can wear away a tiny bit.
+The outside layer is the enamel. It is white and shiny, and it is the hardest material in your whole body, even harder than bone. It has to be, because your teeth press on food thousands of times a day. Enamel covers only the part of the tooth above the gum. The root doesn't need any, because you don't bite with it.
+
+Under the enamel is the dentine. It is pale yellow and softer than enamel, and it makes up most of the tooth. And in the middle is the pulp, which is soft and alive. Thin tubes bring it blood, and it has nerves, which carry feelings to your brain. So when ice water makes a tooth tingle, you are feeling the cold with your pulp, through the two hard layers.
+
+If you scrape your knee, new skin grows over it, because skin has living cells that make more. Does enamel grow back too? No. The cells that made the enamel are gone by the time the tooth comes out of the gum, and nothing in your body can make a new piece. So a hole in the enamel stays, and a dentist has to fill it.
+- e.g. If a front tooth gets chipped, the chip stays, because there are no cells left to make new enamel. A dentist can cover it.
+- e.g. If a tooth hurts for more than a day, tell a grown-up, because the pulp may be telling you something is wrong.
+### What acid does to hard things · *defined*
+**Definition:** Acid can dissolve hard things made with calcium, like eggshell and tooth enamel, a little at a time.
+
+In the Eggshell Test, two of the liquids made bubbles on the shell, and by the next day the piece in vinegar was soft enough to bend. They were the vinegar and the lemon juice. What do these two have that water, milk and sugar water don't? Taste a drop of lemon juice and you'll know, because they are both sour.
+
+Sour things have acid in them, and acid is what your tongue tastes as sour. An eggshell is made with calcium, and acid breaks that material into bits too small to see, which go into the liquid. This is the same word we used for the milk tooth's root: the shell dissolves. As it breaks, a gas comes out, and that gas is the bubbles you saw. What stays behind is the thin skin inside the shell, which has no calcium, and that is why it bends.
+
+Is a tooth the same as an eggshell? Not exactly. Enamel is a different material, much harder, and it doesn't make bubbles. But it has calcium in it too, and acid can dissolve it, only much more slowly. So being hard doesn't save it. Hard means that it is difficult to scratch or break, and acid doesn't scratch or break anything, it dissolves.
+
+Nobody keeps a tooth in vinegar for a whole day, so you don't need to be afraid of lemon rice. Each time you eat something sour, only a tiny bit at the outside of the enamel gets soft, and your mouth can mend that. The trouble starts when acid is on the teeth again and again all day.
+- e.g. Lemon juice, tamarind, raw mango, vinegar and fizzy drinks all have acid in them.
+- e.g. Sipping a fizzy drink for an hour keeps putting new acid on your teeth. Drinking it with lunch does this for a much shorter time.
 ### Where acid in the mouth comes from · *defined*
-**Definition:** Acid in the mouth comes from sour food and drinks, and from bacteria in plaque that make acid when they eat sugar.
+**Definition:** Acid gets on your teeth in two ways: from sour food and drinks, and from bacteria in plaque, who make acid when they eat sugar.
 
-In the Eggshell Test, the sugar water did not fizz on the eggshell. So how does sugar harm teeth? Your mouth is home to many tiny living beings called bacteria. Some of them live in plaque on your teeth. As they eat sugar, they make acid right on your teeth. After a sweet snack, they keep making acid for about half an hour or more. So how often you eat sugar matters more than how much you eat at one time.
-- e.g. One sweet after lunch means the bacteria make acid once. Five small sweets through the afternoon mean they make acid five times.
-- e.g. Sticky sweets like toffee and chikki stay on teeth for longer, so the bacteria have sugar for longer.
-- **Many microbiologists:** They describe mouth bacteria in terms of chemistry: the bacteria take in sugar, break the sugar down for energy, and give out acid as waste. They do not use words like sense or choose.
-- **Biologists who study how bacteria sense:** Bacteria do sense the world. They detect sugar and other chemicals, signal to each other, and change what they do together when there are many of them.
-### How teeth are looked after · *defined*
-**Definition:** Saliva washes acid away and puts minerals back into enamel. Fluoride makes enamel harder for acid to wear away. Brushing takes away plaque.
+In the test, sugar water did nothing to the shell. So is sugar fine for teeth? It would be, if you were alone in your mouth. But you are not.
 
-After acid has worked on a tooth, saliva slowly washes the acid away. It also carries calcium back into the enamel, which can repair the very first soft spot. A little fluoride makes enamel harder for acid to dissolve. That is why most toothpaste has fluoride in it. Brushing twice a day, in the morning and before bed, takes away the plaque where the bacteria live. Use a soft brush and a pea-sized blob of fluoride toothpaste. Brush gently for about two minutes, and spit the foam out.
-- e.g. Drinking plain water after a snack rinses food away.
-- e.g. Eating sweets with a meal, not between meals, gives fewer acid times.
-- e.g. Brushing gently is better than brushing hard, because hard brushing can hurt the gums.
-- e.g. A dentist checks teeth and can fill a small cavity before it grows.
-### Too much fluoride · *defined*
-**Definition:** A small amount of fluoride makes enamel stronger. Too much fluoride while teeth are forming leaves white or brown spots on them. This is called dental fluorosis.
+Bacteria live in your mouth, millions and millions of them. They are living beings so tiny that you can't see them without a microscope, and everybody has them, even someone who has just brushed. Many of them do you no harm, and some help. Some live on your teeth in a soft sticky layer called plaque. (You can feel plaque in the morning, when your teeth are a bit furry.)
 
-Fluoride comes naturally from some rocks into well and borewell water. In some parts of India, such as Nalgonda in Telangana and parts of Rajasthan, the ground water has too much fluoride. Many children there grow teeth with brown spots. Very large amounts over many years can harm bones too. So the amount matters. This is why young children use only a small blob of toothpaste and spit it out, instead of swallowing it.
-- e.g. A pea-sized blob of toothpaste is enough for a child aged 3 to 6.
-- e.g. Some villages with high-fluoride water now get treated water from pipes.
-### Why humans get only two sets · *idea*
-Humans and most other mammals grow two sets of teeth. Sharks and crocodiles replace their teeth many times over their lives. An elephant grows six sets of big molars, one after another. Scientists have ideas about why mammals grow only two sets. One idea is that our upper and lower teeth fit together very exactly, and swapping them again and again would spoil that fit. Nobody knows for sure. Some scientists in Japan are now testing a medicine that may help a person grow a missing tooth. We do not yet know if it works.
-- e.g. A shark has rows of spare teeth waiting behind the front row.
-- e.g. An elephant's last set of molars must last the rest of her life.
-- **Scientists who study how mammals grew from earlier animals:** Many think mammals' teeth came to fit together so exactly that swapping them more than once, from child to adult, would spoil the fit.
-- **Scientists who study how teeth grow:** They point out that the jaw seems to keep some of the signals for making new teeth. They are testing whether those signals can be switched on again.
+When you eat a toffee, some of the sugar goes into the plaque, and the bacteria there eat it, just as you do. As they use it, they let out acid. This acid is right against your enamel, under the sticky layer, so it can't be washed away quickly. They go on making acid for about half an hour or longer after each sweet snack.
+
+There was no plaque on the eggshell, so nobody was there to turn the sugar into acid. That is why the sugar water did nothing. A hole in a tooth needs the sugar and also the bacteria.
+- e.g. Toffee and chikki stick to your teeth, so the bacteria have sugar for a longer time.
+- e.g. Biscuits, juice and sweet tea have sugar too, even if we don't call them sweets.
+- **Many microbiologists (scientists who study beings too small to see):** They explain it with chemistry only. Sugar goes into the bacteria, is broken down to give them energy, and acid comes out as waste. They would not say that bacteria notice or choose anything.
+- **Biologists who study how bacteria sense:** They have seen that bacteria sense sugar and other things around them, send signals to each other, and behave in a new way when there are many of them together. So they say that bacteria sense their world.
+### How a hole gets made · *defined*
+**Definition:** Each acid time takes a little out of the enamel, and saliva puts a little back. If acid times come too often, the enamel loses more than it gets back, and after months a hole can form.
+
+One toffee doesn't make a hole. So what does? It helps to think of the time after you eat something sweet or sour, when there is acid on your teeth. We will call this an acid time.
+
+In an acid time, a tiny bit of calcium leaves the enamel. Afterwards your saliva, the watery liquid in your mouth, slowly washes the acid away and puts some calcium back. So the enamel loses a little and gets a little back, many times a day, and the tooth stays fine as long as the saliva has enough time between.
+
+Now think of five small sweets. If you eat all five with lunch, that is one acid time. If you eat one every hour in the afternoon, there are five acid times, and your saliva never gets to finish its work. You ate the same amount, but how often you eat sweet things matters more than how much you eat at one time.
+
+If this happens day after day, for months, one place in the enamel gets weak and then a hole opens. A hole in a tooth is called a cavity. In the beginning it doesn't hurt, because enamel has no nerves. If nobody fills it, the acid gets to the dentine, which is softer, and then near the pulp, and now it hurts. That is why dentists like to look before anything hurts. Having a cavity doesn't make anyone a bad or dirty person. Some people get them easily, and they can be filled.
+- e.g. Payasam at the end of lunch is part of one acid time.
+- e.g. A packet of biscuits, eaten one at a time all evening, makes many.
+### Three ways to look after your teeth · *defined*
+**Definition:** Brushing takes plaque away. Fluoride makes enamel harder for acid to dissolve. Time between sweet or sour foods lets saliva do its work.
+
+A hole needs bacteria, sugar and enough time. So there are three things you can do for your teeth, and each one works on a different part.
+
+The first is brushing, which takes the plaque off, so there are fewer bacteria on your teeth to make acid. New plaque grows every day, so we brush every day, in the morning and before bed, for about two minutes. Plaque is soft, so a soft brush and a gentle hand are enough. Pressing hard only hurts your gums. Don't forget the back teeth, where food stays between the bumps.
+
+The second is fluoride. It is a material in most toothpastes, and a little of it goes into the enamel and makes it harder for acid to dissolve. You need only a blob as big as a pea. Spit the foam out and don't swallow it, because too much fluoride is not good for teeth that are still growing. And don't rinse with a lot of water afterwards, so that a little fluoride stays on your teeth.
+
+The third is giving your teeth a rest. Eat the sweet or sour thing with a meal, and drink plain water in between, so that saliva has time to wash the acid away and put calcium back. At night you make much less saliva, so brushing before bed is the one you should never skip. And a dentist can look at the places you can't see, and close a small hole before it grows.
+- e.g. A small brush head goes more easily behind the last tooth.
+- e.g. If your toothpaste stings or your gums bleed for more than a few days, tell a grown-up.
+### Why your new tooth looks different · *defined*
+**Definition:** New adult front teeth are bigger than milk teeth, a little more yellow, and have three tiny bumps on the edge. All of this is normal.
+
+When your first adult front tooth comes up, it can look quite strange next to the milk teeth. It is so big! It isn't really too big, it has the size it will always have, and your face will go on growing around it.
+
+It may also look yellower than the milk teeth beside it, even if you brush well. Milk teeth are very white. In an adult tooth there is more of the yellow dentine, and it shows through the enamel.
+
+And the edge has three little bumps, like tiny hills. The front of the tooth grew from three parts that joined together inside the jaw, and the bumps are the tops of these parts. As you bite, the top and bottom teeth rub on each other, and after a few years the bumps are worn flat. Look at a grown-up's front teeth and see if theirs are flat.
+- e.g. Some grown-ups still have the bumps, because their top and bottom front teeth don't touch when they bite.
+### When there is too much fluoride · *defined*
+**Definition:** Too much fluoride while teeth are forming leaves white or brown marks on them. This is called dental fluorosis.
+
+Fluoride doesn't come only from toothpaste. There is some in certain rocks, and when rain water goes down through those rocks, fluoride goes into the water under the ground. People then pump this water up from wells and borewells (a borewell is a deep, narrow well) and drink it.
+
+In most places there is very little of it. But in some parts of India, such as Nalgonda in Telangana and parts of Rajasthan, the ground water has far too much. A child who drinks it for years, while the adult teeth are still forming inside the jaw, can get teeth with white or brown marks. This is called dental fluorosis. The child did nothing wrong, and brushing can't take the marks off, because they are in the enamel. Very large amounts over many years can harm the bones too.
+
+So the same material helps teeth in a small amount and harms them in a large amount. It is the same with salt. A pinch makes dal tasty, and a cupful would make you ill. This is also why we spit toothpaste out. In many of these villages people now get cleaned water through pipes, or use filters that take some of the fluoride out.
+- e.g. The marks don't hurt, and people with them can chew and smile like anyone else.
+### Animals who get many sets of teeth · *defined*
+**Definition:** Sharks and crocodiles get new teeth all their lives. Elephants get six sets of molars, one after another.
+
+You get two sets, and so do dogs, cats and most other mammals (mammals are animals who feed their babies milk, and we are mammals too). But not everyone stops at two.
+
+A shark has several rows of teeth, one behind the other. Only the front row or two are used for biting. When a tooth falls out, one from the row behind moves forward, and this goes on for the shark's whole life. Many sharks use up thousands of teeth. Crocodiles, like the muggers who live in Indian rivers, also get new teeth again and again.
+
+An elephant's molars are huge, because an elephant chews grass, leaves and bark for most of the day, and that wears teeth down. New molars come in from the back of the jaw and slowly push the old ones forward, until the worn old pieces fall out in front. An elephant gets six sets of molars in a life, and when the last set is worn down, chewing becomes very hard for her.
+- e.g. A snail has thousands of very tiny teeth on a strip inside the mouth, and new ones keep growing at the back of it.
+### Why do we get only two sets? · *idea*
+A shark never runs out of teeth, so why do we? Nobody knows for sure, but scientists have some ideas.
+
+One idea is about fitting. Close your mouth slowly and feel how the bumps of your top molars sit between the bumps of the bottom ones. They fit together, and that is why we can grind food so well. A shark doesn't grind, a shark only needs sharp points to bite and tear. If your molars were changed every few months, the top and bottom would hardly ever fit.
+
+Could a third set be started? Some scientists in Japan think the jaw may still be able to make more teeth, and something in the body holds this back. They have made a medicine to stop the thing that holds it back, and they are testing it with great care, to help people who were born without some of their teeth. We don't know yet if it will work.
+- e.g. If you lose an adult tooth, a dentist can put in a false one. It has no pulp with nerves in it, so you won't notice cold water with it.
+- **Scientists who study how mammals came from earlier animals:** Many of them think that once top and bottom teeth fitted together exactly, changing them more than once would spoil the fit, so two sets became the rule.
+- **Scientists who study how teeth grow:** They find that the jaw keeps some of the signals for making new teeth. They are testing if these signals can be started again.
 
 ## Mostly agreed
-- Humans have two sets of teeth: 20 milk teeth, then up to 32 adult teeth. *How we know:* Dentists all over the world see the same pattern. X-ray pictures of a child's jaw show the adult teeth already formed under the milk teeth.
-- Tooth decay is caused by acid, from sour food and drink and from bacteria in plaque who eat sugar. *How we know:* In a laboratory, pieces of tooth left in acid go soft. People who keep their teeth clean of plaque, and eat sugar less often, get fewer cavities.
-- A little fluoride makes enamel harder for acid to wear away, and too much leaves spots on the teeth. *How we know:* Towns with a little fluoride in their water had fewer cavities. Places with a lot, like parts of Nalgonda, have many children with spotted teeth.
-- Enamel is the hardest material in the human body, and a deep hole in it does not grow back. *How we know:* The cells that make enamel are gone once a tooth comes through the gum. Dentists fill cavities because they do not heal.
-- People have cared for teeth for thousands of years. *How we know:* At Mehrgarh, an old farming village in South Asia, scientists found back teeth with small holes drilled in them, from about 9,000 to 7,500 years ago. They are among the oldest drilled teeth ever found.
+- Humans have two sets of teeth, 20 milk teeth and then up to 32 adult teeth. *How we know:* Dentists everywhere see the same thing, and X-ray pictures of a child's jaw show the adult teeth already formed under the milk teeth.
+- Holes in teeth are made by acid, and the acid comes from sour food and drinks and from bacteria in plaque who eat sugar. *How we know:* Pieces of tooth that are left in acid in a laboratory go soft. And people who clean the plaque off and eat sugar less often get fewer cavities.
+- A little fluoride makes enamel harder for acid to dissolve, and too much leaves marks on the teeth. *How we know:* Towns with a little fluoride in the water had fewer cavities. In places with a lot of it, like parts of Nalgonda, many children have marks on their teeth.
+- Enamel is the hardest material in the human body, and a deep hole in it doesn't grow back. *How we know:* The cells that make enamel are gone once a tooth has come through the gum. Nobody has seen a deep cavity close by itself.
+- People have looked after teeth for thousands of years. *How we know:* At Mehrgarh, a very old farming village that is now in Pakistan, scientists found back teeth with small holes drilled in them. They are about 7,500 to 9,000 years old, among the oldest drilled teeth ever found.
 
 ## How we found out
-**Frederick McKay, a dentist; Margaret Cammack Smith, Edith Lantz and Howard Smith, scientists in Arizona; and Trendley Dean, McKay began studying the spots in 1901. The Arizona scientists showed that fluoride caused them in 1931. Dean's studies of fluoride and cavities followed in the 1930s and 1940s..** In 1901, a young dentist called Frederick McKay began work in Colorado Springs, a town in the United States. He saw that many people there had brown spots on their teeth. Families worried that the spots meant weak, unhealthy teeth. But McKay noticed something odd. The spotted teeth had fewer holes than usual. For about 30 years, nobody could find the cause. In 1931, three scientists in Arizona found it. They were Margaret Cammack Smith, Edith Lantz and Howard Smith. They gave rats water from a town where children had spotted teeth, and the rats grew spotted teeth too. The cause was fluoride, a substance that was in the water. Later, a scientist called Trendley Dean showed that a small amount of fluoride in water means fewer cavities, while too much makes the spots. That is why most toothpaste has a little fluoride. In parts of India, such as Nalgonda in Telangana, the ground water has too much fluoride, and many people there have spotted teeth.  
-*What people believed before:* That brown-spotted teeth must be weak teeth. The spotted teeth actually had fewer cavities. The spots came from a lot of fluoride, and a little fluoride turned out to protect teeth from acid.
+**Frederick McKay, a dentist; Margaret Cammack Smith, Edith Lantz and Howard Smith, scientists in Arizona; H. V. Churchill, a chemist; and Trendley Dean, a dentist, McKay began to study the marks in 1901. Fluoride was found to be the cause in 1931. Dean compared towns in the 1930s and 1940s..** In 1901 a young dentist called Frederick McKay started work in Colorado Springs, a town in the United States. Many people who had grown up there had brown marks on their teeth, and nobody could tell him why. People thought that such teeth must be weak. But when McKay looked into their mouths year after year, he noticed that these teeth had fewer holes than other people's teeth.
+
+He thought that something in the water did it, but for 30 years nobody could find out what. Then in 1931 two groups found the answer at about the same time. In Arizona, Margaret Cammack Smith, Edith Lantz and Howard Smith gave rats water from a town where the children had marks on their teeth, and the rats' teeth got marks too. They showed that it was fluoride. And H. V. Churchill, a chemist at a company that made aluminium, tested water from several towns like this and found fluoride in it.
+
+After that, a dentist called Trendley Dean went from town to town and compared how much fluoride was in the water with how the children's teeth were. Where there was a lot, there were marks. Where there was only a little, there were hardly any marks, and still fewer holes. That is why most toothpaste has a little fluoride in it today. In parts of India, such as Nalgonda in Telangana, the ground water has too much of it, and many people there have marks on their teeth.  
+*What people believed before:* People thought that teeth with brown marks must be weak teeth.
 
 ## Challenging perspectives
-- **Milk teeth do not matter, because they fall out anyway.** (A common belief among families; *rejected*)  
-  For: Milk teeth do fall out, and adult teeth take their place.  
-  Against: A child uses milk teeth for chewing and speaking for up to 8 years. A milk tooth with a deep cavity can hurt and can be infected. Milk teeth also hold the space for the adult teeth underneath.
-- **Sugar eats holes in teeth by itself.** (A common first guess; *rejected*)  
-  For: People who eat sugar often get more cavities.  
-  Against: In the eggshell test, sugar water did not fizz on the shell. Sugar harms teeth because bacteria in plaque eat sugar and make acid. Without the bacteria, sugar alone does very little to enamel.
-- **Brushing harder cleans better.** (A common belief; *rejected*)  
-  For: Scrubbing hard cleans a dirty pot.  
-  Against: Plaque is soft and comes off with gentle brushing. Hard brushing can hurt the gums and wear down the teeth near the gums over the years.
+- **Milk teeth don't matter, because they fall out anyway.** (Many parents and children; *rejected*)  
+  For: They do fall out, and adult teeth come in their place.  
+  Against: You chew and speak with some of your milk teeth until you are about 12. A deep hole in one can hurt a lot and get infected. Milk teeth also keep the space open for the adult teeth that are coming.
+- **Sugar makes holes in teeth all by itself.** (Many people guess this first; *rejected*)  
+  For: People who eat sugar often do get more cavities.  
+  Against: In the Eggshell Test, sugar water did nothing to the shell. Sugar harms teeth because bacteria in plaque eat it and make acid. Without the bacteria, sugar does very little to enamel.
+- **If you brush harder, your teeth get cleaner.** (Many people believe this; *rejected*)  
+  For: A dirty pot does get cleaner if you scrub it hard.  
+  Against: Plaque is soft, not burnt on like food in a pot, so gentle brushing takes it off. Hard brushing can hurt the gums, and after years it wears the teeth down near the gums.
 - **A neem or babool twig cleans teeth as well as a toothbrush.** (Many families in India, and some dentists; *debated*)  
-  For: People in India have cleaned their teeth with chewed twigs, called datun, for a very long time. Old Indian medical books describe it. Neem has substances that slow down some bacteria. Some studies found that a twig, used well, cleans about as well as a brush.  
-  Against: A twig is hard to use well on the back teeth. It has no fluoride, unless used with toothpaste. Studies are small and do not all agree.
+  For: People in India have cleaned their teeth with chewed twigs, called datun, for a very long time, and old Indian medical books tell how to do it. Neem has materials in it that slow down some bacteria. Some studies found that a twig, used well, cleans about as well as a brush.  
+  Against: It is hard to reach the back teeth with a twig, and a twig has no fluoride. The studies were small, and they don't all say the same.
 - **You should wait a while after a sour drink before you brush.** (Some dentists; *debated*)  
-  For: Right after an acid drink, the outside of the enamel is a little softer, so brushing at once might wear more of it away.  
-  Against: Some studies found that brushing soon after does little harm, especially with fluoride toothpaste. Scientists still argue about how long to wait, if at all.
+  For: Just after a sour drink the outside of the enamel is a little softer, so brushing at once may rub more of it away.  
+  Against: Some studies found that brushing soon after does very little harm, especially with fluoride toothpaste. Scientists don't agree yet on how long to wait, or if we need to wait at all.
 
 ## Roots
-We have learned about milk teeth and adult teeth, and tested what acid does to a hard eggshell. Now we ask what the eggshell test tells us about hardness, and about ourselves.
+You know now how a milk tooth loses its root, and what acid does to a hard shell. Here we think about what the Eggshell Test says about being hard, and about you.
 
-**Deep truth.** In the Eggshell Test, the shell in water stayed hard. The shell in vinegar fizzed, and by the next day it was soft and bendy. Tooth enamel is harder than eggshell, and acid wears it away too. Being hard does not protect a tooth from acid.  
-*Habit it breaks:* We think the hardest thing is the safest thing. But being hard and standing up to acid are two different kinds of strength. In the Eggshell Test, a hard shell went soft in a sour liquid.  
-*Evidence:* In the eggshell test, the shell in water, milk and sugar water stayed hard. The shell in vinegar made bubbles at once and was soft by the next day. Enamel is harder than eggshell, but it is made with calcium too, and acid dissolves it slowly, though without bubbles.
+**Deep truth.** In the Eggshell Test, the shell was hard and the vinegar was only a liquid, and still the shell was the one that changed. It went soft in a day. Enamel is much harder than a shell, and acid can dissolve it too. So being hard doesn't keep a thing safe from everything.  
+*Habit it breaks:* We often think that the hardest thing is also the safest. But hard only means that it is difficult to scratch or break. Whether acid can dissolve it is another question.  
+*Evidence:* The shell in water and sugar water stayed hard. In vinegar there were bubbles at once, and by the next day the shell was soft. Enamel has calcium in it like the shell, and acid dissolves it too, slowly and without bubbles.
 
-- *who am i:* Your adult teeth were already inside you when you were a baby. Part of the grown-up you will be is growing in you now.
-- *what is life:* Your body builds teeth, then takes away a milk tooth's root when it is time. Living things build, and take apart, to make room for what comes next.
-- *what is this world:* Teeth, eggshells, seashells and limestone rock all hold calcium. The calcium in your smile came from food, and before that from soil and rock.
+- *who am i:* When you were a baby, some of your adult teeth had already begun to form inside your jaw. So a part of the grown-up you will be has been in you almost from the start.
+- *what is life:* Your body makes a milk tooth, uses it for some years, and then dissolves its root to make room for the next one. Living bodies build, and they also take apart what they have built.
+- *what is this world:* Teeth, eggshells, seashells and limestone rock all have calcium in them. The calcium in your teeth came from your food, and before that it was in the soil and in rock.
 
-Calcium moves round the world. Rain wears calcium out of rock, and plants take it up from the soil. Animals eat the plants. A hen puts calcium into an eggshell, and a child's body puts it into enamel. Vinegar dissolves some of it again, and bubbles of gas come out. Everything is conscious, the cells that build teeth too: they sense the signals around them and lay down each layer at the right time.
+The same calcium goes from one place to another. Rain takes some of it out of rock, plants take it up from the soil with their roots, and animals eat the plants. A hen uses it for the shell of her egg, and your body uses it for your teeth and bones. Everything is conscious, and so are the cells that build a tooth. They sense the cells and signals around them, and each one puts down the layers at the right place and time.
 
-- **Shuo Yuan (Garden of Stories), compiled by Liu Xiang in China in the 1st century BCE: the story of Chang Cong and Laozi:** “張其口而示老子曰：「吾舌存乎？」 / 老子曰：「然。」「吾齒存乎？」老子曰：「亡。」 / 常摐曰：「子知之乎？」 / 老子曰：「夫舌之存也，豈非以其柔耶？齒之亡也，豈非以其剛耶？」” An old teacher, Chang Cong, was dying. He opened his mouth and asked his student Laozi, 'Is my tongue still there?' 'Yes,' said Laozi. 'Are my teeth still there?' 'No.' 'Do you know why?' Laozi said, 'The tongue stays because it is soft. The teeth are gone because they are hard.' (The Eggshell Test showed the same surprise. The hardest thing does not always last longest. A hard shell went soft in vinegar, a liquid that is not hard at all.)
-- **Anguttara Nikaya 5.208, the Dantakattha Sutta (the Buddha's teaching on tooth-sticks):** “Pañcime, bhikkhave, ānisaṁsā dantakaṭṭhassa khādane. / Cakkhussaṁ, mukhaṁ na duggandhaṁ hoti, rasaharaṇiyo visujjhanti, pittaṁ semhaṁ bhattaṁ na pariyonandhati, bhattamassa chādeti.” The Buddha named five good things that come from cleaning the teeth with a chewing stick, among them a mouth that does not smell bad and food that tastes good. (Long before anyone knew about bacteria or acid, people noticed that cleaning the teeth every day changes the mouth. Today we know one reason: cleaning takes away plaque, where the acid-making bacteria live.)
-- Science (settled): Enamel is the hardest material in the human body. It is mostly a mineral with calcium in it, and acid can dissolve it.
-- Science (settled): Saliva and fluoride can put minerals back into the very first soft spot in enamel. A deep hole cannot be repaired this way.
-- Other view, Many biologists and chemists: They explain everything in the eggshell test with chemistry alone: acid reacts with calcium minerals and gives off a gas. They describe the cells that build teeth as following chemical signals, without any awareness.
-- Practice, Feel the cold through hard enamel (3 min): Take a small sip of cool water. Hold it in your mouth. Close your eyes. Can you feel the cold on your teeth? Enamel is hard, like stone. Yet you feel the cold through it. The feeling comes from the living pulp in the middle. Now swallow slowly. Run your tongue over your teeth, front to back. Each one is hard outside, and alive inside.
-- Ask: If something very hard can be worn away by something soft, what does 'strong' really mean?
-- Ask: Your adult teeth waited inside you for years. What else in you might be waiting to grow?
-- Ask: Is the calcium in your teeth yours, or is it only visiting from the rocks?
+- **Shuo Yuan (Garden of Stories), compiled by Liu Xiang in China in the 1st century BCE: the story of Chang Cong and Laozi:** “張其口而示老子曰：「吾舌存乎？」 / 老子曰：「然。」「吾齒存乎？」老子曰：「亡。」 / 常摐曰：「子知之乎？」 / 老子曰：「夫舌之存也，豈非以其柔耶？齒之亡也，豈非以其剛耶？」” Chang Cong, an old teacher, was very ill. His student Laozi came to see him. Chang Cong opened his mouth and asked, 'Is my tongue still there?' 'Yes,' said Laozi. 'Are my teeth still there?' 'No.' 'Do you know why?' Laozi said, 'The tongue is still there because it is soft. The teeth are gone because they are hard.' (You saw something like this in the Eggshell Test. The hard shell did not last, and what dissolved it was a liquid, which isn't hard at all. (Teeth don't really fall out because they are hard. The story uses them to say something about people who never bend.))
+- **Anguttara Nikaya 5.208, the Dantakattha Sutta (the Buddha's teaching on tooth-sticks):** “Pañcime, bhikkhave, ānisaṁsā dantakaṭṭhassa khādane. / Cakkhussaṁ, mukhaṁ na duggandhaṁ hoti, rasaharaṇiyo visujjhanti, pittaṁ semhaṁ bhattaṁ na pariyonandhati, bhattamassa chādeti.” The Buddha named five good things that come from cleaning the teeth with a chewing stick. Two of them are that the mouth doesn't smell bad, and that food tastes good. (This was long before anyone had seen bacteria or knew about the acid they make. People noticed that cleaning their teeth every day was good for the mouth. Today we can say one reason: it takes away the plaque where the bacteria live.)
+- Science (settled): Enamel is the hardest material in the human body. It is made mostly of a mineral with calcium in it (a mineral is a hard material like the ones in rocks), and acid can dissolve it.
+- Science (settled): Saliva and fluoride can put minerals back into the first soft spot in the enamel. They can't close a hole.
+- Other view, Many biologists and chemists: They explain the whole Eggshell Test with chemistry: acid meets a material with calcium, and a gas comes out. They say that the cells that build teeth follow chemical signals and are not aware of anything.
+- Practice, Feel the cold through your teeth (3 min): Take a small sip of cool water (not ice cold) and hold it in your mouth. Close your eyes. Can you feel the cold on your teeth? There are no nerves in the enamel. The nerves are in the living pulp in the middle, and that is where you feel the cold. Swallow the water slowly. Now move your tongue along your teeth, from the front to the back, and think that each of them is alive inside.
+- Ask: A liquid made a hard shell soft. What does it mean, then, to say that something is strong?
+- Ask: Your adult teeth were in your jaw for years before you could see them. What else in you may be growing that you can't see yet?
+- Ask: Is the calcium in your teeth yours, or is it with you only for a while?
 
 ## Deep and big questions
-- *deep:* Why did vinegar make the eggshell fizz, but sugar water did not? (hint: Think about what acid does to things made with calcium. Does sugar taste sour?)
-- *deep:* Your adult teeth were inside your jaw before you could walk. How did your body know when to let them come out? (hint: Nobody knows all of the answer. The jaw sends signals, and the root of the milk tooth is taken away first.)
-- *big:* The bacteria in your mouth eat your leftovers and make acid. Are they guests, pests or partners? (hint: Many mouth bacteria are harmless or even helpful. Only some make a lot of acid.)
-- *big:* A shark grows new teeth again and again. Would you want to? What would be good and what would be hard? (hint: Our top and bottom teeth fit together very exactly. Think about whether new teeth coming in again and again would spoil that fit.)
-- *big:* Your teeth are made with calcium from your food, and that calcium came from rocks long ago. Is a part of a mountain now in your smile? (hint: Calcium moves from rock to soil. Plants take it up from the soil, and animals eat the plants. That includes you.)
+- *deep:* Why did vinegar make the eggshell fizz, when sugar water did nothing? (hint: Which of the two is sour? Think about what sour things have in them, and what that does to things made with calcium.)
+- *deep:* Some of your adult teeth were already growing inside your jaw before you could walk. How does your body know when to let each one come out? (hint: Nobody knows the whole answer. The tooth and the jaw around it send signals to each other, and the milk tooth's root is dissolved first.)
+- *big:* The bacteria in your mouth eat what is left of your food, and some of them make acid. Would you call them guests, pests or partners? (hint: Many mouth bacteria do no harm, and some help you. Only a few kinds make a lot of acid. Does that change your answer?)
+- *big:* A shark gets new teeth again and again. Would you want that? What would be good about it, and what would be difficult? (hint: Think about always having a few loose teeth. And think about how your top and bottom molars fit together when you chew.)
+- *big:* The calcium in your teeth came from food, and before that it was in soil and rock. Is there a bit of a mountain in your smile? (hint: Rain takes calcium out of rock, plants take it up from the soil, and animals eat the plants. You eat plants, and maybe milk or eggs too.)
 
 ## Story: The Tooth With No Root
-*Kavya, Ammamma, Arjun and Amma are made up. In many parts of India, and in many other countries, some families throw a fallen milk tooth onto a roof. Others bury it or keep it. Ammamma is the Telugu word many children use for their mother's mother.*
+*Kavya, Ammamma, Arjun and Amma are made up. Some families in India, and in many other countries, throw a fallen milk tooth onto a roof. Others bury it or keep it. Ammamma is what many Telugu children call their mother's mother.*
 
-Kavya was seven. She lived on the fourth floor of a block of flats in Hyderabad, with her mother, her little brother Arjun, and her grandmother. Kavya called her grandmother Ammamma.
+Kavya was seven, and she lived on the fourth floor of a block of flats in Hyderabad with her mother, her little brother Arjun and her grandmother, whom she called Ammamma.
 
-For two weeks, one of Kavya's bottom front teeth had been wobbly. She pushed it with her tongue all day. She pushed it at school. She pushed it while she brushed. It went forward and back, forward and back, like a door in the wind.
+One of Kavya's bottom front teeth had been loose for two weeks. She pushed it with her tongue all day long, at home and at school and even while she brushed, and every day it moved a little more.
 
-One evening, Ammamma cut a guava into pieces and sprinkled a little salt and chilli powder on top. Kavya took a big bite. Something went click. She stopped chewing.
+One evening Ammamma cut up a guava and put a little salt and chilli powder on the pieces. Kavya took a big bite, and something went click. She stopped chewing.
 
-She spat the bite into her hand. There, in the middle of the pink guava, was a tiny white tooth.
+She spat the bite into her hand, and there, stuck in the piece of guava, was a tiny white tooth.
 
 'Ammamma! It came out!' said Kavya.
 
-Arjun came running. He was five, and all his teeth were still tight. 'Let me see! Let me see!'
+Arjun came running. He was five, and none of his teeth were loose yet. 'Let me see! Let me see!'
 
-Kavya rinsed the tooth under the tap and held it up to the light. It was very small. The top was smooth and white. But the bottom was short and rough, as if someone had nibbled it.
+Kavya washed the tooth under the tap and held it up to the light. It was smaller than she had thought. The top was smooth and white, but the bottom was short and rough.
 
-Kavya's face fell. 'Ammamma, the root broke off. It's still stuck inside my gum!'
+Now she was worried. 'Ammamma, the root broke off. It's still stuck inside my gum!'
 
-Ammamma put on her glasses and looked at the tooth. Then she looked at the gap in Kavya's mouth, with the torch from the kitchen drawer.
+Ammamma put on her glasses and looked at the tooth. Then she took the torch from the kitchen drawer and looked at the gap in Kavya's mouth.
 
-'Nothing is stuck,' said Ammamma. 'The root did not break off. Your body took the root away, slowly, bit by bit.'
+'Nothing is stuck,' said Ammamma. 'The root didn't break. Your body took it away, a little at a time, over many months.'
 
 'Why would my body do that?' asked Kavya.
 
-'Because a new tooth is coming,' said Ammamma. 'Look closely, right in the gap.'
+'Because a new tooth is coming, and the old one was in the way,' said Ammamma. 'Go and look in the gap.'
 
-Kavya went to the mirror. Ammamma held the torch. Deep in the gap, under the pink gum, Kavya could just see something white. It was the edge of a new tooth.
+Kavya went to the mirror, and Ammamma held the torch for her. Down in the gap, under the pink gum, she could just see something white. It was the edge of a new tooth.
 
-'Your adult tooth was growing inside your jaw all this time,' said Ammamma. 'It was there when you were Arjun's age. As it moved up, your body dissolved the root of the milk tooth above it. Dissolve means break down into tiny pieces that get carried away. When almost no root was left, the milk tooth wobbled, and the guava did the rest.'
+'That is your adult tooth,' said Ammamma. 'It has been growing inside your jaw since you were a baby. When it started to move up, your body dissolved the root of the milk tooth above it. That means the root was broken into bits so tiny that your blood could carry them away. When there was almost no root left, the tooth was loose, and then you bit the guava.'
 
-Arjun opened his mouth as wide as it would go. 'Do I have new teeth inside too?'
+Arjun opened his mouth as wide as he could. 'Do I have new teeth inside too?'
 
-'Yes,' said Ammamma. 'You have twenty milk teeth now, and new teeth are waiting under them. Grown-ups end up with up to thirty-two.'
+'Yes,' said Ammamma. 'You have twenty milk teeth, and there are new teeth under them. When you are grown up, you can have thirty-two.'
 
-'Thirty-two!' said Arjun. 'Where do they all fit?'
+'Thirty-two!' said Arjun. 'Where will they all fit?'
 
-'Your jaw grows bigger, so bigger teeth can fit,' said Ammamma. 'And some new ones come in at the very back, where there were no milk teeth at all.'
+'Your jaw is still growing, so there will be more room,' said Ammamma. 'Some of the new ones come in at the very back, where you have no teeth at all now.'
 
-Kavya thought about this. 'Will my new teeth fall out too, when I am big?'
+Kavya thought about this. 'Will my new teeth fall out too, when I'm big?'
 
-Ammamma laughed and tapped her own front teeth. 'No. You get only two sets. Your new teeth have to last you your whole life. I have had mine for sixty years. Two of them have fillings, because I ate too many sweets when I was young, all day long.'
+Ammamma laughed and tapped her own front teeth. 'They are not meant to. We get only two sets, so you have to use the second one for the rest of your life. I've had mine for sixty years. Two of them have fillings, because when I was young I ate sweets all day long.'
 
-Over the next three weeks, Kavya watched the new tooth come up. Every morning she checked it in the mirror. It was bigger than the milk teeth beside it. It was a little more cream-coloured than white. And its edge was not straight. It had three tiny bumps, like a little wave.
+For the next three weeks Kavya looked at the new tooth in the mirror every morning, and every few days there was a bit more of it. It was bigger than the milk teeth next to it, and not quite as white. The edge wasn't straight either. There were three tiny bumps on it.
 
-'Ammamma, my new tooth is wavy,' she said.
+'Ammamma, my new tooth has bumps,' she said.
 
-'All new front teeth have those bumps,' said Ammamma. 'They wear smooth as you bite, over a few years. Look at Amma's front teeth. Hers are flat.'
+'New front teeth have them,' said Ammamma. 'They get rubbed flat when you bite, but it takes a few years. Look at Amma's.'
 
-Kavya checked. It was true.
+Kavya looked at her mother's front teeth, and the edges were flat.
 
 'What do we do with the old tooth?' asked Kavya. 'Meena at school said her grandmother threw hers on the roof.'
 
-'When I was a girl in our village near Nellore, we threw them on the roof too,' said Ammamma. 'But our building has ten floors, and the door to the roof is locked. What would you like to do?'
+'We did that too, when I was a girl in our village near Nellore,' said Ammamma. 'But this building has ten floors, and the door to the roof is locked. What would you like to do?'
 
-Kavya found a small empty box from a pair of earrings. She put cotton inside, and laid the milk tooth on top. On the lid she wrote: 'My first milk tooth. The root was taken away to make room.'
+Kavya found a small box that a pair of earrings had come in. She put some cotton inside and laid the milk tooth on it. On the lid she wrote, 'My first milk tooth. My body took the root away to make room.'
 
-That night, Kavya brushed her teeth very gently round the gap. Arjun brushed his too, extra carefully. 'These have to last me till my new ones come,' he said. 'And then the new ones have to last forever.'
+That night Kavya brushed very gently round the gap. Arjun brushed for longer than he usually did. 'I need these till my new ones come,' he said. 'And then I need the new ones till I'm as old as Ammamma.'
 
-**For the parent:** The new tooth was growing inside my jaw all along. My body took away the milk tooth's root to make room for it, so a milk tooth falls out with no root.
+**For the parent:** The new tooth was growing inside Kavya's jaw the whole time. Her body dissolved the root of the milk tooth to make room for it, and that is why the tooth that fell out had almost no root.
 
-- Ask: Why did Kavya's milk tooth have no long root?
-- Ask: Where was Kavya's new tooth before the milk tooth fell out?
-- Ask: How was the new tooth different from the milk teeth beside it?
-- Ask: Why did Ammamma say the new teeth have to last a whole life?
+- Ask: Why did Kavya's milk tooth have almost no root?
+- Ask: Where was the new tooth before the milk tooth fell out?
+- Ask: How was the new tooth different from the milk teeth next to it?
+- Ask: Why did Ammamma say Kavya will need the new teeth for the rest of her life?
 
 ## Games
 ### g1 · Bite, Tear, Crush or Grind? (15 min)
-- **rules:** Cut out the cards. Give each player one set of 4 tooth cards. Put the 12 food job cards face down in a pile.; One player turns over the top food card and reads the front aloud. Do not read the back yet.; On the count of three, every player holds up the tooth card that does that job.; Turn the food card over and read the back. Every player who held up the right tooth card gets one point.; If someone held up a different card, they may say why. If everyone agrees that tooth also does the job, they get a point too. On the two cards that say 'A grown-up', a child's molars also earn a point, because a child has no premolars yet.; Take turns to read the next card. After all 12 cards, the player with the most points wins.
-- **Printable cards: 4 tooth cards for each player: copy this set once for each player:** Incisors (back: Thin, flat front teeth. They bite and cut.); Canines (back: Pointed corner teeth. They grip and tear.); Premolars (back: Teeth with two points, behind the canines. They crush. Children don't have them yet.); Molars (back: Wide, bumpy back teeth. They grind.)
-- **Printable cards: 12 food job cards to cut out:** Biting a piece off a whole banana (back: Incisors) [picture]; Biting a slice off a guava (back: Incisors) [picture]; Cutting a bite of a cucumber stick (back: Incisors); Tearing a piece off a chewy dosa (back: Canines); Gripping and pulling a strip of dried mango (back: Canines); Tearing sugarcane fibres off a piece of sugarcane (back: Canines); A grown-up cracking a roasted peanut (back: Premolars); A grown-up crushing a piece of chikki (back: Premolars); Grinding a mouthful of rice and sambar (back: Molars); Grinding roasted chana into a paste (back: Molars); Chewing a mouthful of poha (back: Molars); Grinding a piece of idli into a soft paste (back: Molars)
+- **rules:** Cut out all the cards. Every player gets 4 tooth cards, one of each kind. Put the 12 food cards face down in a pile.; One player turns over the top food card and reads the front aloud, but not the back yet.; Everybody thinks about which tooth does that job. Count to three together, and on three, each player holds up one tooth card.; Turn the food card over and read the back. Everyone who held up that tooth gets one point.; If you held up another tooth, you can say why. If the others agree that this tooth does the job too, you also get a point. On the two cards that say 'A grown-up', Molars gets a point too, because a child has no premolars yet and crushes with the molars.; Now the next player reads a card. When all 12 cards are finished, the player with the most points wins.
+- **Printable cards: 4 tooth cards for each player: copy this set once for each player:** Incisors (back: The flat front teeth. They have a thin edge, and they bite a piece off.) [picture]; Canines (back: The pointed teeth next to the incisors. They hold tough food and tear it.) [picture]; Premolars (back: The teeth with two points, behind the canines. They crush food. Children don't have them yet.) [picture]; Molars (back: The wide, bumpy back teeth. They grind food into a paste.) [picture]
+- **Printable cards: 12 food job cards to cut out:** Biting a piece off a whole banana (back: Incisors) [picture]; Biting a slice off a guava (back: Incisors) [picture]; Cutting a bite of a cucumber stick (back: Incisors) [picture]; Tearing a piece off a chewy dosa (back: Canines) [picture]; Gripping and pulling a strip of dried mango (back: Canines) [picture]; Tearing sugarcane fibres off a piece of sugarcane (back: Canines) [picture]; A grown-up cracking a roasted peanut (back: Premolars) [picture]; A grown-up crushing a piece of chikki (back: Premolars) [picture]; Grinding a mouthful of rice and sambar (back: Molars) [picture]; Grinding roasted chana into a paste (back: Molars) [picture]; Chewing a mouthful of poha (back: Molars) [picture]; Grinding a piece of idli into a soft paste (back: Molars)
 - **s1 (3 min)**  
-  *Parent does:* 1. Cut out the cards. 2. Give each player one set of tooth cards. 3. Read the four tooth cards together.  
-  *Parent says:* Incisors bite. Canines tear. Premolars crush. Molars grind. Feel each kind in your mouth as I say it.  
-  *Child mode:* Read your four tooth cards. Feel each kind of tooth with your tongue.
+  *Parent does:* 1. Cut out the cards. 2. Give each player one set of 4 tooth cards. 3. Put the 12 food cards face down in a pile. 4. Read the four tooth cards together.  
+  *Parent says:* Let's read the tooth cards. When I say a kind of tooth, find it in your own mouth with your tongue.  
+  *Know this first:* You have three kinds of teeth, and grown-ups have four. Incisors are the flat front teeth that bite a piece off. Canines are the pointed ones next to them, and they hold and tear. Premolars crush, which means they squeeze food until it breaks, and only grown-ups have them. Molars are the wide back teeth, and they grind food into a paste.  
+  *Child mode:* Take your 4 tooth cards and read them. Then find each kind in your own mouth with your tongue, from the front to the back. (You won't find premolars yet.) Put the 12 food cards face down in the middle.
 - **s2 (10 min)**  
-  *Parent does:* 1. Take turns turning over a food card. 2. Count to three. 3. Everyone holds up a tooth card. 4. Read the back and give points.  
-  *Parent says:* Think about where the food goes in your mouth first. Then hold up your card.  
-  *Child mode:* Read the food card. Which teeth do that job? Hold up the card.
-  - Note: Children may say they crush peanuts with molars. That is right for them, because they have no premolars yet. Give them the point and say why.
+  *Parent does:* 1. Take turns turning over a food card and reading the front. 2. Count to three. 3. Everyone holds up one tooth card. 4. Read the back and give points.  
+  *Parent says:* Think about where that food goes in your mouth. Then hold up your card on three.  
+  *Child mode:* Turn over the top food card and read the front aloud. Which tooth does that job? Count to three, and everybody holds up one tooth card. Now read the back. One point for each player who was right. Then the next player reads a card, until all 12 are done.
+  - Note: Children often say they crush peanuts with their molars. For them that is right, because they have no premolars yet, so give the point.
   - Check: Which teeth tear a piece off a chewy dosa? → **Canines**
 - **s3 (2 min)**  
-  *Parent does:* 1. Count the points. 2. Ask the question below.  
-  *Parent says:* Well played. Now one thinking question about all the foods in the game.  
-  *Child mode:* Count your points. Then think about all the foods in the game.
-  - Ask: Why do humans have all four kinds of teeth? (good: Because we eat many kinds of food.; Some food needs biting, some tearing and some grinding.)
+  *Parent does:* 1. Count the points. 2. Spread the food cards out. 3. Ask the question.  
+  *Parent says:* Look at all these foods together.  
+  *Child mode:* Count your points, and the player with the most wins. Now spread out the 12 food cards and look at the jobs on the back.
+  - Ask: Why is it good for us to have more than one kind of tooth? (good: Because we eat many kinds of food.; Some food has to be bitten, some torn and some ground.)
+  - Tried it? See why: A lion has mostly sharp teeth, because a lion eats meat, and a cow has wide grinding teeth, because a cow eats grass. Humans eat fruit, grains, leaves, nuts and sometimes meat, so a mix of shapes is useful to us.
 ### g2 · Acid Time or Helper? (15 min)
-- **rules:** Cut out the 16 cards. Shuffle them and put them face down in a pile.; One player turns over the top card and reads the front aloud.; Every player puts a thumb up for 'helper', or a thumb down for 'acid time'. A flat hand means 'neither'.; Read the back of the card. Every player who was right gets one point.; The player who read the card says one way to turn an acid-time moment into a better one. If they can, they get one more point.; Take turns to read. After all 16 cards, the player with the most points wins.
-- **Printable cards: 16 moment cards to cut out:** Sipping a sweet, fizzy drink slowly all afternoon (back: Acid time. The drink gives the bacteria sugar. The drink also has acid. Your teeth get both again and again for hours.); Brushing teeth before bed with fluoride toothpaste (back: Helper. It takes away plaque and makes enamel harder for acid to wear away.); Drinking a glass of plain water after lunch (back: Helper. Water rinses food away and has no sugar or acid.); Sucking a toffee slowly in class (back: Acid time. A toffee keeps sugar on the teeth for a long time.); Eating raw mango with salt and chilli (back: Acid time. Raw mango is sour, so it has acid.); Eating a crunchy carrot stick (back: Helper. It has little sugar, and chewing makes plenty of saliva.); Going to the dentist for a check-up (back: Helper. A dentist can find a small cavity before it grows.); Eating payasam at the end of a meal (back: Acid time, but only one. Eating a sweet with a meal is better than eating it later on its own.); Nibbling biscuits one by one all evening (back: Acid time. Many small snacks give the bacteria many acid times.); Your mouth watering when you smell food (back: Helper. Saliva washes acid away and puts minerals back in enamel.); Brushing very hard with a hard brush (back: Neither. It does not clean better, and it can hurt the gums. Brush gently.); Squeezing lemon on your poha (back: Acid time. Lemon juice is sour. Eaten with a meal, it is one short acid time.); Spitting out the toothpaste foam, and not rinsing with lots of water (back: Helper. If you do not rinse with lots of water, a little fluoride stays on your teeth and keeps working.); Falling asleep with sweetened milk still in your mouth (back: Acid time. Your mouth makes less saliva at night, so acid stays longer.); Chewing a piece of sugarcane (back: Acid time. Sugarcane juice is full of sugar. The bacteria eat the sugar and make acid.); Ending a meal with a few roasted peanuts (back: Helper. Peanuts have little sugar, and chewing them makes plenty of saliva.)
+- **rules:** Cut out the 16 cards, mix them up and put them face down in a pile.; One player turns over the top card and reads the front aloud, but not the back.; Everybody shows a sign with one hand. Thumb up means 'helper', thumb down means 'acid time', and a flat hand means 'neither'.; Read the back of the card. Everyone who was right gets one point.; If it was an acid time, the player who read the card says one way to make it better for the teeth, such as eating it with lunch. A good idea gets one more point.; Now the next player reads. When all 16 cards are finished, the player with the most points wins.
+- **Printable cards: 16 moment cards to cut out:** Sipping a sweet, fizzy drink slowly all afternoon (back: Acid time, and a very long one. The drink has sugar for the bacteria and acid of its own, and every sip starts it again.) [picture]; Brushing teeth before bed with fluoride toothpaste (back: Helper. It takes the plaque off, and the fluoride makes enamel harder for acid to dissolve.) [picture]; Drinking a glass of plain water after lunch (back: Helper. Water rinses food away, and has no sugar and no acid.) [picture]; Sucking a toffee slowly in class (back: Acid time. A toffee stays on the teeth, so the bacteria have sugar for a long time.) [picture]; Eating raw mango with salt and chilli (back: Acid time. Raw mango is sour, so it has acid in it.) [picture]; Eating a crunchy carrot stick (back: Helper. There is only a little sugar in it, and chewing makes a lot of saliva.) [picture]; Going to the dentist for a check-up (back: Helper. A dentist can find a small cavity and close it before it grows.) [picture]; Eating payasam at the end of a meal (back: Acid time, but only one. It is better with the meal than later on its own.) [picture]; Nibbling biscuits one by one all evening (back: Acid time, and many of them. Each biscuit brings sugar again.) [picture]; Your mouth watering when you smell food (back: Helper. That water is saliva. It washes acid away and puts calcium back into the enamel.) [picture]; Brushing very hard with a hard brush (back: Neither. It doesn't clean better than gentle brushing, and it can hurt the gums.) [picture]; Squeezing lemon on your poha (back: Acid time, but a short one, because you eat it with your meal.) [picture]; Spitting out the toothpaste foam, and not rinsing with lots of water (back: Helper. A little fluoride stays on your teeth and keeps working.); Falling asleep with sweetened milk still in your mouth (back: Acid time. You make much less saliva when you sleep, so the acid stays longer.); Chewing a piece of sugarcane (back: Acid time. Sugarcane is full of sugar, and the bacteria make acid from it.) [picture]; Ending a meal with a few roasted peanuts (back: Helper. Peanuts have little sugar, and chewing them makes a lot of saliva.) [picture]
 - **s1 (2 min)**  
-  *Parent does:* 1. Cut out and shuffle the cards. 2. Show the three hand signs.  
-  *Parent says:* Thumb up means it helps your teeth. Thumb down means it gives your teeth an acid time. A flat hand means neither.  
-  *Child mode:* Thumb up is helper. Thumb down is acid time. Flat hand is neither.
+  *Parent does:* 1. Cut out the 16 cards and mix them. 2. Put them face down in a pile. 3. Show the three hand signs.  
+  *Parent says:* Let's all try the three signs once, so that we know them.  
+  *Know this first:* An acid time is the time when there is acid on your teeth. It happens after something sour, because sour things have acid in them, and after something sweet, because bacteria on your teeth eat the sugar and make acid.  
+  *Child mode:* Mix the 16 cards and put them in a pile, face down. Now learn the signs. Thumb up means it helps your teeth. Thumb down means it gives them an acid time. A flat hand means neither.
 - **s2 (11 min)**  
-  *Parent does:* 1. Take turns reading a card. 2. Everyone shows a sign. 3. Read the back and give points. 4. The reader says one way to make an acid-time moment better.  
-  *Parent says:* Is that a helper or an acid time? Show me. Now, how could we make it better?  
-  *Child mode:* Read the card. Thumb up or down? How could it be better?
-  - Note: If you have done the Eggshell Test, remind your child that sour liquids made the shell fizz. Sugar harms teeth in a different way: bacteria in plaque eat the sugar and make acid.
+  *Parent does:* 1. Take turns reading the front of a card. 2. Everyone shows a sign. 3. Read the back and give points. 4. For an acid time, the reader says one way to make it better.  
+  *Parent says:* Is that a helper, an acid time, or neither? And how could we make it better?  
+  *Child mode:* Read the front of the top card aloud. Everybody shows a sign: thumb up, thumb down or flat hand. Read the back, and give one point to each player who was right. If it was an acid time, the reader says how to make it better and can win one more point. Then the next player reads, until all 16 cards are done.
+  - Note: If your child says sugar itself is the acid, remind them of the sugar water in the Eggshell Test, which did nothing. The bacteria make the acid out of the sugar.
   - Check: Which is worse for teeth: one sweet after lunch, or five sweets eaten one by one all afternoon? → **Five sweets one by one all afternoon**
 - **s3 (2 min)**  
-  *Parent does:* 1. Count the points. 2. Ask the question below.  
-  *Parent says:* Look back at the cards you played.  
-  *Child mode:* Find the card you think was worst for teeth.
-  - Ask: Which card gave teeth the most acid times? (good: Sipping a sweet drink slowly all afternoon.; Nibbling biscuits one by one all evening.; Each time sugar arrives, the bacteria make acid again.)
+  *Parent does:* 1. Count the points. 2. Sort the cards into helpers, acid times and neither. 3. Ask the question.  
+  *Parent says:* Look at all the acid times together. Are they all the same length?  
+  *Child mode:* Count your points, and the player with the most wins. Then sort the cards into three rows: helpers, acid times and neither. Look closely at the acid time row.
+  - Ask: Which card do you think gives teeth the most acid, and why? (good: Sipping a sweet fizzy drink all afternoon, because each sip starts it again.; Nibbling biscuits all evening.; Falling asleep with sweet milk, because there is little saliva at night.)
+  - Tried it? See why: There is more than one good answer. The worst moments are the ones that go on for hours, or come when there is little saliva to wash the acid away.
 
 ## Experiments
-### e1 · The Eggshell Test: which drinks make a hard shell go soft? (28 min, 2 days)
-- **problem:** Your tooth enamel is hard, and it is made with calcium. An eggshell is hard too, and it is also made with calcium. That is why we use an eggshell as a stand-in for a tooth. If a liquid makes the eggshell soft, it may be able to wear away enamel too.
-- **question:** Which kitchen liquids make a hard eggshell fizz and go soft? Does sugar water harm it?
-- **predict:** Feel a piece of eggshell. Look at the five cups. Which ones do you think will harm the shell, and which will not? Why do you think so?
-- **fair test:** Every piece of shell is about the same size, about as big as your thumbnail. Every cup gets the same amount of liquid, 3 tablespoons. All the pieces go in at the same time, and come out at the same time the next day. Only the liquid is different. The cup of plain water shows what happens when nothing sour or sweet is added.
-- **safety:** Vinegar and lemon juice sting in the eyes and in cuts. Keep fingers away from the eyes. Wash hands after touching the eggshell and the liquids. Do not drink the liquids at the end.
-- **record:** Write your guess and your reason at the top. Fill in the results table. Take a photo of the five glasses, or draw them with the bubbles you saw. On day 2, circle the pieces that went soft.
-- **results table:** Liquid | My guess: will it harm the shell? | Bubbles in the first 2 minutes? (lots, a few, none) | Next day: hard, or soft and bendy?
-- **schedule:** day 1: Guess which liquids will harm the shell. Set up the five glasses. Drop in the shells and watch for bubbles. Write down what you see. Cover the glasses. (20 min); day 2: Take out each piece of shell. Rinse it and press it gently. Is it hard, or soft and bendy? Say what you found. (8 min)
+### e1 · The Eggshell Test: what do kitchen liquids do to a hard shell? (28 min, 2 days)
+- **problem:** We want to know what can harm a tooth, but we can't leave your teeth in a glass for a day. So we use an eggshell. It is hard like the outside of a tooth, and both are made with calcium. They are not the same material, so the shell can only give us a clue about teeth, but it is a good clue.
+- **question:** Which kitchen liquids can make a hard eggshell go soft?
+- **predict:** Press a piece of eggshell between your fingers, and look at the five glasses. Which liquids do you think will harm the shell, and which won't? Why do you think so?
+- **fair test:** We want only one thing to be different, and that is the liquid. So every piece of shell is about the same size (as big as your thumbnail), every glass gets 3 tablespoons, and all the pieces stay in for the same time. The glass of plain water is there to compare with. If the shell in plain water changes too, then just being wet was enough to change it.
+- **safety:** Vinegar and lemon juice sting in the eyes and in cuts, so keep your fingers away from your eyes. Wash your hands with soap after touching the shell, because raw egg can have germs that upset your tummy. Don't drink any of the liquids afterwards.
+- **record:** Write your guess and your reason at the top, then fill in the table. Take a photo of the five glasses or draw them. On day 2, circle the pieces that changed.
+- **results table:** Liquid | My guess: will it harm the shell? | Bubbles in the first 2 minutes (lots, a few, none) | Next day: hard, or soft enough to bend?
+- **schedule:** day 1: Make your guesses. Label and fill the five glasses, drop in the shells and look for bubbles. Write down what you see, then cover the glasses. (20 min); day 2: Take out each piece, rinse it and press it gently. Write down if it is hard or soft, and say what you found. (8 min)
 - **s1 (3 min)**  
-  *Parent does:* 1. Give your child a piece of eggshell to feel and press. 2. Show the five liquids. 3. Ask the question below. 4. Write down their guess for each liquid, and their reason.  
-  *Parent says:* Here are five liquids. Which ones do you think will make the shell go soft? Which will not?  
-  *Child mode:* Press the shell. It is hard, like a tooth. Point to the liquids you think will make it soft.
-  - Ask: Why do you think those liquids will make the shell go soft? (good: Sugar water, because sugar is bad for teeth.; Lemon juice, because it is sour and it stings.; Water will not, because we drink water all the time.)
-  - Note: Don't say if the guess is right. Many children guess sugar water. That is a good guess with a reason, and the test will answer it.
+  *Parent does:* 1. Give your child a dry piece of eggshell to press. 2. Show the five liquids. 3. Write down their guess for each one, and the reason.  
+  *Parent says:* Press the shell. Now look at these five liquids. What do you think each one will do to it?  
+  *Know this first:* We use a shell because it is hard like a tooth, and both are made with calcium, a material that is also in bones and chalky rocks.  
+  *Child mode:* Press a piece of eggshell gently between two fingers and feel how hard it is. Tomorrow we will see if it is still hard after a whole day in a liquid. Look at the five liquids: water, sugar water, milk, lemon juice and vinegar. Which ones do you think will change the shell, and why? Say your guess for each one and have it written in the table.
+  - Ask: Why do you think those liquids will change the shell? (good: Sugar water, because sweets are bad for teeth.; Lemon juice, because it stings on a cut.; Not water, because we drink it all the time.)
+  - Note: Please don't say yet if a guess is right. Many children choose sugar water, and that is a sensible guess with a good reason. The test will answer it.
 - **s2 (5 min) · grown-up needed**  
-  *Parent does:* 1. Stick a label on each glass: water, sugar water, milk, lemon juice, vinegar. 2. Pour 3 tablespoons of each liquid into its glass. 3. Break the eggshell into 5 pieces, each about the size of a thumbnail.  
-  *Parent says:* Every glass gets the same amount, and every piece is about the same size. Then only the liquid is different.  
-  *Child mode:* Help put a label on each glass. Pour 3 spoons into each one.
-  - Note: Wash the shell in water first, so no egg is left on it. The thin skin on the inside of the shell can stay on. If you use cowrie shells or seashells, use one small shell in each glass. Seashells fizz in vinegar too, but they may not go soft in one day, so write only what you see.
+  *Parent does:* 1. Stick a label on each glass: water, sugar water, milk, lemon juice, vinegar. 2. Stir 1 teaspoon of sugar into 3 tablespoons of water for the sugar water. 3. Pour 3 tablespoons of each liquid into its glass. 4. Break the shell into 5 pieces, each as big as a thumbnail.  
+  *Parent says:* Every glass gets the same amount. Why do you think that matters?  
+  *Child mode:* Stick a label on each of the 5 glasses, so that you don't mix them up. For the sugar water, stir 1 teaspoon of sugar into 3 tablespoons of water. Then put 3 tablespoons of each liquid into its own glass. Break the shell into 5 pieces, each about as big as your thumbnail.
+  - Tried it? See why: If one glass had a lot of liquid and another only a little, we wouldn't know whether the kind of liquid or the amount changed the shell. When everything else is the same, only the liquid can make the difference.
+  - Note: Wash the shell first so that no egg is left on it. The thin skin inside can stay. If you use seashells, take one small shell for each glass. They may not go soft in one day, so write down only what you see.
 - **s3 (5 min)**  
-  *Parent does:* 1. Drop one piece of shell into each glass, one after the other, quickly. 2. Shine the torch through the side of each glass. 3. Watch each glass for about a minute.  
-  *Parent says:* Watch the shell closely. Do you see anything coming off it?  
-  *Child mode:* Drop a shell in each glass. Shine the torch from the side. Look closely.
-  - Note: In vinegar, tiny bubbles appear on the shell within a minute. The piece may float up. Lemon juice also makes bubbles, usually fewer and smaller, so look closely with the torch. Water, milk and sugar water show no new bubbles. A few air bubbles may stick to any shell at the very start. They do not keep coming.
+  *Parent does:* 1. Drop one piece of shell into each glass, one quickly after the other. 2. Shine the torch through the side of each glass. 3. Watch for 2 minutes in all, going from glass to glass.  
+  *Parent says:* Look at the shell itself. Is anything coming off it?  
+  *Child mode:* Drop one piece of shell into each glass, one quickly after the other. Now shine the torch through the side of a glass and look closely at the shell for about 20 seconds. Are there bubbles, and do new ones keep coming? Go along all 5 glasses like this, and then once more.
+  - Tried it? See why: The bubbles are a gas. Vinegar has acid in it, and when acid breaks the shell material down, this gas comes out. Lemon juice is acid too. In the other three you may have seen a little air stuck to the shell at the start, but no new bubbles kept coming.
+  - Note: In vinegar, bubbles come on the shell within a minute, and the piece may float up. Lemon juice makes bubbles too, usually fewer and smaller. A little air may stick to any shell at the start, but no new bubbles follow.
   - Check: Which glass had the most bubbles on the shell? → **Vinegar**
 - **s4 (4 min)**  
-  *Parent does:* 1. Ask your child what they saw in each glass. 2. Write 'lots', 'a few' or 'none' for the bubbles. 3. Take a photo of the five glasses, or let them draw them.  
-  *Parent says:* Let us fill in the table. Tell me what you saw in each glass.  
-  *Child mode:* Point to each glass and say what you saw. Then take a photo, or draw the bubbles.
-  - Ask: Was your guess right for the sugar water? (good: No, the sugar water did nothing to the shell.; Yes, I guessed it would do nothing.)
+  *Parent does:* 1. Ask what your child saw in each glass. 2. Write 'lots', 'a few' or 'none' in the bubbles column. 3. Take a photo, or let them draw the glasses.  
+  *Parent says:* Tell me what you saw in each glass, and we'll write it down before we forget.  
+  *Child mode:* The table has one line for each glass. Point to a glass and say if there were lots of bubbles, a few or none, and write that word on its line. Do this for all 5. Then take a photo of the glasses, or draw them.
+  - Ask: Did any glass surprise you? (good: The sugar water, I thought it would do something.; No, it was like my guess.)
 - **s5 (3 min)**  
-  *Parent does:* 1. Cover the glasses with a plate or a piece of cardboard. 2. Put them where no one will knock them over. 3. Ask what they think the vinegar shell will feel like tomorrow, and why.  
-  *Parent says:* Tomorrow we will feel each piece. What do you think the shell in vinegar will feel like? Why?  
-  *Child mode:* Cover the glasses with the plate.
-  - Note: Keep the glasses away from small children and pets. The vinegar may smell a little. That is normal.
+  *Parent does:* 1. Cover the glasses with a plate or cardboard. 2. Put them where nobody will knock them over, away from small children and pets. 3. Ask for a guess about tomorrow.  
+  *Parent says:* What do you think each piece will feel like tomorrow?  
+  *Child mode:* Cover the glasses with a plate or a piece of cardboard and put them in a safe place. They stay there until the same time tomorrow. Which piece do you think will feel different when you press it, and why?
+  - Note: The vinegar will smell a little, and that is normal.
 - **s6 (5 min)**  
-  *Parent does:* 1. Lift each piece out with a teaspoon. 2. Rinse it under the tap. 3. Let your child press it gently between two fingers. 4. Write 'hard' or 'soft and bendy' in the table.  
-  *Parent says:* Is it still hard, or is it soft and bendy? Which pieces changed?  
-  *Child mode:* Rinse each piece. Press it gently between two fingers.
-  - Note: The vinegar piece is usually soft and bendy, or partly gone, with only the thin skin left. The lemon piece may also go soft, sometimes as soft as the vinegar one. Water and sugar water stay hard. If the milk turned sour overnight in a warm room, its shell may go a little soft too, because soured milk has acid in it. Say so, and write what really happened.
+  *Parent does:* 1. Lift out one piece with a teaspoon. 2. Rinse it under the tap. 3. Let your child press it gently. 4. Write 'hard' or 'soft' in the table before you take the next one.  
+  *Parent says:* Do one glass at a time, so that we know which piece came from which glass.  
+  *Child mode:* Take the piece out of the first glass with a teaspoon, rinse it under the tap and press it gently between two fingers. Is it still hard, or does it bend? Write it in the table. Then do the next glass, until you have felt all 5.
+  - Tried it? See why: The soft thing you may be holding is the thin skin from the inside of the egg. The hard part has dissolved, which means it has broken into bits too small to see and gone into the liquid.
+  - Note: The vinegar piece is usually soft and bends, or only the thin skin is left. The lemon piece often goes soft too. If the milk went sour overnight in a warm room, that shell may be a little soft as well, because sour milk has acid in it. Write down what really happened.
   - Wait: Leave the glasses until the same time tomorrow.
 - **s7 (3 min)**  
-  *Parent does:* 1. Ask the three questions below, one at a time. 2. Write the answers down.  
-  *Parent says:* Look at your table and your shells. I will ask you three questions.  
-  *Child mode:* Look at your table. Think about which shells changed.
-  - Ask: Which liquids do you now think make a hard shell go soft? (good: Sour things like vinegar and lemon harm a hard shell.; Sugar water did not harm the shell.)
-  - Ask: What did you see that tells you so? (good: The vinegar shell made bubbles and went soft. The sugar water shell stayed hard.)
-  - Ask: Why do you think the shell in vinegar went soft? (good: Vinegar has acid in it, and acid wears away the shell.; Sour things have something in them that breaks the shell.)
-  - Note: Good answers: when you sip something sour, and when bacteria in plaque eat sugar and make acid on your teeth. Both are explained next.
-  - Think: Your teeth are harder than eggshell. A tooth is never left in vinegar for a day. So when could acid touch your teeth?
-### e2 · The Root Test: why does a milk tooth wobble? (20 min)
-- **problem:** In this test, the dough is a pretend gum, and each pencil is a pretend tooth. A milk tooth wobbles before it falls out because its root has been taken away. We will see if a tooth with a short root stands less firmly than a tooth with a long root.
-- **question:** Does a tooth with a long root stand firmer than a tooth with a short root?
-- **predict:** Look at the two pencils. Which one will fall over first when you tap it? Why do you think so?
-- **fair test:** Both pencils are the same kind and the same length. They go in the same block of dough. Each tap is the same: one finger, a gentle tap on the side of the pencil, at the same height (3 cm above the dough), from the same side. We do each pencil three times, because one try can be a fluke.
-- **record:** Write your guess and reason. Fill in the table. Take a photo of the two pencils in the dough, or draw how deep each one went.
+  *Parent does:* 1. Lay the pieces next to their labels. 2. Ask the three questions one at a time. 3. Write the answers down. Wash hands afterwards.  
+  *Parent says:* Look at your table and at the shells. What did we find out?  
+  *Child mode:* Lay the 5 pieces in a row, each next to its label, and look at your table. Compare what happened with your guess from yesterday. Then answer the questions, and wash your hands.
+  - Ask: Which liquids made the hard shell go soft? (good: Vinegar and lemon juice. Sugar water didn't.)
+  - Ask: What did you see or feel that tells you so? (good: There were bubbles in the vinegar, and the next day the shell could bend.; The one from the sugar water was as hard as before.)
+  - Ask: What is the same about the liquids that changed the shell? (good: They are both sour.; They have acid in them.)
+  - Tried it? See why: The sour liquids harmed the shell, because sour things have acid in them, and acid dissolves things made with calcium. Your teeth have calcium too. The cards tell you what happens with sugar, because something lives in your mouth that wasn't in the glass.
+  - Note: The answer to the last question is bacteria. Let your child think about it, as the cards explain it.
+  - Think: Sugar water did nothing to the shell, and still people say that sweets make holes in teeth. What could be in your mouth that wasn't in the glass?
+### e2 · The Root Test: does a short root hold a tooth as well as a long one? (20 min)
+- **problem:** The dough is a pretend gum, and each pencil is a pretend tooth. The part of the pencil inside the dough is its root, because the root of a tooth is the part you can't see, down in the jaw. A real jaw is hard bone and not dough, so this test is only about one thing: does it matter how long the root is?
+- **question:** Is a tooth with a short root held as well as a tooth with a long root?
+- **predict:** One pencil will stand 4 cm deep in the dough, and the other only 1 cm. How many taps do you think each one will need before it falls? Why?
+- **fair test:** Only the depth is different. Both pencils are the same kind and length and stand in the same dough. Every tap is the same too: one finger, a gentle tap, 3 cm above the dough, from the same side. We do each pencil three times, because one try can go wrong by chance, for example if your finger slips.
+- **safety:** Pencil points can hurt, so keep them pointing down. Don't eat or cook the dough afterwards.
+- **record:** Write your guess and your reason, and fill in the table. Take a photo of the two pencils in the dough, or draw how deep each one went.
 - **results table:** Pretend tooth | How deep in the dough (cm) | Try 1: taps to fall | Try 2: taps to fall | Try 3: taps to fall
 - **s1 (3 min)**  
-  *Parent does:* 1. Show your child the two pencils and the dough. 2. Explain that the dough is the gum and the pencils are teeth. 3. Ask for a guess and a reason.  
-  *Parent says:* The dough is the gum. One pencil will be pushed in deep, like a long root. One will be pushed in only a little, like a short root.  
-  *Child mode:* Which pencil do you think will fall over first?
-  - Ask: Why do you think that one will fall first? (good: The short one, because it is not held in much.; The long one, because more of it sticks out.)
-  - Note: Any guess with a reason is good. Write it down.
+  *Parent does:* 1. Show the dough and the two pencils. 2. Say that the dough is the gum and the pencils are teeth. 3. Ask for a guess and a reason, and write it down.  
+  *Parent says:* One pencil will go in deep, like a tooth with a long root. The other goes in only a little, like a tooth with a short root.  
+  *Know this first:* The root is the part of a tooth that is hidden in the jaw. Your milk teeth started with long roots.  
+  *Child mode:* The dough is a pretend gum and the two pencils are pretend teeth. You will push one in deep (4 cm) and the other only a little (1 cm), and then tap them. What do you think will happen to each one? Say your guess and your reason.
+  - Ask: Why do you think so? (good: The short one will fall first, because not much is holding it.; They will be the same, because they are the same pencils.)
+  - Note: Any guess with a reason is good. Write it down without saying if it is right.
 - **s2 (6 min)**  
-  *Parent does:* 1. Knead the dough until firm, and press it into a thick block on the plate, about 6 cm tall. 2. Mark 4 cm on one pencil and 1 cm on the other with a pen, measuring from the point. 3. Push each pencil in, point first, up to its mark, about 5 cm apart.  
-  *Parent says:* This pencil has a long root, like an adult tooth. This one has a short root, like a milk tooth whose root has been taken away.  
-  *Child mode:* Help knead the dough. Push in one pencil deep. Push in one only a little.
-  - Note: Firm dough works best. Soft, sticky dough lets both pencils flop. Add a little more atta if it sticks to your fingers.
+  *Parent does:* 1. Knead the dough until it is firm, and press it into a block about 6 cm tall. 2. Measure from the point and mark one pencil at 4 cm and the other at 1 cm. 3. Push each one in, point down, as far as its mark, about 5 cm apart.  
+  *Parent says:* Push each pencil in until the mark touches the dough, and then stop.  
+  *Child mode:* Press the dough into a block about 6 cm tall on the plate. With the ruler, measure from the point of each pencil and make a mark: at 4 cm on one, and at 1 cm on the other. Push both into the top of the dough with the points down, as far as the marks, about 5 cm apart.
+  - Note: Firm dough works best. If it sticks to your fingers, knead in a little more atta. If the shallow pencil falls before anyone has touched it, press the dough round it and try again. If it still falls, write 0 taps.
 - **s3 (7 min)**  
-  *Parent does:* 1. Your child taps the short-root pencil gently on its side, 3 cm above the dough, counting each tap aloud. 2. Stop when it falls over or leans flat. If it is still standing after 20 taps, write 20. 3. Do the same with the long-root pencil. 4. Push both back to their marks and do it twice more. 5. Write each count in the table.  
-  *Parent says:* Same gentle tap each time, at the same height, from the same side. We do it three times, because one try can be a fluke.  
-  *Child mode:* Tap the pencil gently on its side. Count each tap. Stop when it falls.
-  - Note: The short-root pencil usually falls in one or two taps. The long-root pencil usually stands for many taps, and may only lean. Keep the taps gentle and the same each time. Hold the ruler beside the pencil to find the tapping height.
+  *Parent does:* 1. Tap one pencil gently on its side, 3 cm above the dough, and count aloud. 2. Stop when it falls over, or after 20 taps. 3. Do the same with the other pencil. 4. Push both back to their marks and repeat twice more.  
+  *Parent says:* Use the same gentle tap every time, at the same height.  
+  *Child mode:* Hold the ruler next to one pencil and find the place 3 cm above the dough. Tap the pencil there gently with one finger, and count each tap aloud. Stop when it falls over. If it is still standing after 20 taps, stop and write 20. Do the same with the other pencil. Then push both back to their marks and do it all two more times, so that you have 3 counts for each.
+  - Tried it? See why: When you tap the pencil, the dough round it pushes back and keeps it standing. Round the deep pencil there is 4 cm of dough to push back, and round the other only 1 cm. So the one with the short root tips over easily.
+  - Note: The pencil that is 1 cm deep usually falls in one or two taps, and the other stands for many. Keep the taps as equal as you can.
   - Check: Which pretend tooth fell over with fewer taps? → **The one with the short root**
 - **s4 (4 min)**  
-  *Parent does:* 1. Ask the question below. 2. Write the answer down.  
-  *Parent says:* Look at your table. Which pencil fell with fewer taps?  
-  *Child mode:* Look at your table. Think about what the two pencils showed.
-  - Ask: Why does a milk tooth wobble before it falls out? (good: Its root gets short, so the gum cannot hold it tight.; The body takes the root away, like our short pencil.)
+  *Parent does:* 1. Look at the three counts for each pencil. 2. Ask the question and write the answer down.  
+  *Parent says:* Look at all six numbers. What do they tell you?  
+  *Child mode:* Look at the 3 counts for the long root and the 3 counts for the short root. Which pretend tooth was held better? Now think about a real milk tooth. It had a long root once and didn't move at all. Why do you think it wobbles now?
+  - Ask: A milk tooth that was firm starts to wobble. What do you think has happened to its root? (good: It got shorter.; There is less of it in the jaw, so it isn't held well.)
+  - Tried it? See why: The adult tooth under the milk tooth is moving up, and the body slowly dissolves the milk tooth's root to make room. Dissolve means to break something into bits too small to see. With a short root the tooth wobbles, like the pencil that was only 1 cm deep.
 
 ## Activities
 ### a1 · Torch Tour: your teeth and a grown-up's teeth (12 min)
-- **record:** Draw one side of your top teeth and one side of a grown-up's top teeth. Colour incisors blue, canines yellow, premolars orange and molars green. Or point to each kind and name it.
+- **record:** Draw one side of your top teeth and one side of a grown-up's top teeth. Colour the incisors blue, the canines yellow, the premolars orange and the molars green. Or point to each kind and say its name.
 - **s1 (3 min)**  
-  *Parent does:* 1. Ask your child to close their eyes. 2. Ask them to slide their tongue along their top teeth, from the middle to the back. 3. Ask them how the teeth change.  
-  *Parent says:* Slide your tongue slowly from your front teeth to your back teeth.  
-  *Child mode:* Close your eyes. Feel each tooth with your tongue as you go back.
-  - Ask: How do your teeth feel as you go back? (good: The front ones are thin and flat, with a sharp edge.; Then there is a pointy one.; The back ones are wide and bumpy.)
-  - Note: Wash your hands, and let your child wash theirs, before anyone touches a mouth.
+  *Parent does:* 1. Ask your child to close their eyes. 2. They move their tongue slowly along the top teeth, from the middle to the back. 3. Ask what they feel.  
+  *Parent says:* Go slowly, one tooth at a time.  
+  *Child mode:* Close your eyes. Put the tip of your tongue on a top front tooth and move it slowly to the back, one tooth at a time. Are all your teeth the same shape? Tell a grown-up what each one feels like.
+  - Ask: How do your teeth change as you go to the back? (good: The front ones are flat and thin.; Then there is a pointed one.; The back ones are wide and bumpy.)
+  - Tried it? See why: The thin flat ones in front are called incisors, and they bite. The pointed one is a canine, and it holds and tears. The wide bumpy ones are molars, and they grind food into a paste.
+  - Note: If someone is going to touch a mouth, wash hands with soap first, yours and your child's.
 - **s2 (3 min)**  
-  *Parent does:* 1. Hold the torch while your child looks in the mirror. 2. Ask them to find the incisors, the pointed canine, and the wide back molars. 3. Count the back teeth behind the canine on one side, top row.  
-  *Parent says:* Find your thin front teeth, your pointed tooth, and your wide back teeth. How many wide teeth are behind the pointed one?  
-  *Child mode:* Point to each kind of tooth in the mirror. Count the wide back ones.
-  - Note: Most children of 7 have 2 milk molars behind the canine on each side. Many also have a third, bigger one at the back. That is the first adult molar.
+  *Parent does:* 1. Hold the torch while your child looks in the mirror. Don't shine it into their eyes. 2. They find an incisor, a canine and a molar. 3. They count the wide teeth behind the canine, on one side of the top row.  
+  *Parent says:* Find a flat one, a pointed one and a wide one. How many wide ones are there behind the pointed one?  
+  *Know this first:* Incisors are the flat front teeth. A canine is the pointed tooth next to them. Molars are the wide teeth at the back.  
+  *Child mode:* Wash your hands. Open wide in front of the mirror, pull one cheek back with a finger, and let a grown-up shine the torch in. Point to an incisor, a canine and a molar. Then count the wide molars behind the canine, on one side of the top row, and remember the number.
+  - Note: Most children of 7 have 2 milk molars there. Many also have a third, bigger one at the very back, which is the first adult molar. Any gaps are fine.
 - **s3 (4 min)**  
-  *Parent does:* 1. A grown-up opens wide. 2. Your child shines the torch. 3. Help them find the canine, then the next two teeth behind it. These are the premolars. 4. Count all the teeth behind the canine on one side.  
-  *Parent says:* Behind the pointed tooth, a grown-up has two teeth with two little points on top. These are premolars. Do you have them?  
-  *Child mode:* Find the grown-up's pointed tooth. Look at the two teeth behind it.
-  - Ask: What is different about the grown-up's back teeth? (good: There are more of them.; They have premolars, and I don't.; Their teeth are bigger and a bit more yellow.)
-  - Note: A grown-up usually has 2 premolars and 2 or 3 molars behind the canine on each side. Some grown-ups have had teeth taken out or filled. That is fine to point out.
+  *Parent does:* 1. A grown-up opens wide. 2. Your child shines the torch and finds the pointed canine. 3. They look at the next two teeth behind it. 4. They count all the teeth behind the canine on one side, top row.  
+  *Parent says:* Find my pointed tooth. Now look at the two just behind it. What do they look like?  
+  *Child mode:* Ask a grown-up to open wide, and shine the torch in (not in their eyes). Find the pointed canine on one side of the top row. Look closely at the two teeth just behind it. Then count all the teeth behind the canine on that side. Is it the same number as yours?
+  - Ask: What is different about the grown-up's back teeth? (good: There are more of them.; The two behind the canine have two points each, and I don't have those.; They are bigger and a bit more yellow.)
+  - Tried it? See why: The two teeth with two points are called premolars, and they crush food. Children don't have them yet. They come in at about age 10 to 12, where the back milk teeth were.
+  - Note: A grown-up usually has 2 premolars and then 2 or 3 molars on each side. Many grown-ups have fillings, or have had teeth taken out, and it is fine to show them.
 - **s4 (2 min)**  
-  *Parent does:* 1. Your child draws one side of their top teeth, and one side of the grown-up's, and colours each kind of tooth. 2. If they would rather not draw, they point to each kind of tooth in the mirror and name it.  
-  *Parent says:* Draw one side of your teeth and one side of mine. Colour incisors blue, canines yellow, premolars orange and molars green. Or just point to each kind and name it.  
-  *Child mode:* Show each kind of tooth, by drawing it or by pointing and naming it.
+  *Parent does:* 1. Your child draws one side of their own top teeth, and under it one side of the grown-up's. 2. They colour each kind. 3. If they don't want to draw, they point to each kind and name it.  
+  *Parent says:* You can look again with the torch if you have forgotten something.  
+  *Child mode:* Draw one side of your own top teeth, from the front to the back. Under it, draw one side of the grown-up's top teeth. Colour the incisors blue, the canines yellow, the premolars orange and the molars green. If you don't want to draw, point to each kind in the mirror and say its name.
 ### a2 · A Tooth in Layers: make one from dough (20 min)
-- **record:** Point to each layer of your cut tooth and say its name to your grown-up. If you like, draw it and label the enamel, dentine, pulp and root.
+- **record:** Point to each layer of your cut tooth and say its name. If you like, draw it and write enamel, dentine, pulp and root next to the right parts.
 - **s1 (6 min)**  
-  *Parent does:* 1. Split the dough into three balls: one large, one middle-sized, one small. 2. Knead turmeric into the large ball until it is yellow. 3. Knead beetroot juice into the small ball until it is red. 4. Leave the middle ball plain, and dust it with dry atta or maida to keep it pale.  
-  *Parent says:* The red is the pulp, the living middle. The yellow is dentine, the layer under the enamel. The white is enamel, the hard outside.  
-  *Child mode:* Knead the colours in. Red is pulp. Yellow is dentine. White is enamel.
-  - Note: If the red dough gets sticky, add a pinch of dry atta.
+  *Parent does:* 1. Split the dough into a large, a middle-sized and a small ball. 2. Knead a pinch of turmeric into the large ball. 3. Knead a little beetroot juice into the small ball. 4. Leave the middle ball plain and dust it with dry atta or maida.  
+  *Parent says:* Each colour will be one layer of the tooth.  
+  *Know this first:* A tooth has three layers. The outside is enamel, white and very hard. Under it is dentine, pale yellow and a bit softer. In the middle is the pulp, which is soft and alive, with blood and nerves (nerves carry feelings like cold and pain).  
+  *Child mode:* Split the dough into three balls: a large one, a middle-sized one and a small one. Knead a pinch of turmeric into the large ball until it is yellow. This will be the dentine. Knead a little beetroot juice into the small ball until it is red, for the pulp. Leave the middle one white, for the enamel.
+  - Note: Turmeric and beetroot can stain clothes. If the red dough gets sticky, add a pinch of dry atta.
 - **s2 (8 min)**  
-  *Parent does:* 1. Roll the red ball into a short sausage. 2. Wrap the yellow dough all round it, and pull two legs down for roots. 3. Flatten the white dough thin and lay it over the top part only. 4. Press little hills on top, like a molar.  
-  *Parent says:* Enamel covers only the top, the part above the gum. The roots are under the gum, so they have no enamel.  
-  *Child mode:* Wrap the yellow round the red. Make two roots. Put white only on the top.
-  - Ask: Why does the white only go on the top? (good: Because enamel covers the part we bite with.; The roots are in the gum, so they don't need it.)
+  *Parent does:* 1. Roll the red ball into a short thick sausage. 2. Wrap the yellow dough all round it and pull two legs down for the roots. 3. Press the white dough flat and thin and lay it over the top part only. 4. Press a few bumps into the top.  
+  *Parent says:* Start with the middle of the tooth, and add one layer at a time.  
+  *Child mode:* Roll the red dough into a short thick sausage. Wrap the yellow dough all round it, so that no red can be seen, and pull two legs down for the roots. Press the white dough flat and thin, and lay it like a cap over the top part only, not over the roots. Press a few bumps into the top, like on a molar.
+  - Ask: Why do you think a tooth has enamel only on the top part, and none on the roots? (good: Because we bite with the top part.; The roots are hidden in the jaw, so they don't touch food.)
+  - Tried it? See why: The top part bites food all day, so it needs the hardest layer. The roots sit inside the jaw bone, and food doesn't touch them there.
 - **s3 (6 min) · grown-up needed**  
-  *Parent does:* 1. A grown-up cuts the tooth from top to bottom with the butter knife. 2. Your child names each layer. 3. Ask the question below.  
-  *Parent says:* Point to the enamel, the dentine and the pulp.  
-  *Child mode:* Name each layer you can see in the cut tooth.
-  - Ask: If acid wore a hole through the enamel, what would it reach next? (good: The dentine, the yellow part.; Then the pulp, and that would hurt.)
+  *Parent does:* 1. Cut the tooth from top to bottom with the butter knife. 2. Your child names each layer. 3. Ask the question.  
+  *Parent says:* Here is the inside. What can you see?  
+  *Child mode:* Let a grown-up cut the tooth in half from top to bottom with a butter knife. Look at the inside of one half. Point to the enamel, the dentine, the pulp and a root, and say their names.
+  - Ask: If a hole went through the enamel, which layer would it get to next, and which one after that? (good: The yellow dentine, and then the red pulp.)
+  - Tried it? See why: A hole that is only in the enamel doesn't hurt, because enamel has no nerves. When it gets close to the pulp, it does hurt. Dentists try to close a hole long before that.
+  - Note: If the layers got mixed, cut again a little to one side. Don't eat the dough, because raw flour can upset the stomach.
 ### a3 · Sweet and Sour Tally: how many acid times in a day? (10 min)
-- **problem:** Each time you eat or drink something sweet or sour, your teeth get an acid time. An acid time is a time when acid can work on your teeth. Sour things have acid in them. Sweet things feed the bacteria on your teeth, and the bacteria make acid. For one day, you will count your acid times.
-- **record:** Keep the tally sheet. At the bottom, write the total, and one change that would give fewer acid times.
+- **problem:** An acid time is a time when there is acid on your teeth. Sour things bring acid with them. Sweet things feed the bacteria on your teeth, and the bacteria make acid. How many acid times do your teeth have in a normal day? We will count them.
+- **record:** Keep the sheet. Write the total at the bottom, and one change that would make fewer acid times.
 - **s1 (2 min)**  
-  *Parent does:* 1. Draw two columns on the sheet: Sweet and Sour. 2. Stick it on the fridge with the pencil. 3. Explain the rule below.  
-  *Parent says:* Each time you eat or drink something sweet or sour today, make one mark. Tea with sugar counts. A sweet counts. Lemon rice counts as sour.  
-  *Child mode:* Each time you eat something sweet or sour, make a mark.
-  - Note: Count each time, not each bite. One biscuit after school is one mark. Three biscuits at different times are three marks.
+  *Parent does:* 1. Draw two columns and write Sweet and Sour at the top. 2. Stick the sheet on the fridge with the pencil. 3. Explain the rule.  
+  *Parent says:* Tea with sugar counts as sweet, and so does a biscuit. Lemon rice counts as sour.  
+  *Know this first:* A tally is a way of counting with marks. You make one small line for each thing. For the fifth one you draw a line across the other four, so that you can count in fives later.  
+  *Child mode:* Draw a line down the middle of a sheet of paper. Write Sweet at the top of one side and Sour at the top of the other. Stick it on the fridge with a pencil next to it. Today, each time you eat or drink something sweet or sour, make one mark on that side.
+  - Note: Count each time, not each bite. Three biscuits after school are one mark, and three biscuits at three different times are three marks. Something sweet and sour together is one mark, on either side.
 - **s2 (3 min)**  
-  *Parent does:* Remind your child to make a mark after each sweet or sour snack, drink or meal.  
-  *Parent says:* Did that have sugar in it, or was it sour? Make a mark.  
-  *Child mode:* Was that sweet or sour? Make a mark.
+  *Parent does:* Help your child remember to make a mark after each sweet or sour snack, drink or meal.  
+  *Parent says:* Did that have sugar in it, or was it sour?  
+  *Child mode:* Each time you finish eating or drinking something, think: was it sweet, or sour, or neither? If it was sweet or sour, make one mark on that side. Three biscuits eaten together are one mark. If you eat another one later, that is a new mark.
 - **s3 (5 min)**  
-  *Parent does:* 1. Count the marks in each column with your child. 2. Add them up. 3. Ask the questions below.  
-  *Parent says:* Each mark was a time when acid could work on your teeth. Let us count them together.  
-  *Child mode:* Count your marks. Which ones could move to a meal?
-  - Ask: How could you have fewer acid times tomorrow? (good: Eat the sweet with lunch, not later.; Drink water instead of juice between meals.; Do not sip a sweet drink slowly all afternoon.)
-  - Note: This is not about being good or bad. It is about noticing. A meal with a sweet in it is one acid time. Sipping a sweet drink slowly for an hour keeps acid on the teeth the whole hour.
+  *Parent does:* 1. Count the marks on each side. 2. Add the two numbers. 3. Ask the question.  
+  *Parent says:* Let's count them together.  
+  *Child mode:* Count the marks on each side and add the two numbers together. That is how many acid times your teeth had today. Now look at the marks again. Is there one that could have been eaten together with a meal?
+  - Ask: How could you have fewer acid times tomorrow? (good: Eat the sweet with lunch and not later.; Drink water between meals.; Drink the juice at once, and don't sip it for an hour.)
+  - Tried it? See why: You don't have to stop eating sweet and sour things. If you eat them together with a meal, several marks become one, and your saliva has the rest of the day to wash the acid away.
+  - Note: Please don't make this about being good or bad, or about how much your child eats. It is only about how often acid is on the teeth.
 ### a4 · Gap Watch: a new tooth coming in (if you have a wobbly tooth or a gap) (21 min, 7 days)
 - **record:** Seven drawings or photos of the same gap, one for each day. On day 7, write one change you saw.
 - **schedule:** day 1: Look at the gap or wobbly tooth. Draw it in box 1. (3 min); day 2: Look and draw in box 2. (3 min); day 3: Look and draw in box 3. (3 min); day 4: Look and draw in box 4. (3 min); day 5: Look and draw in box 5. (3 min); day 6: Look and draw in box 6. (3 min); day 7: Look and draw in box 7. Compare day 1 and day 7. (3 min)
 - **s1 (3 min)**  
-  *Parent does:* 1. Hold the torch while your child looks at the gap in the mirror. 2. Ask what they can see. 3. They draw it in box 1, or you take a photo.  
-  *Parent says:* Look in the gap. Can you see the edge of a new tooth?  
-  *Child mode:* Draw what you see in box 1, or take a photo.
-  - Note: A new tooth can take a few weeks to come up fully. In a week you may see only a little change. That is normal.
+  *Parent does:* 1. Hold the torch while your child looks in the mirror. 2. Ask what they can see. 3. They draw it in box 1, or you take a photo.  
+  *Parent says:* What can you see there today?  
+  *Child mode:* Wash your hands. Pull your lip down gently in front of the mirror, and let a grown-up shine the torch in. Look closely at the gap or the loose tooth. Is the gum flat there, or is there something white? Draw what you see in box 1, or take a photo.
+  - Note: A new tooth can take weeks or months to come up fully, so in one week there may be only a small change, or none. That is normal.
 - **s2 (3 min)**  
-  *Parent does:* 1. Look at the gap again with the torch. 2. Your child draws it in the next box, or you take a photo.  
-  *Parent says:* Has anything changed since yesterday?  
-  *Child mode:* Look again. Draw it in the next box, or take a photo.
+  *Parent does:* 1. Look at the same place with the torch. 2. Your child draws it in the next box, or you take a photo.  
+  *Parent says:* Is anything different from yesterday?  
+  *Child mode:* Look at the same place with the torch, once a day for the next 6 days. Draw what you see each time in the next box, or take a photo from the same side.
   - Wait: Look again each day for the next 6 days.
 - **s3 (3 min)**  
-  *Parent does:* 1. Compare box 1 and box 7. 2. Ask the question below.  
-  *Parent says:* Put your first drawing or photo next to your last one.  
-  *Child mode:* Look at both. What changed?
-  - Ask: Where was the new tooth before you could see it? (good: Inside my jaw, under the gum.; Under the milk tooth.)
+  *Parent does:* 1. Look at box 1 and box 7 together. 2. Ask the question.  
+  *Parent says:* Look at your first drawing and your last one.  
+  *Child mode:* Look at box 1 and box 7 next to each other. Is there more of the new tooth now? Did the loose tooth get looser, or fall out? Maybe nothing changed yet. Say what you see.
+  - Ask: Where was the new tooth before you could see it? (good: Inside my jaw.; Under the milk tooth.)
+  - Tried it? See why: The adult tooth forms inside the jaw, years before it comes out. If you couldn't see any change this week, the tooth may still be on its way up inside the gum. You can look again in a month.
 ### a5 · Twig Brush: try a datun (if you can get a neem or babool twig) (10 min)
-- **safety:** A grown-up checks the twig is neem or babool, from a clean place, and washes it first. Spit out the bits. Do not swallow the twig.
-- **record:** Put the chewed end of the twig next to your toothbrush. Tell your grown-up one thing the twig did well and one thing the brush did better, or write it down.
+- **safety:** A grown-up must be sure that the twig is neem or babool, from a clean place where nothing was sprayed, because some other plants are poisonous. Wash it first. Spit out the bits, and don't swallow them. If you have a nut or plant allergy, ask a grown-up first.
+- **record:** Put the chewed twig next to your toothbrush. Say or write one thing the twig did well and one thing the brush did better.
 - **s1 (4 min) · grown-up needed**  
-  *Parent does:* 1. Wash the twig. 2. Your child chews one end gently for a few minutes, until the end splits into soft threads. 3. They spit out any bits.  
-  *Parent says:* It will go soft and split into tiny bristles. Neem tastes bitter, and that is normal.  
-  *Child mode:* Chew one end of the twig until it is soft. Spit out the bits.
+  *Parent does:* 1. Check and wash the twig. 2. Your child sits down and chews about 1 cm at one end for a few minutes, until it splits into threads. 3. They spit out the bits.  
+  *Parent says:* Neem is bitter. You can stop if you don't like it.  
+  *Child mode:* Sit down with the washed twig. Chew about 1 cm at one end (as wide as your finger), gently, for a few minutes, until it splits into soft threads like a small brush. Spit out the loose bits. Neem tastes very bitter, and that is normal.
 - **s2 (4 min)**  
-  *Parent does:* 1. Your child rubs the soft end gently on the front teeth, then tries the back teeth. 2. Ask the question below.  
-  *Parent says:* Rub gently. Notice which teeth are easy to reach.  
-  *Child mode:* Rub the front teeth. Then try the back teeth.
-  - Ask: What did the twig do well? What was hard? (good: It cleaned the front teeth well.; It was hard to reach the back teeth.; It tasted bitter.)
+  *Parent does:* 1. Your child rubs the soft end gently on the front teeth, then tries the back teeth. 2. Ask the question.  
+  *Parent says:* Rub gently, and see which teeth you can reach.  
+  *Child mode:* Stand still in front of the mirror, because a stick in the mouth is dangerous if you run or fall. Rub the soft end gently up and down on your front teeth. Then try to reach your back teeth. Spit, and rinse your mouth.
+  - Ask: Which teeth were easy to clean, and which were hard to reach? (good: The front ones were easy.; I couldn't get to the back ones well.)
 - **s3 (2 min)**  
-  *Parent does:* 1. Ask your child to compare the twig and the brush. 2. They hold the chewed twig next to their toothbrush and look at both.  
-  *Parent says:* Which would you choose, the twig or the brush, and when? Think about reaching the back teeth, and about the fluoride in toothpaste, which makes teeth stronger.  
-  *Child mode:* Hold the twig next to your toothbrush. Look at both.
-  - Note: Reaching the back teeth is easier with a small brush head, and toothpaste has fluoride. A twig needs no factory. Scientists still compare how well twigs and brushes clean. Brushing with fluoride toothpaste is what dentists in India advise for children.
+  *Parent does:* 1. Lay the twig next to the toothbrush. 2. Talk about how each one felt, which teeth it reached and where it comes from.  
+  *Parent says:* Which would you use, and when? Both have something good about them.  
+  *Child mode:* Lay the chewed twig next to your toothbrush. Which one reached the back teeth better? Which one felt better? What happens to each one when it is old and you throw it away? Say one good thing about the twig and one about the brush.
+  - Tried it? See why: A twig grows on a tree, costs little and turns back into soil. A brush has a small head that gets to the back teeth, and it is used with toothpaste, which has fluoride. Fluoride makes enamel harder for acid to dissolve, and a twig has none. Dentists in India advise brushing with fluoride toothpaste, and some families use both.
+  - Note: Scientists still compare how well twigs and brushes clean. For a child, the twig is best used as well as the brush, not in its place.
 
 ## Projects
 ### p1 · The Family Tooth Book (45 min, 3 days)
 - **record:** The finished book, with one page for each person and a counting page at the end.
-- **schedule:** day 1: Make the book. Ask two people the three questions. Write or draw their answers. (15 min); day 2: Ask two more people, in person or on the phone. (15 min); day 3: Draw a cover. Count how many people lost their first tooth at 5, 6, 7 or 8. Show the book to the family. (15 min)
+- **schedule:** day 1: Make the book. Ask two people the three questions and write or draw their answers. (15 min); day 2: Ask two more people, at home or on the phone. (15 min); day 3: Make the cover. Count how many people lost the first tooth at each age. Show the book to your family. (15 min)
 - **s1 (15 min)**  
-  *Parent does:* 1. Fold and staple the book. 2. Write the three questions at the front. 3. Your child asks two family members and writes or draws the answers.  
-  *Parent says:* Ask: How old were you when your first milk tooth fell out? Which tooth was it? What did you do with it?  
-  *Child mode:* Ask two family members the three questions. Write down what they say.
-  - Note: Help write the answers if needed. Many families in India have tooth customs, like throwing the tooth on a roof or burying it. Write down whatever people say.
+  *Parent does:* 1. Fold 4 sheets in half, put them inside each other and staple them in the fold. 2. Write the three questions on the first page. 3. Your child asks two people and writes or draws the answers, one page for each person.  
+  *Parent says:* Listen to the whole answer first, and then write or draw it.  
+  *Child mode:* Fold 4 sheets of paper in half, put them inside each other, and ask a grown-up to staple them in the fold. On the first page write three questions. How old were you when your first milk tooth fell out? Which tooth was it? What did you do with it? Now ask two people, and give each of them one page for the answers.
+  - Note: You can write for your child. Some people won't remember, and that is an answer too. People who are like family count as well.
 - **s2 (15 min)**  
-  *Parent does:* Your child asks two more people. A phone call to a grandparent or an aunt works well.  
-  *Parent says:* Who else could we ask? A grandparent, an aunt, an uncle, a neighbour or an older friend?  
-  *Child mode:* Ask two more people. You can call someone on the phone.
+  *Parent does:* Your child asks two more people. Calling a relative or an older friend works well.  
+  *Parent says:* Who else could we ask? It can be a grandparent, an aunt or uncle, a neighbour or a friend of the family.  
+  *Child mode:* Ask the same three questions to two more people, so that you have 4 answers. You can visit them or call them. Older people may tell you about customs that you have never heard of. Write or draw each person's answers on a new page.
   - Wait: Do this the next day.
 - **s3 (15 min)**  
-  *Parent does:* 1. Your child writes a title on the cover, and adds a drawing or a family photo if they like. 2. On the last page, they make a tally of the ages: 5, 6, 7, 8 or more. 3. They show the book to the family.  
-  *Parent says:* At what age did most people lose their first tooth? Did anyone do something unusual with their tooth?  
-  *Child mode:* Count how many people lost their first tooth at each age. Then show your book to the family.
-  - Ask: What did most people do with their tooth? (good: Threw it on the roof.; Kept it in a box.; Lost it, nobody remembers.)
+  *Parent does:* 1. On the last page your child writes the ages 5, 6, 7 and 8 under each other. 2. They make one mark for each person next to the right age. 3. They make the cover and show the book.  
+  *Parent says:* What do you notice about the ages?  
+  *Child mode:* On the last page write the ages 5, 6, 7 and 8 under each other (add other ages if you need them). Make one mark for each person next to the age when their first tooth fell out. Which age has the most marks? Then make a cover and show your book to everyone.
+  - Ask: What did people do with their teeth? Were there different customs? (good: Two threw it on the roof.; One kept it in a box.; Nobody remembers.)
+  - Tried it? See why: Most people lose the first milk tooth at about 6 or 7, but 5 and 8 are normal too. With only 4 people your book may look different, and if you asked 100 people, you would see it more clearly.
   - Wait: Do this the day after.
 
 ## Challenges
 ### c1 · Pack a Tooth-Kind Tiffin (20 min)
-- **problem:** Plan a tiffin for one school day. It must be tasty, it must fill you up until home time, and it must give your teeth only one acid time or none.
-- **your turn:** Show your tiffin plan to the family cook, as a drawing or as a packed box, and ask if it can be made. Then eat it one day, and say if it kept you full.
-- **constraints:** Use only food your family really has or cooks.; At most one sweet or sour thing, eaten with the rest of the tiffin.; Include one crunchy vegetable or fruit.; The drink must not be sweet.
-- **general:** Idli with coconut chutney, cucumber sticks, and water.; Lemon rice, carrot sticks, and water.; Roti with dal, a guava, and water.
-- **creative:** A small bag of roasted chana and peanuts to chew last, which makes plenty of saliva.; Putting the one sweet thing in the same box as the meal, so it is eaten with the meal, not later.
+- **problem:** Plan a tiffin for one school day. It should taste good and keep you full until you get home, and your teeth should get one acid time from it, or none. (An acid time is a time when there is acid on your teeth, after something sweet or sour.)
+- **your turn:** Show your plan to whoever cooks at home, as a drawing or a packed box, and ask if it can be made. Then eat it one day and say if it kept you full.
+- **constraints:** Use only food that your family has or cooks.; You can have one sweet or sour thing, or none. If you have one, eat it together with the rest of the tiffin.; Put in one crunchy vegetable or fruit.; The drink must not be sweet.
+- **general:** Idli with coconut chutney, cucumber sticks and water.; Lemon rice, carrot sticks and water.; Roti with dal, a guava and water.
+- **creative:** A few roasted chana to chew at the end, because chewing makes a lot of saliva.; One small sweet thing in the same box as the meal, so that it is eaten with the meal.
 - **s1 (5 min)**  
-  *Parent does:* 1. Read the problem and the rules aloud. 2. Ask the question below.  
-  *Parent says:* Your tiffin must be tasty and filling, and give your teeth at most one acid time.  
-  *Child mode:* Think of foods you could pack.
-  - Ask: What counts as an acid time? (good: Something sweet, because bacteria make acid from sugar.; Something sour, like lemon or raw mango.)
+  *Parent does:* 1. Read the problem and the four rules aloud. 2. Ask the question.  
+  *Parent says:* Let's read the rules, and then think of everything you like to eat.  
+  *Know this first:* Sour food has acid in it. Sweet food feeds the bacteria on your teeth, who then make acid.  
+  *Child mode:* Read the four rules. Then say or write all the foods you could pack. Which ones are sweet, which ones are sour, and which ones are neither?
+  - Ask: Which of your foods would give your teeth an acid time? (good: The biscuits, because they have sugar.; The lemon rice, because it is sour.)
 - **s2 (10 min)**  
-  *Parent does:* Let your child plan the tiffin by putting real food in the tiffin box, or by drawing it. Help them check each rule.  
-  *Parent says:* Check each rule. Is there one crunchy thing? Is the drink not sweet?  
-  *Child mode:* Show your plan: put the food in the tiffin box, or draw it.
-  - Note: There are many good answers. Let your child choose real food your family eats.
+  *Parent does:* 1. Your child draws the tiffin, or puts real food in the box. 2. Go through the four rules together.  
+  *Parent says:* Let's check each rule.  
+  *Child mode:* Draw your tiffin box and write or draw what goes into each part, or put real food into a real box. Don't forget the drink. Then check the four rules one by one. If one doesn't fit, what could you change?
+  - Note: There are many good answers. Let your child choose what your family really eats, and don't talk about food as good or bad.
 - **s3 (5 min)**  
-  *Parent does:* 1. Your child shows the plan to whoever cooks at home. 2. Agree on a day to make it.  
-  *Parent says:* Tell us why each thing is in your tiffin.  
-  *Child mode:* Show your plan to whoever cooks at home.
+  *Parent does:* 1. Your child shows the plan to whoever cooks at home. 2. Choose a day to make it.  
+  *Parent says:* Tell us why you chose each thing.  
+  *Child mode:* Show your plan to whoever cooks at home and say why each thing is in it. Ask if it can be made, and choose a day. You can help to pack it.
 
 ## Worksheets
 ### My Teeth (core) (core, 10 questions)
 1. (match) Draw a line from each kind of tooth to its job.  
-   **Answer:** Incisors → bite and cut; Canines → grip and tear; Premolars → crush; Molars → grind. *Why:* Front teeth are thin and sharp for cutting. Pointed canines grip. Wide, bumpy back teeth grind.
-2. (mcq) In the eggshell test, which liquid made the shell go soft and bendy by the next day?  
+   **Answer:** Incisors → bite and cut; Canines → grip and tear; Premolars → crush; Molars → grind. *Why:* A thin edge cuts, a point holds and tears, two points squeeze food until it breaks, and a wide bumpy top grinds.
+2. (mcq) In the Eggshell Test, which liquid made the shell so soft by the next day that it could bend?  
    Options: Plain water / Vinegar / Milk  
-   **Answer:** Vinegar. *Why:* Vinegar has an acid in it, which breaks down the shell. Water and milk left it hard. If you picked milk, you may think any drink harms a shell. The test showed it does not.
-3. (truefalse) In the eggshell test, the sugar water made the shell fizz.  
-   **Answer:** False. *Why:* False. Sugar water did not fizz on the shell. Sugar harms teeth only when bacteria in plaque eat sugar and make acid.
-4. (draw) Draw the glass of vinegar with the eggshell in it, just after you dropped the shell in.  
-   **Answer:** A glass of liquid with a piece of shell, and small bubbles on the shell and rising up.. *Why:* A strong drawing shows the bubbles coming from the shell itself. They show the acid was breaking the shell down.
-5. (label) Label the parts of this tooth: enamel, dentine, pulp, root.  
-   **Answer:** ['the hard white outside: enamel', 'the yellow layer under it: dentine', 'the soft middle: pulp', 'the part in the jaw: root']. *Why:* Enamel is the hard outside. Dentine is under it. The living pulp is in the middle. The root holds the tooth in the jaw.
+   **Answer:** Vinegar. *Why:* Vinegar has acid in it, and acid dissolves the hard part of the shell. Water and milk left it hard. (If milk goes sour in a warm room, it has some acid too.)
+3. (truefalse) In the Eggshell Test, the sugar water made lots of bubbles on the shell.  
+   **Answer:** False. *Why:* False. Sugar water did nothing to the shell. Sugar harms teeth only because bacteria in plaque eat it and make acid.
+4. (draw) Draw the piece of eggshell in the glass of vinegar, as it looked just after you dropped it in.  
+   **Answer:** A piece of shell in the liquid, with small bubbles on the shell and going up.. *Why:* The bubbles should come from the shell itself, because that is where the acid is breaking it down.
+5. (label) Write these names next to the right parts of the tooth: enamel, dentine, pulp, root.  
+   **Answer:** ['1, the hard white outside: enamel', '2, the yellow layer under it: dentine', '3, the soft middle: pulp', '4, the part in the jaw: root']. *Why:* Enamel is the hard outside and dentine is the yellow layer under it. The living pulp is in the middle, and the root is the part down in the jaw.
 6. (count) A child had 20 milk teeth. 3 have fallen out. How many milk teeth does the child have now?  
-   **Answer:** 17. *Why:* 20 take away 3 is 17. Count back from 20: 19, 18, 17.
-7. (write) Say out loud, and a grown-up writes it down: why does a fallen milk tooth have almost no root?  
-   **Answer:** The adult tooth growing under it made the body take the root away, bit by bit, to make room.. *Why:* A strong answer says the root was taken away, or dissolved, not broken off, because the adult tooth was coming up underneath.
+   **Answer:** 17. *Why:* 20 take away 3 is 17. You can count back from 20: 19, 18, 17.
+7. (write) Why does a milk tooth that fell out have almost no root? Say it aloud, and a grown-up writes it down.  
+   **Answer:** The body dissolved the root, a little at a time, because the adult tooth under it was moving up and needed room.. *Why:* A good answer says that the root was taken away slowly and did not break off.
 8. (sort) Sort these into 'helps teeth' and 'acid time'.  
-   **Answer:** brushing before bed → Helps teeth; sucking a toffee → Acid time; a glass of water after lunch → Helps teeth; raw mango with salt → Acid time; a sweet fizzy drink → Acid time; a visit to the dentist → Helps teeth. *Why:* Sweet and sour things give acid times. Brushing, water and the dentist help.
+   **Answer:** brushing before bed → Helps teeth; sucking a toffee → Acid time; a glass of water after lunch → Helps teeth; raw mango with salt → Acid time; a sweet fizzy drink → Acid time; a visit to the dentist → Helps teeth. *Why:* Sweet and sour things put acid on the teeth. Brushing takes plaque away, water rinses food away, and a dentist can find a small hole early.
 9. (odd) Three of these are sour. Which one is not?  
    Options: Tamarind / Lemon / Cucumber / Raw mango  
-   **Answer:** 2. *Why:* Cucumber is not sour. Tamarind, lemon and raw mango taste sour because they have acids in them.
+   **Answer:** 2. *Why:* Cucumber isn't sour. The other three taste sour because they have acid in them.
 10. (perspective) A boy aged 6 and his sister aged 9 are talking about milk teeth.  
-   **Answer:** A strong answer agrees with the sister, because milk teeth are used for chewing and speaking for many years, a cavity can hurt, and milk teeth hold the space for adult teeth. It also says the brother is right that milk teeth do fall out.. *Why:* The brother is right that they fall out. The sister is right that they still matter while they are there.
+   **Answer:** A good answer may agree with the sister, because we chew and speak with milk teeth for years, a hole can hurt, and milk teeth keep the space for the adult teeth. The brother is right that milk teeth fall out.. *Why:* Both are right about something. Milk teeth do fall out, but not for years, and until then you need them.
 ### Think About Teeth (stretch) (stretch, 11 questions)
-1. (order) Put the steps of the eggshell test in order.  
-   **Answer:** order shown. *Why:* We guess first, so the test can check our guess. We use the same amount of each liquid, so only the liquid is different.
-2. (mcq) In the root test, the pencil pushed in only 1 cm fell over after 1 tap. What does that show about a milk tooth?  
-   Options: Pencils are not like teeth at all / A tooth with a short root is held weakly, so it wobbles / A long root makes a tooth fall out  
-   **Answer:** A tooth with a short root is held weakly, so it wobbles. *Why:* A short root has only a little gum around it to hold it. A milk tooth's root is taken away before it falls, so it wobbles. 'A long root makes a tooth fall out' is the opposite of what the root test showed.
+1. (order) Put the steps of the Eggshell Test in the right order.  
+   **Answer:** order shown. *Why:* The guess comes first, because you can't really guess any more once you have seen what happens.
+2. (mcq) In the Root Test, the pencil that was only 1 cm deep fell over after 1 tap. What does this tell you about a milk tooth?  
+   Options: Pencils are not like teeth at all / A tooth with a short root is not held well, so it wobbles / A long root makes a tooth fall out  
+   **Answer:** A tooth with a short root is not held well, so it wobbles. *Why:* Only a little dough held the pencil, so it fell easily. In the same way a milk tooth wobbles when its root has become short.
 3. (mcq) Why does a grown-up have premolars, but a child of 7 does not?  
    Options: Premolars grow in when the back milk teeth fall out / Children eat no food that needs crushing / Premolars only grow in boys  
-   **Answer:** Premolars grow in when the back milk teeth fall out. *Why:* When a child's back milk molars fall out, between about age 10 and 12, premolars grow in their place.
-4. (write) In the eggshell test, why did we put one piece of shell in plain water? Say your answer out loud, and a grown-up writes it down.  
-   **Answer:** So we could see what happens with nothing sour or sweet added. If the water shell stays hard, we know the vinegar caused the change.. *Why:* A strong answer says the water glass is for comparing. Without it, we could not tell if any wet shell goes soft.
-5. (truefalse) If acid wears a deep hole in your enamel, the enamel grows back by itself.  
-   **Answer:** False. *Why:* False. The cells that made the enamel are gone once a tooth comes through the gum. Saliva and fluoride can only repair the very first soft spot. A deep hole needs a dentist.
-6. (draw) Draw the two pencils in the dough from the root test. Show how deep each one went.  
-   **Answer:** A block of dough with one pencil deep in it and one only a little way in.. *Why:* A strong drawing shows the long root deep in the dough, like an adult tooth, and the short root near the top, like a milk tooth before it falls.
+   **Answer:** Premolars grow in when the back milk teeth fall out. *Why:* Premolars come in at about age 10 to 12, in the places of the back milk teeth. Boys and girls both get them.
+4. (write) In the Eggshell Test, why did we put one piece of shell into plain water? Say it aloud, and a grown-up writes it down.  
+   **Answer:** To compare. If the shell in water stays hard, we know that being wet is not enough to make a shell soft, so something in the vinegar did it.. *Why:* Without the glass of water we couldn't know if every wet shell goes soft after a day.
+5. (truefalse) If there is a deep hole in your enamel, new enamel grows over it.  
+   **Answer:** False. *Why:* False. The cells that made the enamel are gone once the tooth has come out. Saliva and fluoride can mend only the first soft spot, and a hole needs a dentist.
+6. (draw) Draw the two pencils in the dough from the Root Test. Show how deep each one went.  
+   **Answer:** One pencil far down in the dough (4 cm), and the other only a little way in (1 cm).. *Why:* The deep pencil is like a firm tooth with a long root. The other is like a milk tooth just before it falls out.
 7. (fill) The hard, white outside layer of a tooth is called ____.  
    **Answer:** ['enamel']. *Why:* Enamel is the hardest material in the human body.
 8. (perspective) A girl aged 8 and her grandmother are cleaning their teeth.  
-   **Answer:** A strong answer picks one and gives a reason, such as 'the brush reaches the back teeth' or 'the twig needs no plastic'. It also says what the other is right about.. *Why:* Both have good points. Scientists still compare how well twigs and brushes clean. Fluoride is a strong reason to use toothpaste.
-9. (count) You keep a sweet and sour tally for one day. You make 3 sweet marks and 2 sour marks. How many acid times did your teeth have?  
-   **Answer:** 5. *Why:* 3 add 2 is 5. Each mark is one time when acid could work on your teeth.
+   **Answer:** A good answer chooses one and gives a reason, such as 'the brush gets to the back teeth' or 'the twig makes no plastic waste'. It also says what the other person is right about.. *Why:* Both have good points. Scientists still compare how well twigs and brushes clean. The fluoride is a strong reason to use toothpaste.
+9. (count) You made marks for sweet and sour things for one day, 3 for sweet and 2 for sour. How many acid times did your teeth have?  
+   **Answer:** 5. *Why:* 3 and 2 make 5. Each mark stands for one time when there was acid on your teeth.
 10. (sort) Sort these teeth into 'a child of 7 has them' and 'only grown-ups have them'.  
-   **Answer:** incisors → A child of 7 has them; canines → A child of 7 has them; premolars → Only grown-ups have them; wisdom teeth → Only grown-ups have them; molars → A child of 7 has them. *Why:* Children have incisors, canines and molars. Premolars come in at about 10 to 12. Wisdom teeth come in at about 17 to 25, or never.
-11. (label) Label the kinds of teeth on this picture of a grown-up's top teeth: incisor, canine, premolar, molar.  
-   **Answer:** ['front flat tooth: incisor', 'pointed corner tooth: canine', 'tooth with two points behind it: premolar', 'wide back tooth: molar']. *Why:* From the front: incisors, then the canine, then two premolars, then the molars.
+   **Answer:** incisors → A child of 7 has them; canines → A child of 7 has them; premolars → Only grown-ups have them; wisdom teeth → Only grown-ups have them; molars → A child of 7 has them. *Why:* Children have incisors, canines and molars. Premolars come in at about age 10 to 12, and wisdom teeth, the last molars, at about 17 to 25 or never.
+11. (label) These are a grown-up's top teeth, on one side. Write the right name next to each number: incisor, canine, premolar, molar.  
+   **Answer:** ['1, flat front tooth: incisor', '2, pointed tooth: canine', '3, tooth with two points: premolar', '4, wide back tooth: molar']. *Why:* From the front to the back there are 2 incisors, 1 canine, 2 premolars and then the molars.
 ### Tooth Detective (challenge) (challenge, 10 questions)
-1. (write) Tamarind water tastes very sour. If you put a piece of eggshell in it, what do you think would happen? Why? Say your answer out loud, and a grown-up writes it down.  
-   **Answer:** It would probably make bubbles on the shell and soften it, because sour things have acid in them, like vinegar and lemon.. *Why:* A strong answer uses the eggshell test as evidence: sour liquids made the shell fizz. It may also say how to check: try it.
-2. (write) Someone says: 'My teeth are harder than eggshell, so lemon juice can never harm them.' What is wrong with this thinking? Say your answer out loud, and a grown-up writes it down.  
-   **Answer:** Being hard does not stop acid. Enamel is harder than eggshell, but it has calcium in it too, and acid can slowly dissolve it.. *Why:* A strong answer says hardness protects against scratching and wear, not against acid. Many sips of something sour give acid many chances.
-3. (perspective) Dr Revathi and Dr Usha are two dentists. They disagree about brushing after a sour drink.  
-   **Answer:** A strong answer picks one with a reason, says something fair about the other, and suggests a test, such as comparing teeth of people who wait and people who don't.. *Why:* Scientists still argue about this. Both agree that brushing every day with fluoride toothpaste helps.
+1. (write) Tamarind water tastes very sour. What do you think would happen to a piece of eggshell in it, and why? Say it aloud, and a grown-up writes it down.  
+   **Answer:** There would probably be some bubbles, and the shell might get softer, because tamarind is sour like lemon and vinegar, so it has acid in it.. *Why:* A good answer uses what the Eggshell Test showed about sour liquids. You can also say how you would find out, which is to try it.
+2. (write) Someone says, 'My teeth are harder than eggshell, so lemon juice can't harm them.' What is wrong with this idea? Say it aloud, and a grown-up writes it down.  
+   **Answer:** Hard things are difficult to scratch or break, but acid dissolves them. Enamel has calcium in it, like eggshell, so acid can dissolve it slowly, even though it is harder.. *Why:* Being hard helps against scratches, but not against acid. If you have something sour many times a day, the acid has many chances.
+3. (perspective) Dr Revathi and Dr Usha are two dentists (both made up). They don't agree about brushing after a sour drink.  
+   **Answer:** A good answer chooses one and gives a reason, says something fair about the other, and thinks of a test, such as comparing the teeth of people who wait with the teeth of people who don't.. *Why:* Scientists haven't agreed on this yet. Both dentists would tell you to brush every day with fluoride toothpaste.
 4. (mcq) Which of these gives teeth the longest acid time?  
    Options: One sweet eaten with lunch / A sweet drink sipped slowly for an hour / A glass of plain water  
-   **Answer:** A sweet drink sipped slowly for an hour. *Why:* Sipping slowly keeps sugar and acid in the mouth for the whole hour. One sweet with a meal is one short acid time. Water gives none.
+   **Answer:** A sweet drink sipped slowly for an hour. *Why:* Every sip brings new sugar and acid, for the whole hour. A sweet with lunch makes one short acid time, and water makes none.
 5. (mcq) In some villages, the well water has a lot of fluoride in it. What can happen to children's teeth there?  
-   Options: Their teeth never get cavities at all / Their milk teeth never fall out / Their teeth grow with brown or white spots  
-   **Answer:** Their teeth grow with brown or white spots. *Why:* Too much fluoride while teeth are forming leaves spots on the enamel. This is called dental fluorosis. It is common in parts of Nalgonda in Telangana and in Rajasthan.
+   Options: Their teeth never get cavities at all / Their milk teeth never fall out / Their teeth may grow with white or brown marks  
+   **Answer:** Their teeth may grow with white or brown marks. *Why:* Too much fluoride while teeth are forming in the jaw leaves white or brown marks. This is called dental fluorosis, and it is common in parts of Nalgonda in Telangana and in parts of Rajasthan.
 6. (mcq) How are a shark's teeth different from yours?  
    Options: A shark has no teeth at all / A shark grows new teeth again and again, but we get only two sets / A shark's teeth never wear down because they are enamel only  
-   **Answer:** A shark grows new teeth again and again, but we get only two sets. *Why:* Sharks replace their teeth many times. Humans get two sets, and the adult set must last a whole life.
-7. (draw) Design a toothbrush that makes it easy to clean the very back molars. Draw it, and label one thing that makes it good.  
-   **Answer:** Any design with a reason, such as a small head, a bent neck or soft bristles.. *Why:* A strong design shows a way to reach behind the last molar and into its grooves, and says why.
+   **Answer:** A shark grows new teeth again and again, but we get only two sets. *Why:* A shark gets new teeth again and again. We get two sets, and the second one is for the rest of our lives.
+7. (draw) Design a toothbrush that cleans the very last molars well. Draw it, and write one thing that makes it good for this.  
+   **Answer:** Any design with a reason, such as a small head, a bent neck or soft bristles.. *Why:* A good design can get behind the last tooth and between the bumps on top.
 8. (order) Put these in order, from youngest age to oldest.  
-   **Answer:** order shown. *Why:* First milk teeth at about 6 months. All 20 by about 3. First adult molars at about 6. Premolars take the place of the back milk teeth at about 10 to 12. Wisdom teeth at about 17 to 25, if at all.
+   **Answer:** order shown. *Why:* The first milk teeth come at about 6 months, and all 20 are in by about age 3. The first adult molars come at about 6, premolars at about 10 to 12, and wisdom teeth at about 17 to 25, or never.
 9. (count) A grown-up has 32 teeth. 4 of them are wisdom teeth still hidden in the jaw. How many teeth can you see?  
-   **Answer:** 28. *Why:* 32 take away 4 is 28. A grown-up whose wisdom teeth are still hidden can see 28 teeth.
+   **Answer:** 28. *Why:* 32 take away 4 is 28. The 4 wisdom teeth are there, but you can't see them in the mouth.
 10. (odd) Three of these help teeth after a snack. Which one does not?  
    Options: A glass of plain water / Chewing a few roasted peanuts / Sipping a sweet cola / Brushing at bedtime  
-   **Answer:** 2. *Why:* A sweet cola has sugar for the bacteria. The cola is also sour, with acid in the drink itself. The others rinse, make saliva or remove plaque.
+   **Answer:** 2. *Why:* Cola has sugar for the bacteria and acid of its own. Water rinses, chewing makes saliva, and brushing takes the plaque away.
 
 ## Videos
 - **Baby teeth to adult teeth: a time-lapse animation** (Fauquier ENT, 1 min) id `m-jzikJNDws`: Shows adult teeth already in the jaw under the milk teeth, which a child cannot see. *Check:* Found by search: "Baby Teeth to Adult Teeth Time Lapse Animation" by Fauquier ENT, 1 minute 11 seconds. A parent may preview it.
@@ -562,104 +669,104 @@ That night, Kavya brushed her teeth very gently round the gap. Arjun brushed his
 ## Quiz
 1. (mcq) How many milk teeth does a child usually have when they are all in?  
    Options: 10 / 20 / 32  
-   **Answer:** 20. *Why:* A child has 20 milk teeth. 32 is the most a grown-up can have. If you picked 32, you mixed up milk teeth and adult teeth.
+   **Answer:** 20. *Why:* A child has 20 milk teeth. A grown-up can have up to 32 teeth, because some adult teeth come in behind all the milk teeth.
 2. (mcq) Where are your adult teeth before they come out?  
    Options: Inside the jaw, under the milk teeth / Nowhere yet: they start growing when a milk tooth falls / Inside the milk teeth  
-   **Answer:** Inside the jaw, under the milk teeth. *Why:* Adult teeth form inside the jaw years before they come out. 'Nowhere yet' is a common guess, but X-ray pictures show they are already there.
+   **Answer:** Inside the jaw, under the milk teeth. *Why:* Adult teeth form inside the jaw years before they come out. Many people think they start growing when the milk tooth falls, but X-ray pictures show that they are already there.
 3. (mcq) Why does a milk tooth get wobbly before it falls out?  
    Options: It gets old and rotten / The body takes its root away as the adult tooth comes up / The child pushes it with their tongue  
-   **Answer:** The body takes its root away as the adult tooth comes up. *Why:* The root is dissolved bit by bit, so the tooth is held only weakly. A tongue can move a loose tooth, but it does not make a firm tooth loose.
+   **Answer:** The body takes its root away as the adult tooth comes up. *Why:* The body dissolves the root a little at a time, so less and less holds the tooth. Pushing with your tongue can move a loose tooth, but it can't make a firm one loose.
 4. (mcq) Which teeth bite a piece off a guava?  
    Options: Molars / Canines / Incisors  
-   **Answer:** Incisors. *Why:* Incisors are the thin, flat front teeth that bite and cut. Molars grind food at the back.
+   **Answer:** Incisors. *Why:* Incisors are the flat front teeth with a thin edge, so they bite a piece off. Molars grind it later, at the back.
 5. (mcq) What is the job of the wide, bumpy molars?  
    Options: To bite a piece off / To grind food into a paste / To hold the tongue in place  
-   **Answer:** To grind food into a paste. *Why:* Molars grind food. Biting a piece off is the job of incisors.
+   **Answer:** To grind food into a paste. *Why:* Molars rub the food between them until it is a soft paste you can swallow. Biting a piece off is the job of the incisors.
 6. (mcq) Which part of a tooth is alive, with blood vessels and nerves?  
    Options: The enamel / The plaque / The pulp  
-   **Answer:** The pulp. *Why:* The pulp is the living middle. Enamel is hard mineral on the outside. Plaque is the sticky layer of bacteria on top of a tooth.
+   **Answer:** The pulp. *Why:* The pulp is the soft living middle, with blood and nerves. Enamel is the hard outside, and plaque is the sticky layer on top of a tooth, not a part of the tooth.
 7. (mcq) Which is the hardest material in your body?  
    Options: Bone / Tooth enamel / Fingernail  
-   **Answer:** Tooth enamel. *Why:* Enamel is harder than bone. Many people guess bone.
-8. (mcq) In the eggshell test, which pair of liquids made bubbles on the shell?  
+   **Answer:** Tooth enamel. *Why:* Enamel is even harder than bone. It is the white outside of your teeth.
+8. (mcq) In the Eggshell Test, which two liquids made bubbles on the shell?  
    Options: Lemon juice and vinegar / Water and milk / Sugar water and milk  
-   **Answer:** Lemon juice and vinegar. *Why:* Lemon juice and vinegar are sour, because they have acids in them. Acid breaks down the shell. Sugar water and milk did not make bubbles.
+   **Answer:** Lemon juice and vinegar. *Why:* Both are sour, because they have acid in them, and acid breaks the shell down. The bubbles are a gas that comes out. Water, milk and sugar water have no strong acid.
 9. (mcq) Sugar water did not harm the eggshell. So how does sugar harm teeth?  
-   Options: Sugar is very hard and scratches teeth / Sugar does not harm teeth at all / Bacteria in plaque eat the sugar and make acid  
-   **Answer:** Bacteria in plaque eat the sugar and make acid. *Why:* Bacteria living in plaque eat sugar and make acid right on the tooth. If you picked 'does not harm teeth at all', remember the bacteria.
+   Options: Sugar is hard and scratches the teeth / Sugar does not harm teeth at all / Bacteria in plaque eat the sugar and make acid  
+   **Answer:** Bacteria in plaque eat the sugar and make acid. *Why:* Bacteria in plaque eat the sugar and make acid, and the acid dissolves the enamel. In the glass there were no bacteria from your mouth, so the sugar did nothing to the shell.
 10. (mcq) What does the fluoride in toothpaste do?  
    Options: It makes enamel harder for acid to wear away / It makes teeth grow back / It makes teeth whiter by painting them  
-   **Answer:** It makes enamel harder for acid to wear away. *Why:* A little fluoride makes enamel harder for acid to dissolve. It does not make teeth grow back.
+   **Answer:** It makes enamel harder for acid to wear away. *Why:* A little fluoride goes into the enamel and makes it harder for acid to dissolve. It can't make a new tooth or fill a hole.
 11. (mcq) How much toothpaste should a child of 7 put on the brush?  
    Options: The whole length of the brush / A blob about the size of a pea / None  
-   **Answer:** A blob about the size of a pea. *Why:* A pea-sized blob of fluoride toothpaste is enough. Too much fluoride swallowed while teeth are growing can leave spots on them.
+   **Answer:** A blob about the size of a pea. *Why:* A blob as big as a pea is enough. We spit it out, because too much fluoride is not good for teeth that are still growing.
 12. (mcq) You guessed that sugar water would harm the eggshell. It did not. What should you do now?  
-   Options: Say the test was wrong / Never guess again / Change your idea to fit what the test showed  
-   **Answer:** Change your idea to fit what the test showed. *Why:* A guess is there to be tested. When the test shows something else, a scientist changes the idea. Guessing wrong is part of finding out.
+   Options: Say that the test was wrong / Stop guessing, because guesses can be wrong / Change your idea to fit what the test showed  
+   **Answer:** Change your idea to fit what the test showed. *Why:* A guess is there to be tested. If the test shows something else, you have learned something new, and you change your idea. Scientists have to do this all the time.
 
 ## Applications
-- Dentists fill cavities, because a deep hole in enamel does not grow back.
-- Most toothpaste has a little fluoride in it, to make enamel harder for acid to wear away.
-- Some towns and cities in the world add a little fluoride to tap water. In parts of India with too much fluoride in the ground water, water is treated to take some out.
-- Dentists use X-ray pictures to see adult teeth growing inside a child's jaw.
-- Scientists who study bones and teeth can tell roughly how old a child was from which teeth were in the jaw.
+- Dentists clean out a cavity and fill it with a hard material, because enamel can't grow back over a hole.
+- Most toothpaste has a little fluoride in it, because this makes enamel harder for acid to dissolve.
+- Some cities in the world add a little fluoride to the tap water. In parts of India there is too much in the ground water, and there people take some of it out.
+- With X-ray pictures a dentist can see the adult teeth inside a child's jaw and check if there is room for them.
+- Scientists who find a very old jaw can tell roughly how old the child was, because milk teeth and adult teeth come in at about the same ages in everyone.
 
 ## Spotted around us
-- A child with a gap-toothed smile at a school assembly. Almost every Class 2 has one.
-- A datun seller at a market, with bundles of neem and babool twigs.
-- A tooth custom: in some families, a child throws a fallen milk tooth onto a roof, or a grandmother keeps it safe in a box.
-- Sour treats sold outside schools: raw mango with chilli, tamarind sweets and amla.
-- A dental clinic sign with a big tooth on it, on a busy road in your city.
+- Gaps in the front teeth of children in Class 1 and Class 2. You may find one in nearly every row at the school assembly.
+- Someone at a market selling datun, which are bundles of neem and babool twigs for cleaning teeth.
+- What families do with a fallen milk tooth. Some throw it on a roof, some bury it, and some keep it in a small box.
+- Sour things sold outside schools, like raw mango with chilli, tamarind sweets and amla. They all have acid in them.
+- A big tooth on the sign of a dental clinic, on a busy road near you.
 
 ## Open questions
-- **How does the body know exactly when to start taking away a milk tooth's root?** Scientists know that cells near the root break it down, and that the adult tooth below sends signals. But exactly what starts it, and why each tooth goes at its own time, is still being worked out.
-- **Could people one day grow a new adult tooth?** Some scientists in Japan are testing a medicine that may wake up the jaw's ability to grow a tooth. It has not yet been shown to work in people.
-- **Why do so many grown-ups have wisdom teeth that do not fit?** Some scientists think it is because people now eat softer food, so jaws grow a little smaller. Others think genes matter more. They still argue about it.
-- **Which of the hundreds of kinds of mouth bacteria keep teeth healthy?** Hundreds of kinds of bacteria live in a mouth. Only a few make lots of acid. Scientists are still finding out what the others do, and how they keep each other in balance.
+- **How does the body know when to start dissolving a milk tooth's root?** Scientists know that certain cells dissolve the root and that the adult tooth below sends signals. They are still finding out what starts it, and why each tooth has its own time. (Sometimes a root is dissolved even when there is no adult tooth under it.)
+- **Will people be able to grow a new adult tooth one day?** Some scientists in Japan are testing a medicine that may make the jaw grow another tooth. Nobody has shown yet that it works in people.
+- **Why do wisdom teeth not fit in so many people's jaws?** Some scientists think that we chew softer food than people did long ago, so our jaws grow a little smaller. Others think that what we get from our parents matters more. They don't agree yet.
+- **Which of the many kinds of bacteria in a mouth keep teeth healthy?** Hundreds of kinds live in our mouths, and only a few of them make a lot of acid. Scientists are still finding out what the others do, and how they keep each other from growing too many.
 
 ## Questions to ask kids
-- Which of your teeth do you think will fall out next? Why?
-- Was that snack a helper or an acid time for your teeth?
-- Which teeth did you use to bite that? Which did you use to chew it?
-- Do you think a crocodile ever goes to a dentist? Why not?
-- If you could ask your adult teeth one question while they wait inside your jaw, what would you ask?
-- Why do you think a cold drink makes some people's teeth tingle?
-- What would you do with your next milk tooth when it falls out?
-- Why do you think the eggshell in vinegar went soft, but the one in water did not?
+- Which of your teeth do you think will fall out next, and why?
+- Was that snack an acid time for your teeth, or did it help them?
+- Which teeth did you use to bite that, and which ones to chew it?
+- Who do you think cleans a crocodile's teeth?
+- If you could look inside your jaw, what do you think you would see?
+- Why do some people feel it in their teeth when they drink something cold?
+- What would you like to do with your next milk tooth?
+- Why did the shell in vinegar go soft, and the one in water stay hard?
 
 ## Jokes
-- Why did the milk tooth leave the mouth? *It had to make room for a grown-up!*
-- What does a dentist call her X-rays? *Tooth pics!*
-- Why did the molar go to school? *To grind away at her lessons!*
-- What did the tooth say to the dentist who was leaving? *Fill me in when you get back!*
-- Why was the eggshell in vinegar so bubbly? *It was having a fizzy day!*
-- What time do you go to the dentist? *Tooth-hurty!*
-- Why did the toothbrush feel tired? *It worked two minutes, twice a day, every day!*
-- Why did the wobbly tooth always agree? *It could never stand firm!*
+- Why did the milk tooth leave home? *Someone bigger was moving in!*
+- What does a dentist call X-ray photos? *Tooth pics!*
+- Which teeth are best at maths? *The molars. They have been crunching numbers all day!*
+- What did the dentist say to the cake? *You look sweet, but you give me so much work!*
+- What did the eggshell say in the vinegar? *I think I'm getting soft!*
+- When should you go to the dentist? *At tooth-hurty!*
+- What gets wetter the more it cleans, and never gets a day off? *Your toothbrush!*
+- Why couldn't the wobbly tooth make up its mind? *It went this way, then that way, and then it dropped out!*
 
 ## Connected maths
-- A child has 20 milk teeth. A grown-up can have 32 adult teeth. How many more teeth can a grown-up have? **12 more.**. Count on from 20 to 32: 20 to 30 is 10, and 30 to 32 is 2 more. 10 and 2 make 12. So a grown-up can have 12 more teeth than a child. (queues `math.addition-subtraction.meaning.L2`)
-- Your mouth has four quarters: top left, top right, bottom left and bottom right. Each quarter of a child's mouth has 5 milk teeth. How many milk teeth are there in all? A grown-up has 8 teeth in each quarter. How many is that? **20 milk teeth. 32 adult teeth.**. There are 4 groups of 5. Count by fives: 5, 10, 15, 20. So there are 20 milk teeth. There are 4 groups of 8. Count by eights: 8, 16, 24, 32. So a grown-up can have 32 teeth. (queues `math.multiplication.equal-groups.L2`)
-- You keep a sweet and sour tally for two days. On Monday you have 6 acid times. On Tuesday you eat your sweet with lunch and drink water after school, and have 3. How many fewer acid times did your teeth have on Tuesday? Which day was better for your teeth? **3 fewer. Tuesday was better.**. 6 take away 3 is 3. Tuesday had 3 fewer acid times, so acid had fewer chances to work on your teeth. (queues `math.data.sorting-and-tallies.L2`)
-- In the root test, the short-root pencil fell after 1, 2 and 1 taps. The long-root pencil fell after 9, 11 and 10 taps. Which pencil always needed more taps? Was any short-root try close to a long-root try? **The long-root pencil always needed more taps. No: the most taps for the short root was 2, and the fewest for the long root was 9.**. Put the numbers in order: 1, 1, 2 for the short root and 9, 10, 11 for the long root. Even the biggest short-root number, 2, is much smaller than the smallest long-root number, 9. So the difference is not a fluke. (queues `math.number-sense.comparing-ordering.L2`)
-- Half of a child's 20 milk teeth are in the top jaw. How many are in the top jaw? How many are in the bottom jaw? **10 in the top jaw and 10 in the bottom jaw.**. Half of 20 is 10, because 10 and 10 make 20. The other half, 10, is in the bottom jaw. (queues `math.fractions.halves-and-quarters.L2`)
+- A child has 20 milk teeth. A grown-up can have 32 adult teeth. How many more teeth can a grown-up have? **12 more.**. Count on from 20 to 32. From 20 to 30 is 10, and from 30 to 32 is 2 more, which makes 12. These 12 come in at the back, 3 on each side, top and bottom. (queues `math.addition-subtraction.meaning.L2`)
+- Think of the mouth as four parts: top left, top right, bottom left and bottom right. In each part a child has 5 milk teeth. How many is that in all? A grown-up can have 8 teeth in each part. How many is that? **20 milk teeth. 32 adult teeth.**. 4 groups of 5: count 5, 10, 15, 20. So there are 20 milk teeth. 4 groups of 8: count 8, 16, 24, 32. So a grown-up can have 32 teeth. (queues `math.multiplication.equal-groups.L2`)
+- You count your acid times for two days. On Monday there are 6. On Tuesday you eat your sweet with lunch and drink water after school, and there are 3. How many fewer is that? On which day did your teeth get more rest? **3 fewer. They got more rest on Tuesday.**. 6 take away 3 is 3. On Tuesday there was acid on your teeth 3 times fewer. (queues `math.data.sorting-and-tallies.L2`)
+- In one Root Test, the pencil with the short root fell after 1, 2 and 1 taps, and the pencil with the long root after 9, 11 and 10 taps. (These numbers are made up.) Did the long root always need more taps? Is any short-root number close to a long-root number? **Yes, the long root always needed more. No, the biggest short-root number is 2, and the smallest long-root number is 9.**. Put the numbers in order. The short root has 1, 1, 2, and the long root has 9, 10, 11. Even the biggest number of the short root is much smaller than the smallest number of the long root. So this was not just chance. (queues `math.number-sense.comparing-ordering.L2`)
+- Half of a child's 20 milk teeth are in the top jaw. How many are in the top jaw? How many are in the bottom jaw? **10 in the top jaw and 10 in the bottom jaw.**. Half of 20 is 10, because 10 and 10 make 20. So there are 10 on top and 10 below. (queues `math.fractions.halves-and-quarters.L2`)
 
 ## Song
 Two Sets of Teeth (sci.body.L2): Topic-level song for Our bodies L2
 
 ## Links
-- [KidsHealth: Your Teeth](https://kidshealth.org/en/kids/teeth.html) · interactive: A clear page for children about the parts of a tooth and how to look after teeth, from a children's hospital group.
-- [KidsHealth: Going to the Dentist](https://kidshealth.org/en/kids/go-dentist.html) · interactive: Explains what happens at a dental check-up, for a child who is nervous.
-- [National Institute of Dental and Craniofacial Research: Tooth Decay](https://www.nidcr.nih.gov/health-info/tooth-decay) · interactive: For the parent: how bacteria, sugar and acid cause tooth decay, and how fluoride helps.
-- A dental check-up at your local dentist or a dental college hospital · place · Your town or city: Many cities have a government dental college hospital. Ask the dentist to show your child the mirror, the X-ray and a model of a tooth.
+- [KidsHealth: Your Teeth](https://kidshealth.org/en/kids/teeth.html) · interactive: A page for children about the parts of a tooth and how to look after teeth, from a children's hospital group.
+- [KidsHealth: Going to the Dentist](https://kidshealth.org/en/kids/go-dentist.html) · interactive: Tells what happens at a dental check-up. Good to read before a first visit, or if your child is nervous.
+- [National Institute of Dental and Craniofacial Research: Tooth Decay](https://www.nidcr.nih.gov/health-info/tooth-decay) · interactive: For the parent: how bacteria, sugar and acid make holes in teeth, and how fluoride helps.
+- A dental check-up at your local dentist or a dental college hospital · place · Your town or city: Many cities have a government dental college hospital. Ask the dentist to show your child the mirror, an X-ray picture and a model of a tooth.
 
 ## Things to buy
-- [a small bottle of white vinegar]() (material): Vinegar gives the clearest bubbles and the softest shell in the eggshell test. It costs little and is sold in most grocery shops. If you can't get it, use extra lemon juice. Used in e1. Used in the eggshell test, and handy for kitchen use afterwards.
-- [A 30 centimetre ruler with millimetres](https://www.amazon.in/s?k=30+cm+ruler) (tool): Used in The Root Test: why does a milk tooth wobble?. About ₹10 to ₹30. Any school ruler is fine. Used in e2. Get it before The Root Test: why does a milk tooth wobble?.
-- [A small hand mirror](https://www.amazon.in/s?k=small+hand+mirror) (material): Used in Torch Tour: your teeth and a grown-up's teeth, Gap Watch: a new tooth coming in (if you have a wobbly tooth or a gap), Twig Brush: try a datun (if you can get a neem or babool twig). About ₹20 to ₹80. A shiny steel plate shows reflections too. Used in a1, a4, a5. Get it before Torch Tour: your teeth and a grown-up's teeth.
-- [Food colour](https://www.amazon.in/s?k=food+colour+liquid) (material): Used in A Tooth in Layers: make one from dough. About ₹20 to ₹60. Turmeric or a drop of ink in water also colours it. Used in a2. Get it before A Tooth in Layers: make one from dough.
-- [Chart paper or card (a few sheets)](https://www.amazon.in/s?k=chart+paper+sheets) (material): Used in The Eggshell Test: which drinks make a hard shell go soft?. About ₹10 to ₹25 a sheet. Cut open an old cardboard box. Used in e1. Get it before The Eggshell Test: which drinks make a hard shell go soft?.
-- [Printed pages for the game cards and the worksheets]() (material): The game pieces and the worksheets are meant to be printed. A copy shop charges about ₹1 to ₹2 a page. Plain paper is fine. Used in g1, g2, ws-core, ws-stretch, ws-challenge. Print the game and the core worksheet before the first session.
+- [a small bottle of white vinegar]() (material): Vinegar shows the result of the Eggshell Test most clearly. It costs little and most grocery shops sell it. If you can't get it, do the test with the other four liquids. Used in e1. For the Eggshell Test. You can use the rest in the kitchen.
+- [A 30 centimetre ruler with millimetres](https://www.amazon.in/s?k=30+cm+ruler) (tool): For measuring in the Root Test. About ₹10 to ₹30. Any school ruler is fine. Used in e2. Get it before the Root Test.
+- [A small hand mirror](https://www.amazon.in/s?k=small+hand+mirror) (material): For looking at your own teeth in the Torch Tour, the Gap Watch and the Twig Brush. About ₹20 to ₹80. A bathroom mirror works just as well. Used in a1, a4, a5. Get it before the Torch Tour, if you have no mirror you can stand close to.
+- [Food colour](https://www.amazon.in/s?k=food+colour+liquid) (material): For the red layer of the dough tooth. About ₹20 to ₹60. Beetroot juice works too, so you may not need it. Used in a2. Get it before you make the dough tooth, if you have no beetroot.
+- [Chart paper or card (a few sheets)](https://www.amazon.in/s?k=chart+paper+sheets) (material): To cover the glasses overnight in the Eggshell Test. About ₹10 to ₹25 a sheet. A plate or a piece of an old cardboard box works just as well. Used in e1. You need this only if you have nothing flat to cover the glasses with.
+- [Printed pages for the game cards and the worksheets]() (material): For the game cards and the worksheets. A copy shop charges about ₹1 to ₹2 a page, and plain paper is fine. Used in g1, g2, ws-core, ws-stretch, ws-challenge. Print the first game and the core worksheet before you start.
 
 ## Warm-up
 - How many milk teeth does a child have? → 20.
@@ -667,8 +774,8 @@ Two Sets of Teeth (sci.body.L2): Topic-level song for Our bodies L2
 - What do molars do? → They grind food.
 - What is the hard, white outside of a tooth called? → Enamel.
 - Name one sour food that has acid in it. → Lemon, tamarind, raw mango, vinegar or amla.
-- Why does a milk tooth wobble? → Its root is taken away as the adult tooth comes up.
-- How much toothpaste goes on a child's brush? → A blob the size of a pea.
+- Why does a milk tooth wobble? → Its root has become short. The body dissolves it as the adult tooth moves up.
+- How much toothpaste does a child need on the brush? → A blob the size of a pea.
 
 ## Plan
 - Start options: intro, e1, story, g1, a1, cards

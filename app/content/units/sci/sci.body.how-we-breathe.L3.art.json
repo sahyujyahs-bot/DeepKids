@@ -1,193 +1,428 @@
 {
- "expl.0": {
-  "src": "media/img/sci.body.how-we-breathe.L3/expl.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+ "expl.0.0": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.0.0.webp",
+  "drawn": true,
+  "ar": 1.931,
+  "crop": [
+   0.055,
+   0.2533,
+   0.9438,
+   0.6517
+  ]
  },
- "expl.1": {
-  "src": "media/img/sci.body.how-we-breathe.L3/expl.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+ "expl.0.1": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.0.1.webp",
+  "drawn": true,
+  "ar": 1.373,
+  "crop": [
+   0.0225,
+   0.0383,
+   0.9575,
+   0.93
+  ]
  },
- "expl.10": {
-  "src": "media/img/sci.body.how-we-breathe.L3/expl.10.webp",
+ "expl.1.0": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.1.0.webp",
   "drawn": true,
   "ar": 1.333
  },
- "expl.11": {
-  "src": "media/img/sci.body.how-we-breathe.L3/expl.11.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
- },
- "expl.12": {
-  "src": "media/img/sci.body.how-we-breathe.L3/expl.12.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.334
- },
- "expl.13": {
-  "src": "media/img/sci.body.how-we-breathe.L3/expl.13.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
- },
- "expl.14": {
-  "src": "media/img/sci.body.how-we-breathe.L3/expl.14.webp",
+ "expl.1.1": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.1.1.webp",
   "drawn": true,
-  "ar": 1.856,
+  "ar": 1.333
+ },
+ "expl.10.0": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.10.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "expl.10.1": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.10.1.webp",
+  "drawn": true,
+  "ar": 1.109,
   "crop": [
-   0.0,
-   0.2367,
-   1.0,
-   0.7183
+   0.1325,
+   0.02,
+   0.815,
+   0.98
   ]
  },
- "expl.15": {
-  "src": "media/img/sci.body.how-we-breathe.L3/expl.15.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+ "expl.10.2": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.10.2.webp",
+  "drawn": true,
+  "ar": 1.515,
+  "crop": [
+   0.01,
+   0.1,
+   0.9812,
+   0.8633
+  ]
  },
- "expl.16": {
-  "src": "media/img/sci.body.how-we-breathe.L3/expl.16.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+ "expl.11.0": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.11.0.webp",
+  "drawn": true,
+  "ar": 1.371,
+  "crop": [
+   0.07,
+   0.11,
+   0.8725,
+   0.8483
+  ]
  },
- "expl.17": {
-  "src": "media/img/sci.body.how-we-breathe.L3/expl.17.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.334
+ "expl.11.1": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.11.1.webp",
+  "drawn": true,
+  "ar": 1.333
  },
- "expl.18": {
-  "src": "media/img/sci.body.how-we-breathe.L3/expl.18.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+ "expl.11.2": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.11.2.webp",
+  "drawn": true,
+  "ar": 1.333
  },
- "expl.19": {
-  "src": "media/img/sci.body.how-we-breathe.L3/expl.19.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+ "expl.12.0": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.12.0.webp",
+  "drawn": true,
+  "ar": 1.296,
+  "crop": [
+   0.0325,
+   0.04,
+   0.875,
+   0.9
+  ]
  },
- "expl.2": {
-  "src": "media/img/sci.body.how-we-breathe.L3/expl.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+ "expl.12.1": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.12.1.webp",
+  "drawn": true,
+  "ar": 1.365,
+  "crop": [
+   0.0325,
+   0.04,
+   0.9212,
+   0.9
+  ]
+ },
+ "expl.13.0": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.13.0.webp",
+  "drawn": true,
+  "ar": 1.787,
+  "crop": [
+   0.01,
+   0.21,
+   0.965,
+   0.72
+  ]
+ },
+ "expl.14.0": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.14.0.webp",
+  "drawn": true,
+  "ar": 1.22,
+  "crop": [
+   0.1212,
+   0.0383,
+   0.8238,
+   0.9
+  ]
+ },
+ "expl.14.1": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.14.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "expl.14.2": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.14.2.webp",
+  "drawn": true,
+  "ar": 1.455,
+  "crop": [
+   0.0125,
+   0.0617,
+   0.9675,
+   0.8867
+  ]
+ },
+ "expl.15.0": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.15.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "expl.16.0": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.16.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "expl.17.0": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.17.0.webp",
+  "drawn": true,
+  "ar": 1.467,
+  "crop": [
+   0.02,
+   0.0767,
+   0.9312,
+   0.8467
+  ]
+ },
+ "expl.17.1": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.17.1.webp",
+  "drawn": true,
+  "ar": 1.309,
+  "crop": [
+   0.0,
+   0.0433,
+   0.9275,
+   0.945
+  ]
+ },
+ "expl.17.2": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.17.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "expl.18.0": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.18.0.webp",
+  "drawn": true,
+  "ar": 1.283,
+  "crop": [
+   0.0312,
+   0.0267,
+   0.9112,
+   0.9467
+  ]
+ },
+ "expl.18.1": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.18.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "expl.19.0": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.19.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "expl.19.1": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.19.1.webp",
+  "drawn": true,
+  "ar": 1.404,
+  "crop": [
+   0.0262,
+   0.0617,
+   0.9475,
+   0.9
+  ]
+ },
+ "expl.2.0": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.2.0.webp",
+  "drawn": true,
+  "ar": 1.235,
+  "crop": [
+   0.0825,
+   0.09,
+   0.8412,
+   0.9083
+  ]
  },
  "expl.20": {
   "src": "media/img/sci.body.how-we-breathe.L3/expl.20.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "ar": 1.334
+ },
+ "expl.20.0": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.20.0.webp",
+  "drawn": true,
+  "ar": 1.514,
+  "crop": [
+   0.0062,
+   0.0967,
+   0.9862,
+   0.8683
+  ]
  },
  "expl.21": {
   "src": "media/img/sci.body.how-we-breathe.L3/expl.21.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
- "expl.3": {
-  "src": "media/img/sci.body.how-we-breathe.L3/expl.3.webp",
+ "expl.21.0": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.21.0.webp",
   "drawn": true,
-  "ar": 0.904,
+  "ar": 1.495,
   "crop": [
-   0.2112,
-   0.0467,
-   0.575,
-   0.8483
+   0.0,
+   0.0383,
+   1.0,
+   0.8917
   ]
  },
- "expl.4": {
-  "src": "media/img/sci.body.how-we-breathe.L3/expl.4.webp",
+ "expl.22.0": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.22.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "expl.22.1": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.22.1.webp",
+  "credit": "Katja Schulz from Washington, D. C., USA, CC BY 2.0, via Wikimedia Commons",
+  "ar": 1.333
+ },
+ "expl.23": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.23.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.334
+  "ar": 1.332
+ },
+ "expl.24": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.24.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
+ },
+ "expl.25.0": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.25.0.webp",
+  "drawn": true,
+  "ar": 1.232,
+  "crop": [
+   0.0325,
+   0.01,
+   0.875,
+   0.9467
+  ]
+ },
+ "expl.25.1": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.25.1.webp",
+  "drawn": true,
+  "ar": 1.355,
+  "crop": [
+   0.0588,
+   0.095,
+   0.8588,
+   0.845
+  ]
+ },
+ "expl.3.0": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.3.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "expl.3.1": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.3.1.webp",
+  "drawn": true,
+  "ar": 0.965,
+  "crop": [
+   0.2975,
+   0.0317,
+   0.6562,
+   0.9067
+  ]
+ },
+ "expl.4.0": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.4.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "expl.4.1": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.4.1.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.5": {
   "src": "media/img/sci.body.how-we-breathe.L3/expl.5.webp",
-  "drawn": true,
-  "ar": 1.098,
-  "crop": [
-   0.1912,
-   0.0467,
-   0.6175,
-   0.75
-  ]
- },
- "expl.6": {
-  "src": "media/img/sci.body.how-we-breathe.L3/expl.6.webp",
-  "drawn": true,
-  "ar": 1.499,
-  "crop": [
-   0.0762,
-   0.0317,
-   0.875,
-   0.7783
-  ]
- },
- "expl.7": {
-  "src": "media/img/sci.body.how-we-breathe.L3/expl.7.webp",
-  "drawn": true,
-  "ar": 1.458,
-  "crop": [
-   0.08,
-   0.1133,
-   0.7638,
-   0.6983
-  ]
- },
- "expl.8": {
-  "src": "media/img/sci.body.how-we-breathe.L3/expl.8.webp",
-  "drawn": true,
-  "ar": 1.63,
-  "crop": [
-   0.1162,
-   0.2533,
-   0.805,
-   0.6583
-  ]
- },
- "expl.9": {
-  "src": "media/img/sci.body.how-we-breathe.L3/expl.9.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "ar": 1.334
+ },
+ "expl.5.0": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.5.0.webp",
+  "drawn": true,
+  "ar": 1.45,
+  "crop": [
+   0.045,
+   0.0933,
+   0.91,
+   0.8367
+  ]
+ },
+ "expl.6.0": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.6.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "expl.6.1": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.6.1.webp",
+  "drawn": true,
+  "ar": 1.286,
+  "crop": [
+   0.1075,
+   0.0267,
+   0.8762,
+   0.9083
+  ]
+ },
+ "expl.7.0": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.7.0.webp",
+  "drawn": true,
+  "ar": 1.332,
+  "crop": [
+   0.0062,
+   0.065,
+   0.8975,
+   0.8983
+  ]
+ },
+ "expl.7.1": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.7.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "expl.7.2": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.7.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "expl.8.0": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.8.0.webp",
+  "drawn": true,
+  "ar": 1.362,
+  "crop": [
+   0.0862,
+   0.0967,
+   0.8375,
+   0.82
+  ]
+ },
+ "expl.9.0": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.9.0.webp",
+  "drawn": true,
+  "ar": 1.292,
+  "crop": [
+   0.0112,
+   0.0183,
+   0.9188,
+   0.9483
+  ]
+ },
+ "expl.9.1": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.9.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "expl.9.2": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.9.2.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a1": {
   "src": "media/img/sci.body.how-we-breathe.L3/flow.a1.webp",
   "drawn": true,
-  "ar": 1.379,
-  "crop": [
-   0.045,
-   0.06,
-   0.91,
-   0.88
-  ]
+  "ar": 1.333
  },
  "flow.a2": {
   "src": "media/img/sci.body.how-we-breathe.L3/flow.a2.webp",
   "drawn": true,
-  "ar": 1.379,
-  "crop": [
-   0.045,
-   0.06,
-   0.91,
-   0.88
-  ]
+  "ar": 1.333
  },
  "flow.a3": {
   "src": "media/img/sci.body.how-we-breathe.L3/flow.a3.webp",
   "drawn": true,
-  "ar": 1.379,
-  "crop": [
-   0.045,
-   0.06,
-   0.91,
-   0.88
-  ]
+  "ar": 1.333
  },
  "flow.a4": {
   "src": "media/img/sci.body.how-we-breathe.L3/flow.a4.webp",
   "drawn": true,
-  "ar": 1.379,
-  "crop": [
-   0.045,
-   0.06,
-   0.91,
-   0.88
-  ]
+  "ar": 1.333
  },
  "flow.a5": {
   "src": "media/img/sci.body.how-we-breathe.L3/flow.a5.webp",
@@ -197,13 +432,7 @@
  "flow.ch1": {
   "src": "media/img/sci.body.how-we-breathe.L3/flow.ch1.webp",
   "drawn": true,
-  "ar": 1.379,
-  "crop": [
-   0.045,
-   0.06,
-   0.91,
-   0.88
-  ]
+  "ar": 1.333
  },
  "flow.ch2": {
   "src": "media/img/sci.body.how-we-breathe.L3/flow.ch2.webp",
@@ -213,46 +442,22 @@
  "flow.e1": {
   "src": "media/img/sci.body.how-we-breathe.L3/flow.e1.webp",
   "drawn": true,
-  "ar": 1.379,
-  "crop": [
-   0.045,
-   0.06,
-   0.91,
-   0.88
-  ]
+  "ar": 1.333
  },
  "flow.e2": {
   "src": "media/img/sci.body.how-we-breathe.L3/flow.e2.webp",
   "drawn": true,
-  "ar": 1.379,
-  "crop": [
-   0.045,
-   0.06,
-   0.91,
-   0.88
-  ]
+  "ar": 1.333
  },
  "flow.e3": {
   "src": "media/img/sci.body.how-we-breathe.L3/flow.e3.webp",
   "drawn": true,
-  "ar": 1.379,
-  "crop": [
-   0.045,
-   0.06,
-   0.91,
-   0.88
-  ]
+  "ar": 1.333
  },
  "flow.p1": {
   "src": "media/img/sci.body.how-we-breathe.L3/flow.p1.webp",
   "drawn": true,
-  "ar": 1.379,
-  "crop": [
-   0.045,
-   0.06,
-   0.91,
-   0.88
-  ]
+  "ar": 1.333
  },
  "flow.p2": {
   "src": "media/img/sci.body.how-we-breathe.L3/flow.p2.webp",
@@ -265,6 +470,17 @@
    0.88
   ]
  },
+ "hook": {
+  "src": "media/img/sci.body.how-we-breathe.L3/hook.webp",
+  "drawn": true,
+  "ar": 1.356,
+  "crop": [
+   0.0362,
+   0.04,
+   0.9325,
+   0.9167
+  ]
+ },
  "intro": {
   "src": "media/img/sci.body.how-we-breathe.L3/intro.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
@@ -275,15 +491,151 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a1.0": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.a1.0.webp",
+  "drawn": true,
+  "ar": 1.084,
+  "crop": [
+   0.2312,
+   0.0433,
+   0.7425,
+   0.9133
+  ]
+ },
  "setup.a1.1": {
   "src": "media/img/sci.body.how-we-breathe.L3/setup.a1.1.webp",
   "drawn": true,
-  "ar": 1.134,
+  "ar": 1.595,
   "crop": [
-   0.12,
-   0.0183,
-   0.76,
-   0.8933
+   0.035,
+   0.0167,
+   0.965,
+   0.8067
+  ]
+ },
+ "setup.a1.2": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.a1.2.webp",
+  "drawn": true,
+  "ar": 1.211,
+  "crop": [
+   0.07,
+   0.0267,
+   0.86,
+   0.9467
+  ]
+ },
+ "setup.a1.3": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.a1.3.webp",
+  "drawn": true,
+  "ar": 1.472,
+  "crop": [
+   0.0325,
+   0.0767,
+   0.935,
+   0.8467
+  ]
+ },
+ "setup.a2.0": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.a2.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a2.1": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.a2.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a2.2": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.a2.2.webp",
+  "drawn": true,
+  "ar": 1.695,
+  "crop": [
+   0.0862,
+   0.22,
+   0.89,
+   0.7
+  ]
+ },
+ "setup.a2.3": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.a2.3.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a3.0": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.a3.0.webp",
+  "drawn": true,
+  "ar": 2.151,
+  "crop": [
+   0.0,
+   0.38,
+   1.0,
+   0.62
+  ]
+ },
+ "setup.a3.1": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.a3.1.webp",
+  "drawn": true,
+  "ar": 1.402,
+  "crop": [
+   0.0362,
+   0.04,
+   0.9638,
+   0.9167
+  ]
+ },
+ "setup.a3.2": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.a3.2.webp",
+  "drawn": true,
+  "ar": 1.964,
+  "crop": [
+   0.0288,
+   0.1,
+   0.9425,
+   0.64
+  ]
+ },
+ "setup.a3.3": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.a3.3.webp",
+  "drawn": true,
+  "ar": 1.376,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.93
+  ]
+ },
+ "setup.a4.0": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.a4.0.webp",
+  "drawn": true,
+  "ar": 1.666,
+  "crop": [
+   0.0025,
+   0.075,
+   0.9975,
+   0.7983
+  ]
+ },
+ "setup.a4.1": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.a4.1.webp",
+  "drawn": true,
+  "ar": 1.635,
+  "crop": [
+   0.0025,
+   0.0933,
+   0.9975,
+   0.8133
+  ]
+ },
+ "setup.a4.2": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.a4.2.webp",
+  "drawn": true,
+  "ar": 2.174,
+  "crop": [
+   0.0025,
+   0.2433,
+   0.9975,
+   0.6117
   ]
  },
  "setup.a5.0": {
@@ -297,31 +649,180 @@
    0.9333
   ]
  },
+ "setup.a5.1": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.a5.1.webp",
+  "drawn": true,
+  "ar": 1.458,
+  "crop": [
+   0.0325,
+   0.0767,
+   0.935,
+   0.855
+  ]
+ },
+ "setup.a5.2": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.a5.2.webp",
+  "drawn": true,
+  "ar": 1.161,
+  "crop": [
+   0.095,
+   0.0433,
+   0.81,
+   0.93
+  ]
+ },
+ "setup.ch1.0": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.ch1.0.webp",
+  "drawn": true,
+  "ar": 1.927,
+  "crop": [
+   0.0612,
+   0.18,
+   0.8912,
+   0.6167
+  ]
+ },
+ "setup.ch1.1": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.ch1.1.webp",
+  "drawn": true,
+  "ar": 1.32,
+  "crop": [
+   0.17,
+   0.1617,
+   0.83,
+   0.8383
+  ]
+ },
+ "setup.ch1.2": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.ch1.2.webp",
+  "drawn": true,
+  "ar": 1.406,
+  "crop": [
+   0.0325,
+   0.02,
+   0.935,
+   0.8867
+  ]
+ },
+ "setup.ch1.3": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.ch1.3.webp",
+  "drawn": true,
+  "ar": 1.13,
+  "crop": [
+   0.1838,
+   0.04,
+   0.7412,
+   0.875
+  ]
+ },
+ "setup.ch2.0": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.ch2.0.webp",
+  "drawn": true,
+  "ar": 1.626,
+  "crop": [
+   0.0362,
+   0.2117,
+   0.9188,
+   0.7533
+  ]
+ },
+ "setup.ch2.1": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.ch2.1.webp",
+  "drawn": true,
+  "ar": 1.386,
+  "crop": [
+   0.02,
+   0.0767,
+   0.96,
+   0.9233
+  ]
+ },
+ "setup.ch2.2": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.ch2.2.webp",
+  "drawn": true,
+  "ar": 1.589,
+  "crop": [
+   0.0075,
+   0.0567,
+   0.985,
+   0.8267
+  ]
+ },
+ "setup.ch2.3": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.ch2.3.webp",
+  "drawn": true,
+  "ar": 1.533,
+  "crop": [
+   0.0325,
+   0.0933,
+   0.935,
+   0.8133
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.body.how-we-breathe.L3/setup.e1.0.webp",
   "drawn": true,
-  "ar": 1.333
+  "ar": 1.456,
+  "crop": [
+   0.0362,
+   0.1,
+   0.9425,
+   0.8633
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.body.how-we-breathe.L3/setup.e1.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.506,
+  "drawn": true,
+  "ar": 1.281,
   "crop": [
-   0.0,
-   0.0972,
-   1.0,
-   0.8849
+   0.055,
+   0.04,
+   0.89,
+   0.9267
   ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.body.how-we-breathe.L3/setup.e1.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.489,
+  "drawn": true,
+  "ar": 1.255,
   "crop": [
-   0.0,
-   0.1049,
-   1.0,
-   0.8951
+   0.035,
+   0.0433,
+   0.8912,
+   0.9467
+  ]
+ },
+ "setup.e1.3": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.e1.3.webp",
+  "drawn": true,
+  "ar": 1.242,
+  "crop": [
+   0.035,
+   0.0433,
+   0.8912,
+   0.9567
+  ]
+ },
+ "setup.e1.4": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.e1.4.webp",
+  "drawn": true,
+  "ar": 1.19,
+  "crop": [
+   0.035,
+   0.0433,
+   0.845,
+   0.9467
+  ]
+ },
+ "setup.e1.5": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.e1.5.webp",
+  "drawn": true,
+  "ar": 1.161,
+  "crop": [
+   0.095,
+   0.0433,
+   0.81,
+   0.93
   ]
  },
  "setup.e2.0": {
@@ -331,57 +832,199 @@
  },
  "setup.e2.1": {
   "src": "media/img/sci.body.how-we-breathe.L3/setup.e2.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true,
+  "ar": 1.161,
+  "crop": [
+   0.095,
+   0.0433,
+   0.81,
+   0.93
+  ]
+ },
+ "setup.e2.2": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.e2.2.webp",
+  "drawn": true,
+  "ar": 1.875,
+  "crop": [
+   0.0325,
+   0.1567,
+   0.935,
+   0.665
+  ]
+ },
+ "setup.e2.3": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.e2.3.webp",
+  "drawn": true,
+  "ar": 1.317,
+  "crop": [
+   0.0375,
+   0.055,
+   0.8925,
+   0.9033
+  ]
+ },
+ "setup.e2.4": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.e2.4.webp",
+  "drawn": true,
+  "ar": 1.533,
+  "crop": [
+   0.0325,
+   0.0933,
+   0.935,
+   0.8133
+  ]
+ },
+ "setup.e2.5": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.e2.5.webp",
+  "drawn": true,
+  "ar": 1.161,
+  "crop": [
+   0.095,
+   0.0433,
+   0.81,
+   0.93
+  ]
  },
  "setup.e3.0": {
   "src": "media/img/sci.body.how-we-breathe.L3/setup.e3.0.webp",
   "drawn": true,
-  "ar": 0.937,
+  "ar": 1.42,
   "crop": [
-   0.2325,
-   0.0333,
-   0.6637,
-   0.945
+   0.0112,
+   0.0767,
+   0.9725,
+   0.9133
   ]
  },
  "setup.e3.1": {
   "src": "media/img/sci.body.how-we-breathe.L3/setup.e3.1.webp",
   "drawn": true,
-  "ar": 0.937,
+  "ar": 1.167,
   "crop": [
-   0.2325,
-   0.0333,
-   0.6637,
-   0.945
+   0.1288,
+   0.1683,
+   0.6888,
+   0.7867
   ]
  },
  "setup.e3.2": {
   "src": "media/img/sci.body.how-we-breathe.L3/setup.e3.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.e3.3": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.e3.3.webp",
+  "drawn": true,
+  "ar": 1.482,
+  "crop": [
+   0.035,
+   0.1117,
+   0.965,
+   0.8683
+  ]
+ },
+ "setup.e3.4": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.e3.4.webp",
+  "drawn": true,
+  "ar": 1.394,
+  "crop": [
+   0.0575,
+   0.06,
+   0.885,
+   0.8467
+  ]
+ },
+ "setup.g1.0": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.g1.0.webp",
+  "drawn": true,
+  "ar": 1.635,
+  "crop": [
+   0.0075,
+   0.1267,
+   0.985,
+   0.8033
+  ]
+ },
+ "setup.g1.1": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.g1.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.g1.2": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.g1.2.webp",
+  "drawn": true,
+  "ar": 1.443,
+  "crop": [
+   0.0575,
+   0.1,
+   0.8912,
+   0.8233
+  ]
+ },
+ "setup.g1.3": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.g1.3.webp",
+  "drawn": true,
+  "ar": 1.783,
+  "crop": [
+   0.0075,
+   0.2267,
+   0.985,
+   0.7367
+  ]
+ },
+ "setup.p1.0": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.p1.0.webp",
+  "drawn": true,
+  "ar": 1.317,
+  "crop": [
+   0.0575,
+   0.1267,
+   0.8462,
+   0.8567
+  ]
+ },
+ "setup.p1.1": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.p1.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.p1.2": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.p1.2.webp",
+  "drawn": true,
+  "ar": 1.391,
+  "crop": [
+   0.0575,
+   0.11,
+   0.8812,
+   0.845
+  ]
  },
  "setup.p2.0": {
   "src": "media/img/sci.body.how-we-breathe.L3/setup.p2.0.webp",
   "drawn": true,
-  "ar": 1.214,
+  "ar": 1.533,
   "crop": [
-   0.05,
-   0.015,
-   0.8925,
-   0.98
+   0.0325,
+   0.0933,
+   0.935,
+   0.8133
   ]
  },
  "setup.p2.1": {
   "src": "media/img/sci.body.how-we-breathe.L3/setup.p2.1.webp",
   "drawn": true,
-  "ar": 1.309,
+  "ar": 1.411,
   "crop": [
-   0.0825,
-   0.0767,
-   0.8475,
-   0.8633
+   0.0325,
+   0.0233,
+   0.935,
+   0.8833
   ]
+ },
+ "setup.p2.2": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.p2.2.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.0": {
   "src": "media/img/sci.body.how-we-breathe.L3/spot.0.webp",
@@ -391,7 +1034,13 @@
  "spot.2": {
   "src": "media/img/sci.body.how-we-breathe.L3/spot.2.webp",
   "drawn": true,
-  "ar": 1.333
+  "ar": 1.509,
+  "crop": [
+   0.0,
+   0.1167,
+   1.0,
+   0.8833
+  ]
  },
  "spot.3": {
   "src": "media/img/sci.body.how-we-breathe.L3/spot.3.webp",
@@ -421,8 +1070,8 @@
  },
  "story.2": {
   "src": "media/img/sci.body.how-we-breathe.L3/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true,
+  "ar": 1.333
  },
  "story.3": {
   "src": "media/img/sci.body.how-we-breathe.L3/story.3.webp",
@@ -441,18 +1090,24 @@
  },
  "term.1": {
   "src": "media/img/sci.body.how-we-breathe.L3/term.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true,
+  "ar": 1.012,
+  "crop": [
+   0.1825,
+   0.16,
+   0.6362,
+   0.8383
+  ]
  },
  "term.10": {
   "src": "media/img/sci.body.how-we-breathe.L3/term.10.webp",
   "drawn": true,
-  "ar": 1.215,
+  "ar": 1.45,
   "crop": [
-   0.1825,
-   0.115,
-   0.635,
-   0.6967
+   0.045,
+   0.0933,
+   0.91,
+   0.8367
   ]
  },
  "term.11": {
@@ -480,12 +1135,12 @@
  "term.13": {
   "src": "media/img/sci.body.how-we-breathe.L3/term.13.webp",
   "drawn": true,
-  "ar": 1.05,
+  "ar": 1.332,
   "crop": [
-   0.2288,
-   0.0817,
-   0.5275,
-   0.67
+   0.0062,
+   0.065,
+   0.8975,
+   0.8983
   ]
  },
  "term.14": {
@@ -535,12 +1190,12 @@
  "term.18": {
   "src": "media/img/sci.body.how-we-breathe.L3/term.18.webp",
   "drawn": true,
-  "ar": 0.876,
+  "ar": 1.362,
   "crop": [
-   0.275,
-   0.21,
-   0.45,
-   0.685
+   0.0862,
+   0.0967,
+   0.8375,
+   0.82
   ]
  },
  "term.19": {
@@ -557,35 +1212,29 @@
  "term.2": {
   "src": "media/img/sci.body.how-we-breathe.L3/term.2.webp",
   "drawn": true,
-  "ar": 0.772,
+  "ar": 1.508,
   "crop": [
-   0.3162,
-   0.0817,
-   0.3675,
-   0.635
+   0.0238,
+   0.0933,
+   0.9012,
+   0.7967
   ]
  },
  "term.20": {
   "src": "media/img/sci.body.how-we-breathe.L3/term.20.webp",
   "drawn": true,
-  "ar": 0.726,
+  "ar": 1.32,
   "crop": [
-   0.28,
-   0.0467,
-   0.44,
-   0.8083
+   0.0238,
+   0.0133,
+   0.9175,
+   0.9267
   ]
  },
  "term.21": {
   "src": "media/img/sci.body.how-we-breathe.L3/term.21.webp",
   "drawn": true,
-  "ar": 1.13,
-  "crop": [
-   0.1575,
-   0.0483,
-   0.685,
-   0.8083
-  ]
+  "ar": 1.333
  },
  "term.22": {
   "src": "media/img/sci.body.how-we-breathe.L3/term.22.webp",
@@ -617,12 +1266,12 @@
  "term.25": {
   "src": "media/img/sci.body.how-we-breathe.L3/term.25.webp",
   "drawn": true,
-  "ar": 1.732,
+  "ar": 1.787,
   "crop": [
-   0.1,
-   0.1133,
-   0.8575,
-   0.66
+   0.01,
+   0.21,
+   0.965,
+   0.72
   ]
  },
  "term.26": {
@@ -639,13 +1288,7 @@
  "term.27": {
   "src": "media/img/sci.body.how-we-breathe.L3/term.27.webp",
   "drawn": true,
-  "ar": 1.571,
-  "crop": [
-   0.1075,
-   0.1133,
-   0.7975,
-   0.6767
-  ]
+  "ar": 1.333
  },
  "term.28": {
   "src": "media/img/sci.body.how-we-breathe.L3/term.28.webp",
@@ -688,12 +1331,12 @@
  "term.31": {
   "src": "media/img/sci.body.how-we-breathe.L3/term.31.webp",
   "drawn": true,
-  "ar": 1.735,
+  "ar": 1.467,
   "crop": [
-   0.1475,
-   0.32,
-   0.705,
-   0.5417
+   0.02,
+   0.0767,
+   0.9312,
+   0.8467
   ]
  },
  "term.32": {
@@ -737,17 +1380,17 @@
  "term.36": {
   "src": "media/img/sci.body.how-we-breathe.L3/term.36.webp",
   "drawn": true,
-  "ar": 1.26,
+  "ar": 1.495,
   "crop": [
-   0.1575,
-   0.1133,
-   0.66,
-   0.6983
+   0.0,
+   0.0383,
+   1.0,
+   0.8917
   ]
  },
  "term.37": {
   "src": "media/img/sci.body.how-we-breathe.L3/term.37.webp",
-  "drawn": true,
+  "credit": "Michael Beckmann, Public domain, via Wikimedia Commons",
   "ar": 1.333
  },
  "term.38": {
@@ -757,8 +1400,14 @@
  },
  "term.39": {
   "src": "media/img/sci.body.how-we-breathe.L3/term.39.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true,
+  "ar": 1.418,
+  "crop": [
+   0.035,
+   0.11,
+   0.9075,
+   0.8533
+  ]
  },
  "term.4": {
   "src": "media/img/sci.body.how-we-breathe.L3/term.4.webp",
@@ -847,19 +1496,19 @@
  },
  "term.5": {
   "src": "media/img/sci.body.how-we-breathe.L3/term.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true,
+  "ar": 1.235,
+  "crop": [
+   0.0825,
+   0.09,
+   0.8412,
+   0.9083
+  ]
  },
  "term.50": {
   "src": "media/img/sci.body.how-we-breathe.L3/term.50.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.386,
-  "crop": [
-   0.0633,
-   0.0,
-   0.9367,
-   0.9003
-  ]
+  "drawn": true,
+  "ar": 1.333
  },
  "term.6": {
   "src": "media/img/sci.body.how-we-breathe.L3/term.6.webp",
@@ -886,13 +1535,7 @@
  "term.8": {
   "src": "media/img/sci.body.how-we-breathe.L3/term.8.webp",
   "drawn": true,
-  "ar": 1.014,
-  "crop": [
-   0.1775,
-   0.0467,
-   0.645,
-   0.8483
-  ]
+  "ar": 1.333
  },
  "term.9": {
   "src": "media/img/sci.body.how-we-breathe.L3/term.9.webp",

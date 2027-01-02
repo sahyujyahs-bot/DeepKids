@@ -1,831 +1,1027 @@
 # Photosynthesis and breathing: how plants and other living beings share one breath
 `sci.plants.photosynthesis.L4`
 
-**Summary.** Every dawn, fish in a green pond gulp at the surface, though the pond is full of plants that make oxygen. Why do they run short? In this lesson you will use colour-changing water to see what a plant does to the air in light and dark, and graph a pond's oxygen.
+**Summary.** Early in the morning, before sunrise, the fish in a green pond come up and gulp at the surface. But the pond is full of plants, and plants make oxygen, so why are the fish running short of it? You will use cabbage water that changes colour to find out what a plant does to the air in the light and in the dark, and then draw a graph of a pond's oxygen through a day and a night.
 
-**Intro.** *A pond is full of green plants, and plants make oxygen. Yet at dawn the fish in the pond come up to the surface and gulp, as if they cannot breathe. Where did the oxygen go?* You may already know that a leaf in the sun takes in carbon dioxide and gives out oxygen. That is only half of the story. The same leaf also takes in oxygen and gives out carbon dioxide, because every living cell needs energy from its food. Which half wins depends on the light. In this lesson you blow your breath into cabbage water, which changes colour as carbon dioxide goes in. Then you watch a leaf use that carbon dioxide up in the light and add it back in the dark. After that, you work out why a pond runs short of oxygen just before sunrise.
+**Intro.** *Go to a village fish pond just before sunrise and you may see all the fish up at the surface, opening and closing their mouths as if they can't breathe. The water is thick with green plants, and we know that plants make oxygen. By noon the same fish are swimming about calmly again. So why would a pond full of plants run short of oxygen by the morning?* You may already know that a leaf in the sun takes in a gas called carbon dioxide and gives out oxygen, the gas we need when we breathe. But what does the same leaf do at night? You can't see either gas, so you will make a purple water from red cabbage that changes colour when carbon dioxide goes into it. You blow your breath into it, put water plants in it, and keep one jar in the light and one in the dark. Then we go back to the pond and work out what happens there through the night.
+
+**The big question, asked again at the end.** Before sunrise, the fish gulp at the surface of a pond that is full of green plants. Why would a pond full of plants run short of oxygen by the morning?
+
+**The idea a true answer holds (only IAm sees this).** Plants and algae (tiny green living beings in the water) make oxygen only while light falls on them. But everybody in the pond uses oxygen day and night, to get energy from food. That includes the fish, the bacteria in the mud and the plants themselves. So the oxygen goes up in the day and down all night, and is lowest just before sunrise. Then the fish come up, because the water touching the air has a little more.
 
 ## Learning outcomes
-0. I can explain that plants do both photosynthesis and respiration, and that the light decides which one wins overall.
-1. I can run a fair test with a colour indicator, and use it to show that a plant takes in carbon dioxide in light and adds carbon dioxide in the dark.
-2. I can explain why the oxygen in a pond is lowest just before dawn, and why fish gasp then.
-3. I can compare photosynthesis and respiration: what goes in, what comes out, and where each happens inside a cell.
+0. I can explain that plants do both photosynthesis and respiration, and that light decides which one is bigger.
+1. I can run a fair test with cabbage water that changes colour, and use it to find out what a plant does with carbon dioxide in the light and in the dark.
+2. I can explain why the oxygen in a pond is lowest just before sunrise, and why fish gulp at the surface then.
+3. I can compare photosynthesis and respiration: what goes in, what comes out, and where in the cell each one happens.
 4. I can name three things that can hold photosynthesis back, and read a graph that shows it.
 5. I can explain how sugarcane, maize and pineapple handle carbon dioxide and water in different ways from rice.
 6. I can follow one carbon atom around the carbon cycle, and say why coal and oil are old sunlight.
 7. I can say what scientists agree about, what they still argue about, and which scientists found out what.
 
 ## Terms
-- **Photosynthesis**: How green plants, algae and some bacteria build sugar from carbon dioxide and water, using the energy of light. Oxygen is left over. The word means 'putting together with light'. *e.g.* A tulsi leaf on a sunny windowsill is doing photosynthesis right now.
-- **Respiration**: How a living cell gets energy out of sugar. The cell uses oxygen to break the sugar down, and gives out carbon dioxide and water. Plants, animals, fungi and bacteria all do it, day and night. *e.g.* Sprouting moong seeds respire, and get a tiny bit warm as they use up their stored food.
-- **Chloroplast**: A tiny green part inside a leaf cell where photosynthesis happens. One leaf cell can have dozens of them. *e.g.* Under a toy microscope, a leaf cell of a water plant looks like a box full of green beads. Each bead is a chloroplast.
-- **Mitochondria**: Tiny parts inside almost every cell of plants, animals and fungi where respiration happens. One of them is called a mitochondrion. They release the energy in sugar so that the cell can use it. *e.g.* A muscle cell in your leg is packed with mitochondria, and so is a cell in a growing root tip.
-- **Chlorophyll**: The green colouring in leaves that catches the energy of sunlight. It soaks up mostly red and blue light and bounces green light back. *e.g.* Grass looks green because of the chlorophyll in the blades.
-- **Stomata**: Tiny holes, mostly on the underside of a leaf, that open to let gases in and out. Carbon dioxide goes in, and oxygen and water vapour go out. One hole is called a stoma. *e.g.* A single leaf of a banana plant has millions of stomata, each far too small to see.
-- **Guard cells**: The two bean-shaped cells around each stoma. When they swell with water, the stoma opens. When they lose water, it closes. *e.g.* On a hot, dry afternoon the guard cells of many leaves go limp and the stomata close to save water.
-- **Carbon dioxide**: A gas with no colour or smell. Air has only a tiny amount, about 4 parts in every 10,000. You breathe it out, and leaves take it in to build sugar. *e.g.* The bubbles in a fizzy drink are carbon dioxide.
-- **Dissolved oxygen**: Oxygen gas that is mixed into water so that fish and other water creatures can breathe it. Water holds far less oxygen than air does. *e.g.* Fish take dissolved oxygen out of the water through their gills.
-- **Indicator**: A colouring that changes colour when something around it changes. Red cabbage juice is an indicator. It is blue-purple in water that is a little alkaline, and turns pink-purple when the water gets more acidic. Acidic means a little sour, like lemon juice. Alkaline is the opposite, like baking soda in water. *e.g.* Blow breath into blue-purple cabbage water, and it slowly turns pinker, because carbon dioxide makes water slightly acidic.
-- **Glucose**: The simple sugar that leaves make first. Its molecule has 6 carbon atoms, 12 hydrogen atoms and 6 oxygen atoms. Cells burn it in respiration to get energy. *e.g.* The sweet taste of a ripe banana is partly glucose, made in the banana plant's leaves.
-- **Limiting factor**: The one thing that is in the shortest supply and so sets how fast something can go. For photosynthesis it can be light, carbon dioxide, or warmth. *e.g.* On a dark, rainy afternoon, light is the limiting factor for a leaf, so adding more water makes no difference.
-- **Compensation point**: The light level at which a plant's photosynthesis exactly equals their respiration. At that light, no gas goes out or in overall. Below it, the plant is using up more than they make. *e.g.* A plant in a dim corner may sit just below the compensation point, so they slowly lose weight even though they are alive.
-- **Enzyme**: A protein that speeds up one particular change inside a living body, without being used up. Every cell has thousands of different enzymes. *e.g.* An enzyme in your spit begins to break the starch in a piece of rice into sugar as you chew.
-- **Energy carrier**: A small molecule that picks up energy in one place in a cell and drops it off in another, like a rechargeable battery. The main one is called ATP. *e.g.* In a leaf, light charges up the energy carriers. Then the carriers give their energy to build sugar.
-- **Carbon cycle**: The path that carbon atoms take round and round between air, living things, soil, the sea and rocks. Photosynthesis moves carbon out of the air. Respiration, rotting and burning move it back. *e.g.* The carbon in a mango was carbon dioxide in the air a few months earlier. It goes back to the air when you breathe out.
-- **Fossil fuel**: Coal, oil and natural gas. They formed over millions of years from the bodies of plants and tiny sea creatures that were buried before they could rot. *e.g.* Petrol and diesel are made from oil. Burning them gives back carbon dioxide that plants and plankton took in long ago.
-- **Algae bloom**: A sudden, huge growth of tiny algae in water, which turns the water green. When the algae die, rotting uses up oxygen in the water. *e.g.* A village pond that turns thick green in hot weather has an algae bloom.
-- **Aerator**: A machine, or a simple tool, that mixes air into water so that more oxygen dissolves. Fish farms use them, especially at night. *e.g.* A fish farmer switches on a paddle that splashes the pond water, so that air mixes in.
-- **C4 plant**: A plant with an extra step that works like a pump. It gathers carbon dioxide and packs it into inner leaf cells, so that photosynthesis goes fast even when the stomata are only a little open. Sugarcane, maize, sorghum and millets such as bajra and ragi are C4 plants. *e.g.* Sugarcane stays green and grows tall in the hot, bright months when many other plants slow down.
-- **CAM plant**: A plant that opens the stomata at night to take in carbon dioxide and keeps them closed in the hot day. Pineapples, cactuses and Kalanchoe are CAM plants. *e.g.* A pineapple plant keeps a store of carbon dioxide made overnight, and uses it with sunlight the next day.
+- **Photosynthesis**: How plants, algae and some bacteria make sugar. They take carbon dioxide and water, and use the energy of light to join them into sugar. Oxygen is left over and goes out. The word means 'putting together with light'. *e.g.* The tulsi leaves on a sunny windowsill are doing photosynthesis right now.
+- **Respiration**: How a living cell gets energy out of food. The cell breaks sugar down, using oxygen, and the energy in the sugar comes free for the cell to use. Carbon dioxide and water are left over. Plants, animals, fungi and most bacteria do it day and night. *e.g.* When moong seeds are sprouting, they respire fast to grow, and a big heap of them gets a little warm.
+- **Chloroplast**: A tiny green part inside a leaf cell, where photosynthesis happens. One leaf cell can have dozens of them. *e.g.* Under a microscope, a leaf cell of a water plant looks like a box full of green beads, and each bead is a chloroplast.
+- **Mitochondria**: Tiny parts inside almost every cell of plants, animals and fungi, where most of respiration happens. One of them is called a mitochondrion (my-toe-KON-dree-on). *e.g.* The muscle cells in your legs have a great many mitochondria, and so do the cells at the tip of a growing root.
+- **Chlorophyll**: The green colouring in leaves that catches the energy of light. Chlorophyll takes in mostly red and blue light, and more of the green light comes back out to our eyes. *e.g.* A field of young rice looks green because of the chlorophyll in the leaves.
+- **Stomata**: Tiny openings in the skin of a leaf, mostly on the underside. Carbon dioxide comes in through them, and oxygen and water vapour (water in the form of a gas) go out. One of them is called a stoma. *e.g.* A single banana leaf has many millions of stomata, each one far too small to see with your eyes.
+- **Guard cells**: The two bean-shaped cells on either side of each stoma. When they fill up with water they bend apart and the stoma opens, and when they lose water it closes. *e.g.* On a hot, dry afternoon the guard cells of many leaves lose water, so the stomata close and the leaf doesn't dry out so fast.
+- **Carbon dioxide**: A gas with no colour and no smell. Only about 4 parts in every 10,000 parts of air are carbon dioxide. You breathe it out, and leaves take it in to make sugar. *e.g.* The bubbles in a fizzy drink are carbon dioxide.
+- **Dissolved oxygen**: Oxygen that is mixed into water, the way sugar is mixed into tea, so you can't see it. Fish and other water animals breathe it. Water has far less oxygen in it than air does. *e.g.* Fish take dissolved oxygen out of the water with their gills, which are behind their cheeks.
+- **Indicator**: Something that changes colour to show us what we can't see. Red cabbage water is an indicator. It is blue-purple in plain water, turns pinker when something sour (an acid, like lemon juice) goes in, and turns bluer with the opposite of sour (an alkali, like baking soda). *e.g.* Blow through a straw into blue-purple cabbage water and it slowly turns pinker, because carbon dioxide makes water a tiny bit sour.
+- **Glucose**: A simple sugar. Plants make it from the sugar their leaves build, and cells break it down in respiration to get energy. One molecule (the smallest bit) of glucose is 6 carbon atoms, 12 hydrogen atoms and 6 oxygen atoms joined together. *e.g.* Part of the sweet taste of a ripe banana is glucose.
+- **Limiting factor**: The one thing that is holding everything else back, because there is too little of it. For photosynthesis it can be light, carbon dioxide or warmth. *e.g.* On a dark, rainy afternoon a leaf has enough carbon dioxide and warmth but very little light, so light is the limiting factor.
+- **Compensation point**: The brightness at which a plant makes exactly as much sugar as the plant uses. In less light than that, a plant uses up more than they make. *e.g.* In the darkest corner of a room a plant may be just below the compensation point, still alive but slowly getting thinner.
+- **Enzyme**: A protein in a living body that makes one particular change happen much faster, and is not used up by it. Every cell has thousands of different enzymes. *e.g.* An enzyme in your spit starts turning the starch in rice into sugar while you chew, which is why plain rice gets a little sweet if you chew it for long.
+- **Energy carrier**: A small molecule that picks up energy in one place in a cell and hands it over in another, a bit like a rechargeable battery. The main one is called ATP. *e.g.* In a chloroplast, light charges up the energy carriers, and then they hand over that energy to build sugar.
+- **Carbon cycle**: The path that carbon atoms take, round and round, between the air, living beings, soil, the sea and rocks. Photosynthesis takes carbon out of the air, and respiration, rotting and burning put it back. *e.g.* The carbon in a mango was in the air as carbon dioxide a few months earlier. Some of it goes back into the air when you eat the mango and breathe out.
+- **Fossil fuel**: Coal, oil and natural gas. They were made over millions of years from plants and tiny sea creatures that got buried before they could rot away. *e.g.* Petrol and diesel are made from oil, so when a bus burns diesel, out comes carbon that was in the air millions of years ago.
+- **Algae bloom**: A sudden, huge growth of algae, which turns the water thick green. Algae are mostly tiny green living beings that live in water and do photosynthesis as plants do. When the bloom dies and rots, the rotting uses up oxygen. *e.g.* A village pond that turns thick green in hot weather has an algae bloom.
+- **Aerator**: A machine that mixes air into water, so that more oxygen goes into the water. Fish farms use them, mostly at night. *e.g.* At many shrimp farms in Andhra Pradesh, paddle wheels splash the pond water to mix air in.
+- **C4 plant**: A plant who collects carbon dioxide in the outer cells of the leaf and packs it into the inner cells, like a pump. Photosynthesis stays fast there even when the stomata are only a little open. It is called C4 because the first thing the plant makes from carbon dioxide has 4 carbon atoms in it. *e.g.* Sugarcane, maize, jowar, bajra and ragi are C4 plants, and they grow well in the hottest months.
+- **CAM plant**: A plant who opens the stomata at night to take in carbon dioxide, stores it, and uses it the next day with the stomata shut. CAM (say 'cam') is short for the long name of the way they store it. *e.g.* Pineapples, cactuses and Kalanchoe are CAM plants.
 
 ## Explanations
-### Two jobs in one leaf: photosynthesis builds, respiration spends · *defined*
-**Definition:** Photosynthesis uses light to build sugar from carbon dioxide and water, and gives out oxygen. Respiration breaks sugar down using oxygen to release energy, and gives out carbon dioxide and water. A plant does both.
+### One leaf does two jobs: making sugar and using it · *defined*
+**Definition:** Photosynthesis uses light to make sugar from carbon dioxide and water, and gives out oxygen. Respiration breaks sugar down with oxygen to get energy, and gives out carbon dioxide and water. A plant does both.
 
-Many people learn that plants take in carbon dioxide and give out oxygen, and animals do the opposite. That is not quite right. A plant makes sugar only in their green cells, and only while light falls on them. But a plant needs energy all the time, to grow, to move water, to mend a torn leaf and to make seeds. So every cell in a plant, green or not, breaks down sugar by respiration, day and night. In bright light, a leaf makes much more sugar than they spend, so oxygen flows out and carbon dioxide flows in. In the dark, only respiration runs. Then the plant takes in a little oxygen and gives out a little carbon dioxide, just as you do. A plant grows when the sugar they make is more than the sugar they use. A plant kept in a dark cupboard for weeks keeps spending and never makes any, so they shrink and die.
-- e.g. A money plant on a sunny windowsill gives out oxygen at noon and a little carbon dioxide at midnight.
-- e.g. A potato in a dark cupboard respires slowly, using up the starch they stored, and goes soft and wrinkled.
-- e.g. A root deep in the soil has no chlorophyll and no light, so they only respire. They live on sugar sent down from the leaves.
-### Where each job happens: chloroplasts build, mitochondria spend · *defined*
-**Definition:** Photosynthesis happens inside chloroplasts. Respiration happens inside mitochondria. A green plant cell has both, and an animal cell has only mitochondria.
+Look at a leaf of the money plant on your windowsill. She is making sugar. She takes carbon dioxide from the air and water from her roots, and uses the energy of sunlight to join them into sugar. Some oxygen is left over, and that goes out into the air. This is photosynthesis.
 
-A cell is too small to see, but it is full of tiny parts. Chloroplasts are green because they hold chlorophyll. Inside them, light is caught and sugar is built. Mitochondria are smaller and have no colour. Inside them, sugar is broken down with oxygen, and the energy is stored in energy carriers that the cell can spend. A leaf cell has both. In the light, the chloroplasts make sugar, and some of that sugar goes into the cell's own mitochondria at once. The rest travels to the roots, the fruits and the growing tips. A human cell, or a mushroom's cell, has mitochondria but no chloroplasts. That is why we must eat. Our cells cannot make sugar from light, but they can spend sugar that others have made. A cell can have a hundred mitochondria, or thousands, depending on how much energy the cell uses.
-- e.g. A cell in a pumping heart muscle is packed with mitochondria, because it spends energy all the time.
-- e.g. A potato tuber cell has no chloroplasts when it is underground, but it has mitochondria to spend the stored starch.
-### The compensation point: the light where making equals spending · *defined*
-**Definition:** The compensation point is the light level at which a plant's photosynthesis exactly equals their respiration. At that light, no oxygen and no carbon dioxide leaves or enters overall.
+But what is the sugar for? The plant needs energy to grow, to mend a torn leaf, to make seeds, just like you need energy to run and to heal a cut. The energy is locked in the sugar, and to get it out, a cell has to break the sugar down. The cell uses oxygen for that, and carbon dioxide and water are left over. This is respiration. Your cells do exactly the same with the rice you ate.
 
-Picture a plant at night. There is no light, so they only spend sugar. Now slowly switch on a lamp. At first the light is very dim. The leaf starts making a little sugar, but still spends more than they make. As the light gets brighter, photosynthesis speeds up while respiration stays about the same. At one brightness, the two are exactly equal. That is the compensation point. The plant is just paying for their own living, with nothing left over to grow. Brighter than that, the plant has sugar to spare and grows. Dimmer, the plant is slowly using up their store. Plants that live in the shade of a forest floor, such as ferns, have a low compensation point, so they can live on very little light. Sun-loving plants such as sunflowers have a high one. This is why a sunflower grows weak in a dim room and a fern does not.
-- e.g. A fern can live in the dim light of a shady corner, because they break even at a low light level.
-- e.g. A sunflower seedling on a gloomy windowsill grows long and weak. The light is below what they need to break even.
-### Why a pond runs short of oxygen at dawn · *defined*
-**Definition:** In a pond, plants and algae make oxygen only in daylight, but everything in the pond, including the plants, uses oxygen all the time. So the oxygen is highest in the afternoon and lowest just before sunrise.
+Did you notice something? What goes into one job is what comes out of the other. Photosynthesis takes in carbon dioxide and water and gives out oxygen, and respiration takes in oxygen and gives out carbon dioxide and water.
 
-Fish breathe the oxygen that is dissolved in water. Water holds much less oxygen than air does, and oxygen only slowly mixes in from the air above. A pond's main supply comes from the green plants and algae in it. In the day, they make more oxygen than the pond spends, so the oxygen level climbs and can be highest in the late afternoon. At night, the plants and algae stop making oxygen. But the fish, the plants themselves, the algae, the mud bacteria and the rotting leaves keep using it. So the level keeps falling through the night, and reaches its lowest point just before the sun comes up. If the night was warm and the day before was cloudy, the pond may have almost no oxygen left at dawn. Then the fish swim up to the top, where the water meets the air and holds a little more oxygen, and gulp. A fish farmer often runs an aerator in the second half of the night for this reason.
-- e.g. A fish pond after three cloudy days has less oxygen at dawn than after three sunny days, because the algae made less oxygen in the dim light.
-- e.g. A fish farmer feeds the fish less on cloudy days. This protects the pond's oxygen, because uneaten food rots and uses oxygen too.
-### Warm water holds less gas than cold water · *defined*
-**Definition:** The warmer water is, the less gas it can hold. So warm water holds less dissolved oxygen than cold water.
+Now, photosynthesis happens only in the green parts, and only when there is light. Respiration goes on in every cell of the plant, in the leaves, the roots, the flowers and the seeds, all day and all night. So when people say 'plants give oxygen and animals take it', that's only half of what plants do. Plants take in oxygen too.
+- e.g. A root deep in the soil isn't green and gets no light, so root cells only respire. They live on sugar sent down from the leaves.
+- e.g. A potato in a dark cupboard is alive and respiring, slowly using up the starch (stored sugar) inside, and after many weeks the potato goes soft and wrinkled.
+### Day and night: which job is bigger? · *defined*
+**Definition:** In bright light a plant makes sugar faster than they use it, so overall carbon dioxide goes in and oxygen comes out. In the dark only respiration goes on, so oxygen goes in and carbon dioxide comes out.
 
-Gases such as oxygen and carbon dioxide dissolve in water, a little. Cold water holds more of them. As water warms, some of the gas comes out and forms bubbles. You may have seen this: a glass of cold water from the fridge, left on a table, grows tiny bubbles on the glass as it warms up. A fizzy drink goes flat faster when it is warm for the same reason. In a pond, this matters. In hot weather, the pond water holds less oxygen to start with. And the animals and rotting leaves in warm water use oxygen faster, because everything in a warm pond speeds up. So the hottest nights are the most dangerous ones for fish. The sea is the same. Cold seas hold more oxygen and are often rich with life, while a warm sea holds less.
-- e.g. A bottle of cold fizzy drink stays fizzy longer than a warm one.
-- e.g. Tiny bubbles appear on the inside of a glass of cold water when it warms in a room.
-### What holds photosynthesis back: limiting factors · *defined*
-**Definition:** Photosynthesis can only go as fast as its slowest ingredient allows. The ingredient in shortest supply is the limiting factor. For a leaf it can be light, carbon dioxide or warmth.
+If a leaf gives out oxygen in one job and takes it in for the other, then what does the air around the leaf get? Let's count. We'll use small made-up numbers, because that makes it easy to see.
 
-Imagine a kitchen with one cook, one tiny stove and a big pile of vegetables. The food can only be cooked as fast as the tiny stove allows. A second cook would not help, because the stove is what holds the cooking back. That is what a limiting factor is. A leaf is like that kitchen. On a dim morning, light is limiting. If you give the leaf more light, photosynthesis speeds up. But as the light gets stronger, a point comes when more light no longer helps, because the leaf cannot take in carbon dioxide fast enough. Now carbon dioxide has become the limiting factor. Warmth matters too. Photosynthesis uses enzymes, which are proteins that speed up changes inside a cell. Enzymes work faster when it is warm, up to a point. Very hot leaves slow down or get damaged. Greenhouse growers use this idea. They add light in winter, put extra carbon dioxide in the air, and keep the greenhouse warm, but not hot. They make sure that no single factor is the one that holds the plants back.
-- e.g. A tomato plant in a closed greenhouse often grows faster when the grower adds carbon dioxide gas to the air.
-- e.g. In the shade on a cold morning, a leaf is limited by light and by warmth at the same time.
-### Inside the chloroplast: a light stage and a sugar-building stage · *defined*
-**Definition:** Photosynthesis has two stages. In the light stage, chlorophyll catches light and uses it to split water, to give out oxygen and to charge up energy carriers. In the sugar-building stage, the charged carriers give their energy to join carbon dioxide into sugar.
+At noon, in bright sun, say the leaf makes 10 bits of oxygen in a minute. In the same minute, the leaf's own cells use 1 bit for respiration. So 9 bits go out into the air. The leaf is taking in oxygen even now, but you would never notice, because so much more is coming out.
 
-Photosynthesis is not one step. It is a long chain of small steps, each done by its own enzyme. Scientists sort the steps into two groups. In the first group, which needs light, chlorophyll catches the light. The energy of the light splits water into hydrogen and oxygen. The oxygen floats away. The energy is stored in energy carriers, which are like small charged batteries. In 1954, Mary Belle Allen, Daniel Arnon and Frederick Whatley in California took chloroplasts out of leaves. In the light, those chloroplasts still charged the energy carriers. In the second group of steps, the carriers pass their energy to enzymes that take carbon dioxide from the air and join it into a chain of carbon atoms, which finishes as sugar. This second group does not use light directly, but it needs the charged carriers that only light can make. So it slows down soon after the light goes out. The steps were traced in the 1940s and 1950s by Melvin Calvin, Andrew Benson and James Bassham in California, who gave a plant radioactive carbon and followed it into sugar.
-- e.g. A leaf moved into the dark keeps building sugar for a short time, using up the charged carriers that are left, and then stops.
-- e.g. The oxygen comes from the first stage, and the sugar from the second.
-### Rubisco: the busy enzyme that sometimes grabs the wrong gas · *defined*
-**Definition:** Rubisco is the enzyme that grabs carbon dioxide from the air and builds it into the first sugar. It is slow, and it sometimes grabs oxygen instead, which wastes energy.
+At midnight there is no light, so the leaf makes 0. But the cells are still using 1. Where does that 1 come from? From the air. So at night the leaf takes in a little oxygen and gives out a little carbon dioxide, just as you do.
 
-Rubisco is the enzyme that takes the first step in building sugar from carbon dioxide. It is probably the most common protein on Earth, because a leaf needs a huge amount of it. Each rubisco works slowly, handling only a few carbon dioxide molecules every second. A leaf makes up for this by having a great deal of it. Rubisco has a weakness. It sometimes catches an oxygen molecule instead of carbon dioxide, because the two gases are similar in shape. When this happens, the leaf has to spend energy to clean up the mistake, and some carbon is lost as carbon dioxide. This is called photorespiration. It happens more when leaves are hot, because then the stomata close, carbon dioxide runs low inside the leaf, and oxygen builds up. Some plants, such as sugarcane and maize, have ways around this problem.
-- e.g. Rubisco makes up a large part of the protein in green leaves. When you eat spinach, much of the protein you eat is rubisco.
-- e.g. On a very hot day, a rice leaf wastes more of their energy on photorespiration than on a cool day.
-### Sugarcane and maize: a carbon dioxide pump (C4) · *defined*
-**Definition:** C4 plants first grab carbon dioxide in outer leaf cells and pump it into inner cells, where rubisco works in a crowd of carbon dioxide. This lets them photosynthesise fast in heat and strong light, even with their stomata only a little open.
+So light decides. In bright light making is bigger, and in the dark there is only using. Over a whole sunny day the plant makes much more sugar than the plant uses in the day and the night together, and the extra becomes new leaves, roots and fruits. That's how plants grow.
 
-Most plants, including rice and wheat, hand carbon dioxide straight to rubisco. Sugarcane, maize, sorghum, bajra and ragi do something cleverer. Their leaves have a ring of outer cells and a ring of inner cells around each vein. The outer cells have a fast enzyme that grabs carbon dioxide and attaches it to a small molecule. The small molecule carries the carbon into the inner cells, which hold rubisco. There it releases the carbon dioxide, so that the inner cells have a lot of carbon dioxide and little oxygen. So rubisco rarely makes the oxygen mistake. The plant can keep their stomata nearly closed on a hot day, losing less water, and still make sugar quickly. This is why sugarcane grows so tall and sweet in India's heat. The pump costs some energy, so in cool, dim places a rice plant can do as well. The first clues were found in the 1960s by several scientists in different countries. Hal Hatch and Roger Slack in Australia worked out the steps. In India, Janaki Ammal, who was born in Thalassery in Kerala, worked on sugarcane breeding in Coimbatore in the 1930s.
-- e.g. Ragi and bajra can grow in dry, hot regions where rice would struggle.
-- e.g. Sugarcane stores so much sugar in the stalk that we squeeze the stalk for juice.
-### Pineapples and cactuses: opening the stomata at night (CAM) · *defined*
-**Definition:** CAM plants open their stomata at night, when it is cool, and take in carbon dioxide. They store it in acid form until morning, then use it with sunlight while their stomata stay shut.
+Then is it bad to sleep in a room with plants? People do worry about this. But a few potted plants use far less oxygen in a night than one sleeping person does, so they're fine to have beside you.
+- e.g. A plant kept in a dark cupboard for weeks can only use sugar and never make any, so the plant gets weaker and in the end dies.
+- e.g. In the monsoon, after many dark, rainy days, plants grow slowly because they have made only a little more than they used.
+### How can we see carbon dioxide? Cabbage water shows it · *defined*
+**Definition:** Red cabbage water is an indicator, which means it changes colour to show something we can't see. More carbon dioxide in the water makes it pinker, and less makes it bluer.
 
-A stoma lets carbon dioxide in, but it also lets water out. In a hot, dry place, a plant that keeps the stomata open all day loses a great deal of water. CAM plants solve this by working in two shifts. At night, the stomata open. It is cool, so little water escapes. The plant takes in carbon dioxide and locks it into an acid that is stored in big spaces inside the cells. If you taste a CAM leaf in the early morning, it can taste more sour than in the evening. In the day, the stomata close tight. The plant slowly releases the carbon dioxide from the acid, and the chloroplasts use it with sunlight to make sugar. CAM plants grow slowly, but they can live on very little water. Pineapples, cactuses, agaves, jade plants and Kalanchoe all work this way. A money plant on a windowsill is not one of them.
-- e.g. A pineapple plant keeps their stomata open in the cool of the night.
-- e.g. A cactus can sit in a pot in a bright window for weeks without being watered.
-### A carbon atom's trip: the carbon cycle · *defined*
-**Definition:** Carbon atoms move round and round between the air, living things, soil, the sea and rocks. Photosynthesis takes carbon out of the air. Respiration, rotting and burning put it back.
+Carbon dioxide has no colour and no smell. So if a leaf takes some in or gives some out, how would you ever know? You need something that changes when carbon dioxide is there, and red cabbage can do that.
 
-Carbon dioxide is a very small part of the air, only about 4 parts in every 10,000. The air also holds nitrogen, about 78 parts in 100, and oxygen, about 21 parts in 100. Yet this thin supply of carbon dioxide is where almost every living body gets its carbon. Follow one carbon atom. It starts as carbon dioxide in the air above a paddy field. A rice leaf takes it in and builds it into sugar. The sugar becomes starch in a grain of rice. You eat the rice and your cells break the starch down by respiration, and the atom leaves in your breath as carbon dioxide. Back in the air, it may be caught by a tree or a phytoplankton cell in the sea. If a tree falls and fungi rot the wood, the atom returns to the air. If a tree is buried, the atom may stay locked in coal for millions of years. A carbon atom may make this trip many times. The atoms in your body are very old. Only the energy comes in fresh, as sunlight.
-- e.g. The carbon in your breakfast idli was carbon dioxide in the air a few months ago.
-- e.g. A carbon atom in your breath can be taken in by a leaf in a few days, or by a tree that grows for a hundred years.
-### Coal and oil are old sunlight · *defined*
-**Definition:** Coal, oil and natural gas formed from the bodies of plants and tiny sea creatures that lived millions of years ago, and were buried before they could rot. Their energy is sunlight that was caught by photosynthesis long ago.
+Soak red cabbage in hot water and the water turns blue-purple, because the colouring comes out of the leaves. This colouring changes with sourness. Squeeze in some lemon juice, which is sour, and the water turns pink. Scientists call sour things acids. Add a pinch of baking soda, which is the opposite of an acid, and the water turns blue.
 
-About 300 million years ago, huge swampy forests of giant ferns and tree-like plants covered parts of the Earth. When these plants died, they fell into wet mud that had too little oxygen for the fungi and bacteria that rot wood. Layer upon layer built up and was squashed under rock for millions of years. Slowly the buried plants turned into coal. Oil and natural gas formed mostly from tiny living things in the sea, such as plankton, that sank to the sea floor and were buried in the same way. When we burn coal, petrol or diesel, the carbon atoms that photosynthesis took out of the air long ago return to the air as carbon dioxide, in a single lifetime. Plants take carbon dioxide out of the air slowly, and we have been putting back carbon dioxide from fossil fuels much faster than the plants and the sea can take it up. Coal is not made from dinosaurs. The coal forests grew many millions of years before the first dinosaurs.
-- e.g. A lump of coal sometimes still shows the print of a fern leaf.
-- e.g. A bus running on diesel is driven by sunlight that fell on the Earth millions of years ago.
-### When there is too much green: algae blooms and low-oxygen water · *defined*
-**Definition:** An algae bloom is a sudden, huge growth of algae in water. When the bloom dies and rots, decomposers use up so much oxygen that fish and other water animals can suffocate.
+And what has that got to do with carbon dioxide? When carbon dioxide mixes into water, some of it joins with the water and makes a very weak acid. (That's part of why plain soda water tastes a bit sharp.) Your breath has about 100 times as much carbon dioxide as the air around you, so if you blow into cabbage water through a straw, it slowly turns pinker.
 
-Water that gets extra minerals can make algae grow wildly. The minerals can come from fertiliser washed off fields, from sewage, or from detergent that flows into a pond or lake. The water turns thick green, which looks healthy, and by day it can be full of oxygen. But a thick bloom blocks light from the plants below it, and at night the huge crowd of algae all use oxygen. Then the bloom dies, and bacteria and fungi rot the dead algae, using still more oxygen. The water can run so low that fish and crabs die in large numbers, sometimes in a single night. Some blooms also give out poisons. Scientists call large regions of water with too little oxygen 'dead zones'. Dead zones are found at the mouths of big rivers and in lakes around the world. Careful use of fertiliser and treating sewage before it flows into water helps to prevent them.
-- e.g. Fish floating belly-up in a green pond after a hot, cloudy spell are often a sign of low oxygen.
-- e.g. Clear water with no fish and no plants is not always healthy, and green water is not always unhealthy. What matters is the balance between making oxygen and using it.
-### The Earth breathes once a year · *defined*
-**Definition:** The amount of carbon dioxide in the whole Earth's air rises and falls a little every year, because the land plants of the northern half of the world take in more carbon dioxide in their summer and give back more in their winter.
+So now you can read the colour. If the water gets pinker, carbon dioxide has gone in. If it gets bluer again, carbon dioxide has been taken out. But remember that any acid turns it pink, so in a test we must make sure nothing else sour gets in.
+- e.g. Turmeric is an indicator too. A haldi stain on a shirt turns red when you rub soap on it, because soap is the opposite of an acid.
+- e.g. Hibiscus flowers soaked in hot water also make an indicator.
+### Where in the cell does each job happen? · *defined*
+**Definition:** Photosynthesis happens inside chloroplasts. Most of respiration happens inside mitochondria. A green plant cell has both, and an animal cell has mitochondria but no chloroplasts.
 
-In 1958, an American scientist named Charles David Keeling began measuring the carbon dioxide in the air on a mountain in Hawaii, far from any city. He found something he did not expect. Every year, the amount of carbon dioxide went down in the northern spring and summer, and went up in autumn and winter. This small fall and rise repeats each year. The reason is that most of the Earth's land lies in the north. In the northern spring, forests and fields burst into leaf and their photosynthesis pulls carbon dioxide out of the air. In autumn the leaves fall and rot, and respiration by plants, microbes and animals puts it back. It is as if the whole planet breathes in and out once a year. Keeling's measurements also showed a second thing. Besides the yearly fall and rise, the amount of carbon dioxide has been climbing higher every year since 1958, because we burn fossil fuels.
-- e.g. The yearly rise and fall can be seen in a graph of carbon dioxide over many years.
-- e.g. In India, many crops follow the monsoon. The land greens up each year after the rains, and the whole country's photosynthesis rises with it.
-### Is photorespiration a mistake? · *debated*
-Rubisco sometimes grabs oxygen instead of carbon dioxide, and the leaf has to spend energy to repair the mistake. For a long time, many scientists have seen this as a flaw that evolution has not yet fixed. Now more scientists are asking whether it might do some good, too. This is an active question, and it matters, because if we could cut the waste, crops could grow faster.
-- e.g. Engineers have tried to give plants a shortcut that avoids the wasteful cleanup. In some trials, the plants have grown more.
-- e.g. The cleanup process makes some building blocks that the plant needs, such as parts of proteins.
-- **Many plant scientists:** Photorespiration is mostly a waste. It costs the plant energy and carbon. Rubisco evolved when the air had little oxygen, so the mistake did not matter then. Cutting down the waste could raise crop yields.
-- **Other plant scientists:** Photorespiration is not only a waste. It clears away a poisonous by-product, it makes useful building blocks, and it may protect the leaf from too much light. Removing it could harm the plant.
-### Can we make leaves better at their job? · *idea*
-A leaf stores only a small part of the energy of the light that falls on it. Scientists are testing ways to raise that. One group, led by Johannes Kromdijk and Stephen Long, changed tobacco plants so that their leaves switch off a sun-protection setting faster when a cloud passes over after bright sun. In strong sun, a leaf protects itself by wasting some light, and the leaf is slow to stop doing this once the cloud arrives. In field trials, the plants were reported to grow about 15 percent more. Others are trying to build the sugarcane carbon dioxide pump into rice, or to add a shortcut that avoids the wasteful cleanup after rubisco grabs oxygen. These ideas are promising, but none is a quick fix. A plant is a very tangled system, and changing one step often changes ten others.
-- e.g. A big project has been trying to give rice the sugarcane pump since 2008, and it has proved very difficult.
-- e.g. Some scientists are asking whether plants could be grown under coloured lights in towers, to use less land.
+Every living body is made of cells, which are so small that you need a microscope to see them. And inside each cell there are even smaller parts, each with work to do. Let's look inside a cell of a leaf.
+
+The green beads are chloroplasts. They are green because they are full of chlorophyll, the green colouring that catches light. Photosynthesis happens inside them. A leaf looks green because she has many millions of these green beads.
+
+The smaller, bean-shaped ones are mitochondria. They have no green in them. Most of respiration happens inside them: sugar is broken down there with oxygen, and its energy is handed over to tiny energy carriers, which work a bit like rechargeable batteries that the cell can use anywhere. A cell can have a few hundred mitochondria or a few thousand, depending on how much energy the cell needs.
+
+So a leaf cell has both. A root cell under the ground has mitochondria but no green chloroplasts, and so do your cells, and a mushroom's. That's why you have to eat. Your cells can get energy out of sugar, but they can't make sugar from light.
+- e.g. The muscle cells of your heart are packed with mitochondria, because your heart works all the time, even when you sleep.
+- e.g. Some sea slugs eat algae and keep the chloroplasts alive in their own bodies for weeks.
+### Which colours of light do leaves use? · *defined*
+**Definition:** Chlorophyll takes in mostly red and blue light. Green light is used least, and more of it comes back to our eyes, so leaves look green.
+
+Sunlight looks white, but it is really many colours mixed together, and you see them spread out in a rainbow. Does a leaf use all of them equally?
+
+In 1882 a German scientist called Theodor Engelmann, who was working in the Netherlands, found a way to check. He put a thin thread of green algae on a glass slide and made a tiny rainbow fall along it, so one part of the thread got red light, the next part yellow, then green, then blue. Then he added bacteria who swim towards oxygen. Can you guess why? Wherever the algae made the most oxygen, the most bacteria would gather.
+
+They crowded around the parts in red light and in blue light, and only a few were near the green. So the algae were making the most oxygen with red and blue.
+
+And the green light? Leaves do use some of it, but more of it bounces back out or passes through than red or blue does. That is the light that reaches your eyes, and so leaves look green.
+- e.g. Some farms that grow vegetables indoors use red and blue lamps, so the whole room looks pink.
+- e.g. Red amaranth (lal saag) has chlorophyll too. The red colouring only hides the green.
+### How much light is just enough to stay alive? · *defined*
+**Definition:** The compensation point is the brightness at which a plant makes exactly as much sugar as they use. At that light no oxygen and no carbon dioxide goes in or out overall.
+
+Think of a plant in a completely dark room with a lamp that you can turn up slowly. In the dark the plant only uses sugar. Turn the lamp up a tiny bit, and she starts making some, but she still uses more than she makes. Keep turning it up, and at one brightness the two are exactly equal. We call that brightness the compensation point.
+
+What happens there? All the oxygen she makes is used up by her own cells, so nothing goes in or out overall. She stays alive, but there is nothing extra to grow with.
+
+On the graph, the curved line shows how much oxygen goes out of the plant as the light gets brighter. Below the dashed line, oxygen is going in, because using is bigger. Above it, oxygen is coming out. The place where the curve crosses the dashed line is the compensation point.
+
+It isn't the same for every plant. Ferns that live on a shady forest floor reach it in very little light, so they can grow there. Sunflowers need much more, and that's why a sunflower seedling in a dim room grows long, pale and weak.
+- e.g. If you want a plant for a dim room, ask for one from a shady forest, such as a fern or a snake plant.
+### Why does a pond run short of oxygen before sunrise? · *defined*
+**Definition:** In a pond, plants and algae make oxygen only in the daylight, but everybody in the pond uses oxygen all the time. So the oxygen is highest in the afternoon and lowest just before sunrise.
+
+Fish breathe the oxygen that is mixed into the water. We call it dissolved oxygen, and you can't see it, just as you can't see sugar once you've stirred it into tea. There isn't much of it. A bucket of air has more than 20 times as much oxygen as a bucket of water.
+
+Where does a pond get its oxygen? A little comes in slowly from the air above. But in a green pond most of it comes from the plants and the algae in the water, because they are doing photosynthesis. Algae are tiny green living beings, and when there are many of them the whole pond looks green. All day they make more oxygen than the pond uses, so the amount goes up and up, and it is highest in the late afternoon.
+
+Then the sun sets and the making stops. But who is still using oxygen? The fish, of course. Also the plants and the algae themselves, and the bacteria in the mud who are rotting old leaves and leftover fish food. Nobody is making any, so the oxygen goes down hour after hour. It doesn't stop going down at midnight. It goes on until there is light again, so the lowest point comes just before sunrise.
+
+Now you can see why the fish come up. The thin layer of water that touches the air has a bit more oxygen in it, so they gulp there. After a cloudy day it is worse, because the algae made less oxygen in the dim light and the night starts with a smaller store.
+
+So is a very green pond a healthy pond? Not always. More green means more oxygen in the day, but also many more living beings using it at night.
+- e.g. Fish farmers splash the water with a paddle or a machine called an aerator late in the night, so that oxygen from the air mixes in.
+- e.g. They also give the fish less food on cloudy days, because food that nobody eats rots, and rotting uses oxygen.
+### Why are hot nights harder for the fish? · *defined*
+**Definition:** The warmer water is, the less gas can stay mixed in it. So warm water holds less dissolved oxygen than cold water.
+
+Water can hold only so much gas, and warm water holds less than cold water. Why? In warm water, everything is jiggling faster, the water and the gas mixed into it, so the gas gets away into the air more easily.
+
+You may have seen this at home. Fill a glass with cold water from the fridge and leave it on the table, and after a while there are tiny bubbles on the inside of the glass. That is air which was mixed into the cold water and can't stay in it now that the water is warm.
+
+So on a hot night a pond starts with less oxygen. And there's a second problem. The bodies of fish, bacteria and plants all work faster when they are warm, so they use up oxygen faster too. There is less of it, and it goes quicker.
+- e.g. A fizzy drink goes flat faster when it's warm, because the carbon dioxide can't stay in it.
+- e.g. Trout live in cold, fast streams, like those in Kashmir and Himachal, where the water has a lot of oxygen.
+### When a pond turns too green · *defined*
+**Definition:** An algae bloom is a sudden, huge growth of algae in water. When the bloom dies, bacteria rot it and use up so much oxygen that fish can die.
+
+Algae need light, and they also need minerals, such as nitrogen and phosphorus. Farmers put these in the soil as fertiliser. When heavy rain washes the fertiliser off the fields into a pond, or dirty water from houses flows in, the algae suddenly have plenty of food and they multiply. In a few days the water is thick and green. This is called an algae bloom.
+
+At night all those algae use oxygen, as we saw. But a bigger trouble comes when they die. The top layer blocks the light from the ones below, and the minerals run out, so great numbers of algae die and sink. Bacteria start to rot them, and bacteria use oxygen to do that, and they can use up nearly all there is in the pond. Then the fish can't get enough, and sometimes all of them die in one night.
+
+The same thing happens in lakes and even in parts of the sea near the mouths of big rivers. Scientists call these places dead zones. They get smaller when less fertiliser is washed off the fields and dirty water is cleaned before it's let into a river.
+- e.g. Bellandur lake in Bengaluru has had so much dirty water flowing in that foam and weeds covered it.
+- e.g. Some blooms also make poisons, so never swim in or drink water that is thick green or has green scum on it.
+### What holds photosynthesis back? · *defined*
+**Definition:** Photosynthesis can go only as fast as the thing there is least of. That thing is called the limiting factor. For a leaf it can be light, carbon dioxide or warmth.
+
+Say you are making sandwiches, and each one needs 2 slices of bread and 1 slice of tomato. You have 20 slices of bread and 3 slices of tomato. How many can you make? Only 3. If somebody brings you more bread, you still make 3. The tomato is holding you back, so more tomato is the only thing that will help.
+
+It's the same for a leaf. To make sugar fast, a leaf needs enough light, enough carbon dioxide and enough warmth. If there is too little of one, that one sets the speed, and giving more of the others doesn't help. We call it the limiting factor. ('Factor' is just a word for something that makes a difference, and 'limiting' means holding back.)
+
+Light and carbon dioxide are easy to understand, because sugar is made with them. But why warmth? Because the work in a leaf is done by enzymes. Enzymes are proteins that make changes in a cell happen much faster, and there is a different one for each small step. When it's cold, everything in the cell moves slowly and the enzymes work slowly. When it's warm they work faster. But if a leaf gets too hot, enzymes lose their shape and stop working, and the leaf can be damaged.
+
+Water matters too, but mostly in another way. A leaf without enough water closes the stomata, the tiny openings where carbon dioxide comes in, so then carbon dioxide becomes the limiting factor.
+- e.g. On a dark rainy afternoon light is the limiting factor for the plants on your balcony.
+- e.g. On a clear, cold winter morning in Delhi there is plenty of light, and warmth is the limiting factor.
+- e.g. Some people who grow tomatoes in a closed greenhouse (a house of glass or plastic for plants) add carbon dioxide to the air there, so that it doesn't hold the plants back.
+### Reading the graph: why does the line go flat? · *defined*
+**Definition:** On a graph of photosynthesis against light, the line goes up while light is the limiting factor. It goes flat when something else, such as carbon dioxide, has become the limiting factor.
+
+Scientists put a leaf in a small clear box, shine a lamp on it and measure how fast the leaf is taking in carbon dioxide. Then they make the lamp brighter and measure again, and again. Each measurement is a dot, and the dots make a line.
+
+Look at the lower line. On the left it goes up. More light gives more photosynthesis, so there light was the limiting factor. But then the line goes flat. The lamp is still getting brighter, and nothing changes. Why? The leaf has as much light as she can use now, and something else is holding her back.
+
+How would you find out what it is? Give a bit more of one thing and see. If you let more carbon dioxide into the box and the line goes up again, as the upper line does, then carbon dioxide was the limiting factor. If it doesn't go up, try warmth.
+
+So whenever you see a line like this, going up and then flat, you can say: where it's going up, the thing written along the bottom is the limit, and where it's flat, something else is.
+- e.g. If a farmer's plants grow no faster with more light, a good farmer doesn't buy a second lamp. The farmer checks carbon dioxide and warmth first.
+### Stomata: letting gas in lets water out · *defined*
+**Definition:** Stomata are tiny openings in the skin of a leaf. Carbon dioxide comes in through them, but water vapour goes out through the same openings, so a plant has to open and close them with care.
+
+A leaf has a thin waxy skin, so that she doesn't dry out. But then how does the carbon dioxide get in? Through tiny openings called stomata, mostly on the underside of the leaf. One of them is called a stoma. They're so small that a patch as big as your little fingernail can have many thousands of them.
+
+On each side of a stoma there is a bean-shaped cell called a guard cell. When the two guard cells fill up with water, they swell and bend apart, and the stoma opens. When they lose water they go soft and the stoma closes.
+
+Why not just keep them open all the time? Because the inside of a leaf is wet, and water escapes as vapour through the same openings. On a hot, dry day a leaf can lose a great deal of water like this. So the plant is stuck. Open stomata let carbon dioxide in, but water goes out. Closed stomata save the water, but then no carbon dioxide comes in, and the leaf can't make much sugar.
+
+Rice and wheat open theirs in the day and need plenty of water. Some other plants have found different ways around this trouble, and the next cards are about them.
+- e.g. Tie a clear plastic bag around a leafy branch in the sun, and in an hour or two you'll see drops of water inside. That water came out through the stomata.
+### Sugarcane and maize pack carbon dioxide like a pump · *defined*
+**Definition:** C4 plants catch carbon dioxide in the outer cells of the leaf and pump it into the inner cells, where sugar is made. So they make sugar fast in heat and bright light, even with their stomata only a little open.
+
+It is May, the sun is burning, and the sugarcane in the field is growing fast while many other plants have slowed down. How does sugarcane do it?
+
+First, the trouble that other plants have. The enzyme who picks up carbon dioxide to make sugar is called rubisco (roo-BISS-co). Rubisco sometimes picks up oxygen by mistake, and then the leaf loses energy and some carbon. In a rice leaf this happens more on a hot day, because the stomata close to save water, and then carbon dioxide runs low inside while oxygen stays.
+
+Sugarcane has an extra step. In her leaves, the cells are in two rings around each vein (the veins are the pipes of the leaf). The cells in the outer ring catch carbon dioxide with a different enzyme, one who doesn't mix it up with oxygen. They join it to a small molecule and pass that to the inner ring. There the carbon dioxide is let go again, and that is where rubisco is.
+
+So the inner cells are packed with carbon dioxide, and rubisco hardly ever picks up oxygen. It works like a pump that fills a small room. Because of it, sugarcane can keep her stomata only a little open, lose less water, and still make sugar fast. Maize, jowar, bajra and ragi have the same pump, and all of them are called C4 plants.
+
+Then why doesn't every plant have one? Because the pump needs energy to run. In a cool or shady place it isn't worth it, and plants like rice and wheat do just as well or better without.
+
+Who found this out? In the 1960s Hugo Kortschak and others in Hawaii and Yuri Karpilov in Russia saw that sugarcane and maize did something unusual with carbon dioxide, and then Hal Hatch and Roger Slack in Australia worked out the steps. Much of the sugarcane we grow in India goes back to the breeding work at Coimbatore, where the scientist Janaki Ammal, from Thalassery in Kerala, studied and crossed sugarcane in the 1930s.
+- e.g. Ragi and bajra grow in dry, hot places like Rajasthan and the Deccan, where rice would need much more water.
+- e.g. Sugarcane makes so much sugar that we can press the juice out of the stalk and drink it.
+### Pineapples and cactuses open their stomata at night · *defined*
+**Definition:** CAM plants open their stomata at night, when it is cool, and take in carbon dioxide. They store it as an acid until morning, and use it in the daylight with their stomata shut.
+
+A cactus in the desert has a problem. If she opens her stomata in the hot sun to let in carbon dioxide, she loses water that she can't get back for months. So when could she open them?
+
+At night. The air is cool then, so much less water escapes. But there's no light at night, so she can't make sugar yet. What does she do with the carbon dioxide? She stores it. Her cells turn it into an acid and keep it in a big storage space inside each cell.
+
+In the morning she shuts the stomata tight. Now there is light, and the cells let the carbon dioxide out of the acid a little at a time, and the chloroplasts use it to make sugar. So she takes in carbon dioxide at night and makes sugar in the day, and loses very little water.
+
+Pineapples, agaves, jade plants and Kalanchoe do the same. They are called CAM plants. They usually grow slowly, because there's only so much acid that a cell can store in one night, but they can live on very little water.
+
+Long ago people noticed that some of these leaves taste more sour in the morning than in the evening, and now you know why. (Don't taste leaves yourself to check. Many plants can make you ill.)
+- e.g. A cactus in a pot can stand in a sunny window for weeks without being watered.
+- e.g. Pineapple grows well in Kerala and the north-east.
+### Inside the chloroplast there are two stages · *defined*
+**Definition:** Photosynthesis has two stages. In the light stage, light is used to split water, which gives out oxygen, and to charge up energy carriers. In the sugar-building stage, the carriers give their energy to join carbon dioxide into sugar.
+
+Photosynthesis is really a long chain of small steps. Scientists put them into two groups.
+
+The first group is the light stage. Chlorophyll catches light, and the energy is used to split water into hydrogen and oxygen. The oxygen goes out, so the oxygen you breathe came from water and not from carbon dioxide. The energy is kept in energy carriers, which are small molecules that work a bit like rechargeable batteries.
+
+The second group is the sugar-building stage. The charged carriers hand over their energy, and with it enzymes join carbon dioxide from the air into sugar. This stage doesn't use light itself. But it needs the charged carriers, and only the light stage can charge them, so when the light goes off it stops soon after.
+
+How did people find out? In the 1940s and 1950s Melvin Calvin, Andrew Benson and James Bassham in California gave algae carbon dioxide with marked carbon atoms in it (radioactive ones, which can be followed), and saw step by step where the carbon went. In 1954 Mary Belle Allen, Daniel Arnon and Frederick Whatley took chloroplasts out of spinach leaves and showed that they can do the whole work on their own. Calvin got the Nobel Prize in 1961. Benson, who had done much of the work, was left out.
+- e.g. If a cloud covers the sun, a leaf goes on building sugar for a few seconds with the carriers that are already charged.
+### Rubisco: the enzyme who sometimes picks up the wrong gas · *defined*
+**Definition:** Rubisco is the enzyme who picks up carbon dioxide to build sugar. Rubisco works slowly, and sometimes picks up oxygen instead, which costs the leaf energy and carbon.
+
+Nearly every carbon atom in your food was first picked up from the air by an enzyme called rubisco. There are probably more rubisco proteins on Earth than any other kind, because leaves need such a lot of them.
+
+Why so many? Because each rubisco is slow. Many enzymes do hundreds or thousands of jobs in a second, but one rubisco picks up only about three carbon dioxide molecules. So a leaf makes up for it with numbers.
+
+And there is the mistake. Rubisco has a pocket where carbon dioxide fits, but oxygen can get in there too. In an ordinary leaf on a warm day, about one time in four it's oxygen. Then the leaf has to clean up what was made by mistake, and that costs energy and loses some carbon dioxide. This is called photorespiration. It happens more on hot days, when the stomata are closed and carbon dioxide runs low.
+
+How can such an important enzyme make such a mistake? One reason may be that rubisco is very old. When the first rubiscos were at work, more than two and a half billion years ago, there was almost no oxygen in the air, so there was nothing to mix up.
+- e.g. When you eat palak, much of the protein in it is rubisco.
+### Is photorespiration only a waste? · *debated*
+Photorespiration is what happens when rubisco, the enzyme who picks up carbon dioxide, picks up oxygen instead. The leaf then has to spend energy to clean up. For a long time most scientists thought of this as a plain waste.
+
+But is it? Some scientists say the cleaning up does some useful things as well. It matters a lot, because if it's only a waste, then crops changed to do less of it would give us more food. And if it's useful, changing it could harm them.
+- e.g. Scientists gave some tobacco plants a shorter way to clean up, and in field tests they grew bigger than the ordinary ones.
+- e.g. Plants who have lost the cleaning up altogether become ill in ordinary air.
+- **Many plant scientists:** It is mostly a waste. The plant loses energy and carbon that could have become food. When rubisco first appeared there was almost no oxygen in the air, so the mistake didn't matter then, and now it does. If we cut it down, crops could grow more.
+- **Other plant scientists:** It is not only a waste. The cleaning up gets rid of something harmful, makes some building blocks for proteins, and may protect the leaf when the light is too strong. If we cut it down without care, plants may suffer.
+### Can we help leaves make more sugar? · *idea*
+Only a small part of the light that falls on a field ends up as food, often about 1 or 2 parts in every 100. Can that be made bigger? Scientists are trying in several ways.
+
+One way is about clouds. In very strong sun a leaf protects herself by throwing away some of the light as heat. When a cloud comes over, she doesn't need that any more, but she goes on doing it for many minutes and loses light she could have used. Johannes Kromdijk, Stephen Long and others changed tobacco plants so that their leaves stop protecting themselves sooner. In field tests in 2016 those plants grew about 15 parts in 100 bigger.
+
+Another way is to give rice the carbon dioxide pump that sugarcane has. Scientists in several countries have been working on it since about 2008, and it still isn't done, because the pump needs many changes together, in the enzymes and in the shape of the leaf too.
+
+Nobody knows yet how well such plants would do in an ordinary farmer's field, in a bad year, with pests and little water. And people ask other questions too, such as who will own the seeds.
+- e.g. Farmers have been choosing the best seeds for thousands of years, and that has also made crops that give more grain.
+### Follow one carbon atom around · *defined*
+**Definition:** Carbon atoms go round and round between the air, living beings, soil, the sea and rocks. Photosynthesis takes carbon out of the air. Respiration, rotting and burning put it back.
+
+Atoms are the tiny bits that everything is made of, and they don't get used up. So if we pick one carbon atom, we can follow it from place to place. Ours begins in the air above a paddy field, as part of carbon dioxide.
+
+A rice leaf takes that carbon dioxide in, and by photosynthesis the atom becomes part of sugar. The plant turns some of the sugar into starch and stores it in a grain of rice. You eat the rice. One of your cells breaks the sugar down by respiration, and you breathe the atom out, as part of carbon dioxide again. Now it's back in the air, and it can go into another leaf.
+
+It doesn't always go through a person. A leaf may fall, and then fungi and bacteria eat the leaf, which we call rotting, and they breathe the atom out. Or wood burns, and the carbon goes up as carbon dioxide at once. Algae in the sea take it in too. This going round is called the carbon cycle.
+
+How long does one round take? It can be a few days, if a leaf falls and rots, or hundreds of years, if the atom becomes part of a big tree's wood. So the carbon in your hand has been in many plants and other animals before you. What doesn't go round is the energy. That has to come fresh from the sun every day.
+- e.g. The carbon in your breakfast idli was in the air a few months ago.
+- e.g. Only about 4 parts in every 10,000 parts of air are carbon dioxide, and all the plants on land are built from that little bit.
+### Why do we say coal and oil are old sunlight? · *defined*
+**Definition:** Coal, oil and natural gas were made from plants and tiny sea creatures who lived millions of years ago and were buried before they could rot. Their energy is sunlight that was caught by photosynthesis long ago.
+
+Most dead plants rot, and their carbon goes back into the air. But what if a plant can't rot?
+
+About 300 million years ago there were huge swamps, with giant plants as tall as a ten-storey building. Their small relatives, the ferns and clubmosses, still grow today. When the giants fell, they sank into wet mud with hardly any oxygen in it, and the fungi and bacteria who rot wood need oxygen. So the plants only half rotted. More plants fell on top, then mud, then rock. Pressed and heated under all that for millions of years, they turned into coal. Oil and natural gas were made in the same sort of way, mostly from tiny living beings in the sea who sank to the bottom and were buried.
+
+Now think about the energy. Those plants had used sunlight to make their sugar and their wood, and the energy was still in them when they were buried. So when we burn coal, petrol or diesel, we get energy from sunlight that fell on the Earth millions of years ago. That's why people say they are old sunlight. We call them fossil fuels.
+
+The carbon comes out too, as carbon dioxide. It took millions of years to put away, and we are putting it back in a few hundred years, much faster than plants and the sea can take it up. So the amount in the air is going up, and that is making the Earth warmer.
+- e.g. A piece of coal sometimes has the print of a fern leaf in it.
+- e.g. Coal is not made from dinosaurs. Most of the big coal swamps grew long before there were any. Much of India's coal is from about 250 to 300 million years ago too.
+### The air of the whole Earth goes up and down once a year · *defined*
+**Definition:** The amount of carbon dioxide in the air falls a little every northern spring and summer, when land plants there are growing, and rises again in autumn and winter.
+
+In 1958 an American scientist called Charles David Keeling began to measure the carbon dioxide in the air on a high mountain in Hawaii, far from cities. He and others have gone on measuring ever since. And they saw something nobody had measured before: every year, the amount goes down for some months and then up again.
+
+Why? Look at a globe and you'll see that most of the land is in the northern half. In spring and summer, the forests and fields there put out leaves and take in carbon dioxide faster than it's given out. So the amount in the air goes down. In autumn and winter the leaves fall and rot, photosynthesis is small, but respiration goes on, so the carbon dioxide goes up again. It's the same as a leaf in the day and at night, only for half the Earth and over a year.
+
+They saw a second thing as well. Each year the line ends a little higher than the year before, because we keep burning coal, oil and gas. In 1958 there were about 315 parts of carbon dioxide in every million parts of air, and now there are more than 420.
+- e.g. In India many fields turn green after the monsoon rains, and satellites can see it from space.
 
 ## Mostly agreed
-- Plants, algae and cyanobacteria do both photosynthesis and respiration. In light, photosynthesis is usually faster overall. In the dark, only respiration runs. *How we know:* A plant in a sealed jar takes up carbon dioxide in light and releases it in the dark. This has been measured with gas sensors for over a century.
-- Photosynthesis happens in chloroplasts, and respiration happens in mitochondria. *How we know:* Under a microscope, chloroplasts are seen full of chlorophyll. Scientists have broken cells open and separated the two kinds of parts, and found that each does its own job.
-- Dissolved oxygen in a pond rises through the day and falls through the night, with its lowest point near dawn. *How we know:* Fish farmers and scientists measure the oxygen in ponds with sensors. The same pattern appears in ponds all over the world.
-- The speed of photosynthesis is set by light, carbon dioxide and temperature, and the slowest of these is the limit. *How we know:* Researchers put a leaf in a chamber and change one factor at a time. Each time, photosynthesis speeds up and then levels off, because another factor has become the limit.
-- Sugarcane, maize and other C4 plants, and pineapples, cactuses and other CAM plants, have extra steps that help them in hot or dry places. *How we know:* Scientists have followed radioactive carbon into these plants and found different first products. The leaf structure of these plants also looks different under the microscope.
-- Coal, oil and natural gas come from the bodies of ancient plants and plankton. *How we know:* Coal often contains the imprints of ferns and tree trunks. Oil contains chemicals that match those made by living things, and its carbon has the chemical signature of photosynthesis.
-- The amount of carbon dioxide in the air rises and falls a little each year as the northern land plants grow and die back, and it has been climbing steadily since 1958. *How we know:* Charles David Keeling's measurements on a mountain in Hawaii, and many measurements since from stations around the world, show the same pattern.
-- Too many nutrients in water can cause algae blooms that lead to low oxygen and fish deaths. *How we know:* Fish deaths and dead zones have been tracked to fertiliser and sewage flowing into rivers and lakes, and the zones shrink when the flow is reduced.
+- Plants, algae and cyanobacteria do both photosynthesis and respiration, and light decides which one is bigger. *How we know:* A plant closed in a jar takes up carbon dioxide in the light and gives it out in the dark. People have measured this with many kinds of plants for well over a hundred years.
+- Photosynthesis happens in chloroplasts, and most of respiration happens in mitochondria. *How we know:* Scientists have opened cells, separated the two parts and tested them. Chloroplasts make oxygen in the light, and mitochondria use it.
+- The oxygen in a pond goes up in the day and down at night, and is lowest just before sunrise. *How we know:* Fish farmers and scientists measure it with oxygen meters, and they find this in ponds in every part of the world.
+- Light, carbon dioxide and warmth set the speed of photosynthesis, and the one there is least of holds the others back. *How we know:* Scientists put a leaf in a small box and change one thing at a time. Photosynthesis gets faster and then stays the same, until they change something else.
+- Sugarcane, maize and other C4 plants, and pineapples, cactuses and other CAM plants, have extra steps that help them in hot or dry places. *How we know:* When these plants were given marked carbon atoms, the first thing they made from them was different from what rice makes. Their leaves look different under a microscope too.
+- Coal, oil and natural gas were made from plants and tiny sea creatures who lived millions of years ago. *How we know:* Coal often has prints of leaves and bark in it, and oil has chemicals in it that only living beings make.
+- The carbon dioxide in the air goes down and up a little each year, and the whole line has been climbing since measuring began in 1958. *How we know:* Charles David Keeling started measuring on a mountain in Hawaii in 1958. Stations all over the world now find the same.
+- Too many minerals in the water can cause algae blooms, and then the oxygen can run out and fish can die. *How we know:* Scientists added minerals to one half of a lake and not to the other, and only that half turned green. Where less fertiliser and dirty water flow in, blooms get smaller.
 
 ## How we found out
-**Theodor Wilhelm Engelmann, a German scientist who worked in Utrecht (1843 to 1909), 1882.** By the 1840s, people knew that green leaves give out oxygen in light. But which light works best? John William Draper reported that yellow light, which looks the brightest to our eyes, was the most effective. In 1882, a German scientist named Theodor Engelmann, who worked in Utrecht in the Netherlands, found a clever way to test this. He knew that some bacteria swim to where there is oxygen. He laid a long green thread of algae on a slide with these bacteria. Then he used a prism to throw a rainbow across the thread. The bacteria gathered in thick crowds at the red and the blue ends, and hardly any in the green. So red and blue light made the most oxygen, and yellow-green made little. Draper's idea was wrong. Our eyes like yellow-green, but chlorophyll does not. The bacteria had been used as tiny living meters.  
-*What people believed before:* Draper and others reported that yellow light, the brightest to our eyes, was best for photosynthesis. Engelmann showed that red and blue light make the most oxygen, and green and yellow the least.
+**Theodor Wilhelm Engelmann, a German scientist who worked in Utrecht (1843 to 1909), 1882.** In the 1840s people already knew that green leaves give out oxygen in the light. But which colour of light works best? John William Draper tested leaves in different colours and reported that it was yellow, which is also one of the brightest colours to our eyes. Most people believed him. Then in 1882 Theodor Engelmann, a German scientist working in Utrecht in the Netherlands, tried something new. He knew that some bacteria swim to wherever there is oxygen. So he put a long green thread of algae on a glass slide, with these bacteria around it, and used a prism (a piece of glass that spreads white light into its colours) to make a tiny rainbow fall along the thread. He looked through his microscope. The bacteria were crowding around the red part and the blue part, and there were only a few at the green. So the algae gave out the most oxygen in red and in blue light. He had no machine that could measure such tiny amounts of oxygen, so he let the bacteria show him.  
+*What people believed before:* Draper and others thought that yellow light, which looks so bright to us, was the best for photosynthesis. Engelmann found that green algae make the most oxygen in red and in blue light.
 
 ## Challenging perspectives
 - **Plants take in carbon dioxide and give out oxygen, and animals do the opposite.** (A rule taught in many schools and books for a long time; *rejected*)  
-  For: In daylight, a green plant takes in much more carbon dioxide than they give out, and gives out more oxygen than they take in.  
-  Against: A plant's cells breathe in oxygen and breathe out carbon dioxide all the time. At night, the plant does only that. The plant is a net giver of oxygen only while the light is strong enough. Some animals, such as corals and sea slugs, even have photosynthesis going on inside them, some with the help of algae.
+  For: In the daylight a green plant takes in much more carbon dioxide than the plant gives out, and gives out more oxygen than the plant takes in.  
+  Against: Every cell of a plant uses oxygen and gives out carbon dioxide all the time, and at night that's all a plant does. And some animals have photosynthesis going on inside them. Corals have algae living in their bodies, and some sea slugs keep the chloroplasts of the algae they eat.
 - **A pond with more plants always has more oxygen for the fish.** (A common belief among people who keep fish; *rejected*)  
-  For: Plants make oxygen in the day, so a pond with more plants is full of oxygen in the afternoon.  
-  Against: At night the plants use oxygen too, and a thick growth can use more than the pond can supply. Dense plants and algae are often the reason the oxygen is lowest at dawn. The balance between making and using oxygen matters more than the number of plants.
+  For: Plants make oxygen in the day, so a pond with more plants has a lot of it in the afternoon.  
+  Against: At night the plants use oxygen too. If there are very many plants and algae, they can use up so much that the fish are in trouble by the morning. So what matters is how much is made and how much is used, and not only how many plants there are.
 - **Photosynthesis happens only in leaves.** (A simple answer from many school books; *rejected*)  
-  For: Leaves are flat, wide and full of chloroplasts, so most of the photosynthesis on a typical plant happens in them.  
-  Against: Green stems do photosynthesis, and so do green fruits and the green outer layer of many young trunks. A cactus has spines in place of leaves and does all of the photosynthesis in the stem. Algae and cyanobacteria have no leaves at all.
-- **Yellow light works best for photosynthesis, because it is the brightest part of the rainbow to our eyes.** (John William Draper, an English-American scientist, reported something like this in the 1840s.; *rejected*)  
-  For: To our eyes, yellow and green are the brightest colours, so it seemed natural that the plant would use them best.  
-  Against: In 1882, Theodor Engelmann showed that a green alga makes the most oxygen in red and in blue light, and the least in green. A plant's chlorophyll does not see colours the way our eyes do.
+  For: On most plants, nearly all the photosynthesis does happen in the leaves, because they are wide and thin and full of chloroplasts.  
+  Against: Green stems do it too, and so do unripe green fruits and the green layer under the bark of young branches. Most cactuses have spines and no flat leaves, and do it all in the stem. Algae and cyanobacteria have no leaves at all.
+- **Yellow light is the best for photosynthesis.** (John William Draper, a scientist who was born in England and worked in America, reported this in the 1840s.; *rejected*)  
+  For: Yellow and green look the brightest to our eyes, so it seemed natural that plants would use them best.  
+  Against: In 1882 Theodor Engelmann showed that green algae make the most oxygen in red and in blue light. What looks bright to our eyes is not the same as what chlorophyll takes in.
 - **Coal is made from dead dinosaurs.** (A common idea in children's books and in conversation; *rejected*)  
-  For: Coal and dinosaurs both come from the distant past, and both are found buried in rock.  
-  Against: Most coal formed from swamp plants about 300 million years ago. The first dinosaurs came many millions of years later. Oil comes mostly from tiny sea plants and animals, not from big land animals.
+  For: Coal and dinosaurs are both very old, and both are found in the ground.  
+  Against: Most of the big coal swamps grew about 300 million years ago, and the first dinosaurs came more than 50 million years after that. Oil was made mostly from tiny living beings in the sea.
 - **Photorespiration is only a waste, and crops would be better without it.** (Many plant scientists, but not all; *debated*)  
-  For: It costs the plant energy and carbon, and plants with ways around it, such as sugarcane, grow very fast in heat.  
-  Against: The process also removes a harmful by-product and makes useful building blocks. Plants that cannot do it at all die in normal air.
+  For: It costs the plant energy and carbon. Plants with a way around it, such as sugarcane, grow very fast in the heat.  
+  Against: It also gets rid of something harmful and makes useful building blocks. Plants who can't do it at all become ill in ordinary air, and many of them die.
 
 ## Roots
-We have followed oxygen and carbon dioxide through jars, ponds, sugarcane and coal. Now we ask what this tells us about who gives and who takes, when all living things share the same air.
+You've followed oxygen and carbon dioxide through jars, leaves, a pond and coal. Now let's ask who gives and who takes, when all of us share the same air.
 
-**Deep truth.** In the Breath Colours test, leaves made the cabbage water bluer in the light and pinker in the dark. In light they used up more carbon dioxide than they made. In the dark they only made it. So a plant is not simply a giver of oxygen, because every living cell takes in and gives out.  
-*Habit it breaks:* We sort living things into givers and takers: plants give us air, and we and the other animals take it. That sorting leaves out that a plant also breathes in oxygen and breathes out carbon dioxide, all day and all night.  
-*Evidence:* In the Breath Colours test, the jar with leaves in the light ended bluer than the jar with no leaves, and the jar with leaves in the dark ended pinker. The jars, the water and the breath were the same. Only the light was different. If your own results differ, write them down as they are and try again with more leaves.
+**Deep truth.** In the light, a water plant takes more carbon dioxide out of the water than the plant puts in. In the dark the same plant only puts it in. So is a plant a giver of oxygen? In the day, yes, and at night, no. Every living cell takes in and gives out, and that's true of the plant, of the fish and of you.  
+*Habit it breaks:* We like to put living beings into two groups, givers and takers. Plants give us air, we say, and animals take it. But then we forget that plants take in oxygen too, all day and all night, and that the carbon dioxide we breathe out is what they make sugar from.  
+*Evidence:* You can see it in the cabbage water test. The jar with a plant in the light usually gets bluer than the jar with no plant, and the one with a plant in the dark gets pinker. Everything else is the same for both plants, except the light. If yours came out differently, write down what you saw and try it again with more plant.
 
-- *who am i:* You breathe out carbon dioxide that a leaf may take in tomorrow. The leaf gives out oxygen that you may breathe in. You and the plants keep passing the same air back and forth.
-- *what is life:* Every living being, from a cyanobacterium to a fish to a banyan tree, takes in and gives out all the time. Life is a flow of matter and energy, and no living being is only a giver or only a taker.
-- *what is this world:* The air is shared by all of us. A carbon atom can be in a leaf, a grain, a child's breath and the sky in turn. The carbon dioxide in the whole Earth's air falls and rises once a year with the leaves of the north.
+- *who am i:* You are somebody who takes in oxygen and gives out carbon dioxide with every breath. Some of the oxygen in you now came out of algae in the sea and leaves on land, and a leaf may take in the carbon you breathe out. So where do you end and where does the air begin?
+- *what is life:* Cyanobacteria, fish, mushrooms, banyan trees and humans all take in food and gases and give something out, all the time. Nobody alive only gives, and nobody only takes. If this going in and out stops for long, life stops.
+- *what is this world:* There is one air for all of us. The same carbon atom can be in a leaf, in a grain of rice, in a child and then in the sky. When the forests of the north grow in summer, the air over India changes a tiny bit too.
 
-A pond at dawn shows that the same plants that fill the water with oxygen by day use it up at night. The only difference is the light. Plants and animals are not two teams, with one giving and one taking. Both belong to the same flow of carbon and oxygen, and what one gives out, another takes in. Sorting living things into givers and takers is our habit. The pond, the jars of cabbage water and the carbon cycle all show one flow that every living thing is part of. Light only decides which way the balance tips at that moment.
+The plants who fill a pond with oxygen in the day use it up at night, and only the light is different. So plants and animals aren't two teams, with one giving and the other taking. What one gives out, another takes in, and the same carbon and oxygen go round through all of them. 'Giver' and 'taker' are names we made up, and they fit only for a while, as long as the light stays the way it is.
 
-- **Bhagavad Gita 3.14 to 3.16:** “अन्नाद्भवन्ति भूतानि पर्जन्यादन्नसम्भवः। / यज्ञाद्भवति पर्जन्यो यज्ञः कर्मसमुद्भवः।। / कर्म ब्रह्मोद्भवं विद्धि ब्रह्माक्षरसमुद्भवम्। / तस्मात्सर्वगतं ब्रह्म नित्यं यज्ञे प्रतिष्ठितम्।। / एवं प्रवर्तितं चक्रं नानुवर्तयतीह यः। / अघायुरिन्द्रियारामो मोघं पार्थ स जीवति।।” Beings live on food, food comes from rain, and everything gives back to keep the great wheel turning. The Gita says that someone who only takes from the wheel and does not help it turn lives in vain. (The carbon cycle is a wheel like this. A leaf takes carbon dioxide from the air, and an animal gives carbon dioxide back. Nothing in the wheel only takes.)
-- **Thirukkural 12, Thiruvalluvar:** “துப்பார்க்குத் துப்பாய துப்பாக்கித் துப்பார்க்குத் / துப்பாய தூஉம் மழை.” Thiruvalluvar, the Tamil poet, wrote that rain makes the food for those who eat, and the rain is also itself a part of the food. (Water falls as rain, rises in a leaf, and goes back into the air. The rain is both what feeds the plant and a part of the plant.)
-- Science (settled): Plants and algae both photosynthesise and respire, and the light decides whether the plant gives out or takes in oxygen overall.
-- Science (debated): Whether photorespiration is mainly a waste or has real uses is still argued about.
-- Science (open): Whether rice can be given a carbon dioxide pump like sugarcane's is unknown.
-- Other view, Many ecologists: Saying that the Earth breathes is only a picture. The yearly fall and rise in carbon dioxide is the total of countless separate plants, microbes and animals, not one body that breathes. Calling it breath can help us imagine it, but there is no single breather.
-- Practice, Take turns with a leaf (3 min): Sit near a plant, or look at a picture of a leaf. Breathe in slowly for four counts. Breathe out for six counts, towards the leaf. Do this five times. Imagine your breath out becoming part of the leaf.
+- **Bhagavad Gita 3.14 to 3.16:** “अन्नाद्भवन्ति भूतानि पर्जन्यादन्नसम्भवः। / यज्ञाद्भवति पर्जन्यो यज्ञः कर्मसमुद्भवः।। / कर्म ब्रह्मोद्भवं विद्धि ब्रह्माक्षरसमुद्भवम्। / तस्मात्सर्वगतं ब्रह्म नित्यं यज्ञे प्रतिष्ठितम्।। / एवं प्रवर्तितं चक्रं नानुवर्तयतीह यः। / अघायुरिन्द्रियारामो मोघं पार्थ स जीवति।।” Living beings live on food, and food comes from rain. In these verses, all who live are part of one turning wheel, where each gives something back. Krishna says that somebody who only takes from the wheel and doesn't help to turn it lives in vain. (The carbon cycle turns a bit like that wheel. Leaves take carbon dioxide from the air, and animals, fungi and bacteria give it back. The verses are about how people should live, and not about carbon, so this is only a likeness.)
+- **Thirukkural 12, Thiruvalluvar:** “துப்பார்க்குத் துப்பாய துப்பாக்கித் துப்பார்க்குத் / துப்பாய தூஉம் மழை.” The Tamil poet Thiruvalluvar wrote that rain makes good food for those who eat, and that the rain itself is also their food, because they drink it. (Water from the rain goes up through the roots into a leaf. Some of it is split to make sugar, and much of it goes out through the stomata into the air, and can fall as rain again.)
+- Science (settled): Plants and algae do both photosynthesis and respiration, and the light decides whether they give out or take in oxygen overall.
+- Science (debated): Scientists still argue about whether photorespiration is mostly a waste or also useful.
+- Science (open): Nobody knows yet whether rice can be given a carbon dioxide pump like the one in sugarcane.
+- Other view, Many ecologists: People say that the Earth breathes, because the carbon dioxide in the air goes down and up each year. But there is no one big body that breathes. It is what countless plants, fungi, bacteria and animals do, all added up. The word 'breathing' helps us imagine it, as long as we remember that it's a comparison.
+- Practice, Breathe with a leaf (3 min): Sit near a plant, or at a window where you can see a tree. Breathe in slowly and count to 4, then breathe out slowly and count to 6. Do it five times. Think about where the air you breathe out could go.
 - Ask: When you breathe out near a plant, who is giving and who is taking?
-- Ask: If a plant both makes and uses oxygen, is a plant a giver or a taker? And what about a fish?
-- Ask: The carbon atoms in your body have been in air, in plants and in other animals. Are they yours?
+- Ask: Is a plant a giver or a taker? And a fish? And you?
+- Ask: The carbon atoms in your body have been in the air, in plants and in other animals. Are they yours?
 
 ## Deep and big questions
-- *deep:* A plant makes food and spends food at the same time. Is a plant a maker, a spender or both? And what about you? (hint: Think about the money that comes in and the money that goes out in a home. Can a person be a maker and a spender?)
-- *deep:* Fish gasp at dawn in a pond full of oxygen-makers. What does that tell us about the idea that more of a good thing is always better? (hint: Think of how the oxygen in a pond rises by day and falls by night, and of the thick green bloom that blocks light and then rots.)
-- *big:* A carbon atom in your breath could have been in a tree, a mango, the air that dinosaurs breathed, or a fern in a swamp. Are the atoms in your body really yours? (hint: How long have you held on to the atoms you ate last year? Where did they go?)
-- *big:* When we burn petrol, we are using sunlight from 300 million years ago. Who owns that sunlight? (hint: Think about who will be here in 300 million years. Think about the plants that caught it.)
-- *big:* In 1882, Theodor Engelmann used tiny bacteria as his instrument to find where a green alga made the most oxygen, because the bacteria gather where there is oxygen. What other living things could we use as instruments instead of machines? (hint: Think of a canary in a mine, or ants that find sugar. Is a living instrument easier to trust or harder?)
-- *deep:* Sugarcane and pineapple found two different ways to beat the heat. Does a problem have only one right solution? (hint: Sugarcane pumps carbon dioxide to where it is needed. Pineapple opens the stomata at night. Are both good?)
-- *big:* The Earth breathes in and out once a year, and we can see it from space. Is a planet something alive? (hint: What would you need to see in a planet to say that it is alive? Do you see that in the carbon cycle?)
-- *deep:* Photorespiration looks like a mistake, but it may do a useful job. How can we tell whether something in nature is a mistake or a good design? (hint: Think about what we would have to know before we could decide. Who decides what a mistake is?)
-- *big:* Janaki Ammal bred sugarcane in India. Kamala Sohonie studied how plant cells get energy from food. Penny Chisholm found tiny sea bacteria that do photosynthesis. All three did important science on plants and other photosynthesisers. Why do we often learn the names of only a few scientists? (hint: Think about who gets into books, who gets prizes and who gets asked.)
+- *deep:* A plant makes food and uses food at the same time. Would you call a plant a maker, a user or both? And what about you? (hint: Think of what you make in a day, and what you use.)
+- *deep:* Fish gulp in the morning in a pond full of plants who make oxygen. Is more of a good thing always better? (hint: Think of the thick green pond in the day and at night. Can you find something else that is good until there is too much of it?)
+- *big:* A carbon atom in your breath may have been in a mango, in a tree, or in the air that dinosaurs breathed. Are the atoms in your body really yours? (hint: Where are the atoms of the food you ate last year? How long did you have them?)
+- *big:* When we burn petrol, we use sunlight that was caught millions of years ago. Who does it belong to? (hint: Think of the living beings who caught it, the people who dig it up, and the children who will be born a hundred years from now.)
+- *big:* Theodor Engelmann used bacteria to find out where algae make oxygen, because these bacteria swim towards it. Which other living beings can tell us something that we can't see ourselves? (hint: Ants find sugar, and dogs smell things we can't. Would you trust them more than a machine, or less? And did anyone ask them?)
+- *deep:* Sugarcane and pineapple have two different ways of managing in the heat. Does a problem have only one right answer? (hint: Sugarcane pumps carbon dioxide inwards, and pineapple opens the stomata at night. Is one of them better, or does it depend on where the plant lives?)
+- *big:* The carbon dioxide in the whole Earth's air goes down and up once a year, a bit like breathing. Is the Earth alive? (hint: What would you need to see before you called somebody alive? Does the Earth do any of that?)
+- *deep:* When rubisco picks up oxygen, it looks like a mistake, but it may be useful as well. How can we tell whether something in nature is a mistake? (hint: Who is it a mistake for? What would you have to know before you could say so?)
+- *big:* Janaki Ammal studied sugarcane in Coimbatore. Kamala Sohonie found out how plant cells use oxygen to get energy. Penny Chisholm found out about some of the tiniest living beings who do photosynthesis, in the sea. Why do most of us learn the names of only a few scientists? (hint: Who gets to study? Who writes the books, and who gets the prizes?)
 
 ## Story: The Pond at Dawn
-*Anjana, her family, Beena Miss and the village are made up. The science in the story is real. In ponds, the oxygen in the water is usually lowest just before sunrise, and fish do come up to the surface and gulp then. Fish farmers do splash or churn the water, and feed less, to help. A real pond is harder to read than this one, and a farmer would also check the water with a meter.*
+*Anjana, her family, Beena Miss and the village are made up, but the science is real. In real ponds too, the oxygen is usually lowest just before sunrise, and fish come up and gulp. Fish farmers splash or stir the water and feed less. They also check the water with a meter, because fish can gulp for other reasons, such as sick gills or something harmful in the water.*
 
-Anjana lived in a village near Kumarakom in Kerala, where the backwaters spread out like green cloth. Behind her grandfather's house was a fish pond, a square of dark water with coconut palms around it. In the pond swam karimeen, the pearlspot fish that Kerala is proud of.
+Anjana lived in a village near Kumarakom in Kerala, where there is water everywhere, lakes and canals and ponds. Behind her grandfather's house was a fish pond with coconut palms around it. The fish in it were karimeen, the pearlspot fish that people in Kerala love.
 
-Every morning before school, Anjana carried a steel tumbler of rice bran to the pond and scattered it on the water. Her grandfather, Appooppan, stood beside her with his arms folded and counted the fish by their ripples. He was always right.
+Every morning before school, Anjana took a steel tumbler of rice bran to the pond and threw it on the water. Her grandfather, whom she called Appooppan, stood beside her with his arms folded and counted the fish by their ripples. He was always right.
 
-It was the monsoon, and for four days the sky had been grey. The rain came and went. The sun never really showed its face.
+It was the monsoon, and for four days the sky had been grey. The rain came and went, and nobody had seen the sun.
 
-On the fifth morning, Anjana woke before dawn to the sound of Appooppan banging a pot. She ran outside in her nightdress. In the grey light, she saw something she had never seen before. All the karimeen were at the top of the pond. Their mouths opened and closed at the surface. Gulp, gulp, gulp.
+On the fifth morning, before it was light, Anjana woke up because Appooppan was banging a pot. She ran outside in her nightdress. All the karimeen were at the top of the pond, with their mouths opening and closing at the surface. Gulp, gulp, gulp. She had never seen them do that.
 
-'They cannot breathe,' said Appooppan. His voice shook. 'The pond has turned against us. Mathew's pond went like this last year. Every fish.'
+'They can't breathe,' said Appooppan, and his voice shook. 'Mathew's pond went like this last year. He lost every fish.'
 
-Her uncle Gopan arrived on his bicycle, still wiping sleep from his eyes. 'It is the new feed,' he said. 'Or the water. We should drain the pond and fill it fresh. Or buy the white powder from the shop in Kottayam, which people sprinkle in a pond to clean the water.' Appooppan nodded slowly at both ideas, which made Anjana nervous.
+Her uncle Gopan came on his bicycle, still rubbing his eyes. 'It's the new feed,' he said. 'Or the water has gone bad. We should drain the pond and fill it again. Or buy that white powder from the shop in Kottayam, the one people put in ponds.' Appooppan nodded at both ideas, and that made Anjana worried, because he didn't look sure about either.
 
-Anjana looked at the water. It was thick and green, much greener than last month. 'But Appooppan,' she said, 'a green pond is full of plants. Plants make oxygen. Beena Miss said so.'
+Anjana looked at the water. It was thick and green, much greener than last month. 'But Appooppan,' she said, 'this pond is full of green things. Beena Miss said green things make oxygen. So why can't the fish breathe?'
 
-Gopan laughed. 'Plants make oxygen, kutty, and the fish are choking. Which is it?' It was a fair question. Anjana did not know the answer. She stood very still, the way she did when a sum would not come.
+Gopan laughed. 'They make oxygen, kutty, and the fish are choking. Which is it?' It was a fair question, and Anjana didn't know the answer. She stood very still, the way she did when a sum wouldn't come out.
 
-Then she remembered another thing that Beena Miss had said. 'A plant makes oxygen only while the sun shines on it,' Miss had said. 'But a plant uses oxygen all the time, day and night, just like you. A plant sleeps and still breathes.' The whole class had giggled. Beena Miss had also shown them jars of cabbage water. The water with leaves in the dark had turned pinker overnight, because the leaves had given out carbon dioxide.
+Then she remembered something else Beena Miss had said. 'A plant makes oxygen only when there's light. But a plant uses oxygen all the time, day and night, just like you.' The whole class had giggled at the idea of a plant breathing in bed. So Beena Miss had shown them two jars of cabbage water with leaves in them, and the one that had been in the dark all night had turned pinker. The leaves in it had given out carbon dioxide, the same as people do.
 
-The sun finally came out a little after nine, a pale spot behind the cloud. By ten, the fish had sunk back down. By noon they were swimming in slow circles, as calm as ever. Appooppan went inside to eat, looking puzzled.
+The sun came out a little after nine, a pale spot behind the clouds. By ten the fish had gone back down, and by noon they were swimming in slow circles as if nothing had happened. Appooppan went in to eat, looking puzzled.
 
-Anjana stayed at the pond. She watched the fish. She thought about how the trouble came only at dawn, and was gone by noon. The pond had not changed during the night. The fish had not changed. The only thing that changed was the light.
+Anjana stayed at the pond and thought. The trouble had come before sunrise and gone by noon. The water was the same water. The fish were the same fish. So what had changed between the night and the day? Only the light.
 
-That evening, she found a blank page at the back of her notebook and drew a long line. On the left she wrote the night. On the right she wrote the day. She drew the green things in the pond making oxygen on the day side. On the night side she drew nothing, and then she drew arrows going the other way. Everything in the pond was using oxygen all night. The fish, the green things, the mud, even the old rice bran at the bottom.
+That evening she found an empty page at the back of her notebook and drew a line down the middle. One side was for the day, and there she drew green arrows for the oxygen that the green things made. On the night side she couldn't draw any of those. But then she drew arrows for everybody who was using oxygen, and there were a lot: the fish, the green things themselves, and all the tiny creatures in the mud who were rotting the old rice bran at the bottom.
 
-'Appooppan,' she said at supper, 'I think I know. In the night, nobody in the pond is making oxygen, but everybody is using it. It keeps going down and down until the sun comes up. After four dull days, the green things made only a little in the daytime. So tonight there will be even less. It is worst just before sunrise. That is when the fish came up.'
+'Appooppan,' she said at supper, 'I think I know. At night nobody in the pond is making oxygen, but everybody is using it. So it goes down and down until the sun comes up, and it's worst just before that. That's when the fish came up. And after four dark days, the green things had made only a little in the daytime, so the night started with less.'
 
-Gopan scratched his head. 'Where did you get that?' 'From a jar at school,' said Anjana. 'And from the fish.' She took a breath. 'We can test it. Tonight we wake at four, and we stir the pond with the old boat paddle until the water foams. Stirring mixes in the air. If I am right, the fish will not come up. If I am wrong, tomorrow we buy your powder.'
+Gopan scratched his head. 'Where did you get all that?' 'From a jar at school,' said Anjana, 'and from the fish.' Then she said, 'We can test it. We wake up at four tonight and stir the pond with the old paddle until the water foams. Stirring mixes air into it. If I'm right, the fish won't come up. If I'm wrong, we'll buy your powder tomorrow.'
 
-It rained all evening. At four, Anjana's mother Sreedevi shook everyone awake, and carried a torch out to the pond. Appooppan, Gopan and Anjana took turns with the paddle. Frogs sang in the dark. Leela Chechi from next door came over in her raincoat to see what the noise was, and stayed to hold the lamp.
+It rained all evening. At four, Anjana's mother Sreedevi shook everyone awake and took a torch out to the pond. Appooppan, Gopan and Anjana took turns with the paddle while the frogs went on croaking. Leela Chechi from next door came over in her raincoat to see what the noise was, and stayed to hold the lamp.
 
-At five, Anjana counted the fish at the surface with the lamp. There were only three, and they were gulping slowly. Yesterday there had been all of them. 'No feed today,' she said. 'Food that nobody eats rots, and rotting uses oxygen too.' Nobody argued.
+At five, Anjana counted the fish at the surface. There were only three, and they were gulping slowly. The day before, all of them had been there. 'And no feed today,' she said. 'Food that nobody eats rots, and that uses up oxygen too.' Nobody argued.
 
-By nine, the sun had come out for real. Appooppan stood at the edge of the pond and counted the ripples. 'All here,' he said at last. He did not say anything about powder. Then he said, very quietly, 'Four grey days and I thought the pond was cursed. It was only short of light.'
+By nine the sun was properly out. Appooppan stood at the edge of the pond and counted the ripples. 'All here,' he said at last. He didn't say anything about the powder. 'And I thought something was wrong with the water,' he said after a while. 'They only needed some light.'
 
-Gopan handed Anjana the paddle. 'You have the night shift,' he said, 'if the clouds come back.'
+Gopan gave Anjana the paddle. 'You're in charge of the night shift,' he said, 'if the clouds come back.'
 
-A week later, the sun was strong at noon, and Anjana sat on a stone by the pond. Near the edge, silver beads of bubbles clung to the green threads in the water. Each one was a small breath, rising into the water. Above her, a coconut palm was using the air. Below her, the pond was too. She breathed out slowly. 'Share it,' she said to both.
+A week later the sun was strong, and Anjana sat on a stone by the pond at noon. Near the edge, little silver bubbles were sticking to the green threads in the water, and now and then one came loose and went up. She knew what was in them. She also knew that tonight the same green threads would be taking oxygen back out of the water, so before she went in, she checked that the paddle was where she'd left it.
 
-**For the parent:** For the parent: plants and algae make oxygen only in light, but they use oxygen all the time, like every living thing. In a pond, nothing makes oxygen at night while everything uses it, so the oxygen is lowest just before sunrise. After cloudy days, the green things have made less to begin with, so the dawn is worse. Stirring the water mixes in air from above. Feeding less leaves less food to rot.
+**For the parent:** For the parent: plants and algae make oxygen only in light, but they use oxygen all the time, like every other living being in the pond. At night nobody makes any and everybody uses it, so there is least just before sunrise. After cloudy days it is worse, because less was made in the day. Stirring mixes air into the water, and feeding less means less food rots.
 
-- Ask: In a pond full of green plants, why can the oxygen still run low just before sunrise?
-- Ask: Why would three cloudy days in a row make a pond more dangerous for fish than three sunny days?
-- Ask: How could you test, without a meter, whether the fish gulp because of a shortage of oxygen?
-- Ask: A fish farmer wakes at night to run a machine that stirs the water. Why at night, and not at noon?
-- Ask: If a plant uses oxygen all the time, how can a plant still be called a maker of oxygen?
+- Ask: The pond was full of green plants. So why did the oxygen run low just before sunrise?
+- Ask: Why were four cloudy days worse for the fish than four sunny ones would have been?
+- Ask: Anjana's test had two possible results. What would she have thought if all the fish had come up again?
+- Ask: Some fish farmers wake up at night to run a machine that stirs the water. Why at night, and not at noon?
+- Ask: Gopan said it was the feed, and he wasn't completely wrong. What does leftover food do to a pond?
 
 ## Games
 ### g1 · Dawn Patrol: keep the pond alive for six days (25 min)
-- **rules:** Everyone plays on one team against the pond. The team starts with 8 oxygen, 2 plants and 3 fish in the pond.; The game lasts 6 days. Each day has four parts, in this order: choose an action, turn over a weather card, take away oxygen for the night, and check the pond at dawn.; Choose one action: ADD A PLANT (up to 4 plants), ADD A FISH (up to 5 fish), STIR AT NIGHT (add 2 oxygen during the night), or REST.; Turn over a weather card and follow it. Add oxygen to the pond for the day. Do all the adding and taking away for the day first, then drop any oxygen above 12. The pond can never hold more than 12 oxygen.; At night, take away 1 oxygen for every plant and 1 oxygen for every fish. Plants use oxygen at night because they respire all the time and there is no light.; If you chose STIR AT NIGHT, add the 2 oxygen before you take any away.; If the pond does not have enough oxygen for the night, take away all that is left. Then, at dawn, one fish dies for every oxygen that could not be taken away.; The weather cards are used once each. After 6 days, you win if at least 2 fish are alive. For a harder game, you must also have at least 4 oxygen left.; Playing alone, you make every choice yourself and keep the pond diary. Playing with others, you must agree on each action before you turn over the card.
-- **Printable cards: 12 weather cards: the weather and its effect on the front, and why it happens on the back:** BRIGHT SUNNY DAY. Each plant adds 2 oxygen. (back: Strong light makes photosynthesis fast. Plants and algae make a lot of oxygen.); BRIGHT SUNNY DAY. Each plant adds 2 oxygen. (back: Strong light makes photosynthesis fast. Plants and algae make a lot of oxygen.); BRIGHT SUNNY DAY. Each plant adds 2 oxygen. (back: Strong light makes photosynthesis fast. Plants and algae make a lot of oxygen.); BRIGHT SUNNY DAY. Each plant adds 2 oxygen. (back: Strong light makes photosynthesis fast. Plants and algae make a lot of oxygen.); CLOUDY DAY. Each plant adds only 1 oxygen. (back: Dim light slows photosynthesis. The plants make less oxygen than on a sunny day.); CLOUDY DAY. Each plant adds only 1 oxygen. (back: Dim light slows photosynthesis. The plants make less oxygen than on a sunny day.); CLOUDY DAY. Each plant adds only 1 oxygen. (back: Dim light slows photosynthesis. The plants make less oxygen than on a sunny day.); DARK RAINY DAY. The whole pond adds just 1 oxygen, however many plants it has. (back: Light is so dim that the plants are close to their compensation point, which is the light where they make only as much sugar as they use. They make very little oxygen.); HOT SUNNY DAY. Each plant adds 2 oxygen, but at the end of the day take away 3 oxygen. (back: Photosynthesis is fast, but warm water cannot hold as much oxygen, so some escapes into the air.); HOT SUNNY DAY. Each plant adds 2 oxygen, but at the end of the day take away 3 oxygen. (back: Photosynthesis is fast, but warm water cannot hold as much oxygen, so some escapes into the air.); WINDY SUNNY DAY. Each plant adds 2 oxygen, and the wind mixes in 2 more. (back: Wind ripples the surface and mixes air into the water, so more oxygen dissolves.); WINDY CLOUDY DAY. Each plant adds 1 oxygen, and the wind mixes in 2 more. (back: Light is weak, but the wind helps by mixing air into the water.)
+- **rules:** You all play together against the pond. Each blue square is 1 oxygen in the water. Start with 8 oxygen, 2 plants and 3 fish.; You win if at least 2 fish are alive after 6 days.; Each day has four parts: choose what to do, turn over a weather card, take away oxygen for the night, and look at the pond in the morning.; First choose ONE thing to do: ADD A PLANT (you can have up to 4), ADD A FISH (up to 5), STIR AT NIGHT, or REST.; Then turn over a weather card and do what it says. 'Each plant adds 2' means that 3 plants add 6. The pond can hold only 12 oxygen, so after all the adding and taking away for the day, remove anything above 12.; Now it's night. If you chose STIR AT NIGHT, first add 2 oxygen. Then take away 1 oxygen for every plant and 1 for every fish, because plants use oxygen too, and at night they don't make any.; If there isn't enough oxygen, take away all there is. In the morning, one fish dies for every oxygen that was missing.; Each weather card is used only once. For a harder game, you must also have at least 4 oxygen left at the end.; If you play alone, you decide everything. If you play with others, agree on what to do before you turn over the card.
+- **Printable cards: 12 weather cards: the weather and its effect on the front, and why it happens on the back:** BRIGHT SUNNY DAY. Each plant adds 2 oxygen. (back: In strong light photosynthesis is fast, so the plants and algae make a lot of oxygen.) [picture]; BRIGHT SUNNY DAY. Each plant adds 2 oxygen. (back: In strong light photosynthesis is fast, so the plants and algae make a lot of oxygen.) [picture]; BRIGHT SUNNY DAY. Each plant adds 2 oxygen. (back: In strong light photosynthesis is fast, so the plants and algae make a lot of oxygen.) [picture]; BRIGHT SUNNY DAY. Each plant adds 2 oxygen. (back: In strong light photosynthesis is fast, so the plants and algae make a lot of oxygen.) [picture]; CLOUDY DAY. Each plant adds only 1 oxygen. (back: There is less light, so the plants make less oxygen than on a sunny day.) [picture]; CLOUDY DAY. Each plant adds only 1 oxygen. (back: There is less light, so the plants make less oxygen than on a sunny day.) [picture]; CLOUDY DAY. Each plant adds only 1 oxygen. (back: There is less light, so the plants make less oxygen than on a sunny day.) [picture]; DARK RAINY DAY. The whole pond adds just 1 oxygen, however many plants it has. (back: There is so little light that the plants use nearly all the oxygen they make, and hardly any is left for the fish.); HOT SUNNY DAY. Each plant adds 2 oxygen, but at the end of the day take away 3 oxygen. (back: Photosynthesis is fast, but warm water can't hold as much oxygen, so some goes off into the air.); HOT SUNNY DAY. Each plant adds 2 oxygen, but at the end of the day take away 3 oxygen. (back: Photosynthesis is fast, but warm water can't hold as much oxygen, so some goes off into the air.); WINDY SUNNY DAY. Each plant adds 2 oxygen, and the wind mixes in 2 more. (back: The wind makes ripples and mixes air into the water, so more oxygen gets in.); WINDY CLOUDY DAY. Each plant adds 1 oxygen, and the wind mixes in 2 more. (back: There is less light, but the wind helps by mixing air into the water.)
 - **Printable tokens: Tokens and pond to make at home:** OXYGEN: cut 30 small squares of blue paper, or use 30 blue beads. This is the pond's oxygen supply.; PLANTS: cut 4 small green paper leaves. You start with 2.; FISH: cut 5 small paper fish. You start with 3.; POND: draw a big rectangle on a sheet of paper. The pond holds at most 12 oxygen. If it goes over 12, the extra is lost.
 - **Printable score sheet: Pond diary: write one line for each day:** Day number and the action I chose; Weather card; Oxygen after the day; Oxygen at dawn after the night; Fish left at dawn; What I would do differently next time
 - **s1 (4 min)**  
-  *Parent does:* Use a sheet of paper as the pond, and another as the pond diary. Cut out the tokens. Put in 8 oxygen, 2 plants and 3 fish. Shuffle the weather cards face down.  
-  *Parent says:* This is our pond. It starts with 8 oxygen, 2 plants and 3 fish. We win if at least 2 fish are alive after 6 days.  
-  *Child mode:* Use a sheet of paper as your pond. Put in 8 oxygen, 2 plants and 3 fish.
+  *Parent does:* Cut out the cards and tokens, or use beads or dried beans for oxygen. Put 8 oxygen, 2 plants and 3 fish on the pond, and the weather cards face down. Take another sheet for the pond diary.  
+  *Parent says:* This is our pond. It has 8 oxygen, 2 plants and 3 fish. We win if at least 2 fish are alive after 6 days.  
+  *Child mode:* Draw a big pond on a sheet of paper. Put 8 blue squares in it (each one is 1 oxygen), 2 paper leaves (your plants) and 3 paper fish. Mix the 12 weather cards and put them face down. You have to keep the fish alive for 6 days. You win if at least 2 fish are alive at the end. What do you think will be the biggest danger for them? Write it at the top of your pond diary.
   - Ask: What do you think will be the biggest danger to the fish? (good: Not enough sun.; The night.; Too many fish.)
-  - Note: Do not correct any guess. Write the guess at the top of the pond diary and look at it again at the end. With 2 to 4 players, share the jobs: one turns the weather card, one keeps the oxygen, one keeps plants and fish, one writes the diary. Swap jobs each day. Cards and tokens take about 10 minutes to cut out before the first game; beads or dried beans work for oxygen.
+  - Note: Don't say whether the guess is right. Look at it again at the end. With 2 to 4 players, share the jobs: one turns the cards, one moves the oxygen, one looks after the plants and fish, and one writes the diary. Change jobs every day. Cutting out takes about 10 minutes.
 - **s2 (7 min)**  
-  *Parent does:* Play days 1 and 2. Each day, choose an action, turn over a weather card, take away oxygen for the night and check the pond at dawn.  
-  *Parent says:* Choose one action for today. Then turn over the weather card. Plants add oxygen in the day. At night, plants and fish take oxygen away.  
-  *Child mode:* Choose an action. Turn over a card. Plants add oxygen. At night, plants and fish use oxygen.
+  *Parent does:* Play days 1 and 2 with the four parts in order: choose, weather card, night, morning. Write the oxygen in the diary.  
+  *Parent says:* What shall we do today? Now turn over the card. And now it's night, so who uses oxygen?  
+  *Child mode:* Play day 1. Choose one thing: add a plant, add a fish, stir at night, or rest. Turn over a weather card and do what it says. If each plant adds 2 oxygen and you have 2 plants, put in 4. Then it's night. Take away 1 oxygen for each plant and 1 for each fish. If you chose to stir, put in 2 first. Write in your diary how much oxygen is left. Then play day 2 in the same way.
   - Ask: Why do the plants take oxygen away at night? (good: Plants breathe too.; There is no light, so they cannot make oxygen.; Plants respire all the time.)
-  - Note: A new plant adds oxygen in the day but also uses oxygen at night. Let the child notice this before you say it.
-  - Check: In the game, plants add oxygen in the day and use oxygen at night. Why? → **They make oxygen only in light, and use oxygen all the time**
+  - Tried it? See why: Plants make oxygen only when there is light. But their cells need energy at night too, and to get it they use oxygen, just like the fish.
+  - Note: An example: 2 plants on a sunny day add 4, so 8 becomes 12. At night 2 plants and 3 fish use 5, so 7 are left. A new plant adds oxygen in the day and uses 1 at night. Let your child find that out.
+  - Check: In the game, plants add oxygen in the day and use oxygen at night. Why? → **They make oxygen only in light, and use it all the time**
 - **s3 (7 min)**  
-  *Parent does:* Play days 3 and 4. Look at the oxygen count each dawn and write it in the diary.  
-  *Parent says:* Look at the oxygen at dawn. Is it going up or down? What could you do about it before tonight?  
-  *Child mode:* Count the oxygen at dawn. Is it going up or down?
-  - Ask: On a cloudy day, does adding another plant help? (good: Not much, because the plant adds 1 and uses 1 at night.; It does not help, because the plant uses what it makes.; It makes no difference on a cloudy day.)
-  - Note: On a cloudy day, a plant adds 1 oxygen and uses 1 at night, so they break even and do not help the fish. On a sunny day they add 2 and use 1.
+  *Parent does:* Play days 3 and 4. Before each choice, look at the oxygen in the diary.  
+  *Parent says:* Look at the last three mornings in the diary. What do you think will happen tonight if it's cloudy?  
+  *Child mode:* Play days 3 and 4 in the same way. Each morning, count the oxygen before you choose. Is it going up or down from day to day? If it's going down, what can you do today so that the fish are safe tonight?
+  - Ask: On a cloudy day, does a new plant help the fish? (good: Not really, because the plant adds 1 and uses 1 at night.; Only if the next day is sunny.; Stirring helps more.)
+  - Tried it? See why: On a cloudy day a plant adds 1 oxygen, and at night the same plant uses 1, so nothing is left for the fish. On a sunny day a plant adds 2 and uses 1, and then the fish do get some.
+  - Note: If the oxygen is at 5 or less, adding a fish is risky. Let your child find out.
 - **s4 (5 min)**  
-  *Parent does:* Play days 5 and 6. Count the fish left at the last dawn. Win if at least 2 fish are alive.  
-  *Parent says:* This is the last stretch. Count the fish at the end of day 6. Did the pond make it?  
-  *Child mode:* Play days 5 and 6. Count the fish you have left.
-  - Note: If the pond lost fish, ask which day it went wrong and what the team could have done a day earlier.
+  *Parent does:* Play the last two days and count the fish.  
+  *Parent says:* Two more days. What matters most now?  
+  *Child mode:* Play days 5 and 6. After the last night, count the fish who are alive. If there are 2 or more, you've won. If you lost some fish, look in your diary for the day when it began to go wrong.
+  - Note: The game is meant to be hard, so losing the first time is normal. Ask what you could have done one day earlier.
 - **s5 (4 min)**  
-  *Parent does:* Read the pond diary together. Find the day with the most oxygen and the day with the least.  
-  *Parent says:* Look at your diary. When was the oxygen highest? When was it lowest? What does that tell us about a real pond?  
-  *Child mode:* Look at your diary. When was the oxygen highest? When was it lowest?
-  - Ask: When was the oxygen lowest, and why? (good: At dawn, after the night.; Just before the sun came up, when nothing had made oxygen all night.; After a run of cloudy days.)
-  - Note:  The game is meant to be hard. Adding fish first usually loses, and adding plants early and stirring at night when oxygen is low usually wins. It is fine to lose the first game and play again.
+  *Parent does:* Read the diary together. Find the highest and the lowest numbers and the weather just before them.  
+  *Parent says:* What does our paper pond tell us about a real one?  
+  *Child mode:* Look at your diary. You wrote the oxygen after each day and after each night. When was it usually higher, and when was it lower? On which day was it the lowest of all, and what was the weather like before that? Would you play differently next time?
+  - Ask: When was the oxygen usually lowest, and why? (good: In the morning, after the night.; Nobody made any at night.; After cloudy days.)
+  - Tried it? See why: In a real pond it's the same. The lowest point comes at the end of the night, and it's worse after cloudy days. Our game makes it simpler, because in a real pond the oxygen changes every hour and there are also algae and bacteria using it.
+  - Note: Adding plants early and stirring when the oxygen is low usually works. Adding fish at the start usually loses.
   - Think: A real fish farmer cannot see the oxygen. How could the farmer tell that the pond was running low?
 ### g2 · Who Is Doing What? Photosynthesis, respiration or both (20 min)
-- **rules:** One player is the reader. The reader takes the top card, reads the front aloud, and keeps the back hidden.; Every other player decides what is happening and picks the sun token, the breath token, both, or neither. They keep their tokens hidden against their chest so that nobody can copy.; Everyone shows their tokens at the same time. Then each player who wants a bonus point explains why in one sentence.; The reader reads the back. A player who showed the right tokens scores 1 point. A player who also gave a good reason scores 1 more.; Pass the reader job to the next player after each card. Play all 24 cards, or stop after 12 for a short game.; Playing alone, put the cards in a pile. Choose your tokens before you turn each card over, and score 1 point for each right answer. Try to beat your best score.
-- **Printable cards: 24 situation cards: a living thing and its place on the front, the answer and the reason on the back:** A leaf of a money plant on a sunny windowsill at noon. (back: Both. Photosynthesis is fast, and respiration is running too. Overall, oxygen goes out.); A leaf of a money plant in a dark cupboard at midnight. (back: Respiration only. There is no light, so no photosynthesis.); A root deep in the soil of a pot. (back: Respiration only. A root has no chlorophyll and gets no light. They live on sugar sent down from the leaves.); You, running across the school ground. (back: Respiration only. Your cells are breaking down sugar with oxygen. Humans have no chloroplasts.); A fish in a pond at midnight. (back: Respiration only. The fish uses oxygen from the water through her gills.); Green algae in a pond at two in the afternoon, in strong sun. (back: Both. Photosynthesis is faster than respiration, so the water gains oxygen.); A mushroom growing on an old log. (back: Respiration only. Mushrooms are fungi. They have no chlorophyll and feed on the log.); Moong seeds sprouting in a dark box, pale yellow. (back: Respiration only. The sprouts have not made chlorophyll yet. They spend the food stored in the seed.); A green, raw mango on a branch in the sun. (back: Both. A young green fruit has chlorophyll and does a little photosynthesis, as well as respiration.); A cyanobacterium floating in sunny sea water. (back: Both. Cyanobacteria are tiny living things with chlorophyll. They do photosynthesis and respiration.); A baby sleeping at night. (back: Respiration only. All her cells are using oxygen to release energy.); The green stem of a cactus in bright sun. (back: Both. A cactus has no proper leaves, so the green stem does the photosynthesis.); A potato in a dark sack. (back: Respiration only, and very slow. The potato slowly spends their stored starch.); A bacterium in a heap of rotting leaves. (back: Respiration only. The bacterium uses oxygen to break the leaves down for energy.); A dry chana seed in a packet. (back: Almost nothing. A dry seed respires so slowly that they are nearly asleep. They wake up when they get water.); A leaf under a thick cloud at the end of a rainy afternoon, at the compensation point. (back: Both, and they exactly match. The leaf makes as much sugar as they spend, so there is no gas going in or out overall.); A leaf of red amaranth in the sun. (back: Both. A red leaf still has chlorophyll. Other colours hide the green.); A coral polyp in a sunny sea, with algae living inside her. (back: Both. The algae inside do photosynthesis and share sugar. The coral and the algae both respire.); A marigold petal in the sun. (back: Mostly respiration. A petal has little chlorophyll, so it makes very little sugar.); A chloroplast in a leaf cell in bright light. (back: Photosynthesis. The chloroplast is where light is caught and sugar is built.); A mitochondrion in one of your muscle cells. (back: Respiration. The mitochondrion is where sugar is broken down with oxygen to release energy.); A water plant and a fish in the same jar, with a black cloth over the jar. (back: Respiration only, for both. With no light, the plant makes no oxygen, and they compete with the fish for what is in the water.); A tree sapling in the deep shade of a forest at midday. (back: Both. Light is dim, so photosynthesis is slow. If the light is below the compensation point, the sapling is losing more than they make.); A banana plant at midnight. (back: Respiration only. The banana plant has no light, and uses the sugar they made during the day.)
+- **rules:** Photosynthesis means making sugar with light. Respiration means getting energy out of sugar, using oxygen. The sun token is for photosynthesis and the breath token is for respiration.; One player is the reader. The reader takes the top card and reads the front aloud, and doesn't show the back.; Everybody else thinks: is photosynthesis going on, or respiration, or both, or neither? Hold the sun token, the breath token, both or none against your chest, so nobody can copy you.; On the count of three, all show their tokens. Anyone who wants an extra point says why in one sentence.; The reader reads the back. You get 1 point for the right tokens and 1 more for a good reason.; The next player is the reader for the next card. Play all 24 cards, or 12 for a shorter game. The most points wins.; If you play alone, read the front, choose your tokens, and then turn the card over. You get 1 point for each right one. Try to beat your own score next time.
+- **Printable cards: 24 situation cards: a living thing and its place on the front, the answer and the reason on the back:** A leaf of a money plant on a sunny windowsill at noon. (back: Both. There is plenty of light, so photosynthesis is fast, and the cells are respiring too. Overall, oxygen goes out.); A leaf of a money plant in a dark cupboard at midnight. (back: Only respiration. There's no light, so there's no photosynthesis.); A root deep in the soil of a pot. (back: Only respiration. Roots under the soil aren't green and get no light. They live on sugar sent down from the leaves.); You, running across the school ground. (back: Only respiration. Your cells break down sugar with oxygen to move you. Humans and other animals with no algae inside them have no chloroplasts at work.) [picture]; A fish in a pond at midnight. (back: Only respiration. Fish take oxygen out of the water with their gills.) [picture]; Green algae in a pond at two in the afternoon, in strong sun. (back: Both. In strong sun photosynthesis is faster than respiration, so the water gets more oxygen.); A mushroom growing on an old log. (back: Only respiration. Mushrooms are fungi. They have no chlorophyll, and they get their food from the log.) [picture]; Moong seeds sprouting in a dark box, pale yellow. (back: Only respiration. The sprouts are pale because they haven't made chlorophyll without light. They use the food stored in the seed.); A green, raw mango on a branch in the sun. (back: Both. A green mango has chlorophyll and does a little photosynthesis, and the cells respire too.); Cyanobacteria (tiny green bacteria) floating in sunny sea water. (back: Both. Cyanobacteria are tiny living beings with chlorophyll. They do photosynthesis, and they respire too.) [picture]; A baby sleeping at night. (back: Only respiration. All the baby's cells are using oxygen to get energy, even while the baby sleeps.) [picture]; The green stem of a cactus in bright sun. (back: Both. Most cactuses have no flat leaves, so the green stem does the photosynthesis.); A potato in a dark sack. (back: Only respiration, and very slowly. The potato is using up the stored starch.) [picture]; A bacterium in a heap of rotting leaves. (back: Only respiration. These bacteria use oxygen to break down the leaves and get energy.) [picture]; A dry chana seed in a packet. (back: Almost nothing. A dry seed respires so slowly that we can hardly measure it, until water wakes the seed up. (If you showed the breath token, or no token, you get the point.)) [picture]; A leaf late on a rainy afternoon, when there is just enough light for the leaf to make as much sugar as the leaf uses. (back: Both, and they are equal. The leaf makes exactly as much sugar as the leaf uses, so no gas goes in or out overall.); A leaf of red amaranth in the sun. (back: Both. Red leaves have chlorophyll too. The red colouring hides the green.) [picture]; A coral animal in a sunny sea, with algae living inside her body. (back: Both. The algae inside do photosynthesis and share their sugar, and the coral and the algae both respire.); A marigold petal in the sun. (back: Mostly respiration. A petal has very little chlorophyll, so there is almost no photosynthesis.) [picture]; A chloroplast in a leaf cell in bright light. (back: Photosynthesis. Chloroplasts are where light is caught and sugar is made.); A mitochondrion in one of your muscle cells. (back: Respiration. Mitochondria are where sugar is broken down with oxygen to get energy.) [picture]; A water plant and a fish in the same jar, with a black cloth over the jar. (back: Only respiration, for both. Without light the plant makes no oxygen, and both of them use up what is in the water.); A tree sapling in the deep shade of a forest at midday. (back: Both. The light is weak, so photosynthesis is slow. If it's too weak, the sapling uses more sugar than the sapling makes.); A banana plant at midnight. (back: Only respiration. There's no light, and the plant uses sugar made during the day.) [picture]
 - **Printable tokens: Two tokens for each player:** PHOTOSYNTHESIS: draw a bright sun on a card; RESPIRATION: draw a cloud of breath on a card
 - **s1 (3 min)**  
-  *Parent does:* Cut out the cards and the tokens. Shuffle the cards. Give each player a sun token and a breath token.  
-  *Parent says:* Each card tells us about a living thing in a place at a time. Is it photosynthesis, respiration, or both? Hold up your tokens.  
-  *Child mode:* Cut out the cards and tokens. Take a sun token and a breath token.
+  *Parent does:* Cut out and mix the cards. Give every player a sun token and a breath token, and go through the rules with one card as practice.  
+  *Parent says:* Ask yourself two things about each card. Is there chlorophyll and light? And is somebody alive, who needs energy?  
+  *Child mode:* Cut out the 24 cards and mix them. Everybody gets two tokens: a sun for photosynthesis (making sugar with light) and a cloud of breath for respiration (getting energy out of sugar with oxygen). Each card tells you about somebody living, somewhere, at some time of day. You show the sun, the breath, both or none. 1 point for the right tokens, and 1 more for a good reason.
+  - Note: Practise with one card that doesn't count. If a word on a card is new, such as coral or cyanobacteria, the back of the card says what it means.
 - **s2 (8 min)**  
-  *Parent does:* Play the first eight cards. After each card, read the back aloud and score the points.  
-  *Parent says:* Read the card. Show your tokens together. Now read the back. Who was right? Who can say why?  
-  *Child mode:* Read a card. Hold up your tokens. Then check the back.
-  - Ask: Which things did only respiration, and what do they have in common? (good: They have no light or no chlorophyll.; They are roots, fungi, animals or things in the dark.; They all need energy.)
+  *Parent does:* Play the first 8 cards and write down the points.  
+  *Parent says:* One, two, three, show! Why did you choose that?  
+  *Child mode:* The reader reads a card aloud without showing the back. Everybody chooses tokens in secret and shows them on the count of three. Then say why, if you want the extra point. The reader reads the back. Play 8 cards like this, and take turns to be the reader.
+  - Ask: Look at the cards that were only respiration. What is the same about them? (good: There was no light, or no chlorophyll.; They all need energy.; They were animals, fungi, roots or plants in the dark.)
+  - Tried it? See why: Photosynthesis needs two things, chlorophyll and light. If one of them is missing there's only respiration. Roots have neither.
+  - Note: If nobody gets a card right, read the back and talk about it before you go on.
   - Check: A root in the soil has no chlorophyll. Which job does the root do? → **Respiration only**
 - **s3 (7 min)**  
-  *Parent does:* Play the next eight cards. Keep score. Look for cards where both jobs happen.  
-  *Parent says:* Keep going. Watch for cards where both jobs are happening. When is one bigger than the other?  
-  *Child mode:* Play eight more cards. Look for cards where both jobs happen.
-  - Ask: When both jobs happen, how can you tell which one is bigger? (good: It depends on how bright the light is.; In bright light, photosynthesis is bigger.; In dim light, respiration can be bigger.)
+  *Parent does:* Play 8 more cards. At each 'both' card, ask which job is bigger.  
+  *Parent says:* Both are going on here. Is more oxygen going out, or coming in?  
+  *Child mode:* Play the next 8 cards. This time, when a card is 'both', stop and talk about it: which of the two is bigger there, photosynthesis or respiration? What in the card tells you?
+  - Ask: How can you tell which job is bigger? (good: By how bright the light is.; In strong sun photosynthesis is bigger.; In weak light respiration can be bigger.)
+  - Tried it? See why: Light decides. In strong light photosynthesis is much bigger, and oxygen goes out. In very weak light respiration can be bigger, and then oxygen comes in.
+  - Note: There's no extra point for this. It is only to talk about.
 - **s4 (4 min)**  
-  *Parent does:* Play the last cards and add up the scores. Talk about the card that surprised you most.  
-  *Parent says:* Add up the scores. Which card surprised you most, and why?  
-  *Child mode:* Add up the scores. Which card surprised you most?
-  - Think: Is there any living thing that never does respiration? What would that mean?
+  *Parent does:* Finish the cards, add up the points, and let everyone choose the most surprising card.  
+  *Parent says:* Which card would you have got wrong yesterday?  
+  *Child mode:* Play the last 8 cards and add up your points. Then look through the cards again and choose the one that surprised you the most. Tell the others why.
+  - Note: If two players have the same score, they both win.
+  - Think: Is there anybody living who never uses energy? What would that mean?
 
 ## Experiments
 ### e1 · Breath Colours: does a leaf use up the breath you blow into water? (47 min, 2 days)
-- **question:** Your breath makes cabbage water pinker. Will green leaves in the light turn it blue again? And what will the same leaves do in the dark?
-- **predict:** Before you start, guess. After one day, which jar will be the bluest? Which will be the pinkest? Why do you think so?
-- **fair test:** All four jars hold the same amount of the same cabbage water. Jars A, B and C get exactly the same breath, one minute each. Jars B and C get the same number of the same kind of leaf. Only the light changes between B and C, and only the leaves change between A and B. Jar D has no breath and no leaves, so it shows the starting colour. Any difference in colour then comes from the leaves and the light. One child blows into all three jars, so every jar gets the same breath.
-- **safety:** A grown-up pours the hot water. Blow out gently through the straw and never suck in, because the water is not for drinking. Stop and rest if you feel dizzy. Wash hands afterwards. Cabbage water stains clothes and fingers. Keep the jars where the sun is bright but the glass does not get hot to touch; hot water kills the plants. Wash the water plants first, and wash hands after touching pond plants.
-- **record:** Match each jar to the colour ladder and write its number. Photograph all four jars side by side on the white paper at the start and after one day. Write each number in the table. Write your claim, your evidence and your reasoning.
-- **results table:** Jar | What is in it | Colour after blowing, at the start | Colour after one day (ladder number, 1 blue to 5 pink) | Bluer or pinker than jar A?
-- **schedule:** day 1: Make the cabbage water. Blow into three jars. Add leaves. Wrap one jar in foil. Leave all four at the window. (38 min); day 2: Unwrap jar C. Compare the four colours side by side. Photograph them. Write the claim, evidence and reasoning. (14 min)
+- **question:** You blow into purple cabbage water and the colour changes. What will a water plant do to that water in the light? And what will the same kind of plant do in the dark?
+- **predict:** Before you start, guess. Tomorrow, which jar will be the bluest and which will be the pinkest? Why do you think so?
+- **fair test:** All four jars have the same amount of the same cabbage water. Jars A, B and C each get one minute of breath from the same person. B and C get the same amount of the same water plant. So the only difference between B and C is the light, and the only difference between A and B is the plant. Jar D gets no breath and no plant, so it shows you the colour you started with.
+- **safety:** A grown-up pours the hot water, because it can burn you. Blow out gently through the straw and don't suck the water in, it isn't for drinking. If you feel dizzy, stop and rest. Rinse the water plant first, and wash your hands after touching it. Cabbage water stains clothes. Keep the jars in bright light, but not where the glass gets hot to touch, because hot water kills the plants.
+- **record:** Write the ladder number of each jar in the table, at the start and after one day. Take a photo of all four jars together on white paper both times. Then write what you think happened, what you saw, and why.
+- **results table:** Jar | What is in it | Ladder number after blowing (1 is bluest, 5 is pinkest) | Ladder number after one day | Bluer or pinker than jar A?
+- **schedule:** day 1: Make the cabbage water and the colour ladder. Blow into three jars. Put in the water plants, wrap one jar in foil, and leave all four at the window. (38 min); day 2: Unwrap jar C, match the four jars to the colour ladder, take a photo, and say what happened and why. (14 min)
 - **s1 (5 min)**  
-  *Parent does:* Show the jars, the water plant and the cabbage. Ask for a guess and a reason. Write both at the top of the table.  
-  *Parent says:* We will blow our breath into cabbage water. Then we will put a water plant in two of the jars. What do you think will happen? Why do you think so?  
-  *Child mode:* Guess what the leaves will do to the water. Say why you think so.
-  - Ask: What do you think the leaves will do to the water in the light, and in the dark? (good: In the light they will use up the breath.; The dark leaves will not do anything.; Leaves give out air.)
-  - Note: Do not correct the guess. Any guess with a reason is a good start. Write it down so you can look at it again at the end.
+  *Parent does:* Show the jars, the water plant and the cabbage. Ask for a guess and a reason, and write both above the results table.  
+  *Parent says:* You can't see the gas you breathe out, but cabbage water can show it. What do you think the plant will do to the water in the light, and in the dark? Why?  
+  *Know this first:* Red cabbage water is blue-purple. More carbon dioxide in it makes it pinker, and less makes it bluer. We call something that changes colour like this an indicator.  
+  *Child mode:* We want to find out what a plant does with carbon dioxide, the gas you breathe out. You can't see it, so we use red cabbage water, which changes colour when carbon dioxide goes in. There will be four jars of it. A gets your breath. B gets your breath and a water plant, in the light. C gets your breath and a water plant, in the dark. D gets nothing. Which jar will be the bluest tomorrow, and which the pinkest? Write down your guess and your reason.
+  - Ask: What do you think the plant will do to the water in the light, and in the dark? (good: In the light the plant will use up the breath.; The plant in the dark won't do anything.; Any honest guess with a reason.)
+  - Note: Don't say whether the guess is right. Write it down so you can look at it together at the end.
 - **s2 (12 min) · grown-up needed**  
-  *Parent does:* A grown-up pours 5 cups (about 1.2 litres) of hot water over the chopped cabbage. Leave it 10 minutes. Strain it into a bowl and let it cool.  
-  *Parent says:* Pour the hot water over the cabbage. Wait 10 minutes. The water will turn a deep purple. Strain it and let it cool.  
-  *Child mode:* Ask a grown-up to pour hot water on the cabbage. Wait 10 minutes. Strain it.
-  - Note: The water should look blue-purple. If it looks pink or red, stir in a tiny pinch of baking soda until it turns blue-purple. Use the same water for all four jars. Cold filtered water or boiled water gives the clearest colours. Hard tap water holds its colour and may show almost no change.
+  *Parent does:* Pour the hot water over the cabbage yourself. Strain it after 10 minutes and let it cool. Help your child make the five cups of the colour ladder with 0, 1, 2, 3 and 4 drops of lemon juice.  
+  *Parent says:* Let's soak the cabbage and make our purple water. Then we make five cups from blue to pink, so that we can give every jar a number.  
+  *Child mode:* Ask a grown-up to pour 5 cups of hot water (about 1.2 litres) over the chopped cabbage. Wait 10 minutes, then pour it through a strainer into a bowl and let it cool. Now make a colour ladder, which we'll use to give each jar a number. Put 2 spoons of cabbage water in each of 5 small cups and number them 1 to 5. Cup 1 gets no lemon juice, cup 2 gets 1 drop, cup 3 gets 2 drops, cup 4 gets 3 and cup 5 gets 4. Cover the cups with a plate and keep them.
+  - Tried it? See why: The colouring in the cabbage changes its shape a little when an acid touches it, and then we see a different colour. Lemon juice is an acid, so more drops make it pinker.
+  - Note: The water should be blue-purple. If it's pink, stir in a tiny pinch of baking soda until it turns blue-purple. The five cups should go from blue-purple to pink. If two of them look the same, add another drop to the higher one.
   - Check: Why do we use the same cabbage water for all four jars? → **So that every jar starts with the same colour**
 - **s3 (10 min)**  
-  *Parent does:* Fill all four jars to the very top with the cooled water. Mark them A, B, C and D. Blow through a straw into A, B and C for one minute each.  
-  *Parent says:* Fill every jar to the top. Blow gently through the straw for one full minute into A, B and C. Do not blow into D.  
-  *Child mode:* Fill four jars. Blow into A, B and C for one minute each.
-  - Ask: What colour is each jar now? Why do you think A, B and C changed and D did not? (good: A, B and C are pinker.; Our breath has something in it that changes the colour.; Breath has carbon dioxide, which makes the water slightly sour.)
-  - Note: Time each minute with a clock. Photograph the four jars together on the white paper. Jar D stays blue-purple. A, B and C should look more pink-purple than D. If you cannot see a change, blow for two minutes in each jar, but give every jar the same time. Each blow should be gentle and slow, as if fogging a mirror. One child blows into all three jars, with a rest between, while a partner times each minute. With 2 to 4 children, share the jobs: blower, timer, jar-filler, photographer. With a bigger group, make two sets of jars so everyone has a part.
+  *Parent does:* Your child blows for one minute into each of A, B and C while you keep the time. Then put the jars on white paper, match each one to the colour ladder and write down the numbers.  
+  *Parent says:* Blow gently, like you're fogging up a mirror. One minute in A, one in B and one in C, and none in D. What do you see?  
+  *Child mode:* Write A, B, C and D on the four jars. Fill each one with cabbage water up to one finger's width below the top, so that the bubbles don't spill over. Put a straw in A and blow out gently for one full minute while someone watches the clock. Then do the same in B and in C, with a rest in between. Don't blow into D. Now put the jars on white paper. Which cup of the ladder does each jar look like? Write the numbers in your table.
+  - Ask: What colour is each jar now? Why do you think D is different from the others? (good: A, B and C are pinker.; Our breath has something in it that changes the colour.; D didn't get any breath.)
+  - Tried it? See why: Your breath has carbon dioxide in it. Some of it mixed into the water and made a weak acid there, and the acid made the cabbage water pinker.
+  - Note: D is at about number 1, and A, B and C should be a little pinker than D. If you can't see a change, blow for one more minute in all three. The same child should blow into all three jars. With 2 to 4 children, share the jobs: one blows, one keeps time, one fills the jars and one takes photos.
   - Check: Why do we blow for exactly one minute into each of A, B and C? → **So that each jar gets the same amount of breath**
 - **s4 (6 min)**  
-  *Parent does:* Put one bunch of water plant into B and a bunch of the same size into C. Fill both jars to the top and close the lids tight. Wrap C all over with foil. Put all four jars at a bright window.  
-  *Parent says:* Put one bunch of water plant in B and the same size bunch in C. Close the lids tightly. Wrap C in foil so no light gets in. Put all four jars in the light. Remember, your breath put carbon dioxide into the water, and carbon dioxide turns cabbage water pinker. So pinker means more carbon dioxide, and bluer means less.  
-  *Child mode:* Add one bunch of water plant to B and the same to C. Wrap C in foil. Put all jars in the light.
-  - Note: Use fresh water plant of one kind. Weigh the two bunches, or judge them by eye, so that they are the same. Keep every jar full to the top with the lid on, because air above the water would change the result. With water plants the change often shows within 3 to 5 hours of sun, so peek in the afternoon. If the day is gloomy, leave them for two days. In very hot weather, move the jars to a bright but cooler spot.
+  *Parent does:* Put the same amount of plant in B and C, top up all four jars, close the lids, wrap C in foil and put all four at a bright window.  
+  *Parent says:* The plant in B will get light, and the plant in C won't get any. Everything else is the same for both.  
+  *Child mode:* Put one bunch of water plant into jar B and a bunch of the same size into jar C. Fill all four jars up to the very top with a little more cabbage water and close the lids tightly, so there's no air left above the water. Wrap jar C all over with foil, so no light gets in. Put all four jars next to each other at a bright window and leave them for one day.
+  - Tried it? See why: We wrap C in foil and don't put it in a cupboard, so that both jars stand in the same place and are equally warm. Then only the light is different.
+  - Note: Use fresh plants of one kind. Air left above the water would change the result, so fill the jars to the top. With water plants in good sun you can often see a change after 3 to 5 hours, so look in the afternoon. If the day is gloomy, leave them for two days. In very hot weather choose a bright but cooler place.
   - Wait: Leave the jars for one day
 - **s5 (8 min)**  
-  *Parent does:* The next day, unwrap jar C. Put all four jars side by side on the white paper. Make a colour ladder: fill 4 small cups with cabbage water. Add lemon juice to one, nothing to the second and third, and baking soda to the fourth. Number the cups 1 to 4 from pinkest to bluest. Match each jar to a cup. Photograph the jars. Write each jar's number in the table.  
-  *Parent says:* Look at the four jars together. Which is the bluest? Which is the pinkest? What did you expect? What did you see?  
-  *Child mode:* Unwrap jar C. Put the four jars in a row, from the pinkest to the bluest.
-  - Ask: What do you think the leaves in the light did to the breath? What did the leaves in the dark do? (good: The leaves in the light took the carbon dioxide out, so the water went bluer.; The leaves in the dark added carbon dioxide, so the water went pinker.; The light made the difference.)
-  - Note: Make the colour ladder first, from spare cabbage water: put the same amount in 5 small cups and add 0, 1, 2, 3 and 4 drops of lemon juice or vinegar, so they go from blue to pink. Number the cups 1 (blue) to 5 (pink); jar D is about 1. Expected with water plant: jar D stays blue. Jar A stays pink-purple. Jar B is bluer than A. Jar C is pinker than A. The changes can be small, so judge side by side on white paper. If all jars look the same, the plants may be too few or the light too weak, or your water is hard. Leave them one more day, or repeat with more plant. With house-plant leaves, expect little or no change; that is also a real result, so write it down.
-  - Think: Jar A had no leaves and stayed pink. What does that tell you about the colour change in B?
+  *Parent does:* Unwrap jar C. Put the jars on white paper and match each one to a cup of the colour ladder. Write the numbers and take a photo.  
+  *Parent says:* Look at A first, because nobody lived in that jar. How is B different from A? How is C different from A?  
+  *Child mode:* Unwrap jar C. Put the four jars side by side on white paper, next to your colour ladder from yesterday. Find the cup that looks most like each jar and write its number in the table. If a jar is even bluer than cup 1, write 'bluer than 1'. Take a photo. Now compare B with A, and then C with A. Which one is bluer than A, and which is pinker?
+  - Ask: What do you think the plant in the light did to the carbon dioxide in the water? And the plant in the dark? (good: The plant in the light took it out, so the water got bluer.; The plant in the dark put more in, so it got pinker.; The light made the difference.)
+  - Tried it? See why: Jar A is there to show what happens to the breath when there is no plant. So when B or C is different from A, it's because of the plant.
+  - Note: With water plants, expect B to be bluer than A and C to be pinker than A, with D still about the same as at the start. The differences can be small, so look at them side by side. If all the jars look the same, there may be too little plant, too little light, or hard water. Leave them one more day or try with more plant. With leaves of a house plant, expect little or no change. Write down what you really see.
+  - Think: Jar A had no plant in it. What could you not say if you had left jar A out?
 - **s6 (6 min)**  
-  *Parent does:* Ask your child to say what happened (the claim), what they saw (the evidence) and why it happened (the reasoning). Write one sentence for each.  
-  *Parent says:* Tell me three things. What do you think happened? What did you see to show it? Why did it happen?  
-  *Child mode:* Say what you think happened. Say what you saw. Say why.
-  - Ask: Why did the leaves in the dark make the water pinker, when leaves are supposed to be good for the air? (good: Leaves breathe too, and in the dark they only breathe.; In the dark there is no photosynthesis, but respiration keeps going.; They give out carbon dioxide at night, like us.)
-  - Note: A claim says what happened. The evidence is what you saw. The reasoning joins the two with the science. Accept the child's own words, and help them add the missing part.
-  - Check: In this test, a jar with leaves in the dark turned pinker than a jar with no leaves. What does that show? → **The leaves in the dark gave out carbon dioxide**
+  *Parent does:* Ask for the claim, the evidence and the reasoning, one sentence each, and write them under the table. Then look at the first guess together.  
+  *Parent says:* What do you think the plants did? What did you see that tells you so? And why would a plant do that?  
+  *Child mode:* Scientists tell others about a test in three parts, and you can too. First say what you think happened. We call that your claim. Then say what you saw, with the numbers from your table. That's your evidence. Then say why it happened. That's your reasoning. Write one sentence for each.
+  - Ask: In your jars, what did the plant do in the dark? Why would a plant do that? (good: The plant respired, and that gives out carbon dioxide.; There was no light for photosynthesis, but respiration went on.; The plant was breathing like we do.)
+  - Tried it? See why: In the light, a plant takes carbon dioxide out of the water to make sugar, and takes out more than the plant's own cells give out. So that water gets bluer. In the dark there's no photosynthesis, but the cells still break down sugar to get energy. That is respiration, and it gives out carbon dioxide, so that water gets pinker.
+  - Note: Accept your child's own words and help with a missing part. If your jars showed something else, the claim should say that, with an idea about why.
+  - Check: Someone did this test, and the jar with a plant in the dark turned pinker than the jar with no plant. What does that show? → **The plant in the dark gave out carbon dioxide**
 ### e2 · Green Water: how much light does a pond need to turn green? (40 min, 8 days)
-- **question:** Tiny green algae can turn a jar of water green, if they get what they need. Does the green grow faster in the sun, in the shade or in the dark?
-- **predict:** Before you start, guess. Which jar will be the greenest after a week? Which will be the clearest? Why do you think so?
-- **fair test:** All three jars hold the same amount of the same water from the same source, with the same tiny pinch of fertiliser. They are the same kind of jar and are covered in the same way. Only the amount of light changes: sunny window, shady corner and dark cupboard. So any difference in the greenness comes from the light. With 2 to 4 children, each child owns one jar and does the same jobs, or the children share the jobs of filler, scorer and recorder.
-- **safety:** Do not drink the water. A grown-up measures the fertiliser, which must be kept away from eyes and mouth. Wash your hands after touching it. Cover every jar with cloth, because uncovered standing water can breed mosquitoes. When the test is over, pour the water on the soil of a plant, away from the house. Wash hands after touching pond or tank water.
-- **record:** On days 1, 3, 5 and 8, hold each jar in front of the white card with the cross. Give it a see-through score from 0 to 3. Photograph the three jars on day 8.
+- **question:** Water in a pond or a bucket can turn green when tiny living beings called algae grow in it. Will it turn green faster in the sun, in the shade or in the dark?
+- **predict:** Before you start, guess. After a week, which jar will be the greenest and which will be the clearest? Why do you think so?
+- **fair test:** All three jars are the same kind, with the same amount of the same water, the same pinch of fertiliser and the same cloth on top. Only the light is different: a sunny window, a shady corner and a dark cupboard. So if one jar gets greener, it's because of the light. With 2 to 4 children, each child can look after one jar, or you can share the jobs of filling, scoring and writing.
+- **safety:** Don't drink the water. A grown-up puts in the fertiliser, and it must stay away from eyes and mouths. Keep every jar covered with cloth, because mosquitoes lay their eggs in standing water, and some mosquitoes carry dengue and malaria. When you finish, pour the water on the soil of a plant. Wash your hands after touching the water.
+- **record:** On days 1, 3, 5 and 8, hold each jar in front of the card with the black cross and give it a score from 3 (the cross is sharp) to 0 (you can't see it). Take a photo of all three jars on day 8.
 - **results table:** Day | Jar A (sunny window): see-through score | Jar B (shady corner): see-through score | Jar C (dark cupboard): see-through score
-- **schedule:** day 1: Fill and set up the three jars. Give each jar its first see-through score. (20 min); day 3: Score the three jars. (5 min); day 5: Score the three jars. (5 min); day 8: Score the three jars, draw them, and write the claim, the evidence and the reasoning. (10 min)
+- **schedule:** day 1: Fill and set up the three jars. Give each jar its first see-through score. (20 min); day 3: Score the three jars. (5 min); day 5: Score the three jars. (5 min); day 8: Score the three jars, take a photo, and say what happened, what you saw and why. (10 min)
 - **s1 (5 min)**  
-  *Parent does:* Show the three jars and the water. Ask for a guess and a reason. Write the guess at the top of the table.  
-  *Parent says:* Tiny green plants called algae live in pond water. We will give three jars different amounts of light. Which will turn greenest? Why?  
-  *Child mode:* Guess which jar will turn the greenest.
-  - Ask: Why do you think that jar will be the greenest? (good: It has the most light, and algae need light to grow.; The sun helps it.; The dark one will stay clear because nothing can grow.)
-  - Note: Do not correct the guess. Any guess with a reason is a good start.
-- **s2 (10 min)**  
-  *Parent does:* Pour 300 millilitres of water into each jar. Add a spoonful of green water from a pond, a rain bucket or a fish tank to each, if you have it. Add the same tiny pinch of fertiliser to each.  
-  *Parent says:* Pour the same amount of water in each jar. Add the same pinch of fertiliser to each. Fertiliser is food for algae, because it gives them the minerals they need to grow. Make everything exactly the same.  
-  *Child mode:* Pour the same water in each jar. Add the same pinch of fertiliser.
-  - Note: Fertiliser feeds the algae. Use a very small amount, such as one drop or a pinch the size of a grain of rice. If you cannot find green water from a pond, a rain bucket or a fish tank, use water that has stood under a pot plant for a few days. The green may take longer to start. The best green water is from a bucket or pot saucer that has sat in sun for a week and looks slightly green.
+  *Parent does:* Show the three jars and the water. Ask for a guess and a reason, and write them above the table.  
+  *Parent says:* A few algae are in this water already, too few to see. Where do you think they'll grow best, in the sun, the shade or the dark?  
+  *Child mode:* Algae are tiny green living beings, most of them too small to see one by one. When there are millions of them, the water looks green. We'll give three jars the same water with a few algae in it, and keep one in the sun, one in the shade and one in the dark for 8 days. Which will turn the greenest? Write down your guess and your reason.
+  - Ask: Why do you think that jar will be the greenest? (good: Algae need light to grow.; The sun will warm it.; Any honest guess with a reason.)
+  - Note: Don't say whether the guess is right.
+- **s2 (10 min) · grown-up needed**  
+  *Parent does:* Measure 300 millilitres of water into each jar, add a spoon of green water to each and put in the fertiliser yourself, the same amount in each.  
+  *Parent says:* Fertiliser has the minerals that plants and algae need to grow. We give all three jars the same, so it's fair.  
+  *Child mode:* Write A, B and C on the jars. Pour 300 millilitres of water into each. Add 1 spoon of green water to each, if you have some, so that there are algae to begin with. A grown-up adds the same tiny bit of plant fertiliser to each jar, one drop, or a pinch as big as a grain of rice. Everything must be the same in all three.
+  - Tried it? See why: Fertiliser doesn't give algae energy the way food does for you. Algae get that from the sugar they make in the light. The fertiliser gives them minerals, such as nitrogen, to build their bodies with.
+  - Note: Green water from a bucket, a pond, a fish tank or the saucer under a pot works best. Without it the algae may take two weeks or more to show. Don't add more fertiliser than this, because too much can harm the algae.
   - Check: Why do all three jars get the same water and the same pinch of fertiliser? → **So that light is the only thing that changes**
 - **s3 (5 min)**  
-  *Parent does:* Cover each jar with cloth and a rubber band. Put jar A at a sunny window, jar B in a shady corner and jar C in a dark cupboard.  
-  *Parent says:* Cover each jar with cloth. This keeps mosquitoes out. Put one in the sun, one in the shade and one in the dark.  
-  *Child mode:* Cover each jar with cloth. Put one in the sun, one in the shade, one in the dark.
-  - Note: Choose places with the same temperature as far as you can. A shady corner could be behind a curtain, or under a table near the window. Mark each jar with a letter.
+  *Parent does:* Cover the jars, give each one its day 1 score, and put them in the sun, the shade and the dark.  
+  *Parent says:* Cover them well, and then each jar goes to its own place. We'll look again on days 3, 5 and 8.  
+  *Child mode:* Cover each jar with a piece of cloth and a rubber band, so that no mosquito can get in to lay eggs. Put jar A at a sunny window, jar B in a shady corner and jar C in a dark cupboard. Before you put them away, look at the black cross on your white card through each jar. You should see it sharply, so write a score of 3 for day 1.
+  - Tried it? See why: We try to keep the three places equally warm, because algae also grow faster in warm water. If the sunny place is much warmer, we can't be sure it was only the light.
+  - Note: Choose places that are about equally warm, if you can. A shady corner can be behind a curtain or under a table near the window.
   - Wait: Look again on days 3, 5 and 8
 - **s4 (8 min)**  
-  *Parent does:* On day 3, bring each jar to the white card with the black cross. Give each a see-through score from 0 to 3. Write it in the table.  
-  *Parent says:* Hold each jar in front of the card. Can you see the black cross sharply? Score 3 for sharp, 2 for blurry, 1 for faint and 0 for gone.  
-  *Child mode:* Hold each jar in front of the card. Can you see the black cross? Score it.
-  - Ask: Which jar is changing first? Is that what you expected? (good: The jar in the sun is going green first.; Nothing has changed yet.; I did not expect the shade one to change.)
-  - Note: Use the same card, the same spot and the same lighting to judge every jar every time. Take a photograph too. If nothing has changed by day 3, wait. In warm sunny weather the green is usually clear in about 5 to 8 days; in cool or cloudy weather it can take two weeks, so keep scoring every 2 days if you need to.
+  *Parent does:* Help your child score each jar with the same card, in the same place and the same light. Write the scores down.  
+  *Parent says:* The greener the water, the harder it is to see the cross. So a low score means more algae.  
+  *Child mode:* It's day 3. Hold each jar in front of the white card and look at the black cross through the water. Give it a score: 3 if the cross is sharp, 2 if it is blurry, 1 if you can only just see it, 0 if you can't see it at all. Write the three scores in your table. Then cover the jars again and put them back in the same places.
+  - Ask: Is any jar changing yet? Is that what you expected? (good: Nothing has changed yet.; One of them looks a little green.; I thought it would be quicker.)
+  - Tried it? See why: We use the cross so that we don't have to say just 'a bit green' or 'quite green'. With a score, two people can look at the same jar and agree.
+  - Note: If nothing has changed by day 3, that's normal. In warm, sunny weather the green usually shows in 5 to 8 days, and in cool or cloudy weather it can take two weeks. Then score every 2 days and go on longer.
 - **s5 (7 min)**  
-  *Parent does:* On days 5 and 8, score the jars again. On day 8, photograph all three jars side by side. Write your claim, evidence and reasoning.  
-  *Parent says:* Score the jars again. Photograph all three side by side. Which is the greenest? What does light seem to do?  
-  *Child mode:* Score the jars. Take a photo of all three side by side.
-  - Ask: Why does light make a pond turn green? (good: The tiny plants use light to make food, so they grow and multiply.; Light helps the algae grow and they make the water green.; More light, more green things.)
-  - Note: If all three jars stayed clear after 8 days, the water may have had no algae to start, or the weather was cool. That is a real result. Add a spoon of green pond water and begin again, or carry on to day 12. If all three went green, check whether the shade jar got more light than you thought.
-  - Check: The jar in the dark stayed clear. What does that tell you about algae? → **They need light to grow and multiply**
-  - Think: In the story The Pond at Dawn, the pond had thick green water, and its fish still ran short of oxygen. What do you think thick green water does at night?
+  *Parent does:* Score the jars on days 5 and 8, take the photo, and write down the claim, the evidence and the reasoning.  
+  *Parent says:* Look at the scores from day 1 to day 8. Which jar changed the most?  
+  *Child mode:* Score the jars again on day 5 and on day 8, in the same way. On day 8, put all three side by side and take a photo. Which one is the greenest? Now say what you think light did, what you saw that tells you so, and why it happened.
+  - Ask: What do your scores tell you about light and algae? (good: The jar with more light got greener.; Algae need light to make their food.; The dark one stayed clear.)
+  - Tried it? See why: Algae make sugar by photosynthesis, as plants do, and they use it to grow and to divide into more algae. With more light they can make more sugar, so there are soon more of them and the water is greener. In the dark they can only use up what they have.
+  - Note: If all three stayed clear, there may have been no algae in the water, or it was cool. Add a spoon of green water and start again, or go on to day 12. If all three turned green, check how much light really got to jars B and C.
+  - Check: Someone did this test, and the jar in the dark stayed clear. What does that tell you about algae? → **They need light to grow and multiply**
+  - Think: The pond in the story was thick and green, and still the fish ran short of oxygen. What do all those algae do at night?
 ### e3 · Bubbles on the Glass: does cold or warm water hold more air? (30 min)
-- **question:** Water holds some air inside it, which fish breathe. Does the water let the air go when it gets warm?
-- **predict:** Before you start, guess. Which glass will grow the most tiny bubbles on its walls: the one in the icy bowl, the cool bowl or the warm bowl? Why do you think so?
-- **fair test:** All three glasses are filled from the same cold jug at the same time. They hold the same amount of water. Each stands in a bowl, and the only difference is the bowl water: icy, cool or hand-warm. Any difference in bubbles comes from the temperature.
-- **safety:** A grown-up checks that the warm water is hand-warm, about 40 degrees Celsius, and never hot. Use glasses that are not chipped. Do not drink the water from the test. Keep the bowl water below the rim of each glass so none gets in, and stand the bowls on a flat place where they will not tip.
-- **record:** Note how many minutes pass before the first bubble shows. After 10 and 30 minutes, count the bubbles in a 2-centimetre patch of the glass wall (or score 0 to 5 if there are too many to count). Take a photograph of each. Write what you think the bubbles are.
-- **results table:** Glass | Bowl it stands in | Minutes until the first bubble | Bubbles in a 2-centimetre patch after 10 minutes | Bubbles in a 2-centimetre patch after 30 minutes
+- **question:** There is some air mixed into water, and fish breathe the oxygen in it. Does water let go of that air when it gets warm, or when it gets cold?
+- **predict:** Before you start, guess. Which glass will have the most tiny bubbles on its inside wall: the one in the icy bowl, the cool bowl or the warm bowl? Why do you think so?
+- **fair test:** All three glasses are filled from the same cold jug at the same time, with the same amount of water. Each one stands in a bowl, and only the water in the bowl is different: icy, cool or hand-warm. So a difference in the bubbles comes from the warmth.
+- **safety:** A grown-up makes the warm water and checks that it is hand-warm, about 40 degrees Celsius, and not hot. Don't use chipped glasses. Keep the water in the bowl lower than the rim of the glass, so none gets in, and stand the bowls where they won't tip over.
+- **record:** Look at one patch on the wall of each glass, 2 centimetres by 2 centimetres, about as big as a postage stamp. Give it a bubble score after 10 minutes and again after 30 minutes. Take a photo of the three glasses.
+- **results table:** Glass | Bowl it stands in | Minutes until the first bubble | Bubble score after 10 minutes (0 to 5) | Bubble score after 30 minutes (0 to 5)
 - **s1 (4 min)**  
-  *Parent does:* Show the three glasses and the bowls. Ask for a guess and a reason. Write the guess down.  
-  *Parent says:* We will stand glasses of cold water in icy, cool and warm bowls. Which glass will get the most bubbles? Why do you think so?  
-  *Child mode:* Guess which glass will get the most bubbles. Say why you think so.
-  - Ask: Where do you think the bubbles will come from? (good: From the air in the water.; From the glass.; The warm water boils a little.)
-  - Note: Do not correct the guess. Accept any reason.
+  *Parent does:* Show the three glasses and the bowls. Ask for a guess and a reason, and write them down.  
+  *Parent says:* Same water, three bowls: icy, cool and warm. Where do you think bubbles will grow, and why?  
+  *Know this first:* There is a little air mixed into ordinary water, the way sugar is mixed into tea. You can't see it. We say the air is dissolved in the water.  
+  *Child mode:* We'll take cold water from the fridge and fill three glasses. One glass will stand in icy water, one in cool water and one in warm water, for 30 minutes. Tiny bubbles may grow on the inside of the glass. Which glass do you think will get the most? Write down your guess and your reason.
+  - Ask: If bubbles do grow, where could they come from? (good: From air in the water.; From the glass.; Any honest guess with a reason.)
+  - Note: Don't say whether the guess is right.
 - **s2 (8 min) · grown-up needed**  
-  *Parent does:* Prepare three bowls: icy, cool and hand-warm. A grown-up checks the warm water with a thermometer. Pour fridge-cold water into three glasses and stand one in each bowl.  
-  *Parent says:* Make an icy bowl, a cool bowl and a hand-warm bowl. Check that the warm bowl is not hot. Pour cold water in the glasses and stand them in the bowls.  
-  *Child mode:* A grown-up helps with the warm bowl. Stand each glass in a bowl.
-  - Note: The warm bowl should feel like a pleasant bath, about 40 degrees Celsius. Pour all three glasses from the same jug at the same time. Do not shake the jug before pouring. With 2 to 4 children, give each child one glass and bowl to watch and score, and compare the scores at the end. In hot weather, tap water is already warm, so the cool bowl will be about room temperature, not cold.
+  *Parent does:* Get the warm bowl ready yourself, about 40 degrees Celsius. Your child fills the three glasses from the cold jug and stands one in each bowl. Write down the time.  
+  *Parent says:* All three glasses start with the same cold water. Only the bowls are different.  
+  *Child mode:* Make three bowls of water: one with ice cubes, one with cool tap water, and one with hand-warm water that a grown-up gets ready. Take the cold jug out of the fridge, fill the three glasses to the same height, and stand one in each bowl. The water in the bowl should be lower than the rim of the glass. Write down the time.
+  - Tried it? See why: We start with fridge water because it has been cold for hours. Then the only thing that happens to it is what the bowl does.
+  - Note: Don't shake the jug. In hot weather tap water is already warm, so the cool bowl will be at about room temperature. With 2 to 4 children, each child can watch one glass.
   - Check: Why do we pour all three glasses from the same jug of fridge-cold water? → **So the water in every glass starts the same**
 - **s3 (10 min)**  
-  *Parent does:* Look at the glasses after 10 minutes with the magnifying glass. Score the bubbles from 0 to 5. Score again after 30 minutes.  
-  *Parent says:* Look at the walls of each glass. Do you see tiny bubbles? Give each glass a score. Look again after 30 minutes and score again.  
-  *Child mode:* Look at each glass with the magnifier. Score the bubbles. Look again after 30 minutes.
-  - Ask: Which glass has the most bubbles? What are the bubbles made of? (good: The warm one. They are air that came out of the water.; The bubbles are gas, like oxygen.; Air that was dissolved in the water.)
-  - Note: Expected: the glass in the warm bowl grows tiny bubbles first and the most, the cool bowl a few, and the icy bowl the fewest or none. The glass in the cool bowl also warms up to room temperature, so it may get bubbles later. Bubbles are small. Look closely, with a magnifier or phone zoom, against a white sheet. If you see no difference, the water may have been too warm to start; repeat with water straight from the fridge, and make the icy bowl really icy.
+  *Parent does:* Help your child score the same patch on each glass after 10 minutes and again after 30 minutes.  
+  *Parent says:* Hold white paper behind the glass, then the bubbles are easier to see. Did they come quickly or slowly?  
+  *Child mode:* After 10 minutes, look at the inside wall of each glass with a magnifying glass or a phone camera. Choose a patch as big as a postage stamp and count the tiny bubbles in it. Score 0 for none, 1 for 1 to 5 bubbles, 2 for 6 to 10, 3 for 11 to 20, 4 for 21 to 40, and 5 for too many to count. Write the scores down. Do it again after 30 minutes.
+  - Ask: Which glass has the most bubbles now? What do you think is inside them? (good: The warm one.; Air that was in the water.; Oxygen and other gases.)
+  - Tried it? See why: The bubbles are air that was dissolved in the cold water. As the water warms up, it can't hold all of that air any more, so some comes out. The little scratches and specks on the glass are where bubbles find it easiest to start, and so you see them on the wall.
+  - Note: Expect the most bubbles, and the first ones, in the glass in the warm bowl, a few in the cool bowl, and very few or none in the icy one. If there's no difference, the water may not have been cold enough at the start. Try again with water straight from the fridge.
 - **s4 (8 min)**  
-  *Parent does:* Photograph the three glasses together. Write your claim, evidence and reasoning. Talk about what this means for a pond in hot weather.  
-  *Parent says:* Which glass had the most air come out? What does that tell us about warm water? What could that mean for a fish pond in hot weather?  
-  *Child mode:* Look at your photo of the three glasses. Point to the glass with the most bubbles.
-  - Ask: If warm water holds less air, what might happen to the fish in a pond on a very hot night? (good: There is less oxygen for them.; They might gasp.; They use more oxygen because they are warm, and there is less to use.)
-  - Check: In the test, the warm water grew more bubbles than the cold water. What does this show? → **Warm water holds less dissolved air**
-  - Think: On a hot night, a pond has less oxygen to start with, and the fish and plants use oxygen faster. What would you do if you looked after the pond?
+  *Parent does:* Take a photo of the three glasses. Write one sentence each for the claim, the evidence and the reasoning. Then talk about a pond in hot weather.  
+  *Parent says:* What did the warm water do with its air? And who in a pond needs that air?  
+  *Child mode:* Put your scores in order, from the fewest bubbles to the most. Say what you think warmth does to the air in water, what you saw that tells you so, and why. Then think about a fish pond on a hot night. What could this mean for the fish?
+  - Ask: If a pond gets warm like this, what might happen to the fish? (good: There is less oxygen in the water for them.; They may come up and gulp.; They'd be all right in cold water.)
+  - Tried it? See why: Oxygen is a part of air, so when a pond gets warm, it holds less oxygen too. And the fish and everybody else in warm water use oxygen faster. So fish are in the most danger on hot nights.
+  - Note: If your child says 'less air', ask which part of the air a fish needs.
+  - Check: Someone did this test, and the glass in the warm bowl had the most bubbles. What does this show? → **Warm water holds less dissolved air**
+  - Think: What would you do for the fish on a hot night, if you looked after a pond?
 
 ## Activities
-### a1 · Stomata Prints: see the tiny doors in a leaf (25 min)
-- **safety:** A grown-up paints the nail polish, in a room with an open window, because the smell is strong. Keep it away from your face and from flames. Nail polish must never be swallowed or touched to the eyes. Nail polish catches fire easily, so keep any diya or match out of the room.
-- **record:** Count how many stomata fit in one view of the magnifier. Take a photo of the print. If you made a print from the top too, write which side has more.
+### a4 · Count Your Breaths: when do your cells need more oxygen? (20 min)
+- **safety:** Jump on a clear floor that isn't slippery. If you feel dizzy, or it's hard to breathe, stop and sit down and tell a grown-up. Don't hold your breath. If you have asthma or a heart problem, ask a grown-up first how much you should jump, or march slowly on the spot. Everybody's numbers are different, so this isn't a race.
+- **record:** Make a table with three rows: sitting, after moving, after 3 minutes of rest. Write your breaths in one minute for each.
 - **s1 (5 min)**  
-  *Parent does:* Ask your child to guess how many holes a leaf has and where they are. Write the guess.  
-  *Parent says:* A leaf must take in air. Where do you think the air goes in? How many holes do you think there are? Why do you think so?  
-  *Child mode:* Where does air go into a leaf? How many holes? Guess.
-  - Ask: Do you think the holes are on the top of the leaf or the underside? Why? (good: The top, because the sun is on the top.; The underside, to keep the water in.; Both sides.)
-  - Note: Do not correct the guess. Most leaves have more stomata on the underside.
-- **s2 (10 min) · grown-up needed**  
-  *Parent does:* A grown-up paints a patch of clear nail polish on the underside of the leaf. Wait 10 minutes for it to dry. Peel it off with clear tape.  
-  *Parent says:* Paint a patch of polish on the underside of the leaf. Wait until it is dry. Press the tape on it and peel it off.  
-  *Child mode:* A grown-up paints the leaf. Wait until it is dry. Peel it off with tape.
-  - Note: Open a window for the smell. Make the patch about the size of a coin. If the polish lifts off in a clean thin sheet, it has worked. If it tears, make a thicker coat. Repeat on the top of the leaf in a different spot. With 2 to 4 children, each child picks a different leaf and a grown-up paints one patch for each. Clear nail polish costs about Rs 30 at a general store.
-  - Check: The polish print shows the shape of the leaf's skin. What does the polish do? → **It sets into the shape of the skin, like a mould**
-- **s3 (10 min)**  
-  *Parent does:* Stick the tape with the print on a slide. Look at it under the magnifier. Find the tiny lip-shaped pairs of cells. Count how many you can see in one view. If you have time, make a second print from the top of the leaf and count again.  
-  *Parent says:* Look closely. Find the small pairs of curved cells with a gap between them. Each gap is a stoma, a tiny door for air. How many can you count?  
-  *Child mode:* Look through the magnifier. Find the curved pairs with a gap between them. Count them.
-  - Ask: Why might a leaf need so many tiny holes, and not a few big ones? (good: So that air can reach every part of the leaf.; Small holes can close easily to save water.; Many small holes let in more air without letting out too much water.)
-  - Note: A phone clip-on lens that magnifies about 60 times works best (optional, about Rs 250 to 500). A plain magnifying glass or phone zoom shows the print only as a faint pattern of cell outlines, and the stomata may not be clear. That is fine: record what you can see, then count the cell outlines instead of stomata, or look at the print under a school or friend's microscope.
-  - Think: A leaf can close the stomata. What would be the cost of closing them on a very hot day?
-### a2 · Sun Leaf and Shade Leaf: same plant, two kinds of leaf (25 min)
-- **safety:** Pick leaves only with permission, from a plant you know. Avoid plants with milky sap or thorns, and wash your hands afterwards.
-- **record:** Make a table for the two leaves: the crayon colour that matches, the area in squares, the thickness by feel, and one other difference you notice.
-- **s1 (5 min)**  
-  *Parent does:* Ask for a guess about how the two leaves will differ. Pick the leaves.  
-  *Parent says:* One leaf grew in the sun and one in the shade. How will they be different? Why do you think so?  
-  *Child mode:* Guess how the two leaves are different. Say why you think so.
-  - Ask: Which leaf do you think will be bigger, and why? (good: The shade leaf, to catch more of the weak light.; The sun leaf, because it gets more food.; They will be the same.)
-  - Note: Choose leaves of the same kind and about the same age. Do not correct any guess.
-- **s2 (12 min)**  
-  *Parent does:* Trace each leaf on squared paper. Count the squares inside. Match the colour to a crayon. Feel which leaf is thicker.  
-  *Parent says:* Trace each leaf on the paper. Count the squares inside the line. Hold each leaf against the crayons. Which green matches?  
-  *Child mode:* Trace each leaf. Count the squares. Match the green. Feel the leaf.
-  - Ask: What differences did you find? (good: The shade leaf is bigger and thinner.; The shade leaf is a darker green.; The sun leaf is smaller and thicker.)
-  - Note: Expected: the shade leaf is usually larger, thinner and darker, and the sun leaf is smaller, thicker and a little paler. The differences may be small. Count a square only if more than half of it is inside the line. If the leaves look the same, try a different plant. For a fairer comparison, take three leaves from the sun and three from the shade and use the average (add the three areas and divide by 3). With 2 to 4 children, each child traces and counts one pair of leaves, then the group compares results.
-  - Check: A shade leaf is often bigger, thinner and darker green than a sun leaf. Which is the best reason? → **It catches as much of the weak light as possible**
-- **s3 (8 min)**  
-  *Parent does:* Write your claim, evidence and reasoning. Say how the plant made each leaf to suit the light it got.  
-  *Parent says:* What did you find? Why do you think the plant made leaves that are different on the same plant?  
-  *Child mode:* Say what is different about the two leaves. Then say why you think so.
-  - Think: Each leaf grew in a different amount of light. Could a plant sense the light and change the kind of leaf they make? What does that tell you?
-### a3 · From Air to Lamp Black: the carbon in a flame (20 min)
-- **safety:** A grown-up lights the diya and holds the spoon. Keep long hair tied back and loose sleeves away from the flame. Keep the bowl of water close. The spoon gets hot, so hold it with a cloth. Never leave a lit diya alone. Use coconut oil if anyone at home is allergic to sesame. Children watch from at least one metre away and never touch the spoon until it has cooled for a few minutes. Keep the diya on a steel plate on a steady table, away from curtains and paper.
-- **record:** Take a photo of the diya, the spoon and the black patch. Write the chain: air, plant, oil, flame, soot.
-- **s1 (5 min)**  
-  *Parent does:* Show the diya and the oil. Ask where the oil came from. Write down the answers.  
-  *Parent says:* This oil burns and gives light. Where did the oil come from? And where did the plant get what the oil is made of?  
-  *Child mode:* This oil burns. Where did the oil come from?
-  - Ask: What is the oil made from? What do you think is in the flame? (good: It comes from sesame seeds or coconut.; The plant made it from sunlight and air.; The flame has heat and light.)
-  - Note: Do not correct the answers. Sesame or coconut oil is pressed out of seeds or flesh that a plant made.
-- **s2 (8 min) · grown-up needed**  
-  *Parent does:* A grown-up lights the diya. Hold a cold spoon in a cloth so its underside touches the yellow flame tip for 3 to 5 seconds. Rest it on the steel plate. Try again low in the blue part and compare which patch is blacker.  
-  *Parent says:* Watch the spoon. A black patch is forming. It is soot, which is mostly carbon. The oil is made of carbon and a few other things, and the flame burns it. The soot is carbon that did not burn away.  
-  *Child mode:* A grown-up lights the diya and holds the spoon. Look for black.
-  - Note: Use a clean, cool spoon. The black soot forms on the underside of the spoon where it cools the yellow part of the flame, which has glowing bits of unburnt carbon. In the blue part near the wick there is plenty of air and the carbon burns away, so there should be much less soot. If the soot is faint, hold the spoon in the yellow tip a second longer. Take care that the spoon does not smother the flame.
-  - Check: The black patch on the spoon is soot, mostly carbon. Where did that carbon come from, in the end? → **From carbon dioxide in the air, taken in by the plant**
-- **s3 (7 min)**  
-  *Parent does:* Let the spoon cool. Rub a little soot on white paper. Write air, plant, oil, flame and soot on five slips of paper. Put the slips in order. Talk about candles and wax.  
-  *Parent says:* Let the spoon cool. Rub a little soot on the paper. This carbon was once in the air. A sesame plant took it in and made the oil. Put your five slips in order, from air to soot.  
-  *Child mode:* Rub a little black on paper. Put the five slips in order, from air to soot.
-  - Ask: A candle is made from wax that usually comes from oil under the ground. How is its soot different from the diya's soot? (good: The candle's carbon is from very old plants and plankton.; The diya's carbon is from a plant that grew recently.; Both were once carbon dioxide in the air.)
-  - Think: The diya's carbon was in the air last year. A candle's carbon was in the air millions of years ago. Is the flame the same?
-### a4 · Your Breath, Counted: respiration you can feel (20 min)
-- **safety:** Stop and sit down if you feel dizzy or breathless. Never hold your breath, and jump only on a clear, non-slippery floor.
-- **record:** Make a table with your three counts of breaths in one minute. Write the biggest change and what it tells you.
-- **s1 (5 min)**  
-  *Parent does:* Ask your child to guess how many breaths they take in one minute at rest and after jumping. Write the guesses.  
-  *Parent says:* How many breaths do you think you take in one minute when you sit still? And after jumping? Why do you think so?  
-  *Child mode:* Guess your breaths in one minute, sitting and after jumping.
-  - Ask: Why do you think we breathe faster when we move? (good: Our body needs more air.; Our muscles use more oxygen.; We are tired.)
-  - Note: Do not correct the guess. Children at rest often take about 18 to 25 breaths a minute.
+  *Parent does:* Your child sits for 2 minutes. Keep the time while the breaths are counted for 1 minute. Write down the number and a guess for after jumping.  
+  *Parent says:* First we need to know how you breathe when you sit still. Ready? I'll tell you when the minute is over.  
+  *Child mode:* Sit still for 2 minutes. Then count how many times your chest goes up in one minute. In and out is one breath. Somebody can keep the time for you. Write the number down. Now guess: how many breaths will you take in one minute just after 30 jumps? Write your guess beside it.
+  - Ask: Do you think you'll breathe faster or slower after jumping? Why? (good: Faster, because I'll be tired.; Faster, because my body needs more air.; Any honest guess with a reason.)
+  - Note: Children often take about 18 to 25 breaths a minute when they sit still, but it's different for each child. We all breathe a bit differently when we watch our own breath, so it's better if you count while your child looks at a book.
 - **s2 (10 min)**  
-  *Parent does:* Sit still for 2 minutes. Count breaths for one minute. Do 30 jumps. Count for one minute. Rest 3 minutes. Count again. Write all three numbers.  
-  *Parent says:* Sit still for two minutes. Then count each time your chest goes up for one minute. Now jump 30 times and count again for one minute. Rest, and count a third time.  
-  *Child mode:* Sit still and count breaths for a minute. Then jump 30 times and count again.
-  - Ask: What changed after the jumps? (good: We breathed faster, because the muscles needed more oxygen.; More respiration is happening in the muscles.; The body needed more energy.)
-  - Note: Stop at once if your child feels dizzy or unwell. Count a breath each time the chest rises. Counting together is easier than counting alone. With 2 to 4 children, work in pairs: one counts, one is counted, then swap. Count while the child reads or looks away, because people breathe differently when they watch their own breath. A resting count differs from child to child, so there is no exact right number.
+  *Parent does:* Count the 30 jumps aloud, then keep the time for one minute while the breaths are counted.  
+  *Parent says:* Thirty jumps, then straight away we count. I'll keep the time.  
+  *Child mode:* Now do 30 star jumps. (If you don't jump, raise your arms up and down 30 times, or move any way that makes you breathe harder.) As soon as you finish, count your breaths for one minute again and write the number down. Is it more or less than before?
+  - Ask: What changed after the jumps? Why do you think so? (good: I breathed faster.; My muscles needed more oxygen.; My body was working harder.)
+  - Tried it? See why: Your muscles are made of cells, and they need energy to move you. They get it by breaking down sugar with oxygen, which is called respiration. When you jump, they need more energy, so they use more oxygen and make more carbon dioxide. Breathing faster brings the oxygen in and takes the carbon dioxide out.
+  - Note: Stop if your child feels dizzy or unwell. With 2 to 4 children, work in pairs: one is counted and the other counts, and then swap.
   - Check: Why do you breathe faster after jumping? → **Your cells are using more oxygen and making more carbon dioxide**
 - **s3 (5 min)**  
-  *Parent does:* Compare the three numbers. Work out how many more breaths you took after jumping. Talk about a plant on a hot day.  
-  *Parent says:* How many more breaths did you take after jumping? A plant also respires faster when it is warm. What might happen on a very hot night?  
-  *Child mode:* How many more breaths did you take after jumping?
-  - Think: Your breath out has about 100 times more carbon dioxide than the air. Where does it all go?
-### a5 · The Pond's Day on Paper: draw a line graph of oxygen (30 min)
-- **record:** Draw your graph with two lines, one for a sunny day and one for a cloudy day. Write the time of the highest and lowest oxygen on each.
+  *Parent does:* After 3 minutes of rest, count a third time. Help your child subtract the first number from the second.  
+  *Parent says:* Take away the first number from the second. That's how many extra breaths your body needed.  
+  *Child mode:* Sit and rest for 3 minutes. Then count your breaths for one minute a third time. Put the three numbers side by side. How many more breaths did you take after jumping than when you were sitting? And did the third number come back to the first one?
+  - Tried it? See why: After you stop, your breathing slows down again, because your cells don't need so much oxygen now. But it never stops, even when you sleep, because your cells always need some energy. Plants have no lungs and don't breathe in and out as you do, but their cells are using oxygen all the time too.
+  - Think: You need more oxygen when you move. Plants mostly stay in one place. When do you think a plant needs the most energy?
+### a1 · Stomata Prints: see the tiny doors in a leaf (25 min)
+- **safety:** A grown-up does the painting, next to an open window, because nail polish smells strong and isn't good to breathe. It also catches fire easily, so keep diyas, matches and the stove away. Don't get it near your eyes or mouth. Use a leaf from a plant you know, and don't taste it.
+- **record:** Write down how many stomata, or how many skin cells, you could count in one view. Take a photo of the print. If you made one from the top of the leaf too, write which side had more.
 - **s1 (5 min)**  
-  *Parent does:* Show the table. Ask for a guess about the shape of the line. Write the guess.  
-  *Parent says:* A pond is measured every three hours for a day and a night. What shape do you think the oxygen line will make? Why do you think so?  
-  *Child mode:* Guess the shape of the line. Say why you think so.
-  - Ask: When do you think the oxygen will be highest, and when lowest? (good: Highest in the afternoon, lowest at dawn.; Highest at noon.; Lowest at night.)
-  - Note: These are made-up numbers for practice, in milligrams of oxygen per litre of water. The table is: Time then sunny day then cloudy day. 6 am: 3.0, 2.8. 9 am: 4.5, 3.2. 12 noon: 7.0, 4.0. 3 pm: 9.0, 4.5. 6 pm: 8.0, 4.2. 9 pm: 6.5, 3.6. 12 midnight: 5.0, 3.0. 3 am: 3.8, 2.2. 6 am the next day: 2.8, 1.5.
-- **s2 (15 min)**  
-  *Parent does:* Draw the time along the bottom and the oxygen up the side. Mark a dot for each sunny day number. Join the dots. Do the cloudy day in another colour.  
-  *Parent says:* Put the time along the bottom and the oxygen up the side. Mark each number as a dot. Join the dots with a ruler.  
-  *Child mode:* Draw the time along the bottom. Draw oxygen up the side. Mark each dot.
-  - Ask: When is the oxygen highest, and when is it lowest, on the sunny day? And on the cloudy day? (good: Highest at 3 pm and lowest at 6 am, on both days.; The cloudy day is lower all the way along.; On the cloudy day the lowest is much lower.)
-  - Note:  With 2 to 4 children, one draws the sunny line and another the cloudy line on the same graph, then check each other's dots. A single child does both.
-  - Check: On the graph, the cloudy day line is lower than the sunny day line all day. What is the best reason? → **Dim light means the plants and algae make less oxygen**
+  *Parent does:* Let your child look closely at both sides of the leaf, and then guess where the openings are. Write the guess down.  
+  *Parent says:* How do you think air gets inside a leaf? Which side would you put the openings on, if you were a leaf?  
+  *Child mode:* A leaf needs to take in carbon dioxide from the air, but the skin of a leaf is waxy and nothing much gets through it. So there must be openings somewhere. Hold a leaf and look at the top, and then turn it over and look at the underside. Can you see any openings? Where do you think they are, on the top, on the underside or both? Write down your guess.
+  - Ask: Do you think the openings are on the top or the underside? Why? (good: On the top, because the sun is there.; On the underside, so it doesn't dry out.; On both sides.)
+  - Note: Don't say whether the guess is right. Nobody can see the openings with their eyes alone.
+- **s2 (10 min) · grown-up needed**  
+  *Parent does:* Paint a coin-sized patch on the underside of the leaf yourself. After 10 minutes, help your child lift it off with clear tape and stick it on a slide.  
+  *Parent says:* The polish has gone into every tiny dip in the skin of the leaf. When we peel it off, we have a copy.  
+  *Child mode:* A grown-up paints a patch of clear nail polish, about as big as a one-rupee coin, on the underside of the leaf. Wait 10 minutes, until it's quite dry. Press a piece of clear tape on the patch and peel it off slowly. The dry polish comes off with the tape, and it has kept the shape of the leaf's skin. We call that a print. Stick the tape on a glass slide or a flat piece of clear plastic.
+  - Tried it? See why: You can't see through a thick leaf with a magnifier, but you can see through a thin, clear print. So we look at the copy and not at the leaf.
+  - Note: Open a window. If the polish tears, paint a thicker layer on a new patch. Clear nail polish costs about Rs 30. With 2 to 4 children, each child chooses a leaf and you paint one patch for each.
+  - Check: The polish print shows the shape of the leaf's skin. What does the polish do? → **It sets into the shape of the skin, like a mould**
 - **s3 (10 min)**  
-  *Parent does:* Draw a dotted line at 3 for the level below which many pond fish get stressed. Find where each line goes under it. Write what you see.  
-  *Parent says:* Draw a dotted line at 3. Many pond fish get stressed below about 3. Where does each line dip below it? At what time?  
-  *Child mode:* Draw a dotted line at 3. Where do the lines dip below it?
-  - Ask: What could a fish farmer do on a cloudy day, when the line dips below the dotted line in the night? (good: Stir or splash the water to mix in air.; Feed the fish less.; Run an aerator at night.)
-  - Note: On the sunny day, the line dips to about 2.8 at the next dawn, just below 3. The cloudy day starts at 2.8, below 3, rises above 3 by 9 am, falls back to exactly 3.0 at midnight, then dips below it and reaches 1.5 at dawn. The 3 level is a rough guide. Different fish can stand different levels.
-  - Think: The farmer cannot see these numbers without a meter. What signs could the fish give?
+  *Parent does:* Put the slide in front of a light and help your child focus. Count the stomata in one view. If there's time, make a print of the top side and count again.  
+  *Parent says:* Look for the little pairs of lips. Each one is a stoma. Are there more on this side or on the other?  
+  *Child mode:* Look at the print through a phone microscope lens or a magnifying glass, with light behind it. You'll see a pattern like jigsaw pieces, and those are the skin cells. Now look for pairs of small curved cells that look like two lips, with a thin gap between them. The gap is a stoma, and the two curved cells are the guard cells that open and close it. How many can you count in one view? If you have time, make a print of the top side too and compare.
+  - Ask: Why might a leaf have so many tiny openings, and not a few big ones? (good: So that air can reach every part of the leaf.; Small ones can be closed to save water.; A big hole would let too much water out.)
+  - Tried it? See why: Most leaves have more stomata on the underside. It is shadier and cooler there, so less water escapes when they are open. Leaves that float, like a lotus leaf, have them on the top, because their underside is in the water.
+  - Note: A clip-on phone lens that magnifies about 60 times shows stomata well (about Rs 250 to 500, and you don't have to buy one). With a plain magnifying glass you'll see only a faint pattern of cells. Count those, and look at the drawing on the card about stomata.
+  - Think: A leaf can close the stomata to save water. What does the leaf lose by closing them?
+### a2 · Sun Leaf and Shade Leaf: same plant, two kinds of leaf (25 min)
+- **safety:** Ask before you pick leaves, and choose a plant that you or a grown-up knows. Stay away from plants with thorns or white milky sap, which can hurt your skin and eyes. Don't taste the leaves, and wash your hands afterwards.
+- **record:** Make a table with two columns, sun leaf and shade leaf. Write how many squares each one covers, which green matches, which feels thicker, and anything else you notice.
+- **s1 (5 min)**  
+  *Parent does:* Help your child choose two full-grown leaves from the same plant, one from the sun and one from the shade. Ask for a guess and a reason.  
+  *Parent says:* Both leaves are from the same plant. Do you think they'll be the same?  
+  *Child mode:* Find a bush, a tree or a big potted plant that has some leaves in bright sun and some in the shade of the other leaves. Pick one leaf from a sunny branch on the outside, and one from a shady place inside, both full-grown. Write 'sun' and 'shade' on two bits of paper and keep each leaf with the right one. Before you look closely, guess: which leaf will be bigger, and why?
+  - Ask: Which leaf do you think will be bigger? Why? (good: The shade leaf, to catch more light.; The sun leaf, because there is more food there.; They'll be the same.)
+  - Note: Choose leaves of about the same age. The newest leaves at the tip are still growing, so don't take those.
+- **s2 (12 min)**  
+  *Parent does:* Your child traces both leaves, counts the squares and feels how thick each leaf is. Write it all in the table.  
+  *Parent says:* More squares means a bigger surface for catching light. Count both and write down the numbers.  
+  *Child mode:* Put each leaf on squared paper and draw around it. Count the squares inside the line, and count a square only if more than half of it is inside. That tells you how much surface each leaf has to catch light with. Then hold each leaf between your finger and thumb. Which one feels thicker?
+  - Ask: What differences did you find? (good: One leaf is bigger.; One is thicker.; They are nearly the same.)
+  - Tried it? See why: In the shade there is little light, so a wide, thin leaf can catch more of it. In the sun there is plenty, so a leaf there can be smaller. She is thicker because she has more layers of green cells, and those can use the strong light.
+  - Note: Usually the shade leaf is bigger and thinner and the sun leaf is smaller and thicker, but the difference may be small. If you can't find one, try another plant. To be surer, take three leaves from the sun and three from the shade, add up the squares for each group and divide by 3. With 2 to 4 children, each child measures one pair.
+  - Check: Shade leaves are often bigger, thinner and darker green than sun leaves. What is the best reason? → **That way they catch more of the weak light**
+- **s3 (8 min)**  
+  *Parent does:* Match each leaf to a green. Then ask your child to say how the leaves differ and why.  
+  *Parent says:* They have the same parents and the same roots. What was different for these two?  
+  *Child mode:* Hold each leaf next to three green crayons, a light one, a middle one and a dark one. Which green is nearest to each leaf? Write it down. Now look at your whole table. How are the two leaves different, and why would the same plant make two different kinds of leaves?
+  - Tried it? See why: Shade leaves are often a darker green, because there is more chlorophyll in each bit of leaf to catch the weak light. While a leaf is still a bud, the plant senses how much light there is and grows the leaf to suit it.
+  - Think: If a plant moves from the sun to the shade, what kind of new leaves would you expect?
+### a3 · From Air to Soot: the carbon in a flame (20 min)
+- **safety:** A grown-up lights the diya and holds the spoon. Children watch from one metre away. Tie back long hair and keep dupattas and loose sleeves away, because they catch fire easily. Stand the diya on a steel plate on a steady table, away from curtains and paper, and keep a bowl of water near. The spoon gets hot enough to burn, so hold it with a thick cloth and let it cool for 5 minutes before anyone touches it. Never leave the diya alone. Use coconut oil if anyone at home is allergic to sesame.
+- **record:** Take a photo of the diya and the black patch on the spoon. Stick your five slips in your notebook in the right order.
+- **s1 (5 min) · grown-up needed**  
+  *Parent does:* Fill the diya, light it, and ask your child to trace the oil backwards. Write down the answers.  
+  *Parent says:* Somebody pressed this oil out of a seed or a coconut. And the plant who made that seed, what did she make it from?  
+  *Child mode:* A grown-up puts a wick and a spoonful of sesame or coconut oil in the diya and lights it. Watch the flame from one metre away. The oil is what's burning. Where did the oil come from? And where did they get what the oil is made of? Go back as far as you can, and write down your answers.
+  - Ask: What is the oil made from? And what was that made from? (good: From sesame seeds, or coconut.; The plant made it.; From sunlight, air and water.)
+  - Note: Don't correct the answers yet. The last step comes back to them.
+- **s2 (8 min) · grown-up needed**  
+  *Parent does:* Hold the underside of a cold spoon in the yellow tip of the flame for about 5 seconds, using a thick cloth, and then rest it on the steel plate. Your child watches.  
+  *Parent says:* Look at the underside of the spoon. It was clean before. What do you think that is?  
+  *Child mode:* Keep one metre away and watch. A grown-up holds a cold steel spoon with a thick cloth, so that the underside is in the yellow tip of the flame, and counts slowly to 5. Then the spoon goes on a steel plate to cool. What do you see on the underside? What could it be?
+  - Tried it? See why: The black is called soot, and it's mostly carbon. Oil has a lot of carbon in it. In the yellow part of the flame there isn't enough oxygen for all of it to burn, so tiny bits of hot carbon glow yellow there. The cold spoon catches some of them before they can burn.
+  - Note: If you can see hardly any black, hold it there a few seconds longer, but don't put the flame out with the spoon. If you like, clean the spoon and hold it low down near the blue part too. There should be much less black there, because more air gets in and the carbon burns away.
+  - Check: The black on the spoon is soot, which is mostly carbon. Where was that carbon before the plant made the oil? → **In the air, as carbon dioxide**
+- **s3 (7 min)**  
+  *Parent does:* Check that the spoon is cold before your child touches it. Your child rubs soot on paper, writes the five slips and puts them in order.  
+  *Parent says:* Where was the carbon first? Where did it go after that?  
+  *Child mode:* Wait 5 minutes, until the spoon is cold. Rub a little of the black on white paper with your finger. That's soot, and it's mostly carbon. Now write these five words on five slips of paper: soot, oil, air, flame, plant. Put them in the order in which the carbon went through them, with the first place on the left.
+  - Ask: Most candles are made from oil that came from under the ground. Where was the carbon in a candle before that? (good: In tiny sea creatures, a very long time ago.; In the air, millions of years ago.; In old plants.)
+  - Tried it? See why: The order is air, plant, oil, flame, soot. The plant took carbon dioxide out of the air and made sugar, and some of the sugar became oil in the seeds. Most of the carbon in the oil burned and went back into the air as carbon dioxide, and only a little stayed behind as soot.
+  - Note: The order is air, plant, oil, flame, soot. If your child starts with the plant, ask what the plant used to make sugar.
+  - Think: The carbon in the diya was in the air a year or two ago, and the carbon in a candle was there millions of years ago. What difference does that make to the air when each one burns?
+### a5 · The Pond's Day on Paper: draw a line graph of oxygen (30 min)
+- **record:** Draw both lines on one graph. Write the time of the highest and the lowest oxygen for each day.
+- **s1 (5 min)**  
+  *Parent does:* Ask your child to draw the guessed shape lightly in pencil on rough paper, and keep it to compare.  
+  *Parent says:* Think about who makes oxygen in a pond, and when. Then think about who uses it.  
+  *Child mode:* Imagine you measure the oxygen in a green fish pond every 3 hours, from 6 in the morning until 6 the next morning. You'll draw it as a line that goes up when there's more oxygen and down when there's less. Before you see any numbers, draw with your finger in the air what shape you think the line will make. When will it be highest, and when lowest?
+  - Ask: When do you think the oxygen will be highest, and when lowest? (good: Highest when the sun is strong.; Lowest at night.; Any honest guess with a reason.)
+  - Note: Don't say whether the guess is right, and don't show the numbers yet.
+- **s2 (15 min)**  
+  *Parent does:* Help your child draw and number the two lines, then put in the dots for the sunny day and join them. Then the cloudy day in another colour.  
+  *Parent says:* Take one time, go straight up until you reach the number, and make a dot. 4.5 is halfway between 4 and 5.  
+  *Child mode:* Draw a line along the bottom of your squared paper for the time. Mark 9 places on it, the same distance apart: 6 am, 9 am, 12 noon, 3 pm, 6 pm, 9 pm, 12 midnight, 3 am and 6 am. Draw a line up the left side for the oxygen and number it from 0 to 10. The numbers are milligrams of oxygen in one litre of water. (A milligram is a thousandth of a gram, so it is very little.) For each time, go up to the right number and put a dot. On the sunny day: 6 am 3.0, 9 am 4.5, 12 noon 7.0, 3 pm 9.0, 6 pm 8.0, 9 pm 6.5, 12 midnight 5.0, 3 am 3.8, and 6 am next day 2.8. Join the dots with a ruler. Then do the cloudy day in another colour. On the cloudy day: 6 am 2.8, 9 am 3.2, 12 noon 4.0, 3 pm 4.5, 6 pm 4.2, 9 pm 3.6, 12 midnight 3.0, 3 am 2.2, and 6 am next day 1.5.
+  - Ask: When is each line highest, and when is it lowest? (good: Both are highest at 3 in the afternoon.; Both are lowest at 6 the next morning.; The cloudy line is lower.)
+  - Tried it? See why: Both lines go up in the daylight, because plants and algae are making more oxygen than the pond uses. In the evening the making stops but the using goes on, so the lines go down until the light comes back.
+  - Note: Check the first three dots together, and the rest will go well. With 2 to 4 children, one can draw the sunny day and another the cloudy day on the same graph, and then check each other's dots.
+  - Check: On the graph, the cloudy day line is lower than the sunny day line all day. What is the best reason? → **In dim light the plants and algae make less oxygen**
+- **s3 (10 min)**  
+  *Parent does:* Help your child draw the dotted line at 3 and find the times when each line is below it.  
+  *Parent says:* Below the dotted line the fish are in trouble. How long is each line down there?  
+  *Child mode:* Many pond fish start to have trouble when there are less than about 3 milligrams of oxygen in a litre. So draw a dotted line across your graph at 3. Now look where your two lines go below it. At what times are the fish in trouble on the sunny day? And on the cloudy day?
+  - Ask: If you looked after this pond, what would you do on the cloudy night, and at what time? (good: Stir the water to mix in air.; Start before midnight, when the line reaches 3.; Give the fish less food that day.)
+  - Tried it? See why: After the sunny day the fish are in trouble only just before sunrise. After the cloudy day they are in trouble from midnight until morning, because the night began with less oxygen. So a fish farmer watches the sky as well as the pond.
+  - Note: The sunny line is below 3 only at the very end, 2.8 at 6 the next morning. The cloudy line starts at 2.8, goes above 3 at about half past 7 in the morning, comes down to exactly 3.0 at midnight and is at 1.5 by 6 in the morning. The 3 is a rough number, because different fish can manage with different amounts.
+  - Think: A farmer without a meter can't see these numbers. What could the fish show the farmer?
 
 ## Projects
-### p1 · Sealed Jar Garden: a garden that recycles its own air (40 min, 28 days)
-- **safety:** Wash your hands after touching the soil. If mould grows, a grown-up removes it and you do not sniff it. Keep the jar out of direct sun, because a closed jar in strong sun gets hot enough to cook the plants.
-- **record:** Take a photo of the jar on days 1, 7, 14 and 28. Measure the tallest stem in centimetres each time. Write how many water drops there were, whether the plants grew, and anything that went wrong.
-- **schedule:** day 1: Build the jar garden. Close the lid. Place it in bright light, out of direct sun. (40 min); day 2: Look for water drops on the glass. Draw the jar. (5 min); day 7: Look and draw. Note any new leaves, mould or wilting. (5 min); day 14: Look and draw. Compare with day 1. (5 min); day 28: Look, draw and write what the jar did without being opened for four weeks. (10 min)
+### p1 · Sealed Jar Garden: can a garden live in a closed jar? (40 min, 28 days)
+- **safety:** Wash your hands after touching the soil. If mould (grey or white fluff) grows, a grown-up opens the jar outside and takes it out, and you shouldn't breathe it in. Keep the jar out of direct sun, because a closed jar in strong sun gets hot enough to kill the plants.
+- **record:** Take a photo of the jar on days 1, 7, 14 and 28. Each time, measure the tallest stem through the glass in centimetres. Write whether there are water drops, new leaves, yellow leaves or mould.
+- **schedule:** day 1: Build the jar garden. Close the lid. Place it in bright light, out of direct sun. (40 min); day 2: Look for water drops on the glass. Draw the jar. (5 min); day 7: Look and draw. Note any new leaves, mould or wilting. (5 min); day 14: Look and draw. Compare with day 1. (5 min); day 28: Look, measure, and write down what happened in the four weeks. (10 min)
 - **s1 (5 min)**  
-  *Parent does:* Show the jar and plants. Ask what will happen to a sealed garden over four weeks. Write the guess.  
-  *Parent says:* We will seal two plants in a jar for four weeks. No new air, no new water. What do you think will happen? Why do you think so?  
-  *Child mode:* We seal a garden in a jar. It gets no new air or water. What will happen? Why?
-  - Ask: Do you think the plants will live? What will they need from outside the jar? (good: They will die because they have no new air.; They need light, which comes through the glass.; They will live because they recycle the air and water.)
-  - Note: Do not correct the guess. Any guess with a reason is a good start. The jar needs light from outside, but no air and no water.
+  *Parent does:* Show the jar and the plants. Ask for a guess and a reason, and write them on the first page of the jar diary.  
+  *Parent says:* They can't get any new air or water for four weeks. Will they be all right?  
+  *Child mode:* You're going to plant two small plants in a big glass jar, give them a little water, close the lid and not open it for four weeks. Light can get in through the glass, but no air and no water. What do you think will happen to the plants? Write down your guess and your reason.
+  - Ask: What does a plant need? Which of those can get into the closed jar? (good: Light can get in through the glass.; They'll run out of air.; They'll run out of water.)
+  - Note: Don't say whether the guess is right.
 - **s2 (20 min)**  
-  *Parent does:* Put pebbles in the jar, then soil about 6 centimetres deep. Plant the two plants. Measure the tallest stem and write it down. Spray lightly with water. Close the lid.  
-  *Parent says:* Put the pebbles in first. Add the soil. Plant the two plants gently. Spray the soil with water, just a little, and close the lid.  
-  *Child mode:* Add pebbles, then soil. Plant two plants. Spray lightly. Close the lid.
-  - Note: The soil should be damp, not wet. Water should not pool at the bottom. If water drips down the glass at the start, open the lid for an hour to let some out. Use plants that like moist air. Cacti and succulents will rot in a sealed jar. In the damp monsoon, mould grows easily, so spray very lightly and keep the soil a little drier. With 2 to 4 children, each builds a jar of their own, and one child can make a second jar with the lid left off and not watered, to compare with the sealed one.
+  *Parent does:* Help your child put in the pebbles, the soil and the plants, measure the tallest stem, spray lightly and close the lid.  
+  *Parent says:* Pebbles first, then soil, then the plants. Only a little water, because none of it can get out again.  
+  *Child mode:* Put a layer of pebbles in the jar, about 2 centimetres deep. Extra water can collect there, so the roots don't sit in it. Then put in damp soil, about 6 centimetres deep. Make two holes, put in the plants and press the soil around them. Measure the tallest stem and write it down. Spray a little water, about 5 sprays, and close the lid tightly.
+  - Tried it? See why: Most of the water a plant drinks goes out again through the stomata as vapour. In an open pot it's lost, and you have to water the plant again. Watch where it goes in the closed jar.
+  - Note: The soil should be damp and not wet. If water runs down the glass on the first day, leave the lid open for an hour. Use plants that like damp air. Cactuses and other juicy plants rot in a closed jar. In the monsoon, mould grows easily, so use less water. With 2 to 4 children, one can make a second jar with no lid and no more water, to compare.
   - Check: Why is the jar kept in bright light but out of direct sun? → **The plants need light, but a closed jar in strong sun gets too hot**
 - **s3 (5 min)**  
-  *Parent does:* Place the jar in bright light, out of direct sun. On day 2, look for water drops on the glass and take a photo of the jar.  
-  *Parent says:* Look at the inside of the glass. Do you see water drops?  
-  *Child mode:* Look for drops on the glass. Take a photo of the jar.
-  - Ask: Where did the water drops come from, and where will they go? (good: From the soil and the leaves. They rise as vapour and turn back into drops.; They will run down and water the plants again.; It's a little rain inside the jar.)
+  *Parent does:* Put the jar in bright light, out of direct sun. On day 2, look at the glass together and take a photo.  
+  *Parent says:* Nobody has poured any water in since yesterday. So where did this come from?  
+  *Child mode:* Put the jar in a bright place where the sun doesn't shine straight on it. On day 2, look at the inside of the glass. What do you see there? Where do you think it came from? Take a photo. Look again on days 7, 14 and 28, and measure the tallest stem each time.
+  - Ask: What is on the glass? Where did it come from, and where will it go? (good: Water drops, from the soil and the leaves.; They'll run down into the soil.; It's like rain in the jar.)
+  - Tried it? See why: Water went up from the soil and out of the leaves as vapour. When the vapour touched the cool glass it turned back into drops, and they run down into the soil for the roots to drink again.
+  - Note: If you see no drops, look early in the morning, when the glass is cool. If there is so much water that you can't see in, open the lid for an hour.
   - Wait: Look again on days 7, 14 and 28
 - **s4 (10 min)**  
-  *Parent does:* On day 28, compare your photos. Write what the jar did. Do not open it before then, unless mould spreads.  
-  *Parent says:* Compare the photos. What changed? What stayed the same? Where do you think the plants got air and water from?  
-  *Child mode:* Compare your photos. What changed? What stayed the same?
-  - Ask: How did the plants breathe and drink for four weeks in a sealed jar? (good: They used the air in the jar over and over.; In light, they made oxygen and used carbon dioxide. At night and in the soil, the other way round.; The water went round and round.)
-  - Note: Many sealed jars last for months. A man named David Latimer is reported to have planted a bottle garden in 1960, watered it once in 1972 and then sealed it, and the plants were said to be alive decades later. If mould grows, open the lid for a day and remove it. If the plants die, that is a result too. Ask which need was missing.
-  - Think: The jar had plants and soil bacteria and fungi. What do you think each does in the air cycle?
+  *Parent does:* Compare the photos and the stem numbers. Ask your child to explain what happened. Look at the first guess together.  
+  *Parent says:* Look at the first photo and the last one. What changed?  
+  *Child mode:* It's day 28. Put your photos in a row and compare them. Are the plants taller? Are there new leaves, or yellow ones? Nobody gave them any air or water for four weeks. So how did they get what they needed, or what do you think was missing?
+  - Ask: Where did the plants get carbon dioxide and oxygen from, in a closed jar? (good: They used the same air again and again.; In the light they made oxygen, and at night they used it.; The soil gave some carbon dioxide.)
+  - Tried it? See why: In the light, the plants take in carbon dioxide and give out oxygen. The bacteria and fungi in the soil, and the plants themselves, use that oxygen and give carbon dioxide back. So the same air is used again and again. Only light has to come in from outside.
+  - Note: Many closed jars last for months. David Latimer in England is reported to have planted one in 1960, watered it in 1972 and then sealed it, and the plants were still growing more than 40 years later. If your plants died, ask what may have gone wrong: too much water, too little light, or too much heat.
+  - Think: What would happen to the air in the jar if you kept it in a dark cupboard for a week?
 
 ## Challenges
 ### c1 · Greenhouse Budget: spend 100 coins to grow the most tomatoes (35 min)
-- **problem:** This challenge uses the idea of a limiting factor, the one thing in shortest supply that sets how fast a plant can grow. A greenhouse grower has 100 coins. Light, carbon dioxide and warmth can each be raised from level 1 to level 2 or 3, at a price. A tomato plant grows only as fast as the lowest of the three levels. Find the best way to spend the coins.
-- **your turn:** Make your best plan on paper. Say which factor limits the growth and why spending more on another factor would be wasted. Then ask: what is the limiting factor for a plant in your own home, and what free thing could you do about it?
-- **constraints:** Spend no more than 100 coins in total.; Light costs 20 coins for level 2 and 50 coins for level 3. Carbon dioxide costs 30 coins for level 2 and 60 coins for level 3. Warmth costs 10 coins for level 2 and 40 coins for level 3.; Every factor starts at level 1 for free.; Growth equals the lowest of the three levels. If two plans have the same growth, the plan with the higher total of all three levels wins.
-- **general:** Spend the coins evenly: raise every factor to level 2 and keep the spare coins, for growth 2.; Raise the cheapest factor first, which is warmth, then the next cheapest, and stop when you can no longer afford to raise all three.; Check that you are not spending coins on a factor that is already above the lowest.
-- **creative:** Find a free way to raise a level: for example, move the plants to the sunniest bench for free light, or open vents for free fresh air with more carbon dioxide.; Share the greenhouse with a neighbour and split the costs of carbon dioxide so that both reach level 3.; Ask which factor is the limiting one on a cloudy winter day, and change the plan for that season.
+- **problem:** A plant grows only as fast as the thing there is least of. We call that the limiting factor. You have a greenhouse, which is a house of glass or plastic for growing plants, and 100 coins. You can raise light, carbon dioxide and warmth, each from level 1 up to level 2 or level 3, but every step costs coins. In this game, your tomatoes grow as fast as the lowest of the three levels. How will you spend the coins so that they grow the most?
+- **your turn:** Write down your best plan, what it costs, and which factor is the lowest in it. Then look at a plant at your own home. What do you think is the limiting factor there, and what could you do about it without spending anything?
+- **constraints:** You can spend up to 100 coins, and no more.; Light costs 20 coins for level 2, or 50 coins for level 3.; Carbon dioxide costs 30 coins for level 2, or 60 coins for level 3.; Warmth costs 10 coins for level 2, or 40 coins for level 3.; Each price is the whole price from level 1. So light at level 3 costs 50, not 20 and 50.; Light, carbon dioxide and warmth all start at level 1, and level 1 is free.; Growth is the lowest of the three levels. If light is 3, carbon dioxide is 1 and warmth is 2, then growth is 1.; If two plans have the same growth, add up the three levels. The plan with the bigger total wins.
+- **general:** Start by writing the three levels side by side and finding the lowest one.; Before you buy anything, ask whether it will change the lowest level. If it doesn't, the growth stays the same.; Work out what it costs to raise all three to level 2, and then to level 3. Which of these can you pay for?
+- **creative:** Is there a way to raise a level without paying? You could move the plants to the sunniest place, or open a window to let in fresh air with carbon dioxide.; You could share the greenhouse with a neighbour and pay half each.; Make the plan again for a cloudy winter day, when light falls back to level 1.
 - **s1 (5 min)**  
-  *Parent does:* Read the problem and the price list. Ask your child to say what limits a plant on a dim day. Write down the answer.  
-  *Parent says:* A plant grows only as fast as the lowest of the three levels: light, carbon dioxide and warmth. If one is low, does it help to raise the other two? Why do you think so?  
-  *Child mode:* Put the three cards in a row. Which factor do you think holds the plant back? Say why.
-  - Ask: If light is level 1, would more carbon dioxide help? (good: No, because light is still the lowest.; Not by itself.; Only if light goes up too.)
+  *Parent does:* Help your child make the three cards and bars. Talk through the example in the picture until the rule is clear.  
+  *Parent says:* Find the shortest bar. What happens to the growth if you make one of the other bars taller?  
+  *Child mode:* Write Light, Carbon dioxide and Warmth on three cards and put them in a row. Draw a bar above each one, with room for three levels. Each starts at level 1. Growth is always the same as the lowest bar. In the picture, light is 1, carbon dioxide is 2 and warmth is 3. What is the growth there? And if you raised only carbon dioxide to 3, what would the growth be then?
+  - Ask: If light is at level 1, does it help to buy more carbon dioxide? (good: No, light is still the lowest.; Only if light goes up too.)
+  - Tried it? See why: Growth stays at 1, because light is still at level 1. Only raising the lowest one makes the plants grow faster.
+  - Note: In the picture the growth is 1. With carbon dioxide at 3 the growth is still 1, because light is still at 1.
 - **s2 (15 min)**  
-  *Parent does:* Make two or three different plans. Add up the cost and find the growth for each. Write them in a table.  
-  *Parent says:* Try a few plans. Add up the cost. Find the lowest level. Which plan gives the highest growth for 100 coins?  
-  *Child mode:* Try some plans. Add the cost. Find the lowest level.
-  - Ask: Which plan gives the most growth, and how much does it cost? (good: Raising all three to level 2 costs 60 and gives growth 2.; Raising only light to level 3 gives growth 1, because the others are still level 1.; Level 3 for all costs 150, which is too much.)
-  - Note: The most growth that 100 coins can buy is 2, because level 3 for all three costs 150. All three at level 2 costs 60. The tie-break then picks a plan with a higher total. Light 2, carbon dioxide 2 and warmth 3 costs 90 and totals 7. Light 3, carbon dioxide 2 and warmth 2 also costs 90 and totals 7. Light 3 and warmth 3 with carbon dioxide at 1 costs 90 but gives growth 1.
+  *Parent does:* Help your child try at least three plans and write the cost and the growth of each in a table.  
+  *Parent says:* Did that plan stay within 100 coins? What is its lowest level?  
+  *Child mode:* Use beans or coins as your 100 coins. Make a plan: choose a level for each of the three, add up what it costs, and find the lowest level. That is the growth. Write it in a table with five columns: light, carbon dioxide, warmth, cost, growth. Now try at least two more plans. Light costs 20 for level 2 or 50 for level 3, carbon dioxide 30 or 60, and warmth 10 or 40.
+  - Ask: Which of your plans gives the most growth? What does it cost? (good: The one with all three at level 2.; It costs 60.; Level 3 for all of them is too much.)
+  - Tried it? See why: Level 3 for all three would cost 50 + 60 + 40 = 150 coins, so you can't reach growth 3. That means the best growth is 2, and for that all three have to be at level 2 at least.
+  - Note: All three at level 3 would cost 150, so growth 3 is not possible and the most you can get is 2. All three at level 2 costs 60. With the coins left over you can raise one more: light 3, carbon dioxide 2, warmth 2 costs 90 and has a total of 7, and light 2, carbon dioxide 2, warmth 3 also costs 90 and has a total of 7. Light 2, carbon dioxide 3, warmth 2 costs 90 too. So three plans share the first place.
   - Check: A grower spends 50 coins on light level 3 and leaves carbon dioxide at level 1. What is the growth? → **1, because carbon dioxide is still the lowest**
 - **s3 (10 min)**  
-  *Parent does:* Choose your best plan. Write why the other plans were worse. Think of a free way to raise one factor.  
-  *Parent says:* Which plan is best? Why were the others worse? Can you think of a free way to raise one factor?  
-  *Child mode:* Which plan is best? Why were the others worse?
-  - Think: In a real greenhouse, a grower measures and finds out which factor limits the plants. How would you find this in a pot plant at home?
+  *Parent does:* Your child draws the best plan, marks the lowest bar or bars and explains the choice.  
+  *Parent says:* Tell me why this plan is better than the other ones you tried.  
+  *Child mode:* Choose your best plan and draw its three bars. Mark the lowest bar. Then explain it to someone: why is it better than your other plans, and where would spending more be a waste? And can you think of one way to raise light, carbon dioxide or warmth without paying?
+  - Tried it? See why: When your plan has two bars at 2 and one at 3, two things are holding the plants back together. To get to growth 3 you would have to raise both of them.
+  - Think: A real plant has no numbers on it. How could you find out what is holding back a plant in a pot at home?
 
 ## Worksheets
 ### Making and Spending (core) (core, 16 questions)
 1. (mcq) What does a green plant do with the air during the night?  
    Options: Take in carbon dioxide and give out oxygen / Take in a little oxygen and give out a little carbon dioxide / Nothing, because plants sleep at night / Take in only nitrogen  
-   **Answer:** Take in a little oxygen and give out a little carbon dioxide. *Why:* At night there is no light, so photosynthesis stops. But every cell of the plant still respires, so they take in some oxygen and give out some carbon dioxide. It is a common wrong idea that plants do nothing at night.
+   **Answer:** Take in a little oxygen and give out a little carbon dioxide. *Why:* At night there's no light, so photosynthesis stops, but every cell of the plant goes on respiring. So the plant takes in a little oxygen and gives out a little carbon dioxide. Many people think plants do nothing at night, and that isn't right.
 2. (fill) The job that needs light and builds sugar from carbon dioxide and water is called ____.  
-   **Answer:** ['photosynthesis']. *Why:* Photosynthesis means putting together with light. It happens in the green parts of plants, in algae and in cyanobacteria.
-3. (truefalse) The roots of a plant do photosynthesis.  
-   **Answer:** False. *Why:* False. Roots under the ground get no light and have no chlorophyll. They respire, and live on sugar sent down from the leaves.
+   **Answer:** ['photosynthesis']. *Why:* Photosynthesis means 'putting together with light'. It happens in the green parts of plants, and in algae and cyanobacteria.
+3. (truefalse) The roots of a mango tree, deep in the soil, do photosynthesis.  
+   **Answer:** False. *Why:* False. Roots in the soil get no light and aren't green. They only respire, and they live on sugar sent down from the leaves.
 4. (mcq) Blue-purple cabbage water turns pink when you blow into it through a straw. What does your breath add to the water?  
    Options: Oxygen, which makes the water pink / Heat, which changes the colour / Nitrogen, which bleaches the cabbage / Carbon dioxide, which makes the water slightly sour  
-   **Answer:** Carbon dioxide, which makes the water slightly sour. *Why:* Your breath has a lot of carbon dioxide. It dissolves in water and makes a weak acid, and cabbage water turns pinker with acid. Heat from the breath is far too small to change the colour.
-5. (sort) Each of these belongs to photosynthesis or to respiration. Sort them.  
-   **Answer:** Needs light → Photosynthesis; Happens in chloroplasts → Photosynthesis; Happens in mitochondria → Respiration; Goes on in the day and the night → Respiration; Gives out oxygen → Photosynthesis; Breaks sugar down to release energy → Respiration. *Why:* Photosynthesis needs light, happens in chloroplasts and gives out oxygen. Respiration happens in mitochondria, goes on all the time and releases energy from sugar. A strong answer keeps the two jobs apart.
-6. (mcq) Why do fish in a green pond often gasp at the surface just before sunrise?  
+   **Answer:** Carbon dioxide, which makes the water slightly sour. *Why:* Your breath has a lot of carbon dioxide in it. Some of it joins with the water and makes a weak acid, and cabbage water turns pinker with acid. Your breath is a little warm too, but far too little to change the colour.
+5. (sort) Does each of these belong to photosynthesis or to respiration? Sort them.  
+   **Answer:** Needs light → Photosynthesis; Happens in chloroplasts → Photosynthesis; Happens in mitochondria → Respiration; Goes on in the day and the night → Respiration; Gives out oxygen → Photosynthesis; Breaks sugar down to release energy → Respiration. *Why:* Photosynthesis needs light, happens in chloroplasts and gives out oxygen. Respiration breaks down sugar to get energy, happens mostly in mitochondria, and goes on all day and all night.
+6. (mcq) Why do fish in a green pond often gulp at the surface just before sunrise?  
    Options: The oxygen in the water is at its lowest point then / The water is at its warmest then / The plants have made too much oxygen / The fish are hungry  
-   **Answer:** The oxygen in the water is at its lowest point then. *Why:* All night, the fish, the plants and the mud use oxygen, and nothing makes any. So the oxygen is lowest just before the sun comes up. Too much oxygen would not make fish gasp.
-7. (order) Put these in order, starting from a sunny afternoon, to show what happens to the oxygen in a pond.  
-   **Answer:** order shown. *Why:* Oxygen rises while there is light. When the light goes, the making stops but the using goes on, so the oxygen falls until the sun returns.
+   **Answer:** The oxygen in the water is at its lowest point then. *Why:* All night the fish, the plants, the algae and the bacteria in the mud use oxygen, and nobody makes any. So there is least of it just before the sun comes up.
+7. (order) What happens to the oxygen in a pond from one sunny afternoon to the next morning? Put these in order.  
+   **Answer:** order shown. *Why:* The oxygen goes up while there is light. When the light goes, the making stops but the using goes on, so the oxygen keeps going down until the sun comes back.
 8. (truefalse) Warm water holds more dissolved oxygen than cold water.  
-   **Answer:** False. *Why:* False. Warm water holds less dissolved gas than cold water. This is one reason hot nights are dangerous for pond fish.
-9. (match) Match each part of a plant to what it does.  
-   **Answer:** Chloroplast → Sugar is built using light; Mitochondrion → Sugar is broken down with oxygen; Stoma → Gases move in and out of the leaf; Guard cell → Opens and closes the stoma. *Why:* Chloroplasts build sugar and mitochondria spend it. Stomata are the doors for gases, and the guard cells are the two cells that open and close each door.
-10. (mcq) A pot plant is kept in a dark cupboard for a whole month. What happens to the sugar the plant has stored?  
-   Options: It slowly gets used up, because the plant respires and makes no new sugar / It grows bigger, because the plant is resting / It stays exactly the same / It turns into oxygen  
-   **Answer:** It slowly gets used up, because the plant respires and makes no new sugar. *Why:* In the dark, photosynthesis stops, but respiration goes on. The plant keeps spending sugar and makes none, so the store shrinks and the plant weakens.
+   **Answer:** False. *Why:* False. Warm water holds less oxygen than cold water. That's one reason why hot nights are dangerous for fish in a pond.
+9. (match) Match each part to what happens there.  
+   **Answer:** Chloroplast → Sugar is built using light; Mitochondrion → Sugar is broken down with oxygen; Stoma → Gases move in and out of the leaf; Guard cell → Opens and closes the stoma. *Why:* Sugar is made in the chloroplasts and broken down in the mitochondria. Gases go in and out through the stomata, and the guard cells on each side open and close them.
+10. (mcq) A plant in a pot is kept in a dark cupboard for a whole month. What happens to the sugar stored in the plant?  
+   Options: It slowly gets used up, because the plant respires and makes no new sugar / There is more and more of it, because the plant is resting / It stays exactly the same / It turns into oxygen  
+   **Answer:** It slowly gets used up, because the plant respires and makes no new sugar. *Why:* Without light there's no photosynthesis, but the cells still need energy, so respiration goes on. The plant uses up the sugar and makes none, and gets weaker.
 11. (fill) Pineapples and cactuses open their stomata at night so that they lose less ____.  
-   **Answer:** ['water']. *Why:* At night it is cooler, so less water escapes through the open stomata. These plants take in carbon dioxide at night and use it the next day, with their stomata closed.
-12. (write) A neighbour says, 'Plants make oxygen, so the more plants in a fish pond, the better.' Explain what could go wrong.  
-   **Answer:** A strong answer says that plants make oxygen only in light. At night, plants use oxygen too, along with the fish and the mud. A very thick growth of plants or algae can use more oxygen at night than the pond has, so the fish may gasp at dawn. It also says that cloudy days make less oxygen, and that a balance matters more than a count.. *Why:* The answer should show that plants both make and use oxygen, and that the night is the time of danger.
-13. (write) Use the words light and respiration to explain why a plant in a very dim corner might slowly lose weight even though they are alive.  
-   **Answer:** A strong answer says that respiration goes on all the time and spends sugar. In very dim light, the plant makes less sugar by photosynthesis than they spend by respiration. So the plant is below the compensation point and slowly loses weight.. *Why:* The answer should compare the sugar made with the sugar spent, and say that light decides which is bigger.
-14. (draw) Draw a graph showing how the oxygen in a pond changes from one afternoon to the next morning. Mark the highest point with a sun and the lowest point with a moon.  
-   **Answer:** A line that rises through the morning to a peak in the afternoon, then falls through the evening and night to its lowest point just before dawn. The sun is at the peak and the moon at the low point.. *Why:* A strong drawing shows the lowest point near dawn, not at midnight, because the oxygen keeps falling all night.
-15. (perspective) Fish are gasping at dawn in a pond in Nagapattinam after three cloudy days. Three people say what to do.  
-   **Answer:** Any choice can be strong if it uses the science. For example, stirring and feeding less is quick and cheap and fixes the missing oxygen. A strong answer says that the neighbour is right that fresh water has oxygen, but draining and refilling takes days and may harm the fish. It also says that the fish farmer's powder might help in some cases, but it does not add oxygen unless it is the right kind.. *Why:* Stirring mixes air in at once and attacks the real problem, which is a lack of oxygen. The other ideas are slower or do not fix the oxygen. There is more than one reasonable view, so the reasons matter.
-16. (mcq) After three cloudy days, which one thing would most likely help a pond at 4 in the morning?  
+   **Answer:** ['water']. *Why:* The air is cooler at night, so less water escapes through the open stomata. These plants store carbon dioxide at night and use it the next day with their stomata shut.
+12. (write) A neighbour says, 'Plants make oxygen, so the more plants in a fish pond, the better.' What could go wrong? Explain it to the neighbour.  
+   **Answer:** A strong answer says that plants make oxygen only when there's light, and at night they use it, along with the fish and the bacteria in the mud. If there are very many plants or algae, they can use up so much at night that the fish gulp in the morning. It may also say that it's worse after cloudy days.. *Why:* The answer should show that plants both make and use oxygen, and that the danger is at night.
+13. (write) A plant stands in a very dark corner. She is alive, but week by week she gets thinner. Explain why, and use the words light and respiration.  
+   **Answer:** A strong answer says that respiration goes on all the time and uses up sugar. In very little light the plant makes less sugar than she uses, so what she has stored gets less and less.. *Why:* The answer should compare the sugar made with the sugar used, and say that light decides which one is bigger.
+14. (draw) Draw a line that shows how the oxygen in a pond changes from one morning to the next morning. Put a sun at the highest point and a moon at the lowest.  
+   **Answer:** The line goes up from the morning to a highest point in the afternoon, and then down through the evening and the whole night to the lowest point just before sunrise. The sun is at the top and the moon at the bottom.. *Why:* Look where the lowest point is. It should be just before sunrise and not at midnight, because the oxygen goes on falling all night.
+15. (perspective) Fish are gulping before sunrise in a pond in Nagapattinam, after three cloudy days. Three people say what should be done.  
+   **Answer:** Any choice can be strong if it uses what you know about oxygen. Stirring mixes in air at once and costs almost nothing. Fresh water does bring some oxygen, so the neighbour has a point, but draining a pond takes a long time and can harm the fish. A powder may help with some other trouble, but the farmer should find out what is in it and whether it adds any oxygen.. *Why:* The trouble is too little oxygen, and stirring brings in oxygen straight away. The other ideas are slower or may not add any. Your reasons matter more than which one you choose.
+16. (mcq) It's 4 in the morning after three cloudy days. Which of these would help the fish in a pond the most?  
    Options: Adding more fish / Adding extra food / Stirring the water to mix in air / Covering the pond with a cloth  
-   **Answer:** Stirring the water to mix in air. *Why:* Stirring mixes air from above into the water, which adds oxygen when nothing is making it. More fish and more food would use up more oxygen. A cloth would cut off even more air.
+   **Answer:** Stirring the water to mix in air. *Why:* Stirring mixes air into the water, and that adds oxygen at a time when nobody is making any. More fish and more food would use up more oxygen, and a cloth would keep the air away.
 ### Limits, Pumps and the Carbon Trip (stretch) (stretch, 16 questions)
-1. (mcq) A leaf is at its compensation point. What is true about its gases overall?  
-   Options: Oxygen leaves in large amounts / Only carbon dioxide enters / No oxygen or carbon dioxide leaves or enters overall / The leaf makes no sugar  
-   **Answer:** No oxygen or carbon dioxide leaves or enters overall. *Why:* At the compensation point, the sugar made equals the sugar spent. The oxygen from photosynthesis is used by respiration, and the carbon dioxide from respiration is used by photosynthesis, so nothing moves in or out overall. The leaf is still making sugar.
-2. (mcq) A leaf is in bright light, but there is very little carbon dioxide around them. Adding more light does not speed up photosynthesis. What is the limiting factor?  
+1. (mcq) At one brightness, a plant makes exactly as much sugar as the plant uses. This is called the compensation point. What is true about the gases there?  
+   Options: A lot of oxygen goes out / Only carbon dioxide goes in / Overall, no oxygen or carbon dioxide goes in or out / The plant makes no sugar  
+   **Answer:** Overall, no oxygen or carbon dioxide goes in or out. *Why:* The plant is still making sugar, but uses all of it. The oxygen from photosynthesis is used up by respiration, and the carbon dioxide from respiration is used by photosynthesis, so overall nothing goes in or out.
+2. (mcq) A leaf is in bright light, but there is very little carbon dioxide in the air there. More light doesn't make photosynthesis any faster. What is the limiting factor?  
    Options: Carbon dioxide / Light / Chlorophyll colour / The size of the pot  
-   **Answer:** Carbon dioxide. *Why:* The limiting factor is the one in shortest supply. If more light does not help, light is no longer the shortest. Here carbon dioxide is.
-3. (fill) A carbon atom in your breath may next be taken in by a ____.  
-   **Answer:** ['leaf', 'plant', 'alga', 'algae']. *Why:* Carbon dioxide in the air is taken in by leaves, and by algae and cyanobacteria in the sea. Then it is built into sugar, and the trip goes on.
+   **Answer:** Carbon dioxide. *Why:* The limiting factor is the one there is too little of. More light didn't help, so it isn't light. There is very little carbon dioxide, so that is what holds the leaf back.
+3. (fill) You breathe out a carbon atom, in carbon dioxide. Who could take it in next, to make sugar? A ____.  
+   **Answer:** ['leaf', 'plant', 'alga', 'algae']. *Why:* Leaves take in carbon dioxide from the air, and so do algae and cyanobacteria in water. They build it into sugar, and the atom goes on from there.
 4. (truefalse) Most coal was made from the bodies of dinosaurs.  
-   **Answer:** False. *Why:* False. Most coal formed from swamp plants about 300 million years ago, before the first dinosaurs. Oil formed mostly from tiny sea living things.
+   **Answer:** False. *Why:* False. Most of the big coal swamps grew about 300 million years ago, long before the first dinosaurs. Oil was made mostly from tiny living beings in the sea.
 5. (sort) Sort these plants by when they mostly open their stomata.  
-   **Answer:** Pineapple → Mostly at night; Cactus → Mostly at night; Rice → Mostly in the day; Wheat → Mostly in the day; Kalanchoe → Mostly at night. *Why:* Pineapple, cactus and Kalanchoe are CAM plants, which open their stomata in the cool night to save water. Rice and wheat open theirs by day, and lose more water.
-6. (match) Match each plant to the way they cope with heat and water.  
-   **Answer:** Sugarcane → A pump that gathers carbon dioxide; Pineapple → Opens stomata at night; Rice → Hands carbon dioxide straight to rubisco; Cactus → Does photosynthesis in a green stem. *Why:* Sugarcane is a C4 plant with a carbon dioxide pump. Pineapple is a CAM plant. Rice has no pump and hands carbon dioxide straight to rubisco. A cactus has no proper leaves, so the green stem does the work.
+   **Answer:** Pineapple → Mostly at night; Cactus → Mostly at night; Rice → Mostly in the day; Wheat → Mostly in the day; Kalanchoe → Mostly at night. *Why:* Pineapple, cactus and Kalanchoe are CAM plants. They open their stomata in the cool night and so lose less water. Rice and wheat open theirs in the day, and they need more water.
+6. (match) Match each plant to how the plant gets carbon dioxide or makes sugar.  
+   **Answer:** Sugarcane → Packs carbon dioxide into inner cells like a pump; Pineapple → Takes in carbon dioxide at night and stores it; Rice → Takes it in by day, with no pump and no store; Cactus → Makes sugar in a green stem. *Why:* Sugarcane is a C4 plant and has the pump. Pineapple is a CAM plant. Rice has neither. Cactuses are CAM plants too, and most of them have no flat leaves, so the green stem makes the sugar.
 7. (mcq) Which stage of photosynthesis gives out the oxygen?  
    Options: The light stage, where water is split / The sugar-building stage, where carbon dioxide is joined / Respiration in the mitochondria / The closing of the stomata  
-   **Answer:** The light stage, where water is split. *Why:* The oxygen comes from the water that is split in the light stage. The sugar-building stage uses the energy carriers that the light stage charged up.
+   **Answer:** The light stage, where water is split. *Why:* In the light stage water is split, and the oxygen in it goes out. The sugar-building stage uses the energy carriers that the light stage has charged.
 8. (mcq) A graph of photosynthesis against light rises steeply and then goes flat. What does the flat part show?  
    Options: The plant has stopped being alive / Light has stopped being needed / Something else, such as carbon dioxide or warmth, is now the limit / The leaf has run out of water  
-   **Answer:** Something else, such as carbon dioxide or warmth, is now the limit. *Why:* When more light no longer makes any difference, light is no longer the shortest supply. Another factor has taken over as the limit.
-9. (mcq) Why does the amount of carbon dioxide in the whole Earth's air dip each northern summer?  
-   Options: The northern oceans freeze / The land plants of the north are growing and taking in carbon dioxide / People burn less fuel in summer / The Sun gets brighter in summer  
-   **Answer:** The land plants of the north are growing and taking in carbon dioxide. *Why:* Most of the Earth's land lies in the north. When the leaves open in spring, photosynthesis pulls carbon dioxide out of the air. In autumn, the fallen leaves rot and give it back.
-10. (order) Put these in order along the trip of one carbon atom.  
-   **Answer:** order shown. *Why:* The atom goes from air to leaf to grain to child and back to the air. Photosynthesis takes it in and respiration gives it back.
+   **Answer:** Something else, such as carbon dioxide or warmth, is now the limit. *Why:* On the flat part more light makes no difference, so there is already enough light. Something else, such as carbon dioxide or warmth, is holding the plant back now.
+9. (mcq) Why does the amount of carbon dioxide in the air of the whole Earth go down a little each northern summer?  
+   Options: The northern seas freeze / The land plants of the north are growing and taking in carbon dioxide / People burn less fuel in summer / The Sun gets brighter in summer  
+   **Answer:** The land plants of the north are growing and taking in carbon dioxide. *Why:* Most of the Earth's land is in the north. When the plants there are in leaf, they take in more carbon dioxide than is given out. In autumn the leaves fall and rot, and it goes up again.
+10. (order) Where does this carbon atom go? Put the places in order.  
+   **Answer:** order shown. *Why:* Photosynthesis takes the atom out of the air into a leaf, and respiration in the child's cells puts it back into the air.
 11. (write) Explain why a very green pond can still be dangerous for fish at night.  
-   **Answer:** A strong answer says that a thick green bloom is a huge crowd of algae. By day they make a lot of oxygen. At night they all use oxygen and make none. If the bloom dies, it rots and uses even more. So the pond can run short of oxygen at dawn.. *Why:* The answer should say that green means lots of living cells that use oxygen at night, and that dead algae use oxygen as they rot.
-12. (write) A fish farmer reads 1.5 milligrams of oxygen per litre at 5 in the morning. Many pond fish get stressed below about 3. What should the farmer do, and why?  
-   **Answer:** A strong answer says to stir the water or run an aerator now, to mix in air, and to feed the fish less. The reading is well below 3, so the fish are in danger. Waiting for the sun to come up may be too late for some of them.. *Why:* The answer should connect the number to a decision, and use the fact that the oxygen in a pond is lowest at dawn.
-13. (draw) Draw the carbon cycle with at least five arrows. Include the air, a leaf, an animal, rotting and burning.  
-   **Answer:** Arrows from the air to a leaf (photosynthesis), from the leaf to an animal (eating), from the animal to the air (breathing), from dead leaves and animals to the air (rotting by fungi and bacteria), and from fuel to the air (burning).. *Why:* A strong drawing shows that carbon goes round, and that photosynthesis is the arrow that takes carbon out of the air.
+   **Answer:** A strong answer says that very green water means a huge number of algae. In the day they make a lot of oxygen, but at night they all use it and make none. If many of them die, bacteria rot them and use even more. So the oxygen can run out before sunrise.. *Why:* The answer should say that green water is full of living beings who use oxygen at night, and that rotting uses oxygen too.
+12. (write) A fish farmer measures 1.5 milligrams of oxygen in a litre of pond water at 5 in the morning. Many pond fish are in trouble below about 3. What should the farmer do, and why?  
+   **Answer:** A strong answer says to stir the water or run an aerator now, and to give the fish less food that day. 1.5 is only half of 3, so the fish are in danger, and by the time the plants have made enough oxygen it may be too late.. *Why:* The answer should use the number to decide, and say why waiting is risky.
+13. (draw) Draw the carbon cycle with at least five arrows, and write on each arrow what is happening. Put in the air, a leaf, an animal, something rotting and something burning.  
+   **Answer:** From the air to a leaf: photosynthesis. From the leaf to an animal: eating. From the animal to the air: respiration, breathed out. From dead leaves to the air: rotting, by fungi and bacteria. From burning wood or fuel to the air: burning.. *Why:* Check that only photosynthesis takes carbon out of the air in your picture, and that there are three or more arrows going back to the air.
 14. (truefalse) Photosynthesis happens only in leaves.  
-   **Answer:** False. *Why:* False. Green stems, green fruits and algae also do photosynthesis. A cactus does nearly all of theirs in the stem.
-15. (perspective) Three people discuss photorespiration, the mistake in which rubisco grabs oxygen instead of carbon dioxide.  
-   **Answer:** Any choice can be strong. A strong answer uses the idea that the process costs energy, but may also have uses. It names the evidence that would help, for example field trials that measure the grain from ordinary plants and from plants changed to avoid the waste, and tests of whether the changed plants are harmed. It gives the farmer credit that results in the field matter.. *Why:* The scientists disagree about the facts, and the farmer cares about the result. Each view has a point, so the strongest answers use evidence and do not just pick a side.
-16. (mcq) Which sentence about sugarcane and rice is correct?  
-   Options: Sugarcane has a carbon dioxide pump, so rubisco rarely grabs oxygen by mistake / Rice has a carbon dioxide pump and sugarcane does not / Neither of them uses rubisco / Sugarcane opens stomata only at night  
-   **Answer:** Sugarcane has a carbon dioxide pump, so rubisco rarely grabs oxygen by mistake. *Why:* Sugarcane is a C4 plant. Its pump fills the inner cells with carbon dioxide, so rubisco rarely meets oxygen. Rice does not have the pump.
+   **Answer:** False. *Why:* False. Green stems and unripe green fruits do photosynthesis too, and so do algae, who have no leaves at all. Most cactuses do all of theirs in the stem.
+15. (perspective) Rubisco, the enzyme who picks up carbon dioxide, sometimes picks up oxygen by mistake, and the leaf has to spend energy to clean up. This is called photorespiration. Three people talk about it.  
+   **Answer:** Any choice can be strong. A good answer says that photorespiration costs energy and may also be useful. It names something that could be measured, such as how much grain ordinary and changed plants give in real fields, and whether the changed plants get ill. It also sees that the farmer's question is the one that decides whether anybody will use the seeds.. *Why:* The two scientists disagree about what photorespiration does, and the farmer cares about what comes out of the field. All three have a point, so your reasons and the evidence you ask for matter most.
+16. (mcq) Which sentence about sugarcane and rice is right?  
+   Options: Sugarcane has a carbon dioxide pump, so rubisco hardly ever picks up oxygen by mistake / Rice has a carbon dioxide pump and sugarcane doesn't / Neither of them uses rubisco / Sugarcane opens the stomata only at night  
+   **Answer:** Sugarcane has a carbon dioxide pump, so rubisco hardly ever picks up oxygen by mistake. *Why:* Sugarcane is a C4 plant. Her pump packs the inner cells with carbon dioxide, so rubisco hardly ever meets oxygen there. Rice has no such pump.
 ### Reading Evidence and Making Tests (challenge) (challenge, 17 questions)
 1. (mcq) Look at the graph of oxygen in a pond on a cloudy day. About when is the oxygen lowest?  
    Options: At about 3 in the afternoon / At about 6 in the morning / At about noon / At about 9 at night  
-   **Answer:** At about 6 in the morning. *Why:* The line falls all night and reaches its lowest value, 1.5, at 6 in the morning. The peak, 4.5, is in the afternoon.
-2. (mcq) Someone repeats the cabbage-water test with leaves in the light, but the jar is no pinker or bluer than the jar with no leaves. What is the most likely reason?  
-   Options: Leaves cannot change the water at all / The cabbage water was too fresh / Jars must be kept in the dark / Too few leaves, or too little light, for a change to show  
-   **Answer:** Too few leaves, or too little light, for a change to show. *Why:* A leaf only takes up a little carbon dioxide each hour, so a small number of leaves or weak light may give a change too small to see. The fix is to use more leaves, give brighter light or wait longer.
+   **Answer:** At about 6 in the morning. *Why:* The line goes down all night and reaches the lowest number, 1.5, at 6 in the morning on the next day. The highest is 4.5, at 3 in the afternoon.
+2. (mcq) Someone does the cabbage water test, and the jar with plants in the light looks just the same as the jar with no plants. What is the most likely reason?  
+   Options: Plants can't change the water at all / The cabbage water was too fresh / The jars should have been kept in the dark / There were too few leaves, or too little light, for a change that you can see  
+   **Answer:** There were too few leaves, or too little light, for a change that you can see. *Why:* A few leaves take up only a little carbon dioxide in an hour, and in weak light even less, so the change can be too small to see. More plants, more light or more time would help.
 3. (fill) Air you breathe out has about 4 parts in 100 carbon dioxide. Ordinary air has about 4 parts in 10,000. Your breath has about ____ times as much.  
-   **Answer:** ['100', 'one hundred']. *Why:* 4 in 100 is the same as 400 in 10,000. 400 divided by 4 is 100. So your breath has about 100 times as much carbon dioxide as ordinary air.
+   **Answer:** ['100', 'one hundred']. *Why:* 4 parts in 100 is the same as 400 parts in 10,000. And 400 divided by 4 is 100, so your breath has about 100 times as much carbon dioxide as the air.
 4. (truefalse) When a leaf is moved into the dark, the light stage of photosynthesis carries on as before.  
-   **Answer:** False. *Why:* False. The light stage needs light, so it stops quickly. The sugar-building stage carries on for a short time, using the energy carriers that are left, then it slows down too.
-5. (match) Match each tool to what it tells you in this lesson's tests.  
-   **Answer:** A thermometer → How warm the water is; A light meter or a phone app → How bright the light is; A dissolved oxygen meter → How much oxygen is in the water; Cabbage water → Whether the water has gained or lost carbon dioxide. *Why:* Each tool measures one thing. Cabbage water is an indicator that changes colour with the acidity caused by dissolved carbon dioxide.
-6. (mcq) Which chain of events best explains how an algae bloom can kill fish?  
-   Options: The algae eat the fish / The bloom dies and rots, and bacteria use up the oxygen while they rot the dead algae / The bloom makes the water too cold / The algae make too much oxygen  
-   **Answer:** The bloom dies and rots, and bacteria use up the oxygen while they rot the dead algae. *Why:* Rotting uses oxygen. A big bloom that dies at once feeds a big crowd of bacteria, which use up the oxygen the fish need.
+   **Answer:** False. *Why:* False. The light stage needs light, so it stops at once. The sugar-building stage goes on for a few seconds with the energy carriers that are already charged, and then it slows down and stops too.
+5. (match) Match each tool to what it tells you.  
+   **Answer:** A thermometer → How warm the water is; A light meter or a phone app → How bright the light is; A dissolved oxygen meter → How much oxygen is in the water; Cabbage water → Whether the water has gained or lost carbon dioxide. *Why:* A thermometer, a light meter and an oxygen meter each measure one thing and give you a number. Cabbage water gives you a colour, which changes when carbon dioxide makes the water more acid.
+6. (mcq) How can an algae bloom kill fish?  
+   Options: The algae eat the fish / The bloom dies, and the bacteria who rot it use up the oxygen / The bloom makes the water too cold / The algae make too much oxygen  
+   **Answer:** The bloom dies, and the bacteria who rot it use up the oxygen. *Why:* Bacteria use oxygen when they rot dead algae. When a whole bloom dies, there is so much to rot that the bacteria use up the oxygen the fish need.
 7. (mcq) A grower raises the light and the warmth in a greenhouse, but the plants grow no faster. What does this suggest?  
    Options: Light is always the limit / Carbon dioxide may be the limiting factor / Plants cannot grow faster than they do / The plants need less water  
-   **Answer:** Carbon dioxide may be the limiting factor. *Why:* If raising two factors changes nothing, the limit is probably the factor that was not raised. A grower would test by adding carbon dioxide.
-8. (sort) It is 4 in the morning at a pond. Sort each of these by what it would do to the oxygen in the water.  
-   **Answer:** Stirring the water → Raises the oxygen; Extra food that nobody eats → Lowers the oxygen; A breeze rippling the surface → Raises the oxygen; Painting the wall of the pond → No real difference; A very hot night → Lowers the oxygen; Taking some fish out → Raises the oxygen. *Why:* Stirring and breezes mix air in. Rotting food uses up oxygen, and on a hot night the warm water holds less. Fewer fish use less oxygen. Painting a wall changes nothing in the water.
-9. (order) Put these in order to show how too many minerals can lead to fish deaths.  
-   **Answer:** order shown. *Why:* Each step causes the next. The key is that rotting uses oxygen, so the problem happens after the bloom, not only during it.
-10. (write) Design a test without a machine to find out if fish are gulping because of low oxygen. What would you compare, and what would you expect to see?  
-   **Answer:** A strong answer compares the fish at different times, such as before dawn and at noon, or before and after stirring the water. It expects more gulping before dawn and less after the water is stirred or the sun is up. It keeps other things the same, such as feeding, and records the number of fish at the surface each time.. *Why:* The answer should change one thing at a time and record what is seen. The test must be able to show the idea wrong as well as right.
-11. (write) Explain to a friend why it is not quite right to say that plants are givers of air and animals are takers of air.  
-   **Answer:** A strong answer says that plants respire all the time, so they take in oxygen and give out carbon dioxide like animals. In light, they make more oxygen than they use, so overall they give out oxygen. And some tiny animals and corals have algae that photosynthesise. Every living cell takes in and gives out, and light tips the balance.. *Why:* The answer should replace giver and taker with the idea that every living cell does both, and light tips the balance.
-12. (write) A tree and a seam of coal both hold carbon that once came from the air. When was the carbon in each one last in the air?  
-   **Answer:** A strong answer says that a tree holds carbon that was in the air during the tree's life, so within years or centuries. A seam of coal holds carbon taken from the air by swamp plants about 300 million years ago. Burning either returns the carbon to the air as carbon dioxide.. *Why:* The answer should give two very different time spans and say that both go back to the air.
-13. (draw) Sketch how you would expect the oxygen around a pot plant in a sealed bag to change from 6 in the morning to 6 the next morning. Mark where the plant is at the compensation point.  
-   **Answer:** The oxygen starts to rise shortly after dawn, once the light is strong enough for the plant to reach the compensation point. It keeps rising through the day and peaks in the late afternoon or evening, when the light falls to the compensation point again. Then it falls through the rest of the evening and all night.. *Why:* A strong sketch shows the plant at the compensation point twice: once in the morning, when the oxygen starts to rise, and once in the evening, when the light gets too dim and the oxygen peaks and starts to fall.
-14. (perspective) Three people argue about whether a greenhouse should add extra carbon dioxide.  
-   **Answer:** Any choice can be strong. A strong answer uses limiting factors: extra carbon dioxide only helps if it is the shortest supply. It gives the greenhouse grower credit that growth can rise, the organic farmer credit that the cost and burning of gas matter, or the plant scientist credit for testing first.. *Why:* The plant scientist's view uses the idea of the limiting factor. The others each have a real concern. There is no single right answer, but wasted spending on a factor that is not the limit is easy to avoid.
-15. (mcq) Which situation matches the idea of the pond at dawn, where something is made and used at the same time?  
-   Options: A bottle with its cap on / A water tank that fills from a small tap while a bigger tap at the bottom is open / A stone sitting on the ground / A lamp that is switched off  
-   **Answer:** A water tank that fills from a small tap while a bigger tap at the bottom is open. *Why:* The pond's oxygen goes up when making beats using, and down when using beats making. A tank with water coming in and going out does the same. The level depends on which flow is bigger.
-16. (truefalse) In sugarcane, the carbon dioxide pump means rubisco rarely grabs oxygen by mistake.  
-   **Answer:** True. *Why:* True. The pump fills the inner cells with carbon dioxide, so rubisco is surrounded by it and has little chance to grab oxygen.
-17. (mcq) A scientist finds that photorespiration protects a leaf in very strong light. What does this do to the argument about it?  
-   Options: It proves photorespiration is only a waste / It ends the argument for good / It supports the view that photorespiration is not only a waste, but it does not settle the question / It shows that rubisco is not needed  
-   **Answer:** It supports the view that photorespiration is not only a waste, but it does not settle the question. *Why:* One finding adds a reason in favour of one view. The debate is about the total of costs and benefits, which needs many tests in many plants and conditions.
+   **Answer:** Carbon dioxide may be the limiting factor. *Why:* The grower gave more light and more warmth, and nothing changed, so neither of them was holding the plants back. Carbon dioxide may be, and the grower can find out by adding some.
+8. (sort) It's 4 in the morning at a pond. What would each of these do to the oxygen in the water?  
+   **Answer:** Stirring the water → Raises the oxygen; Extra food that nobody eats → Lowers the oxygen; A breeze rippling the surface → Raises the oxygen; Painting the wall of the pond → No real difference; A very hot night → Lowers the oxygen; Taking some fish out → Raises the oxygen. *Why:* Stirring and wind mix air into the water. Food that nobody eats rots, and that uses oxygen. Warm water holds less oxygen, and fewer fish use less. Paint on a wall changes nothing in the water.
+9. (order) How can too many minerals in the water kill fish? Put the steps in order.  
+   **Answer:** order shown. *Why:* Each step leads to the next. Most of the oxygen is used up when the dead algae rot, so the worst time often comes after the water was at its greenest.
+10. (write) You have no meter. Design a test to find out whether the fish are gulping because there is too little oxygen. What would you compare, and what would you expect to see?  
+   **Answer:** A strong answer compares the number of fish at the surface at different times, such as before sunrise and at noon, or compares a morning when the pond was stirred with one when it wasn't. It expects fewer fish to gulp after stirring or in the sun. Everything else, such as the food, stays the same, and the number of fish is written down each time.. *Why:* Only one thing should be different each time, and it must be possible for the test to show that your idea is wrong.
+11. (write) A friend says, 'Plants give us air, and animals take it.' Explain why that is not quite right.  
+   **Answer:** A strong answer says that plants respire all the time, so they take in oxygen and give out carbon dioxide as animals do. In the light they make more oxygen than they use, so overall they give it out. In the dark they only take it in. Some animals, such as corals, have algae living in them who make oxygen.. *Why:* The answer should say that plants do both, and that it depends on the light.
+12. (write) A living tree and a lump of coal both have carbon in them that was once in the air. About when was the carbon in each of them last in the air?  
+   **Answer:** A strong answer says that the tree took in her carbon while she was growing, so a few years or up to a few hundred years ago. The plants who became coal took theirs in about 300 million years ago. If you burn either one, the carbon goes back to the air as carbon dioxide.. *Why:* The two answers should be very different, hundreds of years and hundreds of millions of years.
+13. (draw) A plant in a pot is closed in a clear bag from 6 one morning to 6 the next. Sketch how the oxygen in the bag changes. Mark the two places where the plant makes exactly as much oxygen as the plant uses.  
+   **Answer:** The oxygen falls a tiny bit at first, and starts to rise soon after sunrise, when the light is strong enough. It goes up all day and is highest near sunset, when the light gets weak. Then it falls all night. The two places to mark are the lowest point in the morning and the highest point in the evening.. *Why:* When the plant makes exactly as much as she uses, the line is neither going up nor down. That happens twice, once in the morning light and once in the evening light.
+14. (perspective) Should a greenhouse add extra carbon dioxide to its air? Three people don't agree.  
+   **Answer:** Any choice can be strong. Extra carbon dioxide helps only when it is the limiting factor. The grower is right that plants can then grow more, the organic farmer is right about the cost and the burnt gas, and the scientist is right that you should measure before you spend.. *Why:* More of something helps only if it was holding the plants back. But what it costs, and what it does to the air for everybody else, matter too, so there is more than one good answer.
+15. (mcq) The oxygen in a pond is being made and used at the same time. Which of these is most like that?  
+   Options: A bottle with the cap on / A water tank that fills from one tap at the top while another tap at the bottom is open / A stone lying on the ground / A lamp that is switched off  
+   **Answer:** A water tank that fills from one tap at the top while another tap at the bottom is open. *Why:* In the tank the water goes up when more comes in than goes out, and down when more goes out. The oxygen in the pond does the same. It goes up when more is made than used, and down when more is used than made.
+16. (truefalse) Because of the carbon dioxide pump in sugarcane, rubisco hardly ever picks up oxygen by mistake.  
+   **Answer:** True. *Why:* True. The pump packs the inner cells with carbon dioxide, and rubisco is in those cells, so there's hardly any chance of picking up oxygen.
+17. (mcq) Some scientists say that photorespiration, the leaf's cleaning up after rubisco picks up oxygen, is only a waste. Now somebody finds that it protects a leaf in very strong light. What does that do to the argument?  
+   Options: It proves that photorespiration is only a waste / It ends the argument for good / It is a reason to think it's not only a waste, but it doesn't settle the question / It shows that the leaf doesn't need rubisco  
+   **Answer:** It is a reason to think it's not only a waste, but it doesn't settle the question. *Why:* One finding gives a reason for one side. To settle it, scientists need to know how much it costs and how much it helps, in many plants and many places.
 
 ## Videos
-- **Photosynthesis and Cellular Respiration - Energy Cycle of Life** (Point Source Science, 5 min) id `BsVIPnIeYFs`: To see photosynthesis and respiration drawn side by side, and where each happens in a cell. *Check:* Id confirmed with YouTube (title and channel match). A parent should preview it first.
-- **Why do fish gasp at dawn? Oxygen in a pond** (to be found, 4 min) id `UF-TymWpV8M`: To see a graph of the oxygen in a pond over a day and a night, and what fish farmers do about it. *Check:* Found by YouTube search: Why Your Pond Fish Are Gasping — Check This Before Feeding Them, Scott Miller Title checked automatically; a parent may still preview it.
-- **T.W.Engelmann's experiment** (BioVerse , 3 min) id `kmr5-fevQG8`: To see the 1882 experiment that used bacteria to show which colours of light work best. *Check:* Id confirmed with YouTube (title and channel match). A parent should preview it first.
+- **Photosynthesis and Cellular Respiration - Energy Cycle of Life** (Point Source Science, 5 min) id `BsVIPnIeYFs`: Shows photosynthesis and respiration side by side, and where in the cell each one happens. *Check:* Id confirmed with YouTube (title and channel match). A parent should preview it first.
+- **Why do fish gasp at dawn? Oxygen in a pond** (Scott Miller, 4 min) id `UF-TymWpV8M`: Shows why pond fish gulp at the surface and what to check first. *Check:* Found by YouTube search: Why Your Pond Fish Are Gasping — Check This Before Feeding Them, Scott Miller Title checked automatically; a parent may still preview it.
+- **T.W.Engelmann's experiment** (BioVerse , 3 min) id `kmr5-fevQG8`: Shows how Engelmann used bacteria in 1882 to find out which colours of light work best. *Check:* Id confirmed with YouTube (title and channel match). A parent should preview it first.
 
 ## Quiz
-1. (mcq) Which statement about plants and the air is the most complete?  
-   Options: Plants respire all the time, and in good light they also photosynthesise, so overall they give out oxygen / Plants only take in carbon dioxide and only give out oxygen / Plants take in oxygen only at night and never in the day / Plants do not respire because they make their own food  
-   **Answer:** Plants respire all the time, and in good light they also photosynthesise, so overall they give out oxygen. *Why:* Every living cell respires. Plants also photosynthesise when there is light, and in good light that is faster, so they give out more oxygen than they use. Making food does not stop a plant needing energy from that food.
-2. (mcq) A jar of blue-purple cabbage water with breath in it turns pink. A jar with the same water and breath, with leaves in the light, ends up bluer than that jar. What does this show?  
-   Options: The leaves gave out carbon dioxide / The leaves in the light used up carbon dioxide / The light turned the water blue / The breath changed itself  
-   **Answer:** The leaves in the light used up carbon dioxide. *Why:* Pink means more carbon dioxide. Bluer means less. The jar with leaves in the light lost carbon dioxide because photosynthesis used it.
-3. (mcq) When is the dissolved oxygen in a still pond usually lowest?  
+1. (mcq) Which sentence about plants and the air is the most complete?  
+   Options: Plants respire all the time, and in good light they also do photosynthesis, so overall they give out oxygen then / Plants only take in carbon dioxide and only give out oxygen / Plants take in oxygen only at night and never in the day / Plants don't respire, because they make their own food  
+   **Answer:** Plants respire all the time, and in good light they also do photosynthesis, so overall they give out oxygen then. *Why:* Every living cell of a plant respires, day and night. When there's good light, photosynthesis goes on too and is faster, so more oxygen goes out than comes in. Plants make their own food, but they still have to break it down to get energy.
+2. (mcq) You blow into two jars of blue-purple cabbage water and both turn pinker. Then one of them gets a water plant and stands in the light for a day, and that one turns bluer again. What does this show?  
+   Options: The plant gave out carbon dioxide / The plant in the light used up carbon dioxide / The light turned the water blue / The breath went away by itself  
+   **Answer:** The plant in the light used up carbon dioxide. *Why:* Pinker means more carbon dioxide and bluer means less. The jar with the plant lost carbon dioxide, because in the light the plant used it to make sugar. The other jar had no plant, so that one stayed pinker.
+3. (mcq) When is there usually the least oxygen in the water of a green pond?  
    Options: At noon / Just before sunrise / At about three in the afternoon / Just after sunset  
-   **Answer:** Just before sunrise. *Why:* The oxygen falls through the whole night, because nothing makes any and everything uses it. It is lowest just before the sun comes up.
-4. (mcq) Why is warm water a problem for pond fish on a hot night?  
-   Options: It holds more oxygen, which is too much / It holds less oxygen, and the living things in it use oxygen faster / It makes the plants stop breathing / It makes the water heavy  
-   **Answer:** It holds less oxygen, and the living things in it use oxygen faster. *Why:* Warm water holds less dissolved gas, and the living things in warm water use oxygen faster. Both lower the oxygen at the same time.
-5. (mcq) Where in a cell does respiration mainly happen?  
+   **Answer:** Just before sunrise. *Why:* Nobody makes oxygen at night and everybody uses it, so the oxygen goes down all night. There is least of it just before the sun comes up.
+4. (mcq) Why is a hot night harder for the fish in a pond than a cool one?  
+   Options: Warm water holds more oxygen, and that is too much / Warm water holds less oxygen, and everybody in it uses oxygen faster / The plants stop breathing when it's warm / Warm water is too heavy to swim in  
+   **Answer:** Warm water holds less oxygen, and everybody in it uses oxygen faster. *Why:* Warm water can't hold as much oxygen, and the bodies of fish, plants and bacteria work faster when they're warm, so they use it up sooner.
+5. (mcq) Where in a cell does most of respiration happen?  
    Options: In the chloroplasts / In the mitochondria / In the cell wall / In the stomata  
-   **Answer:** In the mitochondria. *Why:* Mitochondria break sugar down with oxygen to release energy. Chloroplasts are where photosynthesis happens. Stomata are holes in the leaf, not parts of a cell.
-6. (mcq) A graph of photosynthesis rises with light, then goes flat. A grower adds carbon dioxide and the graph rises again. What was limiting the plants before?  
+   **Answer:** In the mitochondria. *Why:* In the mitochondria, sugar is broken down with oxygen and its energy comes free. Chloroplasts are where photosynthesis happens, and stomata are openings in the skin of the leaf.
+6. (mcq) On a graph, photosynthesis goes up as the light gets brighter, and then the line goes flat. The grower adds carbon dioxide, and the line goes up again. What was the limiting factor on the flat part?  
    Options: Light / Soil colour / Carbon dioxide / The age of the plant  
-   **Answer:** Carbon dioxide. *Why:* The flat part means light was no longer the limit. When adding carbon dioxide made the rate rise, carbon dioxide was the limiting factor there.
-7. (mcq) Why do pineapples and cactuses open their stomata at night?  
-   Options: They need moonlight to make sugar / They cannot open them in the day because they are asleep / They breathe out more oxygen at night / It is cooler, so they lose less water while taking in carbon dioxide  
-   **Answer:** It is cooler, so they lose less water while taking in carbon dioxide. *Why:* CAM plants take in carbon dioxide at night, when little water escapes, and store it. They keep the stomata shut in the hot day and use the stored carbon dioxide with sunlight.
-8. (mcq) Sugarcane stays green and grows fast in hot, bright weather. What helps it do so?  
-   Options: More chlorophyll than any other plant / A pump that gathers carbon dioxide, so photosynthesis stays fast even when the stomata are only a little open / It does not need light / It does not do respiration  
-   **Answer:** A pump that gathers carbon dioxide, so photosynthesis stays fast even when the stomata are only a little open. *Why:* Sugarcane is a C4 plant. Its carbon dioxide pump keeps a crowd of carbon dioxide round rubisco, so it works well in heat with its stomata partly shut.
-9. (mcq) Coal and oil are called fossil fuels. Which is the best description of where their energy came from?  
-   Options: Heat from inside the Earth only / Sunlight caught by plants and tiny sea creatures millions of years ago / The Moon / Electricity stored in rocks  
-   **Answer:** Sunlight caught by plants and tiny sea creatures millions of years ago. *Why:* The carbon in coal and oil was taken from the air by photosynthesis long ago. The stored energy is that ancient sunlight.
-10. (mcq) Each year, the carbon dioxide in the world's air dips in the northern spring and summer. What is the best reason?  
-   Options: Fewer people breathe in summer / Land plants in the north are growing and taking carbon dioxide in / The air gets colder / The oceans stop taking in gas  
-   **Answer:** Land plants in the north are growing and taking carbon dioxide in. *Why:* Most of the land lies in the north. When the leaves open, photosynthesis pulls carbon dioxide out of the air. In autumn the leaves fall and rot, and it goes back.
+   **Answer:** Carbon dioxide. *Why:* On the flat part more light didn't help. More carbon dioxide did, so there had been too little carbon dioxide.
+7. (mcq) Why do pineapples and cactuses open their stomata at night and not in the day?  
+   Options: They need moonlight to make sugar / They are asleep in the day / They give out more oxygen at night / The night is cooler, so they lose less water while they take in carbon dioxide  
+   **Answer:** The night is cooler, so they lose less water while they take in carbon dioxide. *Why:* Water escapes through open stomata, and much less of it escapes in the cool night. They store the carbon dioxide and use it the next day, when there is light, with the stomata shut.
+8. (mcq) Sugarcane grows fast in hot, bright weather, when many other plants slow down. What helps her do that?  
+   Options: More chlorophyll than any other plant / A pump that packs carbon dioxide into the inner cells of the leaf, so the stomata can stay nearly shut / Sugarcane doesn't need light / Sugarcane doesn't respire  
+   **Answer:** A pump that packs carbon dioxide into the inner cells of the leaf, so the stomata can stay nearly shut. *Why:* Because of the pump, there is plenty of carbon dioxide where sugar is made, even when the stomata are only a little open. So sugarcane loses less water and still makes sugar fast.
+9. (mcq) Where did the energy in coal and oil come from?  
+   Options: Only from the heat inside the Earth / From sunlight that plants and tiny sea creatures caught millions of years ago / From the Moon / From electricity in the rocks  
+   **Answer:** From sunlight that plants and tiny sea creatures caught millions of years ago. *Why:* Those plants and sea creatures lived on sugar that was made with sunlight. They were buried before they could rot, and the energy stayed in them.
+10. (mcq) Each year the carbon dioxide in the world's air goes down a little in the northern spring and summer. Why?  
+   Options: Fewer people breathe in summer / Land plants in the north are growing and taking in carbon dioxide / The air gets colder / The seas stop taking in gas  
+   **Answer:** Land plants in the north are growing and taking in carbon dioxide. *Why:* Most of the land is in the north. When the plants there are in leaf, they take in more carbon dioxide than is given out. In autumn the leaves fall and rot, and it goes up again.
 11. (truefalse) A very green pond is always a healthy pond for fish.  
-   **Answer:** False. *Why:* False. A thick bloom can make the oxygen crash at night or when the bloom dies and rots. What matters is the balance of making and using oxygen.
-12. (mcq) In 1882, Theodor Engelmann shone a rainbow on a thread of green alga with oxygen-loving bacteria around it. Why did the bacteria gather in the red and blue parts?  
-   Options: The bacteria like to eat red and blue light / Those colours are the warmest / Those colours made the alga give out the most oxygen, and the bacteria swim towards oxygen / Green light is poisonous to bacteria  
-   **Answer:** Those colours made the alga give out the most oxygen, and the bacteria swim towards oxygen. *Why:* The bacteria were a living instrument. They gather where there is most oxygen. The crowds in the red and blue showed that chlorophyll uses those colours best.
+   **Answer:** False. *Why:* False. Very green water has a huge number of algae in it. They make oxygen in the day, but at night they all use it, and the fish can run short.
+12. (mcq) In 1882 Theodor Engelmann made a tiny rainbow fall on a thread of green algae, with bacteria around it who swim towards oxygen. Why did they crowd at the red and the blue parts?  
+   Options: The bacteria eat red and blue light / Red and blue are the warmest colours / In red and blue light the algae gave out the most oxygen / Green light is poisonous to bacteria  
+   **Answer:** In red and blue light the algae gave out the most oxygen. *Why:* The bacteria go where there is the most oxygen. So they showed Engelmann that the algae made the most of it in red and in blue light.
 
 ## Applications
-- Fish and shrimp farmers watching the oxygen in their ponds, and running aerators at night.
-- Greenhouse growers adding light, warmth and carbon dioxide so that no single factor limits the crop.
-- Breeding crops such as ragi, bajra and sugarcane that thrive in heat and dry weather.
-- Choosing house plants that suit a dim room, because they break even at low light.
-- Planting forests and protecting seaweed beds and mangroves, which take carbon out of the air.
-- Monitoring the Earth's plants from space, using the green colour of chlorophyll.
-- Understanding fuels, because the energy in coal, oil and gas was caught by photosynthesis long ago.
-- Designing sealed life-support systems for space stations, where plants and people pass oxygen and carbon dioxide back and forth.
-- Treating sewage and managing fertiliser so that ponds and lakes do not turn into dead zones.
-- Making artificial leaves that split water with sunlight, to make clean fuel.
+- Fish and shrimp farmers measure the oxygen in their ponds and run aerators at night.
+- People who grow vegetables in greenhouses give the plants light, warmth or carbon dioxide, whichever is holding them back.
+- Scientists and farmers choose and breed crops such as ragi, bajra and sugarcane that grow well in heat with less water.
+- You can choose a plant for a dim room, because shade plants need less light to stay alive.
+- People protect forests, mangroves and seaweed, which take carbon dioxide out of the air.
+- Satellites look at how green the Earth is, and from that scientists work out where plants are growing well.
+- We can work out how much carbon dioxide comes from burning coal, oil and gas, because we know where their carbon came from.
+- Engineers plan gardens for spacecraft, where plants and people would use the same air again and again.
+- Towns clean dirty water before it goes into a lake, so that algae don't grow too thick and use up the oxygen.
+- Scientists are building 'artificial leaves' that use sunlight to split water and make fuel.
 
 ## Spotted around us
-- Tiny silver bubbles on green threads or water plants in a sunny pond or tank. These are bubbles of oxygen.
+- Tiny silver bubbles on green threads or water plants in a sunny pond or fish tank. Much of the gas in them is oxygen.
 - Fish coming up to the surface of a pond or tank early in the morning.
-- A paddle wheel or a fountain at a fish farm, churning the water.
-- A cactus, an aloe or a pineapple plant on a sunny balcony or in a market.
-- Thick green sugarcane fields in the hottest months, with sellers pressing sugarcane juice by the roadside.
-- A sealed bottle garden or a closed glass terrarium in a shop or a home.
-- Black smoke and soot from a diya, a candle or a vehicle's exhaust. The black is carbon.
-- A black seam of coal in a picture of a coal mine, or in a lump at a museum, sometimes showing the print of a fern.
+- A paddle wheel or a fountain splashing the water at a fish farm.
+- A cactus or a pineapple plant on a sunny balcony or in a market. Their stomata are shut in the day.
+- Tall green sugarcane fields in the hottest months, or someone pressing sugarcane juice at the roadside.
+- A closed glass bottle with plants growing in it, in a shop or a home.
+- Black soot on a wall behind a diya, on a cooking pot, or from the back of an old bus. The black is mostly carbon.
+- A lump of coal in a museum, sometimes with the print of a fern leaf in it.
 
 ## Open questions
-- **Is photorespiration a flaw, a safety valve, or both?** Scientists agree that it costs energy. They disagree about how much good it does, and the answer may differ from plant to plant.
-- **Could rice be given the sugarcane pump?** A large project has been trying since 2008. The pump needs many changes in leaf shape and chemistry, and no one has finished it yet.
-- **How much of the carbon dioxide we put into the air will land plants and the sea keep taking in?** Plants and the sea have taken up a large share so far. Scientists do not agree on how long that will last as the world warms.
-- **How do plants and algae decide when to open and close their stomata over the day?** Scientists know parts of the signals, such as light, water and carbon dioxide. They are still working out how the leaf combines them.
-- **Could photosynthesis work on a planet around a red star, where the light is redder and weaker?** Some scientists think plants there might look dark or even black. Nobody has yet seen a plant on another planet to check.
-- **How did the first living things that made oxygen survive their own waste?** Oxygen is harmful to many cells that did not evolve with it. Scientists have clues from ancient rocks, but the story is far from complete.
+- **Is photorespiration only a waste, or does it protect the plant, or both?** Scientists agree that it costs energy. They don't agree on how much good it does, and that may be different from plant to plant.
+- **Can rice be given the carbon dioxide pump that sugarcane has?** Scientists in several countries have been working on it since about 2008. The leaf would need many changes together, in the enzymes and in the way the cells are arranged, and nobody has managed it yet.
+- **How much of the carbon dioxide we put into the air will land plants and the sea go on taking in?** So far they have taken in about half of it. Nobody is sure how long they can go on as the Earth gets warmer.
+- **How does a leaf decide when to open and close the stomata?** We know that light, water and carbon dioxide all matter, and we know some of the signals inside the guard cells. How a leaf puts them all together is still being worked out.
+- **Could there be photosynthesis on a planet near a red star, where the light is redder and weaker?** Some scientists think that plants there might look dark, or even black, to catch more of the light. Nobody has found living beings on another planet, so we can't check.
+- **How did the first living beings who made oxygen manage not to be harmed by it?** Oxygen can damage a cell that isn't protected from it. Very old rocks give some clues, but we don't know the whole story.
 
 ## Questions to ask kids
-- Do you think a plant in the room breathes at night? What does that mean?
-- Why might fish in a tank come to the top in the morning?
-- How would you find out if a plant is making oxygen?
-- Where do you think the carbon in your last meal came from?
-- What do you think happens to the leaves of a plant that is kept in a dim corner for a month?
-- Why do cactuses and pineapples have such thick, waxy skin?
-- When you breathe out, where does the air go next?
-- Why is green water in a pond a sign you should look more closely?
-- What is the same, and what is different, between a plant breathing and you breathing?
-- If you could see carbon atoms, which ones would you follow, and where might they go?
+- Do you think the plant in this room is using oxygen right now? And at night?
+- Why might fish in a tank come up to the top in the morning?
+- How would you find out whether a plant is making oxygen?
+- Where do you think the carbon in your lunch was before it was in your lunch?
+- What would happen to a plant who was kept in a dark corner for a month?
+- Why do you think cactuses have such thick, waxy skin?
+- When you breathe out, where does that air go next?
+- What would you look for in a green pond to know if the fish are all right?
+- What is the same about how you use oxygen and how a plant does? What's different?
+- If you could follow one carbon atom for a year, where would you want it to start?
 
 ## Jokes
-- Why did the plant sit by the window all day? *She was on a sunlight diet and didn't want to miss a meal.*
-- What did the oxygen say to the carbon dioxide? *You complete me. And then the leaf said, I will take it from here.*
-- Why was the pond so tired in the morning? *It had been up all night, using oxygen.*
-- What did the cactus say to the pineapple? *I like your night shift.*
-- Why did the algae go to the party? *They heard it was going to be a bloom.*
-- Why do chloroplasts never get lonely? *They always have a lot of chlorophyll-friends.*
-- What is a plant's favourite kind of exercise? *Photo-synth-aerobics.*
-- Why did the carbon atom get a travel pass? *It was always in a different place each year.*
-- What does a fish say at dawn? *Gulp, gulp, please open a window.*
+- Why did the money plant sit at the window all day? *She didn't want to miss lunch.*
+- What did the oxygen say when it came out of the leaf? *Sorry, I can't stay. I'm only what's left over.*
+- Why was the pond so short of oxygen in the morning? *Everybody had been using it all night, and nobody had gone to the shop.*
+- What did the pineapple say to the rice plant? *Close your stomata, it's hot! I did my shopping last night.*
+- Why did the algae get thrown out of the pond party? *They invited a million friends.*
+- Why did the chloroplast never share a room with the mitochondrion? *One kept making snacks, and the other kept eating them.*
+- What do you call a leaf who won't work after sunset? *A leaf.*
+- Why can't you lose a carbon atom? *It always comes round again.*
+- What did the fish say to the sun at six in the morning? *You're late!*
 
 ## Connected maths
-- At rest, a child breathes 20 times in one minute. How many breaths does the child take in one hour? And in one whole day of 24 hours? **1,200 breaths in an hour and 28,800 breaths in a day.**. There are 60 minutes in an hour. 20 times 60 is 1,200. A day has 24 hours. 1,200 times 24 is 28,800. Respiration never stops, so this many breaths bring in oxygen all day and night. (queues `math.multiplication.multi-digit.L4`)
-- Your breath has about 4 parts in 100 carbon dioxide. Ordinary air has about 4 parts in 10,000. How many times more carbon dioxide is in your breath than in ordinary air? **About 100 times more.**. Write 4 in 100 as 400 in 10,000. Now both are out of 10,000. 400 divided by 4 is 100. So the breath has about 100 times more. (queues `math.fractions.ratio-and-proportion.L4`)
-- On the sunny day in the pond graph, the oxygen reached 9.0 at 3 pm and fell to 2.8 at 6 am the next morning. By how much did the oxygen fall? **6.2.**. Take away 2.8 from 9.0. 9.0 minus 2.8 is 6.2. The oxygen fell by 6.2 milligrams per litre over the evening and night. (queues `math.fractions.decimals-and-percentages.L4`)
-- On the cloudy day, the oxygen peaked at 4.5 and fell to 1.5. The sunny day fell by 6.2. About how many times bigger was the sunny day swing than the cloudy day swing? Why do you think it was bigger? **About 2 times bigger. The sunny swing was bigger because the plants made much more oxygen in the bright light.**. The cloudy swing is 4.5 minus 1.5, which is 3.0. 6.2 is about 6, and 6 divided by 3 is 2. In bright light, photosynthesis makes more oxygen by day, so there is more to fall by night. (queues `math.number-sense.estimation.L4`)
-- Each jar in the Breath Colours test holds 250 millilitres of water and six leaves. About how many millilitres of water is there for each leaf? If you used twelve leaves, what would happen to this number, and what might it do to the colour change? **About 42 millilitres for each leaf. With twelve leaves it would be about 21, and the colour might change faster.**. 250 divided by 6 is about 42. Twelve leaves is double the leaves, so each has half the water, about 21. More leaves in the same water change the carbon dioxide in it faster, so the colour change could be quicker and easier to see. (queues `math.division.L4`)
-- In the Green Water test, jar A scored 3, 3, 2 and 0 on days 1, 3, 5 and 8. Jar C scored 3 every time. How many points did each jar lose from day 1 to day 8? What does the difference tell you? **Jar A lost 3 points and jar C lost 0. The jar in the light became much less see-through, so light let the algae grow.**. Jar A went from 3 to 0, so it lost 3. Jar C stayed at 3, so it lost 0. A lower score means greener water. The jar that changed was the one with light, so light is what the algae needed. (queues `math.data.reading-data.L4`)
-- A field receives 500 units of sunlight on a day. Crops store about 2 out of every 100 parts as food. How many units are stored? How many units are not stored? **10 units are stored and 490 are not stored.**. 2 out of 100 is 2 percent. Half of 500 is 250, a tenth of 500 is 50, and one hundredth of 500 is 5. So 2 hundredths is 10. 500 minus 10 is 490. Most light is not stored as food. (queues `math.fractions.decimals-and-percentages.L4`)
-- In the Greenhouse Budget challenge, a grower buys light level 3 for 50 coins, carbon dioxide level 2 for 30 coins and warmth level 2 for 10 coins. How much does it cost? How many coins are left from 100? What is the growth? **It costs 90 coins. 10 coins are left. The growth is 2.**. 50 plus 30 is 80, and 80 plus 10 is 90. 100 minus 90 is 10. Growth is the lowest of the levels 3, 2 and 2, which is 2. The extra level of light does not help, because carbon dioxide and warmth are still at 2. (queues `math.money.money-in-life.L4`)
-- A pond has 6 milligrams of oxygen per litre at 6 pm. Through the night, the oxygen falls by about 0.5 milligrams per litre each hour. How many hours until it reaches 3, the level where many pond fish are stressed? At about what time will that be? **6 hours, at about midnight.**. The oxygen must fall by 3, from 6 to 3. 3 divided by 0.5 is 6. Six hours after 6 pm is midnight. If the night is hotter, the fall is faster and the time comes sooner. (queues `math.time.duration.L4`)
+- A child who is sitting still takes 20 breaths in one minute. How many breaths is that in one hour? And in a whole day of 24 hours, if it stayed the same? **1,200 breaths in an hour and 28,800 breaths in a day.**. There are 60 minutes in an hour, and 20 times 60 is 1,200. There are 24 hours in a day, and 1,200 times 24 is 28,800. Really it would be a different number, because you breathe more slowly when you sleep and faster when you run. (queues `math.multiplication.multi-digit.L4`)
+- About 4 parts in every 100 parts of your breath are carbon dioxide. In ordinary air it's about 4 parts in every 10,000. How many times as much carbon dioxide is there in your breath? **About 100 times as much.**. To compare them, make both out of 10,000. 4 in 100 is the same as 400 in 10,000. And 400 divided by 4 is 100. (queues `math.fractions.ratio-and-proportion.L4`)
+- On the sunny day in the pond graph, there were 9.0 milligrams of oxygen in a litre at 3 pm, and 2.8 at 6 am the next morning. How much did it go down? **By 6.2 milligrams in every litre.**. 9.0 minus 2.8 is 6.2. That's how much oxygen was used up in the evening and the night, more than was made. (queues `math.fractions.decimals-and-percentages.L4`)
+- On the cloudy day the oxygen went from 4.5 down to 1.5. On the sunny day it went down by 6.2. About how many times as big was the drop on the sunny day? And how could there be a bigger drop after a sunny day, when it's the cloudy day that is dangerous? **About 2 times as big. After the sunny day there was much more oxygen to start with, so it could drop further and still not go as low.**. On the cloudy day it went down by 4.5 minus 1.5, which is 3.0. 6.2 is about 6, and 6 divided by 3 is 2. What matters for the fish is not how far it drops, but how much is left. (queues `math.number-sense.estimation.L4`)
+- A jar holds 250 millilitres of cabbage water. You have no water plant, so you put in 12 leaves of a money plant. About how many millilitres of water is there for each leaf? And if you put in only 6 leaves? With which number would the colour change faster? **About 21 millilitres for each leaf with 12 leaves, and about 42 with 6 leaves. It would change faster with 12 leaves.**. 250 divided by 12 is about 21, and 250 divided by 6 is about 42. With 12 leaves each leaf has only half as much water to change, so the change shows sooner. (queues `math.division.L4`)
+- In somebody's green water test, jar A (in the sun) had the scores 3, 3, 2 and 0 on days 1, 3, 5 and 8. Jar C (in the dark) had 3 every time. By how many points did each jar go down from day 1 to day 8? What does that tell you? **Jar A went down by 3 points and jar C by 0. Only the jar in the light got green.**. Jar A went from 3 to 0, so that's 3 points. Jar C stayed at 3. A lower score means you can see less through the water, because there are more algae in it. (queues `math.data.reading-data.L4`)
+- Say 500 units of sunlight fall on a field in a day, and the crop stores 2 out of every 100 as food. How many units are stored? How many are not? **10 units are stored and 490 are not stored.**. In 500 there are 5 hundreds, and each one gives 2, so that's 10. Then 500 minus 10 is 490. Most of the light bounces off, goes through, misses the leaves or becomes heat. (queues `math.fractions.decimals-and-percentages.L4`)
+- In the Greenhouse Budget challenge, a grower buys light level 3 for 50 coins, carbon dioxide level 2 for 30 coins and warmth level 2 for 10 coins. How much does it cost? How many coins are left from 100? What is the growth? **It costs 90 coins. 10 coins are left. The growth is 2.**. 50 plus 30 plus 10 is 90, and 100 minus 90 is 10. The levels are 3, 2 and 2, and growth is the lowest one, so it's 2. In this plan the third level of light doesn't make the plants grow faster. (queues `math.money.money-in-life.L4`)
+- At 6 pm a pond has 6 milligrams of oxygen in a litre. In the night it goes down by about 0.5 every hour. After how many hours will it be at 3, where many pond fish start to have trouble? What time is that? **6 hours, at about midnight.**. It has to go down by 3, from 6 to 3. 0.5 goes into 3 six times, so it takes 6 hours, and 6 hours after 6 pm is midnight. On a hot night it goes down faster, so it would be earlier. (queues `math.time.duration.L4`)
 
 ## Song
 Plants of India (sci.plants.L4): Topic-level song
@@ -842,26 +1038,22 @@ Plants of India (sci.plants.L4): Topic-level song
 - [A magnifying glass (about Rs 50 at a stationery shop); a clip-on phone microscope lens is optional](https://www.amazon.in/s?k=clip+on+phone+microscope+lens) (tool): For looking at leaf prints, leaf veins and tiny bubbles. A plain magnifying glass is enough for leaf veins and bubbles. A clip-on lens (about Rs 250 to 500) that magnifies about 60 times shows stomata best, but is optional. Used in a1, a2, e3. 
 - [A small bottle of liquid plant fertiliser](https://www.amazon.in/s?k=liquid+plant+fertilizer+houseplants) (material): For the Green Water test, where a very small pinch feeds the algae. A small bottle from a plant shop lasts a long time. Rice-washing water works if you do not want to buy any. Used in e2. 
 - [A digital fever thermometer (optional)](https://www.amazon.in/s?k=kitchen+thermometer+digital) (tool): For checking that the warm water in the Bubbles on the Glass test is hand-warm, and not hot. A fever thermometer from a medical shop works (about Rs 100 to 200). Without one, use the finger test. Used in e3. 
-- [A 30 centimetre ruler with millimetres](https://www.amazon.in/s?k=30+cm+ruler) (tool): Used in Sun Leaf and Shade Leaf: same plant, two kinds of leaf, The Pond's Day on Paper: draw a line graph of oxygen, Sealed Jar Garden: a garden that recycles its own air. About ₹10 to ₹30. Any school ruler is fine. Used in a2, a5, p1. Get it before Sun Leaf and Shade Leaf: same plant, two kinds of leaf.
-- [Modelling clay or plasticine](https://www.amazon.in/s?k=modelling+clay+plasticine) (material): Used in From Air to Lamp Black: the carbon in a flame. About ₹40 to ₹120. Atta dough mixed with a little salt works. Used in a3. Get it before From Air to Lamp Black: the carbon in a flame.
-- [Baking soda](https://www.amazon.in/s?k=baking+soda) (material): Used in Breath Colours: does a leaf use up the breath you blow into water?. About ₹20 to ₹40. Check the kitchen first. Used in e1. Get it before Breath Colours: does a leaf use up the breath you blow into water?.
-- [Vinegar](https://www.amazon.in/s?k=white+vinegar) (material): Used in Breath Colours: does a leaf use up the breath you blow into water?. About ₹40 to ₹80. Lemon juice works for many tests. Used in e1. Get it before Breath Colours: does a leaf use up the breath you blow into water?.
-- [Whole seeds for sprouting (moong, chana or beans)](https://www.amazon.in/s?k=whole+moong+dal) (material): Used in Stomata Prints: see the tiny doors in a leaf, Greenhouse Budget: spend 100 coins to grow the most tomatoes. Less than ₹20. Use whole seeds from the grocery shop, never split dal. Used in a1, c1. Get it before Stomata Prints: see the tiny doors in a leaf.
-- [Graph paper](https://www.amazon.in/s?k=graph+paper+notebook) (material): Used in Sun Leaf and Shade Leaf: same plant, two kinds of leaf, The Pond's Day on Paper: draw a line graph of oxygen. About ₹10 to ₹30. Draw squares on plain paper. Used in a2, a5. Get it before Sun Leaf and Shade Leaf: same plant, two kinds of leaf.
-- [A small toy car with free-rolling wheels](https://www.amazon.in/s?k=toy+car+pull+back+small) (material): Used in Greenhouse Budget: spend 100 coins to grow the most tomatoes. About ₹100 to ₹200. A marble or a round torch cell works. Used in c1. Get it before Greenhouse Budget: spend 100 coins to grow the most tomatoes.
-- [Iron nails or iron filings](https://www.amazon.in/s?k=iron+filings+science) (material): Used in Stomata Prints: see the tiny doors in a leaf. About ₹20 to ₹80. Short steel nails from a hardware shop. Used in a1. Get it before Stomata Prints: see the tiny doors in a leaf.
+- [A 30 centimetre ruler with millimetres](https://www.amazon.in/s?k=30+cm+ruler) (tool): For joining dots on the pond graph and measuring the stem in the jar garden. Any school ruler is fine, about ₹10 to ₹30. Used in a2, a5, p1. Get it before the pond graph.
+- [Baking soda](https://www.amazon.in/s?k=baking+soda) (material): A pinch turns the cabbage water blue-purple if it starts out pink. Look in the kitchen first. About ₹20 to ₹40. Used in e1. Get it before you make the cabbage water.
+- [Vinegar](https://www.amazon.in/s?k=white+vinegar) (material): For the colour ladder in the cabbage water test. A lemon works just as well. About ₹40 to ₹80. Used in e1. Get it before you make the cabbage water.
+- [Graph paper](https://www.amazon.in/s?k=graph+paper+notebook) (material): For tracing leaves and for the pond graph. About ₹10 to ₹30, or draw squares on plain paper. Used in a2, a5. Get it before you compare the two leaves.
 - [Printed pages for the game cards and the worksheets]() (material): The game pieces and the worksheets are meant to be printed. A copy shop charges about ₹1 to ₹2 a page. Plain paper is fine. Used in g1, g2, ws-core, ws-stretch, ws-challenge. Print the game and the core worksheet before the first session.
 
 ## Warm-up
-- What is photosynthesis? → How plants, algae and some bacteria build sugar from carbon dioxide and water, using light.
-- What is respiration? → How a cell gets energy by breaking sugar down with oxygen, giving out carbon dioxide.
-- Do plants respire at night? → Yes. Every living cell respires all the time.
-- When is the oxygen in a pond lowest? → Just before sunrise.
-- Does warm water hold more or less dissolved oxygen than cold water? → Less.
-- What does the compensation point mean? → The light level where a plant makes exactly as much sugar as they spend.
-- What is a limiting factor? → The thing in shortest supply, which sets how fast something can go.
-- Name a plant that opens its stomata at night. → A pineapple, a cactus or a Kalanchoe.
-- Where did the carbon in coal come from? → From carbon dioxide taken in by swamp plants about 300 million years ago.
+- What is photosynthesis? → Making sugar from carbon dioxide and water, with the energy of light. Plants, algae and some bacteria do it.
+- What is respiration? → Breaking sugar down with oxygen to get energy. Carbon dioxide and water are left over.
+- Do plants respire at night? → Yes, and in the day too. Every living cell needs energy all the time.
+- When is there least oxygen in a pond? → Just before sunrise.
+- Does warm water hold more oxygen than cold water, or less? → Less.
+- What is the compensation point? → The brightness at which a plant makes exactly as much sugar as the plant uses.
+- What is a limiting factor? → The thing there is too little of, which holds everything else back.
+- Name a plant who opens the stomata at night. → Pineapple, cactus or Kalanchoe.
+- Where was the carbon in coal before it was coal? → In swamp plants, and before that in the air, about 300 million years ago.
 
 ## Plan
 - Start options: intro, e1, story, g1, big_questions, cards, a4

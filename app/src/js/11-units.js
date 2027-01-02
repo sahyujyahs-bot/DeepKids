@@ -199,7 +199,7 @@ function fxChart(c) {
     let ticks = "";
     for (let v = mn; v <= mx + 1e-9; v += st) {
       const major = Math.abs(v - Math.round(v)) < 1e-9;
-      ticks += `<line x1="${x(v)}" x2="${x(v)}" y1="40" y2="${major ? 62 : 52}" stroke="#2B2340" stroke-width="${major ? 2 : 1}"/>${major ? `<text x="${x(v)}" y="78" font-size="12" text-anchor="middle" fill="#2B2340">${v}</text>` : ""}`;
+      ticks += `<line x1="${x(v)}" x2="${x(v)}" y1="40" y2="${major ? 62 : 52}" stroke="#2B2340" stroke-width="${major ? 2 : 1}"/>${major ? `<text x="${x(v)}" y="78" font-size="12" text-anchor="middle" fill="#2B2340">${Math.round(v)}</text>` : ""}`;
     }
     return `<figure class="fxchart">${T}<svg viewBox="0 0 ${W} 110" role="img" aria-label="${esc(c.title || "scale")}"><rect x="8" y="30" width="${W - 16}" height="56" rx="12" fill="#FFF3D6" stroke="#E9C9A0" stroke-width="2"/>${ticks}${c.value != null ? `<polygon points="${x(c.value)},38 ${x(c.value) - 8},18 ${x(c.value) + 8},18" fill="#F2575A"/><line x1="${x(c.value)}" x2="${x(c.value)}" y1="36" y2="66" stroke="#F2575A" stroke-width="3"/>` : ""}<text x="${W - 14}" y="102" font-size="12" text-anchor="end" fill="#7C7088">${esc(c.unit || "")}</text></svg></figure>`;
   }
@@ -510,8 +510,13 @@ function fxClue(u, q) {
   return `Not that one. ${best ? `A clue: think back to “${best[1]}”.` : "Read the question once more, slowly."} Try again.`;
 }
 function fxMcq(u, key, q, opts, a, why, it) {
-  return `<div class="fxq" data-key="${esc(key)}" data-a="${a}" data-why="${esc(why || "")}">${fxLook(u, it)}${fxChart(it?.chart)}<p class="fxqq">${esc(q)}</p>${opts.map((o, i) => `<button class="fxopt" data-fx="opt" data-i="${i}">${esc(String(o))}</button>`).join("")}<p class="fxwhy" hidden></p>${it?.answer_chart ? `<div class="fxach" hidden>${fxChart(it.answer_chart)}</div>` : ""}</div>`;
+  return `<div class="fxq" data-key="${esc(key)}" data-a="${a}" data-why="${esc(why || "")}">${fxLook(u, it)}${fxImg(u, key, "")}${fxChart(it?.chart)}<p class="fxqq">${esc(q)}</p>${opts.map((o, i) => `<button class="fxopt" data-fx="opt" data-i="${i}">${esc(String(o))}</button>`).join("")}<p class="fxwhy" hidden></p>${it?.answer_chart ? `<div class="fxach" hidden>${fxChart(it.answer_chart)}</div>` : ""}</div>`;
 }
+// the right order of a "put in order" question: the answer gives the words themselves, or their places in the list (from 0 or 1)
+const fxInOrder = (it) => {
+  const a = Array.isArray(it.a) ? it.a : it.items;
+  return a.every((x) => typeof x === "number") ? a.map((x) => it.items[x - Math.min(...a)]) : a;
+};
 function fxItem(u, key, it, i, n) {
   const head = `<span class="fxeb">Question ${i + 1} of ${n}${it.card ? ` · from <i class="fxtier" data-t="opt">More core ideas, card ${u.explanations.slice(0, it.card).filter((x) => x.tier === "opt").length}</i>` : ""}</span>`,
     opts = it.opts || it.options || (it.t === "odd" ? it.items : null),
@@ -526,7 +531,7 @@ function fxItem(u, key, it, i, n) {
   if (it.t === "fill")
     return (
       head +
-      `<div class="fxq" data-key="${esc(key)}">${fxLook(u, it)}${fxChart(it.chart)}<p class="fxqq">${esc(it.p)}</p>${it.bank ? `<p class="fxsm">Choose from: ${it.bank.map(esc).join(" · ")}</p>` : ""}${fillBoxes(
+      `<div class="fxq" data-key="${esc(key)}">${fxLook(u, it)}${fxImg(u, key, "")}${fxChart(it.chart)}<p class="fxqq">${esc(it.p)}</p>${it.bank ? `<p class="fxsm">Choose from: ${it.bank.map(esc).join(" · ")}</p>` : ""}${fillBoxes(
         it,
       )
         .map((_, i, B) => `<input class="fxin" placeholder="${B.length > 1 ? `Gap ${i + 1}` : "Type your answer"}">`)
@@ -546,7 +551,7 @@ function fxItem(u, key, it, i, n) {
       : it.t === "match"
         ? `<ul class="fxlist fxnone">${it.pairs.map(([x, y], i) => `<li>${i + 1}. ${esc(x)} <span class="fxarr">→</span> <b>${letter(y)}. ${esc(y)}</b></li>`).join("")}</ul>`
         : it.t === "order"
-          ? lines((Array.isArray(it.a) ? it.a : it.items).map(esc), true)
+          ? lines(fxInOrder(it).map(esc), true)
           : it.t === "forces"
             ? lines(it.a.map((f) => `${esc(f.name)}: <b>${esc(f.dir)}</b>`))
             : it.t === "draw"
@@ -572,12 +577,12 @@ function fxItem(u, key, it, i, n) {
             : it.t === "perspective"
               ? `<div class="fxviews">${views}</div><p class="fxsm">${esc(it.ask)}</p>`
               : it.t === "label" && (it.labels || it.items)
-                ? `<p class="fxsm">Put these on the picture:</p>${lines((it.labels || it.items).map(esc))}`
+                ? `<p class="fxsm">${u.img?.[key] || it.chart ? "Put these on the picture:" : "Put these on your drawing:"}</p>${lines((it.labels || it.items).map(esc))}`
                 : `<p class="fxsm">${it.t === "draw" ? "Draw it on paper." : "Say it out loud or write it on paper."}</p>`;
   const q = it.t === "sort" ? it.p.replace(/^Sort (these|them|each one)\.\s*/i, "") : it.p;
   return (
     head +
-    `<div class="fxq">${fxLook(u, it)}${fxChart(it.chart)}<p class="fxqq">${esc(q)}</p>${body}<details class="fxask"><summary>Show the answer</summary>${ans}<p class="fxsm"><b>Why?</b> ${esc(it.why)}</p>${fxChart(it.answer_chart)}</details></div>`
+    `<div class="fxq">${fxLook(u, it)}${fxImg(u, key, "")}${fxChart(it.chart)}<p class="fxqq">${esc(q)}</p>${body}<details class="fxask"><summary>Show the answer</summary>${ans}<p class="fxsm"><b>Why?</b> ${esc(it.why)}</p>${fxChart(it.answer_chart)}</details></div>`
   );
 }
 function fxCarousel(u, pre, items, title) {
@@ -1881,7 +1886,7 @@ async function fxPractise(ids) {
 const WS_PRINT_CSS = `@page{size:A4;margin:14mm}*{box-sizing:border-box}body{margin:0;font:15px/1.45 Mukta,system-ui,sans-serif;color:#1f2440}
 header{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid #1f2440;padding-bottom:6px;font-size:13px}
 .brand{font:400 20px 'Rozha One',serif}.brand b{color:#d7372b;font-weight:400}.brand span{font-size:15px}
-h1{font:400 28px/1.15 'Rozha One',serif;margin:12px 0 2px}.sub{margin:0 0 6px;color:#646985}
+h1{font:400 28px/1.15 'Rozha One',serif;margin:12px 0 2px}.sub{margin:0 0 6px;color:#646985}.pic{width:90mm}.pic img{width:100%;height:100%}
 ol.q>li{margin:0 0 16px;break-inside:avoid}ol.q>li>p{margin:0 0 6px;font-size:16px}
 .opts{display:flex;flex-wrap:wrap;gap:8px 22px}.opts span::before{content:"";display:inline-block;width:14px;height:14px;border:2px solid #1f2440;border-radius:50%;margin-right:7px;vertical-align:-2px}
 .line{border-bottom:1.5px solid #1f2440;height:28px}.box{border:2px solid #1f2440;border-radius:12px;height:150px}
@@ -1948,7 +1953,7 @@ const FX_WS_ANSWER = {
       )
       .join(". "),
   match: (it) => it.pairs.map((p) => p.join(" → ")).join("; "),
-  order: (it) => (Array.isArray(it.a) ? it.a : it.items).join(" → "),
+  order: (it) => fxInOrder(it).join(" → "),
   forces: (it) => it.a.map((f) => f.name + " " + f.dir).join(", "),
 };
 function fxWsAnswer(it) {
@@ -1960,7 +1965,7 @@ function fxWsPrintDoc(u, w) {
   const head = `<header><div class="brand"><b>Deep</b>Kids <span>Gurukul</span></div><div>Name: ______________ &nbsp; Date: ________</div></header>`;
   return `<!doctype html><meta charset="utf-8"><title>${esc(w.title)}</title><link href="/media/fonts/fonts.css" rel="stylesheet"><style>${FSVARS}${WS_PRINT_CSS}</style>
   ${head}<h1>${esc(w.title)}</h1><p class="sub">${esc(u.title)} · ${w.items.length} questions · about ${w.mins} minutes</p>
-  <ol class="q">${w.items.map((it, i) => `<li><p>${esc(it.p.replace(/_{2,}/g, "__________"))}</p>${fxWsItem(it, w.id + i)}</li>`).join("")}</ol>
+  <ol class="q">${w.items.map((it, i) => `<li><p>${esc(it.p.replace(/_{2,}/g, "__________"))}</p>${u.img?.[`ws.${w.id}.${i}`] ? fxPrintPic(u.img[`ws.${w.id}.${i}`]) : ""}${fxWsItem(it, w.id + i)}</li>`).join("")}</ol>
   <div class="foot">DeepKids Gurukul · ${esc(u.title)}</div>
   <section class="ans">${head}<h1>Answers, for grown-ups</h1><p class="sub">${esc(w.title)}</p><ol>${w.items.map((it) => `<li>${fxWsAnswer(it)}</li>`).join("")}</ol></section>`;
 }
