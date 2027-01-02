@@ -1,131 +1,241 @@
 {
  "expl.0.0": {
   "src": "media/img/sci.animals.animal-bodies.L4/expl.0.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.0.1": {
   "src": "media/img/sci.animals.animal-bodies.L4/expl.0.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.764,
+  "crop": [
+   0.005,
+   0.0683,
+   0.99,
+   0.7483
+  ]
  },
  "expl.1.0": {
   "src": "media/img/sci.animals.animal-bodies.L4/expl.1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.1.1": {
   "src": "media/img/sci.animals.animal-bodies.L4/expl.1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.527,
+  "crop": [
+   0.0,
+   0.1267,
+   1.0,
+   0.8733
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.animals.animal-bodies.L4/expl.10.webp",
-  "credit": "Rohan Arthur, CC BY, via iNaturalist"
+  "credit": "Rohan Arthur, CC BY, via iNaturalist",
+  "ar": 0.667
  },
  "expl.10.0": {
   "src": "media/img/sci.animals.animal-bodies.L4/expl.10.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.11": {
   "src": "media/img/sci.animals.animal-bodies.L4/expl.11.webp",
-  "credit": "cello caruso-turiello, CC BY, via iNaturalist"
+  "credit": "cello caruso-turiello, CC BY, via iNaturalist",
+  "ar": 1.504
  },
  "expl.11.0": {
   "src": "media/img/sci.animals.animal-bodies.L4/expl.11.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.11.1": {
   "src": "media/img/sci.animals.animal-bodies.L4/expl.11.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.12.0": {
   "src": "media/img/sci.animals.animal-bodies.L4/expl.12.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.314,
+  "crop": [
+   0.0738,
+   0.0983,
+   0.8525,
+   0.865
+  ]
  },
  "expl.13.0": {
   "src": "media/img/sci.animals.animal-bodies.L4/expl.13.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.522,
+  "crop": [
+   0.0325,
+   0.1383,
+   0.9325,
+   0.8167
+  ]
  },
  "expl.14.0": {
   "src": "media/img/sci.animals.animal-bodies.L4/expl.14.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.15.0": {
   "src": "media/img/sci.animals.animal-bodies.L4/expl.15.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.16.0": {
   "src": "media/img/sci.animals.animal-bodies.L4/expl.16.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.17.0": {
   "src": "media/img/sci.animals.animal-bodies.L4/expl.17.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.17.1": {
   "src": "media/img/sci.animals.animal-bodies.L4/expl.17.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.18.0": {
   "src": "media/img/sci.animals.animal-bodies.L4/expl.18.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.19.0": {
   "src": "media/img/sci.animals.animal-bodies.L4/expl.19.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.2.0": {
   "src": "media/img/sci.animals.animal-bodies.L4/expl.2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.3.0": {
   "src": "media/img/sci.animals.animal-bodies.L4/expl.3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.358,
+  "crop": [
+   0.0588,
+   0.06,
+   0.93,
+   0.9133
+  ]
  },
  "expl.4.0": {
   "src": "media/img/sci.animals.animal-bodies.L4/expl.4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.345,
+  "crop": [
+   0.0688,
+   0.0533,
+   0.9112,
+   0.9033
+  ]
  },
  "expl.4.1": {
   "src": "media/img/sci.animals.animal-bodies.L4/expl.4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.223,
+  "crop": [
+   0.06,
+   0.0333,
+   0.87,
+   0.9483
+  ]
  },
  "expl.5.0": {
   "src": "media/img/sci.animals.animal-bodies.L4/expl.5.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.5.1": {
   "src": "media/img/sci.animals.animal-bodies.L4/expl.5.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.6.0": {
   "src": "media/img/sci.animals.animal-bodies.L4/expl.6.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.419,
+  "crop": [
+   0.015,
+   0.0667,
+   0.94,
+   0.8833
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.animals.animal-bodies.L4/expl.7.webp",
-  "credit": "Sunny Joseph, CC BY, via iNaturalist"
+  "credit": "Sunny Joseph, CC BY, via iNaturalist",
+  "ar": 1.416
  },
  "expl.7.0": {
   "src": "media/img/sci.animals.animal-bodies.L4/expl.7.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.137,
+  "crop": [
+   0.0575,
+   0.0,
+   0.8525,
+   1.0
+  ]
  },
  "expl.7.1": {
   "src": "media/img/sci.animals.animal-bodies.L4/expl.7.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.8.0": {
   "src": "media/img/sci.animals.animal-bodies.L4/expl.8.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.413,
+  "crop": [
+   0.0662,
+   0.0833,
+   0.9325,
+   0.88
+  ]
  },
  "expl.9.0": {
   "src": "media/img/sci.animals.animal-bodies.L4/expl.9.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.487,
+  "crop": [
+   0.0,
+   0.0433,
+   1.0,
+   0.8967
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.animals.animal-bodies.L4/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.458,
+  "crop": [
+   0.045,
+   0.0867,
+   0.895,
+   0.8183
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.animals.animal-bodies.L4/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.384,
+  "crop": [
+   0.0388,
+   0.075,
+   0.9062,
+   0.8733
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.animals.animal-bodies.L4/flow.a3.webp",
@@ -162,11 +272,25 @@
  },
  "flow.e1": {
   "src": "media/img/sci.animals.animal-bodies.L4/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.468,
+  "crop": [
+   0.0312,
+   0.1017,
+   0.9412,
+   0.855
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.animals.animal-bodies.L4/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.443,
+  "crop": [
+   0.0362,
+   0.0683,
+   0.9612,
+   0.8883
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.animals.animal-bodies.L4/flow.p1.webp",
@@ -181,7 +305,8 @@
  },
  "hook": {
   "src": "media/img/sci.animals.animal-bodies.L4/hook.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "intro": {
   "src": "media/img/sci.animals.animal-bodies.L4/intro.webp",
@@ -216,7 +341,8 @@
  },
  "setup.a1.3": {
   "src": "media/img/sci.animals.animal-bodies.L4/setup.a1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a2.0": {
   "src": "media/img/sci.animals.animal-bodies.L4/setup.a2.0.webp",
@@ -230,15 +356,18 @@
  },
  "setup.a2.2": {
   "src": "media/img/sci.animals.animal-bodies.L4/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a2.3": {
   "src": "media/img/sci.animals.animal-bodies.L4/setup.a2.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a3.0": {
   "src": "media/img/sci.animals.animal-bodies.L4/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a3.1": {
   "src": "media/img/sci.animals.animal-bodies.L4/setup.a3.1.webp",
@@ -343,6 +472,17 @@
  "setup.e1.5": {
   "src": "media/img/sci.animals.animal-bodies.L4/setup.e1.5.webp",
   "drawn": true,
+  "ar": 1.584,
+  "crop": [
+   0.0,
+   0.1583,
+   1.0,
+   0.8417
+  ]
+ },
+ "setup.e1.5": {
+  "src": "media/img/sci.animals.animal-bodies.L4/setup.e1.5.webp",
+  "drawn": true,
   "ar": 1.448,
   "crop": [
    0.0462,
@@ -353,7 +493,8 @@
  },
  "setup.e1.6": {
   "src": "media/img/sci.animals.animal-bodies.L4/setup.e1.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e2.0": {
   "src": "media/img/sci.animals.animal-bodies.L4/setup.e2.0.webp",
@@ -379,11 +520,23 @@
  },
  "setup.e2.2": {
   "src": "media/img/sci.animals.animal-bodies.L4/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e2.3": {
   "src": "media/img/sci.animals.animal-bodies.L4/setup.e2.3.webp",
   "drawn": true
+ },
+ "setup.e2.4": {
+  "src": "media/img/sci.animals.animal-bodies.L4/setup.e2.4.webp",
+  "drawn": true,
+  "ar": 1.436,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.845
+  ]
  },
  "setup.e2.4": {
   "src": "media/img/sci.animals.animal-bodies.L4/setup.e2.4.webp",
@@ -398,11 +551,13 @@
  },
  "setup.e2.5": {
   "src": "media/img/sci.animals.animal-bodies.L4/setup.e2.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.g1.0": {
   "src": "media/img/sci.animals.animal-bodies.L4/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.g1.1": {
   "src": "media/img/sci.animals.animal-bodies.L4/setup.g1.1.webp",
@@ -411,11 +566,19 @@
  },
  "setup.g1.2": {
   "src": "media/img/sci.animals.animal-bodies.L4/setup.g1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.g1.3": {
   "src": "media/img/sci.animals.animal-bodies.L4/setup.g1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.527,
+  "crop": [
+   0.0,
+   0.1267,
+   1.0,
+   0.8733
+  ]
  },
  "setup.p1.0": {
   "src": "media/img/sci.animals.animal-bodies.L4/setup.p1.0.webp",
@@ -452,7 +615,8 @@
  },
  "spot.0": {
   "src": "media/img/sci.animals.animal-bodies.L4/spot.0.webp",
-  "credit": "Hopeland, CC BY, via iNaturalist"
+  "credit": "Hopeland, CC BY, via iNaturalist",
+  "ar": 1.333
  },
  "spot.1": {
   "src": "media/img/sci.animals.animal-bodies.L4/spot.1.webp",
@@ -466,11 +630,13 @@
  },
  "spot.3": {
   "src": "media/img/sci.animals.animal-bodies.L4/spot.3.webp",
-  "credit": "Luciano Massa, CC BY, via iNaturalist"
+  "credit": "Luciano Massa, CC BY, via iNaturalist",
+  "ar": 1.498
  },
  "spot.4": {
   "src": "media/img/sci.animals.animal-bodies.L4/spot.4.webp",
-  "credit": "Tom Field, CC BY, via iNaturalist"
+  "credit": "Tom Field, CC BY, via iNaturalist",
+  "ar": 1.498
  },
  "spot.5": {
   "src": "media/img/sci.animals.animal-bodies.L4/spot.5.webp",
@@ -490,7 +656,8 @@
  },
  "spot.8": {
   "src": "media/img/sci.animals.animal-bodies.L4/spot.8.webp",
-  "credit": "Shiva Shenoy, CC BY, via iNaturalist"
+  "credit": "Shiva Shenoy, CC BY, via iNaturalist",
+  "ar": 1.778
  },
  "spot.9": {
   "src": "media/img/sci.animals.animal-bodies.L4/spot.9.webp",
@@ -499,7 +666,14 @@
  },
  "story.0": {
   "src": "media/img/sci.animals.animal-bodies.L4/story.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.01,
+  "crop": [
+   0.0,
+   0.3367,
+   1.0,
+   0.6633
+  ]
  },
  "story.2": {
   "src": "media/img/sci.animals.animal-bodies.L4/story.2.webp",
@@ -518,11 +692,19 @@
  },
  "story.5": {
   "src": "media/img/sci.animals.animal-bodies.L4/story.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.559,
+  "crop": [
+   0.0,
+   0.145,
+   1.0,
+   0.855
+  ]
  },
  "summary": {
   "src": "media/img/sci.animals.animal-bodies.L4/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.0": {
   "src": "media/img/sci.animals.animal-bodies.L4/term.0.webp",
@@ -553,7 +735,8 @@
  },
  "term.11": {
   "src": "media/img/sci.animals.animal-bodies.L4/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.12": {
   "src": "media/img/sci.animals.animal-bodies.L4/term.12.webp",
@@ -568,11 +751,13 @@
  },
  "term.13": {
   "src": "media/img/sci.animals.animal-bodies.L4/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.14": {
   "src": "media/img/sci.animals.animal-bodies.L4/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.15": {
   "src": "media/img/sci.animals.animal-bodies.L4/term.15.webp",
@@ -639,7 +824,14 @@
  },
  "term.7": {
   "src": "media/img/sci.animals.animal-bodies.L4/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.413,
+  "crop": [
+   0.0662,
+   0.0833,
+   0.9325,
+   0.88
+  ]
  },
  "term.8": {
   "src": "media/img/sci.animals.animal-bodies.L4/term.8.webp",
