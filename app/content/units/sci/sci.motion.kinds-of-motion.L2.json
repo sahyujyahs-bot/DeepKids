@@ -1219,15 +1219,9 @@
        "f": "An auto on the road",
        "b": "MOTOR, an engine",
        "img": {
-        "src": "media/cards/kinds-of-motion-L2-g2-0-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.836,
-        "crop": [
-         0.0,
-         0.3146,
-         0.9443,
-         0.6854
-        ]
+        "src": "media/cards/kinds-of-motion-L2-g2-0-05b.jpg",
+        "credit": "Pexels, via Pixabay",
+        "ar": 1.501
        }
       },
       {
@@ -1735,7 +1729,9 @@
     {
      "t": "fill",
      "p": "A swing goes back and ___.",
-     "a": ["forth"],
+     "a": [
+      "forth"
+     ],
      "why": "A swing goes one way, then back the other way, again and again: back and forth."
     },
     {

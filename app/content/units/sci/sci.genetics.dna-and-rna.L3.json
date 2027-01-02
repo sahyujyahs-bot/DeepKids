@@ -902,9 +902,15 @@
       {
        "f": "SEED: neem fruits, with one seed inside each",
        "img": {
-        "src": "media/cards/dna-and-rna-g2-0-20.jpg",
-        "credit": "P Jeganathan, CC BY, via iNaturalist",
-        "ar": 1.331
+        "src": "media/cards/dna-and-rna-g2-0-20b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.425,
+        "crop": [
+         0.0462,
+         0.08,
+         0.9088,
+         0.85
+        ]
        }
       },
       {

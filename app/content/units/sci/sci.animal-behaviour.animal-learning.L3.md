@@ -5,6 +5,10 @@
 
 **Intro.** *Try this with a grown-up. Put a sweet inside a clear box and close the lid. Tap the lid twice with a spoon, then open it and take the sweet out. Put the sweet back and say, 'Your turn.' Did they tap the lid too? The tap did nothing, so why would anyone copy it?* Learning means changing what you do because of what you have seen or what has happened to you. Every animal learns, from a bee to an elephant. Some animals mostly learn alone, by trying. Others learn a lot by watching. In this lesson you find out how dogs, crows and chimpanzees learn, and you test how closely people copy.
 
+**The big question, asked again at the end.** Someone taps a box lid twice before opening it, and the tap does nothing. Why do people who watch often copy the tap too?
+
+**The idea a true answer holds (only IAm sees this).** People often copy every step they are shown, even a step they can see does nothing. Scientists agree that this happens and still argue about why. Some say people think every step a grown-up shows must have a reason. Others say people copy to fit in with the person who showed them. Others again say copying everything is a quick way to pick up skills too hard to work out alone.
+
 ## Learning outcomes
 0. I can explain the difference between something an animal is born knowing and something they learn.
 1. I can give true examples of animals learning from what happened before, such as a dog learning a trick for a treat.

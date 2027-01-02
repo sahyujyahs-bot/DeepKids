@@ -3,7 +3,11 @@
 
 **Summary.** A cook, a farmer and a scientist may sort the same plants in different ways. Which way is right? In this lesson you will sort vegetables by clues, find the mint family by its square stems, and play a game of kitchen families.
 
-**Intro.** *Put a green chilli, a cucumber and a tomato on a plate. Which two belong together? Most people say the chilli and the cucumber, because both are green. Now look at the tops. The chilli and the tomato both wear a small green cap. The cucumber does not. Which two really belong together?* Both answers are good sorts. Colour is a fine way to sort if you are making a green salad. But the caps are a clue to something else. Tomato and chilli plants are relatives, and the cucumber plant comes from a different family. In this lesson you sort living things, people included, in many ways. Then you find out how to sort them by who is related to whom, using clues you can see and feel.
+**Intro.** *Put a green chilli, a cucumber and a tomato on a plate. Which two belong together? Most people say the chilli and the cucumber, because both are green. Now look at the tops. The chilli and the tomato both wear a small green cap. The cucumber does not. A plant scientist puts the chilli with the tomato. Why would she trust a small cap more than the colour of the whole vegetable?* In this lesson you sort living things, people included, in many ways. Then you cut five vegetables open and look for more clues inside.
+
+**The big question, asked again at the end.** A chilli and a cucumber are both green. Why does a plant scientist still put the chilli with the red tomato, because of a small green cap?
+
+**The idea a true answer holds (only IAm sees this).** Sorting by colour is a good sort for some jobs, and it is not the only sort. The scientist is sorting by relatives. Living things inherit features from their parents, so relatives share features that came from the same ancestors. Tomato and chilli plants came from the same ancestor plants, so their fruits share a green cap and small, flat seeds. Looks such as colour can mislead, but who is related to whom has a true answer.
 
 ## Learning outcomes
 0. I can sort the same living things in more than one way, and say the rule I used for each sort.

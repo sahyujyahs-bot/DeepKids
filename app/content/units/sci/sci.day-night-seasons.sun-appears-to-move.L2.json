@@ -369,9 +369,9 @@
        "f": "The coconut tree's shadow is a small dark circle under the tree.",
        "b": "Noon. The Sun is nearly overhead.",
        "img": {
-        "src": "media/cards/sun-appears-to-move-g1-0-04.jpg",
-        "credit": "Paulmathi Vinod, CC BY, via iNaturalist",
-        "ar": 1.0
+        "src": "media/cards/sun-appears-to-move-g1-0-04b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1737,7 +1737,9 @@
     {
      "t": "fill",
      "p": "When the Sun is low in the sky, a shadow is ___.",
-     "a": ["long"],
+     "a": [
+      "long"
+     ],
      "why": "A low Sun shines sideways, so the shadow stretches a long way."
     },
     {
@@ -1890,7 +1892,9 @@
     {
      "t": "fill",
      "p": "The Earth turns round once every ___.",
-     "a": ["day"],
+     "a": [
+      "day"
+     ],
      "why": "The Earth rotates once a day. That is why the Sun comes back to the same place in the sky each day."
     },
     {
@@ -1914,7 +1918,9 @@
     {
      "t": "fill",
      "p": "A shadow always points ___ from the Sun.",
-     "a": ["away"],
+     "a": [
+      "away"
+     ],
      "why": "Light cannot get through the thing in the way, so the dark patch falls on the side away from the Sun."
     },
     {

@@ -516,115 +516,127 @@
       {
        "f": "Rice (Grass family)",
        "img": {
-        "src": "media/cards/sorting-living-things-L3-g1-0-00.jpg",
+        "src": "media/cards/sorting-living-things-L3-g1-0-00b.jpg",
         "credit": "Aditya Rao, CC BY, via iNaturalist",
-        "ar": 1.22
+        "ar": 1.5
        }
       },
       {
        "f": "Wheat (Grass family)",
        "img": {
-        "src": "media/cards/sorting-living-things-L3-g1-0-01.jpg",
-        "credit": "Sandy Wolkenberg, CC BY, via iNaturalist",
-        "ar": 0.75
+        "src": "media/cards/sorting-living-things-L3-g1-0-01b.jpg",
+        "credit": "Юлия Медведько, CC BY, via iNaturalist",
+        "ar": 0.751
        }
       },
       {
        "f": "Ragi (Grass family)",
        "img": {
-        "src": "media/cards/sorting-living-things-L3-g1-0-02.jpg",
+        "src": "media/cards/sorting-living-things-L3-g1-0-02b.jpg",
         "credit": "Karthik Thrikkadeeri, CC BY, via iNaturalist",
-        "ar": 1.5
+        "ar": 1.0
        }
       },
       {
        "f": "Maize (Grass family)",
        "img": {
-        "src": "media/cards/sorting-living-things-L3-g1-0-03.jpg",
-        "credit": "zebedeugalinha, CC BY, via iNaturalist",
-        "ar": 1.114
+        "src": "media/cards/sorting-living-things-L3-g1-0-03b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Sugarcane (Grass family)",
        "img": {
-        "src": "media/cards/sorting-living-things-L3-g1-0-04.jpg",
-        "credit": "Diogo Luiz, CC BY, via iNaturalist",
-        "ar": 0.751
+        "src": "media/cards/sorting-living-things-L3-g1-0-04b.jpg",
+        "credit": "Guillaume Delaitre, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
        "f": "Moong (Bean family)",
        "img": {
-        "src": "media/cards/sorting-living-things-L3-g1-0-05.jpg",
-        "credit": "renjus box, CC BY, via iNaturalist",
-        "ar": 1.5
+        "src": "media/cards/sorting-living-things-L3-g1-0-05b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.822,
+        "crop": [
+         0.0,
+         0.2683,
+         1.0,
+         0.7317
+        ]
        }
       },
       {
        "f": "Chana (Bean family)",
        "img": {
-        "src": "media/cards/sorting-living-things-L3-g1-0-06.jpg",
-        "credit": "Nico Hernandez, CC BY, via iNaturalist",
-        "ar": 1.447
+        "src": "media/cards/sorting-living-things-L3-g1-0-06b.jpg",
+        "credit": "Engin_Akyurt, via Pixabay",
+        "ar": 1.501
        }
       },
       {
        "f": "Peanut (Bean family)",
        "img": {
-        "src": "media/cards/sorting-living-things-L3-g1-0-07.jpg",
-        "credit": "Agnes, CC BY, via iNaturalist",
-        "ar": 1.466
+        "src": "media/cards/sorting-living-things-L3-g1-0-07b.jpg",
+        "credit": "Couleur, via Pixabay",
+        "ar": 1.536
        }
       },
       {
        "f": "Toor dal (Bean family)",
        "img": {
-        "src": "media/cards/sorting-living-things-L3-g1-0-08.jpg",
-        "credit": "Sindhu Haridas, CC BY, via iNaturalist",
-        "ar": 1.22
+        "src": "media/cards/sorting-living-things-L3-g1-0-08b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.781,
+        "crop": [
+         0.0325,
+         0.295,
+         0.9238,
+         0.6917
+        ]
        }
       },
       "Methi (Bean family)",
       {
        "f": "Tomato (Tomato family)",
        "img": {
-        "src": "media/cards/sorting-living-things-L3-g1-0-10.jpg",
-        "credit": "Aryan K, CC BY, via iNaturalist",
-        "ar": 1.5
+        "src": "media/cards/sorting-living-things-L3-g1-0-10b.jpg",
+        "credit": "Ralphs_Fotos, via Pixabay",
+        "ar": 1.501
        }
       },
       {
        "f": "Brinjal (Tomato family)",
        "img": {
-        "src": "media/cards/sorting-living-things-L3-g1-0-11.jpg",
+        "src": "media/cards/sorting-living-things-L3-g1-0-11b.jpg",
         "credit": "Jagdish Singh Negi, CC BY, via iNaturalist",
-        "ar": 1.42
+        "ar": 1.002
        }
       },
       {
        "f": "Chilli (Tomato family)",
        "img": {
-        "src": "media/cards/sorting-living-things-L3-g1-0-12.jpg",
+        "src": "media/cards/sorting-living-things-L3-g1-0-12b.jpg",
         "credit": "Afsar Nayakkan, CC BY, via iNaturalist",
-        "ar": 1.5
+        "ar": 1.066
        }
       },
       {
        "f": "Potato (Tomato family)",
        "img": {
-        "src": "media/cards/sorting-living-things-L3-g1-0-13.jpg",
-        "credit": "Maya Lodhiyal, CC BY, via iNaturalist",
-        "ar": 1.331
+        "src": "media/cards/sorting-living-things-L3-g1-0-13b.jpg",
+        "credit": "stanbalik, via Pixabay",
+        "ar": 1.498
        }
       },
       "Capsicum (Tomato family)",
       {
        "f": "Cucumber (Gourd family)",
        "img": {
-        "src": "media/cards/sorting-living-things-L3-g1-0-15.jpg",
+        "src": "media/cards/sorting-living-things-L3-g1-0-15b.jpg",
         "credit": "Patricia Rose, CC BY, via iNaturalist",
-        "ar": 1.0
+        "ar": 0.75
        }
       },
       {

@@ -3,7 +3,11 @@
 
 **Summary.** Kitchen peels can turn into soil that smells of earth, not of rubbish. How? In this lesson you will keep two jars of peels, one with dry paper mixed in, and smell the difference, sort waste into greens and browns, and find out where our garbage goes.
 
-**Intro.** *Smell the soil in a potted plant. Then smell the kitchen bin that holds yesterday's peels. Soil is made partly from old dead leaves. The bin is full of old dead plants too. So why does one smell like the first rain, and the other smell sour?* In this lesson you find out. You set up two jars of peels and watch what happens to each over ten days. You meet the bacteria, fungi and worms who do the work, and find out why some of them need air. You also find out what happens to garbage after the truck takes it away, and how a family in a flat can turn their peels into soil.
+**Intro.** *Smell the soil in a potted plant. Then smell the kitchen bin that holds yesterday's peels. Soil is made partly from old dead leaves. The bin is full of old dead plants too. So why does one smell like the first rain, and the other smell sour?* In this lesson you find out. You set up two jars of peels and watch what happens to each over ten days. You meet the bacteria, fungi and worms who do the work. You also find out what happens to garbage after the truck takes it away, and how a family in a flat can turn their peels into soil.
+
+**The big question, asked again at the end.** Soil and the kitchen bin both hold old dead plants. Why does soil smell like the first rain, and the bin smell sour?
+
+**The idea a true answer holds (only IAm sees this).** Tiny living beings called microbes feed on dead plants, and the smell shows which microbes are at work. Where air can get in, microbes that use oxygen do the work, and they make compost, water and a gas with no smell. Where wet waste is pressed together, air cannot get in. Then microbes that live without air take over, and they make acids that smell sour. Dry paper or dry leaves hold the peels apart, so air gets in.
 
 ## Learning outcomes
 0. I can sort kitchen waste into greens, browns, and things that should not go in a home compost pot, and say why.

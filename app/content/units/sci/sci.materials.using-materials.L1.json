@@ -489,9 +489,15 @@
        "f": "Make a hand puppet",
        "b": "Cloth: it is soft and flexible, so your fingers can move it.",
        "img": {
-        "src": "media/cards/using-materials-L1-g2-1-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.332
+        "src": "media/cards/using-materials-L1-g2-1-09b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.182,
+        "crop": [
+         0.0738,
+         0.0383,
+         0.8525,
+         0.9617
+        ]
        }
       },
       {

@@ -1202,9 +1202,15 @@
        "f": "A crab loses a claw.",
        "b": "1. REGROWS. A new claw appears at the next moults, small at first.",
        "img": {
-        "src": "media/cards/how-bodies-build-themselves-L5-g2-0-11.jpg",
+        "src": "media/cards/how-bodies-build-themselves-L5-g2-0-11b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.333
+        "ar": 1.493,
+        "crop": [
+         0.0,
+         0.1067,
+         1.0,
+         0.8933
+        ]
        }
       },
       {

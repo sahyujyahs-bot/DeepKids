@@ -1,9 +1,13 @@
 # How chemists find out what is inside: weighing, light, mass, X-rays and electron microscopes, and what each test cannot see
 `sci.chemistry-detectives.finding-out-whats-inside.L5`
 
-**Summary.** Two clear liquids stand in two steel tumblers, and nobody may taste, sniff or heat them. How could anyone find out what each one is? In this lesson you float a marked straw in liquids and read their density, one number that narrows the list of what a liquid could be. You then meet a pair of different liquids that give the same number, and you see why chemists never trust one test alone. From there you follow the chemists' other eyes: infrared light, machines that weigh molecules, X-rays bounced off crystals, and microscopes that use electrons.
+**Summary.** Two clear liquids stand in two steel tumblers, and nobody may taste, sniff or heat them. How could anyone find out what each one is? In this lesson you float a marked straw in liquids and read their density, one number that narrows the list of what a liquid could be. You then ask how far that one number can be trusted. From there you follow the chemists' other eyes: infrared light, machines that weigh molecules, X-rays bounced off crystals, and microscopes that use electrons.
 
-**Intro.** *A grown-up stirs salt into one tumbler of water and leaves the other plain. Both look the same. You may not taste them. What could you do to tell which is which?* Chemists meet this puzzle every day, with substances far less friendly than salt. Their first rule is that nothing unknown is tasted, sniffed or heated at home. Their second rule is that eyes are not enough, because many different substances are white powders or clear liquids. So they measure. Today you will measure how well a liquid holds up a floating straw, and find out how far one measurement can take you. Then you will see the instruments that let people name a substance on the Moon without touching it.
+**Intro.** *A grown-up puts two glass tumblers in front of you. Each holds a clear liquid, and the two look just the same. You may not taste or sniff them. So you weigh one cup of each, and they weigh exactly the same. Can you now say that they are the same liquid? Why, or why not? And how could anyone be sure what a liquid is?* Chemists meet this puzzle every day, with liquids far less friendly than anything in a kitchen. Their first rule is that nothing unknown is tasted, sniffed or heated at home. Their second rule is that eyes are not enough, because many different substances are white powders or clear liquids. So they measure. Today you will measure how well a liquid holds up a floating straw, and find out how far one measurement can take you. Then you will see the instruments that let people name a substance on the Moon without touching it.
+
+**The big question, asked again at the end.** Two clear liquids look the same, and a cup of each weighs the same. Can you say that they are the same liquid? Why, or why not? And how could anyone be sure what a liquid is?
+
+**The idea a true answer holds (only IAm sees this).** No, not yet. One test asks only one question, such as how much a fixed amount weighs, which is the density. Two different liquids can give the same answer: salt water and sugar water can hold a floating straw at the same mark. So one match is a strong clue and not a proof. Chemists name a substance when several tests that ask different questions all agree with a known substance.
 
 ## Learning outcomes
 0. I can say what it means to identify a substance: to match its measured properties against those of known substances.
@@ -61,6 +65,9 @@
 - **Proton**: A particle with a positive charge found in the centre of every atom. *e.g.* Every atom of gold has 79 protons in its centre.
 - **Neutron**: A particle with no charge found in the centre of most atoms, beside the protons. *e.g.* Atoms of neon of different masses have different numbers of neutrons.
 - **Pressure**: How hard something pushes on each patch of a surface. *e.g.* Air in a bicycle tyre pushes on the inside of the tyre with pressure.
+- **Shell**: One of the rings around the centre of an atom where its electrons sit. The first holds 2, the second 8, and the third 8 more for the first 20 elements. *e.g.* Oxygen has 2 electrons in its first shell and 6 in its second.
+- **Valence electron**: An electron in the outermost shell of an atom. These are the electrons that make bonds. *e.g.* Sodium has 1 valence electron and chlorine has 7.
+- **Hydroxyl**: A pair of one oxygen atom and one hydrogen atom joined by one shared pair of electrons. *e.g.* Hydroxyl is found in water and in many things made from water.
 
 ## Explanations
 ### To identify a substance is to match its properties against known ones, and looks are not enough · *defined*
@@ -103,30 +110,48 @@ Most real samples are mixtures: river water, a spice powder, a drop of blood. A 
 **Definition:** A molecule is a group of atoms held together by bonds. The structure of a molecule is the list of its atoms together with which atom is joined to which.
 
 Once a substance is pure, the next question is harder. What is its molecule built like? Until about the 1950s the main way to find out was slow. A chemist broke the molecule into smaller pieces with known reactions and identified each piece by its melting point. Then the chemist reasoned backwards, like someone rebuilding a pot from its broken parts. One structure could take many years. Asima Chatterjee of Kolkata worked this way on the medicines inside Indian plants. In 1944 she became the first woman to be given a Doctor of Science degree by an Indian university. Later in her life the instruments in the next cards did in days what had once taken years.
+
+To see what a molecule is, count its electrons. Every atom has as many electrons as protons. Hydrogen has 1 proton, so 1 electron. Carbon has 6 and oxygen has 8.
+
+The electrons sit in shells around the centre. The first shell holds 2. The second holds 8. The third holds 8 more, for the first 20 elements.
+
+The red electrons are the outer ones, and they are the ones that make bonds. In a molecule, atoms share outer electrons. One shared pair of electrons is one bond.
 - e.g. Asima Chatterjee studied substances from plants such as the periwinkle. She helped to develop an epilepsy medicine whose main plants include a water fern, Marsilea minuta.
 - e.g. The structure of the bitter medicine quinine took chemists many decades to work out. The flat pattern of its atoms was reported in 1908, and the full three-dimensional shape was settled only in the 1940s and after.
 ### Infrared light makes the bonds in a molecule shake, and each kind of bond takes in its own colours · *defined*
 **Definition:** Infrared is light with waves a little longer than red light, which our eyes cannot see. An infrared spectrum is a chart showing which infrared waves a substance takes in.
 
 The lesson on light fingerprints shows how glowing atoms give lines of colour. Molecules have a different kind of fingerprint. The bond between two atoms behaves like a tiny spring that never stops shaking. A bond between oxygen and hydrogen shakes at one rate, and a bond between carbon and oxygen at another. When infrared light of the matching rate passes through, the bond takes that light in. So a chemist shines infrared through a sample and reads which waves are missing. The missing waves list the kinds of bond inside. The instrument does not need to heat, burn or use up the sample.
+
+A bond is a shared pair of electrons, and the pair is what shakes like a spring. Here are the two bonds the card names.
+
+The bond between oxygen and hydrogen is the one in water, drawn on the last card. The bond between carbon and oxygen is in carbon dioxide, the gas we breathe out.
 - e.g. Water vapour and carbon dioxide in the air take in infrared light, which is how satellites measure them from above.
 - e.g. A recycling plant can use infrared light to tell one kind of plastic bottle from another as they pass on a moving belt.
 ### A mass spectrometer weighs single molecules by seeing how sharply a magnet bends their path · *defined*
 **Definition:** A mass spectrometer is an instrument that gives molecules or atoms an electric charge, sends them flying through a magnet's field, and sorts them by mass. A charged atom or molecule is called an ion.
 
 No balance can weigh one molecule. So the instrument turns weighing into steering. First it knocks an electron off each molecule, which leaves the molecule with an electric charge. Then it shoots the charged molecules through the field of a magnet. A magnet's field pushes a moving charge sideways. A light molecule is turned sharply, and a heavy one is turned less, the way a cricket ball is harder to swerve than a ping-pong ball. Each mass lands at its own place on a detector. The instrument can tell apart two molecules whose masses differ by less than the mass of one hydrogen atom.
+
+An atom has as many electrons as protons, so it has no charge. Knock one electron off and it is left with one more plus than minus. That is an ion. A sodium atom shows it simply.
 - e.g. A sample smaller than a grain of salt is enough, and some instruments need far less.
 - e.g. In November 2008 an Indian mass spectrometer named CHACE rode a small probe down to the Moon's surface from Chandrayaan-1. ISRO reported that it recorded signs of water on the way down.
 ### Weighing atoms showed that one element can have atoms of different masses, called isotopes · *defined*
 **Definition:** Isotopes are atoms of the same element that have different masses. They behave the same way in chemical reactions.
 
 In about 1912 J. J. Thomson in Cambridge sent the gas neon through an early form of this instrument. He expected one landing place and found two. Neon had atoms of two different masses, 20 and 22. Until then chemists had taught that all atoms of one element are exactly alike. Francis Aston improved the instrument in 1919 and found that most elements are mixtures of isotopes. The mix of isotopes in a thing depends on where it came from and how it was made. So isotopes became clues to history as well as to identity.
+
+Neon has 10 protons, so every neon atom has 10 electrons: 2 in the first shell and 8 in the second. That fills both shells, so neon hardly reacts.
+
+The two atoms differ only in neutrons. Neutrons have no charge and no electrons, so both atoms act the same in a reaction. That is why chemists can only tell them apart by weighing.
 - e.g. The word isotope was suggested in 1913 by Margaret Todd, a doctor and writer, to the chemist Frederick Soddy. It means 'same place', because isotopes share one place in the table of elements.
 - e.g. Sugar made by sugarcane and maize carries a slightly different mix of carbon isotopes from the nectar of most flowers. So a mass spectrometer can show that cane sugar was added to honey.
 ### A molecule breaks into pieces inside the instrument, and the pattern of pieces is matched against a library · *defined*
 **Definition:** A fragment is a piece broken off a molecule. A mass spectrum is a chart of the masses of a molecule's fragments and how many of each were counted.
 
 Knocking an electron off a molecule often shakes the molecule apart. The same molecule breaks in the same few ways every time, so it gives the same set of fragment masses. That set is a fingerprint. A computer compares it with a library of several lakh recorded fingerprints and offers the closest matches. Joined to a gas chromatograph, the instrument first separates a mixture and then names each part. This is the workhorse of testing for pesticide left on vegetables, and for banned medicines in sport. Its weak point is the library. A substance that nobody has recorded has no match, and the computer will still offer the nearest wrong one.
+
+Here is how a water molecule can break inside the instrument. First an electron is knocked off. Then the ion breaks into a charged piece and a plain hydrogen atom.
 - e.g. India's National Dope Testing Laboratory in New Delhi uses instruments of this kind to test samples from athletes.
 - e.g. People who make banned substances change a molecule slightly, so that its fingerprint is missing from the libraries.
 ### The centres of some atoms act as tiny magnets, and their answers to radio waves show which atoms are neighbours · *defined*
@@ -139,6 +164,10 @@ A list of bonds and a mass still do not say how the atoms are arranged. For that
 **Definition:** A crystal is a solid whose atoms are stacked in a pattern that repeats in every direction. X-ray crystallography is the method of working out that pattern from the way the crystal scatters X-rays.
 
 X-rays are light with waves about as short as the gaps between atoms. In 1912 Max von Laue's group in Germany sent X-rays through a crystal and found a neat pattern of spots on a photographic plate. In 1913 William Bragg and his son Lawrence, who was 22, showed how to read the spots backwards into the places of the atoms. Their first answer shocked chemists. In common salt there are no separate little pairs of one sodium and one chlorine. Every sodium is surrounded by six chlorines and every chlorine by six sodiums, in an endless grid.
+
+Sodium has 11 electrons: 2, 8 and 1 alone in the outer shell. Chlorine has 17: 2, 8 and 7, with room for 1 more. So sodium gives its lone electron to chlorine.
+
+That makes a plus ion and a minus ion, and plus and minus pull together. So the crystal is a grid of ions, not pairs of atoms. This flat slice of it shows each plus ion with minus ions around it.
 - e.g. Lawrence Bragg shared the Nobel Prize for physics in 1915 at the age of 25, and is still the youngest person to win it.
 - e.g. A grain of table salt is a cube because its atoms are stacked in a cube pattern.
 - **William and Lawrence Bragg, from 1913:** The spots can only be explained if salt is a grid of sodium and chlorine with no separate molecules in it. The measurement must be believed over the textbook.
@@ -147,6 +176,8 @@ X-rays are light with waves about as short as the gaps between atoms. In 1912 Ma
 **Definition:** A protein is a long chain molecule, built by living cells, that folds into a shape and does a job in the body.
 
 Reading the spots from a big molecule took enormous amounts of arithmetic, at first done by hand. Kathleen Lonsdale showed in 1929 that the six carbon atoms of a benzene ring lie flat in a hexagon. Dorothy Hodgkin in Oxford worked out penicillin in 1945 and vitamin B12 in the 1950s. She first photographed crystals of insulin in the 1930s and finished its structure in 1969. In Madras in 1954, G. N. Ramachandran and Gopinath Kartha proposed that collagen, the protein of skin and tendon, is a rope of three chains. Venkatraman Ramakrishnan, born in Chidambaram in Tamil Nadu, shared the 2009 Nobel Prize for the structure of the ribosome, the cell's protein builder. What life is has no single agreed definition, and a map of the molecules of life does not settle it.
+
+Here is the benzene ring that Kathleen Lonsdale showed to be flat. Each carbon shares electrons with two carbons and one hydrogen.
 - e.g. Ada Yonath of Israel, who shared that 2009 prize, began trying to crystallise ribosomes when most of her field thought it could not be done.
 - e.g. The famous X-ray picture of DNA taken in Rosalind Franklin's laboratory in 1952 is told in the lesson on DNA and RNA.
 - **G. N. Ramachandran and Gopinath Kartha of the University of Madras, 1954 and 1955:** They published the three-chain rope for collagen first, and improved it the next year.
@@ -161,6 +192,8 @@ X-rays need a crystal and a great deal of arithmetic. Why not simply look? Lay a
 **Definition:** An electron is a very light particle with an electric charge, found in every atom. An electron microscope makes pictures with a beam of electrons, steered by magnets in place of glass lenses.
 
 In the 1920s physicists found that moving electrons also behave as waves. A fast electron's wave is thousands of times shorter than a wave of light. In Berlin in 1931, Ernst Ruska and Max Knoll built the first microscope that used electrons, with coils of wire as magnetic lenses. Within two years the instrument showed finer detail than any light microscope could. Today's best electron microscopes show rows of single atoms in a metal or a crystal. The beam must travel in an empty tube with the air pumped out, so for many years the sample had to be dry and dead.
+
+Every atom has electrons, and they are the same light particle in every atom. Hydrogen has 1, helium has 2 and lithium has 3.
 - e.g. Ernst Ruska was given the Nobel Prize in 1986, which was 55 years after he built the instrument.
 - e.g. The first clear pictures of virus particles were made with electron microscopes from about 1939.
 ### Freezing molecules in a film of glassy ice lets an electron microscope map a protein that will not form a crystal · *defined*
@@ -173,6 +206,8 @@ Many proteins refuse to form crystals, and X-rays need a crystal. An electron be
 **Definition:** Remote sensing is finding out what something is made of from a distance, by reading the light or the particles that come from it.
 
 Every method so far can also be sent away on a spacecraft. In 2009 an instrument on India's Chandrayaan-1 read sunlight reflected from the Moon. It found dips in the infrared at the places where water and its close relative, a pair of one oxygen and one hydrogen, take in light. The Moon had been called bone dry for forty years. In August 2023 the Pragyan rover of Chandrayaan-3 fired short pulses of laser light at the soil near the Moon's south pole. Each pulse turned a speck of soil into a glowing spark. The colours in the spark showed sulphur, along with aluminium, calcium and iron.
+
+Water is one oxygen and two hydrogens. The pair in the card, one oxygen with one hydrogen, is called hydroxyl.
 - e.g. The infrared instrument on Chandrayaan-1 that mapped the water signs was built in the United States and carried by the Indian spacecraft.
 - e.g. A laser like the one on Pragyan belongs on a rover and in laboratories. It is never a thing to try at home.
 ### Careful scientists have named substances wrongly, and independent tests caught the mistakes · *defined*
@@ -203,6 +238,8 @@ Nobody looks down an X-ray machine and sees a molecule. The machine records spot
 **Definition:** Matter is the working word for anything that has mass and takes up space. Science has no final definition of matter.
 
 Ask what is inside a grain of salt. A cook says salt. A chemist says sodium and chlorine in a grid. A physicist says protons, neutrons and electrons, and then quarks held by a force. Each answer is right at its own depth, and each instrument in this lesson reads one depth. Nobody has reached a bottom. Scientists use the word matter for whatever has mass and takes up space, and that working meaning lets them measure and build. What matter finally is remains open. Most of the mass of a grain of salt comes from the energy that holds quarks together. What do you think a thing is, when it is taken apart all the way?
+
+In a grain of salt the sodium and chlorine are ions. Each sodium atom gave an electron to a chlorine atom, so the grid is plus and minus ions.
 - e.g. The same glass of water is a drink and about a million million million million molecules. Each molecule lasts only moments before swapping atoms with its neighbours.
 - e.g. A density reading, a mass spectrum and an X-ray pattern of one sample are three answers to three different questions.
 - **The Vaisheshika school, in the sutras linked to Kanada:** Everything is built from smallest particles that cannot be cut further, and a thing's qualities come from how these join. This was reasoned out and not measured.
@@ -319,7 +356,7 @@ At supper Nilofar looked at the steel tumbler of water by her plate. It was clea
 
 ## Games
 ### g1 · Fooled and Caught: a team memory game with 10 pairs of cards (20 min)
-- **Printable cards: 20 cards: 10 FOOLED and 10 CAUGHT:** FOOLED: A gold bar and a tungsten bar of the same size, tested by weighing. They weigh almost the same.; CAUGHT: Colour and melting point. Gold is yellow and melts at about 1,064 degrees Celsius. Tungsten is grey and melts at about 3,400.; FOOLED: A bar with a gold skin over a tungsten core, tested by weighing and by rubbing on a touchstone.; CAUGHT: A fire assay. A tiny piece is cut from deep inside, so the core shows. The test uses up a piece.; FOOLED: Salt water and sugar water that float a straw at the same mark.; CAUGHT: A dried drop. Salt is expected to leave a dry white crust and sugar a sticky film.; FOOLED: Clear water and clear salt water, tested by looking.; CAUGHT: The floating straw. It rides higher in the denser salt water.; FOOLED: Ice from pure water and ice from salt water, tested by looking at them.; CAUGHT: Melting. Pure ice melts sharply at 0 degrees Celsius. Salty ice starts lower and melts slowly.; FOOLED: Rice syrup in honey, tested by the older carbon test for cane sugar.; CAUGHT: The NMR test in a laboratory, which was used in the honey report of 2020.; FOOLED: Neon gas, tested by chemical reactions. All its atoms react the same way.; CAUGHT: A mass spectrometer. It showed two landing places, atoms of mass 20 and atoms of mass 22.; FOOLED: Moon soil, tested by looking at a photograph. It looks like grey dust.; CAUGHT: A laser spark. Its colours showed sulphur, aluminium, calcium and iron, as reported from Chandrayaan-3.; FOOLED: A water signal in a tube that was said to be a new thick form of water.; CAUGHT: A blank tube with no sample. It gave the same signal, so the signal came from the glass and the hands.; FOOLED: A light microscope, asked to show single atoms.; CAUGHT: An electron microscope, whose waves are thousands of times shorter than light's.
+- **Printable cards: 20 cards: 10 FOOLED and 10 CAUGHT:** FOOLED: A gold bar and a tungsten bar of the same size, tested by weighing. They weigh almost the same. [picture]; CAUGHT: Colour and melting point. Gold is yellow and melts at about 1,064 degrees Celsius. Tungsten is grey and melts at about 3,400. [picture]; FOOLED: A bar with a gold skin over a tungsten core, tested by weighing and by rubbing on a touchstone. [picture]; CAUGHT: A fire assay. A tiny piece is cut from deep inside, so the core shows. The test uses up a piece. [picture]; FOOLED: Salt water and sugar water that float a straw at the same mark. [picture]; CAUGHT: A dried drop. Salt is expected to leave a dry white crust and sugar a sticky film. [picture]; FOOLED: Clear water and clear salt water, tested by looking. [picture]; CAUGHT: The floating straw. It rides higher in the denser salt water. [picture]; FOOLED: Ice from pure water and ice from salt water, tested by looking at them. [picture]; CAUGHT: Melting. Pure ice melts sharply at 0 degrees Celsius. Salty ice starts lower and melts slowly. [picture]; FOOLED: Rice syrup in honey, tested by the older carbon test for cane sugar. [picture]; CAUGHT: The NMR test in a laboratory, which was used in the honey report of 2020. [picture]; FOOLED: Neon gas, tested by chemical reactions. All its atoms react the same way. [picture]; CAUGHT: A mass spectrometer. It showed two landing places, atoms of mass 20 and atoms of mass 22. [picture]; FOOLED: Moon soil, tested by looking at a photograph. It looks like grey dust. [picture]; CAUGHT: A laser spark. Its colours showed sulphur, aluminium, calcium and iron, as reported from Chandrayaan-3. [picture]; FOOLED: A water signal in a tube that was said to be a new thick form of water. [picture]; CAUGHT: A blank tube with no sample. It gave the same signal, so the signal came from the glass and the hands. [picture]; FOOLED: A light microscope, asked to show single atoms. [picture]; CAUGHT: An electron microscope, whose waves are thousands of times shorter than light's. [picture]
 - **g1s1 (3 min)**  
   *Parent does:* Print or copy the 20 cards, cut them out, shuffle them and lay them face down in four rows of five. Everyone sits so they can see the cards. Draw a tally strip on paper.  
   *Parent says:* Each pair is one look-alike that fooled a test and one test that caught it. We work as one team. Our goal is to find all ten pairs in as few turns as we can.  

@@ -3929,9 +3929,15 @@
        "f": "The surface of healthy skin",
        "b": "5 to 6. A little acidic, which keeps many germs down.",
        "img": {
-        "src": "media/cards/acids-and-bases-L4-g1-1-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.332
+        "src": "media/cards/acids-and-bases-L4-g1-1-09b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.854,
+        "crop": [
+         0.0,
+         0.29,
+         0.9875,
+         0.71
+        ]
        }
       },
       {

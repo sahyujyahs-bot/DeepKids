@@ -363,63 +363,75 @@
        "f": "Crow",
        "b": "Feathers",
        "img": {
-        "src": "media/cards/animals-around-us-L2-g1-0-00.jpg",
+        "src": "media/cards/animals-around-us-L2-g1-0-00b.jpg",
         "credit": "avocat, CC BY, via iNaturalist",
-        "ar": 1.402
+        "ar": 1.22
        }
       },
       {
        "f": "Peacock",
        "b": "Feathers",
        "img": {
-        "src": "media/cards/animals-around-us-L2-g1-0-01.jpg",
+        "src": "media/cards/animals-around-us-L2-g1-0-01b.jpg",
         "credit": "Parth Kansara, CC BY, via iNaturalist",
-        "ar": 1.22
+        "ar": 0.869,
+        "crop": [
+         0.0208,
+         0.0986,
+         0.9792,
+         0.9014
+        ]
        }
       },
       {
        "f": "Penguin",
        "b": "Feathers. A bird that swims and does not fly.",
        "img": {
-        "src": "media/cards/animals-around-us-L2-g1-0-02.jpg",
+        "src": "media/cards/animals-around-us-L2-g1-0-02b.jpg",
         "credit": "Seig, CC BY, via iNaturalist",
-        "ar": 1.079
+        "ar": 0.758,
+        "crop": [
+         0.4711,
+         0.2284,
+         0.4778,
+         0.7662
+        ]
        }
       },
       {
        "f": "Hen",
        "b": "Feathers",
        "img": {
-        "src": "media/cards/animals-around-us-L2-g1-0-03.jpg",
-        "credit": "Mohit Girotra, CC BY, via iNaturalist",
-        "ar": 0.562
+        "src": "media/cards/animals-around-us-L2-g1-0-03b.jpg",
+        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "Dog",
        "b": "Hair or fur",
        "img": {
-        "src": "media/cards/animals-around-us-L2-g1-0-04.jpg",
-        "credit": "M. B., CC0, via iNaturalist",
-        "ar": 1.114
+        "src": "media/cards/animals-around-us-L2-g1-0-04b.jpg",
+        "credit": "Afsar Nayakkan, CC BY, via iNaturalist",
+        "ar": 1.25
        }
       },
       {
        "f": "Cow",
        "b": "Hair or fur",
        "img": {
-        "src": "media/cards/animals-around-us-L2-g1-0-05.jpg",
-        "credit": "Ashwin Srinivasan, CC BY, via iNaturalist",
-        "ar": 1.5
+        "src": "media/cards/animals-around-us-L2-g1-0-05b.jpg",
+        "credit": "Анна Митрошенкова, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
        "f": "Bat",
        "b": "Hair or fur. A bat is a mammal with wings.",
        "img": {
-        "src": "media/cards/animals-around-us-L2-g1-0-06.jpg",
+        "src": "media/cards/animals-around-us-L2-g1-0-06b.jpg",
         "credit": "sam-rajnikant, CC BY, via iNaturalist",
-        "ar": 0.75
+        "ar": 1.5
        }
       },
       {
@@ -2053,7 +2065,9 @@
     {
      "t": "fill",
      "p": "Animals with hair or fur, whose mothers feed them milk, are called ________.",
-     "a": ["mammals"],
+     "a": [
+      "mammals"
+     ],
      "why": "Mammals have hair or fur, and mammal babies drink milk. Cows, dogs, bats and humans are mammals."
     },
     {
@@ -2135,7 +2149,9 @@
     {
      "t": "fill",
      "p": "A pet cannot find food at home. The family must give food and fresh ________ every day.",
-     "a": ["water"],
+     "a": [
+      "water"
+     ],
      "why": "Every animal needs water. A pet depends on its family to give water, food and a clean place to sleep.",
      "art": "A girl filling a steel bowl with water for a dog at the door of a flat."
     },
@@ -2378,7 +2394,9 @@
     {
      "t": "fill",
      "p": "A spider has eight legs, so a spider is not an ________.",
-     "a": ["insect"],
+     "a": [
+      "insect"
+     ],
      "why": "Every adult insect has six legs. Spiders have eight, so spiders are not insects."
     },
     {
@@ -2588,7 +2606,9 @@
     {
      "t": "fill",
      "p": "Your hair, your nails and a crow's feathers are all made of the same material, called ________.",
-     "a": ["keratin"],
+     "a": [
+      "keratin"
+     ],
      "why": "Hair, nails, feathers, horns and the scales of snakes and lizards are all keratin, shaped in different ways."
     },
     {

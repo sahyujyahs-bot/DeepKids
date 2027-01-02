@@ -774,9 +774,15 @@
        "f": "Humans descended from chimpanzees.",
        "b": "FALSE. Both descended from an ancestor who was neither, about 6.5 million years ago.",
        "img": {
-        "src": "media/cards/family-tree-of-life-L5-g2-1-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.332
+        "src": "media/cards/family-tree-of-life-L5-g2-1-00b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.629,
+        "crop": [
+         0.0,
+         0.1817,
+         1.0,
+         0.8183
+        ]
        }
       },
       {

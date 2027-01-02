@@ -417,9 +417,15 @@
        "f": "A money plant growing in a glass of water",
        "b": "Plants",
        "img": {
-        "src": "media/cards/water-sources-and-uses-g1-0-11.jpg",
-        "credit": "Navin Sasikumar, CC BY, via iNaturalist",
-        "ar": 0.558
+        "src": "media/cards/water-sources-and-uses-g1-0-11b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.518,
+        "crop": [
+         0.0,
+         0.1217,
+         1.0,
+         0.8783
+        ]
        }
       },
       {
@@ -435,9 +441,15 @@
        "f": "A cow drinking from a trough",
        "b": "Animals",
        "img": {
-        "src": "media/cards/water-sources-and-uses-g1-0-13.jpg",
-        "credit": "Piyush Marwadi, CC BY, via iNaturalist",
-        "ar": 1.331
+        "src": "media/cards/water-sources-and-uses-g1-0-13b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.786,
+        "crop": [
+         0.0,
+         0.2533,
+         1.0,
+         0.7467
+        ]
        }
       },
       {
@@ -610,9 +622,15 @@
       {
        "f": "A pigeon",
        "img": {
-        "src": "media/cards/water-sources-and-uses-g2-0-04.jpg",
+        "src": "media/cards/water-sources-and-uses-g2-0-04b.jpg",
         "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist",
-        "ar": 0.998
+        "ar": 1.777,
+        "crop": [
+         0.0,
+         0.4241,
+         1.0,
+         0.5759
+        ]
        }
       },
       "Sucks water up like a straw",
@@ -1498,7 +1516,9 @@
     {
      "t": "fill",
      "p": "Plants take in water through their ____.",
-     "a": ["roots"],
+     "a": [
+      "roots"
+     ],
      "why": "A plant's roots are in the soil. They take in the water that soaks into the soil."
     },
     {
@@ -1566,19 +1586,25 @@
     {
      "t": "fill",
      "p": "Thirsty is how your body feels when it needs ____.",
-     "a": ["water"],
+     "a": [
+      "water"
+     ],
      "why": "You feel thirsty when your body needs more water."
     },
     {
      "t": "fill",
      "p": "Rain fills rivers, lakes and ____ with water.",
-     "a": ["wells"],
+     "a": [
+      "wells"
+     ],
      "why": "Rain soaks into the ground and fills wells, as well as rivers and lakes."
     },
     {
      "t": "fill",
      "p": "Out of every ten parts of Earth's surface, about ____ are covered by water.",
-     "a": ["7"],
+     "a": [
+      "7"
+     ],
      "why": "About seven parts are water, and about three parts are land. Most of the water is salty sea water."
     },
     {

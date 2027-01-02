@@ -801,9 +801,15 @@
        "f": "A fluffy semal seed and a fruit stone",
        "b": "HEAVY FIRST. The fruit stone lands first. The fluff catches the air and slows the seed.",
        "img": {
-        "src": "media/cards/falling-g1-0-15.jpg",
-        "credit": "P Jeganathan, CC BY, via iNaturalist",
-        "ar": 0.45
+        "src": "media/cards/falling-g1-0-15b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.616,
+        "crop": [
+         0.035,
+         0.13,
+         0.9212,
+         0.76
+        ]
        }
       },
       {

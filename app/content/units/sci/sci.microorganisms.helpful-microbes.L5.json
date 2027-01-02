@@ -728,14 +728,14 @@
        "f": "Raw rice in a dabba",
        "b": "DRY. Cook the rice, which adds water, and it spoils in a day.",
        "img": {
-        "src": "media/cards/helpful-microbes-L5-g1-0-13.jpg",
+        "src": "media/cards/helpful-microbes-L5-g1-0-13b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.98,
+        "ar": 1.206,
         "crop": [
-         0.0,
-         0.3267,
-         1.0,
-         0.6733
+         0.1488,
+         0.18,
+         0.7025,
+         0.7767
         ]
        }
       },
@@ -3088,7 +3088,9 @@
     {
      "t": "fill",
      "p": "A wet cloth round a mud pot keeps the water inside cool, because the water drying off the cloth takes ____ from the pot.",
-     "a": ["heat"],
+     "a": [
+      "heat"
+     ],
      "why": "When water dries into the air, it takes heat from what it leaves. This is evaporation. The pot loses heat, so it is cooler than the room.",
      "outcome": 1
     }

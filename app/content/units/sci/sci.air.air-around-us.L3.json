@@ -578,9 +578,15 @@
        "f": "An 'empty' water bottle",
        "b": "It is full of air. Only air, not water, is inside.",
        "img": {
-        "src": "media/cards/air-around-us-g1-0-05.jpg",
-        "credit": "Jiafei Slay Queen, CC0, via Wikimedia Commons",
-        "ar": 0.75
+        "src": "media/cards/air-around-us-g1-0-05b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 0.773,
+        "crop": [
+         0.2488,
+         0.0917,
+         0.5025,
+         0.8667
+        ]
        }
       },
       {

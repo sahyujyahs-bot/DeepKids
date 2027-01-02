@@ -7,7 +7,9 @@
   "art": "A glass of cabbage water in three colours side by side, a lemon, a spoon of baking soda, and a drawn pair of lungs and kidneys linked to a drop of blood."
  },
  "intro": {
-  "hook": "Squeeze a few drops of lemon juice into a glass of water, and the water is sour. Lemon juice is an acid. Your muscles put acid into your blood all day and all night. Yet your blood stays almost exactly as it was. How can blood take in acid all day and hardly change? And could it go on doing that for ever by itself?", "again": "A few drops of lemon juice change a glass of water. How can your blood take in acid all day and hardly change? Could it do that for ever by itself?", "answer": "Blood is a buffer. It holds a large store of bicarbonate, a base that soaks up the acid that is added, so the blood hardly changes. A buffer has a limit: when its store is used up, the next small push changes the liquid a lot. The body keeps refilling the store. Breathing out carbon dioxide removes acid at once, and the kidneys adjust bicarbonate over hours and days.",
+  "hook": "Squeeze a few drops of lemon juice into a glass of water, and the water is sour. Lemon juice is an acid. Your muscles put acid into your blood all day and all night. Yet your blood stays almost exactly as it was. How can blood take in acid all day and hardly change? And could it go on doing that for ever by itself?",
+  "again": "A few drops of lemon juice change a glass of water. How can your blood take in acid all day and hardly change? Could it do that for ever by itself?",
+  "answer": "Blood is a buffer. It holds a large store of bicarbonate, a base that soaks up the acid that is added, so the blood hardly changes. A buffer has a limit: when its store is used up, the next small push changes the liquid a lot. The body keeps refilling the store. Breathing out carbon dioxide removes acid at once, and the kidneys adjust bicarbonate over hours and days.",
   "text": "Lemon, vinegar and tamarind hold acids. Baking soda and soap are bases. In this lesson you find out what an acid transfers when it meets a base: a tiny charged piece called a proton. The acid keeps its electron. You see why some acids give up the proton readily and others hardly at all. You learn how a pair of partner molecules can hold a liquid steady. Then you see how your own body does the same job, all day and all night.",
   "art": "A child with a spoon of baking soda over a glass of purple cabbage water, a lemon cut in half, and a dropper made from a straw."
  },
@@ -5605,23 +5607,29 @@
        "f": "A strong acid, 0.001 mole in a litre.",
        "b": "pH 3.0. It can use up 0.08 grams of baking soda in a litre.",
        "img": {
-        "src": "media/cards/acids-and-bases-L5-g1-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.332
+        "src": "media/cards/acids-and-bases-L5-g1-0-00b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 0.965,
+        "crop": [
+         0.1737,
+         0.09,
+         0.6525,
+         0.9017
+        ]
        }
       },
       {
        "f": "A strong acid, 0.003 mole in a litre.",
        "b": "pH 2.5. It can use up 0.25 grams of baking soda in a litre.",
        "img": {
-        "src": "media/cards/acids-and-bases-L5-g1-0-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.506,
+        "src": "media/cards/acids-and-bases-L5-g1-0-01b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 0.965,
         "crop": [
-         0.0345,
-         0.1458,
-         0.9655,
-         0.8542
+         0.1737,
+         0.09,
+         0.6525,
+         0.9017
         ]
        }
       },
@@ -5629,14 +5637,14 @@
        "f": "A strong acid, 0.01 mole in a litre.",
        "b": "pH 2.0. It can use up 0.84 grams of baking soda in a litre.",
        "img": {
-        "src": "media/cards/acids-and-bases-L5-g1-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.415,
+        "src": "media/cards/acids-and-bases-L5-g1-0-02b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 0.965,
         "crop": [
-         0.0,
-         0.0,
-         0.9424,
-         0.8875
+         0.1737,
+         0.09,
+         0.6525,
+         0.9017
         ]
        }
       },
@@ -5644,14 +5652,14 @@
        "f": "A strong acid, 0.03 mole in a litre.",
        "b": "pH 1.5. It can use up 2.52 grams of baking soda in a litre.",
        "img": {
-        "src": "media/cards/acids-and-bases-L5-g1-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.493,
+        "src": "media/cards/acids-and-bases-L5-g1-0-03b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 0.965,
         "crop": [
-         0.0,
-         0.0256,
-         1.0,
-         0.8926
+         0.1737,
+         0.09,
+         0.6525,
+         0.9017
         ]
        }
       },
@@ -5659,23 +5667,29 @@
        "f": "A strong acid, 0.1 mole in a litre.",
        "b": "pH 1.0. It can use up 8.4 grams of baking soda in a litre.",
        "img": {
-        "src": "media/cards/acids-and-bases-L5-g1-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.332
+        "src": "media/cards/acids-and-bases-L5-g1-0-04b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 0.965,
+        "crop": [
+         0.1737,
+         0.09,
+         0.6525,
+         0.9017
+        ]
        }
       },
       {
        "f": "A strong acid, 0.3 mole in a litre.",
        "b": "pH 0.5. It can use up 25 grams of baking soda in a litre.",
        "img": {
-        "src": "media/cards/acids-and-bases-L5-g1-0-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.304,
+        "src": "media/cards/acids-and-bases-L5-g1-0-05b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 0.965,
         "crop": [
-         0.0,
-         0.0,
-         0.9232,
-         0.9437
+         0.1737,
+         0.09,
+         0.6525,
+         0.9017
         ]
        }
       },

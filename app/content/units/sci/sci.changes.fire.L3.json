@@ -706,9 +706,9 @@
        "f": "The gas regulator is turned off at night.",
        "b": "SAFE. With the regulator off, no gas can leak, so there is no fuel.",
        "img": {
-        "src": "media/cards/fire-L3-g2-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.332
+        "src": "media/cards/fire-L3-g2-0-04b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {

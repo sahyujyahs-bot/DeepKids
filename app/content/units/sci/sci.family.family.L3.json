@@ -354,18 +354,24 @@
        "f": "House crow chicks",
        "b": "Both parents. They build the nest together and both feed the chicks.",
        "img": {
-        "src": "media/cards/family-g1-0-01.jpg",
-        "credit": "avocat, CC BY, via iNaturalist",
-        "ar": 1.22
+        "src": "media/cards/family-g1-0-01b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.636,
+        "crop": [
+         0.0,
+         0.14,
+         1.0,
+         0.815
+        ]
        }
       },
       {
        "f": "Emperor penguin egg",
        "b": "The father, for the first two months. He keeps the egg warm on his feet while the mother feeds at sea. Then both parents feed the chick.",
        "img": {
-        "src": "media/cards/family-g1-0-02.jpg",
-        "credit": "Julien Renoult, CC BY, via iNaturalist",
-        "ar": 0.667
+        "src": "media/cards/family-g1-0-02b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -381,9 +387,9 @@
        "f": "Mugger crocodile hatchlings",
        "b": "The mother. She guards the nest and carries the hatchlings to water in her mouth.",
        "img": {
-        "src": "media/cards/family-g1-0-04.jpg",
-        "credit": "Mike Prince, CC BY, via iNaturalist",
-        "ar": 1.5
+        "src": "media/cards/family-g1-0-04b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -399,9 +405,15 @@
        "f": "Asian koel chick",
        "b": "House crows. The koel mother lays her egg in a crow's nest, and the crows raise the chick.",
        "img": {
-        "src": "media/cards/family-g1-0-06.jpg",
-        "credit": "egorbirder, CC BY, via iNaturalist",
-        "ar": 1.5
+        "src": "media/cards/family-g1-0-06b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.639,
+        "crop": [
+         0.0,
+         0.1417,
+         1.0,
+         0.8133
+        ]
        }
       },
       {
@@ -435,9 +447,15 @@
        "f": "House sparrow chicks",
        "b": "Both parents. They take turns to bring insects to the chicks.",
        "img": {
-        "src": "media/cards/family-g1-0-10.jpg",
-        "credit": "Parth Kansara, CC BY, via iNaturalist",
-        "ar": 0.801
+        "src": "media/cards/family-g1-0-10b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.56,
+        "crop": [
+         0.0925,
+         0.195,
+         0.815,
+         0.6967
+        ]
        }
       },
       {

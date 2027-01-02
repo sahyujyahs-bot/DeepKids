@@ -35,7 +35,7 @@ The leg goes in the same order. Your hip is at the top, your knee is in the midd
 
 And what are all these parts for? Your legs help you walk, run and jump. Your hands hold things. Your neck holds up your head, and it also turns, so that you can look behind you without moving your feet. Most parts have more than one job, so when you find one job for a part, look for another.
 
-The parts under your underwear have names too. Most girls have a vulva, most boys have a penis, and everybody has a bottom. These are good parts of the body like all the others, and we call them private, because they belong only to you. Nobody should look at them or touch them, except when a parent is helping you wash, or when a doctor is checking you and your parent is there. If anybody else does, or asks you to keep a secret about it, tell a grown-up you trust. It is never your fault.
+The parts under your underwear have names too. Most girls have a vulva and most boys have a penis. Your buttocks, the part you sit on, are also under your underwear. Many people say bottom for short. We call all of these private parts, because they belong only to you. Nobody should look at them or touch them, except when a parent is helping you wash, or when a doctor is checking you and your parent is there. If anybody else does, or asks you to keep a secret about it, tell a grown-up you trust. It is never your fault.
 - e.g. Your knees help you sit, climb stairs and jump.
 - e.g. Your shoulder helps you throw a ball and reach a high shelf.
 ### Some parts tell you what is around you · *defined*

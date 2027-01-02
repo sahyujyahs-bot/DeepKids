@@ -1024,9 +1024,9 @@
        "f": "Fireflies flashing in the dark",
        "b": "LIGHT SOURCE. Fireflies make their own light.",
        "img": {
-        "src": "media/cards/light-sources-g1-0-08.jpg",
-        "credit": "Ken-ichi Ueda, CC BY, via iNaturalist",
-        "ar": 1.5
+        "src": "media/cards/light-sources-g1-0-08b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1543,7 +1543,9 @@
     {
      "t": "fill",
      "p": "Darkness is what we see where no ____ is arriving.",
-     "a": ["light"],
+     "a": [
+      "light"
+     ],
      "why": "Darkness is the absence of light."
     },
     {
@@ -1814,7 +1816,9 @@
     {
      "t": "fill",
      "p": "Moonlight is sunlight that has ____ off the Moon.",
-     "a": ["bounced"],
+     "a": [
+      "bounced"
+     ],
      "why": "The Moon makes no light. Sunlight bounces off its grey rock and comes down to us."
     },
     {

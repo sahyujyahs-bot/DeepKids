@@ -771,14 +771,14 @@
        "f": "Goat kid",
        "b": "Ready. A goat kid stands and drinks milk within about an hour.",
        "img": {
-        "src": "media/cards/animal-babies-L2-g1-0-01.jpg",
+        "src": "media/cards/animal-babies-L2-g1-0-01b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.44,
+        "ar": 0.932,
         "crop": [
-         0.1938,
-         0.1817,
-         0.7288,
-         0.675
+         0.1488,
+         0.0767,
+         0.6162,
+         0.8817
         ]
        }
       },
@@ -816,14 +816,14 @@
        "f": "Baby gecko",
        "b": "Ready. A baby gecko hatches and hunts insects alone.",
        "img": {
-        "src": "media/cards/animal-babies-L2-g1-0-04.jpg",
+        "src": "media/cards/animal-babies-L2-g1-0-04b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 2.412,
+        "ar": 1.338,
         "crop": [
-         0.0162,
-         0.2633,
-         0.8562,
-         0.4733
+         0.0912,
+         0.1433,
+         0.7825,
+         0.78
         ]
        }
       },
@@ -870,14 +870,14 @@
        "f": "Kitten",
        "b": "Needs help. A newborn kitten has shut eyes and cannot walk properly.",
        "img": {
-        "src": "media/cards/animal-babies-L2-g1-0-08.jpg",
+        "src": "media/cards/animal-babies-L2-g1-0-08b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 0.948,
+        "ar": 2.244,
         "crop": [
-         0.27,
-         0.1267,
-         0.46,
-         0.6467
+         0.0438,
+         0.3883,
+         0.8162,
+         0.485
         ]
        }
       },
@@ -885,14 +885,14 @@
        "f": "Puppy",
        "b": "Needs help. A newborn puppy has shut eyes and drinks only milk.",
        "img": {
-        "src": "media/cards/animal-babies-L2-g1-0-09.jpg",
+        "src": "media/cards/animal-babies-L2-g1-0-09b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.195,
+        "ar": 2.304,
         "crop": [
-         0.27,
-         0.2433,
-         0.46,
-         0.5133
+         0.0688,
+         0.4067,
+         0.8062,
+         0.4667
         ]
        }
       },
@@ -930,14 +930,14 @@
        "f": "Baby mouse",
        "b": "Needs help. A baby mouse is born pink, with no fur and shut eyes.",
        "img": {
-        "src": "media/cards/animal-babies-L2-g1-0-12.jpg",
+        "src": "media/cards/animal-babies-L2-g1-0-12b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.943,
+        "ar": 2.031,
         "crop": [
-         0.0788,
-         0.22,
-         0.85,
-         0.5833
+         0.0925,
+         0.4567,
+         0.815,
+         0.535
         ]
        }
       },
@@ -1484,7 +1484,9 @@
     {
      "t": "fill",
      "p": "When a parent bird sits on small chicks to keep them warm, it is called ________.",
-     "a": ["brooding"],
+     "a": [
+      "brooding"
+     ],
      "why": "Brooding means sitting over eggs or chicks to keep them warm. A hen broods her chicks under her wings."
     }
    ]
@@ -1621,7 +1623,9 @@
     {
      "t": "fill",
      "p": "A chick's open mouth, often with bright edges, is called the ________.",
-     "a": ["gape"],
+     "a": [
+      "gape"
+     ],
      "why": "The gape is the open mouth of a chick. Many gapes have bright colours or edges."
     },
     {

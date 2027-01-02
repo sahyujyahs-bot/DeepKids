@@ -493,9 +493,9 @@
        "f": "Spinach or keerai",
        "b": "Protect. Green leaves give iron and folate, which your blood needs.",
        "img": {
-        "src": "media/cards/healthy-food-g1-0-12.jpg",
-        "credit": "Tanzil Rahman Tonoy, CC0, via iNaturalist",
-        "ar": 1.331
+        "src": "media/cards/healthy-food-g1-0-12b.jpg",
+        "credit": "Wouter Van Landuyt, CC0, via iNaturalist",
+        "ar": 0.753
        }
       },
       {
@@ -1010,14 +1010,14 @@
        "f": "Samosa",
        "b": "Treat",
        "img": {
-        "src": "media/cards/healthy-food-L2-g2-0-23.jpg",
+        "src": "media/cards/healthy-food-L2-g2-0-23b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.424,
+        "ar": 1.319,
         "crop": [
-         0.145,
-         0.1417,
-         0.71,
-         0.665
+         0.0688,
+         0.09,
+         0.8625,
+         0.8717
         ]
        }
       }

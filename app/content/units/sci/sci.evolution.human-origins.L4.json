@@ -2055,14 +2055,14 @@
        "f": "Roasted root vegetables at Border Cave, South Africa",
        "b": "About 1.7 lakh years ago",
        "img": {
-        "src": "media/cards/human-origins-L4-g1-0-14.jpg",
+        "src": "media/cards/human-origins-L4-g1-0-14b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 2.272,
+        "ar": 1.604,
         "crop": [
-         0.0575,
-         0.47,
-         0.8862,
-         0.52
+         0.0188,
+         0.1667,
+         0.9625,
+         0.8
         ]
        }
       },

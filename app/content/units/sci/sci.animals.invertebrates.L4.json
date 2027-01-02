@@ -797,7 +797,7 @@
        "f": "A mud crab in a backwater.",
        "b": "Gills. Feathery gills under her shell take oxygen from the water.",
        "img": {
-        "src": "media/cards/invertebrates-L4-g2-0-09.jpg",
+        "src": "media/cards/invertebrates-L4-g2-0-09b.jpg",
         "credit": "drawn for DeepKids",
         "ar": 1.333
        }
@@ -890,15 +890,9 @@
        "f": "A scorpion in the desert.",
        "b": "Book lungs. She has four pairs of them under her body.",
        "img": {
-        "src": "media/cards/invertebrates-L4-g2-0-16.jpg",
+        "src": "media/cards/invertebrates-L4-g2-0-16b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.319,
-        "crop": [
-         0.2,
-         0.1517,
-         0.6612,
-         0.6683
-        ]
+        "ar": 1.333
        }
       },
       {

@@ -7,7 +7,9 @@
   "art": "A grey pigeon on a balcony ledge feeding a fluffy yellow chick, with a child watching through the window glass."
  },
  "intro": {
-  "hook": "Look at a photo of yourself as a tiny baby. Now think of that baby getting bigger and bigger, with nothing else changing, until the baby is as tall as a grown-up. Would that look like the grown-ups you know? What else has to change as a baby grows up?", "again": "If a baby only got bigger, would the baby look like a grown-up? What else has to change as a baby grows up?", "answer": "Getting bigger is not enough, because a body also changes shape as a baby grows. A newborn human baby is about 4 heads long, and a grown-up is about 7 or 8 heads tall. After birth the legs grow much more than the head. Some young, like kittens, look like small copies of their parents. Others, like tadpoles and caterpillars, change their whole body as they grow up.",
+  "hook": "Look at a photo of yourself as a tiny baby. Now think of that baby getting bigger and bigger, with nothing else changing, until the baby is as tall as a grown-up. Would that look like the grown-ups you know? What else has to change as a baby grows up?",
+  "again": "If a baby only got bigger, would the baby look like a grown-up? What else has to change as a baby grows up?",
+  "answer": "Getting bigger is not enough, because a body also changes shape as a baby grows. A newborn human baby is about 4 heads long, and a grown-up is about 7 or 8 heads tall. After birth the legs grow much more than the head. Some young, like kittens, look like small copies of their parents. Others, like tadpoles and caterpillars, change their whole body as they grow up.",
   "text": "Every animal starts small. A kitten looks like a small cat. A tadpole looks nothing like a frog. And a human baby? Babies look like their parents in some ways, and not in others. In this lesson we look at baby animals and their parents. Then we measure our own bodies, with strips of paper, to find out how a baby's shape changes as they grow.",
   "art": "A child holding a baby photo of themself next to a mirror, comparing the round baby face with their face now."
  },
@@ -264,14 +266,14 @@
        "f": "Calf",
        "b": "Like the parent. A calf looks like a small cow, with long legs.",
        "img": {
-        "src": "media/cards/animal-babies-L1-g1-0-02.jpg",
+        "src": "media/cards/animal-babies-L1-g1-0-02b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.409,
+        "ar": 1.095,
         "crop": [
-         0.1612,
-         0.265,
-         0.715,
-         0.6767
+         0.11,
+         0.1,
+         0.705,
+         0.8583
         ]
        }
       },
@@ -279,15 +281,9 @@
        "f": "Baby elephant",
        "b": "Like the parent. A baby elephant has a short trunk and a hairy head.",
        "img": {
-        "src": "media/cards/animal-babies-L1-g1-0-03.jpg",
+        "src": "media/cards/animal-babies-L1-g1-0-03b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.274,
-        "crop": [
-         0.2112,
-         0.255,
-         0.6738,
-         0.705
-        ]
+        "ar": 1.333
        }
       },
       {
@@ -402,14 +398,14 @@
        "f": "Pigeon chick, just hatched",
        "b": "Very different at first. A pigeon chick has pink skin and yellow fluff. Grey feathers grow in about four weeks.",
        "img": {
-        "src": "media/cards/animal-babies-L1-g1-0-12.jpg",
+        "src": "media/cards/animal-babies-L1-g1-0-12b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.628,
+        "ar": 1.206,
         "crop": [
-         0.0762,
-         0.3067,
-         0.765,
-         0.6267
+         0.0938,
+         0.1017,
+         0.8125,
+         0.8983
         ]
        }
       },
@@ -417,14 +413,14 @@
        "f": "Ant young (white and soft)",
        "b": "Very different. Ant young are white and soft, with no legs. Grown-up ants feed them.",
        "img": {
-        "src": "media/cards/animal-babies-L1-g1-0-13.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.146,
+        "src": "media/cards/animal-babies-L1-g1-0-13b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.843,
         "crop": [
-         0.1305,
-         0.2609,
-         0.6027,
-         0.7008
+         0.0,
+         0.2767,
+         1.0,
+         0.7233
         ]
        }
       },
@@ -542,27 +538,33 @@
        "f": "A mother cat",
        "b": "She carries her kitten gently in her mouth, by the loose skin on the back of the neck. Pinch the toy gently behind the neck with two fingers, like a cat's mouth.",
        "img": {
-        "src": "media/cards/animal-babies-L1-g2-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.332
+        "src": "media/cards/animal-babies-L1-g2-0-00b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.369,
+        "crop": [
+         0.0462,
+         0.0483,
+         0.8575,
+         0.835
+        ]
        }
       },
       {
        "f": "A mother monkey",
        "b": "Her baby holds on tight to her belly while she climbs. Hold the toy against your tummy and walk on all fours.",
        "img": {
-        "src": "media/cards/animal-babies-L1-g2-0-01.jpg",
-        "credit": "Rejoice Gassah, CC BY, via iNaturalist",
-        "ar": 1.091
+        "src": "media/cards/animal-babies-L1-g2-0-01b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "A mother scorpion",
        "b": "Her babies ride on her back. Put the toy on your back and crawl slowly.",
        "img": {
-        "src": "media/cards/animal-babies-L1-g2-0-02.jpg",
-        "credit": "Chayant Gonsalves, CC BY, via iNaturalist",
-        "ar": 0.75
+        "src": "media/cards/animal-babies-L1-g2-0-02b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -605,9 +607,15 @@
        "f": "A human mother or father",
        "b": "Many carry their baby in their arms, in a sling or tied in a saree. Rock the toy gently in your arms.",
        "img": {
-        "src": "media/cards/animal-babies-L1-g2-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.332
+        "src": "media/cards/animal-babies-L1-g2-0-07b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 0.875,
+        "crop": [
+         0.1975,
+         0.0767,
+         0.6062,
+         0.9233
+        ]
        }
       },
       {
@@ -629,8 +637,8 @@
        "f": "A mother olive ridley turtle",
        "b": "She lays her eggs in the sand and goes back to the sea. The babies hatch and go to the sea alone. Put the toy down and walk away.",
        "img": {
-        "src": "media/cards/animal-babies-L1-g2-0-09.jpg",
-        "credit": "Teja Yantrapalli, CC BY, via iNaturalist",
+        "src": "media/cards/animal-babies-L1-g2-0-09b.jpg",
+        "credit": "drawn for DeepKids",
         "ar": 1.333
        }
       }

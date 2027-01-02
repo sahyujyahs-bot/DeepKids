@@ -1861,14 +1861,14 @@
        "f": "Touch-me-not plant leaves",
        "b": "Active: Day. The leaves open in the morning and fold in the evening, even in a dark cupboard.",
        "img": {
-        "src": "media/cards/sleep-L5-g1-0-02.jpg",
+        "src": "media/cards/sleep-L5-g1-0-02b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 0.777,
+        "ar": 2.122,
         "crop": [
-         0.265,
-         0.1317,
-         0.5062,
-         0.8683
+         0.0,
+         0.3717,
+         1.0,
+         0.6283
         ]
        }
       },

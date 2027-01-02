@@ -770,14 +770,14 @@
        "f": "Potassium, a mineral from food. You have just drunk two tender coconuts.",
        "b": "OUT. Tender coconut water has a lot of potassium in it, and the tube sends the extra out.",
        "img": {
-        "src": "media/cards/kidneys-and-waste-L4-g1-0-17.jpg",
+        "src": "media/cards/kidneys-and-waste-L4-g1-0-17b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 0.96,
+        "ar": 1.257,
         "crop": [
-         0.2775,
-         0.21,
-         0.445,
-         0.6183
+         0.0712,
+         0.045,
+         0.8425,
+         0.8933
         ]
        }
       },

@@ -7,7 +7,9 @@
   "art": "A child's steel thali in the middle of the page, with dotted lines running out from each food to where it came from: a rice field, a cow, a mango tree, a beehive, a tiny curd bacterium under a magnifier, a salt pan by the sea, and at the top of every line, the Sun."
  },
  "intro": {
-  "hook": "Look at your plate at your next meal and pick one thing, such as curd. Curd came from milk, the milk came from a cow, and the cow ate grass. But nobody feeds the grass. So what do you think the grass is made from? And if you follow an egg or a piece of fish back, one step at a time, why do you also end at a living being whom nobody feeds?", "again": "A cow eats grass, but nobody feeds the grass. What is the grass made from? And why does the trail of an egg or a fish also end at a living being whom nobody feeds?", "answer": "Grass is not made from soil. Green plants make their food from a gas in the air and water, joined using the energy of sunlight, and soil gives only a little. Every animal we get food from ate plants, or ate animals that ate plants. So on land every food chain starts with a plant, and in water most start with tiny algae. Only a few things we eat, such as salt and water, were never alive.",
+  "hook": "Look at your plate at your next meal and pick one thing, such as curd. Curd came from milk, the milk came from a cow, and the cow ate grass. But nobody feeds the grass. So what do you think the grass is made from? And if you follow an egg or a piece of fish back, one step at a time, why do you also end at a living being whom nobody feeds?",
+  "again": "A cow eats grass, but nobody feeds the grass. What is the grass made from? And why does the trail of an egg or a fish also end at a living being whom nobody feeds?",
+  "answer": "Grass is not made from soil. Green plants make their food from a gas in the air and water, joined using the energy of sunlight, and soil gives only a little. Every animal we get food from ate plants, or ate animals that ate plants. So on land every food chain starts with a plant, and in water most start with tiny algae. Only a few things we eat, such as salt and water, were never alive.",
   "text": "Most children say food comes from the shop. That is true, but it is only the last step. Before the shop there was a farm, a dairy, a tree or a fishing boat. Before the farm there was a seed. This lesson follows food back, step by step, to where it begins. On the way, you split open a seed and find a tiny plant inside. You find out what turns milk into curd overnight. And you meet deep-sea animals whose food chain does not start with sunlight.",
   "art": "A chapati on a plate with a long winding path behind it going back through a shop, a flour mill, a wheat field and a single wheat seed, ending at a bright Sun."
  },
@@ -681,9 +683,9 @@
       {
        "f": "Grass",
        "img": {
-        "src": "media/cards/where-food-comes-from-L3-g1-0-04.jpg",
+        "src": "media/cards/where-food-comes-from-L3-g1-0-04b.jpg",
         "credit": "Haneesh K M, CC0, via iNaturalist",
-        "ar": 0.75
+        "ar": 0.45
        }
       },
       {
@@ -697,9 +699,9 @@
       {
        "f": "Wheat plant",
        "img": {
-        "src": "media/cards/where-food-comes-from-L3-g1-0-06.jpg",
+        "src": "media/cards/where-food-comes-from-L3-g1-0-06b.jpg",
         "credit": "Юлия Медведько, CC BY, via iNaturalist",
-        "ar": 1.331
+        "ar": 0.751
        }
       },
       {
@@ -713,9 +715,9 @@
       {
        "f": "Sugarcane",
        "img": {
-        "src": "media/cards/where-food-comes-from-L3-g1-0-08.jpg",
-        "credit": "Diogo Luiz, CC BY, via iNaturalist",
-        "ar": 0.656
+        "src": "media/cards/where-food-comes-from-L3-g1-0-08b.jpg",
+        "credit": "Guillaume Delaitre, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -763,9 +765,9 @@
       {
        "f": "Honeybee",
        "img": {
-        "src": "media/cards/where-food-comes-from-L3-g1-0-16.jpg",
-        "credit": "Suhel Quader, CC BY, via iNaturalist",
-        "ar": 1.0
+        "src": "media/cards/where-food-comes-from-L3-g1-0-16b.jpg",
+        "credit": "Subhadra Devi, CC BY, via iNaturalist",
+        "ar": 1.011
        }
       },
       {
@@ -949,25 +951,31 @@
       {
        "f": "Sugarcane",
        "img": {
-        "src": "media/cards/where-food-comes-from-L3-g2-0-03.jpg",
-        "credit": "Karthik Thrikkadeeri, CC BY, via iNaturalist",
-        "ar": 0.75
+        "src": "media/cards/where-food-comes-from-L3-g2-0-03b.jpg",
+        "credit": "Guillaume Delaitre, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
        "f": "Palak",
        "img": {
-        "src": "media/cards/where-food-comes-from-g2-0-04.jpg",
-        "credit": "Tanzil Rahman Tonoy, CC0, via iNaturalist",
-        "ar": 1.331
+        "src": "media/cards/where-food-comes-from-g2-0-04b.jpg",
+        "credit": "Wouter Van Landuyt, CC0, via iNaturalist",
+        "ar": 0.753
        }
       },
       {
        "f": "Tea",
        "img": {
-        "src": "media/cards/where-food-comes-from-L3-g2-0-05.jpg",
-        "credit": "Kristof Zyskowski, CC BY, via iNaturalist",
-        "ar": 1.5
+        "src": "media/cards/where-food-comes-from-L3-g2-0-05b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.044,
+        "crop": [
+         0.2025,
+         0.1933,
+         0.595,
+         0.76
+        ]
        }
       },
       {
@@ -1013,9 +1021,9 @@
       {
        "f": "Rice",
        "img": {
-        "src": "media/cards/where-food-comes-from-L3-g2-0-11.jpg",
-        "credit": "Utain Pummarin, CC BY, via iNaturalist",
-        "ar": 0.75
+        "src": "media/cards/where-food-comes-from-L3-g2-0-11b.jpg",
+        "credit": "Aditya Rao, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -1070,9 +1078,9 @@
       {
        "f": "Fish",
        "img": {
-        "src": "media/cards/where-food-comes-from-L3-g2-0-19.jpg",
-        "credit": "vaazhaikumar, CC BY, via iNaturalist",
-        "ar": 0.75
+        "src": "media/cards/where-food-comes-from-L3-g2-0-19b.jpg",
+        "credit": "Rejoice Gassah, CC BY, via iNaturalist",
+        "ar": 1.546
        }
       },
       {

@@ -908,9 +908,15 @@
       {
        "f": "Square 8: a row of mango trees",
        "img": {
-        "src": "media/cards/static-and-charge-g2-0-07.jpg",
-        "credit": "S.MORE, CC0, via iNaturalist",
-        "ar": 0.75
+        "src": "media/cards/static-and-charge-g2-0-07b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 2.235,
+        "crop": [
+         0.0,
+         0.4033,
+         1.0,
+         0.5967
+        ]
        }
       },
       "Square 9: STORM: a dark cloud overhead",

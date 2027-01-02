@@ -1131,9 +1131,9 @@
        "f": "Keep babies and pets in another room.",
        "b": "SEPARATE. A closed door is a barrier between small hands and the work.",
        "img": {
-        "src": "media/cards/safe-practical-work-L4-g1-1-12.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.332
+        "src": "media/cards/safe-practical-work-L4-g1-1-12b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1152,14 +1152,14 @@
        "f": "Wear chappals or shoes with grip.",
        "b": "PROTECT. A better grip helps you stay up on a wet floor, but the wet floor remains.",
        "img": {
-        "src": "media/cards/safe-practical-work-L4-g1-1-16.jpg",
+        "src": "media/cards/safe-practical-work-L4-g1-1-16b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.754,
+        "ar": 1.149,
         "crop": [
-         0.0,
-         0.24,
-         1.0,
-         0.76
+         0.135,
+         0.095,
+         0.7412,
+         0.86
         ]
        }
       },

@@ -1677,14 +1677,14 @@
        "f": "N",
        "b": "Nitrogen. A non-metal gas. It is 78 parts in 100 of the air.",
        "img": {
-        "src": "media/cards/elements-L4-g2-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.737,
+        "src": "media/cards/elements-L4-g2-0-03b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 0.847,
         "crop": [
-         0.0,
-         0.2327,
-         1.0,
-         0.7673
+         0.2225,
+         0.0833,
+         0.555,
+         0.8733
         ]
        }
       },
@@ -1692,9 +1692,15 @@
        "f": "O",
        "b": "Oxygen. A non-metal gas. It is 65 parts in 100 of your weight.",
        "img": {
-        "src": "media/cards/elements-L4-g2-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.332
+        "src": "media/cards/elements-L4-g2-0-04b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.36,
+        "crop": [
+         0.0288,
+         0.0633,
+         0.93,
+         0.9117
+        ]
        }
       },
       {
@@ -1710,9 +1716,15 @@
        "f": "Ca",
        "b": "Calcium. A metal. It makes bones and teeth hard.",
        "img": {
-        "src": "media/cards/elements-L4-g2-0-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.332
+        "src": "media/cards/elements-L4-g2-0-06b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.484,
+        "crop": [
+         0.1225,
+         0.225,
+         0.755,
+         0.6783
+        ]
        }
       },
       {
@@ -1734,27 +1746,45 @@
        "f": "Na",
        "b": "Sodium. A metal. The symbol comes from natrium, its Latin name.",
        "img": {
-        "src": "media/cards/elements-L4-g2-0-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.332
+        "src": "media/cards/elements-L4-g2-0-08b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.145,
+        "crop": [
+         0.11,
+         0.0083,
+         0.78,
+         0.9083
+        ]
        }
       },
       {
        "f": "K",
        "b": "Potassium. A metal. The symbol comes from kalium, its Latin name.",
        "img": {
-        "src": "media/cards/elements-L4-g2-0-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.332
+        "src": "media/cards/elements-L4-g2-0-09b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 0.898,
+        "crop": [
+         0.1975,
+         0.0667,
+         0.605,
+         0.8983
+        ]
        }
       },
       {
        "f": "Fe",
        "b": "Iron. A metal. The symbol comes from ferrum, its Latin name.",
        "img": {
-        "src": "media/cards/elements-L4-g2-0-10.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.332
+        "src": "media/cards/elements-L4-g2-0-10b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.548,
+        "crop": [
+         0.11,
+         0.2583,
+         0.78,
+         0.6717
+        ]
        }
       },
       {
@@ -1800,14 +1830,14 @@
        "f": "Hg",
        "b": "Mercury. A liquid metal. The symbol comes from hydrargyrum, 'liquid silver'.",
        "img": {
-        "src": "media/cards/elements-L4-g2-0-14.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.546,
+        "src": "media/cards/elements-L4-g2-0-14b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.247,
         "crop": [
-         0.0,
-         0.1381,
-         1.0,
-         0.8619
+         0.0925,
+         0.045,
+         0.815,
+         0.8717
         ]
        }
       },
@@ -1815,9 +1845,15 @@
        "f": "Pb",
        "b": "Lead. A metal. The symbol comes from plumbum, its Latin name.",
        "img": {
-        "src": "media/cards/elements-L4-g2-0-15.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.332
+        "src": "media/cards/elements-L4-g2-0-15b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.616,
+        "crop": [
+         0.085,
+         0.24,
+         0.83,
+         0.685
+        ]
        }
       }
      ]

@@ -329,7 +329,7 @@
        "f": "A camel standing in a pond",
        "b": "A camel lives on dry land. Wide, padded feet help a camel walk on sand. Rescue: the desert.",
        "img": {
-        "src": "media/cards/habitats-L2-g1-1-01.jpg",
+        "src": "media/cards/habitats-L2-g1-1-01b.jpg",
         "credit": "drawn for DeepKids",
         "ar": 1.333
        }
@@ -384,9 +384,9 @@
        "f": "A lion-tailed macaque in the desert",
        "b": "This monkey lives high in the trees of the Western Ghats and eats forest fruit. Rescue: the forest.",
        "img": {
-        "src": "media/cards/habitats-L2-g1-1-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.332
+        "src": "media/cards/habitats-L2-g1-1-07b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1415,7 +1415,9 @@
     {
      "t": "fill",
      "p": "A habitat gives a living being water, food, air, ______ and the right warmth.",
-     "a": ["shelter"],
+     "a": [
+      "shelter"
+     ],
      "why": "Shelter keeps a living being safe from the sun, the rain and danger. A nest, a burrow and a rock crack are all shelters."
     },
     {
