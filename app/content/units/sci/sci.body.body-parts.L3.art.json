@@ -1,19 +1,41 @@
 {
  "expl.0": {
   "src": "media/img/sci.body.body-parts.L3/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.0.0": {
   "src": "media/img/sci.body.body-parts.L3/expl.0.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.236,
+  "crop": [
+   0.05,
+   0.0267,
+   0.9025,
+   0.9733
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.body.body-parts.L3/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.329,
+  "crop": [
+   0.0325,
+   0.0617,
+   0.935,
+   0.9383
+  ]
  },
  "expl.1.0": {
   "src": "media/img/sci.body.body-parts.L3/expl.1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.59,
+  "crop": [
+   0.0012,
+   0.0767,
+   0.9975,
+   0.8367
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.body.body-parts.L3/expl.10.webp",
@@ -54,6 +76,71 @@
  "expl.15": {
   "src": "media/img/sci.body.body-parts.L3/expl.15.webp",
   "drawn": true,
+  "ar": 1.691,
+  "crop": [
+   0.0012,
+   0.1267,
+   0.9975,
+   0.7867
+  ]
+ },
+ "expl.10.0": {
+  "src": "media/img/sci.body.body-parts.L3/expl.10.0.webp",
+  "drawn": true,
+  "ar": 1.516,
+  "crop": [
+   0.0213,
+   0.0617,
+   0.9662,
+   0.85
+  ]
+ },
+ "expl.11": {
+  "src": "media/img/sci.body.body-parts.L3/expl.11.webp",
+  "drawn": true,
+  "ar": 1.017,
+  "crop": [
+   0.11,
+   0.0925,
+   0.81,
+   0.7962
+  ]
+ },
+ "expl.11.0": {
+  "src": "media/img/sci.body.body-parts.L3/expl.11.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "expl.12": {
+  "src": "media/img/sci.body.body-parts.L3/expl.12.webp",
+  "drawn": true,
+  "ar": 1.705,
+  "crop": [
+   0.0012,
+   0.0767,
+   0.9975,
+   0.78
+  ]
+ },
+ "expl.13": {
+  "src": "media/img/sci.body.body-parts.L3/expl.13.webp",
+  "drawn": true,
+  "ar": 1.0
+ },
+ "expl.14": {
+  "src": "media/img/sci.body.body-parts.L3/expl.14.webp",
+  "drawn": true,
+  "ar": 1.479,
+  "crop": [
+   0.06,
+   0.0917,
+   0.9112,
+   0.8217
+  ]
+ },
+ "expl.15": {
+  "src": "media/img/sci.body.body-parts.L3/expl.15.webp",
+  "drawn": true,
   "ar": 0.868,
   "crop": [
    0.1,
@@ -64,19 +151,35 @@
  },
  "expl.15.0": {
   "src": "media/img/sci.body.body-parts.L3/expl.15.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.511,
+  "crop": [
+   0.0012,
+   0.0767,
+   0.9975,
+   0.88
+  ]
  },
  "expl.16": {
   "src": "media/img/sci.body.body-parts.L3/expl.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.476,
+  "crop": [
+   0.045,
+   0.0933,
+   0.9262,
+   0.8367
+  ]
  },
  "expl.17": {
   "src": "media/img/sci.body.body-parts.L3/expl.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.17.0": {
   "src": "media/img/sci.body.body-parts.L3/expl.17.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.18": {
   "src": "media/img/sci.body.body-parts.L3/expl.18.webp",
@@ -107,7 +210,14 @@
  },
  "expl.2.0": {
   "src": "media/img/sci.body.body-parts.L3/expl.2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.59,
+  "crop": [
+   0.0012,
+   0.0767,
+   0.9975,
+   0.8367
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.body.body-parts.L3/expl.3.webp",
@@ -133,23 +243,46 @@
  },
  "expl.4.0": {
   "src": "media/img/sci.body.body-parts.L3/expl.4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.5": {
   "src": "media/img/sci.body.body-parts.L3/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.467,
+  "crop": [
+   0.01,
+   0.0667,
+   0.9775,
+   0.8883
+  ]
  },
  "expl.5.0": {
   "src": "media/img/sci.body.body-parts.L3/expl.5.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.46,
+  "crop": [
+   0.0,
+   0.095,
+   0.9675,
+   0.8833
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.body.body-parts.L3/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.6.0": {
   "src": "media/img/sci.body.body-parts.L3/expl.6.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.975,
+  "crop": [
+   0.16,
+   0.0,
+   0.7312,
+   1.0
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.body.body-parts.L3/expl.7.webp",
@@ -164,19 +297,29 @@
  },
  "expl.8": {
   "src": "media/img/sci.body.body-parts.L3/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.8.0": {
   "src": "media/img/sci.body.body-parts.L3/expl.8.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.8.1": {
   "src": "media/img/sci.body.body-parts.L3/expl.8.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.9": {
   "src": "media/img/sci.body.body-parts.L3/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.224,
+  "crop": [
+   0.0362,
+   0.0,
+   0.9088,
+   0.99
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.body.body-parts.L3/flow.a1.webp",
@@ -202,7 +345,8 @@
  },
  "flow.a3": {
   "src": "media/img/sci.body.body-parts.L3/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a4": {
   "src": "media/img/sci.body.body-parts.L3/flow.a4.webp",
@@ -217,39 +361,48 @@
  },
  "flow.a5": {
   "src": "media/img/sci.body.body-parts.L3/flow.a5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a6": {
   "src": "media/img/sci.body.body-parts.L3/flow.a6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.c1": {
   "src": "media/img/sci.body.body-parts.L3/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.c2": {
   "src": "media/img/sci.body.body-parts.L3/flow.c2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e1": {
   "src": "media/img/sci.body.body-parts.L3/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e2": {
   "src": "media/img/sci.body.body-parts.L3/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e3": {
   "src": "media/img/sci.body.body-parts.L3/flow.e3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.p1": {
   "src": "media/img/sci.body.body-parts.L3/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "hook": {
   "src": "media/img/sci.body.body-parts.L3/hook.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "intro": {
   "src": "media/img/sci.body.body-parts.L3/intro.webp",
@@ -296,11 +449,13 @@
  },
  "setup.a1.3": {
   "src": "media/img/sci.body.body-parts.L3/setup.a1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a2.0": {
   "src": "media/img/sci.body.body-parts.L3/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a2.1": {
   "src": "media/img/sci.body.body-parts.L3/setup.a2.1.webp",
@@ -309,15 +464,36 @@
  },
  "setup.a2.2": {
   "src": "media/img/sci.body.body-parts.L3/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333,
+  "crop": [
+   0.0325,
+   0.0267,
+   0.9362,
+   0.9367
+  ]
  },
  "setup.a2.3": {
   "src": "media/img/sci.body.body-parts.L3/setup.a2.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.365,
+  "crop": [
+   0.0325,
+   0.0433,
+   0.935,
+   0.9133
+  ]
  },
  "setup.a2.4": {
   "src": "media/img/sci.body.body-parts.L3/setup.a2.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.991,
+  "crop": [
+   0.05,
+   0.0267,
+   0.7238,
+   0.9733
+  ]
  },
  "setup.a3.0": {
   "src": "media/img/sci.body.body-parts.L3/setup.a3.0.webp",
@@ -348,15 +524,40 @@
  },
  "setup.a3.3": {
   "src": "media/img/sci.body.body-parts.L3/setup.a3.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.366,
+  "crop": [
+   0.0525,
+   0.0683,
+   0.9338,
+   0.9117
+  ]
  },
  "setup.a4.0": {
   "src": "media/img/sci.body.body-parts.L3/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.511,
+  "crop": [
+   0.0012,
+   0.0767,
+   0.9975,
+   0.88
+  ]
  },
  "setup.a4.1": {
   "src": "media/img/sci.body.body-parts.L3/setup.a4.1.webp",
   "drawn": true
+ },
+ "setup.a4.2": {
+  "src": "media/img/sci.body.body-parts.L3/setup.a4.2.webp",
+  "drawn": true,
+  "ar": 1.322,
+  "crop": [
+   0.02,
+   0.0767,
+   0.8888,
+   0.8967
+  ]
  },
  "setup.a4.2": {
   "src": "media/img/sci.body.body-parts.L3/setup.a4.2.webp",
@@ -398,7 +599,14 @@
  },
  "setup.a5.2": {
   "src": "media/img/sci.body.body-parts.L3/setup.a5.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.303,
+  "crop": [
+   0.0325,
+   0.0433,
+   0.935,
+   0.9567
+  ]
  },
  "setup.a6.0": {
   "src": "media/img/sci.body.body-parts.L3/setup.a6.0.webp",
@@ -424,31 +632,62 @@
  },
  "setup.a6.2": {
   "src": "media/img/sci.body.body-parts.L3/setup.a6.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.669,
+  "crop": [
+   0.0575,
+   0.16,
+   0.8512,
+   0.68
+  ]
  },
  "setup.c1.0": {
   "src": "media/img/sci.body.body-parts.L3/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.c1.1": {
   "src": "media/img/sci.body.body-parts.L3/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.392,
+  "crop": [
+   0.0325,
+   0.0433,
+   0.9538,
+   0.9133
+  ]
  },
  "setup.c1.2": {
   "src": "media/img/sci.body.body-parts.L3/setup.c1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.c1.3": {
   "src": "media/img/sci.body.body-parts.L3/setup.c1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.c2.0": {
   "src": "media/img/sci.body.body-parts.L3/setup.c2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.382,
+  "crop": [
+   0.0325,
+   0.0767,
+   0.8775,
+   0.8467
+  ]
  },
  "setup.c2.1": {
   "src": "media/img/sci.body.body-parts.L3/setup.c2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.504,
+  "crop": [
+   0.0,
+   0.1133,
+   1.0,
+   0.8867
+  ]
  },
  "setup.c2.2": {
   "src": "media/img/sci.body.body-parts.L3/setup.c2.2.webp",
@@ -458,9 +697,31 @@
   "src": "media/img/sci.body.body-parts.L3/setup.c2.3.webp",
   "drawn": true
  },
+ "setup.c2.3": {
+  "src": "media/img/sci.body.body-parts.L3/setup.c2.3.webp",
+  "drawn": true,
+  "ar": 1.433,
+  "crop": [
+   0.0575,
+   0.1233,
+   0.8775,
+   0.8167
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.body.body-parts.L3/setup.e1.0.webp",
   "drawn": true
+ },
+ "setup.e1.1": {
+  "src": "media/img/sci.body.body-parts.L3/setup.e1.1.webp",
+  "drawn": true,
+  "ar": 1.536,
+  "crop": [
+   0.0312,
+   0.1483,
+   0.9388,
+   0.815
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.body.body-parts.L3/setup.e1.1.webp",
@@ -475,7 +736,8 @@
  },
  "setup.e1.2": {
   "src": "media/img/sci.body.body-parts.L3/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.3": {
   "src": "media/img/sci.body.body-parts.L3/setup.e1.3.webp",
@@ -495,15 +757,40 @@
  },
  "setup.e1.5": {
   "src": "media/img/sci.body.body-parts.L3/setup.e1.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.822,
+  "crop": [
+   0.0312,
+   0.16,
+   0.9362,
+   0.685
+  ]
  },
  "setup.e1.6": {
   "src": "media/img/sci.body.body-parts.L3/setup.e1.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.057,
+  "crop": [
+   0.0012,
+   0.16,
+   0.9975,
+   0.6467
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.body.body-parts.L3/setup.e2.0.webp",
   "drawn": true
+ },
+ "setup.e2.1": {
+  "src": "media/img/sci.body.body-parts.L3/setup.e2.1.webp",
+  "drawn": true,
+  "ar": 1.646,
+  "crop": [
+   0.0,
+   0.045,
+   1.0,
+   0.81
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.body.body-parts.L3/setup.e2.1.webp",
@@ -518,15 +805,36 @@
  },
  "setup.e2.2": {
   "src": "media/img/sci.body.body-parts.L3/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.412,
+  "crop": [
+   0.0325,
+   0.0433,
+   0.9675,
+   0.9133
+  ]
  },
  "setup.e2.3": {
   "src": "media/img/sci.body.body-parts.L3/setup.e2.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.057,
+  "crop": [
+   0.0012,
+   0.16,
+   0.9975,
+   0.6467
+  ]
  },
  "setup.e3.0": {
   "src": "media/img/sci.body.body-parts.L3/setup.e3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.734,
+  "crop": [
+   0.0988,
+   0.2183,
+   0.8212,
+   0.6317
+  ]
  },
  "setup.e3.1": {
   "src": "media/img/sci.body.body-parts.L3/setup.e3.1.webp",
@@ -535,15 +843,36 @@
  },
  "setup.e3.2": {
   "src": "media/img/sci.body.body-parts.L3/setup.e3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.014,
+  "crop": [
+   0.1525,
+   0.0567,
+   0.7025,
+   0.9233
+  ]
  },
  "setup.e3.3": {
   "src": "media/img/sci.body.body-parts.L3/setup.e3.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.233,
+  "crop": [
+   0.0575,
+   0.0433,
+   0.885,
+   0.9567
+  ]
  },
  "setup.e3.4": {
   "src": "media/img/sci.body.body-parts.L3/setup.e3.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.057,
+  "crop": [
+   0.0012,
+   0.16,
+   0.9975,
+   0.6467
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.body.body-parts.L3/setup.g1.0.webp",
@@ -552,7 +881,14 @@
  },
  "setup.g1.1": {
   "src": "media/img/sci.body.body-parts.L3/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.957,
+  "crop": [
+   0.04,
+   0.2383,
+   0.92,
+   0.6267
+  ]
  },
  "setup.g1.2": {
   "src": "media/img/sci.body.body-parts.L3/setup.g1.2.webp",
@@ -561,11 +897,29 @@
  },
  "setup.g1.3": {
   "src": "media/img/sci.body.body-parts.L3/setup.g1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.325,
+  "crop": [
+   0.08,
+   0.0217,
+   0.9125,
+   0.9183
+  ]
  },
  "setup.g2.0": {
   "src": "media/img/sci.body.body-parts.L3/setup.g2.0.webp",
   "drawn": true
+ },
+ "setup.g2.1": {
+  "src": "media/img/sci.body.body-parts.L3/setup.g2.1.webp",
+  "drawn": true,
+  "ar": 1.198,
+  "crop": [
+   0.2212,
+   0.2433,
+   0.5588,
+   0.6217
+  ]
  },
  "setup.g2.1": {
   "src": "media/img/sci.body.body-parts.L3/setup.g2.1.webp",
@@ -580,7 +934,14 @@
  },
  "setup.g2.2": {
   "src": "media/img/sci.body.body-parts.L3/setup.g2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.627,
+  "crop": [
+   0.1325,
+   0.1933,
+   0.84,
+   0.6883
+  ]
  },
  "setup.p1.0": {
   "src": "media/img/sci.body.body-parts.L3/setup.p1.0.webp",
@@ -595,7 +956,14 @@
  },
  "setup.p1.1": {
   "src": "media/img/sci.body.body-parts.L3/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.204,
+  "crop": [
+   0.1488,
+   0.0767,
+   0.8338,
+   0.9233
+  ]
  },
  "setup.p1.2": {
   "src": "media/img/sci.body.body-parts.L3/setup.p1.2.webp",
@@ -610,7 +978,14 @@
  },
  "setup.p1.3": {
   "src": "media/img/sci.body.body-parts.L3/setup.p1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.343,
+  "crop": [
+   0.0575,
+   0.0933,
+   0.885,
+   0.8783
+  ]
  },
  "spot.0": {
   "src": "media/img/sci.body.body-parts.L3/spot.0.webp",
@@ -656,7 +1031,8 @@
  },
  "story.2": {
   "src": "media/img/sci.body.body-parts.L3/story.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.3": {
   "src": "media/img/sci.body.body-parts.L3/story.3.webp",
@@ -665,7 +1041,8 @@
  },
  "story.4": {
   "src": "media/img/sci.body.body-parts.L3/story.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.5": {
   "src": "media/img/sci.body.body-parts.L3/story.5.webp",
@@ -805,7 +1182,14 @@
  },
  "term.2": {
   "src": "media/img/sci.body.body-parts.L3/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.161,
+  "crop": [
+   0.05,
+   0.0267,
+   0.8475,
+   0.9733
+  ]
  },
  "term.20": {
   "src": "media/img/sci.body.body-parts.L3/term.20.webp",
@@ -814,7 +1198,14 @@
  },
  "term.21": {
   "src": "media/img/sci.body.body-parts.L3/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.506,
+  "crop": [
+   0.045,
+   0.0933,
+   0.9262,
+   0.82
+  ]
  },
  "term.22": {
   "src": "media/img/sci.body.body-parts.L3/term.22.webp",

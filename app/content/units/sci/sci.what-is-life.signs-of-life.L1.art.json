@@ -725,10 +725,24 @@
  },
  "ws.ws-core.13": {
   "src": "media/img/sci.what-is-life.signs-of-life.L1/ws.ws-core.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.633,
+  "crop": [
+   0.0,
+   0.0233,
+   1.0,
+   0.8167
+  ]
  },
  "ws.ws-stretch.13": {
   "src": "media/img/sci.what-is-life.signs-of-life.L1/ws.ws-stretch.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.277,
+  "crop": [
+   0.045,
+   0.0217,
+   0.8988,
+   0.9383
+  ]
  }
 }

@@ -665,7 +665,14 @@
  },
  "ws.ws-challenge.9": {
   "src": "media/img/sci.what-is-life.signs-of-life.L2/ws.ws-challenge.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.818,
+  "crop": [
+   0.0,
+   0.16,
+   1.0,
+   0.7333
+  ]
  },
  "ws.ws-core": {
   "src": "media/img/sci.what-is-life.signs-of-life.L2/ws.ws-core.webp",
@@ -680,7 +687,14 @@
  },
  "ws.ws-core.9": {
   "src": "media/img/sci.what-is-life.signs-of-life.L2/ws.ws-core.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.376,
+  "crop": [
+   0.0325,
+   0.0433,
+   0.96,
+   0.93
+  ]
  },
  "ws.ws-stretch": {
   "src": "media/img/sci.what-is-life.signs-of-life.L2/ws.ws-stretch.webp",

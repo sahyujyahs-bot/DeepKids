@@ -976,10 +976,24 @@
  },
  "ws.ws-challenge.14": {
   "src": "media/img/sci.magnets.poles.L4/ws.ws-challenge.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.098,
+  "crop": [
+   0.095,
+   0.0167,
+   0.81,
+   0.9833
+  ]
  },
  "ws.ws-core.0": {
   "src": "media/img/sci.magnets.poles.L4/ws.ws-core.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.129,
+  "crop": [
+   0.1075,
+   0.0167,
+   0.785,
+   0.9267
+  ]
  }
 }

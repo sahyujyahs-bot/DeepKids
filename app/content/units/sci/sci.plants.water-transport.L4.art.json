@@ -1,95 +1,220 @@
 {
  "expl.0": {
   "src": "media/img/sci.plants.water-transport.L4/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.442,
+  "crop": [
+   0.07,
+   0.0933,
+   0.86,
+   0.795
+  ]
  },
  "expl.0.0": {
   "src": "media/img/sci.plants.water-transport.L4/expl.0.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.0612,
+   0.0633,
+   0.9088,
+   0.865
+  ]
  },
  "expl.0.1": {
   "src": "media/img/sci.plants.water-transport.L4/expl.0.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.416,
+  "crop": [
+   0.0238,
+   0.0817,
+   0.9525,
+   0.8967
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.plants.water-transport.L4/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.4,
+  "crop": [
+   0.0338,
+   0.055,
+   0.9312,
+   0.8867
+  ]
  },
  "expl.1.0": {
   "src": "media/img/sci.plants.water-transport.L4/expl.1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.064,
+  "crop": [
+   0.0575,
+   0.26,
+   0.885,
+   0.5717
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.plants.water-transport.L4/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.33,
+  "crop": [
+   0.0125,
+   0.03,
+   0.9312,
+   0.9333
+  ]
  },
  "expl.10.0": {
   "src": "media/img/sci.plants.water-transport.L4/expl.10.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.311,
+  "crop": [
+   0.0575,
+   0.0717,
+   0.885,
+   0.9
+  ]
  },
  "expl.10.1": {
   "src": "media/img/sci.plants.water-transport.L4/expl.10.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.129,
+  "crop": [
+   0.1288,
+   0.0983,
+   0.7425,
+   0.8767
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.plants.water-transport.L4/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.11.0": {
   "src": "media/img/sci.plants.water-transport.L4/expl.11.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.194,
+  "crop": [
+   0.0488,
+   0.0433,
+   0.8312,
+   0.9283
+  ]
  },
  "expl.12": {
   "src": "media/img/sci.plants.water-transport.L4/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.255,
+  "crop": [
+   0.095,
+   0.0,
+   0.885,
+   0.94
+  ]
  },
  "expl.13": {
   "src": "media/img/sci.plants.water-transport.L4/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.448,
+  "crop": [
+   0.0188,
+   0.06,
+   0.9488,
+   0.8733
+  ]
  },
  "expl.13.0": {
   "src": "media/img/sci.plants.water-transport.L4/expl.13.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.326,
+  "crop": [
+   0.0325,
+   0.0,
+   0.9362,
+   0.9417
+  ]
  },
  "expl.14": {
   "src": "media/img/sci.plants.water-transport.L4/expl.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.14.0": {
   "src": "media/img/sci.plants.water-transport.L4/expl.14.0.webp",
-  "credit": "Donald Davesne, CC BY, via iNaturalist"
+  "credit": "Donald Davesne, CC BY, via iNaturalist",
+  "ar": 1.504
  },
  "expl.14.1": {
   "src": "media/img/sci.plants.water-transport.L4/expl.14.1.webp",
-  "credit": "Siddarth Machado, CC BY, via iNaturalist"
+  "credit": "Siddarth Machado, CC BY, via iNaturalist",
+  "ar": 1.498
  },
  "expl.15": {
   "src": "media/img/sci.plants.water-transport.L4/expl.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.494,
+  "crop": [
+   0.0075,
+   0.0417,
+   0.9862,
+   0.88
+  ]
  },
  "expl.15.0": {
   "src": "media/img/sci.plants.water-transport.L4/expl.15.0.webp",
-  "credit": "Navaneeth Sini George, CC BY, via iNaturalist"
+  "credit": "Navaneeth Sini George, CC BY, via iNaturalist",
+  "ar": 1.782
  },
  "expl.16": {
   "src": "media/img/sci.plants.water-transport.L4/expl.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.216,
+  "crop": [
+   0.0612,
+   0.0433,
+   0.8725,
+   0.9567
+  ]
  },
  "expl.16.0": {
   "src": "media/img/sci.plants.water-transport.L4/expl.16.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.126,
+  "crop": [
+   0.1425,
+   0.0,
+   0.8375,
+   0.9917
+  ]
  },
  "expl.17": {
   "src": "media/img/sci.plants.water-transport.L4/expl.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.135,
+  "crop": [
+   0.17,
+   0.06,
+   0.7975,
+   0.9367
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.plants.water-transport.L4/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.631,
+  "crop": [
+   0.0375,
+   0.16,
+   0.9625,
+   0.7867
+  ]
  },
  "expl.2.0": {
   "src": "media/img/sci.plants.water-transport.L4/expl.2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.3": {
   "src": "media/img/sci.plants.water-transport.L4/expl.3.webp",
@@ -99,25 +224,40 @@
   "src": "media/img/sci.plants.water-transport.L4/expl.3.0.webp",
   "drawn": true
  },
+ "expl.3.0": {
+  "src": "media/img/sci.plants.water-transport.L4/expl.3.0.webp",
+  "drawn": true,
+  "ar": 1.378,
+  "crop": [
+   0.06,
+   0.0783,
+   0.88,
+   0.8517
+  ]
+ },
  "expl.4": {
   "src": "media/img/sci.plants.water-transport.L4/expl.4.webp",
   "drawn": true
  },
  "expl.5": {
   "src": "media/img/sci.plants.water-transport.L4/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.5.0": {
   "src": "media/img/sci.plants.water-transport.L4/expl.5.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.5.1": {
   "src": "media/img/sci.plants.water-transport.L4/expl.5.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.6": {
   "src": "media/img/sci.plants.water-transport.L4/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.7": {
   "src": "media/img/sci.plants.water-transport.L4/expl.7.webp",
@@ -131,37 +271,68 @@
   "src": "media/img/sci.plants.water-transport.L4/expl.8.0.webp",
   "drawn": true
  },
+ "expl.8.0": {
+  "src": "media/img/sci.plants.water-transport.L4/expl.8.0.webp",
+  "drawn": true,
+  "ar": 1.488,
+  "crop": [
+   0.015,
+   0.0783,
+   0.9688,
+   0.8683
+  ]
+ },
  "expl.9": {
   "src": "media/img/sci.plants.water-transport.L4/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.511,
+  "crop": [
+   0.0012,
+   0.055,
+   0.9975,
+   0.88
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.plants.water-transport.L4/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a2": {
   "src": "media/img/sci.plants.water-transport.L4/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a3": {
   "src": "media/img/sci.plants.water-transport.L4/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.c1": {
   "src": "media/img/sci.plants.water-transport.L4/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e1": {
   "src": "media/img/sci.plants.water-transport.L4/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e2": {
   "src": "media/img/sci.plants.water-transport.L4/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "hook": {
   "src": "media/img/sci.plants.water-transport.L4/hook.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.684,
+  "crop": [
+   0.0,
+   0.2083,
+   1.0,
+   0.7917
+  ]
  },
  "intro": {
   "src": "media/img/sci.plants.water-transport.L4/intro.webp",
@@ -175,6 +346,17 @@
  "setup.a1.0": {
   "src": "media/img/sci.plants.water-transport.L4/setup.a1.0.webp",
   "drawn": true
+ },
+ "setup.a1.1": {
+  "src": "media/img/sci.plants.water-transport.L4/setup.a1.1.webp",
+  "drawn": true,
+  "ar": 1.626,
+  "crop": [
+   0.0,
+   0.11,
+   1.0,
+   0.82
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.plants.water-transport.L4/setup.a1.1.webp",
@@ -200,39 +382,94 @@
  },
  "setup.a1.3": {
   "src": "media/img/sci.plants.water-transport.L4/setup.a1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.815,
+  "crop": [
+   0.0,
+   0.2617,
+   0.955,
+   0.7017
+  ]
  },
  "setup.a1.4": {
   "src": "media/img/sci.plants.water-transport.L4/setup.a1.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a2.0": {
   "src": "media/img/sci.plants.water-transport.L4/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.097,
+  "crop": [
+   0.17,
+   0.0967,
+   0.72,
+   0.875
+  ]
  },
  "setup.a2.1": {
   "src": "media/img/sci.plants.water-transport.L4/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.912,
+  "crop": [
+   0.17,
+   0.0233,
+   0.6488,
+   0.9483
+  ]
  },
  "setup.a2.2": {
   "src": "media/img/sci.plants.water-transport.L4/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.993,
+  "crop": [
+   0.145,
+   0.025,
+   0.705,
+   0.9467
+  ]
  },
  "setup.a2.3": {
   "src": "media/img/sci.plants.water-transport.L4/setup.a2.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.164,
+  "crop": [
+   0.1262,
+   0.0767,
+   0.7738,
+   0.8867
+  ]
  },
  "setup.a2.4": {
   "src": "media/img/sci.plants.water-transport.L4/setup.a2.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a3.0": {
   "src": "media/img/sci.plants.water-transport.L4/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.439,
+  "crop": [
+   0.0575,
+   0.1267,
+   0.905,
+   0.8383
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.plants.water-transport.L4/setup.a3.1.webp",
   "drawn": true
+ },
+ "setup.a3.2": {
+  "src": "media/img/sci.plants.water-transport.L4/setup.a3.2.webp",
+  "drawn": true,
+  "ar": 1.534,
+  "crop": [
+   0.075,
+   0.09,
+   0.89,
+   0.7733
+  ]
  },
  "setup.a3.2": {
   "src": "media/img/sci.plants.water-transport.L4/setup.a3.2.webp",
@@ -247,11 +484,19 @@
  },
  "setup.a3.3": {
   "src": "media/img/sci.plants.water-transport.L4/setup.a3.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a3.4": {
   "src": "media/img/sci.plants.water-transport.L4/setup.a3.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.458,
+  "crop": [
+   0.0138,
+   0.0217,
+   0.9825,
+   0.8983
+  ]
  },
  "setup.c1.0": {
   "src": "media/img/sci.plants.water-transport.L4/setup.c1.0.webp",
@@ -288,15 +533,40 @@
  },
  "setup.c1.3": {
   "src": "media/img/sci.plants.water-transport.L4/setup.c1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.16,
+  "crop": [
+   0.115,
+   0.0783,
+   0.77,
+   0.885
+  ]
  },
  "setup.c1.4": {
   "src": "media/img/sci.plants.water-transport.L4/setup.c1.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.475,
+  "crop": [
+   0.0825,
+   0.085,
+   0.885,
+   0.8
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.plants.water-transport.L4/setup.e1.0.webp",
   "drawn": true
+ },
+ "setup.e1.1": {
+  "src": "media/img/sci.plants.water-transport.L4/setup.e1.1.webp",
+  "drawn": true,
+  "ar": 1.423,
+  "crop": [
+   0.0112,
+   0.0417,
+   0.9762,
+   0.915
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.plants.water-transport.L4/setup.e1.1.webp",
@@ -335,6 +605,39 @@
  "setup.e1.6": {
   "src": "media/img/sci.plants.water-transport.L4/setup.e1.6.webp",
   "drawn": true,
+  "ar": 1.649,
+  "crop": [
+   0.0,
+   0.0933,
+   1.0,
+   0.8083
+  ]
+ },
+ "setup.e1.4": {
+  "src": "media/img/sci.plants.water-transport.L4/setup.e1.4.webp",
+  "drawn": true,
+  "ar": 1.691,
+  "crop": [
+   0.0412,
+   0.0917,
+   0.9388,
+   0.74
+  ]
+ },
+ "setup.e1.5": {
+  "src": "media/img/sci.plants.water-transport.L4/setup.e1.5.webp",
+  "drawn": true,
+  "ar": 1.347,
+  "crop": [
+   0.095,
+   0.0767,
+   0.8875,
+   0.8783
+  ]
+ },
+ "setup.e1.6": {
+  "src": "media/img/sci.plants.water-transport.L4/setup.e1.6.webp",
+  "drawn": true,
   "ar": 2.823,
   "crop": [
    0.0825,
@@ -345,11 +648,29 @@
  },
  "setup.e1.7": {
   "src": "media/img/sci.plants.water-transport.L4/setup.e1.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.574,
+  "crop": [
+   0.0638,
+   0.1933,
+   0.8912,
+   0.755
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.plants.water-transport.L4/setup.e2.0.webp",
   "drawn": true
+ },
+ "setup.e2.1": {
+  "src": "media/img/sci.plants.water-transport.L4/setup.e2.1.webp",
+  "drawn": true,
+  "ar": 1.368,
+  "crop": [
+   0.01,
+   0.0467,
+   0.9488,
+   0.925
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.plants.water-transport.L4/setup.e2.1.webp",
@@ -364,23 +685,58 @@
  },
  "setup.e2.2": {
   "src": "media/img/sci.plants.water-transport.L4/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.965,
+  "crop": [
+   0.2438,
+   0.0467,
+   0.6838,
+   0.945
+  ]
  },
  "setup.e2.3": {
   "src": "media/img/sci.plants.water-transport.L4/setup.e2.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.417,
+  "crop": [
+   0.0062,
+   0.045,
+   0.9775,
+   0.92
+  ]
  },
  "setup.e2.4": {
   "src": "media/img/sci.plants.water-transport.L4/setup.e2.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.195,
+  "crop": [
+   0.1088,
+   0.0767,
+   0.8275,
+   0.9233
+  ]
  },
  "setup.e2.5": {
   "src": "media/img/sci.plants.water-transport.L4/setup.e2.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.654,
+  "crop": [
+   0.0575,
+   0.0933,
+   0.885,
+   0.7133
+  ]
  },
  "setup.e2.6": {
   "src": "media/img/sci.plants.water-transport.L4/setup.e2.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.571,
+  "crop": [
+   0.0025,
+   0.075,
+   0.97,
+   0.8233
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.plants.water-transport.L4/setup.g1.0.webp",
@@ -399,11 +755,25 @@
  },
  "setup.g1.3": {
   "src": "media/img/sci.plants.water-transport.L4/setup.g1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.326,
+  "crop": [
+   0.07,
+   0.065,
+   0.86,
+   0.865
+  ]
  },
  "setup.g1.4": {
   "src": "media/img/sci.plants.water-transport.L4/setup.g1.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.417,
+  "crop": [
+   0.0625,
+   0.1333,
+   0.8875,
+   0.835
+  ]
  },
  "spot.3": {
   "src": "media/img/sci.plants.water-transport.L4/spot.3.webp",
@@ -412,11 +782,19 @@
  },
  "spot.4": {
   "src": "media/img/sci.plants.water-transport.L4/spot.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.495,
+  "crop": [
+   0.0,
+   0.1083,
+   1.0,
+   0.8917
+  ]
  },
  "spot.5": {
   "src": "media/img/sci.plants.water-transport.L4/spot.5.webp",
-  "credit": "Donald Davesne, CC BY, via iNaturalist"
+  "credit": "Donald Davesne, CC BY, via iNaturalist",
+  "ar": 1.504
  },
  "spot.6": {
   "src": "media/img/sci.plants.water-transport.L4/spot.6.webp",
@@ -435,7 +813,14 @@
  },
  "story.3": {
   "src": "media/img/sci.plants.water-transport.L4/story.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.61,
+  "crop": [
+   0.0,
+   0.1717,
+   1.0,
+   0.8283
+  ]
  },
  "story.4": {
   "src": "media/img/sci.plants.water-transport.L4/story.4.webp",
@@ -443,11 +828,19 @@
  },
  "summary": {
   "src": "media/img/sci.plants.water-transport.L4/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.0": {
   "src": "media/img/sci.plants.water-transport.L4/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.082,
+  "crop": [
+   0.145,
+   0.0733,
+   0.71,
+   0.875
+  ]
  },
  "term.1": {
   "src": "media/img/sci.plants.water-transport.L4/term.1.webp",
@@ -478,7 +871,14 @@
  },
  "term.12": {
   "src": "media/img/sci.plants.water-transport.L4/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.263,
+  "crop": [
+   0.095,
+   0.0583,
+   0.81,
+   0.855
+  ]
  },
  "term.13": {
   "src": "media/img/sci.plants.water-transport.L4/term.13.webp",
@@ -542,11 +942,25 @@
  },
  "term.7": {
   "src": "media/img/sci.plants.water-transport.L4/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.659,
+  "crop": [
+   0.03,
+   0.1983,
+   0.8875,
+   0.7133
+  ]
  },
  "term.8": {
   "src": "media/img/sci.plants.water-transport.L4/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.435,
+  "crop": [
+   0.04,
+   0.1167,
+   0.9112,
+   0.8467
+  ]
  },
  "term.9": {
   "src": "media/img/sci.plants.water-transport.L4/term.9.webp",
