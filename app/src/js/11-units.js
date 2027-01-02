@@ -470,7 +470,7 @@ function fxFlowCards(u, kind, x) {
     ${
       s.know ? `<div class="fxwhat"><b>Know this first</b>${fxParas(s.know)}</div>` : ""
     }<p class="fxkid"><b class="fxnum">${i + 1}</b>${esc(s.kid)}</p>${fxFull(s)}${fxChart(s.chart)}
-    ${s.check ? fxMcq(u, `chk.${x.id}.${s.id}`, s.check.q, s.check.options, s.check.a, s.check.why || "", s.check) : ""}${s.wait ? `<p class="fxsm">⏳ ${esc(s.wait)}: DeepKids brings this back on the right day.</p>` : ""}
+    ${s.check ? fxMcq(u, `chk.${x.id}.${s.id}`, s.check.q, s.check.options, s.check.a, s.check.why || "", s.check) : ""}${s.wait ? `<p class="fxsm">⏳ ${esc(s.wait.replace(/\.$/, ""))}. DeepKids brings this back on the right day.</p>` : ""}
     ${s.think ? `<p class="fxthink">🤔 ${esc(s.think)}</p>` : !s.check && s.ask?.[0]?.q ? `<p class="fxthink">💬 ${esc(s.ask[0].q)}</p>` : ""}<button class="fxb fxdone" data-fx="done" data-key="step.${x.id}.${s.id}">✓ Done</button></div>`,
     });
   });
