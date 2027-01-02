@@ -1,652 +1,823 @@
 # Magnet poles: why two magnets attract or repel
 `sci.magnets.poles.L3`
 
-**Summary.** Two magnets can push each other apart without touching. Which ends push and which pull? In this lesson you will float magnets on boats to see what they do, find how many poles a fridge magnet has, and tell a true magnet from plain iron.
+**Summary.** Two magnets can push each other apart without touching, and the same two can also jump together. Which ends push, and which pull? You'll float magnets on little boats to see what they do when nobody holds them, feel the hidden poles of a fridge magnet with your fingers, and find out how to tell a real magnet from a plain piece of iron.
 
-**Intro.** *Try this. Hold one bar magnet in each hand. Bring their ends slowly together. Now turn one magnet round and try again. One way, they jump together. The other way, you feel a push, though nothing is touching. Why does the same magnet do two different things?* The answer is in the two ends of every magnet, its poles. In this lesson you find which end is north and which is south, and you learn the rule for when magnets attract and when they repel. Then you float two magnets on water, push one away, and watch what it does next. A French scholar called Petrus Peregrinus did the same test with magnet stones in 1269.
+**Intro.** *Hold one bar magnet in each hand and bring their ends slowly together. They jump and stick. Now pull them apart and swap the ends of one magnet, so that the end that was near the other magnet is now far from it. Bring them together again, and this time you feel a push, though nothing is touching. It's the same magnet, so why does it do two different things?* In this lesson you find out which end of a magnet is north and which is south, and why we call them that. You learn when two magnets pull and when they push.
+
+Then you put two magnets on two little boats and let them go. What do magnets do when one pushes the other away and nobody is holding them? Petrus Peregrinus, a French scholar, floated magnets too, in 1269, and wrote down what he saw. His were black stones, because nobody made bar magnets then.
+
+One thing before we start: magnets never go in the mouth, and small ones are kept away from little children. Swallowed magnets can pinch the inside of the tummy and make a hole in it. We explain how in the lesson.
+
+**The big question, asked again at the end.** Two magnets jumped together. Then you swapped the ends of one of them, and they pushed each other apart. It's the same magnet, so why does it do two different things?
+
+**The idea a true answer holds (only IAm sees this).** The two ends of a magnet are different. One is a north pole and the other is a south pole. A north pole and a south pole pull each other, but two north poles push each other away, and so do two south poles. When you swap the ends of one magnet, a different pole faces the other magnet, so the pull becomes a push. The force crosses the gap, and that's why you feel it before they touch.
 
 ## Learning outcomes
-0. I can say that every magnet has a north pole and a south pole, and find which end is which by letting the magnet turn freely.
+0. I can say that every magnet has a north pole and a south pole, and find out which is which by letting the magnet turn freely.
 1. I can use the rule: unlike poles attract, like poles repel.
-2. I can explain why repelling is the sure test of a magnet, because plain iron is attracted by both poles.
-3. I can run a fair test with two floating magnets, record what happens, and explain what a magnet that is free to turn does.
+2. I can explain why only a push shows that something is a magnet, because both poles pull plain iron.
+3. I can do a fair test with two floating magnets, write down what happens, and explain what a magnet does when it is free to turn.
 4. I can explain that cutting a magnet gives two magnets, each with a north and a south pole.
 5. I can explain why the Earth's magnetic pole in the far north is really a south pole.
 6. I can find the many poles hidden in a bendy fridge magnet.
 
 ## Terms
-- **Pole**: One of the two places on a magnet where its force is strongest. On a bar magnet, the poles are at the two ends. *e.g.* Roll a bar magnet in paper clips. Most clips cling to the two ends, the poles, and very few to the middle.
-- **North pole**: The end of a magnet that turns to point north when the magnet can swing freely. Its full name is the north-seeking pole. *e.g.* Float a bar magnet on a plastic lid in a tub of water. When it stops turning, the end pointing north is its north pole.
-- **South pole**: The end of a magnet that turns to point south when the magnet can swing freely. *e.g.* The floating bar magnet's other end points south. That end is its south pole.
-- **Attract**: To draw something closer. Two magnets attract when a north pole faces a south pole. *e.g.* Bring the north pole of one magnet near the south pole of another. They jump together and stick.
-- **Repel**: To push something away without touching it. Two magnets repel when two north poles, or two south poles, face each other. *e.g.* Push two north poles towards each other. You feel a push, and the magnet on the table slides away.
-- **Like poles**: Poles of the same kind: two north poles, or two south poles. Like poles repel. *e.g.* Two south poles brought together push apart.
-- **Unlike poles**: Poles of different kinds: a north pole and a south pole. Unlike poles attract. *e.g.* A north pole and a south pole snap together.
-- **Magnetic force**: The push or pull between magnets, or between a magnet and iron. It acts across a gap, and gets weaker quickly as the gap grows. *e.g.* A floating magnet starts to move when another magnet comes within a few centimetres.
-- **Magnetic field**: The space around a magnet where its force acts. Scientists draw it as lines that come out of the north pole and go into the south pole. *e.g.* A compass needle near a bar magnet turns to follow the field lines.
-- **Temporary magnet**: A piece of iron or steel that acts as a magnet only while a magnet is near it or touching it. *e.g.* A paper clip hanging from a magnet can hold a second clip. Take the magnet away, and the second clip falls.
-- **Bar magnet**: A magnet shaped like a straight bar, with a north pole at one end and a south pole at the other. *e.g.* School magnet sets usually have two bar magnets with red or N on the north end.
+- **Pole**: One of the places on a magnet where it pulls hardest. On a bar magnet, the poles are at the two ends. *e.g.* Lift a bar magnet out of a box of paper clips, and most of them hang at the two ends.
+- **North pole**: The end of a magnet that points north when the magnet is free to turn. We write N on it. *e.g.* Float a bar magnet on a plastic lid. When it has stopped, the end that points north is its north pole.
+- **South pole**: The end of a magnet that points south when the magnet is free to turn. We write S on it. *e.g.* On the floating magnet, it's the end across from the north pole.
+- **Attract**: To pull towards each other. Two magnets attract when a north pole faces a south pole. *e.g.* Bring an N near an S, and they jump together.
+- **Repel**: To push away from each other. Two magnets repel when two poles of the same kind face each other. *e.g.* Bring an N near an N, and you feel a push in your fingers.
+- **Like poles**: Two poles of the same kind, such as two north poles or two south poles. They repel. "Like" means "the same" here. *e.g.* S and S are like poles.
+- **Unlike poles**: Two poles of different kinds, a north pole and a south pole. They attract. *e.g.* N and S are unlike poles.
+- **Magnetic force**: The pull or the push of a magnet. It crosses a gap, and it gets weaker very quickly when the gap gets bigger. *e.g.* A floating magnet starts to move when another one is a few centimetres away.
+- **Magnetic field**: The space around a magnet where you can notice its force. We draw it as lines that run from the N end round to the S end. *e.g.* A small compass next to a bar magnet turns until its needle lies along one of these lines.
+- **Temporary magnet**: A piece of iron or steel that is a magnet only while a real magnet is near it. *e.g.* A clip that hangs from a magnet can hold another clip. Take the magnet away, and the other clip soon drops.
+- **Bar magnet**: A magnet shaped like a short, straight stick, with its north pole at one end and its south pole at the other. *e.g.* School magnet sets usually have two of them.
 
 ## Explanations
 ### Every magnet has two poles · *defined*
-**Definition:** Every magnet has at least one north pole and one south pole. The poles are where its force is strongest.
+**Definition:** The poles are the places on a magnet where it pulls hardest. Every magnet has at least two of them, a north pole and a south pole.
 
-On a bar magnet the poles are at the two ends, so paper clips cling there and hardly at all in the middle. A magnet that can turn freely, hanging on a thread or floating on water, always settles with one end pointing north. That end is called the north pole, and the other end is the south pole. Many school magnets are painted red at the north end, or marked N.
-- e.g. A bar magnet floating on a plastic lid turns until it points north and south.
-- e.g. A round fridge magnet has its poles on its two flat faces, not on its edge.
-- **William Gilbert:** In 1600 he named the north and south poles and showed that you can never get one pole alone. Every magnet has both.
-- **Paul Dirac:** In 1931 he showed that physics would allow a single pole, a magnetic monopole. Scientists have searched for one for ninety years and have not found one.
+Drop a bar magnet into a box of steel paper clips and lift it out. The clips come up in two bunches, one at each end, and the middle stays nearly bare. So the magnet doesn't pull equally everywhere. It pulls hardest at its two ends.
+
+We call those two places the poles of the magnet. They are not the same as each other, and you'll soon see what the difference is. One is called the north pole, and we write N on it. The other is called the south pole, and we write S.
+
+But why is the middle so weak? Isn't it made of the same stuff? It is. A magnet has a huge number of tiny magnets inside it, all standing in line and each one holding on to the next. In the middle, every tiny magnet has a neighbour on both sides to hold, so there's hardly any pull left over for a paper clip. At the ends there is no next neighbour, and that's where the pull reaches outside.
+
+Not every magnet is a bar. Some are round and flat like a coin, and those usually have their poles on the two flat faces. So one whole face is the north pole, the face at the back is the south pole, and the edge is the weak part.
+- e.g. Lift a bar magnet out of a box of pins, and the pins stand up like hair at both ends.
+- e.g. On a horseshoe magnet, which is a bar bent into a U, the poles are at the two tips.
+- **William Gilbert, an English doctor:** In 1600 he wrote a whole book about magnets. He cut magnet stones into pieces and found that every piece had two poles, never just one.
+- **Paul Dirac, a physicist:** In 1931 he worked out that nothing in physics forbids a magnet with only one pole. People have been looking for one ever since, and they haven't found it.
+### Why one end is called north · *defined*
+**Definition:** The north pole of a magnet is the end that points north when the magnet is free to turn. The other end is its south pole.
+
+Lay a bar magnet on a plastic lid and float the lid on water. Nobody is holding the magnet now, so it's free to turn. It swings slowly, then more slowly, and after about a minute it stops. Now push the lid with your finger so that the magnet points somewhere else, and let go. It swings back, and the same end points the same way as before.
+
+Which way is that? If you check with a compass, one end points north and the other end points south. It does the same in your kitchen, on the roof and at your cousin's house in another town.
+
+So people named the two ends after what they do. The end that points north is the magnet's north pole, and the end that points south is its south pole. The name doesn't mean that the end comes from the icy North Pole on the globe. It only means "the end that looks for north".
+
+But what makes the magnet turn? The Earth does. The Earth is a magnet too, a huge one, and it pulls one end of your magnet towards the north and the other end towards the south.
+
+Many school magnets have their north end painted red, and in our pictures N is always red and S is always blue. The paint does nothing, though. Some makers use other colours, and some use none. So if your magnet has no letters on it, float it and see.
+- e.g. A compass needle is a thin, light magnet on a pin. Its north pole is the end that points north.
+- e.g. Hang a bar magnet by its middle on a thread, and after a while it points north and south too.
+- **Compass users in China:** The Chinese word for a compass, zhinanzhen, means "the needle that points south". It's the same needle doing the same thing. They named it after its other end.
+- **Petrus Peregrinus, a French scholar:** In 1269 he called the two ends "poles", because the sky seems to turn around two still points, and those were already called the poles of the sky.
 ### Unlike poles attract, like poles repel · *defined*
-**Definition:** A north pole and a south pole attract each other. Two north poles repel each other, and so do two south poles.
+**Definition:** A north pole and a south pole pull each other together. Two north poles push each other away, and so do two south poles.
 
-This is the rule for every magnet, big or small. The force works across a gap, so the magnets do not need to touch. The closer the poles are, the stronger the force. Move them a little further apart, and the force drops quickly. That is why a floating magnet sits still until the other magnet comes close, and then suddenly moves.
-- e.g. The magnetic catch on a cupboard door holds because unlike poles, or a magnet and steel, attract.
-- e.g. A toy train with magnet links will not join if one carriage is turned round, because like poles face each other.
-- **Lucretius:** This Roman poet, following the Greek atomists, said that a lodestone sends out a stream of atoms that pushes air away and draws iron in.
-- **Michael Faraday:** Said in the 1830s that magnets fill the space around them with lines of force, a field, and the pull is the field at work. This is the picture we use now.
+Take two bar magnets with their ends marked and lay them on a table in one line, so that an end of one faces an end of the other. How many ways are there to do that? N can face S, N can face N, or S can face S.
+
+When N faces S, the two magnets pull at each other, and if they're close enough they jump together with a click. We say they attract.
+
+When N faces N, you feel a push. It's like pressing on something soft and slippery, only there's nothing there. We say they repel, which means that they push each other away. And S facing S? They push each other away as well, just as strongly.
+
+Here is the rule for all magnets, tiny or huge: unlike poles attract and like poles repel. "Like" means "of the same kind" here, and it has nothing to do with liking somebody. "Unlike" means "of different kinds".
+
+So why did one magnet do two different things in your hands? When you swapped its ends, the other pole came to the front. If S was facing the N of the other magnet before, now N is facing N, and the pull has become a push.
+
+And why do two north poles push and not pull? We can measure the push and work out how strong it will be for any two magnets. But if you keep on asking why, you come to a place where all we can say is that this is how magnets behave in our world.
+- e.g. Some bags have a clasp with a magnet in each half, and it snaps shut because the N of one meets the S of the other.
+- e.g. A toy train with magnets in its carriages won't join if one carriage faces backwards, because then two like poles meet.
+- **Thales, a Greek thinker, about 2,600 years ago:** He is said to have believed that a magnet stone has a soul, because it can move iron. For him, whatever can move something else was alive in some way.
+- **Physicists today:** They say that the pull and the push are one force. Which of them you get depends only on which poles face each other.
+### The force crosses a gap, and grows fast as you come close · *defined*
+**Definition:** Magnets pull and push without touching. The force is weak far away and gets strong very quickly as they come close.
+
+When two magnets push each other in your hands, there's only air between them. So the force (a force is a push or a pull) doesn't need touching. The space around a magnet where you can notice its force is called its magnetic field.
+
+But the force doesn't reach far. Float a magnet in a tub and hold another one at the far side. Nothing happens. Bring it closer, slowly, and still nothing happens, and then, when they're only a few centimetres apart, the floating one suddenly moves. Why so suddenly? Because the force grows much faster than the gap shrinks. Make the gap half as big, and the force becomes a lot more than twice as strong.
+
+Air isn't the only thing it goes through. Put a sheet of paper, a cloth or even your finger between two magnets, and they still pull each other. It goes through people too, and it doesn't hurt them.
+
+That's also why swallowed magnets are so dangerous. Food goes through a long, folded tube inside us, called the gut. If two magnets sit in two different folds, they pull each other through the walls and squeeze them, and after some hours there can be a hole. So magnets never go in the mouth, the nose or the ears, and we keep small ones away from little children. If somebody has swallowed one, or you only think so, tell a grown-up at once and go to a hospital straight away. Don't wait for a tummy ache, because it can come late.
+- e.g. A fridge magnet holds a drawing on the fridge, and the pull goes right through the paper.
+- e.g. Two magnets, one on each side of a shirt, hold a name badge without a pin.
+- **Lucretius, a Roman poet, about 2,100 years ago:** He believed that the magnet stone sends out a stream of tiny bits that blows the air away, and the iron then falls into the empty space.
+- **Michael Faraday, an English scientist:** In the 1830s he said that a magnet changes the space all around it, and other magnets feel that change. This is the field, and we still think of it this way.
 ### A magnet that is free to turn ends up attracting · *defined*
-**Definition:** When like poles face each other and one magnet is free to turn, it swings round until its other pole faces the first magnet. Then the two attract.
+**Definition:** When two like poles face each other and one magnet is free to turn, it swings until its other pole faces the first magnet. Then the two attract.
 
-Repelling pushes a magnet away, but it also twists it. Unless something holds the magnet straight, it turns round, so a north pole ends up facing a south pole. Then the two magnets come together. This is what you see when two magnets float on water. Scientists have shown that ordinary magnets on their own can never hold another magnet floating still in the air. Something else must stop the turning. A pencil through ring magnets does this. So does the fast spin of a spinning top.
-- e.g. Two floating magnets pushed north to north turn round and stick together.
-- e.g. Ring magnets on a pencil float one above another. Pull the pencil out, and the top ring flips over and sticks.
-- **Compass makers:** Learned that a needle swings until it points north. Chinese records from the Song dynasty, such as the scholar Shen Kuo in 1088, describe floating needle compasses.
-- **Physicists:** Explain that a magnet turns until it has the lowest energy, with unlike poles close. The twist on it is called torque.
-### Iron is attracted by both poles · *defined*
-**Definition:** Iron and steel that are not magnets are attracted by the north pole and by the south pole. They are never repelled.
+Press two magnets together, N against N, and hold them tight. They push, but they can't go anywhere, because your fingers hold them. What would they do if nobody held them?
 
-When a magnet comes near a steel paper clip, the clip becomes a temporary magnet. The end nearest the magnet becomes the opposite pole, so it is always attracted. That means attraction cannot tell you whether a thing is a magnet or plain iron. Only repelling can. If something pushes away one end of your magnet, it must be a magnet too.
-- e.g. A steel spoon sticks to both ends of a bar magnet.
-- e.g. Two wrapped objects look the same. The one that pushes away one end of your magnet is the magnet.
-- **William Gilbert:** Thought that a lodestone gives iron a virtue, which then pulls it.
-- **Pierre Weiss:** In 1907 he explained that iron holds tiny regions called domains, each a small magnet. A magnet lines them up, and then the iron is a magnet for a while.
+Put each one on its own lid on the water, N facing N, and let go. At first they push each other apart. But look at just one of them. Its near end is N, so that end gets pushed away. Its far end is S, so that end gets pulled in. What happens to a stick if you push one end away from you and pull the other end towards you? It turns.
+
+So the magnet swings until its S is in front, and now an S faces an N. They attract, the two boats come together, and they stick. Sometimes they end up side by side, pointing in opposite directions. Then each N lies next to an S, so the rule is the same.
+
+But if the two N ends are exactly in line, wouldn't the push go straight and not turn anything? It would, for a moment. But a small wave or a slightly crooked start is enough. Once the magnet points a little to the side, the push turns it more, and then more still.
+- e.g. Push one magnet towards another on a smooth table, N to N, and the one that's free often spins and jumps onto yours.
+- e.g. A compass needle turns for the same reason. One end is pulled north and the other is pulled south.
+- **People who made compasses:** They didn't need to know why. Shen Kuo, a Chinese scholar, wrote in about 1088 how to rub a needle on a magnet stone and hang it up, so that it turns and shows the way.
+- **Physicists:** They compare the magnet with a ball in a bowl. The ball rolls until it lies at the lowest point, and there it stays. The magnet turns until an S faces an N, and there it stays. They call the turning push a torque.
+### What keeps a floating magnet up? · *defined*
+**Definition:** A pushing magnet can hold another one up in the air, but only if something stops it from slipping away or turning over.
+
+You can make a magnet float. Stand a pencil up in some dough and thread two ring magnets on it, so that like poles face each other. The upper ring stops in the air with a gap under it. The lower ring pushes it up, its own weight pulls it down, and where the two are equally strong, it stays.
+
+Then what is the pencil for? Lift the upper ring off and try to let it float without the pencil. It slips to one side, flips over and sticks. So the pencil does two things. It keeps the ring from sliding away, and it keeps it from turning over.
+
+Couldn't somebody clever find just the right spot, where a magnet floats with nothing to hold it? Samuel Earnshaw, an English mathematician, worked it out on paper and printed his answer in 1842. With ordinary magnets that keep still, there is no such spot. Wherever you put the magnet, there is always some direction in which it slips away.
+
+Other things can do the pencil's job. There is a toy, the Levitron, in which a small top floats above a magnet because it spins very fast, and a fast spin keeps a top from falling over. And the train to Shanghai airport floats on magnets that are switched by electricity. A computer makes them stronger or weaker many times every second, so the train never gets far enough to slip.
+- e.g. Rings on a pencil bounce like a soft spring when you press them.
+- e.g. In a tall, narrow box, a flat magnet can float too, because the walls keep it from slipping away.
+- **Samuel Earnshaw:** He showed with mathematics that still magnets alone can't do it. You don't have to try all the spots, because the sum covers every one of them.
+- **Train builders:** They say: then we won't use still magnets. Their magnets change all the time, and so the train can float.
 ### Cut a magnet, and you get two magnets · *defined*
-**Definition:** If you cut or break a magnet, each piece has its own north pole and south pole.
+**Definition:** Each piece of a cut magnet has its own north pole and its own south pole.
 
-Inside a magnet, countless tiny magnets point the same way, each with its own north and south. At one end of the bar, the north ends of all these tiny magnets point out through the surface. That end is the north pole. Cut the bar anywhere, and new poles appear at the cut, one north and one south. Even an electron, the tiniest magnet known, has a north and a south. Nobody has ever found a north pole on its own.
-- e.g. Cut a bendy fridge magnet strip in half. Both halves still stick to the fridge.
-- e.g. Petrus Peregrinus broke a lodestone in 1269 and found that both pieces had a north and a south pole.
-- **Andre-Marie Ampere:** In the 1820s he said that magnetism comes from tiny loops of electric current inside matter, so every piece must have two poles.
-- **Quantum physicists:** Say each electron is itself a tiny magnet because of a property called spin. You can keep dividing, down to atoms, and each still has two poles.
+Imagine you cut a bar magnet right in the middle, between its N and its S. What do you get? Most people guess that one piece is only north and the other is only south.
+
+But each piece is a whole magnet, with an N and an S. The old ends stay as they were, and two new poles turn up at the cut, where there was nothing to notice before.
+
+Where do they come from? Remember the tiny magnets inside. They're much too small to see, and in a magnet most of them point the same way. Each one has its own N and its own S. In the middle, the N of one lies next to the S of the next one, so the two cancel each other, and from outside you notice neither. Only at one end is there a row of Ns with no S after them, and that row is what we call the north pole.
+
+Now cut through the line. On one side of the cut there's a row of Ns that has lost its Ss, and on the other side a row of Ss that has lost its Ns. So they were there all the time. Their neighbours were hiding them.
+
+Please don't try this on a hard magnet. It breaks like a cup, and sharp bits can fly into your eyes. A bendy fridge magnet can be cut with scissors, and you'll do that in the Bumpy Slide.
+
+You could go on cutting, in your mind, until you come to a single atom (atoms are the tiny pieces that all things are made of). A magnetic atom still has both poles. Even an electron, which is a much tinier bit inside the atom, has both.
+- e.g. Cut a strip off a bendy fridge magnet, and both parts still stick to the fridge.
+- e.g. Petrus Peregrinus broke a magnet stone in the 1200s and found two poles in both pieces.
+- **Andre-Marie Ampere, a French scientist:** In the 1820s he thought of it like this: in every bit of a magnet, electricity runs round in tiny circles, and each little circle is a magnet with two sides. You can't have a circle with only one side.
+- **Physicists today:** They say that most of a magnet's force comes from its electrons. Each electron is a tiny magnet with two poles, so you can never cut the two apart.
+### Both poles pull plain iron · *defined*
+**Definition:** Plain iron and steel are pulled by a north pole and by a south pole. They are never pushed away.
+
+A steel spoon isn't a magnet. Hold it near a paper clip and nothing happens. But the N end of your magnet pulls the spoon, and the S end pulls it too. How can that be, when N and S are so different?
+
+Steel is mostly iron, and iron has tiny magnets inside, just as a magnet has. But in the spoon they point in all directions. One pulls this way, the next one that way, and together they cancel out. So the spoon isn't a magnet.
+
+Now bring the N end of your magnet close. The tiny magnets in the spoon turn until their S ends point towards your N. So the near end of the spoon becomes a south pole for a while, and S and N attract.
+
+What if you bring the S end? Then they turn until their N ends point towards it. The near end of the spoon becomes a north pole, and again the two attract. Iron always answers with the opposite pole, so it always gets pulled and it never gets pushed.
+
+While the magnet is near, the iron is a magnet itself. A paper clip that hangs from a magnet can hold a second clip, and that one a third. Take the magnet away, and they soon drop, because the tiny magnets get jumbled again. That's why we call iron like this a temporary magnet, a magnet only for a time.
+
+Not every metal does this. Iron and steel do, and so do two rarer metals, nickel and cobalt. An aluminium pan or a brass lamp isn't pulled, because there are no tiny magnets in it that can line up like this. Some stainless steel spoons are hardly pulled either, because there the iron is mixed with other metals in a way that stops the lining up.
+- e.g. A steel safety pin sticks to both ends of a bar magnet.
+- e.g. An iron tawa holds a fridge magnet, and it doesn't matter which side of a round magnet you use.
+- **William Gilbert:** In 1600 he thought that a magnet wakes up a power that is asleep in the iron.
+- **Pierre Weiss, a French physicist:** In 1907 he explained that iron is full of small patches, called domains. In each patch the tiny magnets point the same way, and a magnet brings the patches into line.
+### Only a magnet can push a magnet away · *defined*
+**Definition:** If something gets pushed away by your magnet, it must be a magnet too. If it sticks, it may be a magnet or plain iron.
+
+Somebody gives you a small bar wrapped in paper. Is there a magnet inside, or only iron? You have one magnet of your own. You hold it near the parcel, and the parcel jumps to it. So there's a magnet inside, right?
+
+We can't say yet. Plain iron jumps to a magnet as well. And a magnet would do it too, if its S happened to meet your N. So when something sticks, you only know that there's iron or a magnet inside.
+
+Now keep the parcel where it is and bring the other end of your magnet to the same place. If there's plain iron inside, it gets pulled again. But if there's a magnet inside, you now feel a push. Iron can't do that, because iron always answers with the opposite pole.
+
+So look for the push. If your magnet pushes something away even once, it's a magnet. And if it never does? Try all the ends and sides, because the poles may be in a place that you haven't tried. If every place is pulled by both ends of your magnet, then it's plain iron.
+
+Hold the parcel still while you test. A light magnet can flip over and stick so fast that you miss the push.
+- e.g. Two grey bars look the same. The one that can push the other end of your magnet away is a magnet.
+- e.g. Two nails from a shop never push each other. Two bar magnets can.
+- **People who sort scrap metal:** For them, sticking is a good test. They want to know if a thing has iron in it, and it doesn't matter to them whether it's a magnet.
+- **A science teacher:** The question here is a different one. We want to know if the thing is a magnet, and for that we need the push.
 ### The Earth's far north is a magnetic south pole · *defined*
-**Definition:** The Earth is a giant magnet. Its magnetic pole near the North Pole is a south pole, because it attracts the north poles of compass needles.
+**Definition:** The Earth is a huge magnet. Its magnetic pole in the far north is a south pole, because it pulls the north poles of magnets.
 
-A magnet's north pole is named for the direction it points. Unlike poles attract, so the place it points to must be a south pole. Maps call that place the North Magnetic Pole, which can be confusing. It sits in the Arctic, not exactly at the North Pole, and it moves a little every year.
-- e.g. A compass needle's north pole points north, towards the Earth's magnetic south pole.
-- e.g. Over hundreds of thousands of years, the Earth's magnetic poles have swapped places many times.
-- **Old sailors' ideas:** Some believed the Pole Star, or magnetic mountains in the north, pulled the compass needle.
-- **William Gilbert (1600):** Showed with a small magnet ball that the whole Earth is a giant magnet. So the pole that attracts a compass's north end is a magnetic south pole.
+When your magnet floats freely, its N end points north, because the Earth is pulling it there. Now think about the rule. Which pole pulls a north pole? A south pole does. So what must there be in the far north of the Earth? A magnetic south pole!
+
+The Earth has no bar magnet inside, even if we draw one to show where the poles are. Deep down, about 2,900 kilometres below your feet, there's a thick layer of hot, liquid iron. It keeps moving, and electricity flows in it. Where electricity flows, there's magnetism, and that makes the whole Earth a magnet.
+
+But on maps this place is called the North Magnetic Pole. Isn't that wrong? The name tells you where the place is, and not which kind of pole it is. People had named the ends of their compass needles long before anyone showed that the Earth itself is a magnet.
+
+It isn't exactly at the North Pole of the globe, the point that the Earth spins around. It's some hundreds of kilometres away from there, in the Arctic Ocean. And it moves, lately by more than 30 kilometres in a year, because the liquid iron below it moves.
+
+At the other end of the Earth, near Antarctica, it's the opposite: there is a magnetic north pole. And in the long past the two have changed places many times, usually with hundreds of thousands of years in between. We know it from old rocks, which keep the direction they had when they were made.
+- e.g. The N end of every compass needle points towards the Earth's magnetic south pole.
+- e.g. Near the magnetic pole a compass is of little use, because there the pull goes almost straight down.
+- **Some sailors long ago:** They thought that the Pole Star was pulling the needle, or a mountain of magnet stone in the far north.
+- **William Gilbert:** In 1600 he showed with a ball of magnet stone that the whole Earth acts like a magnet. And he had a complaint about the names. He said that the end of a magnet that points north should really be called its south pole.
 ### Bendy fridge magnets have many poles · *defined*
-**Definition:** A bendy fridge magnet has thin stripes of north and south poles side by side on its magnetic face.
+**Definition:** A bendy fridge magnet has thin stripes of north and south poles, side by side, on its dark face.
 
-The stripes are a few millimetres wide. Press two bendy magnets face to face and slide one across the other. In one direction it slides smoothly. In the other, it bumps, because it crosses stripes that attract and repel in turn. Having many poles close together makes the magnet hold strongly to the fridge, but its force dies away very quickly as you move away from its face. Its back face hardly attracts at all.
-- e.g. Slide two fridge magnets face to face. Feel the bumps.
-- e.g. The back of a bendy fridge magnet does not stick to the fridge.
-- **Magnet makers:** Print stripes of north and south in a strip of rubbery magnet so it sticks to a fridge but not to anything else.
-- **Klaus Halbach:** In 1980 this physicist described arrangements of magnets, now called Halbach arrays, where stripes make the field strong on one face and almost nothing on the other.
+Take one of those thin, bendy fridge magnets that come with a pizza or from a sweet shop. One face has the picture, and the other face is plain and dark. The dark face sticks to the fridge, and the picture face hardly does. So where are its poles? They aren't at its two ends, as on a bar magnet.
+
+They lie in stripes on the dark face, first an N stripe, then an S stripe, then N again, right across the magnet. One stripe is only about 2 or 3 millimetres wide. You can't see them, because the whole face is equally dark.
+
+But you can feel them. Put two of these magnets together, dark face on dark face, and slide the top one slowly. When its N stripes lie over the S stripes below, the two hold tight. Slide it on by one stripe, and N lies over N, so they push. One stripe more, and they hold again. Your fingers feel that as a bump. From one hold to the next, you go past two stripes, one N and one S.
+
+Now slide it the other way, along the stripes. Each N stripe stays over the same S stripe all the time, so nothing changes, and it slides smoothly.
+
+Why do people make them like this? Close to the dark face there are many poles right next to the steel of the fridge, so it holds well, though the magnet is so thin. But a few millimetres away, the N stripes and the S stripes already cancel each other, so the fridge magnet doesn't pull at a spoon across the room. And the stripes are made in such a way that nearly all the force comes out on the dark face. That's why the picture face hardly sticks.
+- e.g. Slide two of them face to face and feel the bumps.
+- e.g. The black strip around a fridge door is bendy magnet too.
+- **People who make fridge magnets:** They mix magnet powder into soft rubber or plastic, and then press the stripes into it with a strong magnet. So it bends, and you can cut it.
+- **Physicists:** John Mallinson in 1973, and Klaus Halbach a few years later, worked out how to place the poles so that the force comes out on one side and almost disappears on the other. Halbach wanted it for big machines, not for fridges.
 ### Could a north pole exist on its own? · *idea*
-Some physicists' theories say a single north pole, without a south pole, could exist. They call it a magnetic monopole. On 14 February 1982, a detector run by Blas Cabrera at Stanford University recorded one signal that looked like a monopole passing through. It never happened again. Many larger searches since have found none. So nobody knows yet whether monopoles exist.
-- e.g. Every magnet ever tested has had both a north and a south pole.
-- e.g. Scientists still search for monopoles in rocks, in space and in giant machines.
-- **Paul Dirac (1931) and some particle physicists:** A lone north or south pole, called a magnetic monopole, is allowed by the maths and expected by some theories.
-- **Experiments so far:** Nobody has found one, despite long searches. Many physicists think they may not exist at all.
+Every magnet that anyone has ever tested had an N and an S. But does it have to be so? Or could there be a tiny thing somewhere with only an N?
+
+Scientists have a name for it, though nobody has found one. They call it a monopole, and "mono" means one. Paul Dirac worked out in 1931 that the rules of physics would allow it, and some newer ideas about how the universe began even say that there should be some.
+
+So how do you look for something like that? At Stanford University in America, Blas Cabrera built a ring of very cold wire and watched the electricity in it. If a monopole flew through the ring, the electricity would jump by a certain amount that he had worked out before. On 14 February 1982 it jumped, by that very amount, and nobody was in the room.
+
+Had he found one? He kept on looking, and he built bigger rings. Others did too. It never happened again. When something has been seen only once, we can't be sure what it was. So we don't know yet.
+- e.g. People have looked for monopoles in old rocks, in rocks from the Moon and in the biggest machines that smash tiny bits of matter together.
+- e.g. If you ever found a magnet that looked as if it had only an N, you'd test every side of it for an S.
+- **Physicists who expect them:** The sums allow a monopole, they say, and it would explain some other things that puzzle us. So they go on looking.
+- **Physicists who doubt it:** So many searches have found nothing, they say, that perhaps there are none.
 
 ## Mostly agreed
-- Every magnet has a north pole and a south pole. Unlike poles attract, and like poles repel. *How we know:* Anyone can check it with two magnets. Petrus Peregrinus wrote it down from his own tests in 1269.
-- Cutting a magnet gives two magnets, each with both poles. *How we know:* It has been tested on magnets of every size, down to single atoms and electrons, which are themselves tiny magnets with two poles.
-- Plain iron and steel are attracted by both poles, never repelled. *How we know:* Test a steel spoon on each end of a magnet. A magnet turns the nearby iron into a temporary magnet with the opposite pole facing it.
-- The Earth is a magnet, and its magnetic pole in the Arctic is a magnetic south pole. *How we know:* The north poles of compass needles all over the world point towards it, and unlike poles attract.
-- Ordinary magnets on their own cannot hold another magnet floating still in the air. *How we know:* Samuel Earnshaw proved this in 1842. Every magnet that seems to float is held by something else, such as a pencil, a spin or an electric current.
+- Every magnet has a north pole and a south pole. Unlike poles attract and like poles repel. *How we know:* You can check it yourself with two magnets. Petrus Peregrinus checked it with magnet stones and wrote it down in 1269.
+- If you cut a magnet, you get two magnets, each with both poles. *How we know:* People have tried it with magnets of every size. Even single atoms and electrons, which are tiny magnets too, have both poles.
+- Both poles pull plain iron and steel, and neither pushes them away. *How we know:* Try a steel spoon on both ends of a magnet. The near end of the spoon always becomes the opposite pole for as long as the magnet is there.
+- The Earth is a magnet, and its magnetic pole in the Arctic is a south pole. *How we know:* It pulls the north poles of compass needles, and only a south pole pulls a north pole.
+- Ordinary magnets that keep still can't hold another magnet floating in the air by themselves. *How we know:* Samuel Earnshaw worked it out and printed it in 1842. Whenever a magnet floats, something else is helping, such as a pencil, a fast spin, or electricity that keeps changing.
 
 ## How we found out
-**Petrus Peregrinus, also called Pierre de Maricourt, a French scholar of the 1200s., His letter on the magnet is dated 8 August 1269..** In August 1269, a French scholar called Petrus Peregrinus was in an army camp outside the town of Lucera, in southern Italy. While the army waited, he wrote a long letter about magnets to a friend. At that time, some people said a compass needle points north because there are great iron mines in the far north. Peregrinus said this could not be right. Magnet stones are found in many lands, yet needles everywhere point the same way. He also tested magnets himself. He put a lodestone, a natural magnet stone, in a wooden dish, and floated the dish in a big vessel of water. The stone turned until one end pointed north. He called that end its north pole. Then he brought a second lodestone close. A north pole drove the floating north pole away, but drew a south pole closer. In the end, he wrote, the north pole joins the south pole. He also broke a lodestone, and found that each piece had both poles. Peregrinus had a wrong idea too. He drew a wheel with iron teeth and a lodestone, and said it would turn forever, because the south pole would push the iron teeth away. But a magnet attracts iron with both poles. The wheel cannot work, and nobody has ever made such a wheel keep turning.  
-*What people believed before:* People said compasses point north because of iron mines in the far north. Peregrinus showed this could not be right. He himself thought a magnet wheel could turn forever, because a south pole would repel iron. But iron is attracted by both poles, so such a wheel stops.
+**Petrus Peregrinus, also called Pierre de Maricourt, a French scholar of the 1200s., His letter on the magnet is dated 8 August 1269..** In August 1269 an army was camped outside Lucera, a town in the south of Italy, and waiting. In the camp was a French scholar called Petrus Peregrinus. He used the time to write a long letter to a friend, all about magnets.
+
+There were no bar magnets then. He had lodestones, which are dark, heavy stones that are magnets by nature. He put one into a wooden dish and let the dish float in a big bowl of water. The stone turned, and the dish with it, until one end pointed north. He called that end the north pole of the stone.
+
+Then he brought a second stone close. When he held its north pole to the north pole of the floating stone, the floating one fled. When he held its south pole there, the floating one came. And in the end, he wrote, the north pole always joins the south pole. He also broke a stone in two, and both pieces had two poles.
+
+At that time many people said that the needle of a compass points north because there are big iron mines in the north. He didn't agree. Such stones are dug up in many countries, he wrote, so why should they all point to the mines in the north?
+
+But he was wrong about something too. He drew a wheel with iron teeth and a magnet, and thought that it would turn for ever, because one pole would pull the teeth and the other would push them away. You know by now why that can't be. Both poles pull iron. Nobody has ever made such a wheel that kept on turning.  
+*What people believed before:* People said that a compass points north because of iron mines in the far north, and Peregrinus showed why that couldn't be right. Petrus Peregrinus himself believed that a magnet could push iron away and keep a wheel turning for ever. But both poles pull iron, so a wheel like that stops.
 
 ## Challenging perspectives
-- **If a thing sticks to a magnet, it must be a magnet.** (A common idea; *rejected*)  
+- **If something sticks to a magnet, it must be a magnet.** (What many people think; *rejected*)  
   For: Two magnets do stick together.  
-  Against: A steel spoon sticks to a magnet too, and it is not a magnet. Only repelling proves that something is a magnet.
-- **You can cut a magnet so that one piece is all north and the other all south.** (A common guess; *rejected*)  
-  For: The north pole is at one end and the south pole at the other, so cutting in the middle seems to split them.  
-  Against: Every piece has both poles. New poles appear at the cut.
-- **The north pole of a magnet is the stronger end.** (A common guess; *rejected*)  
-  For: Many sets paint the north end red, which looks more important.  
-  Against: Both poles of a bar magnet are equally strong. Test it: count the paper clips each end picks up.
-- **The compass points to the Pole Star, or to iron mines in the far north.** (Many people in the Middle Ages; *rejected*)  
-  For: The needle points north, where the Pole Star shines.  
-  Against: In 1269 Petrus Peregrinus argued that iron mines could not be the reason, because magnet stones are found in many lands. Later, William Gilbert showed that the Earth itself is a magnet.
-- **A wheel of magnets can turn forever and power a machine.** (Many inventors, including Petrus Peregrinus in 1269; *rejected*)  
-  For: Magnets attract and repel without being pushed, so it seems they could keep a wheel turning.  
-  Against: Every such wheel stops. A magnet's force pulls a wheel forward in one place and holds it back in another, so it gives no free energy. Peregrinus also thought the iron teeth would be repelled, but iron is attracted by both poles.
-- **Single magnetic poles, monopoles, exist somewhere in the universe.** (Some physicists, from Paul Dirac in 1931 onwards; *debated*)  
-  For: Some theories of physics predict them. One possible signal was seen in 1982.  
-  Against: No search since has found one, and that signal was never repeated.
+  Against: A steel spoon sticks to a magnet too, and it isn't one. You only know that something is a magnet if it also gets pushed away.
+- **You can cut a magnet so that one piece is all north and the other is all south.** (What most people guess; *rejected*)  
+  For: N is at one end and S is at the other, so a cut in the middle looks as if it would separate them.  
+  Against: Every piece has both poles. Two new poles show up at the cut.
+- **The north pole of a magnet is stronger than the south pole.** (What some people guess; *rejected*)  
+  For: The north end is often painted red, and that makes it look more important.  
+  Against: The two are equally strong. You can test it: count how many paper clips each end can lift.
+- **A compass needle points to the Pole Star, or to iron mines in the far north.** (Many people in the Middle Ages; *rejected*)  
+  For: The needle points north, and the Pole Star stands in the north too.  
+  Against: In 1269 Petrus Peregrinus said that it can't be the mines, because magnet stones are dug up in many countries and not only in the north. In 1600 William Gilbert showed that the Earth itself is a magnet.
+- **A wheel with magnets can turn for ever and drive a machine.** (Many inventors, and Petrus Peregrinus in 1269; *rejected*)  
+  For: Magnets pull and push without getting tired, so it seems that they could keep a wheel going.  
+  Against: Every wheel like this stops. A magnet that pulls a part of the wheel closer also holds it back when it wants to leave, and the two cancel out. Peregrinus also thought that one pole would push the iron teeth of his wheel away, but both poles pull iron.
+- **Somewhere there is a north pole without a south pole.** (Some physicists, since Paul Dirac in 1931; *debated*)  
+  For: Some ideas in physics say that there should be such things, and in 1982 a machine saw something that looked like one.  
+  Against: Nobody has seen one since, though many have looked.
 
 ## Roots
-We have learned that every magnet has a north and a south pole, and that a pushed-away magnet turns round and attracts. Now we ask what that tells us about ourselves and the world.
+We know now that every magnet has two poles, and that a magnet that gets pushed away turns and comes back, if it's free to turn. Let's think about what that tells us about the world and about us.
 
-**Deep truth.** In the Magnet Boats experiment, two magnets floated on water with their north poles facing each other. They pushed apart. Then one turned round, and they snapped together, north to south. Magnets that are free to turn always end up attracting. Repelling lasts only while something holds them facing the wrong way.  
-*Habit it breaks:* We think of attract and repel as two equal and opposite things a magnet does. But they are one force, and which one you get depends only on which way the magnets face. Left free, magnets turn to attract.  
-*Evidence:* In the Magnet Boats test, boats that started north facing north pushed apart, turned and stuck together. Ring magnets float on a pencil only while the pencil stops them turning. Samuel Earnshaw proved in 1842 that ordinary magnets on their own cannot hold a magnet floating still.
+**Deep truth.** In the Magnet Boats experiment, two magnets floated with their north poles facing each other, and they pushed each other apart. Then one of them turned, and they came together and stuck. Magnets that are free to turn end up attracting. They go on pushing only while something holds them so that the same poles face each other.  
+*Habit it breaks:* We think of attracting and repelling as two opposite things. But it's one force, and which of them you get depends only on how the magnets face each other. If nothing holds them, they turn, and then they attract.  
+*Evidence:* The boats began with N facing N, moved apart, turned and stuck together. Ring magnets float on a pencil only for as long as the pencil keeps them from turning and slipping. And in 1842 Samuel Earnshaw printed a proof that magnets that keep still can't hold another one floating by themselves.
 
-- *who am i:* You felt the push between two magnets with your own hands. You can sense a force you cannot see.
-- *what is life:* Some bacteria live in mud and need to find the parts that are low in oxygen. They carry a chain of tiny magnet crystals, joined north to south. The chain turns the bacteria to line up with the Earth's magnetic field. In the northern half of the world, the field slopes down into the ground. So swimming along it takes them deeper.
-- *what is this world:* The Earth is a giant magnet with two poles. Every compass needle on Earth turns to line up with them.
+- *who am i:* You felt the push between two magnets in your own fingers, and there was nothing there to see. So you can notice things that your eyes can't.
+- *what is life:* Some bacteria, living beings so small that you need a microscope to see them, live in mud and water and do best where there's little oxygen. They carry a chain of tiny magnets inside, joined N to S. The Earth turns the chain, and the bacteria with it, as it turns a compass needle. In the northern half of the world the Earth's pull also points down into the ground, so when they swim along it, they come to the deep mud.
+- *what is this world:* The ground you stand on belongs to a huge magnet. Every compass needle on Earth feels it, and so did your floating magnet.
 
-A magnet's north and south poles are never apart. Cut a magnet, and each piece has both again. Inside, countless tiny magnets point the same way and add up to one force. Whether two magnets attract or repel depends only on which way they face, and a magnet that is free to turn ends up attracting.
+You never find a north pole without a south pole. Cut a magnet, and each piece has both again, because the tiny magnets inside all have both. Two magnets attract or repel depending on how they face each other, and a magnet that is free to turn ends up attracting.
 
-- **Tao Te Ching, chapter 2:** “故有無相生，難易相成，長短相較，高下相傾，音聲相和，前後相隨。” Long and short shape each other. High and low lean on each other. Front and back follow each other. (A north pole never exists without a south pole. Cut a magnet, and both appear again at the cut. Each pole needs the other.)
-- **Heraclitus, fragment B51 (Diels-Kranz numbering), about 500 BCE:** “οὐ ξυνιᾶσιν ὅκως διαφερόμενον ἑωυτῷ συμφέρεται· παλίντονος ἁρμονίη ὅκωσπερ τόξου καὶ λύρης” People do not see how something pulling apart also holds together, like the bow and the lyre, held in shape by strings pulling against them. (Two magnets that repel can stay apart only while something keeps them facing the same way. Without that, the push twists one magnet round, and the two attract.)
-- Science (settled): Every magnet ever tested has both a north and a south pole.
-- Science (settled): Ordinary magnets on their own cannot hold another magnet floating still. Samuel Earnshaw proved this in 1842.
-- Science (open): Whether a single north or south pole, a monopole, can exist is not known.
-- Other view, Many physicists: A free magnet turns to attract because that arrangement stores the least energy. A ball rolls downhill to the lowest place for the same reason. Many physicists see this as a useful rule, not a lesson about life. They say that finding a meaning in it tells us about the person looking, not about the magnets.
-- Practice, Feel the turn (3 min): Hold one magnet in each hand, north facing north. Bring them close until you feel the push. Hold them there and breathe in slowly three times. Notice how your fingers must work to keep them straight. Now loosen your grip a little. Feel one magnet start to twist. Let it turn, and let the two come together. Breathe out.
-- Ask: When the magnets repelled, your fingers had to work to keep them straight. When they attracted, your fingers could rest. Which one do magnets do when nothing holds them?
-- Ask: Every time you cut a magnet, a new north pole and a new south pole appear together. What does that tell you about whether a north pole can exist alone?
-- Ask: Attracting and repelling are one force. Why do we still use two words for them?
+- **Tao Te Ching, chapter 2:** “故有無相生，難易相成，長短相較，高下相傾，音聲相和，前後相隨。” Long and short shape each other. High and low lean on each other. Front and back follow each other. (A north pole is never there without a south pole. Cut a magnet, and both show up at the cut, one on each side.)
+- **Heraclitus, fragment B51 (Diels-Kranz numbering), about 500 BCE:** “οὐ ξυνιᾶσιν ὅκως διαφερόμενον ἑωυτῷ συμφέρεται· παλίντονος ἁρμονίη ὅκωσπερ τόξου καὶ λύρης” People do not see how something pulling apart also holds together, like the bow and the lyre, held in shape by strings pulling against them. (In a bow, the string pulls one way and the wood pulls the other way, and that's what keeps the bow in its shape. In a magnet there are two opposite poles too, and you can't have the one without the other.)
+- Science (settled): Every magnet that anyone has tested has a north pole and a south pole.
+- Science (settled): Ordinary magnets that keep still can't hold another magnet floating by themselves. Samuel Earnshaw printed the proof in 1842.
+- Science (open): Nobody knows if a single north or south pole, a monopole, can exist.
+- Other view, Many physicists: They say that a magnet turns for the same reason that a ball rolls downhill. Each of them ends up where nothing pushes it on any more. For them that's a useful rule and not a lesson about life. If we find a meaning in it, they say, that tells us something about ourselves and not about magnets.
+- Practice, Feel the turn (3 min): Hold one magnet in each hand, with N facing N, and bring them close until you feel the push. Hold them there and breathe in and out slowly, three times. Feel how your fingers have to work to keep them straight. Now loosen your fingers a little, and feel how one magnet begins to twist. Let it turn, and let the two come together. Keep your skin out of the way when they snap.
+- Ask: When the magnets pushed each other, your fingers had to work. When they stuck together, your fingers could rest. What do magnets do when nobody holds them?
+- Ask: When you cut a magnet, a new north pole and a new south pole show up together. Do you think a north pole could ever be alone?
+- Ask: Attracting and repelling are one force. Why do we still have two words for it?
 
 ## Deep and big questions
-- *deep:* When you cut a magnet, a new north pole and a new south pole appear at the cut. Were they there before you cut it? (hint: Think about the tiny magnets inside, each with its own north and south.)
-- *deep:* Why does a pushed-away magnet turn round instead of staying away? (hint: Watch the Magnet Boats again. Which part of the magnet is pushed, and which part is pulled?)
-- *big:* A magnet's north pole points to a place we call the North Magnetic Pole, which is really a magnetic south pole. Do names describe things, or only help us talk about them? (hint: Who chose the names, and what did they know at the time?)
-- *big:* Two magnets that repel each other are using the same force as two that attract. Are attracting and repelling two different things, or one thing seen two ways? (hint: In the Magnet Boats experiment, what did the repelling magnet do next?)
-- *big:* You can feel a magnet push your hand, but you cannot see anything there. Is the magnetic field a real thing, or a way of describing what magnets do? (hint: A compass needle placed anywhere near a magnet turns. What does that tell you about the space around it?)
+- *deep:* When you cut a magnet, a new N and a new S show up at the cut. Were they there before you cut it? (hint: Think of the tiny magnets inside, each with its own N and S. What were the ones in the middle doing?)
+- *deep:* Why does a magnet that gets pushed away turn, and not just stay away? (hint: Look at one boat only. Which end is pushed, and which end is pulled?)
+- *big:* The place we call the North Magnetic Pole is really a magnetic south pole. Do names tell us what things are, or do they only help us talk about them? (hint: Who chose the name, and what did they know then?)
+- *big:* Two magnets pull each other, and a moment later the same two push each other. Is that two different things, or one thing? (hint: What did you change between the pull and the push? Did you change the magnets?)
+- *big:* You can feel the push between two magnets, but you can't see anything there. Is the magnetic field a real thing, or only our way of describing what magnets do? (hint: Put a compass anywhere near a magnet and the needle turns. What does that tell you about the empty space?)
 
 ## Story: The Carriage That Would Not Join
-*Channapatna, a town between Bengaluru and Mysuru in Karnataka, really is famous for its bright lacquered wooden toys. Lakshmi, her grandparents and the toy train are made up.*
+*Channapatna is a town between Bengaluru and Mysuru in Karnataka, and it really is famous for its bright wooden toys. Lakshmi, her grandparents and their train are made up.*
 
-In Channapatna, the town of wooden toys, Lakshmi's grandparents had a small workshop at the back of their house. The air smelled of fresh wood and warm lac, the coloured wax that makes the toys shine. Paati turned the wood on the lathe. Thatha painted it. Lakshmi was nine, and in the summer holidays she was allowed to help.
+In Channapatna, the town of wooden toys, Lakshmi's grandparents had a small workshop behind their house. It smelled of fresh wood and of warm lac, the coloured wax that makes the toys shine. Paati, her grandmother, shaped the wood on the lathe, a machine that spins it round while you cut. Thatha, her grandfather, painted it. Lakshmi was nine, and in the summer holidays she was allowed to help.
 
-That summer, a shop in Bengaluru had ordered fifty toy trains. Each train had an engine and three carriages, painted red, yellow and green. Paati had a clever plan for joining them. At each end of every carriage, she set a small round magnet into the wood, flat side out. Then the carriages would click together when they touched, with no hooks to break.
+That summer a shop in Bengaluru had ordered fifty toy trains, each with an engine and three carriages, in red, yellow and green. Paati had thought of a way to join them. She wanted to set a small round magnet into both ends of every carriage, so that they would click together when they touched, and there would be no hooks to break.
 
-On Monday, Thatha fitted the magnets. On Tuesday, he lined up the first train on the workbench. The engine clicked onto the red carriage. The red carriage clicked onto the yellow one. But when he pushed the green carriage towards the yellow one, it would not join. It slid away across the bench, as if the yellow carriage had pushed it.
+On Monday Thatha put the magnets in. On Tuesday he lined up the first train on the workbench. The engine clicked onto the red carriage, and the red carriage clicked onto the yellow one. But when he pushed the green carriage towards the yellow one, it slid away across the bench, as if the yellow carriage had given it a push. Thatha frowned and tried again, and it slid away again. 'This magnet is broken,' he said. 'I'll glue a hook on.'
 
-Thatha frowned. He pushed it again. It slid away again. 'This magnet is broken,' he said. 'I will glue a hook on instead.'
+Lakshmi had been watching the green carriage. It didn't only slide. It also twisted a little to the side, as if it wanted to turn. 'Wait, Thatha,' she said. 'Don't glue it yet.'
 
-Lakshmi watched the green carriage. When Thatha pushed it, it did not just slide. It also twisted a little, sideways, as if it wanted to turn round. 'Wait, Thatha,' she said. 'Don't glue it yet.'
+She picked up the green carriage, swapped its ends, and held its back to the yellow carriage. Click! They joined at once. Thatha stared at it. 'So the magnet does work. But then why did it push away before?'
 
-She picked up the green carriage, turned it round, and brought its other end to the yellow carriage. Click. The two joined at once.
+Lakshmi had learned this from Paati, who had read it in an old science book. 'Every magnet has two poles, a north pole and a south pole,' she said. 'North and south pull each other. But two norths push each other away, and so do two souths. When you put the magnets in, Thatha, some went in with their north face outside and some with their south face outside. So the green one's north was facing the yellow one's north.'
 
-Thatha stared. 'So the magnet works after all. But why did it push away the first time?'
+'Then I have to take out every single magnet and test it,' said Thatha, and he looked at the other forty-nine trains. 'Yes, but then we only need one rule,' said Lakshmi. 'North faces out at the front of every carriage, and south faces out at the back. Then every front fits every back, whichever carriage you take.'
 
-Lakshmi had learned this from Paati, who had read it in an old science book. 'Every magnet has two poles, a north pole and a south pole,' she said. 'A north pole and a south pole attract. Two north poles repel. So do two south poles. When you put the magnets in, Thatha, some went in with north facing out, and some with south facing out. The green carriage had its north facing the yellow carriage's north.'
+'But how do I know which side of a round magnet is north?' asked Thatha. 'They look the same to me.' Lakshmi thought for a while. Then she fetched the plastic lid of a tiffin box and the big plastic tub in which Paati soaked cloth. She filled the tub with water and let the lid float in the middle. On the lid she stood one round magnet on its edge, with a lump of clay to hold it, so that its two flat faces looked sideways.
 
-'Then I must take every magnet out and test it,' said Thatha, looking at the forty-nine trains still waiting.
+Slowly the lid began to turn, and after a minute it stopped. One face of the magnet looked towards the front door and the other towards the back wall.
 
-Lakshmi shook her head. 'No. We only need one rule. Every carriage must have north facing out at the front, and south facing out at the back. Then every front joins every back, whichever carriage you pick.'
+Lakshmi looked at Paati's old compass, which she had left on the far side of the room so that the magnet wouldn't fool it. 'The front door is north,' she said. 'So this face is the north pole.' And she put a dot of red paint on it.
 
-'But how do I know which side of a round magnet is north?' asked Thatha. 'They all look the same.'
+'Now we have one that we know,' she said, 'and we don't need the tub any more. Hold each new magnet near the red dot. If it gets pushed away, then the face that looks at the dot is north too. If it gets pulled, that face is south.'
 
-Lakshmi thought about it. Then she fetched a plastic tiffin lid and the big plastic tub that Paati used for soaking cloth. She filled the tub with water and floated the lid in the middle. On the lid she stood one of the round magnets on its edge, held up by a little lump of clay, so that its flat faces pointed sideways.
+Thatha tried it. The first magnet jumped onto the red dot. 'South,' he said, and painted that face blue. The next one pushed against his fingers and tried to flip over. 'North,' he said, and painted it red. By evening every magnet had its dot.
 
-Slowly, the lid began to turn. After a minute it stopped. One flat face pointed towards the front door, and the other towards the back wall. Lakshmi checked Paati's old compass. 'This face points north,' she said, and put a dot of red paint on it. 'That is the north pole.'
+That night Thatha found a magnet with a crack in it, and it broke into two half moons in his fingers. 'Now I have a north half and a south half,' he said.
 
-'Now we have one magnet we know,' she said. 'For all the others, we do not need the tub. Hold each new magnet near the red dot. If it is pushed away, the face towards the dot is north too. If it is pulled in, it is south.'
+Lakshmi held the halves near the red dot, one after the other. On each half, one face was pushed away and the other face was pulled. 'No, Thatha,' she laughed. 'Each half has its own north and its own south. You can't get a north all by itself.'
 
-Thatha tried it with a new magnet. It jumped and stuck to the red dot. 'South,' he said, and marked it blue. The next one pushed away from the red dot and tried to flip over in his fingers. 'North,' he said, and marked it red. By the evening, every magnet had a dot.
+Then Paati set every magnet deep into the wood with strong glue, and when the glue was hard she pulled at each one as hard as she could. 'Little children will play with these,' she said, 'and no child must ever be able to get a magnet out. If somebody swallows two of them, they pull each other inside the belly and can make a hole there.' Not one of them moved.
 
-That night, Thatha found one magnet with a crack across it. It snapped into two half moons in his fingers. 'Now I have a north half and a south half,' he said.
+On Saturday the fifty trains went to Bengaluru, and any carriage could be joined to any other.
 
-Lakshmi held each half near the red dot. One face of each half was pushed away, and the other face was pulled in. 'No, Thatha,' she laughed. 'Each half has its own north and its own south. You cannot get a north pole on its own.'
+But one more train stood on the bench. Paati had made it for Lakshmi, and under the engine there was a small red dot, for the girl who had seen the green carriage twist.
 
-On Saturday, the fifty trains went to Bengaluru. Every carriage could join every other carriage, front to back, in any order. Paati gave the last train to Lakshmi, with a red dot painted under the engine, for the girl who had noticed the twist.
-
-**For the parent:** For the parent: every magnet has a north pole and a south pole. Unlike poles attract and like poles repel. The green carriage was facing north to north, so it was repelled. It also twisted, because a magnet that is pushed away tends to turn round until it faces the other way and is attracted. Lakshmi found north by letting one magnet float and turn freely, as Petrus Peregrinus did in 1269. After that, she used repelling to sort the rest, because only a magnet can repel a magnet. The broken magnet showed that each piece of a magnet has both poles.
+**For the parent:** For the parent: every magnet has a north pole and a south pole. Unlike poles attract and like poles repel. The green carriage had its north facing the yellow one's north, so it was pushed away. It also twisted, because a magnet that gets pushed away turns, if it can, until its other pole is in front. Lakshmi found north by letting one magnet float, as Petrus Peregrinus did in 1269. After that she could sort all the others with the one she knew. And the broken magnet showed that each piece of a magnet has both poles.
 
 - Ask: Why did the green carriage slide away from the yellow one?
-- Ask: What small thing did Lakshmi notice that Thatha missed?
+- Ask: What small thing did Lakshmi see that Thatha didn't?
 - Ask: How did Lakshmi find out which face of the first magnet was north?
-- Ask: Why did pushing away tell Thatha more than sticking did?
-- Ask: When the magnet broke, Thatha expected a north half and a south half. What did Lakshmi find instead?
+- Ask: Why did she keep the compass far away from the magnet?
+- Ask: Thatha expected a north half and a south half. What did Lakshmi find?
 
 ## Games
 ### g1 · North and South Tag (15 min)
-- **rules:** Play with 2 to 6 players. Each player tapes an N badge on their front and an S badge on their back. One player is also the caller.; Players walk slowly around the room. No running.; About every 20 seconds, the caller says 'Freeze'. Each player stands still and looks at the nearest player who is not in their chain. Say out loud which poles face each other.; If an N faces an S, you attract: hold each other's shoulders and walk on together as one long magnet. In a chain, only the front player's N and the last player's S can meet someone new.; If an N faces an N, or an S faces an S, you repel. Then one side turns round on the spot, as a magnet that is free to turn does. The single player turns, or the shorter chain. If the chains are equal, the younger player turns. Then you attract.; The game ends when everyone is in one chain. With only 2 players, play three rounds from opposite corners of the room, and say aloud which poles met before you join.
+- **rules:** We want everybody to end up in one long chain. Two to six people can play. Each player has an N badge on the front and an S badge on the back. One of them also calls out "Freeze".; Everybody walks slowly round the room. No running.; After about 20 seconds the caller says "Freeze", and everybody stands still. Look at the nearest player who isn't in your chain. Which badges face each other? If somebody stands sideways to you, the badge that's turned more towards the other player counts. Say it out loud.; If an N faces an S, you attract. The one behind puts their hands on the shoulders of the one in front, and you walk on together as one longer magnet. In a chain, only the N at the very front and the S at the very back are free to join somebody.; If an N faces an N, or an S faces an S, you repel. Now one side turns until its other badge is in front, just as the free magnet did in Magnet Boats. A single player turns, or the shorter chain walks round in a curve. If both are equally long, the younger front player's side turns. Now an N faces an S, so you join.; The game is over when everybody is in one chain. If only two of you are playing, play three rounds, start from opposite corners, and say each time which badges met.
 - **Printable cards: Pole badges: print, cut out and tape on (6 N and 6 S):** N badge, red, for the front of player 1's T-shirt; N badge, red, for the front of player 2's T-shirt; N badge, red, for the front of player 3's T-shirt; N badge, red, for the front of player 4's T-shirt; N badge, red, for the front of player 5's T-shirt; N badge, red, for the front of player 6's T-shirt; S badge, blue, for the back of player 1's T-shirt; S badge, blue, for the back of player 2's T-shirt; S badge, blue, for the back of player 3's T-shirt; S badge, blue, for the back of player 4's T-shirt; S badge, blue, for the back of player 5's T-shirt; S badge, blue, for the back of player 6's T-shirt
 - **s1 (3 min)**  
-  *Parent does:* 1. Tape an N badge on each player's front and an S badge on their back. 2. Clear a space and push chairs aside.  
-  *Parent says:* You are each a magnet. Your front is your north pole and your back is your south pole.  
-  *Child mode:* You are a magnet now. Your front is north. Your back is south.
+  *Parent does:* 1. Tape an N badge on each player's chest and an S badge on their back. 2. Push the chairs aside.  
+  *Parent says:* You're all magnets now. Your front is your north pole and your back is your south pole.  
+  *Know this first:* A magnet has a north pole, N, at one end and a south pole, S, at the other. N and S attract, which means they pull each other. N and N repel, which means they push each other away, and S and S do too.  
+  *Child mode:* Tape an N on your chest, and let somebody tape an S on your back. Now you're a magnet. Your front is your north pole and your back is your south pole.
 - **s2 (9 min)**  
-  *Parent does:* 1. Everyone walks slowly. 2. The caller says 'Freeze' every 20 seconds. 3. Each player or chain looks at the nearest other player and says which poles face each other. 4. If the poles are unlike, join. If they are like, one side turns round on the spot, and you join.  
-  *Parent says:* Freeze! Look at the nearest magnet. Which of your poles face each other? Do they attract or repel?  
-  *Child mode:* Walk slowly. When you hear 'Freeze', look at the nearest player. If your front faces their back, hold their shoulders and join. If you face front to front, or back to back, you repel. One of you turns round on the spot. Then you join.
-  - Note: Front to back is N meeting S, so they join into a longer magnet, still with N at the front and S at the back. Front to front is N meeting N, and back to back is S meeting S, so they repel. Turning round is what a free magnet does in the Magnet Boats experiment.
+  *Parent does:* 1. Everybody walks slowly. 2. After about 20 seconds the caller says "Freeze". 3. Each player or chain looks at the nearest one and says which badges face each other. 4. N and S join. If the badges are the same, one side turns first and then they join.  
+  *Parent says:* Freeze! Who is nearest to you? Which badges face each other? Do they attract or repel?  
+  *Child mode:* Walk slowly. When you hear "Freeze", stand still and look at the player who is nearest. If somebody stands sideways to you, the badge that's turned more towards the other player counts. If your front faces their back, that's N and S, so you attract. Put your hands on their shoulders and walk on together. If you stand front to front, or back to back, you repel. Then one of you turns, and after that you can join.
+  - Note: When two join front to back, they make a longer magnet that still has N at the front and S at the back. In between, each N is next to an S, as inside a real magnet.
 - **s3 (3 min)**  
-  *Parent does:* When everyone is in one chain, stand still and ask where the chain's north and south poles are.  
-  *Parent says:* Our whole chain is now one long magnet. Where is its north pole? Where is its south pole?  
-  *Child mode:* You are one long magnet now. Point to its north end and its south end.
-  - Check: Five players join front to back. The chain has a north pole at the front. What is at the very back? → **A south pole**
+  *Parent does:* When everybody is in one chain, stand still and look for the chain's two poles.  
+  *Parent says:* Now we're one long magnet. Where is its north pole, and where is its south pole?  
+  *Child mode:* Now you're all one long magnet. Where is its N pole? Where is its S pole? Point to them. And what about all the badges in the middle?
+  - Check: Five players are joined front to back. There's a north pole at the front of the chain. What is at the very back? → **A south pole**
 ### g2 · Pole Dominoes (15 min)
-- **rules:** Shuffle the cards and give each player 5. Put the rest face down as a pile. Turn over cards from the pile until you get a pole card, and lay it in the middle. Shuffle any Iron cards you turned over back into the pile.; On your turn, add one card at either end of the chain. The half of your card that touches the chain must be unlike the end it touches: N next to S, or S next to N. You may turn the card round to make it fit. Say the rule out loud: unlike poles attract.; If you cannot play, take one card from the pile. Play it at once if it fits. If it does not fit, your turn ends. If the pile is empty, you pass.; An Iron card has no poles and is attracted by both, so you can put it on any end. But it has no pole for the next card to meet, so that end of the chain is closed.; The first player with no cards left wins. If nobody can play and the pile is empty, the player with the fewest cards wins.; Playing alone: deal yourself 5 cards and play as above. Count the cards in your chain when you are stuck and the pile is empty. Try to beat your score.
+- **rules:** The first player who has no cards left wins. Shuffle the cards and give each player 5. Put the rest face down in a pile. Turn over cards from the pile until you get one that isn't Iron, and lay it in the middle. Shuffle the Iron cards that you turned over back into the pile.; The two halves of a card are the ends of two different magnets, lying side by side. So a card can show N and N, though no real magnet has two norths.; On your turn, put one card at either end of the row. The half that touches the row must be different from the half that it touches: N next to S, or S next to N. You may swap the two ends of your card to make it fit. Say the rule out loud: unlike poles attract.; If no card of yours fits, take one from the pile. If that one fits, play it at once. If it doesn't, your turn is over. When the pile is empty and nothing fits, you pass.; Both poles pull iron, so you can put an Iron card at any end. But plain iron has no N or S of its own to show to the next card, so that end of the row is closed. If both ends are closed, the game is over, and the player with the fewest cards wins.; If nobody can play and the pile is empty, the player with the fewest cards wins. If you're playing alone, give yourself 5 cards and play until you're stuck. Count the cards in the row, and try to make a longer one next time.
 - **Printable cards: 28 pole cards to cut out:** N | N: two north ends; N | N: two north ends; N | N: two north ends; N | N: two north ends; N | N: two north ends; N | N: two north ends; N | N: two north ends; N | N: two north ends; S | S: two south ends; S | S: two south ends; S | S: two south ends; S | S: two south ends; S | S: two south ends; S | S: two south ends; S | S: two south ends; S | S: two south ends; N | S: a north end and a south end; N | S: a north end and a south end; N | S: a north end and a south end; N | S: a north end and a south end; N | S: a north end and a south end; N | S: a north end and a south end; N | S: a north end and a south end; N | S: a north end and a south end; IRON: a grey nail with no poles; IRON: a grey nail with no poles; IRON: a grey nail with no poles; IRON: a grey nail with no poles
 - **s1 (3 min)**  
-  *Parent does:* 1. Cut out the 28 cards. 2. Shuffle and deal 5 to each player. 3. Lay one pole card in the middle.  
-  *Parent says:* Each half of a card is the end of a magnet. A card goes next to the chain only where a north meets a south.  
-  *Child mode:* Each half of a card is a magnet end. You can join cards where N meets S.
+  *Parent does:* 1. Cut out the 28 cards. 2. Shuffle them and give each player 5. 3. Lay one card with poles in the middle.  
+  *Parent says:* Every half of a card is the end of a magnet. An N may only lie next to an S.  
+  *Know this first:* Every magnet has a north pole, N, and a south pole, S. N and S are unlike poles, which means different ones, and they attract: they pull each other. Two of the same kind repel: they push each other away. Plain iron isn't a magnet, but both poles pull it.  
+  *Child mode:* Cut out the cards, shuffle them, and give everybody 5. Lay one card in the middle, but not an Iron one. Each half of a card is the end of a magnet, N or S. You want to get rid of all your cards, and you can put one down only where an N meets an S.
 - **s2 (10 min)**  
-  *Parent does:* Take turns adding cards. Say the rule out loud each time.  
-  *Parent says:* Which end can you join? Say why.  
-  *Child mode:* Add a card where N meets S. Say the rule out loud: unlike poles attract.
-  - Note: If a player is stuck, ask: which pole is at each end of the chain? Which half of your card would touch it? Cards with two matching ends, N | N or S | S, fit only one kind of end. N | S fits both.
+  *Parent does:* Take turns. Each time, the player says the rule.  
+  *Parent says:* Which end of the row can you join, and why?  
+  *Child mode:* When it's your turn, look at the two ends of the row. Put a card there so that an N touches an S, and say out loud: unlike poles attract. Nothing fits? Take a card from the pile.
+  - Note: If somebody is stuck, ask: which pole is at each end of the row, and which half of your card would touch it? N and N, or S and S, fits only one kind of end. A card with N and S fits both, because you can swap its ends.
 - **s3 (2 min)**  
-  *Parent does:* End by asking about the Iron card.  
-  *Parent says:* The Iron card joins any pole, but nothing can join after it.  
-  *Child mode:* Think about why the Iron card fits at either end.
-  - Check: Why can the Iron card join a north pole or a south pole? → **Iron is attracted by both poles**
+  *Parent does:* At the end, talk about the Iron card.  
+  *Parent says:* Why does the Iron card fit everywhere?  
+  *Child mode:* The Iron card fits at an N and also at an S. Why? And why can't anybody join a card after it?
+  - Check: Why can the Iron card go next to a north pole and next to a south pole? → **Both poles pull iron**
 
 ## Experiments
 ### e1 · Magnet Boats: what does a pushed-away magnet do? (35 min)
 - **question:** When two floating magnets repel each other, do they stay apart?
-- **predict:** Guess first. Float two magnets with their north poles facing each other, and let go. Will they stay apart, drift away, or end up stuck together? Why do you think so?
-- **fair test:** Use the same two magnets, the same lids and the same tub every time. In the gap test, start each try 15 cm away and move in at the same slow speed. In the let-go test, start each try with the magnets 10 cm apart, and let go gently without pushing. Only change which poles face each other. Do each pairing 3 times, because one try can be a fluke. Switch off the fan, because moving air pushes the lids.
-- **safety:** Keep magnets away from phones, bank cards and small children, who may swallow them.
-- **record:** Fill in the table for each try. Leave the gap column blank for S to S, because you do not do the gap test for S to S, only the let-go test. Then show what the two boats did after you let go: draw three pictures, take three photos, or tell it to your grown-up.
+- **predict:** Guess first. We let two magnets float with their north poles facing each other, and we know that they push each other away. Will they stay apart, drift to the sides, or do something else? Why do you think so?
+- **fair test:** Use the same two magnets, the same lids and the same tub every time, so that only one thing changes: which poles face each other. In the gap test, always begin 15 cm away and come closer equally slowly. In the let-go test, always begin 5 cm apart and let go without pushing. Do each one 3 times, because something odd can happen once. Switch off the fan, because moving air pushes the lids.
+- **safety:** Magnets never go in the mouth. If someone swallows two, they can pull each other through the walls of the gut and make a hole, so small ones are kept away from little children. If someone has swallowed even one, or you only think so, go to a hospital at once. Keep magnets away from phones and bank cards too. Wipe up spilled water, so that nobody slips.
+- **record:** Fill in one row of the table for each try. In the let-go tests there's no gap to measure, so put a dash there. Then show what the two boats did after you let go: draw three pictures, take three photos, or tell your grown-up.
 - **results table:** Poles facing | Try | Gap when the boat first moved (cm) | What happened after you let go
 - **s1 (5 min)**  
-  *Parent does:* 1. Switch off the fan. 2. Fill the tub with water nearly to the top. 3. Lay one magnet in the middle of a lid. 4. Float the lid in the middle of the tub. 5. Wait about a minute until it stops turning.  
-  *Parent says:* A magnet that can turn freely settles pointing north and south. Let's see which end turns north.  
-  *Child mode:* Watch the lid turn. Where does it stop?
-  - Note: Keep the tub a metre from the fridge, the gas cylinder and steel almirahs, because iron nearby can turn the magnet. A full tub stops the lid from hitting the sides. The turning is slow. If the lid drifts to the edge, nudge it back with a pencil.
+  *Parent does:* 1. Switch off the fan. 2. Fill the plastic tub with water nearly to the top. 3. Lay one magnet in the middle of a lid. 4. Float the lid in the middle of the tub. 5. Wait about a minute, until it has stopped turning.  
+  *Parent says:* Nobody is holding the magnet now. Let's wait and see where it stops.  
+  *Know this first:* A magnet on a table can't turn, because the table rubs against it and holds it back. On water there's almost nothing to hold it, so even a very weak pull can turn it. That's why we give the magnet a boat. We use plastic, not steel, because a magnet would pull at a steel tub.  
+  *Child mode:* Fill the plastic tub with water, nearly to the top. Lay one magnet in the middle of a plastic lid and float the lid in the middle of the tub. Wait for about a minute, until it stops turning. Where do its two ends point? Push the lid so that it points somewhere else, and wait again. Does it come back?
+  - Note: Keep the tub a metre from the fridge, the gas cylinder and steel cupboards, because the magnet feels iron that is near. A full tub stops the lid from sticking to the side. The turning is slow. If the lid drifts to the edge, push it back to the middle with a pencil.
 - **s2 (4 min)**  
-  *Parent does:* 1. Check north with the phone compass, held at arm's length from the magnet. 2. Label the end pointing north 'N' and the other end 'S'. 3. Label the second magnet: hold its ends near the floating magnet's N end. Mark the end that is pushed away N, and the other end S.  
-  *Parent says:* The end pointing north is the north pole. Now let's use it to find the north pole of the other magnet.  
-  *Child mode:* Write N on the end that points north, and S on the other end. Then label the second magnet.
-  - Ask: How can you tell which end of the second magnet is north? (good: The end that pushes the floating N end away is north.; North repels north.)
-  - Note: A phone held right next to a magnet gives a wrong reading, so keep it an arm's length away. If your magnets are already marked, check that the marks are right.
+  *Parent does:* 1. Find north with the phone compass, at least an arm's length from the magnets. 2. On the floating magnet, stick a label N on the end that points north and S on the other end. 3. Hold one end of the second magnet near the floating N end. If the N end is pushed away, that end is N too. If it's pulled, that end is S. Label both ends.  
+  *Parent says:* This end points north, so it's the north pole. Now it can help us with the other magnet.  
+  *Know this first:* The end that points north is called the north pole of the magnet, and we write N on it. The other end points south and is called the south pole, S. Two north poles push each other away, and a north pole and a south pole pull each other. So once you know the poles of one magnet, it can show you the poles of the other.  
+  *Child mode:* Find out with the compass which way north is. Stand an arm's length away, because the magnet pulls at the compass too. Stick an N on the end of the floating magnet that points north, and an S on its other end. Now hold one end of the second magnet near the floating N. Does the N get pushed away? Then your end is N too. Does it get pulled? Then your end is S. Label both ends.
+  - Ask: How did the first magnet tell you which end of the second one is north? (good: The end that pushed the floating N away is north.; Two north poles push each other away.)
+  - Note: If your magnets already have marks, check them like this. Marks are sometimes wrong, and a strong magnet can even change a weak one.
 - **s3 (8 min)**  
-  *Parent does:* 1. Let the floating magnet settle. 2. Hold the second magnet's S end 15 cm from the floating N end. 3. Move it closer slowly, about 1 cm every 2 seconds. Hold a ruler just above the water, beside the two magnets. 4. Stop when the boat first moves, and read the gap between the two ends. 5. Do it 3 times, then repeat with N facing N.  
-  *Parent says:* Let's find out how close a magnet must come before the boat feels its force. First south to north, then north to north.  
-  *Child mode:* Move your magnet closer, very slowly. Stop the moment the boat moves. Read the gap on the ruler.
-  - Note: Water lets the boat move with very little force, so it often moves at 5 to 10 cm with school bar magnets. Your numbers will be different. With N facing N, the boat often turns as well as moving away. Write down what you see.
+  *Parent does:* 1. Wait until the floating magnet is still. 2. Stand on the side its N end points to. Hold the second magnet just above the water, with its S end 15 cm from the floating N end. 3. Move it closer, about 1 cm while you count slowly to two. Another person holds the ruler above the water. 4. Stop when the boat first moves, and read the gap between the two ends. 5. Take the magnet far away, let the boat settle, and do it again, 3 times in all. 6. Then do it 3 times with your N end in front.  
+  *Parent says:* Let's see how close your magnet must come before the boat notices it. First your S to its N, and then N to N.  
+  *Know this first:* You can feel a magnet's pull or push only when you come near. With this test you find out how near. We measure the gap, which is the empty space between the two ends that face each other. We begin 15 centimetres away only because most school magnets can't move the boat from there, so you see the moment when it begins. We do it three times, because one try can go wrong, and the middle one of the three numbers is the fairest.  
+  *Child mode:* Wait until the boat is still. Hold your magnet just above the water with its S end pointing at the boat's N end, 15 centimetres away. Move it closer very slowly, 1 centimetre while you count to two. Stop at once when the boat moves, and read on the ruler how big the gap is. Take your magnet away, let the boat get still, and do it again, three times in all. Then do the same with your N end in front.
+  - Note: School magnets often move the boat at about 5 to 10 cm, and yours may be different. If the boat already moves at 15 cm, begin further away. With N facing N, the boat often turns as well as moving away. Write that down too.
 - **s4 (3 min)**  
-  *Parent does:* Before the let-go test, ask your child for a guess and a reason. Write it down.  
-  *Parent says:* Next we float both magnets, north facing north, 10 cm apart, and let go.  
-  *Child mode:* Make your guess before you see it.
-  - Ask: What do you think the boats will do, and why? (good: Push apart, because like poles repel.; Any guess with a reason is good. The test will tell us.)
+  *Parent does:* Before you let the boats go, ask your child what will happen and why, and write it down.  
+  *Parent says:* Now both magnets get a boat. We hold them with N facing N and then let go. What will they do?  
+  *Child mode:* Soon you'll put the second magnet on a boat too, hold the two boats with N facing N, and let go. N and N push each other away, you know that. But what will the boats do after that? Say or write your guess, and say why.
+  - Ask: What do you think the boats will do, and why? (good: They'll stay apart, because N and N push.; Any guess with a reason is a good one. The boats will show us.)
 - **s5 (8 min)**  
-  *Parent does:* 1. Put the second magnet on the other lid. 2. Hold both lids still, 10 cm apart, north ends facing. 3. Let go gently at the same time. 4. Watch for 1 minute. 5. Do it 3 times, then 3 times with S facing S.  
-  *Parent says:* Let go gently, without pushing. Just watch.  
-  *Child mode:* Hold both boats still, north facing north. Let go gently and watch for one minute.
-  - Note: The lids usually push apart, turn, and then drift back together and bump. Sometimes they end up side by side, pointing opposite ways. That is also north facing south. If the boats drift apart and stop, gently nudge one a little closer.
-  - Check: Two magnet boats start with their north poles facing. What usually happens after you let go? → **They push apart, one turns round, and they stick together**
+  *Parent does:* 1. Put the second magnet on the other lid and float it. 2. Hold both lids still, with the two N ends facing each other, 5 cm apart. 3. Let go of both at the same moment, without pushing. 4. Watch for a minute. 5. Do it 3 times, and then 3 times with S facing S.  
+  *Parent says:* Let go of both at the same time, and don't push. Then we only watch.  
+  *Know this first:* Why 5 centimetres? In the gap test the boat began to move at about that distance, so from there the magnets can feel each other. If your boat moved only when you were closer, begin at that distance instead. What matters is that it's the same every time.  
+  *Child mode:* Put the second magnet on the other lid. Hold both boats still, with N facing N and 5 centimetres between the two ends. Let go of both at the same moment, without pushing, and watch for one minute. Do it three times. Then do it three times with S facing S.
+  - Note: Usually the lids push apart, turn, and then come together. Sometimes they end up side by side, pointing in opposite directions, and then too each N lies next to an S. If the boats drift far apart and stop, push one a little closer with a pencil and watch again.
+  - Check: Two boats start with their north poles facing each other, and you let go. What do they usually do? → **They push apart, one of them turns, and they stick together**
 - **s6 (7 min)**  
-  *Parent does:* 1. Look at the table together. 2. Ask your child what the boats did each time. 3. Then ask the question below, and explain the rule.  
-  *Parent says:* Look at the table. What did the boats do every time?  
-  *Child mode:* Look at the table. Tell your grown-up what the boats did each time.
-  - Ask: Why did the boats end up together, even when they started north facing north? (good: The magnet turned round until south faced north, and unlike poles attract.; Repelling pushes and twists the magnet, so it turns.)
-  - Think: The boats pushed apart only for a moment. What does that tell you about magnets that are free to turn?
+  *Parent does:* 1. Look at the table together. 2. Ask what the boats did each time. 3. Then ask the question below and talk about it.  
+  *Parent says:* Look at all your tries. What did the boats do again and again?  
+  *Child mode:* Look at your table and your pictures. What did the boats do almost every time after you let go? Look at the letters on the two ends that touch now. Which poles are they?
+  - Ask: Why did the boats come together, when they had started N facing N? (good: One boat turned until its S faced the other one's N, and those pull each other.; Nobody was holding it, so the push could turn it.)
+  - Think: The boats pushed each other away for only a moment. What would you have to do to make them stay apart?
 ### e2 · The Bumpy Slide: how many poles does a fridge magnet have? (20 min)
-- **problem:** When you slide one flat magnet over another, you feel bumps. Each bump is where the two faces switch from attracting to repelling. So the bumps let you count poles that you cannot see. In this experiment, you count them.
-- **question:** Does a bendy fridge magnet have just one north pole and one south pole, like a bar magnet?
-- **predict:** Guess first. Press two bendy fridge magnets face to face and slide one along. Will it slide smoothly, or will you feel bumps? Why do you think so?
-- **fair test:** Slide the same two magnets across the same distance, 5 cm, at the same slow speed, with their edges lined up. Only change the direction: along the length, then across the width. Count the bumps 3 times each way.
-- **safety:** A grown-up does the cutting with the scissors.
-- **record:** Fill in the table. Draw the magnetic side of a fridge magnet with the stripes you think are there, or tell your grown-up how many stripes you think fit in 5 cm.
+- **problem:** You can't see a magnet's poles, and on a fridge magnet nobody has marked them. But another magnet can feel them. Where an N lies on an S, the two hold on to each other, and where an N lies on an N, they push. So if you slide one magnet over the other, your fingers can tell you which poles are going past each other.
+- **question:** Does a bendy fridge magnet have one north pole and one south pole, like a bar magnet?
+- **predict:** Guess first. You lay two bendy fridge magnets on each other, dark side on dark side, and slide the top one along. What will your fingers feel? Will it be the same in every direction? Why do you think so?
+- **fair test:** Use the same two magnets, slide the same distance (5 cm) and go equally slowly every time. Only the direction changes: first along the long side, then along the short side. Count 3 times in each direction, because it's easy to miss one.
+- **safety:** A grown-up does the cutting. Magnets never go in the mouth. If someone swallows two, they can pull each other through the walls of the gut and make a hole, so small ones are kept away from little children. If someone has swallowed even one, or you only think so, go to a hospital at once. Keep magnets away from phones and bank cards too.
+- **record:** Fill in the table. Then draw the dark side of a fridge magnet, and draw where you think its poles are.
 - **results table:** Direction of the slide | Bumps in 5 cm, try 1 | Try 2 | Try 3
 - **s1 (4 min)**  
-  *Parent does:* 1. Put one magnet magnetic side up on the table. 2. Lay the other on top, magnetic side down.  
-  *Parent says:* The magnetic side of each magnet is the side that holds to the fridge. Let's put the two magnetic sides together.  
-  *Child mode:* Lay the two magnets flat, with the two magnetic sides touching.
-  - Note: The magnetic side is the plain brown or black side, without the picture. If the two will not stay together, one is upside down.
+  *Parent does:* 1. Put one magnet on the table with the dark side up. 2. Lay the other one on it with the dark side down. 3. Let both lie the same way, with their long sides together.  
+  *Parent says:* Which side sticks to the fridge? Let's put those two sides together.  
+  *Know this first:* A bendy fridge magnet has a picture on one side. The other side is plain and dark, and that's the side that sticks to the fridge. We call it the magnetic side.  
+  *Child mode:* Find the side of each magnet that sticks to the fridge. It's the plain, dark one. Lay one magnet on the table with the dark side up. Lay the other one on top with the dark side down, so that the long sides of both lie together.
+  - Note: If the two don't hold at all, one of them has its picture side in the middle.
 - **s2 (6 min)**  
-  *Parent does:* 1. Slide the top magnet slowly along its length for 5 cm, then across its width for 5 cm. 2. Count the bumps you feel each way. 3. Do each direction 3 times.  
-  *Parent says:* Slide slowly and feel with your fingers. Does it slide smoothly, or does it bump? Count every bump.  
-  *Child mode:* Slide the top magnet slowly. Feel it. Count the bumps. Now turn it and slide the other way.
-  - Note: In one direction it usually slides smoothly, and in the other it bumps, often 10 to 20 times in 5 cm. If you feel bumps both ways, turn the top magnet a little until one way is smooth.
-  - Check: When you slide two fridge magnets face to face one way, you feel many bumps. What does each bump show? → **The magnet crossing from a stripe that attracts to one that repels**
+  *Parent does:* 1. Slide the top magnet slowly along the long side for 5 cm, then along the short side for 5 cm. 2. If you feel bumps, count them. 3. Do each direction 3 times. 4. If you feel no bumps in either direction, give the top magnet a quarter turn and try both directions again.  
+  *Parent says:* Slide it slowly and feel with your fingertips. Is it smooth, or does it bump?  
+  *Know this first:* Every magnet has north poles and south poles. A north pole (N) and a south pole (S) pull each other, and two poles of the same kind push each other away. So while you slide, a place that holds tight means that N lies over S. A place that pushes up means that N lies over N, or S over S.  
+  *Child mode:* Put the ruler next to the magnets. Slide the top magnet slowly along the long side for 5 centimetres, and feel with your fingertips. Is it smooth, or does it bump? If it bumps, count the bumps. Then slide it along the short side for 5 centimetres. Do each direction three times. If it's smooth in both directions, give the top magnet a quarter turn, like the hand of a clock going from 12 to 3, and try again.
+  - Note: In one direction it's usually smooth, and in the other it bumps, often about 8 to 15 times in 5 cm. Which direction bumps depends on how the magnet was cut. If it's smooth both ways, the hidden stripes of the two magnets lie across each other, and a quarter turn of the top one puts that right.
+  - Check: You slide one fridge magnet over the other and feel bump, bump, bump. What makes the bumps? → **Poles going past each other: they hold, then push, then hold again**
 - **s3 (4 min)**  
-  *Parent does:* 1. Try the printed sides together. 2. Try the paper clip on the printed side, then on the magnetic side.  
-  *Parent says:* Does the printed side of the magnet attract anything?  
-  *Child mode:* Which side holds the paper clip better, the printed side or the magnetic side?
-  - Note: The printed side hardly attracts anything. The stripes of poles are on the magnetic face only. The paper clip clings to that side. It hardly clings to the printed side.
+  *Parent does:* 1. Lay the two picture sides together and slide again. 2. Hold the paper clip to the picture side, and then to the dark side.  
+  *Parent says:* Is the picture side a magnet too?  
+  *Child mode:* Now lay the two picture sides together and slide. Do you feel anything? Then hold a steel paper clip to the picture side, and after that to the dark side. Which side holds it better?
+  - Note: The picture side hardly holds anything, because the stripes are made so that nearly all the force comes out on the dark side. The dark side holds the clip.
 - **s4 (6 min) · grown-up needed**  
-  *Parent does:* 1. A grown-up cuts a thin strip, about 1 cm wide, off one magnet. 2. Test the strip on the fridge. 3. Ask the question below.  
-  *Parent says:* If we cut a strip off, will it still be a magnet? Let's see.  
-  *Child mode:* Watch the strip being cut. Hold it to the fridge. Does it stick?
-  - Ask: How many poles do you think the fridge magnet has? (good: Many: one for each bump, in stripes.; More than two, because it bumped many times.)
-  - Think: The stripes of poles are only on the magnetic face. Which side sticks to a fridge?
+  *Parent does:* 1. A grown-up cuts a strip about 1 cm wide off one magnet. 2. Test the strip on the fridge, and then the big piece. 3. Ask the question below.  
+  *Parent says:* If we cut a strip off, will it still be a magnet?  
+  *Know this first:* If you cut any magnet, each piece has its own north poles and south poles, so each piece is a magnet again. This magnet is soft, like thick rubber, so scissors can cut it. Hard magnets must never be cut or broken, because sharp bits fly off.  
+  *Child mode:* Say what you think first: will a thin strip still stick to the fridge? Now a grown-up cuts a strip off one magnet, about as wide as your finger. Hold the strip to the fridge, and then the big piece.
+  - Ask: How many poles do you think there are on the whole fridge magnet? (good: Many, because it bumped again and again. Each bump is one N stripe and one S stripe.; More than two. A bar magnet wouldn't bump like that.)
+  - Think: Your magnet bumped in one direction and not in the other. How must the poles lie on the dark side for that to happen?
 
 ## Activities
 ### a1 · The Push You Can Feel (10 min)
-- **safety:** Keep magnets away from phones, bank cards and small children.
-- **record:** Tell your grown-up which way round the magnets were when they pulled and when they pushed, or draw them with arrows.
+- **safety:** Magnets never go in the mouth. If someone swallows two, they can pull each other through the walls of the gut and make a hole, so small ones are kept away from little children. If someone has swallowed even one, or you only think so, go to a hospital at once. Keep magnets away from phones and bank cards too.
+- **record:** Tell your grown-up, or draw with arrows, how you held the magnets when they pulled and how you held them when they pushed.
 - **s1 (4 min)**  
-  *Parent does:* 1. Give your child a magnet in each hand. 2. Ask them to bring the ends slowly together. 3. Then turn one magnet round and try again.  
-  *Parent says:* Bring the ends together slowly. Now turn one round and try again.  
-  *Child mode:* Feel what the magnets do each time.
-  - Ask: What did you feel the two times? (good: One way they pulled together, the other way they pushed apart.; A push I could feel, with nothing touching.)
+  *Parent does:* 1. Give your child one magnet for each hand, held near the middle. 2. Let them bring two ends slowly together. 3. Then let them swap the ends of one magnet and do it again.  
+  *Parent says:* Bring the two ends together very slowly, and stop when you feel something. Now swap the ends of one magnet and try again.  
+  *Know this first:* A magnet is a thing that pulls iron and steel to it, and it does something to other magnets too. Yours are called bar magnets, because they're shaped like a bar, a short straight stick. Their two long ends are the parts that matter here.  
+  *Child mode:* Hold one bar magnet in each hand, near its middle. Bring an end of one slowly towards an end of the other, and stop when you feel something. Then swap the ends of one magnet, so that the end that was near is now far away, and do it again. What did you feel each time?
+  - Ask: What did you feel the first time, and what did you feel after you swapped the ends? (good: One time they pulled together, and the other time they pushed apart.; I felt a push, but nothing was touching.)
+  - Note: One time the magnets pull together, and the other time they push apart. If your child feels nothing, the magnets are still too far apart. School magnets need to be about 1 to 3 centimetres from each other. Mind the fingers when they snap together.
 - **s2 (4 min)**  
-  *Parent does:* 1. Lay one magnet on the table. 2. Push the other magnet towards it, end to end, without touching. 3. Try to chase it to the edge of the table.  
-  *Parent says:* Can you move the magnet on the table without touching it? Which way round must you hold yours?  
-  *Child mode:* Lay one magnet down. Can you chase it with the other one? No touching!
-  - Note: The magnet on the table often spins round and jumps onto the one in your child's hand. That is fine. It is exactly what the Magnet Boats experiment looks at.
+  *Parent does:* 1. Lay one magnet on the table. 2. Your child slides the other one towards it on the table, end to end, without touching it. 3. See if they can move it all the way to the edge of the table.  
+  *Parent says:* Can you move the magnet on the table without touching it? Which end of your magnet must go in front?  
+  *Know this first:* One end of your magnet pulls the end of the magnet on the table, and the other end pushes it. To make it run away, you need the end that pushes.  
+  *Child mode:* Lay one magnet on the table. Slide the other one slowly towards it, end to end. Can you make it run away from you, all the way to the edge of the table, without ever touching it? If it jumps onto your magnet, swap the ends of yours and try again.
+  - Note: The magnet on the table often spins and jumps onto the one in your child's hand. That isn't a mistake. The next experiment, Magnet Boats, looks at just that.
 - **s3 (2 min)**  
-  *Parent does:* Teach the three words: attract, repel, pole.  
-  *Parent says:* When magnets pull together, we say they attract. When they push apart, we say they repel. The ends, where the force is strongest, are called poles.  
-  *Child mode:* Pulling together is called attract. Pushing apart is called repel. The ends are called poles.
-  - Think: When you chased the magnet across the table, it often turned round. Why might it do that?
+  *Parent does:* Tell your child the three words, and let them show you each one with the magnets.  
+  *Parent says:* When magnets pull each other, we say they attract. When they push each other away, we say they repel. And the two ends, where a bar magnet is strongest, are called its poles.  
+  *Child mode:* Now you can give names to what you felt. When magnets pull each other together, they attract. When they push each other away, they repel. The two ends of a bar magnet, where it's strongest, are its poles. Show your grown-up "attract", then "repel", and then point to a pole.
+  - Think: When you chased the magnet across the table, it often turned and came to you. Why might it do that?
 ### a2 · Magnet or Plain Iron? The Wrapped Mystery (15 min)
-- **safety:** If you use a nail, a grown-up wraps it so the point is covered.
-- **record:** Write what each end of each parcel did with your N end and your S end.
+- **safety:** If you use a nail, a grown-up wraps it so that the point is covered. Magnets never go in the mouth. If someone swallows two, they can pull each other through the walls of the gut and make a hole, so small ones are kept away from little children. If someone has swallowed even one, or you only think so, go to a hospital at once. Keep magnets away from phones and bank cards too.
+- **record:** Draw a small table. For each end of each parcel, write what your N end did and what your S end did: pull or push.
 - **s1 (3 min) · grown-up needed**  
-  *Parent does:* Where your child cannot see, wrap one magnet and the steel bolt in newspaper, so both parcels look the same. Mark them A and B.  
-  *Parent says:* One of these parcels is a magnet. The other is plain steel. They look the same.  
-  *Child mode:* Use your own magnet to find which parcel hides the magnet.
+  *Parent does:* Where your child can't see it, wrap one magnet and the steel bolt in newspaper, so that the parcels look the same. Two layers of paper are enough, because the force gets weaker with every bit of gap. Write A on one and B on the other, and keep them 30 cm apart, or they'll jump together and give the secret away.  
+  *Parent says:* There's a magnet in one parcel, and plain steel in the other. You may use your own magnet, but you may not open them.  
+  *Child mode:* A grown-up hides a magnet in one parcel and a plain piece of steel in the other, and marks them A and B. You want to find out which one has the magnet in it. You may use your own magnet, but you may not open them. How would you do it?
 - **s2 (8 min)**  
-  *Parent does:* 1. Let your child test both ends of each parcel with the N end, then the S end, of their magnet. 2. Ask them to write what happens.  
-  *Parent says:* Try both ends of each parcel with your north pole, then your south pole. What happens each time?  
-  *Child mode:* Try your N end on each end of parcel A. Then your S end. Now parcel B. Write what happens.
-  - Check: Parcel A is attracted by your N end and by your S end. One end of parcel B is pushed away by your N end. Which parcel is the magnet? → **Parcel B, because it repelled**
+  *Parent does:* 1. Your child holds the parcel still on the table with one hand. 2. They bring their N end to one end of the parcel, and then their S end to the same place. 3. They do the same at the other end of the parcel, and then with the other parcel. 4. They write each result down.  
+  *Parent says:* Try your N end, and then your S end at the same place. Did it pull or push?  
+  *Know this first:* Every magnet has a north pole, N, and a south pole, S. N and S pull each other, but N pushes N away and S pushes S away. Plain steel is different: both poles pull it, and neither pushes it. So at each end of a parcel you need to try both ends of your magnet.  
+  *Child mode:* Hold parcel A still with one hand, so that it can't flip over. Bring the N end of your magnet slowly to one end of the parcel. Does it pull or push? Now try your S end at the same place. Do the same at the other end of the parcel. Write it all down, and then test parcel B.
+  - Note: If everything pulls, ask whether both ends of the magnet were tried at the same place. A parcel that isn't held still can flip and stick so fast that the push is missed.
+  - Check: Your N end pulls parcel A, and your S end pulls it too. But your N end pushes one end of parcel B away. Which one is the magnet? → **Parcel B, because it got pushed away**
 - **s3 (4 min)**  
-  *Parent does:* Unwrap the parcels and check.  
-  *Parent says:* Let's open the parcels and see if you were right.  
-  *Child mode:* Unwrap them. Were you right?
-  - Ask: Why can't sticking tell you which one is the magnet? (good: Plain steel sticks to both ends of a magnet too.; Only a magnet can repel.)
+  *Parent does:* Let your child say which parcel it is and why, and then open both.  
+  *Parent says:* Which one is the magnet, and how do you know? Then let's open them.  
+  *Child mode:* Say which parcel has the magnet in it, and say how you know. Now open them both. Were you right?
+  - Ask: Why wasn't it enough that a parcel stuck to your magnet? (good: Plain steel sticks too, to both ends.; Only a magnet can get pushed away.)
 ### a3 · Floating Rings on a Pencil (10 min)
-- **safety:** Ring magnets can snap together hard and pinch skin. Keep them away from small children.
-- **record:** Take a photo of your floating rings, or draw them. Mark each face N or S.
+- **safety:** Ring magnets can snap together hard and pinch your skin. Magnets never go in the mouth. If someone swallows two, they can pull each other through the walls of the gut and make a hole, so small ones are kept away from little children. If someone has swallowed even one, or you only think so, go to a hospital at once. Keep magnets away from phones and bank cards too.
+- **record:** Take a photo of the rings on the pencil, or draw them. Look at each place where two rings face each other, and write there if the two sides are the same kind of pole or two different kinds.
 - **s1 (4 min)**  
-  *Parent does:* 1. Stand the pencil in the dough. 2. Drop a ring on. 3. Drop the next ring on. If it sticks, take it off, flip it over, and drop it on again.  
-  *Parent says:* If the rings face like poles, they will repel. Let's make each ring float above the one below.  
-  *Child mode:* Make every ring float above the one below. If one sticks, flip it over.
+  *Parent does:* 1. Push the pencil upright into the dough. 2. Drop one ring onto it. 3. Drop the next ring on. If it sticks to the first, take it off, flip it over and drop it on again. 4. Do the same with the others.  
+  *Parent says:* If two sides of the same kind face each other, they push. Let's see if the rings can hold each other up.  
+  *Know this first:* A ring magnet has its two poles on its two flat sides. One flat side is a north pole and the other is a south pole. Two poles of the same kind push each other away, and two different ones pull each other. So if you flip a ring over, its other pole looks down.  
+  *Child mode:* Push the pencil upright into the lump of dough. Drop one ring onto it, and then a second one. Does the second one stick to the first? Then take it off, flip it over and drop it on again. We want every ring to stay in the air above the one below.
 - **s2 (4 min)**  
-  *Parent does:* 1. Press the top ring down and let go. 2. Then lift the top ring off the pencil and hold it above the others with your fingers.  
-  *Parent says:* Press the top ring down. What happens? Now lift it off and try to hold it floating without the pencil.  
-  *Child mode:* Feel the ring push back up. Then try to make it float with no pencil.
-  - Note: Without the pencil, the ring tips over and flips to stick, or slides off to one side. The pencil was stopping it from turning.
+  *Parent does:* 1. Press the top ring down with a finger and let go. 2. Then lift it off the pencil, hold it above the next ring and let your fingers go loose.  
+  *Parent says:* Press it down. What do you feel? Now take it off, and try to make it float without the pencil.  
+  *Child mode:* Press the top ring down with one finger, and let it go. What does it do? Now lift it right off. Take the pencil out of the way, hold the ring in your fingers above the others, and try to let it float there. Can you?
+  - Note: Without the pencil, the ring tips over and sticks, or it slips off to the side. There's no right way that your child has missed. It can't be done with magnets that keep still.
 - **s3 (2 min)**  
-  *Parent does:* Talk about what the pencil does.  
-  *Parent says:* The magnets did the pushing. The pencil did something too.  
-  *Child mode:* Think about the ring when you lifted it off.
-  - Ask: Why did the ring flip over without the pencil? (good: It turned round until it could attract.; The pencil stopped it turning.)
+  *Parent does:* Talk about what the pencil was doing.  
+  *Parent says:* The magnets did the pushing. So what was the pencil for?  
+  *Child mode:* The rings pushed each other up, with the pencil and without it. So what did the pencil do? Think of what the ring did when you let it go.
+  - Ask: Why did the ring fall or flip without the pencil? (good: It turned over, and then its other pole faced the ring below and got pulled.; The pencil kept it from turning and from slipping away.)
 ### a4 · Build the Magnet Inside (15 min)
-- **problem:** Inside a magnet, countless tiny magnets all point the same way. Each tiny magnet has its own north and south end. In this activity you lay out toothpicks as the tiny magnets. Then you cut the row in two, to see which poles appear.
-- **record:** Take a photo of your toothpick magnet before and after the cut, or draw it in your science notebook.
+- **problem:** You can't see the inside of a magnet. There are tiny magnets in there, far too many to count and far too small to see, and most of them point the same way. So we build a big, simple model of it. In our model one toothpick stands for one tiny magnet.
+- **safety:** Toothpicks are sharp. Keep them away from eyes and mouths.
+- **record:** Take a photo of your toothpick magnet before and after the cut, or draw both.
 - **s1 (6 min)**  
-  *Parent does:* 1. Mark a long box on the table with tape or string. 2. Fill it with 20 toothpicks, all pointing to the right.  
-  *Parent says:* Each toothpick is a tiny magnet. The pointed end is its north, the flat end is its south. Where do all the pointed ends come out?  
-  *Child mode:* Fill the box with toothpicks, all pointing right.
+  *Parent does:* 1. Colour one end of each toothpick red. 2. Mark a box on the table with string or tape, about 28 cm long and 8 cm wide. 3. Lay the toothpicks in 4 rows, one row above the other, with 4 toothpicks end to end in each row. All the red ends point to the right.  
+  *Parent says:* Each toothpick is a tiny magnet, and red is its north. Where in the box do you see red ends with nothing after them?  
+  *Know this first:* Every magnet has a north pole, N, and a south pole, S. That's true for the tiny magnets inside too. In our model the red end of a toothpick is its N, and the plain end is its S. We use 16 toothpicks only because that makes a neat box. In a real magnet there are more tiny magnets than anyone could ever count.  
+  *Child mode:* Colour one end of every toothpick red. Mark a long box on the table with string or tape, about 28 centimetres long and 8 centimetres wide. Lay the toothpicks in it in 4 rows, with 4 toothpicks end to end in each row, and with all the red ends pointing to the right. At which side of the box are there red ends with nothing after them? That side is the N pole of your big magnet.
+  - Note: A toothpick is about 6.5 centimetres long, so four of them in a row need about 26 centimetres. In the middle, each red end touches the plain end of the next toothpick. In a real magnet those two cancel each other.
 - **s2 (6 min)**  
-  *Parent does:* 1. Push the two halves of the toothpicks apart in the middle. 2. Lay a slip of paper marked N or S at the cut end of each half.  
-  *Parent says:* Now cut the magnet. Look at the toothpicks next to the cut. What poles do they make?  
-  *Child mode:* Pull the two halves apart. Put an N or S slip at each cut end.
-  - Check: Every toothpick points right, with the pointed end as north. Cut across the middle. Which pole appears on the left piece, at the cut? → **A north pole, because the pointed ends come out there**
+  *Parent does:* 1. Pull the left half (2 toothpicks in each row) away from the right half, so that there's a gap of a hand's width. 2. Look at the two sides of the gap. 3. Lay a slip marked N or S at each of them.  
+  *Parent says:* We've cut the magnet. Look at the toothpicks next to the gap. Which ends do you see on each side?  
+  *Know this first:* Where a red end (N) touches a plain end (S), the two cancel each other, and from outside you notice nothing. You notice a pole only where there's a whole side of ends with no neighbour. That's why the middle of a magnet seems to have no pole.  
+  *Child mode:* Now cut your magnet. Pull the left half away from the right half, with 2 toothpicks of each row on each side, until your hand fits in between. Look at the two sides of the gap. Where you see red ends, lay a slip with N. Where you see plain ends, lay a slip with S.
+  - Check: All the red ends point to the right, and red is N. You cut across the middle. Which pole is at the cut on the left piece? → **A north pole, because the red ends are there**
 - **s3 (3 min)**  
-  *Parent does:* Ask what would happen if you kept cutting.  
-  *Parent says:* What if we cut each half again, and again?  
-  *Child mode:* Split one half again. Does each new piece still have a pointed end and a flat end?
-  - Think: Is there a piece so small that it has only a north pole?
+  *Parent does:* Let your child pull one half apart again, so that each piece is one toothpick long.  
+  *Parent says:* What if we cut it again?  
+  *Child mode:* Pull one of the halves apart in the middle again. Now each piece is only one toothpick long. Does each piece still have a red side and a plain side?
+  - Think: Could you ever get a piece that has only a north pole? What would you have to do to a toothpick?
 
 ## Projects
 ### p1 · The Repel Racer (50 min, 2 days)
-- **safety:** A grown-up pushes the skewers through the bottle caps. Skewer points are sharp.
-- **record:** Take a photo of your car, or draw it. Write the time for each race and what made the car turn or stop.
-- **schedule:** day 1: Build the car and tape a magnet on top. Test it with the other magnet. (30 min); day 2: Build a track with books. Race the car along it by repelling, and time each try. (20 min)
-- **s1 (30 min) · grown-up needed**  
-  *Parent does:* 1. Push skewers through 2 straws for axles. 2. Fix a bottle cap on each end of each skewer. 3. Tape the straws under the matchbox. 4. Tape a bar magnet on top, N end at the back (use the N end you marked in Magnet Boats).  
-  *Parent says:* If the back of the car is a north pole, which pole of your hand magnet will push it away?  
-  *Child mode:* Build the car. Then find which end of your hand magnet pushes it.
-  - Note: The simplest car is a matchbox resting on two round pencils, which roll like logs. Bottle caps work better but need a grown-up to make holes.
-- **s2 (20 min)**  
-  *Parent does:* 1. Make a track 1 metre long with books for walls. 2. Push the car along by repelling, without touching. 3. Time three races with a phone timer.  
-  *Parent says:* Drive it from one end to the other without touching. What happens if you come too close or too fast?  
-  *Child mode:* Drive the car down the track with your magnet. No touching! Time it. Try three times.
-  - Note: The car often swings round and jumps onto the hand magnet, as the boats did in the Magnet Boats experiment. The book walls help stop it turning.
+- **safety:** A grown-up makes the holes in the bottle caps and pushes the skewers through, because the points are sharp. Cut the points off when the wheels are on. Magnets never go in the mouth. If someone swallows two, they can pull each other through the walls of the gut and make a hole, so small ones are kept away from little children. If someone has swallowed even one, or you only think so, go to a hospital at once. Keep magnets away from phones and bank cards too.
+- **record:** Take a photo of your car or draw it. Write down the time of each run, and what made the car turn or stop.
+- **schedule:** day 1: Build the car, tape a magnet on it, and find out which end of your other magnet pushes it. (30 min); day 2: Build a track with books. Drive the car along it three times and time each run. (20 min)
+- **s1 (18 min) · grown-up needed**  
+  *Parent does:* 1. Cut two pieces of straw as long as the box is wide. 2. Tape them under the box, one near the front and one near the back, straight across. 3. Push a skewer through each straw. 4. A grown-up makes a hole in the middle of each bottle cap and pushes one cap onto each end of each skewer. 5. Cut off the sharp ends. 6. Give the car a push. It should roll easily.  
+  *Parent says:* The sticks must turn inside the straws. Does your car roll when you push it a little?  
+  *Know this first:* The wheels must turn easily, because a magnet's push isn't very strong. So the stick that joins two wheels, which is called an axle, sits loosely inside a straw. The straw is taped to the car, and the axle turns inside it.  
+  *Child mode:* Cut two pieces of straw, each as long as your box is wide. Tape them straight across under the box, one near the front and one near the back. Push a skewer through each straw. Now a grown-up makes holes in the 4 bottle caps and pushes them onto the ends of the skewers, and cuts off the sharp points. Push the car with your finger. Does it roll easily?
+  - Note: If that's too much work, lay the box on two round pencils, which roll under it like logs. It works for short runs.
+- **s1b (12 min)**  
+  *Parent does:* 1. Tape one bar magnet along the top of the box, with its N end at the back. 2. Hold the other magnet at the same height behind the car, and try one end and then the other.  
+  *Parent says:* The back of the car is a north pole. Which end of your magnet will push it?  
+  *Know this first:* Every magnet has a north pole, N, and a south pole, S. Two poles of the same kind push each other away. So if the back of the car is an N, you can push it with another N, and if you hold an S behind it, the car comes to you.  
+  *Child mode:* Tape a bar magnet along the top of the car, with its N end at the back. (You found the N end in Magnet Boats.) Guess first which end of your other magnet will push the car away. Then hold it behind the car, just as high as the magnet on top, and try both ends.
+  - Note: If the car doesn't move, hold the magnet at the same height as the one on the car, and check that the wheels turn freely.
+- **s2a (8 min)**  
+  *Parent does:* 1. Lay two rows of books on a smooth floor or a long table, 1 metre long. 2. Leave just a little more space between them than the car is wide.  
+  *Parent says:* Why might our car need walls?  
+  *Child mode:* Build a road for your car, 1 metre long, with a row of books on each side. Make it only a little wider than the car. What do you think the walls are for?
+  - Note: A magnet that gets pushed tends to turn, and the car turns with it. Close walls stop that.
   - Wait: Come back tomorrow for the track and the races.
+- **s2 (12 min)**  
+  *Parent does:* 1. Put the car at the start. 2. Push it along with the other magnet without touching it. 3. Time three runs with a phone.  
+  *Parent says:* Drive it from one end to the other, and don't touch it. What happens if you come too close?  
+  *Child mode:* Put the car at the start of the road. Push it all the way to the end with your magnet, without touching it. Somebody takes the time. Do it three times. Do you get faster? What goes wrong when you hurry?
+  - Note: If there's room, the car swings and jumps onto the magnet in the hand, just like the boats in Magnet Boats. Then move the walls closer together.
 
 ## Challenges
 ### c1 · Make a Magnet Hover (30 min)
-- **problem:** Make one magnet float in the air above another magnet, using only repelling. It must not touch the other magnet.
-- **your turn:** Now invent your own way to stop the floating magnet from turning. Build it and time how long it hovers. Take a photo of it, or draw it.
-- **constraints:** Use magnets and things from home.; The floating magnet must hover with a gap you can slide a sheet of paper through.; It must stay for at least 10 seconds.
-- **general:** Put ring magnets on a pencil, so that like poles face each other. The pencil stops the top ring from turning.; Put bar magnets inside a clear plastic tube or tall glass that just fits them, so they cannot turn round.; Tie a thread to the floating magnet and tape the thread down, so it hovers but cannot flip.
-- **creative:** A toy called the Levitron floats a spinning top above a base magnet. The top spins very fast, and the spin stops it from flipping over. A spinning top on a table stays upright for the same reason.; Some trains, such as the one to Shanghai airport in China, float above their track on magnets. Electricity in those magnets is adjusted many times every second to keep the train steady.; Scientists have floated a magnet above a superconductor, a very cold material that pushes back on magnetic fields.
+- **problem:** Make one magnet float in the air above another one. Only a push from the other magnet may hold it up, so the two must not touch.
+- **safety:** Magnets never go in the mouth. If someone swallows two, they can pull each other through the walls of the gut and make a hole, so small ones are kept away from little children. If someone has swallowed even one, or you only think so, go to a hospital at once. Keep magnets away from phones and bank cards too.
+- **your turn:** Now find your own way to keep the floating magnet from turning over and slipping away. Build it, and measure how long it floats. Take a photo or draw it.
+- **constraints:** Use magnets and things you have at home.; There must be a real gap. A sheet of paper must slide through it.; It has to stay up for at least 10 seconds, so that we know it isn't just falling slowly.; No magnet goes near a mouth, and mind your fingers when two magnets snap together.
+- **general:** Put ring magnets on a pencil with like poles facing each other. The pencil keeps the ring from turning over and from slipping away.; Lay one bar magnet on some dough and hold the other right above it, N over N and S over S. Stick pencils upright into the dough all round, like a fence, close to the magnets. The upper one can't slip out.; Put flat round magnets into a clear tube or a narrow glass that just fits them. They can't turn over in there.
+- **creative:** There's a toy called the Levitron. A little top floats above a magnet because it spins very fast, and a fast spin keeps a top from falling over.; The train to the airport of Shanghai, in China, floats on magnets that work with electricity. A computer makes them stronger or weaker many times every second, so the train stays at the same height.; Some materials push magnets away when they're made extremely cold, far colder than any freezer. They're called superconductors, and a magnet can float above them for as long as they stay cold.
 - **s1 (5 min)**  
-  *Parent does:* Hold one magnet flat on the table. Try to make the other hover above it, north over north, with your fingers off.  
-  *Parent says:* Can you make it hover just by letting go?  
-  *Child mode:* Let go, and watch what the top magnet does.
-  - Note: It flips over and sticks, or slides off sideways. The boats did the same thing in the Magnet Boats experiment.
+  *Parent does:* Lay one magnet flat on the table. Hold the other one just above it, N over N and S over S, and take your fingers away.  
+  *Parent says:* Can you make it stay there just by letting go?  
+  *Know this first:* A magnet has a north pole, N, and a south pole, S. Two poles of the same kind push each other away. So if you hold N above N, and S above S, the lower magnet pushes the upper one up.  
+  *Child mode:* Lay one magnet on the table. Hold the other one above it, with N over N and S over S, until you feel the push. Now let go. What does the upper magnet do? Try it a few times.
+  - Note: It slips off to the side, or it flips over and sticks. The boats did the same in Magnet Boats.
 - **s2 (5 min)**  
-  *Parent does:* Ask your child for three ideas before building.  
-  *Parent says:* The magnet keeps turning or sliding. How could we stop that?  
-  *Child mode:* Think of three ways to stop the magnet turning. Say them out loud, or sketch the best one.
+  *Parent does:* Ask for three ideas before anyone builds.  
+  *Parent says:* It keeps turning or slipping away. How could we stop that?  
+  *Child mode:* The push is strong enough, but the magnet doesn't stay in place. Think of three ways to keep it from turning over or slipping away. Say them out loud, or draw them, and choose the best one.
 - **s3 (15 min) · grown-up needed**  
-  *Parent does:* Build your best idea and test it. Slide paper through the gap. Time it.  
-  *Parent says:* Does it hover? Does paper fit through the gap? How long does it stay?  
-  *Child mode:* Build your best idea. Does paper fit under it? Time it.
-  - Note: Help with cutting bottles. The pencil and ring magnets usually work best.
+  *Parent does:* Build the best idea and test it. Slide a sheet of paper through the gap, and time it.  
+  *Parent says:* Does it float? Does the paper fit through? How long does it stay?  
+  *Child mode:* Build your best idea. Does the magnet stay up? Slide a sheet of paper through the gap to show that nothing is touching underneath. Count the seconds. If it falls, change one thing and try again.
+  - Note: Help if something has to be cut. If nothing works, ring magnets on a pencil are the easiest.
 - **s4 (5 min)**  
-  *Parent does:* Read the usual and creative solutions together.  
-  *Parent says:* In every way that works, something stops the magnet turning. What did that in yours?  
-  *Child mode:* Look at the solutions. Which one is like yours?
-  - Check: Why does a hovering magnet always need something extra, like a pencil or a tube? → **A free magnet turns round and then attracts**
+  *Parent does:* Look at the usual ways and the unusual ways together.  
+  *Parent says:* In every one of these, something keeps the magnet in place. What does it in yours?  
+  *Child mode:* Look at how other people have done it. In each one, find the thing that keeps the magnet from turning or slipping. Which one is most like yours?
+  - Check: A magnet can push another one up. So why does the floating one need something extra, like a pencil or a tube? → **Without it, the magnet slips away or turns over, and then it sticks**
 
 ## Worksheets
 ### Poles and the Rule (core) (core, 15 questions)
 1. (mcq) Bring the north pole of one magnet near the south pole of another. What happens?  
    Options: They attract / They repel / Nothing happens  
-   **Answer:** They attract. *Why:* Unlike poles attract. A north pole and a south pole are unlike poles. A strong answer says the rule, not just the answer.
+   **Answer:** They attract. *Why:* N and S are unlike poles, and unlike poles attract. A strong answer says the rule and not only what happens.
 2. (mcq) Push two south poles towards each other. What do you feel?  
    Options: A pull / Nothing / A push  
-   **Answer:** A push. *Why:* Two south poles are like poles, and like poles repel. So you feel a push, even before the magnets touch.
+   **Answer:** A push. *Why:* Two south poles are like poles, and like poles repel. You feel the push before the magnets touch.
 3. (mcq) Roll a bar magnet in a pile of paper clips. Where do most clips cling?  
    Options: At the two ends / In the middle / All along it evenly  
-   **Answer:** At the two ends. *Why:* A magnet's force is strongest at its poles. On a bar magnet, the poles are at the two ends. Picking 'the middle' usually means thinking the force is strongest where the magnet is thickest or heaviest.
+   **Answer:** At the two ends. *Why:* A magnet pulls hardest at its poles, and on a bar magnet those are the two ends. In the middle, the tiny magnets inside hold on to each other and there's hardly any pull left over.
 4. (mcq) A bar magnet floats on a plastic lid in a tub of water. It stops turning. What does its north pole point to?  
    Options: North / The nearest wall / Up  
-   **Answer:** North. *Why:* A magnet that can turn freely settles pointing north and south. That is how the north pole got its name.
+   **Answer:** North. *Why:* A magnet that's free to turn ends up pointing north and south, because the Earth pulls its two ends. That's how the north pole got its name.
 5. (mcq) Hold a steel spoon near the north pole of a magnet, then near the south pole. What happens?  
    Options: It is attracted to both / It is attracted to north and repelled by south / It is repelled by both  
-   **Answer:** It is attracted to both. *Why:* Plain steel is attracted by both poles. The spoon becomes a temporary magnet, with the opposite pole facing whichever pole is near it.
+   **Answer:** It is attracted to both. *Why:* Both poles pull plain steel. The near end of the spoon becomes the opposite pole for as long as the magnet is there.
 6. (truefalse) True or false: if two things stick together, both must be magnets.  
-   **Answer:** False. *Why:* False. A magnet sticks to a steel spoon, and the spoon is not a magnet. A strong answer says that only repelling proves that both are magnets.
+   **Answer:** False. *Why:* False. A steel spoon sticks to a magnet, and the spoon isn't one. A strong answer adds that we can be sure only if the two can also push each other away.
 7. (truefalse) True or false: a magnet always has both a north pole and a south pole.  
-   **Answer:** True. *Why:* True. Every magnet ever found has both poles. Cut it in two, and each piece still has both.
+   **Answer:** True. *Why:* True. Every magnet that anyone has tested has both. Even if you cut it, each piece has both again.
 8. (fill) Two north poles push each other away. We say they ____ each other.  
-   **Answer:** ['repel']. *Why:* Repel means push away without touching. Like poles repel.
+   **Answer:** ['repel']. *Why:* To repel means to push away. Two poles of the same kind repel.
 9. (match) Match each pair of poles to what they do.  
-   **Answer:** North and south → attract; North and north → repel; South and south → repel; North pole and a plain iron nail → attract. *Why:* Unlike poles attract and like poles repel. Plain iron is attracted by either pole.
+   **Answer:** North and south → attract; North and north → repel; South and south → repel; North pole and a plain iron nail → attract. *Why:* Unlike poles attract and like poles repel. And both poles pull plain iron.
 10. (sort) Each of these things is tested with the north pole of a magnet. Sort them by what can happen.  
-   **Answer:** a steel safety pin → Can only be attracted; another bar magnet → Can be attracted or repelled; an iron nail → Can only be attracted; a bendy fridge magnet → Can be attracted or repelled; a steel spoon → Can only be attracted. *Why:* Plain iron and steel are attracted by both poles. Only a magnet can be repelled. A strong answer sorts by whether the thing is a magnet, not by how strong it is.
+   **Answer:** a steel safety pin → Can only be attracted; another bar magnet → Can be attracted or repelled; an iron nail → Can only be attracted; a ring magnet → Can be attracted or repelled; a steel spoon → Can only be attracted. *Why:* Both poles pull plain iron and steel, so those can only be attracted. Only another magnet can also be pushed away. It doesn't matter how strong it is.
 11. (order) Put the steps in order for finding the north pole of an unmarked magnet.  
-   **Answer:** ['Float the magnet on a plastic lid in a tub of water', 'Wait until it stops turning', 'Check which way is north with a compass', "Label the end that points north 'N'"]. *Why:* The magnet must be free to turn and must stop before you can read it. Then you check north and label.
+   **Answer:** ['Float the magnet on a plastic lid in a tub of water', 'Wait until it stops turning', 'Check which way is north with a compass', "Label the end that points north 'N'"]. *Why:* The magnet has to be free to turn, and you have to wait until it has stopped. Only then can you look which end points north and write on it.
 12. (draw) Draw two bar magnets that attract and two that repel. Label every pole N or S, and draw arrows to show which way each magnet is pushed or pulled.  
-   **Answer:** Attracting pair: N facing S, arrows pointing towards each other. Repelling pair: N facing N or S facing S, arrows pointing apart.. *Why:* A strong drawing labels all four poles and puts the arrows the right way round.
+   **Answer:** Attracting pair: N facing S, arrows pointing towards each other. Repelling pair: N facing N or S facing S, arrows pointing apart.. *Why:* A strong drawing has a letter on all four ends, and the arrows point towards each other for the pair that attracts and apart for the pair that repels.
 13. (perspective) Two friends each have an unmarked bar magnet. They disagree about how to find its north pole.  
-   **Answer:** Both ways work. Floating the magnet needs no other magnet, only a tub of water, and it shows why the pole is called north. Holding it near a marked magnet is quicker, but only works if the marked magnet is marked correctly. A strong answer picks one way with a reason and says what is good about the other.. *Why:* There is no single right answer. Each way has a strength. Peregrinus used floating in 1269, then used one known magnet to test others.
-14. (mcq) Two bar magnets are attracting each other. You turn one of them round, end to end. What happens now?  
+   **Answer:** Both ways work. To float it you need only a tub of water and a lid, and you see with your own eyes why the pole is called north. Testing it with a marked magnet is quicker, but it goes wrong if the marks are wrong. A strong answer chooses one way, gives a reason, and says what's good about the other.. *Why:* Both friends have a good idea, so there isn't one right answer. Petrus Peregrinus used both in 1269. He floated one stone, and then he used another stone to test it.
+14. (mcq) Two bar magnets are attracting each other. You swap the two ends of one of them. What happens now?  
    Options: They attract more strongly / Nothing changes / They repel  
-   **Answer:** They repel. *Why:* Turning one magnet round changes which poles face each other. Unlike poles became like poles, and like poles repel.
+   **Answer:** They repel. *Why:* If you swap the ends of one magnet, its other pole faces the other magnet. N and S were attracting, and now there are two like poles facing each other, so they repel.
 15. (write) Predict: a bar magnet floats on a lid in a tub. A friend holds the north end of another magnet 3 cm from the floating magnet's south end. What does the lid do, and why?  
-   **Answer:** The lid moves towards the friend's magnet, because a north pole and a south pole attract.. *Why:* A strong answer names the two poles that face each other and uses the rule, not only the result.
+   **Answer:** The lid moves towards the friend's magnet, because a north pole and a south pole pull each other.. *Why:* A strong answer names the two poles that face each other and uses the rule, and doesn't only say what the lid does.
 ### Poles Puzzles (stretch) (stretch, 15 questions)
-1. (mcq) The carriages of a toy train have magnets at each end. One carriage will not join the next. What should you try first?  
-   Options: Glue it on / Turn that carriage round / Use a heavier carriage  
-   **Answer:** Turn that carriage round. *Why:* If like poles are facing, the carriages repel. Turning one round makes unlike poles face, and they attract.
+1. (mcq) The carriages of a toy train have a magnet at each end. One carriage doesn't join the next one. What should you try first?  
+   Options: Glue it on / Swap the two ends of that carriage / Use a heavier carriage  
+   **Answer:** Swap the two ends of that carriage. *Why:* If two like poles face each other, the carriages push each other away. Swap the two ends of one carriage, and an N faces an S.
 2. (mcq) You move a magnet slowly towards a floating magnet boat. When does the boat start to move?  
    Options: As soon as the magnet is in the room / When the magnet comes within a few centimetres / Only when the magnets touch  
-   **Answer:** When the magnet comes within a few centimetres. *Why:* Magnetic force gets weaker very quickly with distance. Far away it is too weak to move the boat. Within a few centimetres it is strong enough.
+   **Answer:** When the magnet comes within a few centimetres. *Why:* The force gets weaker very quickly when the gap gets bigger. Far away it's too weak to move the boat, and a few centimetres away it's strong enough.
 3. (mcq) Two bendy fridge magnets slide smoothly one way but bump the other way. What does that tell you?  
    Options: Its face has stripes of north and south poles / The magnet is broken / It has no poles  
-   **Answer:** Its face has stripes of north and south poles. *Why:* Each bump is the magnet crossing a stripe that attracts and then one that repels. So the face has many poles in stripes.
+   **Answer:** Its face has stripes of north and south poles. *Why:* When an N stripe lies over an S stripe the two magnets hold, and when it comes over an N stripe they push. So you feel bumps when you go across the stripes, and no bumps when you go along them.
 4. (truefalse) True or false: the north pole of a bar magnet is stronger than the south pole.  
-   **Answer:** False. *Why:* False. Both poles of a bar magnet are equally strong. A strong answer suggests a test: count the paper clips each end can pick up.
+   **Answer:** False. *Why:* False. Both are equally strong. A strong answer has a test for it: count how many paper clips each end can lift.
 5. (fill) A piece of steel that acts as a magnet only while a magnet is near it is called a ____ magnet.  
-   **Answer:** ['temporary']. *Why:* A paper clip touching a magnet can hold another clip. Take the magnet away, and the second clip falls.
+   **Answer:** ['temporary']. *Why:* Temporary means only for a time. A clip that hangs from a magnet can hold another clip, but without the magnet it soon stops.
 6. (odd) Three of these pairs repel. Which one is the odd one out?  
    Options: North and north / South and south / North and south / The north poles of two compass needles  
-   **Answer:** 2. *Why:* North and south are unlike poles, so they attract. The other three are like poles, so they repel.
-7. (label) Label the poles on this drawing of three magnets joined in a row, end to end: write N or S at each of the six ends.  
-   **Answer:** Each magnet has N at one end and S at the other, and at every join an N meets an S. For example: N S, N S, N S from left to right.. *Why:* Magnets in a chain join only where unlike poles meet. A strong answer checks every join.
-8. (write) In Floating Rings on a Pencil, why did the top ring flip over when you took it off the pencil?  
-   **Answer:** Without the pencil, the ring was free to turn. It turned until its other face pointed down, and then it was attracted.. *Why:* A strong answer says the pencil stopped the turning, and a free magnet turns to attract.
-9. (write) In the let-go test of the Magnet Boats, why did you start each try with the magnets 10 cm apart?  
-   **Answer:** So every try was fair. If one try started closer, the force would be stronger, and you could not compare the tries.. *Why:* A strong answer explains that changing the gap changes the force, so it must be the same each time.
+   **Answer:** 2. *Why:* North and south are unlike poles, so they attract. In the other three pairs the two poles are the same, so they repel. A compass needle is a magnet too.
+7. (draw) Draw three bar magnets joined in a row, end to end, and write N or S at each of the six ends.  
+   **Answer:** Each magnet has N at one end and S at the other, and at every join an N meets an S. For example: N S, N S, N S from left to right.. *Why:* Magnets in a row hold on to each other only where an N meets an S. A strong answer checks both joins.
+8. (write) In Floating Rings on a Pencil, why did the top ring flip over when you tried to float it without the pencil?  
+   **Answer:** Without the pencil nothing kept it from turning. It turned until its other side looked down, and then the ring below pulled it.. *Why:* A strong answer says that the pencil was keeping the ring from turning, and that a magnet that's free to turn ends up attracting.
+9. (write) In the let-go test of the Magnet Boats, every try began with the same gap, 5 cm. Why must the gap be the same?  
+   **Answer:** Because the force gets stronger when the magnets are closer. If one try began closer than the others, you couldn't tell if the poles made the difference or the gap.. *Why:* A strong answer says that a different gap means a different force. So the gap has to be the same each time, and then only the poles change.
 10. (write) A compass needle is a small magnet. Why does a compass go wrong when you hold a magnet near it?  
-   **Answer:** The magnet's poles are much closer than the Earth's poles, so they attract or repel the needle's poles more strongly.. *Why:* A strong answer uses the rule of poles and says that nearby force is stronger.
+   **Answer:** The magnet is much closer than the poles of the Earth, so it pulls and pushes the needle more strongly than the Earth does, and the needle turns to the magnet.. *Why:* A strong answer uses the rule of poles, and says that a magnet close by pulls harder than the Earth does.
 11. (perspective) Two children disagree about what to call the Earth's magnetic pole in the Arctic.  
-   **Answer:** Both have a point. The first child is right that the name tells you where the place is, and changing it would confuse maps. The second child is right about what kind of magnetic pole it is. A strong answer picks a side, gives a reason, and says what the other side has right.. *Why:* Names can describe where something is or what it does. This name describes where.
-12. (write) In the Wrapped Mystery, a friend tests only one end of parcel A, with only the north end of her magnet, and the parcel is attracted. She says A must be plain steel. Is she right to be sure?  
-   **Answer:** No. A magnet's south end would attract her north end too. She must also try her south end, or the parcel's other end. If it is ever pushed away, it is a magnet.. *Why:* A strong answer says that attraction alone cannot tell steel from a magnet, so she needs a test that could show repelling.
+   **Answer:** Both have a point. The first child is right that the name tells you where the place is, and maps would be confusing if we changed it. The second child is right about the kind of pole. A strong answer chooses a name, gives a reason, and says what the other child has right.. *Why:* A name can tell us where a place is, or what kind of thing is there. This one tells us where.
+12. (write) In the Wrapped Mystery, a friend tests only one end of parcel A, and only with the north end of her magnet. The parcel sticks. She says that A must be plain steel. Can she be sure?  
+   **Answer:** No. If there's a magnet inside and its south end is there, it would stick to her north end too. She has to try her south end at the same place. If the parcel gets pushed away, it's a magnet.. *Why:* A strong answer says that a pull can't tell steel from a magnet. She needs a test in which a push could show up.
 13. (mcq) You repeat the gap test from the Magnet Boats with a weaker magnet. When does the boat start to move?  
    Options: At a bigger gap than with the strong magnet / At a smaller gap than with the strong magnet / At the same gap  
-   **Answer:** At a smaller gap than with the strong magnet. *Why:* A weaker magnet has a weaker force at every distance. So it must come closer before the force can move the boat.
+   **Answer:** At a smaller gap than with the strong magnet. *Why:* At the same distance a weaker magnet has a weaker force. So it must come closer before it can move the boat.
 14. (truefalse) True or false: the push between two like poles gets stronger as the magnets are brought closer.  
-   **Answer:** True. *Why:* True. Magnetic force grows quickly as the gap shrinks, and falls quickly as the gap grows.
-15. (match) Match what you saw with the Magnet Boats and the Bumpy Slide to the reason.  
-   **Answer:** The boat moved towards your south end → Unlike poles attract; The boats pushed apart at first → Like poles repel; One boat then turned round → A free magnet is twisted by the push; Fridge magnets bumped as they slid → Their faces have stripes of poles. *Why:* Each thing you saw has a reason from the rule of poles, or from the stripes of poles on a bendy magnet.
+   **Answer:** True. *Why:* True. The force grows very quickly when the gap gets smaller, and that's so for a push and for a pull.
+15. (match) Match what you saw with the Magnet Boats and the fridge magnets to the reason.  
+   **Answer:** The boat moved towards your S end → Unlike poles attract; The boats moved apart at first → Like poles repel; Then one boat turned → One end was pushed and the other end was pulled; The fridge magnets bumped → There are stripes of poles on the dark side. *Why:* All of these come from the rule of poles. The last one also needs the stripes that you can't see.
 ### Free Magnets (challenge) (challenge, 15 questions)
-1. (mcq) Petrus Peregrinus drew a wheel with iron teeth and a magnet, and thought it would turn forever, because the south pole would push the iron away. What was wrong?  
+1. (mcq) Petrus Peregrinus drew a wheel with iron teeth and a magnet. He thought it would turn for ever, because one pole would push the iron teeth away. What was wrong?  
    Options: The wheel was too heavy / Magnets do not work in Italy / Iron is attracted by both poles  
-   **Answer:** Iron is attracted by both poles. *Why:* A magnet attracts plain iron with both poles. So no pole pushed the teeth away, and the wheel could not keep turning.
-2. (mcq) On 14 February 1982, a detector at Stanford University recorded one signal that looked like a north pole on its own. Why do scientists still say nobody knows if such poles exist?  
-   Options: The detector was a toy / The signal was never seen again / It was on a holiday  
-   **Answer:** The signal was never seen again. *Why:* In science, one result that never happens again is not enough. Many bigger searches since have found nothing.
+   **Answer:** Iron is attracted by both poles. *Why:* Both poles of a magnet pull plain iron. So nothing pushed the teeth away, and the wheel stopped.
+2. (mcq) On 14 February 1982 a machine at Stanford University saw something that looked like a north pole on its own. Why do we still say that nobody knows if there are such poles?  
+   Options: The machine was a toy / It was never seen again / It was a holiday  
+   **Answer:** It was never seen again. *Why:* If something has been seen only once, we can't be sure what it was. Others built bigger machines and looked for years, and they found nothing.
 3. (truefalse) True or false: a magnet hanging on a thread can stay facing a magnet that repels it, without turning, for as long as you like.  
-   **Answer:** False. *Why:* False. A magnet on a thread is free to turn. When repelled, it twists round until unlike poles face, and then it is attracted.
+   **Answer:** False. *Why:* False. On a thread the magnet is free to turn. One end gets pushed and the other gets pulled, so it turns until unlike poles face each other.
 4. (sort) Sort what these magnet tricks need to work.  
-   **Answer:** ring magnets floating on a pencil → Needs something to stop turning; a magnet sticking to a fridge → Works on its own; a car pushed by repelling along a track → Needs something to stop turning; two magnets joining north to south → Works on its own. *Why:* Attracting is what free magnets end up doing on their own. Repelling only lasts while something stops the magnet from turning: a pencil, book walls or your fingers.
+   **Answer:** ring magnets floating on a pencil → Something must keep it from turning; a magnet sticking to a fridge → Works by itself; a car pushed by repelling along a track → Something must keep it from turning; two magnets joining north to south → Works by itself. *Why:* Magnets that are free end up attracting, and for that they need no help. To keep a push going, something has to hold the magnet straight: a pencil, walls or your fingers.
 5. (order) Put these in the order they were found out.  
-   **Answer:** ['Petrus Peregrinus writes the rule that like poles repel', 'Samuel Earnshaw proves that ordinary magnets alone cannot hold a magnet floating still', 'A detector at Stanford records one possible single pole']. *Why:* Peregrinus wrote in 1269, Earnshaw in 1842, and the Stanford signal was in 1982.
+   **Answer:** ['Petrus Peregrinus writes down which poles pull and which poles push', "Samuel Earnshaw prints his proof that magnets that keep still can't hold another one floating", 'A machine at Stanford sees something that looks like a single pole']. *Why:* Peregrinus wrote in 1269, Earnshaw in 1842, and the machine at Stanford saw its jump in 1982.
 6. (write) Someone says, 'Repelling and attracting are two different forces.' Use what the Magnet Boats did to answer.  
-   **Answer:** It is the same magnetic force. Which one you get depends only on which way the magnets face. The boats repelled, turned round, then attracted, with no change except the direction they faced.. *Why:* A strong answer uses the evidence that turning a magnet changes repel into attract.
-7. (write) Design a test to find out whether a magnet's north pole and south pole are equally strong. Say what you would keep the same.  
-   **Answer:** Count how many paper clips each pole can hold in a chain, using the same clips and the same magnet, 3 times each. Keep the clips, the magnet and the way you hang them the same.. *Why:* A strong answer changes only which pole is tested, and repeats it.
+   **Answer:** It's the same magnetic force. Which one you get depends only on which poles face each other. The boats pushed each other away, one of them turned, and then they pulled each other. Nothing else had changed.. *Why:* A strong answer uses what you saw: nobody changed the magnets, only the way they were facing, and the push became a pull.
+7. (write) Plan a test to find out if the two poles of a magnet are equally strong. What would you keep the same?  
+   **Answer:** Hang paper clips from each pole, one below the other, and count how many it can hold. Do it 3 times for each pole. Keep the same magnet, the same clips and the same way of hanging them.. *Why:* A strong answer changes only one thing, the pole, and does it more than once.
 8. (write) A bendy fridge magnet has many poles in thin stripes. Why might that help it hold to the fridge but not attract things far away?  
-   **Answer:** Neighbouring north and south stripes are close together, so their forces are strong right at the face. A little further away, the forces from the north and south stripes cancel out.. *Why:* A strong answer says the stripes act strongly close up and cancel out further away.
+   **Answer:** N stripes and S stripes lie close together. Right at the dark side each stripe pulls strongly at the steel. A little further away you feel the N stripes and the S stripes together, and they cancel each other.. *Why:* A strong answer says that the stripes are strong close up, and that they cancel each other further away.
 9. (write) A shop sells a 'north pole magnet' that it says has no south pole. What would you test to check the claim?  
-   **Answer:** Hold it near the north pole of a marked magnet, then turn it round. If one side is repelled and the other attracted, it has both poles. Also float it to see if it points north and south.. *Why:* A strong answer uses repelling and attracting to find both poles.
-10. (write) Why did the Repel Racer car often swing round and jump onto your hand magnet?  
-   **Answer:** Repelling pushed the car but also twisted it. When it turned a little, its other pole faced my magnet and it was attracted.. *Why:* A strong answer links the car to the free magnet in the boats experiment.
+   **Answer:** Hold it near the north pole of a marked magnet and try every side of it. If one side gets pushed and another side gets pulled, it has both poles. Or float it. If one end points north, the other end is a south pole.. *Why:* A strong answer looks for a place that gets pushed and a place that gets pulled. If there are both, there are two poles.
+10. (write) Why did the car in the Repel Racer often swing and jump onto your hand magnet?  
+   **Answer:** The push also turned the car. When it had turned far enough, its other pole was nearer to my magnet and got pulled.. *Why:* A strong answer compares the car with the boats: both were free to turn.
 11. (draw) Draw three pictures of two floating magnet boats that start north facing north: at the start, halfway and at the end. Label the poles.  
-   **Answer:** Start: N facing N with a gap. Halfway: one boat turning. End: N of one touching S of the other, or side by side pointing opposite ways.. *Why:* A strong drawing shows the turning step and labels every pole.
-12. (label) Label the Earth drawing: the geographic North Pole, the magnetic pole in the Arctic, and what kind of magnetic pole it is (N or S).  
-   **Answer:** The geographic North Pole at the top of the Earth's axis. The magnetic pole in the Arctic, a little away from it, marked S, because it attracts compass north poles.. *Why:* A strong answer separates the place on the map from the kind of magnetic pole.
-13. (perspective) Three people talk about the magnet boats that always ended up stuck together.  
-   **Answer:** A strong answer uses evidence from the boats, such as how often they turned. The physics teacher is right that a perfectly straight push would not twist the magnet at first. The cousin is right that any tiny wobble grows, so in practice they turn. The child's word 'prefer' is a way of saying what magnets that are free to turn end up doing.. *Why:* This is a real question about balance. A balance that any wobble upsets is called unstable, and repelling magnets are in that kind of balance.
-14. (write) Some bacteria carry a chain of tiny magnet crystals, joined north to south. Why do the crystals stay joined in a line and not push apart?  
-   **Answer:** Where one crystal's north pole meets the next one's south pole, unlike poles attract. So each crystal holds the next, and the chain stays in a line.. *Why:* A strong answer uses the rule that unlike poles attract, as in a row of joined magnets.
-15. (mcq) Which of these would NOT help a hovering magnet stay hovering instead of flipping over?  
-   Options: A pencil through ring magnets / A thread tied to the magnet and taped down / A stronger magnet underneath / A tube that fits the magnet closely  
-   **Answer:** A stronger magnet underneath. *Why:* A stronger push makes the magnet hover higher, but it does not stop the twist. Only something that holds the magnet from turning helps.
+   **Answer:** Start: N facing N with a gap. Halfway: one boat is turning. End: the N of one touches the S of the other, or they lie side by side and point in opposite directions.. *Why:* A strong drawing shows the turning in the middle picture and has a letter on every end.
+12. (draw) Draw the Earth with the line it spins around. Mark the North Pole that the Earth spins around and the magnetic pole in the Arctic, and write which kind of magnetic pole that one is (N or S).  
+   **Answer:** The North Pole is at the top, where the line that the Earth spins around comes out. The magnetic pole is a little away from it. It gets an S, because it pulls the north poles of compass needles.. *Why:* A strong answer keeps two things apart: where the place is on the map, and which kind of pole is there.
+13. (perspective) Three people talk about the magnet boats that came together in the end.  
+   **Answer:** A strong answer uses what the boats did, and how often they turned. The physics teacher is right that a push exactly in line wouldn't turn a boat at first. The cousin is right that a very small wobble grows, so in a real tub they turn. And when the child says "like", that's one way to say what magnets do when they're free to turn.. *Why:* This is a real question about balance. If the smallest wobble is enough to upset a balance, we call it unstable. A pencil standing on its point is like that, and so are two magnets that push each other.
+14. (write) Some bacteria, living beings too small to see, carry a chain of tiny magnet crystals inside them. The crystals are joined N to S. Why do they stay in a line and not push each other apart?  
+   **Answer:** Where the N of one crystal meets the S of the next, the two attract. So each crystal holds the next one.. *Why:* A strong answer uses the rule that unlike poles attract. It's the same as a row of bar magnets joined end to end.
+15. (mcq) Which of these would NOT help a floating magnet to stay up?  
+   Options: A pencil through ring magnets / A fence of pencils all round it / A stronger magnet underneath / A tube that just fits the magnet  
+   **Answer:** A stronger magnet underneath. *Why:* A stronger magnet would push the floating one higher, but nothing would keep it from turning or slipping. The other three hold it in place.
 
 ## Videos
-- **Like poles repel, unlike poles attract** (KClassScienceChannel, 3 min) id `c4unwVdvN7Q`: A short demonstration with two bar magnets, for the child. *Check:* Id, title and channel confirmed through YouTube's public oEmbed lookup. Not watched from here: a parent should preview it and check its length.
-- **Class 6 Science: Magnetic Poles Explained | Like Poles Repel, Unlike Poles Attract | NCERT** (Toppscholars, 5 min) id `Nxq67zkGtH4`: An Indian classroom-style explanation of north and south poles and the rule. *Check:* Id, title and channel confirmed through YouTube's public oEmbed lookup. Not watched from here: a parent should preview it and check its length.
-- **Magnetism (1 of 13) Magnets & Magnetic Field Lines, An Explanation** (Step by Step Science, 8 min) id `RDNQl-B9UXM`: For the parent: how field lines run from north to south, and how to draw them for poles that attract and repel. *Check:* Id, title and channel confirmed through YouTube's public oEmbed lookup. Not watched from here: a parent should preview it and check its length.
+- **Like poles repel, unlike poles attract** (KClassScienceChannel, 3 min) id `c4unwVdvN7Q`: A short film with two bar magnets, for the child. You see them attract and repel. *Check:* Id, title and channel confirmed through YouTube's public oEmbed lookup. Not watched from here: a parent should preview it and check its length.
+- **Class 6 Science: Magnetic Poles Explained | Like Poles Repel, Unlike Poles Attract | NCERT** (Toppscholars, 5 min) id `Nxq67zkGtH4`: North and south poles and the rule, explained as in an Indian classroom. *Check:* Id, title and channel confirmed through YouTube's public oEmbed lookup. Not watched from here: a parent should preview it and check its length.
+- **Magnetism (1 of 13) Magnets & Magnetic Field Lines, An Explanation** (Step by Step Science, 8 min) id `RDNQl-B9UXM`: For the parent. It shows the lines of the magnetic field and how they run from N to S. *Check:* Id, title and channel confirmed through YouTube's public oEmbed lookup. Not watched from here: a parent should preview it and check its length.
 
 ## Quiz
 1. (mcq) What are the two ends of a bar magnet called?  
    Options: Poles / Sides / Corners  
-   **Answer:** Poles. *Why:* The ends, where the force is strongest, are called poles: a north pole and a south pole.
+   **Answer:** Poles. *Why:* They're called poles, and the magnet pulls hardest there. One is the north pole and the other is the south pole.
 2. (mcq) You hold a north pole near another north pole. What happens?  
    Options: They attract / They repel / Nothing  
-   **Answer:** They repel. *Why:* Like poles repel. Picking 'attract' mixes up the rule.
+   **Answer:** They repel. *Why:* They're poles of the same kind, and like poles repel: they push each other away.
 3. (mcq) You hold a south pole near a north pole. What happens?  
    Options: They attract / They repel / Nothing  
-   **Answer:** They attract. *Why:* Unlike poles attract.
-4. (mcq) A magnet is floating on a lid in water. When it stops turning, what is the end pointing north called?  
+   **Answer:** They attract. *Why:* They're poles of different kinds, and unlike poles attract: they pull each other.
+4. (mcq) A magnet floats on a lid in water. It has stopped turning. What do we call the end that points north?  
    Options: The north pole / The south pole / The middle  
-   **Answer:** The north pole. *Why:* The north pole is the end that points north when the magnet is free to turn.
+   **Answer:** The north pole. *Why:* The north pole got its name from just this: it's the end that points north when the magnet is free to turn.
 5. (mcq) Which one can push away the north pole of a magnet?  
    Options: An iron nail / The north pole of another magnet / A steel spoon  
-   **Answer:** The north pole of another magnet. *Why:* Only a magnet can repel a magnet. A nail and a spoon are plain steel, which is attracted by both poles.
-6. (mcq) You have two wrapped parcels. One pushes your magnet away. What is inside it?  
+   **Answer:** The north pole of another magnet. *Why:* Only a magnet can push another magnet away. A nail and a spoon are plain iron and steel, and both poles pull those.
+6. (mcq) You have two wrapped parcels. One of them pushes an end of your magnet away. What's inside it?  
    Options: A magnet / Plain iron / Paper  
-   **Answer:** A magnet. *Why:* Repelling is the sure test of a magnet.
-7. (mcq) Two magnet boats start north facing north, and you let go. What do they usually do in the end?  
-   Options: Turn and stick together / Stay apart / Sink  
-   **Answer:** Turn and stick together. *Why:* They push apart, but the push twists them. One turns until unlike poles face, then they attract.
-8. (mcq) In the Magnet Boats test, why do you let go gently, without pushing?  
-   Options: So the water stays warm / So the boats go faster / So only the magnets move the boats  
-   **Answer:** So only the magnets move the boats. *Why:* A fair test changes only one thing. A push from your hand would mix up the result.
-9. (mcq) A magnet is cut in two. What does each piece have?  
+   **Answer:** A magnet. *Why:* If it pushes, it's a magnet. Plain iron only gets pulled.
+7. (mcq) Two magnet boats start with N facing N, and you let go. What do they usually do in the end?  
+   Options: One turns, and they stick together / They stay apart / They sink  
+   **Answer:** One turns, and they stick together. *Why:* At first they push each other apart. But one end of the boat is pushed and the other end is pulled, so it turns until an S faces an N, and then they pull together.
+8. (mcq) In the Magnet Boats test, why do you let go without pushing?  
+   Options: So that the water stays warm / So that the boats go faster / So that only the magnets move the boats  
+   **Answer:** So that only the magnets move the boats. *Why:* If your hand gives a push too, you can't tell what the magnets did and what your hand did.
+9. (mcq) You cut a magnet in two. What does each piece have?  
    Options: Only one pole / A north and a south pole / No poles  
-   **Answer:** A north and a south pole. *Why:* Each piece is a whole magnet with both poles.
+   **Answer:** A north and a south pole. *Why:* Each piece is a whole magnet, with a north pole and a south pole. The new poles show up at the cut.
 10. (mcq) The Earth's magnetic pole in the Arctic attracts the north pole of a compass. What kind of pole is it?  
    Options: A north pole / Not a pole / A south pole  
-   **Answer:** A south pole. *Why:* Unlike poles attract, so it must be a magnetic south pole, even though it is in the north.
-11. (mcq) Why does a bendy fridge magnet bump when you slide it across another one?  
-   Options: It is wet / It has stripes of north and south poles / It is broken  
-   **Answer:** It has stripes of north and south poles. *Why:* The face has thin stripes of poles. As you slide across them, the magnets attract, then repel, then attract again.
+   **Answer:** A south pole. *Why:* Only a south pole pulls a north pole. So it's a magnetic south pole, even though it's in the far north.
+11. (mcq) You slide one bendy fridge magnet across another and feel bumps. Why?  
+   Options: They're wet / They have stripes of north and south poles / They're broken  
+   **Answer:** They have stripes of north and south poles. *Why:* When an N stripe lies over an S stripe they hold, and when it comes over an N stripe they push. Your fingers feel that as a bump.
 
 ## Applications
-- Toy trains and building toys join with magnets that only fit one way round.
-- Cupboard and fridge doors stay shut with magnetic strips.
-- A compass needle is a small magnet whose north pole points north.
-- Electric motors in fans, mixers and washing machines have magnets that attract and repel one after another. This keeps the motor turning.
-- Loudspeakers and earphones move a thin cone with a magnet that is pushed and pulled.
-- Magnetic clasps on bags, phone covers and necklaces hold because unlike poles attract.
-- Magnetic name badges hold through cloth because a magnet on each side pulls on the other.
+- Toy trains and building toys join with magnets, and they fit together only when unlike poles meet.
+- Cupboard doors and fridge doors stay shut because a magnet holds them.
+- A compass needle is a small, light magnet. Its north pole shows you where north is.
+- In the motor of a mixer, a washing machine or a fan, magnets pull and push, one after the other, and that keeps the motor turning. Some of these magnets are coils of wire that are magnets only while electricity flows through them.
+- In a loudspeaker and in your earphones a magnet pushes and pulls a small coil of wire very quickly, and the coil shakes the air. That shaking is the sound.
+- The clasps of bags and phone covers hold with a magnet, which pulls another magnet (unlike poles attract) or a small piece of steel.
+- A magnetic name badge holds through your shirt, with one magnet outside and one inside.
 
 ## Spotted around us
-- The black rubber strip around a fridge door. It is a bendy magnet that holds the door shut.
-- A magnetic clasp on a handbag or a phone cover. Try turning one half round: does it still close?
-- The ceiling fan's motor, which turns because magnets inside it attract and repel.
-- Wooden toy trains from Channapatna or shops, with magnets at each end of the carriages.
-- A fridge magnet from a sweet shop or a pizza delivery, with poles in stripes on its back.
+- The black strip around the inside of a fridge door. It's soft, but there's a bendy magnet in it that holds the door shut.
+- The magnetic clasp of a handbag or a phone cover. Hold one half the wrong way, with its back in front. Does it still snap shut?
+- A ceiling fan. In its motor there are coils of wire that become magnets when electricity flows, and they pull the outer part round. Look only from below, and never touch a fan that's on or plugged in.
+- Wooden toy trains, from Channapatna or from a shop, with a magnet at each end of the carriages.
+- A bendy fridge magnet from a sweet shop or a pizza box. Its poles are in stripes on the dark side.
 
 ## Open questions
-- **Do magnetic monopoles, single north or south poles, exist anywhere?** Some theories predict them. One possible signal was seen in 1982 and never again. Searches go on.
-- **Why do the Earth's magnetic poles sometimes swap places?** Scientists know from rocks that it has happened many times, and that the moving liquid iron in the Earth's core causes it. But they cannot yet predict when it will happen next.
-- **What is an electron's magnetism made of?** Every electron is a tiny magnet with two poles. Physicists can measure it very exactly, but nobody can say what it is made of, or whether that question even makes sense.
+- **Is there a north pole without a south pole anywhere?** Some ideas in physics say that there should be. In 1982 a machine saw something that looked like one, and it has never been seen again. People are still looking.
+- **Why do the Earth's magnetic poles change places, and when will it happen next?** Old rocks show that it has happened many times, and we know that the moving liquid iron deep in the Earth makes it happen. But nobody can say yet when the next time will be.
+- **What makes an electron a magnet?** Electrons are tiny bits inside atoms, and each one is a little magnet with two poles. Physicists can measure very exactly how strong a magnet an electron is. But what makes an electron a magnet, when nothing smaller has ever been found inside one, nobody can really picture.
 
 ## Questions to ask kids
 - Which way does our front door face? How could a magnet tell us?
 - Does a magnet stick to an iron dosa tawa? To a brass lamp? To an aluminium idli plate?
-- Can you think of something that only joins one way round, like magnet poles?
+- Can you think of something else that joins only if you hold it the right way?
 - Why do you think a magnet has to have two poles?
-- If you found a magnet that seemed to have only a north pole, how could you test it?
-- The magnet boats moved with no hand touching them. Is the push between magnets real, or only a feeling in our hands? How do you know?
+- If you found a magnet that seemed to have only a north pole, how would you test it?
+- The magnet boats moved and no hand was touching them. What was moving them?
 
 ## Jokes
-- What did the north pole say to the south pole? *Opposites attract.*
-- Why did the two north poles never go to the movies together? *They couldn't stand each other.*
-- What did one magnet say to the other at the party? *Turn round, I can't get near you.*
-- Why was the magnet so good at making friends? *It had a very attractive personality.*
-- Why did the south pole leave the chat? *Too many south poles. It felt repelled.*
-- What did the floating magnet do when it was pushed away? *It turned round and came back with a hug.*
-- Why did the magnet bring a compass to school? *It wanted to stay on the right track.*
-- What is a magnet's favourite kind of music? *Anything with a good pull.*
+- What did the north pole say to the south pole? *I find you very attractive.*
+- Why did the two north poles never go to the cinema together? *They couldn't sit next to each other.*
+- What did one magnet say to the other at the party? *Turn a little, I can't get near you!*
+- Why did the magnet have so many friends? *They just stuck around.*
+- Why did the south pole leave the chat? *It was full of south poles.*
+- What did the floating magnet do when it was pushed away? *It turned, came back and gave a hug.*
+- Why did the paper clip follow the magnet everywhere? *It was only a temporary thing.*
+- What did the fridge magnet say about its poles? *I've stopped counting.*
 
 ## Connected maths
-- In the Magnet Boats gap test, with north facing south, the boat first moved at gaps of 6 cm, 5 cm and 7 cm in three tries. What is the middle value, and why use it? **6 cm.**. Put the three numbers in order: 5, 6, 7. The middle one is 6 cm. Using the middle value stops one odd try from changing the answer too much. (queues `math.number-sense.comparing-ordering.L3`)
-- A bar magnet is cut into 2 pieces, then each piece is cut in 2 again, and then each of those in 2 again. How many north poles are there now? **8 north poles.**. After the first cut there are 2 magnets. After the second, 2 times 2 is 4. After the third, 4 times 2 is 8. Each piece has one north pole, so there are 8 north poles and 8 south poles. (queues `math.multiplication.equal-groups.L3`)
-- Two fridge magnets were slid 5 cm across each other, and there were 15 bumps. About how wide is one stripe of poles, in millimetres? (5 cm is 50 mm.) **About 3 mm for each bump.**. 50 mm shared among 15 bumps is a little over 3 mm each, because 15 times 3 is 45, close to 50. So the stripes of poles are about 3 mm apart. (queues `math.division.sharing-and-grouping.L3`)
-- In the Magnet Boats test, the boats were let go north facing north 10 times. 9 times they turned and stuck together. Once they drifted apart and stopped. Draw a bar chart and say what it shows. **A bar of 9 for 'turned and stuck' and a bar of 1 for 'stayed apart'. Almost every time, a magnet that was free to turn turned round and attracted.**. The tall bar shows what usually happens. The one short bar is worth looking at: the boats may have drifted out of reach before they could turn. (queues `math.data.bar-charts.L3`)
+- In the gap test of the Magnet Boats, with N facing S, the boat first moved at 6 cm, then at 5 cm, and then at 7 cm. Which is the middle number, and why do we use it? **6 cm.**. Put the three numbers in order: 5, 6, 7. The one in the middle is 6. If one try had gone wrong and given 15, the middle number would hardly change. (queues `math.number-sense.comparing-ordering.L3`)
+- You cut a bar magnet into 2 pieces. Then you cut each piece in 2, and then each of those in 2 again. How many north poles are there now? **8 north poles.**. After the first cut there are 2 magnets. After the second there are 2 times 2, and that's 4. After the third there are 4 times 2, and that's 8. Each piece has one N and one S, so there are 8 north poles and 8 south poles. (queues `math.multiplication.equal-groups.L3`)
+- Somebody slid one fridge magnet 5 cm across another and counted 10 bumps. How far is it from one bump to the next, in millimetres? One bump is one N stripe and one S stripe. So how wide is one stripe? (5 cm is 50 mm.) **5 mm from bump to bump, so one stripe is about 2 and a half mm wide.**. Share 50 mm among 10 bumps, and you get 5 mm for each bump. From one bump to the next you go past two stripes, an N and an S. Half of 5 mm is 2 and a half mm, so that's how wide one stripe is. (queues `math.division.sharing-and-grouping.L3`)
+- Somebody let the magnet boats go 10 times, with N facing N. 9 times one turned and they stuck together. Once they drifted apart and stopped. Draw a bar chart and say what it shows. **A bar of 9 for "turned and stuck" and a bar of 1 for "stayed apart". Almost every time, they ended up together.**. The tall bar shows what usually happens. The short one is interesting too. Perhaps the boats had drifted so far apart that they couldn't pull each other any more. (queues `math.data.bar-charts.L3`)
 
 ## Song
 Tiny Magnets, All in Line (sci.magnets.L3): Topic-level song for Magnets L3
 
 ## Links
-- [PhET Magnet and Compass](https://phet.colorado.edu/en/simulations/magnet-and-compass) · simulation: A free online simulation. Flip the bar magnet and watch the compass needles turn to follow its poles.
-- [The Letter of Petrus Peregrinus on the Magnet, 1269 (English translation, 1904)](https://www.gutenberg.org/ebooks/50524) · interactive: For the parent: the real letter, free to read. Chapter 5 describes the floating test and chapter 6 the rule of poles.
-- [Exploratorium: Science Snacks](https://www.exploratorium.edu/snacks) · interactive: Free, tested hands-on activities from a science museum in San Francisco. Search for magnets.
-- [Visvesvaraya Industrial and Technological Museum](https://www.vismuseum.gov.in/) · place · Bengaluru: A large science museum with hands-on physics exhibits. Check the website for what is open.
+- [PhET Magnet and Compass](https://phet.colorado.edu/en/simulations/magnet-and-compass) · simulation: A free simulation. Flip the bar magnet on the screen and watch the compass needles follow its poles.
+- [The Letter of Petrus Peregrinus on the Magnet, 1269 (English translation, 1904)](https://www.gutenberg.org/ebooks/50524) · interactive: For the parent: the real letter, free to read. In chapter 5 he floats a stone, and in chapter 6 he tells which poles pull and which push.
+- [Exploratorium: Science Snacks](https://www.exploratorium.edu/snacks) · interactive: Free things to try at home, tested by a science museum in San Francisco. Search for magnets.
+- [Visvesvaraya Industrial and Technological Museum](https://www.vismuseum.gov.in/) · place · Bengaluru: A big science museum where you may touch and try many things. Look at the website to see what's open.
 
 ## Things to buy
-- [A pair of bar magnets with the north ends marked](https://www.amazon.in/s?k=bar+magnet+pair+school) (tool): Every main activity needs two magnets with poles at their ends. Bendy fridge magnets do not work for this, because their poles are in stripes on one face. Used in e1, a1, a2, p1, c1. 
-- [A few ring magnets with a hole in the middle](https://www.amazon.in/s?k=ring+magnet+school+set) (tool): Only needed for Floating Rings on a Pencil, which is optional. Some school magnet sets include them. Used in a3. 
-- [Mickey's Magnet by Franklyn M. Branley and Eleanor K. Vaughan](https://www.amazon.in/s?k=Mickeys+Magnet) (book): A boy spills a box of pins and finds out what his magnet can do, including making a needle into a magnet. It matches what the child finds with the magnet poles. Used in a1. Read it together after the magnet pole experiment.
-- [A magnetic compass](https://www.amazon.in/s?k=magnetic+compass+school) (tool): Used in Magnet Boats: what does a pushed-away magnet do?. About ₹30 to ₹150. A phone compass app also works. Used in e1. Get it before Magnet Boats: what does a pushed-away magnet do?.
-- [A 30 centimetre ruler with millimetres](https://www.amazon.in/s?k=30+cm+ruler) (tool): Used in Magnet Boats: what does a pushed-away magnet do?, The Bumpy Slide: how many poles does a fridge magnet have?. About ₹10 to ₹30. Any school ruler is fine. Used in e1, e2. Get it before Magnet Boats: what does a pushed-away magnet do?.
-- [Modelling clay or plasticine](https://www.amazon.in/s?k=modelling+clay+plasticine) (material): Used in Floating Rings on a Pencil, Make a Magnet Hover. About ₹40 to ₹120. Atta dough mixed with a little salt works. Used in a3, c1. Get it before Floating Rings on a Pencil.
-- [Chart paper or card (a few sheets)](https://www.amazon.in/s?k=chart+paper+sheets) (material): Used in The Repel Racer. About ₹10 to ₹25 a sheet. Cut open an old cardboard box. Used in p1. Get it before The Repel Racer.
-- [A small toy car with free-rolling wheels](https://www.amazon.in/s?k=toy+car+pull+back+small) (material): Used in The Repel Racer. About ₹100 to ₹200. A marble or a round torch cell works. Used in p1. Get it before The Repel Racer.
-- [Iron nails or iron filings](https://www.amazon.in/s?k=iron+filings+science) (material): Used in Magnet or Plain Iron? The Wrapped Mystery. About ₹20 to ₹80. Short steel nails from a hardware shop. Used in a2. Get it before Magnet or Plain Iron? The Wrapped Mystery.
-- [Printed pages for the game cards and the worksheets]() (material): The game pieces and the worksheets are meant to be printed. A copy shop charges about ₹1 to ₹2 a page. Plain paper is fine. Used in g1, g2, ws-core, ws-stretch, ws-challenge. Print the game and the core worksheet before the first session.
+- [A pair of bar magnets with the north ends marked](https://www.amazon.in/s?k=bar+magnet+pair+school) (tool): You need two magnets with their poles at the ends for nearly everything here. Bendy fridge magnets don't work for that, because their poles are in stripes. Used in e1, a1, a2, p1, c1. 
+- [A few ring magnets with a hole in the middle](https://www.amazon.in/s?k=ring+magnet+school+set) (tool): Only for Floating Rings on a Pencil, which you can leave out. Some school magnet sets have them. Used in a3. 
+- [Mickey's Magnet by Franklyn M. Branley and Eleanor K. Vaughan](https://www.amazon.in/s?k=Mickeys+Magnet) (book): A boy spills a box of pins and finds out what his magnet can do. He even makes a needle into a magnet. Used in a1. Read it together after Magnet Boats.
+- [A magnetic compass](https://www.amazon.in/s?k=magnetic+compass+school) (tool): For Magnet Boats, to find north. It costs about ₹30 to ₹150. A compass app on a phone works too. Used in e1. Get it before Magnet Boats.
+- [A 30 centimetre ruler with millimetres](https://www.amazon.in/s?k=30+cm+ruler) (tool): For Magnet Boats and the Bumpy Slide. It costs about ₹10 to ₹30, and any school ruler will do. Used in e1, e2. Get it before Magnet Boats.
+- [Modelling clay or plasticine](https://www.amazon.in/s?k=modelling+clay+plasticine) (material): For Floating Rings on a Pencil and for Make a Magnet Hover. It costs about ₹40 to ₹120. Dough made of atta and a little salt works as well. Used in a3, c1. Get it before Floating Rings on a Pencil.
+- [Chart paper or card (a few sheets)](https://www.amazon.in/s?k=chart+paper+sheets) (material): For the walls or the body of the car in the Repel Racer. It costs about ₹10 to ₹25 a sheet, and an old cardboard box does the same job. Used in p1. Get it before The Repel Racer.
+- [A small toy car with free-rolling wheels](https://www.amazon.in/s?k=toy+car+pull+back+small) (material): For the Repel Racer, if you don't want to build the car yourself. It costs about ₹100 to ₹200. Choose a light plastic car with wheels that turn easily, and not a steel one. Used in p1. Get it before The Repel Racer.
+- [A few big iron nails](https://www.amazon.in/s?k=iron+nails+4+inch) (material): For the Wrapped Mystery. They cost about ₹20 to ₹80 in a hardware shop. A steel bolt or spoon from home will do as well. Used in a2. Get them before the Wrapped Mystery.
+- [Printed pages for the game cards and the worksheets]() (material): The game cards and the worksheets are made to be printed. A copy shop takes about ₹1 to ₹2 a page, and plain paper is fine. Used in g1, g2, ws-core, ws-stretch, ws-challenge. Print the game and the core worksheet before the first session.
 
 ## Warm-up
-- What are the ends of a magnet called? → Poles.
-- Do two north poles attract or repel? → Repel.
-- Do a north pole and a south pole attract or repel? → Attract.
-- Is a steel spoon attracted by both poles? → Yes.
-- Cut a magnet in two. How many poles does each piece have? → Two: a north and a south.
-- What is the sure test of a magnet? → Repelling another magnet.
+- What do we call the two ends of a bar magnet? → Poles.
+- Do two north poles attract or repel? → They repel. They push each other away.
+- Do a north pole and a south pole attract or repel? → They attract. They pull each other.
+- Which pole of a magnet pulls a steel spoon? → Both of them.
+- You cut a magnet in two. How many poles does each piece have? → Two, a north and a south.
+- How can you be sure that something is a magnet? → Your magnet can push it away.
 - A magnet is free to turn. Where does its north pole point? → North.
-- A pushed-away floating magnet turns round. What does it do then? → It attracts and sticks.
+- A floating magnet gets pushed away. What does it do then? → It turns, and then it attracts and sticks.
 
 ## Plan
 - Start options: a1, story, e1, cards, g2, big_questions
@@ -662,3 +833,5 @@ Tiny Magnets, All in Line (sci.magnets.L3): Topic-level song for Magnets L3
 - Cabrera, B., 'First results from a superconductive detector for moving magnetic monopoles', Physical Review Letters 48, 1982
 - Dirac, P. A. M., 'Quantised singularities in the electromagnetic field', Proceedings of the Royal Society A 133, 1931
 - Blakemore, R., 'Magnetotactic bacteria', Science 190, 1975
+- Gilbert, W., De Magnete, 1600: Book 1 (cutting a lodestone, the names of the poles), Book 6 (the Earth as a magnet)
+- Mallinson, J. C., 'One-sided fluxes: a magnetic curiosity?', IEEE Transactions on Magnetics 9, 1973; Halbach, K., 'Design of permanent multipole magnets', Nuclear Instruments and Methods 169, 1980

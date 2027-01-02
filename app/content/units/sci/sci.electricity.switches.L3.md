@@ -1,279 +1,476 @@
-# Switches: how a tiny gap turns a light off, and how switches make choices
+# Switches: how a tiny gap turns a light off, and how two switches can choose
 `sci.electricity.switches.L3`
 
-**Summary.** You lift a paper clip by the width of a hair, and a bulb goes dark. How can so small a gap stop the electricity in a whole circuit? In this lesson you make a switch from a paper clip and card, using only a 1.5 volt cell, foil and a small bulb. You find that a switch works anywhere in a simple loop, and that two switches together can make a choice. Then you follow switches into the walls of a home, into a phone, and into the cells of living beings.
+**Summary.** You lift a paper clip by the width of a hair, and a bulb goes dark. In this lesson you build that switch yourself from card, two pins and a paper clip, with one small battery. You find out where in a loop a switch can go, and what two switches can do together that one can't. Then you look at the switches in your home, and at why they're safe to press and a socket isn't safe to touch.
 
-**Intro.** *Press a torch button and the light comes on at once. Let go of a doorbell and the sound stops at once. What is happening inside, under your finger?* Inside every switch two pieces of metal either touch or do not touch. That is all. When they touch, the circuit is a complete loop and the electricity moves. When they part, there is a gap, and everything in the loop stops. Today you will build this with a paper clip and one small cell. You will never use a wall socket or anything plugged into one. Then you will ask a harder question: with two switches and one bulb, which switch is the one that lights it?
+**Intro.** *Push the switch of a torch, and the light goes out at once. Your thumb moved less than the width of a fingernail. The batteries inside aren't empty, and the bulb isn't broken. So how can such a tiny move stop the whole torch?* First you build a switch of your own from a paper clip and a piece of card. You need only one small battery, a little bulb and some kitchen foil. We never use a wall socket, or anything that's plugged into one, because that electricity can kill.
+
+After that comes a harder question. If you have two switches and one bulb, which of the two switches is the one that lights it?
+
+**The big question, asked again at the end.** The switch of a torch moves less than the width of a fingernail, and the light goes out at once. How can such a tiny move stop the whole torch?
+
+**The idea a true answer holds (only IAm sees this).** A bulb lights only if electricity can go all the way round, from the battery through the bulb and back. Two pieces of metal in the switch are part of this loop. When you move them apart, there's a little air between them, and a small battery can't push electricity through air. So there's a gap in the loop. And everything in the loop starts and stops together, so one gap stops it in the bulb too.
 
 ## Learning outcomes
-0. I can say what a switch does: it closes a gap in a circuit to let current flow, and opens the gap to stop it.
-1. I can build a working switch from a paper clip, card and foil with a 1.5 volt cell and a small bulb.
-2. I can sort materials into those that carry current and those that stop it, and say which a switch needs where.
-3. I can show that a switch works on either side of the bulb in a simple loop, and explain why.
-4. I can tell what two switches do in a row and side by side.
-5. I can say simply why a home switch is put on the live wire, and why I never touch sockets or open switches.
-6. I can say what to do if someone gets an electric shock, and that the emergency number is 112.
+0. I can say what a switch does: it closes a gap in a loop so that electricity can go round, or opens the gap to stop it.
+1. I can build a switch that works from a paper clip, card and foil, with one AA battery and a small bulb.
+2. I can sort things into conductors and insulators, and say where a switch needs each of them.
+3. I can show that a switch works before the bulb and after it, and explain why.
+4. I can tell what two switches do in a row, side by side, and on a staircase.
+5. I can say why a home switch is on the live wire, and why I never touch sockets or open switches.
+6. I can say what to do if somebody gets an electric shock, and that the emergency number is 112.
 
 ## Terms
-- **Switch**: A part that opens or closes a gap in a circuit, so that current can flow or stop. A switch does not make electricity or use it up. *e.g.* The button on a torch is a switch. When you press it, the light comes on, and when you let go, it goes off.
-- **Circuit**: A complete loop of wire and parts that electric current can go round, from a cell through a bulb and back to the cell. *e.g.* A cell, two foil strips and a bulb joined end to end make a circuit, and the bulb lights.
-- **Loop**: A path that goes all the way round and comes back to where it began, with no gap in it. *e.g.* A ring of children holding hands is a loop, and a squeeze can pass right round it.
-- **Cell**: A small source that pushes electric current round a circuit. A torch cell, such as an AA cell, pushes with 1.5 volts. *e.g.* A torch holds two or three AA cells in a row, and they push the current round the torch's circuit.
-- **Battery**: Two or more cells joined together. In everyday talk, a single cell is often called a battery too. *e.g.* Three AA cells in a row in a torch are a battery of 4.5 volts.
-- **Bulb**: A small glass lamp with a thin wire inside, called a filament, that glows when current passes through it. *e.g.* A small torch bulb lights when it is part of a complete loop with a 1.5 volt cell.
-- **Current**: Electric charge on the move. In a metal wire it is made of tiny particles called electrons, all drifting round the loop together. *e.g.* When a closed switch completes the loop, current flows through the bulb and it lights.
-- **Closed switch**: A switch with its metal parts touching, so the loop is complete and current flows. 'Closed' means the gap is closed. *e.g.* A paper clip lying on both pins makes a closed switch, and the bulb lights.
-- **Open switch**: A switch with a gap between its metal parts, so the loop is broken and current stops. 'Open' means the gap is open. *e.g.* A paper clip lifted off the second pin makes an open switch, and the bulb goes dark.
-- **Gap**: A space with no metal in it, where current cannot cross. Even a gap as thin as a hair stops the current of a small cell. *e.g.* When you lift a paper clip a hair's width off a pin, the gap stops the whole loop.
-- **Conductor**: A material that lets electric current pass easily. Metals are conductors. *e.g.* A steel spoon laid across the gap of a switch lights the bulb, so steel is a conductor.
-- **Insulator**: A material that does not let electric current pass. Plastic, rubber, glass and dry paper are insulators. *e.g.* A plastic ruler laid across the gap of a switch leaves the bulb dark, so plastic is an insulator.
-- **Graphite**: The dark, soft material in a pencil. It is one of the few conductors that is not a metal. *e.g.* A short piece of pencil lead laid across the gap may light a small bulb, though weakly.
-- **Contact**: One of the two metal pieces in a switch that touch to complete the loop. *e.g.* In a paper clip switch, the two split pins are the contacts.
-- **Split pin**: A small metal pin with two legs that you push through card and bend flat. It is also called a paper fastener. *e.g.* Two split pins pushed through a card make the contacts of a paper clip switch. Keep them away from children under 5.
-- **LED**: A small light that works with a tiny current. An LED lights only when it is joined the right way round. *e.g.* If an LED stays dark in your circuit, turn it round and try again.
-- **Electron**: A tiny particle, far too small to see, that carries a little electric charge. In a metal wire the current is made of electrons drifting round the loop. *e.g.* The electrons are already in the foil all the way round, and they all start to move together when you close the switch.
-- **Volt**: The unit for how hard a source pushes electric current. An AA cell pushes with 1.5 volts. *e.g.* A cell of 1.5 volts is gentle enough for children to use with a bulb and foil.
-- **Mains**: The electricity supply that comes into a home through its walls. It pushes far harder than a cell and can be dangerous, so hands stay off. *e.g.* A wall socket is joined to the mains, so a child never puts anything into it.
-- **Socket**: The place in a wall where a plug goes in to take electricity from the mains. Children never touch or put anything into a socket. *e.g.* A phone charger plugs into a socket, and only a grown-up plugs and unplugs it.
-- **Live wire**: The wire in home wiring that brings current in. It can give a shock to anyone who touches it and the ground. *e.g.* A wall switch is placed on the live wire, so that when the light is off, the lamp holder is not joined to it.
-- **Neutral wire**: The wire in home wiring that carries the current back out of the home. It completes the loop with the live wire. *e.g.* A lamp is joined to both the live and the neutral wire, so the loop is complete when the switch is closed.
-- **Earth wire**: A safety wire that joins the metal body of an appliance to the ground. If there is a fault, the current goes into the ground and not through a person. *e.g.* A metal fridge body is joined to the earth wire in the home's wiring.
-- **Fuse**: A short piece of thin wire made to melt when too much current flows. When it melts it makes a gap in the loop. *e.g.* If too many machines run at once, the fuse wire melts first, so the wires do not get hot enough to start a fire.
-- **Circuit breaker**: A switch that springs open by itself when too much current flows, or when current is leaking. It can be switched back on by a grown-up. *e.g.* A row of small circuit breakers in a box near the meter guards the wires of a home.
-- **Trip**: To snap open by itself. A circuit breaker trips when the current is too large. *e.g.* If a circuit breaker keeps tripping, it is giving a warning, and an electrician should be called.
-- **Main switch**: The big switch that turns off all the electricity in a home. A grown-up should know where it is. *e.g.* In a fault, a grown-up switches off the main switch first.
-- **Spark**: A small, very hot flash where current jumps across a thin gap. *e.g.* With the strong push of the mains, a spark can form when a wall switch is turned off. That is why the spring inside makes it flick open fast.
-- **Two-way switch**: A switch that chooses between two wires, and does not simply open or close a gap. Two of them let one light be worked from two places. *e.g.* A stair light often has a two-way switch at the bottom and another at the top.
-- **Float switch**: A switch worked by a float that rises and falls with the water. *e.g.* A float switch in a water tank opens the pump's circuit when the tank is full.
-- **Reed switch**: A switch with two thin metal strips in a small sealed tube. A magnet brought near makes the strips touch. *e.g.* A door alarm may have a reed switch on the frame and a magnet on the door.
-- **Sensor**: A part that senses something, such as light, touch, heat or a magnet, and sends a signal. *e.g.* A street light has a sensor that switches the lamp on when daylight fades.
-- **Bit**: One yes-or-no answer, which is the smallest piece of memory there can be. A switch that stays put holds one bit. *e.g.* A stay-put switch left down holds the answer 'was the last press an off press?'
-- **AND**: A way of joining two switches in a row, so that both must be closed for the bulb to light. *e.g.* A washing machine runs only when the door switch and the start switch are both closed.
-- **OR**: A way of joining two switches side by side, so that the bulb lights when either one, or both, is closed. *e.g.* A doorbell with a button at the front gate and another at the back door rings when either button is pressed.
-- **Relay**: A switch worked by electricity in place of a finger. A small current in a coil makes a magnet that closes another circuit. *e.g.* A car's key works a relay, which switches on the large current for the starter motor.
-- **Coil**: A wire wound round and round in a spiral. When current flows in a coil round iron, it becomes a magnet. *e.g.* The coil in a relay becomes a magnet when a small current flows in it.
-- **Transistor**: A tiny switch with no moving parts, made from a crystal such as silicon. A small signal decides whether current can pass. *e.g.* The chip in a phone holds crores of transistors, each switching on and off many times in a second.
-- **Semiconductor**: A material, such as silicon, that carries current only under certain conditions. Transistors are made from semiconductors. *e.g.* A small signal changes the conditions in a silicon crystal, so it lets the current pass or stops it.
-- **Amplifier**: A part that makes a weak signal stronger. *e.g.* A radio uses an amplifier to turn a faint signal from its aerial into sound loud enough to hear.
-- **Logic**: The rules for joining yes-or-no statements with words such as AND, OR and NOT. *e.g.* 'The door is shut AND the start button is pressed' follows the rule of AND.
-- **Gene**: A stretch of DNA that carries the instructions for making one part of a living being. A cell can switch a gene on or off. *e.g.* A bacterium switches on the genes for digesting milk sugar only when milk sugar is around.
-- **DNA**: The long molecule inside cells that carries a living being's genes, written in a code of four letters. *e.g.* Nearly every cell in your body carries the same DNA.
-- **Protein**: A large molecule that does much of the work in a cell. Some proteins sit on DNA and switch genes off. *e.g.* In the bacterium that digests milk sugar, a protein sits on the DNA and blocks the gene until milk sugar arrives.
-- **Bacterium**: A living being made of a single cell, too small to see without a microscope. The plural is bacteria. *e.g.* A bacterium called E. coli lives in the guts of many animals and can feed on milk sugar.
-- **Nerve cell**: A cell that carries signals through the body of an animal. It sends a signal by opening and closing tiny gates in its skin. *e.g.* When you touch something hot, nerve cells carry the signal to your brain in a fraction of a second.
-- **Digital**: Made of separate states with nothing counted in between, like a switch that is either on or off. *e.g.* A staircase is digital, because you stand on one step or the next and not between.
-- **Continuous**: Able to change smoothly by any amount, with nothing missed in between, like the height of water in a tank. *e.g.* A ramp is continuous, because you can stand at any height along it.
-- **Electric charge**: The property that makes particles such as electrons push and pull on one another. Science can measure charge exactly and has no final answer yet to what it is. *e.g.* A rubbed balloon sticks to a wall because rubbing has moved some charge onto the balloon.
-- **Electric shock**: The harm done when current from the mains passes through a person. It can be very dangerous, so children keep away from sockets and wires. *e.g.* If someone gets an electric shock, call 112, shout for a grown-up and do not touch them.
-- **Mover**: The part of a switch that brings the contacts together or moves them apart. *e.g.* In a paper clip switch, the clip is the mover.
-- **Foil**: A very thin sheet of metal, such as the aluminium foil used in the kitchen. Folded into a strip, it can act as a wire. *e.g.* A strip of foil folded four times can join a cell to a bulb.
-- **Mineral**: A hard, natural material found in the ground, such as quartz, galena or salt. Rocks are made of minerals. *e.g.* Jagadish Chandra Bose used crystals of a mineral called galena to detect radio waves.
-- **Evolution**: The slow change in living beings over many generations, as those that suit their surroundings leave more young. It explains how living things come to have features such as a Venus flytrap's trap. *e.g.* Over a very long time, plants whose leaves could catch insects found food in poor soil, and so their kind spread.
-- **Ammeter**: A meter that measures how much electric current flows. It is put into the loop so that the current goes through it. *e.g.* An ammeter placed before the bulb and another placed after it show the same reading.
-- **Atom**: A piece of matter far too small to see. Everything solid, liquid and gas is made of atoms, joined together in many ways. *e.g.* A copper wire is a very long line of copper atoms, with electrons drifting among them when current flows.
-- **Molecule**: A group of atoms joined together. Some molecules are tiny, and some, like DNA, are very long. *e.g.* A molecule of water is made of three atoms joined together.
+- **Switch**: A place in a circuit where you can make a gap and close it again. It doesn't make electricity and doesn't use it up. *e.g.* The button on a torch is a switch. Press it, and the gap inside closes and the bulb lights.
+- **Circuit**: A loop that electricity can go round, from a battery through a bulb and back to the battery. *e.g.* A battery, two wires and a bulb, joined end to end, make a circuit, and the bulb lights.
+- **Loop**: A way that goes round and comes back to where it started, with no gap in it. *e.g.* Children who stand in a ring and hold hands make a loop.
+- **Battery**: A small thing with chemicals inside that pushes electricity round a circuit. An AA battery pushes with 1.5 volts. *e.g.* The two AA batteries in a TV remote push electricity through the remote.
+- **Cell**: Another name for one single battery. People who work with electricity say cell for one, and battery for two or more that are joined. *e.g.* Three cells in a row in a torch push with 1.5 + 1.5 + 1.5, so 4.5 volts.
+- **Bulb**: A small glass lamp with a very thin wire inside. When electricity goes through the thin wire, it gets hot and glows. *e.g.* A small torch bulb lights when it's part of a loop with an AA battery.
+- **Current**: Electricity that's moving. In a wire, the current is made of electrons that all move along together. *e.g.* When you close the switch, a current goes through the bulb.
+- **Closed switch**: A switch whose two pieces of metal touch. The gap is closed, so electricity can go round and the bulb lights. *e.g.* When the paper clip lies on both pins, the switch is closed.
+- **Open switch**: A switch with a gap between its two pieces of metal. Electricity can't go round, and the bulb is dark. *e.g.* When you lift the paper clip off the second pin, the switch is open.
+- **Gap**: A place in the loop where the metal is missing. There's only air there, and a small battery can't push electricity through air. *e.g.* Lift the paper clip by just a hair's width, and there's a gap.
+- **Conductor**: A material that lets electricity go through easily. All metals are conductors. *e.g.* A steel spoon across the gap lights the bulb, so steel is a conductor.
+- **Insulator**: A material that stops electricity. Plastic, rubber, glass, dry paper and air are insulators. *e.g.* A plastic ruler across the gap leaves the bulb dark, so plastic is an insulator.
+- **Graphite**: The dark stuff inside a pencil. It isn't a metal, but it lets electricity through, only not as easily as metal. *e.g.* With a pencil lead in the gap, a small bulb may glow weakly, or you may not see any light.
+- **Contact**: One of the two pieces of metal in a switch that have to be joined so that electricity can go through. *e.g.* In a paper clip switch the two pins are the contacts.
+- **Split pin**: A small metal pin with a round head and two legs. You push it through card and bend the legs apart. It's also called a paper fastener. *e.g.* Two split pins are the contacts of your paper clip switch. Keep them away from small children, who may swallow them.
+- **LED**: A small light that needs only a little electricity. It lights only if its longer leg is joined to the plus end of the battery. *e.g.* If your LED stays dark, swap its two legs.
+- **Electron**: A tiny particle, much too small to see. Electrons can move about in metal, and they're what moves when electricity goes through a wire. *e.g.* The electrons are in the foil already, all the way round, before you close the switch.
+- **Volt**: We measure in volts how hard electricity is pushed. *e.g.* An AA battery pushes with 1.5 volts, and a wall socket in India with about 230.
+- **Mains**: The electricity that comes into your home through wires from a power station. It pushes about 150 times as hard as an AA battery, and it can kill. *e.g.* The sockets and the ceiling lights are joined to the mains.
+- **Socket**: The place in the wall where a plug goes in. Behind its holes is metal that's joined to the mains, so never put anything else into it. *e.g.* A grown-up plugs in the phone charger.
+- **Live wire**: The wire that brings the push of the mains into your home. It can give you a shock. *e.g.* An electrician puts the switch on the live wire, so that the lamp is cut off from it when it's off.
+- **Neutral wire**: The wire on which electricity goes back from the lamp. *e.g.* Every lamp at home is joined to a live wire and a neutral wire.
+- **Earth wire**: A wire that joins the metal outside of a machine to the ground. If something inside comes loose, the electricity goes into the ground and not through you. *e.g.* A fridge has an earth wire, because you touch its metal door.
+- **Fuse**: A short piece of thin wire that melts when too much electricity goes through it. That makes a gap in the loop. *e.g.* If the live and the neutral wire touch each other, the fuse melts before the wires in the wall get too hot.
+- **Circuit breaker**: A switch that snaps open by itself when too much electricity goes through it. A grown-up can close it again. *e.g.* In many homes there's a row of circuit breakers in a box near the meter.
+- **Trip**: When a circuit breaker snaps open by itself, we say that it trips. *e.g.* If a breaker trips again and again, something is wrong, and you need an electrician.
+- **Main switch**: The switch that cuts off all the electricity in a home. *e.g.* If somebody gets a shock, a grown-up turns off the main switch.
+- **Spark**: A tiny, very hot flash where electricity jumps through the air across a thin gap. *e.g.* When you turn off a light, there can be a spark inside the switch for a moment.
+- **Two-way switch**: A switch that doesn't make a gap but chooses one of two wires. With two of them you can work one lamp from two places. *e.g.* A stair light often has one two-way switch at the bottom and one at the top.
+- **Float switch**: A switch that's moved by something that swims on water. When the water rises, the float rises with it. *e.g.* When the water tank is full, the float switch stops the pump.
+- **Reed switch**: A switch made of two thin strips of iron in a small glass tube. When a magnet comes close, the strips touch. *e.g.* A door alarm often has a reed switch on the frame and a magnet on the door.
+- **Sensor**: A part that notices something, like light, heat or a hand, and sends a signal. *e.g.* A street light has a sensor that notices when it gets dark.
+- **Bit**: One answer that can only be yes or no. It's the smallest piece of memory there can be. *e.g.* A light switch keeps one bit: on or off.
+- **AND**: Two switches in a row. This one and that one must be closed for the bulb to light. *e.g.* A washing machine starts only if the door is shut AND somebody has pressed start.
+- **OR**: Two switches side by side. If this one or that one is closed, the bulb lights. *e.g.* A bell rings if somebody presses the button at the front gate OR the one at the back door.
+- **Relay**: A switch that's moved by a magnet. The magnet works only while electricity goes through its coil, so one circuit can switch another. *e.g.* In a car, a relay switches on the strong electricity for the starter motor.
+- **Coil**: A wire that's wound round and round. When electricity goes through a coil with iron inside, it becomes a magnet. *e.g.* The coil in a relay pulls the strip of the switch.
+- **Transistor**: A tiny switch in which nothing moves. A small electric signal decides if electricity can go through. *e.g.* One phone chip can have about 1,900 crore transistors.
+- **Semiconductor**: A material, like silicon, that can be made to let electricity through or to stop it. Transistors are made from it. *e.g.* Silicon is a semiconductor, and it's made from sand.
+- **Amplifier**: Something that makes a weak signal stronger. *e.g.* The amplifier in a loudspeaker makes the weak signal from a phone strong enough to fill a room.
+- **Logic**: The rules for putting yes-or-no answers together with words like AND, OR and NOT. *e.g.* If it's dark AND somebody is near, then the light comes on. That's logic.
+- **Gene**: A piece of DNA with the instructions for making one part of a living being. A cell can switch a gene on or off. *e.g.* E. coli bacteria switch on their genes for eating milk sugar only when there's milk sugar around.
+- **DNA**: A very long thread inside the cells of a living being. All the instructions for building that being are written in it. *e.g.* Nearly every cell in your body has the same DNA.
+- **Protein**: Proteins are big molecules that do most of the work in a cell. *e.g.* In E. coli, a protein sits on the DNA and keeps a gene switched off, until milk sugar comes.
+- **Bacterium**: A living being made of only one cell, too small to see without a microscope. Two or more are called bacteria. *e.g.* A bacterium called E. coli lives in your gut, and she can eat milk sugar.
+- **Nerve cell**: A cell with a long thread who carries signals through the body. She does it by opening and closing tiny gates in her skin. *e.g.* When your toe touches something, nerve cells carry the news to your brain.
+- **Digital**: Made of separate steps with nothing in between. *e.g.* A staircase is digital, because you stand on one step or on the next.
+- **Continuous**: Changing smoothly, with no steps. *e.g.* A ramp is continuous, because you can stop at any height on it.
+- **Electric charge**: The thing that makes tiny particles like electrons push and pull on each other. *e.g.* Rub a balloon on your hair, and it gets extra charge and sticks to the wall.
+- **Electric shock**: When electricity goes through a person's body. It can burn, it can stop the heart, and it can kill. *e.g.* If somebody gets a shock, don't touch them. Shout for a grown-up and call 112.
+- **Mover**: The part of a switch that joins the two contacts or takes them apart. *e.g.* In a paper clip switch the mover is the clip.
+- **Foil**: A very thin sheet of metal. Kitchen foil is made of aluminium, so it lets electricity through. *e.g.* A strip of foil folded a few times works like a wire.
+- **Mineral**: A natural solid thing from the ground, like quartz, salt or galena. Rocks are made of minerals. *e.g.* Jagadish Chandra Bose used crystals of galena to notice radio waves.
+- **Evolution**: Living beings change slowly over a great many generations, because those who fit their place well have more young ones. *e.g.* Flytraps grow where the soil has little food. Plants whose leaves could hold insects did better there.
+- **Ammeter**: A meter that shows how much electricity goes through a wire. You put it into the loop, like a bulb. *e.g.* An ammeter before the bulb and another one after it show the same number.
+- **Atom**: Everything around you is made of atoms. They're far too small to see. *e.g.* A copper wire is made of copper atoms, and electrons can move about between them.
+- **Molecule**: Two or more atoms that hold on to each other. *e.g.* A water molecule is made of three atoms.
 
 ## Explanations
-### A switch is a gap in a circuit that you open and close on purpose · *defined*
-**Definition:** A circuit is a complete loop that electric current can go round, from a cell, through a bulb and back to the cell. A switch is a part that makes a gap in the loop or closes the gap.
+### A switch is a gap that you can open and close · *defined*
+**Definition:** A circuit is a loop that electricity can go round: from a battery, through a bulb and back to the battery. A switch is a place in the loop where you can make a gap and close it again.
 
-A bulb lights only when it is part of a complete loop. Break the loop anywhere, and the bulb goes dark. You could do this by pulling a wire off the cell each time. A switch does the same job neatly. It holds two pieces of metal that can be brought together or moved apart. Together, they complete the loop. Apart, they leave a gap. So a switch does not make electricity, store it or use it up. It only decides if the loop is whole.
-- e.g. The button on a torch pushes a metal strip against a contact, which completes the loop through the cells and the bulb.
-- e.g. Lifting one end of a foil strip off a cell is a switch too, only a clumsy one.
-### 'Closed' means on and 'open' means off, the opposite of a tap · *defined*
-**Definition:** A closed switch has its metal pieces touching, so current flows. An open switch has a gap, so no current flows.
+Imagine you have an AA battery, the small kind in a TV remote, and a little torch bulb and two wires. One wire goes from one end of the battery to the bulb. The other goes from the bulb back to the other end of the battery. Now the electricity can go all the way round, and the bulb lights. We call this a circuit, or just a loop, because you come back to where you started.
 
-The words for switches run the other way from the words for taps and doors. A closed tap stops water. A closed switch lets current through. An open door lets you pass. An open switch stops the current. The reason is that the words describe the gap. Closing a switch closes the gap in the loop. Opening a switch opens a gap. Electricians and engineers use 'closed' and 'open' because 'on' and 'off' describe the lamp. One switch does not always decide the lamp alone, as later cards show.
-- e.g. A circuit drawing shows an open switch as a little raised arm, like a drawbridge that is up.
-- e.g. A closed circuit is a complete loop. An open circuit is a loop with a gap in it.
-### A gap as thin as a hair is enough, because air does not carry the current of a small cell · *defined*
-**Definition:** A conductor is a material that lets electric current pass easily. An insulator is a material that does not let it pass. Metals are conductors. Air, plastic, rubber, glass and dry paper are insulators.
+Now take one wire off the battery. The bulb goes dark at once, because there's a gap in the loop and the electricity can't get round any more. Put the wire back, and the bulb lights again.
 
-When you lift the paper clip, the gap is filled with air. Air is an insulator for the gentle push of a 1.5 volt cell. So even a gap you can hardly see stops the whole loop. Test other things across the gap, one at a time. A steel spoon, a coin and a strip of foil should light the bulb. The dark core of a pencil may light it dimly, or not at all. That dark core is graphite, one of the few conductors that is not a metal. A plastic ruler, an eraser, a dry stick and a strip of paper should leave it dark.
-- e.g. Copper and aluminium are used for wires because they are very good conductors.
-- e.g. The plastic coat on a wire is an insulator. It keeps the current inside the copper and away from your hand.
-- e.g. Conductor and insulator are not always fixed labels. Water with salts in it, wet skin and even air can carry current when the push is strong, which is one reason mains electricity is dangerous.
-### Every switch has three parts: two contacts, a mover and an insulating body · *defined*
-**Definition:** The contacts are the two metal pieces that touch. The mover brings them together or apart. The body is an insulator that holds the parts and keeps fingers away from the metal.
+You could use a torch like that, but who wants to pull off a wire every time? So we put a switch into the loop. It has two pieces of metal that can touch each other or move apart. When they touch, the loop is complete and the bulb lights. When they're apart, there's a gap and the bulb is dark.
 
-Look at the paper clip switch. The two metal pins are the contacts. The paper clip is the mover, and it is also a conductor that bridges the pins. The card is the body. Card is an insulator, so current cannot sneak from one pin to the other through it. Every switch you will ever meet has these three parts, however it looks from outside. A switch needs a conductor exactly where the loop must be joined, and insulators everywhere else. If the body were made of metal, the switch could never be off.
-- e.g. In a wall switch the body is hard plastic, and the contacts are small pieces of brass or copper hidden inside.
-- e.g. In a torch with a metal case, the case itself is often part of the loop, and the sliding button moves a strip to touch it.
-### A switch you can make from a paper clip, two split pins, card and foil · *defined*
-**Definition:** A home-made switch needs two metal contacts fixed to an insulator, and a metal mover that can touch both. It is used only with small cells of 1.5 volts.
+So does the switch make the electricity? No, the battery is what pushes it round. The switch doesn't keep any electricity inside, and it doesn't use any up. It's like a bit of the wire that you can open and close whenever you want.
 
-Push two split pins through a piece of card, about 3 centimetres apart. Hook a metal paper clip round one pin so that it can swing and touch the other. Fold foil into long strips to use as wires, and tape them from the pins to an AA cell and a small torch bulb. Swing the clip onto the second pin and the bulb should light. This switch is safe because one AA cell pushes very gently. Never join the two ends of a cell with foil or wire alone, with no bulb in the loop. The foil and the cell get hot.
-- e.g. A press switch: fold a card in half, tape foil inside each half so that the two foils touch only when the card is pressed shut.
-- e.g. If you use an LED in place of a bulb, use one sold for 3 volts, with two AA cells in a row. It lights only one way round. If it stays dark, turn it round.
-### In a simple loop a switch works anywhere, before the bulb or after it · *defined*
-**Definition:** The current is the same all the way round a single loop. A gap anywhere in the loop stops the current everywhere in it at once.
+There's one thing to be careful about. Your loop must always have a bulb in it. If you join the two ends of a battery with only a wire or a strip of foil, far too much electricity goes round. The battery and the wire get hot in a few seconds, and they can burn you.
+- e.g. When you press the button of a torch, a strip of metal inside is pushed against another piece of metal, and the loop is complete.
+- e.g. If you lift a strip of foil off the end of a battery, that's a switch too. It's just not a very handy one.
+### A closed switch lights the bulb, and an open switch keeps it dark · *defined*
+**Definition:** A closed switch has its two pieces of metal touching, so electricity can go round. An open switch has a gap between them, so it can't.
 
-Many people guess that the switch must come before the bulb, to stop the electricity from reaching it. Try it. Put the switch between the cell's plus end and the bulb. Then move it between the bulb and the cell's minus end. The bulb should behave the same both times. The wires are already full of tiny charged particles called electrons, all the way round. When the loop is complete they all start to move together. When there is a gap they all stop together. A cycle chain is like this. Hold any one link still, and the whole chain stops.
-- e.g. A loop of children holding hands and passing a squeeze round stops everywhere when any two let go.
-- e.g. In a home the rule changes for safety, and the place of the switch matters a great deal. A later card explains why.
-- **Benjamin Franklin and scientists who followed him from the 1740s:** They pictured electricity as flowing out of the plus end of a source, round the circuit, and into the minus end. Circuit drawings still show current this way.
-- **J. J. Thomson, who found the electron in Cambridge in 1897, and physicists since:** In a metal wire the moving particles are electrons, and they drift from the minus end towards the plus end. This is the opposite direction. Both pictures give the same answers for where a switch can go, because either way the loop moves as a whole.
-### Switches differ in what moves them, and in whether they stay put · *defined*
-**Definition:** A push switch that springs back is closed only while it is pressed. A stay-put switch remains open or closed until someone moves it again. Other switches are moved by a tilt, a magnet, a float or light.
+Think of the tap in your kitchen. If it's open, the water comes, and if it's closed, the water stops. So what would you say about an open switch: does the bulb light or not?
 
-A doorbell button is closed only while your finger is on it. A spring opens it when you let go. A wall switch for a light is different. It stays where you leave it. Some switches are worked without any finger at all. A float switch in a water tank rises with the water and opens the pump's circuit when the tank is full. A reed switch has two thin metal strips sealed in a small tube, and a magnet brought near makes the strips touch. Many street lights have a sensor that switches them on when daylight fades.
-- e.g. A door alarm often has a reed switch on the frame and a magnet on the door.
-- e.g. A fridge has a small push switch in the door frame. The closed door presses it and the inside light goes off.
-- e.g. A slide switch on a toy and a rocker switch on a wall are both stay-put switches.
-### A stay-put switch holds a memory of the last thing done to it · *defined*
-**Definition:** A switch that stays where it is left has two possible states and keeps one of them. Keeping one of two states is the smallest piece of memory there can be.
+It doesn't! With switches the words are the other way round, and lots of people mix them up. We're talking about the gap. If you open the switch, you open a gap, and nothing can get across. If you close the switch, you close the gap, the two pieces of metal touch, and the bulb lights.
 
-Press a stay-put switch and walk away. An hour later the switch is still as you left it. In a small way, the switch has remembered. It holds the answer to one yes-or-no question: was the last press an 'on' press? Engineers call one such yes-or-no answer a bit. A doorbell button remembers nothing, because it springs back. This difference looks small. It turns out to be the start of every computer memory, which is built from a huge number of tiny parts that each hold one bit.
-- e.g. A switch left on in an empty room tells the next person that someone was there and forgot.
-- e.g. A row of 8 stay-put switches can make 256 different patterns, since each one doubles the number of patterns.
-### Two switches in a row need both closed, and two side by side need only one · *defined*
-**Definition:** Switches in a row are joined one after the other in the same loop. Switches side by side each give the current its own path across the gap.
+It helps to think of a bridge that can be lifted, with a road on both sides. When the bridge is up, there's a gap in the road and no car can cross. When it's down, the gap is closed and the cars can go.
 
-Put two paper clip switches one after the other in the loop. The bulb lights only when the first and the second are both closed. Engineers call this arrangement AND. Now join the two switches side by side, so that each one bridges the same gap. The bulb lights when the first or the second is closed, or both. Engineers call this OR. So two switches and a few strips of foil can answer a small question about the world. One example is 'are both doors shut?' Another is 'has anyone pressed a button?'
-- e.g. A washing machine runs only when the door switch and the start switch are both closed. That is AND.
-- e.g. A doorbell with a button at the front gate and another at the back door rings when either is pressed. That is OR.
-- e.g. A lift moves only when every door switch on every floor is closed.
-### Two-way switches: one stair light worked from two places · *defined*
-**Definition:** A two-way switch does not open the circuit. It chooses between two wires. Two such switches joined by two wires light the lamp when both have chosen the same wire.
+So why don't we just say on and off? At home we do, and that's fine. But on and off tell you about the lamp, and open and closed tell you about the switch itself. There are lamps with two switches, where you can't tell from one switch if the lamp is on. There it really helps to have both pairs of words.
+- e.g. In drawings of circuits, an open switch looks like a little arm that's lifted up, and a closed one looks like an arm lying flat.
+- e.g. A loop with no gap is called a closed circuit, and a loop with a gap is an open circuit.
+### Why a gap as thin as a hair is enough · *defined*
+**Definition:** A conductor is a material that lets electricity go through easily, like metal. An insulator is a material that stops it, like plastic, rubber, glass, dry paper and air.
 
-A stair light often has one switch at the bottom and one at the top. Either switch can turn the light on or off, whatever the other is doing. Each switch is like a see-saw that touches one of two wires running between them. If both switches touch the same wire, the loop is complete and the light is on. If they touch different wires, the loop has a gap. So flipping either switch always changes the light. With these switches, the position of one switch alone tells you nothing about the light.
-- e.g. A bedroom light with one switch at the door and another beside the bed is wired this way.
-- e.g. You can model it with small cells: two card see-saws of foil, two foil 'traveller' strips between them, a cell and a bulb.
-- **Electricians in India, Britain and Australia:** An ordinary wall switch is usually on when its lower half is pressed in. Many people learn 'down is on' as children.
-- **Electricians in the United States and Canada:** An ordinary wall switch is usually on when it is flipped up. Both customs work equally well. The electricity follows the loop and is not affected by which way people agreed to mount the switch.
-### The wall socket pushes roughly 150 times harder than one AA cell, so hands stay off · *defined*
-**Definition:** The volt is the unit for how hard a source pushes electric current. An AA cell pushes with 1.5 volts. The mains supply in Indian homes pushes with roughly 230 volts.
+Lift the paper clip of your switch just a tiny bit, so little that you can hardly see it. The bulb goes dark. But the gap is so small! Can't the electricity just jump across?
 
-Divide 230 by 1.5 and you get roughly 150. The mains pushes roughly 150 times harder than the cell in your switch. The gentle push of one cell cannot drive a harmful current through dry skin. The push of the mains can drive a current through a human body that stops the heart. That is why every test in this lesson uses small cells only. Never put a finger, a pin, foil or a wire into a wall socket. Never open a wall switch or a plug. Wet hands make it worse, because water with salts in it carries current.
-- e.g. Two AA cells in a row give 3 volts. That is still far below anything harmful.
-- e.g. The thick wires on tall towers outside towns carry many thousands of volts. That is why nobody may climb the towers or fly a kite near the wires.
-### A home switch is put on the live wire, so that 'off' leaves the lamp safe · *defined*
-**Definition:** Home wiring brings current on a live wire and takes it back on a neutral wire. The live wire is the one that can give a shock to anyone touching it and the ground.
+No, because the gap isn't really empty. There's air in it, and air doesn't let the electricity of a small battery go through. A material that stops electricity is called an insulator. The battery pushes too gently to get through even a hair's width of air, so it makes no difference if the gap is thin or wide.
 
-In your paper clip loop the switch works on either side of the bulb. In a home it also works on either side, in the sense that the lamp goes dark. But think about what is left when the lamp is off. If the switch breaks the live wire, nothing beyond the switch is joined to the live wire, and the lamp holder is safe. If the switch were on the neutral wire, the lamp would be dark and its holder would still be joined to the live wire. Someone changing the bulb could get a shock. Only a trained electrician does wiring, and even with the switch off, children never touch a lamp holder.
-- e.g. Electricians use a tester to check which wire is live before they touch anything, and they switch off the main switch first.
-- e.g. A third wire, the earth wire, joins the metal body of a fridge or iron to the ground. If there is a fault, the current goes into the ground and not through a person.
-### Fuses and circuit breakers are switches that open by themselves · *defined*
-**Definition:** A fuse is a thin wire that melts and breaks the loop when too much current flows. A circuit breaker is a switch that springs open by itself when the current is too large or is leaking.
+And what if you put something else in the gap? Lay a steel spoon across it so that it touches the metal on both sides. The bulb lights, because steel lets electricity through. A material that does that is called a conductor. All metals are conductors, so a coin works as well, and a key, and a strip of aluminium foil.
 
-If two bare wires touch, or too many machines run at once, a very large current can flow. Wires then get hot enough to start a fire. A fuse is a short piece of thin wire made to melt first. When it melts, the loop has a gap. Most homes now have small circuit breakers in a box near the meter. Each one trips, which means it snaps open, when the current is too large. Another kind compares the current going out with the current coming back. If some is missing, it may be leaking through a person, and the breaker opens in a small fraction of a second.
-- e.g. A tripped breaker can be switched back on by a grown-up, once the cause has been found. A melted fuse wire has to be replaced.
-- e.g. A breaker that keeps tripping is giving a warning, and an electrician should be called.
-### Electric shock: keep back, call 112 and get a grown-up · *defined*
-**Definition:** A person getting a shock from the mains may still be joined to the current. Anyone who touches them can get the same shock.
+Now try a plastic ruler, an eraser, a dry ice-cream stick or a piece of paper. The bulb stays dark with every one of them, because plastic, rubber, dry wood and dry paper are insulators, just like the air.
 
-If you see someone getting a shock, do not touch them, however much you want to help. Call 112, India's emergency number, and say what happened and where. If you are alone, shout for a grown-up too. A grown-up switches off the main switch if they can reach it safely. If they cannot, they stand on something dry. They push the person clear with a dry wooden stick, never with bare hands or anything wet or metal. Stay with the person until help comes. These steps are worth saying aloud at home once, so that everyone knows them.
-- e.g. Know where the main switch of your home is, and who is tall enough to reach it.
-- e.g. A fallen wire on a wet road after a storm may be live. Stay far away and tell a grown-up, who can call the electricity office or 112.
-### A spark jumps when a switch opens, so switches are made to snap · *defined*
-**Definition:** As two contacts carrying a large current begin to part, the current can keep flowing across the first tiny gap as a hot spark.
+That's also why wires have a plastic coat. The electricity goes through the copper inside, and the plastic keeps it in, away from your hand and away from the other wires.
 
-Air stops the current of a small cell. With the strong push of the mains, the current can cross a very thin gap for a moment as a spark. A spark is extremely hot. If the contacts part slowly, the spark lasts longer and burns the metal a little each time. So the mover inside a wall switch is driven by a spring. However slowly you press, the spring flicks the contacts apart quickly. That flick is the click you hear. Your paper clip switch needs no spring, because one small cell cannot make a spark worth noticing.
-- e.g. In a dark room you may see a tiny flash inside an old wall switch as it is turned off. Look from a distance and never open the switch.
-- e.g. Welders use a steady, powerful spark on purpose, to melt and join steel.
-### A relay is a switch worked by electricity in place of a finger · *defined*
-**Definition:** A relay has a coil of wire that becomes a magnet when a small current flows in it. The magnet pulls a metal strip that closes or opens a second, separate circuit.
+But don't think that an insulator stops electricity always and everywhere. It depends on how hard the electricity is pushed. The electricity in the walls of your home is pushed much harder than a battery can push. It can go through wet skin and right through a person, and that's why we never touch it.
 
-A switch does not need a hand. In a relay, a small current in one circuit makes an iron core into a magnet. The magnet pulls a springy metal strip across a gap in a second circuit. So one circuit switches another. This means a weak current can control a strong one from far away. It also means that the result of one switch can be fed into the next. The American scientist Joseph Henry built an early relay in about 1835. Telegraph lines soon used relays to pass messages on across whole countries.
-- e.g. When a car's key is turned, a small current works a relay that switches on the large current for the starter motor.
-- e.g. Railway signals have long been worked by rooms full of relays, which stop two trains from being sent onto the same track.
-### A transistor is a switch with no moving parts · *defined*
-**Definition:** A transistor is a tiny part made from a material such as silicon. A small electric signal on one of its three connections decides whether current can pass between the other two.
+There's one odd one: the dark part inside a pencil. It's called graphite. It isn't a metal, but it does let electricity through, only not as easily as metal. So the bulb may glow weakly with it, or you may not see any light at all.
+- e.g. Most wires are made of copper, because copper lets electricity through very easily and it bends without breaking.
+- e.g. Screwdrivers for electricians have thick plastic handles, so that the hand never touches the metal.
+### The three parts of every switch · *defined*
+**Definition:** The contacts are the two pieces of metal that have to be joined. The mover joins them or takes them apart. The body is an insulator that holds everything and keeps your fingers off the metal.
 
-A relay has a strip that must move, so it is slow and it wears out. In 1947, at Bell Laboratories in the United States, John Bardeen, Walter Brattain and William Shockley made a new kind of switch. It was a solid crystal with nothing in it that moves. It was named the transistor. Silicon is a semiconductor, which means it carries current only under certain conditions. A small signal changes those conditions. Transistors can be made unbelievably small. The main chip in a recent phone holds hundreds to well over a thousand crore of them. Each can switch on and off hundreds of crore times in a second.
-- e.g. A light that comes on when you wave a hand near it uses a sensor and a transistor in place of a finger and a mover.
-- e.g. Before transistors, radios and early computers used glass valves as switches. The valves were as big as a thumb, got hot and often failed.
-- **Jagadish Chandra Bose, in Kolkata around 1900:** Long before the transistor, he used crystals of a mineral called galena to detect radio waves. The crystal let current pass more easily one way than the other. This was an early working use of a semiconductor, the family of materials that transistors are made from.
-- **Bardeen, Brattain and Shockley at Bell Laboratories in 1947:** They showed that a semiconductor crystal could do more than detect. A small current could control a larger one, so the crystal could act as a switch and as an amplifier, which makes a weak signal stronger.
-### Switches joined together can do logic and sums · *defined*
-**Definition:** Logic is the set of rules for joining yes-or-no statements with words such as AND, OR and NOT. A circuit of switches can follow those rules exactly.
+Look at a switch made from a piece of card, two metal pins and a paper clip. What does each of them do?
 
-You saw that two switches in a row act as AND, and two side by side act as OR. In 1937 a young American student, Claude Shannon, showed that this goes all the way. Any piece of yes-or-no reasoning can be built from switches, and so can adding numbers, if numbers are written using only two digits. A few years earlier Akira Nakashima, an engineer in Japan, had published similar ideas about switch circuits. The rules of yes-and-no reasoning they used had been set out by George Boole in England in 1854. A computer is a very large number of switches joined in this way.
-- e.g. Counting with two digits: 0, 1, 10, 11, 100 stand for zero, one, two, three and four. Each place is one switch, off or on.
-- e.g. A calculator adding 2 and 3 is opening and closing transistors that are joined as ANDs, ORs and NOTs.
-- **Pingala, an Indian scholar of verse who lived perhaps about 2,200 years ago:** Sanskrit verse is built from short and long syllables. In his work on metre he listed every possible pattern of short and long in a line, step by step. This is a full system of patterns made from two signs, written long before any machine used one. Scholars are not sure of his exact dates.
-- **The Chinese Book of Changes, and Gottfried Leibniz in Germany in 1703:** The old Chinese book builds its 64 figures from stacks of six lines, each either broken or unbroken. Leibniz wrote out counting with only 0 and 1, and noticed that the 64 figures match the numbers 0 to 63 written that way.
-### Living beings use switches too: in genes, in nerves and in a plant's trap · *defined*
-**Definition:** A gene is a stretch of DNA that carries the instructions for making one part of a living being. A cell can switch a gene on, so that its instructions are used, or off.
+The two pins are where the two wires end. If they're joined, the loop is complete. We call them the contacts. The paper clip hangs on one pin, and you can swing it until it touches the other one. That's the mover. It has to be metal, because the electricity goes through it from one pin to the other.
 
-Bacteria called E. coli can feed on milk sugar. They make the tools for digesting milk sugar only when milk sugar is around. In 1961 François Jacob and Jacques Monod in Paris worked out how. A small protein sits on the DNA and blocks the gene. When milk sugar arrives, the protein lets go, and the gene is switched on. Your own nerve cells carry signals by opening and closing tiny gates in their skins. A Venus flytrap closes the trap made by her leaves only when the hairs inside are touched twice within about half a minute. One touch alone does nothing, which is like two switches in a row.
-- e.g. Every cell in your body holds the same genes. A skin cell and a nerve cell differ because different genes are switched on in each.
-- e.g. Barbara McClintock, studying maize in the 1940s, saw that something was switching genes on and off and changing the colours of the grains. Few scientists accepted her idea for many years, and she later received a Nobel Prize.
-- **Jagadish Chandra Bose in the early 1900s, and plant scientists such as Monica Gagliano today:** Plants sense, signal and decide. Bose measured electrical signals in plants such as the touch-me-not. A flytrap that waits for a second touch is counting and choosing. Thinking is a basic process of sensing, signalling and switching, and brains are one kind of body for it.
-- **Plant scientists such as Lincoln Taiz:** These are automatic responses built by evolution. They argue that words like 'decide' and 'count' should be kept for animals with brains, and that using them for plants and bacteria misleads.
-### Is the world on-and-off at the bottom, or smooth? Nobody knows · *idea*
-**Definition:** A thing is digital if it has separate states with nothing counted in between, like a switch. A thing is continuous if it can change smoothly by any amount, like the height of water in a tank.
+And what's the card for? It holds the pins in their place, with some space between them. But couldn't you use a piece of metal for that? Then the electricity would go from pin to pin through the metal, whether the clip is there or not, and you could never switch the bulb off. So this part, the body, has to be an insulator, and card is one.
 
-A switch seems to be purely on or off. Look closer, and for a tiny moment the contacts are barely touching and the current is in between. A fan regulator or a dimmer is made to stay in between. So is the world smooth, with on and off as a rough description? Or is the world made of yes-and-no steps underneath, with smoothness as the rough description? Physics has found steps in some places. Energy, for one, is passed in tiny fixed packets. Space and time have looked smooth in every test so far.
-- e.g. A photograph on a phone looks smooth, yet it is made of lakhs of tiny squares that each hold a few numbers.
-- e.g. A ramp is continuous and a staircase is digital. From far away, a staircase with very small steps looks like a ramp.
-- **John Wheeler, an American physicist, in about 1990:** He proposed that everything physical arises from yes-or-no answers, a view he summed up as 'it from bit'. On this view the on-and-off of a switch is close to the deepest layer of the world.
-- **Many physicists who work with fields:** The best-tested theories describe the world using fields, which fill space and change smoothly. On this view, yes-or-no steps are what we get when we measure, and what is underneath is continuous.
-### What is the electric charge that a switch holds back? Science can measure it and cannot say what it is · *idea*
-**Definition:** Electric charge is the property that makes particles such as electrons push and pull on one another. An electric current is charge on the move.
+You'll find the same three parts in every switch, even if it looks quite different from outside. In a wall switch the body is hard plastic, and the contacts are small pieces of brass or copper that you can't see. The plastic there has one more job: it keeps your fingers away from the metal. That's why nobody uses a switch that's cracked, and why children never open one.
+- e.g. In many torches with a metal case, the case itself is a part of the loop, and the button moves a strip until it touches the case.
+- e.g. In a doorbell button, a little spring is the mover, or it pushes the mover back when you let go.
+### Make your own switch from a paper clip · *defined*
+**Definition:** You need two metal contacts fixed in an insulator, and a piece of metal that can touch both of them. Use it only with one AA battery.
 
-When your switch is closed, electrons drift round the loop. They move because each one carries electric charge, and the cell pushes on charge. Scientists use the word charge for whatever it is that makes this push and pull happen. They can measure it very exactly. Every electron carries the same tiny amount, first measured by Robert Millikan and his student Harvey Fletcher in about 1909. But why there is charge at all, and why it comes in that one fixed amount, no theory yet explains. So what is it that your paper clip is holding back?
-- e.g. A rubbed balloon sticks to a wall because rubbing has moved some charge onto the balloon.
-- e.g. In a wire, the electrons drift very slowly, far slower than you walk. The loop responds at once because all the electrons start together.
-- **Physicists who use charge every day:** Charge is defined by what it does. If we can predict every push and pull exactly, that is all a definition needs to give.
-- **Physicists and philosophers who ask what things are:** Knowing what charge does is not the same as knowing what it is. Why this property exists, and why in fixed amounts, is a real unanswered question and may point to something deeper.
+Do you want to have a switch of your own? You need a piece of thick card, two split pins and one plain steel paper clip. A split pin is a small metal pin with a round head and two legs that bend apart. The clip must be bare metal, because a coloured plastic coat would stop the electricity.
+
+The wires can be strips of kitchen foil, because foil is aluminium, and that's a metal. Put one foil strip on the card, push the first pin through the strip and the card, and bend the legs apart at the back. The head of the pin now holds the foil. Do the same with the second pin and a second strip, 2 and a half centimetres away. Why just there? Most paper clips are about 3 centimetres long, so the clip can reach from one pin to the other.
+
+Bend the legs up and down, and not towards the other pin. If the legs of the two pins touch each other at the back, the electricity goes through them, and your switch is always on.
+
+Slip one end of the clip under the head of the first pin (open the legs a little if it's too tight). Then join the free ends of the foil to a battery and a small bulb, so that it all makes one loop. When you swing the clip onto the second pin, the bulb should light. If it doesn't, press every place where metal should touch metal, and then try a fresh battery. A loose bit of foil is nearly always the reason.
+
+This is safe because one AA battery pushes very gently. Use an ordinary one, never a rechargeable or a lithium battery, and always have the bulb in the loop. Without the bulb, the foil and the battery get hot in a few seconds. Keep the pins and the clips away from small children, who may swallow them.
+- e.g. Another switch: fold a card in half and tape foil inside on both halves. The two foils touch only when you press the card shut.
+- e.g. You can also use an LED, a small light that needs only a little electricity. Take one sold for 3 volts with two AA batteries in a row. It lights only if its longer leg is joined to plus. If it stays dark, swap its two legs.
+### The switch can go before the bulb or after it · *defined*
+**Definition:** In one single loop, the same amount of electricity moves everywhere at the same time. So a gap at any place in the loop stops it everywhere.
+
+Where would you put the switch? Most people say that it must come before the bulb, so that it can stop the electricity before it gets there. Let's try it out.
+
+First the switch goes between the plus end of the battery and the bulb. You open it, and the bulb goes dark. Now put it on the other side, between the bulb and the minus end. You open it, and the bulb goes dark again! But how? If the electricity comes from plus, it gets to the bulb first and only then to the gap. So shouldn't the bulb at least light up for a moment?
+
+It would, if the wires were empty, like a dry pipe that first has to fill with water. But they aren't empty. In every metal there are tiny things called electrons, much too small to see, and they can move about in it. They're in the wire already, in the bulb and in the foil, all the way round, even before you join the battery. When we say that electricity goes through a wire, we mean that these electrons are moving along.
+
+Think of a cycle chain. When you push the pedal, all the links move together, and no link has to wait for the others. And if you hold just one link still, the whole chain stops. It's nearly the same in your loop. Close the gap, and all the electrons start to move together. Make a gap anywhere, and they all stop, the ones in the bulb too.
+
+A chain is stiff and electrons aren't, so they don't really hold on to each other like links. They push each other, and the push runs round the loop so fast that you could never see a delay.
+- e.g. Stand in a ring with your family and hold hands. One person squeezes a hand, and the squeeze goes round. If any two let go of each other, it can't get round any more, and it doesn't matter which two they are.
+- e.g. In the walls of a home the lamp would go dark on both sides too, but there only one side is safe. The card about the live wire tells you why.
+- **Benjamin Franklin and the scientists after him, from the 1740s:** Thought of electricity as something that flows out of plus, round the loop and into minus. We still draw circuits like that today.
+- **J. J. Thomson, who found the electron in 1897, and physicists since then:** In a metal wire it's the electrons that move, and they go from minus to plus, so just the other way. For a switch it makes no difference, because everything in the loop starts and stops together.
+### What can move a switch, and does it stay where you leave it? · *defined*
+**Definition:** A push switch springs back when you let go. A stay-put switch stays open or closed until somebody moves it again. Some switches are moved by water, by a magnet or by a door, and not by a finger.
+
+Press a doorbell. It rings as long as your finger is on it, and when you let go, it stops. There's a little spring inside that opens the gap again. Now think of the switch for the light in your room. You press it once, go away, and it stays like that.
+
+So there are switches that spring back, and switches that stay put. A bell that went on ringing until somebody came to turn it off would be annoying, and a room light that you have to hold down all evening would be no good either. That's why we need both kinds.
+
+And some switches don't need a finger. In many water tanks there's a float, a hollow ball that swims on the water. When the tank fills up, the float rises and moves a switch, and the pump stops before the water spills over. We call that a float switch.
+
+In a door alarm there's often a thin glass tube with two metal strips in it that nearly touch. Bring a magnet close, and the strips bend towards each other and touch. The magnet sits on the door and the tube on the frame, so the alarm can tell if the door is open. This one is called a reed switch.
+
+Many street lights come on by themselves when it gets dark. They have a sensor, a small part that notices how much light there is, and the sensor does the switching.
+- e.g. In the frame of a fridge door there's a small push switch. When the door is shut, it presses the switch in, and the light inside goes off.
+- e.g. The slide switch on a toy stays put, and so does the big switch on the wall.
+### A switch that stays put can remember · *defined*
+**Definition:** A switch that stays where you leave it is always in one of two states, on or off. Keeping one of two states is the smallest memory there can be. We call it one bit.
+
+Press a light switch and go out to play. When you come back an hour later, the switch is still as you left it. So in a small way it has remembered something, hasn't it?
+
+It has kept the answer to one question: was the last press an on or an off? That's all it knows. It can't tell you who pressed it, or when. And the doorbell button can't even do that, because it springs back every time.
+
+One answer that can only be yes or no is called a bit. A single switch keeps one bit. That's very little, but what if you have more switches? With 1 switch you have 2 patterns, on and off. Add another one, and each of these 2 can go with the new switch on or with the new switch off, so you have 4. A third switch makes it 8.
+
+Every new switch doubles the number of patterns. Count on like that up to 8 switches, and you get 256 patterns. That's enough to give every letter, every digit and every comma its own pattern. This is how a computer keeps your name: in a row of tiny parts, each one on or off.
+- e.g. If a light is on in an empty room, the switch tells you that somebody was there and forgot it.
+- e.g. Eight bits together are called a byte. The size of photos and games on a phone is counted in bytes.
+### Two switches: one after the other, or side by side · *defined*
+**Definition:** Two switches in a row are one after the other in the same loop, and both must be closed. Two switches side by side give the electricity two ways across, and one closed switch is enough.
+
+You have one battery, one bulb and two switches. There are two ways to join the switches, and the bulb does something different each time.
+
+In the first way, the electricity has to go through the first switch and then through the second. We say the switches are in a row. If one of them is open, there's a gap, and the other one can't help. So the bulb lights only when both are closed.
+
+In the second way, the loop splits into two paths just before the switches, and the paths come together again behind them. One switch sits on each path, so we say they're side by side. If one switch is open, the electricity can still take the other path. So one closed switch is enough, and with both closed the bulb lights too.
+
+Why would anybody need this? Because now your loop can answer a question. Think of a washing machine. It should start only if the door is shut and somebody has pressed start, so these two switches are in a row. But a bell with one button at the front gate and one at the back door should ring if somebody presses this one or that one. Those two are side by side.
+
+Engineers have short names for the two ways: AND for the row, because you need this one and that one, and OR for side by side, because this one or that one will do.
+- e.g. A lift starts only when the doors on every floor are shut. All the door switches are in a row, so one open door keeps the lift where it is.
+- e.g. In a car, the small light inside comes on if you open the left door or the right door. Those door switches work side by side.
+### One stair light with two switches · *defined*
+**Definition:** A two-way switch doesn't open or close a gap. It chooses one of two wires. If two such switches choose the same wire, the lamp is on.
+
+Imagine a staircase in the evening. You switch on the light at the bottom, you go up, and you switch it off at the top. And when you come down later, it works from up there just as well. But what if your switch at the bottom says on, and somebody at the top says off? Who wins?
+
+Nobody wins, because these two aren't ordinary switches. Between them there are two wires going up inside the wall. In the picture one is red and one is blue, so that we can tell them apart. Each switch is like a little see-saw that always touches one of the two wires. It can touch the red one or the blue one, and it can't do anything else.
+
+Now follow the loop with your finger. If both switches touch the red wire, you can go through from one switch to the other, and the lamp is on. If both touch the blue wire, you can go through too. But what if one is on red and the other one on blue? You go up the red wire, and at the end nobody is touching it. There's a gap, so the lamp is off.
+
+So what happens if you press one of them? If they were on the same wire, they're now on different wires, and the lamp goes off. If they were on different wires, they're now on the same one, and it comes on. Every press changes the lamp, and it doesn't matter who presses or which switch it is.
+
+Can you look at one switch and say if the lamp is on? No, you have to know about both. We call them two-way switches, because each of them has two ways to choose from.
+- e.g. Some bedrooms have one switch at the door and another one next to the bed for the same light.
+- e.g. In a long corridor you can switch on the light at one end and switch it off at the other.
+- **An electrician in India:** Here most wall switches are on when they're pressed down. We learn it as children and never think about it.
+- **An electrician in the United States:** There most switches are on when they're up. Both work equally well. It's only a habit that people agreed on, and the electricity doesn't know about up and down.
+### Why you never touch a socket: 230 volts and 1.5 volts · *defined*
+**Definition:** A volt tells us how hard electricity is pushed. An AA battery pushes with 1.5 volts. The electricity in the walls of an Indian home, called the mains, pushes with about 230 volts.
+
+You can hold an AA battery in your hand and nothing happens. But nobody may ever put a finger or a pin into a wall socket, because that can kill. It's electricity both times, so what's the difference?
+
+The difference is how hard it's pushed. We measure the push in volts. An AA battery has 1.5 volts, and you can read that on its side. The sockets and lamps at home have about 230 volts. We call this electricity the mains, and it comes through wires from a power station. How many times more is that? Divide 230 by 1.5 and you get about 150. So the socket pushes about 150 times as hard as your battery.
+
+And what does that do to a person? Dry skin isn't a good conductor. It holds back the gentle push of one battery. But it can't hold back 230 volts. Then the electricity goes through the body. It can burn you, and it can stop your heart. That's called an electric shock. With wet hands it's even more dangerous, because wet skin holds back much less.
+
+So these are the rules. Never put anything into a socket, no finger, no pin, no foil and no wire. Never open a switch or a plug. Never touch a switch or anything that's plugged in with wet hands. And everything we build in this lesson uses one or two small batteries, never the wall.
+- e.g. Two AA batteries in a row push with 3 volts, and that's still gentle.
+- e.g. The thick wires on the tall towers outside a town can have more than one lakh volts. Nobody may climb a tower or fly a kite near the wires.
+### At home, the switch belongs on the live wire · *defined*
+**Definition:** The mains comes to a lamp on the live wire and goes back on the neutral wire. The live wire is the dangerous one. An electrician puts the switch on the live wire, so that the lamp is cut off from it when it's off.
+
+In your small loop the switch can go before the bulb or after it. But an electrician who puts a switch into a wall always puts it on one side. Why, if the lamp goes dark either way?
+
+A lamp at home has two wires, just like your bulb. One is called the live wire. It brings the push of 230 volts from the power station. The other one is called neutral, and it's the way back. The neutral wire is joined to the ground at the transformer near your home (the big box that the street wires come from), so it hardly pushes at all. The live wire is the one that can give you a shock, even if you touch nothing but that one wire, because you're standing on the ground and the electricity can go through you into the ground.
+
+Now look at the lamp when it's switched off. If the switch is on the live wire, the gap comes before the lamp. The 230 volts stop at the switch and don't get to the lamp.
+
+But if somebody put the switch on the neutral wire, the gap would come after the lamp. The lamp is dark, so it looks safe, but the live wire still goes all the way to it. Somebody who changes the bulb and touches the metal in the lamp holder could get a shock.
+
+You can't see from outside if the wires were joined the right way. So when a bulb has to be changed, a grown-up turns off the main switch first, the one that cuts off the whole home. Only an electrician works on the wires, and children never touch a lamp holder, even when the lamp is dark.
+- e.g. An electrician touches a wire with a tester first, to find out which one is live, and doesn't trust the colour alone.
+- e.g. A fridge has a third wire, called earth. It joins the metal outside to the ground. If a live wire comes loose inside, the electricity goes into the ground through this wire, and not through you.
+### Fuses and breakers: switches that open by themselves · *defined*
+**Definition:** A fuse is a thin wire that melts when too much electricity goes through it, and that makes a gap. A circuit breaker is a switch that snaps open by itself.
+
+What if the plastic on two wires is damaged, so that the live wire touches the neutral one? Then the electricity has a short way back without any lamp or machine in between, and a huge amount goes round. The wires in the wall get so hot that they can start a fire.
+
+Nobody can run to the switch that fast. So there's a part that does it by itself. The old kind is called a fuse. It's a short piece of thin wire that all the electricity has to go through. Being so thin, it gets hot first and melts, and then there's a gap in the loop before the thick wires get too hot.
+
+A melted fuse has to be replaced. So most homes now have circuit breakers, in a box near the electricity meter. Each one is a switch with a strong spring. If too much electricity goes through, it snaps open, and we say that it has tripped. A grown-up can close it again, but only after finding out what was wrong.
+
+There's also a breaker that looks after people. It compares how much electricity goes out on the live wire with how much comes back on the neutral one. The two should be the same. If some is missing, it may be going through a person into the ground, and the breaker opens in less than a tenth of a second.
+- e.g. If too many machines run on one line at the same time, like a geyser, an iron and a heater, the breaker trips too.
+- e.g. A breaker that trips again and again is telling you that something is wrong. Then you need an electrician.
+### If somebody gets a shock: don't touch them, shout, call 112 · *defined*
+**Definition:** Somebody who is getting a shock may still be touching the live wire. If you touch them, the electricity can go through you as well.
+
+What would you do if you saw somebody getting an electric shock? You'd want to run and pull them away. Please don't, and here is why.
+
+The person may still be touching the wire, and a human body lets electricity through. So if you hold their hand, you're a part of the loop too, and then there are two people in danger.
+
+Stay back and shout for a grown-up as loudly as you can. Call 112. That's the emergency number everywhere in India, it costs nothing, and it also works from a locked phone. Say what happened and where you are.
+
+The grown-up turns off the main switch, so that there's no electricity at all in the home. If they can't get to it, they stand on something dry, like a thick pile of newspapers, and push the person away from the wire with a dry wooden stick. Dry wood is an insulator. They never use bare hands, metal or anything wet. This is a job for a grown-up, never for a child.
+
+Then stay close until help comes. Even if the person says that they're fine, a doctor must check them, because a shock can hurt the heart and you can't see that from outside.
+
+Do you know where the main switch is in your home? Let a grown-up show you today.
+- e.g. If a wire has fallen on the road after a storm, it may still be live. Stay far away, keep others away too, and tell a grown-up or call 112.
+- e.g. Water on the floor near a broken wire can be dangerous as well, so don't walk into it.
+### Why a wall switch clicks · *defined*
+**Definition:** When a switch in the mains opens, the electricity can jump across the first tiny gap as a spark. A spring moves the metal apart so fast that the spark is over at once.
+
+Press a light switch very, very slowly. First nothing happens, and then suddenly it goes click, however slowly you press. Why does it do that?
+
+The air in the gap stops the electricity of your small battery. But the mains pushes about 150 times as hard. When the two contacts have only just come apart, the gap is so thin that the electricity can jump across it for a moment. That's a spark, and it's hot enough to melt a tiny bit of the metal.
+
+If the contacts moved apart slowly, the gap would stay thin for a long time and the spark would go on burning. After a while the contacts would be ruined, and the switch could even start a fire. So there's a spring inside. As you press, the spring gets tighter and tighter, and then it throws the contacts apart all at once. The click is the sound of that.
+
+Your paper clip switch doesn't need a spring. One small battery pushes so gently that there's no spark worth talking about.
+- e.g. In a dark room you can sometimes see a tiny flash in an old switch when somebody turns it off. Look from a distance, and never open it.
+- e.g. A welder makes a strong spark on purpose, to melt two pieces of steel together.
+### A relay: a switch that another circuit works · *defined*
+**Definition:** A relay is a switch with a coil of wire beside it. When a little electricity goes through the coil, the coil becomes a magnet and pulls the switch closed.
+
+Does a switch need a finger? Not always. If you wind a wire round a piece of iron and send electricity through the wire, the iron becomes a magnet. Switch the electricity off, and it stops being one.
+
+Now put a springy strip of iron just above this magnet. When the magnet is on, it pulls the strip down, and the strip touches a contact. When it's off, the strip springs up again. So the strip is the mover of a switch, and the magnet moves it. We call this a relay.
+
+There are two loops here, and that's the useful part. In the first loop there's a little electricity, just enough for the magnet. The strip is part of a second loop, and a lot of electricity can go through that one. So a weak loop can switch a strong one, even from far away.
+
+The American scientist Joseph Henry built one of the first relays in about 1835. Soon people used them for the telegraph, which sent messages as short and long taps of electricity through a wire. On a long wire the electricity gets too weak. So a relay at the end of the wire switched on a fresh battery for the next piece of the way, and like that a message could cross a whole country.
+- e.g. When somebody starts a car, a small switch works a relay, and the relay switches on the very strong electricity for the starter motor.
+- e.g. Railway signals were worked by rooms full of relays for many years. They were joined so that two trains could never be sent onto the same track.
+### A transistor: a switch with nothing in it that moves · *defined*
+**Definition:** A transistor is a tiny switch made of a material like silicon. It has three connections. A little electricity at one of them decides if electricity can pass between the other two.
+
+A relay has a strip that has to go up and down, so it takes time, and after many clicks it wears out. Can there be a switch with nothing in it that moves?
+
+There is a material that makes it possible. Silicon is made from sand, and it's a semiconductor. That means it isn't really a conductor and isn't really an insulator. You can make it let electricity through, or stop it, and a very small electric signal is enough for that.
+
+A transistor has three connections. Two of them are like the two contacts of a switch. The third one is where the small signal comes in, so it does the job of your finger. With the signal there, electricity can pass between the other two, and without it, it can't.
+
+John Bardeen, Walter Brattain and William Shockley made the first transistor that worked at the end of 1947, in the United States. You could have held it between two fingers. Since then people have learnt to make them so small that there are about 1,900 crore of them on one phone chip, and that chip is no bigger than your fingernail. They can switch more than 100 crore times in one second. Which of your switches can do that?
+- e.g. Some taps and lights come on when you hold your hand near them. A sensor notices the hand, and a transistor does the switching.
+- e.g. Before transistors, computers used glass tubes as switches. They were as big as a thumb, got hot and broke often.
+- **Jagadish Chandra Bose, in Kolkata around 1900:** Used a crystal called galena to notice radio waves, more than 40 years before the transistor. Galena is a semiconductor too, and his was one of the first machines in the world that made use of one.
+- **Bardeen, Brattain and Shockley, in the United States in 1947:** Found out that a crystal can do more than notice a signal. A small signal can switch a bigger one, or make a weak one stronger.
+### How switches can think through a question: AND, OR and NOT · *defined*
+**Definition:** Logic is the rules for putting yes-or-no answers together with words like AND, OR and NOT. Switches can follow these rules.
+
+Should you take an umbrella? You could say: yes, if it's raining and I have to go out. Both must be true. That's just like two switches in a row, where both must be closed for the bulb to light.
+
+And when does the dog bark? If the bell rings or a cat walks by. One of the two is enough, like two switches side by side. So with AND and OR, a bulb can tell you the answer to a question that has two parts.
+
+There's one more word, NOT. Think of the switch in the fridge door. If it's pressed, the light is not on, and if it's not pressed, the light is on. So this switch turns a yes into a no, and a no into a yes.
+
+In 1854 George Boole in England wrote down the rules for these three little words, as if they were sums. In the 1930s Akira Nakashima in Japan and then Claude Shannon, a student of 21 in the United States, saw that circuits with switches follow just the same rules. So if you can say a question with AND, OR and NOT, you can build it from switches. A computer does everything it does in this way, only with a huge number of switches.
+- e.g. A light in the corridor that comes on if it's dark AND somebody walks by.
+- e.g. A phone that rings if somebody calls AND it's NOT on silent.
+### Counting with only 0 and 1 · *defined*
+**Definition:** You can write every number with just two digits, 0 and 1. A switch can show one of them: off is 0 and on is 1.
+
+We count with ten digits, from 0 to 9. A switch has only two states. So how could a row of switches show a number like 5?
+
+Give each switch a number of its own. The first one on the right is worth 1, the next one 2, the next one 4, and the next one 8. Each is twice as much as the one before. Now switch on the ones you need and add them up. For 5 you need the 4 and the 1, so these two are on and the others are off.
+
+Why just 1, 2, 4 and 8? Because then you can make every number from 0 to 15, and each one in exactly one way. With only the 1 you can make 0 and 1. The 2 gives you 2 and 3. With the 4 you get from 4 to 7, and with the 8 from 8 to 15. And if you want to go further, the next switch is worth 16.
+
+If you write 1 for on and 0 for off, the number 5 is 0101. Computers keep all their numbers like that, because a tiny part that is only on or off is easy to build and hardly ever makes a mistake.
+- e.g. 10 is 8 + 2, so you write it 1010.
+- e.g. You can count to 31 on the five fingers of one hand, if each finger is worth twice as much as the one before.
+- **Pingala, a scholar in India, perhaps about 2,200 years ago:** Studied Sanskrit verses, which are built from short and long syllables. He found a way to list every possible pattern of short and long. That's the same as listing all patterns of off and on, and nobody had a machine for it then. We don't know exactly when he lived.
+- **The old Chinese Book of Changes, and Gottfried Leibniz in Germany in 1703:** The book has 64 figures, each made of six lines that are whole or broken. Leibniz wrote about counting with 0 and 1, and he was delighted when he saw that the 64 figures fit the numbers from 0 to 63.
+### How a bacterium switches on a gene · *defined*
+**Definition:** A gene is a piece of DNA with the instructions for making one part of a living being. A cell can switch a gene on, so that the instructions are used, or keep it off.
+
+Do living beings have switches too? They do, and even the smallest ones. Let's look at a bacterium called E. coli, who is made of only one cell and lives in your gut and in the gut of a cow.
+
+E. coli can eat the sugar that's in milk. For that she needs special tools, and making them is a lot of work. So it would be a waste to make them all day when there's no milk sugar around.
+
+The instructions for the tools are in her DNA, a very long thread inside the cell. A piece of DNA with the instructions for one thing is called a gene. And on the DNA, just before these genes, sits a helper, a protein who is in the way. As long as the protein sits there, nobody can read the instructions, so the genes are off.
+
+Now some milk sugar comes in. A bit of it sticks to the protein, the protein changes shape and lets go of the DNA. The way is free, the instructions are read, and the bacterium makes her tools. When the sugar is all eaten, the protein sits down on the DNA again. François Jacob and Jacques Monod worked this out in Paris in 1961.
+
+In you it's more complicated, but genes are switched on and off as well. Nearly every cell in your body has the same DNA. A skin cell and a nerve cell are so different because different genes are switched on in them.
+- e.g. In the 1940s and 1950s Barbara McClintock studied maize with spotted grains. She saw that something was switching the colour genes on and off. Few scientists believed her for many years. In 1983 she got the Nobel Prize for what she had found.
+- e.g. A caterpillar and the butterfly she becomes have the same genes. Different ones are switched on.
+### Tiny gates in your nerves · *defined*
+**Definition:** A nerve cell sends a signal by opening and closing tiny gates in her skin, one after the other along a long thread.
+
+Touch something with your toe, and your brain knows about it almost at once. How does the news get from your toe to your head?
+
+It travels along nerve cells. A nerve cell has a long thin thread, and the one from your toe goes all the way up to your back. In the skin of this thread there are tiny gates, and most of the time they're shut.
+
+When you touch something, the first gates open for a moment, and tiny particles with an electric charge rush in. The gates next to them notice that and open too, and then the next ones, all along the thread, like a row of falling dominoes. But dominoes stay down. The gates shut again after about a thousandth of a second, and then they're ready for the next signal.
+
+So is it like your bulb circuit? Not quite. In your loop the electrons move along the whole wire together. In a nerve the particles go in and out through the skin, and it's the opening of the gates that runs along the thread.
+- e.g. Some nerve signals travel more than 100 metres in one second, faster than a train.
+- e.g. When the dentist makes your tooth numb, the medicine keeps these gates shut, so no signal gets through.
+### The flytrap who waits for the second touch · *defined*
+**Definition:** A Venus flytrap usually shuts a leaf when the hairs on it are touched twice within about half a minute.
+
+The Venus flytrap is a plant who catches insects with her leaves. On each leaf there are a few fine hairs. If a fly touches one of them, what do you think happens?
+
+Nothing at all. But if the fly touches a hair again within about half a minute, the leaf snaps shut. So one touch isn't enough, she needs the first one and the second one. Doesn't that sound like two switches in a row? There's one exception, which researchers in Zurich found in 2020. If a hair is bent slowly, as a snail might do, one touch can be enough.
+
+Why would a plant do that? Shutting a leaf costs her a lot, and it takes many hours to open again. A drop of rain or a dry bit of leaf touches a hair only once. Something that touches twice in a short time is probably walking about, so it's probably an insect.
+
+To wait for a second touch, she has to remember the first one somehow. At the first touch, a little calcium (the stuff that's also in chalk and in milk) goes into her leaf cells, and then it slowly gets less. If a second touch comes soon, there's enough of it together and the trap shuts. If it comes too late, she has to start again.
+- e.g. The touch-me-not folds her leaves when you touch her, and opens them again after some minutes.
+- e.g. After the trap has shut, a fly who goes on moving touches the hairs again and again, and that's the sign for the plant to start digesting.
+- **Jagadish Chandra Bose in the early 1900s, and scientists like Monica Gagliano today:** Plants notice things, send signals and choose what to do. Bose measured the electric signals in plants. For them, a flytrap who waits for the second touch is counting, and you don't need a brain for that.
+- **Plant scientists like Lincoln Taiz:** The plant's cells simply react, and they became like that over a very long time. They find that words like count and decide should be kept for animals with a brain, because otherwise we get a wrong picture of plants.
+### Is the world made of steps, or is it smooth? · *idea*
+**Definition:** Something is digital if it has separate steps with nothing in between, like a staircase. It's continuous if it can change smoothly by any amount, like a ramp.
+
+A switch is on or off. But is there really nothing in between? At the very moment when the clip is only just touching the pin, a little electricity gets through, and the bulb may glow weakly. So if you look closely enough, even a switch has an in-between.
+
+And it works the other way round too. A photo on a phone looks completely smooth. But look at it through a magnifying glass, and you see tiny squares, each with just one colour. What looked smooth is made of steps.
+
+So which is it with the world itself? Is everything smooth, and the steps are only how it looks to us? Or is it made of tiny steps, so small that it looks smooth?
+
+Nobody knows yet. In some things physicists have found steps. Light, for example, always comes in tiny separate packets, and there's no such thing as half a packet. But in space and time nobody has ever found a step, however closely they looked.
+- e.g. The hand of an old clock can move smoothly, while a clock with digits jumps from one minute to the next.
+- e.g. The regulator of a ceiling fan often has five steps. Some have a knob that turns smoothly.
+- **John Wheeler, an American physicist, in about 1990:** Thought that everything in the world comes from yes-or-no answers in the end. He called it "it from bit".
+- **Many physicists who work with fields:** The best theories we have describe the world with fields. A field is something that fills all of space and changes smoothly from place to place, like the warmth in a room. For them the steps show up only when we measure.
+### What is the thing that your switch stops? · *idea*
+**Definition:** Electric charge is what makes tiny particles like electrons push and pull on each other. When charge moves, we call it an electric current.
+
+When you open your switch, the electrons in the foil stop moving along. But why did they move at all? Because the battery can push them. And it can push them because each electron carries something that we call electric charge.
+
+So what is charge? We know very well what it does. Two things with the same kind of charge push each other away, and two different kinds pull each other together. We can measure how strong that is. Every electron has exactly the same small amount, and Robert Millikan and his student Harvey Fletcher were the first to measure it well, in about 1909.
+
+But ask why there is charge at all, or why every electron in the whole world has just the same amount and not a little more or less. Then nobody can give you an answer yet. So your paper clip holds back something that we can measure very exactly, and we still don't know what it really is.
+- e.g. Rub a balloon on your hair and it sticks to the wall. Some electrons have moved from your hair to the balloon, so the balloon now has extra charge.
+- e.g. In a wire the electrons move along more slowly than a snail. The bulb lights at once only because they all start together.
+- **Physicists who work with charge every day:** If we can say exactly how things will push and pull, then we know all that we need to know about charge.
+- **Physicists and philosophers who go on asking:** Knowing what something does isn't the same as knowing what it is. They hope that the answer will show us something deeper about the world.
 
 ## Mostly agreed
-- Signals travel along nerves as charged particles pass through tiny doors in the nerve's skin, one after another. *How we know:* In 1952 Alan Hodgkin and Andrew Huxley in England measured electric changes along a very thick squid nerve fibre. They showed that the signal travels as tiny gates open and shut one after another. In 1976 Erwin Neher and Bert Sakmann in Germany recorded the current through a single gate.
-- A current meter gives the same reading everywhere along a single loop. *How we know:* A current meter, called an ammeter, is put into the loop so that the current goes through it. It reads the same before the bulb, after the bulb and beside the switch. Electricians check this in circuits from torches to the wiring of a house. It is why one gap anywhere stops the current everywhere.
-- Your skin cells and nerve cells read different parts of the same DNA. *How we know:* Nearly every cell in one body carries the same DNA. Biologists can measure which genes are being used in a cell, and they find different sets in skin, nerve and muscle. In 1962 John Gurdon took the part that holds the DNA out of a tadpole's gut cell, and placed that part in a frog's egg cell. The egg grew into a whole tadpole. So the gut cell had still held all the genes, with many switched off.
+- In a nerve, charged particles go through tiny gates in the cell's skin, and the gates open one after the other. *How we know:* In 1952 Alan Hodgkin and Andrew Huxley in England measured the electricity along a nerve thread of a squid, because hers are thick enough to put a wire inside. They worked out that gates must open and shut one after the other. In 1976 Erwin Neher and Bert Sakmann in Germany measured the electricity through one single gate.
+- An ammeter shows the same number everywhere in a single loop. *How we know:* An ammeter is a meter that you put into the loop, so that all the electricity goes through it. It shows the same number before the bulb, after the bulb and next to the switch. Electricians see this every day, in small circuits and in the wires of a house.
+- Your skin cells and your nerve cells use different pages of the same DNA. *How we know:* In 1962 John Gurdon in England wrote about what he had done with frogs. From the gut cell of a tadpole he took the part with the DNA. He put this part into an egg cell of a frog. From some of these eggs whole tadpoles grew. So the gut cell still had all the instructions, even those for eyes and a tail, and most of them had only been switched off.
 
 ## How we found out
-**Alessandro Volta, telegraph clerks of the 1840s, John Henry Holmes, Akira Nakashima, Claude Shannon, 1800 to 1937.** In 1800 Alessandro Volta in Italy built the first battery, a stack of metal discs that gave a steady current. People who used it needed a way to start and stop the current, and the first switches were simple. A metal arm was lowered by hand onto a contact, or a wire was dipped in a cup of mercury. In the 1840s telegraph clerks tapped messages with a springy key, which is a push switch. When electric lighting spread in the 1880s, people moved their switches slowly and gently. That seemed the careful thing to do, since a gentle touch is kind to most machines. But a slowly opened switch let a hot spark hang between the contacts. The spark burnt the metal, and some switches caught fire. In 1884 John Henry Holmes, an engineer in Newcastle in England, built a new switch. A spring flicked its contacts apart however slowly the handle moved. Wall switches still work this way. In the 1930s Akira Nakashima in Japan and then Claude Shannon in the United States showed that circuits of switches can carry out logic. This led to computers.  
-*What people believed before:* A switch should be opened slowly and gently. In fact a slow opening lets the spark last longer, so a switch for a strong current must open fast.
+**Alessandro Volta, telegraph clerks of the 1840s, John Henry Holmes, Akira Nakashima, Claude Shannon, 1800 to 1937.** In 1800 Alessandro Volta in Italy built the first battery, a pile of metal discs with wet cloth or card between them. Now people had electricity that kept on flowing, and they needed a way to stop it and start it again. Their first switches were very simple: a metal arm that you pushed down by hand onto another piece of metal.
+
+In the 1840s the telegraph came. It sent messages through a wire as short and long taps, and the people who worked it tapped on a little springy key. That was a switch that springs back, like your doorbell.
+
+Then came electric lamps in the 1880s, with a much stronger push than one battery has. People opened their switches slowly and carefully, because that seemed the safe way to treat a machine. But it was just the wrong thing. While the two pieces of metal were only a tiny bit apart, a hot spark burned between them. It melted the metal, and some switches caught fire.
+
+In 1884 John Henry Holmes, an engineer in Newcastle in England, had a better idea. He put a spring into the switch that throws the metal apart in an instant, however slowly you move the handle. Wall switches still work like that, and it's the spring that makes the click.
+
+In the 1930s Akira Nakashima in Japan and Claude Shannon in the United States saw something else: if you join many switches in the right way, they can work out answers. That's how computers began.  
+*What people believed before:* People thought that a switch should be opened slowly and gently. But then the spark between the two pieces of metal lasts longer, so a switch for strong electricity has to open fast.
 
 ## Challenging perspectives
-- **Everything in the physical world comes, at the bottom, from yes-or-no answers.** (John Wheeler in about 1990, and some physicists who study information; *minority*)  
-  For: Every measurement can be broken into yes-or-no questions. Energy is passed in fixed packets. Some parts of physics can be rewritten in terms of information.  
-  Against: The most successful theories use fields that change smoothly. No experiment has found steps in space or time. Saying that the world 'is' information does not yet predict anything new that can be tested.
-- **A nerve cell in a brain works like an on-off switch, so a brain is a kind of switching circuit.** (Warren McCulloch and Walter Pitts in the United States in 1943, and many computer scientists since; *debated*)  
-  For: A nerve cell either sends a signal along its fibre or does not, which looks like on and off. Networks of simple on-off units, built in computers, can learn to recognise pictures and speech.  
-  Against: Real nerve cells respond by degrees. The timing of their signals matters, and so do the chemicals around them and the support cells beside them. Many brain scientists say the switch picture leaves out most of what a nerve cell does.
-- **When a plant such as a Venus flytrap or a touch-me-not responds, the plant is deciding, and not only reacting.** (Plant scientists such as Stefano Mancuso and Monica Gagliano; *debated*)  
-  For: A flytrap waits for a second touch before shutting. In tests published in 2014, touch-me-not plants were dropped harmlessly many times, and then stopped folding their leaves. They still held back weeks later, though they folded at once for a new kind of disturbance.  
-  Against: Critics such as Lincoln Taiz reply that these responses can be explained by chemistry and electricity in the cells. They say that calling them decisions adds nothing, and that some of the tests need repeating by other teams.
+- **Everything in the world comes from yes-or-no answers in the end.** (John Wheeler in about 1990, and some physicists who study information; *minority*)  
+  For: Every measurement can be split into questions with yes or no for an answer. Light comes in separate packets. And some parts of physics can be written down as if they were about information.  
+  Against: The best theories we have use fields that change smoothly, and no experiment has ever found steps in space or time. So far the idea hasn't told us anything new that we could go and test.
+- **A nerve cell works like a switch that's on or off, so a brain is a kind of switch circuit.** (Warren McCulloch and Walter Pitts in the United States in 1943, and many computer scientists since; *debated*)  
+  For: A nerve cell either sends a signal along her thread or she doesn't, and that looks like on and off. Networks of simple on-off parts in computers can learn to recognise pictures and speech.  
+  Against: Real nerve cells do much more than that. It matters how often and when they send a signal, and which chemicals and other cells are around them. Many brain scientists say that the switch leaves out most of what a nerve cell does.
+- **When a flytrap or a touch-me-not moves, the plant has decided to move and doesn't only react.** (Plant scientists such as Stefano Mancuso and Monica Gagliano; *debated*)  
+  For: A flytrap waits for the second touch before she shuts. In a test from 2014, touch-me-not plants were dropped a short way, again and again, without being hurt. After a while they stopped folding their leaves. Weeks later they still didn't fold them for a drop, but they did when something else disturbed them.  
+  Against: Lincoln Taiz and others say that chemistry and electricity in the cells are enough to explain this. They think that the word deciding doesn't add anything, and that other teams should repeat some of the tests.
 
 ## Roots
-You have built switches and lit a bulb with two of them. Now we ask what a switch tells us about causes, about ourselves and about the world.
+You've lit a bulb with two switches. Now we ask what that can tell us about causes, about ourselves and about the world.
 
-**Deep truth.** In Two Switches, One Bulb, the bulb in the row circuit lit only when both clips were down. You pressed the second clip, and the light came on. Yet the first clip, the cell, the foil and the bulb were needed just as much. Take any one of them away, and pressing the second clip does nothing. So the last thing to happen is one cause among many.  
-*Habit it breaks:* We say 'I switched on the light', and we call the last thing we did 'the cause'. That label hides everything that had to be ready first. The test shows that the press only completes a loop that many other parts have already made.  
-*Evidence:* With two switches in a row, closing either one alone left the bulb dark. The bulb lit only when the loop was whole, and went dark when any single part was lifted away.
+**Deep truth.** In the experiment with two switches in a row, the bulb lit only when both paper clips were down. You closed the second one, and the light came. But it needed the first clip just as much, and the battery, the foil and the bulb too. Without any one of them, closing the second clip does nothing. So the last thing that happens is only one of many causes.  
+*Habit it breaks:* We say: I switched on the light. And we think of the last thing we did as the cause. Then we forget everything that had to be there before.  
+*Evidence:* With two switches in a row, closing only one left the bulb dark, whichever it was. The bulb lit only when the whole loop was complete, and it went dark when any single part was taken away.
 
-- *who am i:* When you press a switch, you feel that you alone lit the room. The loop shows that you added the last piece to something already built by many hands. Much of what you do is like this. You are one part of larger loops, and your part matters because the other parts are there.
-- *what is life:* A living cell is full of switches: genes turned on and off, and gates opened and shut. No single switch is the life of the cell. Life is what the whole set does together, each switch set by the others and by the world outside.
-- *what is this world:* A bulb in a drawer is the same bulb, and it gives no light. The light appears only when cell, wire, switch and bulb form one loop. So some things in the world belong to no single part. They exist only when the parts are joined.
+- *who am i:* When you press a switch, it feels as if you alone had lit the room. But you only closed the last gap in something that many people have built. A lot of what you do is like that. What you do matters, and it works because the other parts are there.
+- *what is life:* A living cell is full of switches. Genes are switched on and off, and tiny gates open and shut. None of these switches is the life of the cell. The cell lives because they all work together, and each one depends on the others and on what's outside.
+- *what is this world:* Take the bulb out and put it in a drawer. It's the same bulb, but there's no light. The light is there only when battery, wire, switch and bulb are joined. So some things in the world don't belong to any single part. They're there only as long as the parts are together.
 
-In the test you looked for the one switch that lit the bulb, and could not find it. Every part of the loop was a cause, and so was the hair-thin gap being closed. The same is true outside the circuit. A light in a room depends on a power station, a river or the Sun, and many people's work. Follow the causes of any one thing and they spread out until they take in everything. Consciousness is the ground from which all these parts arise, and the many causes are that one ground acting together. Many scientists do not accept this last step, and their view is given below.
+You were looking for the one switch that lit the bulb, and you couldn't find it, because every part was needed. It's the same outside your loop. The lamp in your room needs a power station, and that needs coal, a river or the Sun, and the work of many people. And what did those people need? If you follow the causes of any one thing, they spread out further and further, until they take in everything. Some people, and we at DeepKids too, think that all this comes from one consciousness, and that the many causes are this one acting together. Many scientists don't agree with that last step, and you can read below what they say.
 
-- **The Buddha's teaching of dependent arising, repeated many times in the early Buddhist texts:** When this is present, that comes to be. When this is absent, that does not come to be. Nothing arises from one cause standing alone. (The circuit is a small, exact case. When the loop is whole, there is light. When any part is absent, there is none. The test could not find a single cause either.)
-- **The Tao Te Ching, credited to Laozi, in the passage about the wheel, the pot and the room:** Thirty spokes meet at a hub, and the empty hole in the middle is what makes the wheel useful. Clay is shaped into a pot, and the empty space inside is what makes it useful. (A switch is useful because of a gap with nothing in it. Without the gap, the bulb could never be turned off, and the switch would be only a piece of wire.)
-- **Thich Nhat Hanh, a Vietnamese Buddhist teacher, in his book The Heart of Understanding, 1988:** Look into a sheet of paper and you can see the cloud. Without the cloud there is no rain, without rain no tree, and without the tree no paper. He called this interbeing. (Look into the lit bulb in the same way and you find the cell, the foil, both switches and the hands that built them. The light is not in the bulb alone.)
-- Science (settled): In a simple circuit the current is the same at every point of the loop, and it stops everywhere when the loop is broken anywhere.
-- Science (open): Whether the world is built from yes-or-no steps or is smooth underneath is not known.
-- Other view, Most physicists and engineers, and philosophers who hold that only matter exists: A circuit is fully described by its cell, its wires and the current. That an effect needs many conditions is true and useful, and it says nothing about consciousness. On this view, a switch has no awareness, and awareness is something that brains do.
-- Practice, The gap between two breaths (3 min): Sit with your child. Say: 'Breathe in slowly. Breathe out slowly. At the end of the out-breath there is a small pause before the next breath begins. Do not hold it or stretch it. Just notice it. It is a tiny gap, like the gap in your switch. Notice it for ten breaths.' Then say: 'Now think of the light in this room. Name five things that must be there for it to shine.' Listen to the five, and add nothing.
-- Ask: If every part of the loop is a cause of the light, is there anything that is not a cause of it?
-- Ask: You closed the last gap. How much of the light was your doing?
-- Ask: What in your own day works only because many things are joined in a loop?
+- **The Buddha's teaching of dependent arising, repeated many times in the early Buddhist texts:** When this is here, that comes to be. When this isn't here, that doesn't come to be. Nothing comes from one single cause. (Your loop is a small example of it. When all the parts are there, there's light, and when one is missing, there's none.)
+- **The Tao Te Ching, credited to Laozi, in the passage about the wheel, the pot and the room:** Thirty spokes meet in the middle of a wheel, but it's the empty hole for the axle that makes the wheel useful. A pot is made of clay, but it's the empty space inside that you use. (A switch is useful because of its gap, and there's nothing in the gap but air. Without it you'd only have a piece of wire, and you could never turn the bulb off.)
+- **Thich Nhat Hanh, a Vietnamese Buddhist teacher, in his book The Heart of Understanding, 1988:** If you look deeply at a sheet of paper, you can see a cloud in it. Without the cloud there's no rain, without rain no tree, and without the tree no paper. He called this interbeing. (Look at your lit bulb in the same way, and you find the battery, the foil, both switches and the hands that built them.)
+- Science (settled): In a simple loop the current is the same everywhere, and a gap at any place stops it everywhere.
+- Science (open): Nobody knows if the world is made of separate steps or is smooth underneath.
+- Other view, Most physicists and engineers, and philosophers who think that only matter exists: If you know the battery, the wires and the current, you know all there is to know about the loop. It's true that a light needs many things, and that's useful, but it tells us nothing about consciousness. For them a switch doesn't notice anything, and noticing is something that brains do.
+- Practice, The gap between two breaths (3 min): Sit down with your child. Say: 'Breathe in slowly, and breathe out slowly. When you've breathed out, there's a little pause before the next breath comes. Don't hold it and don't make it longer. Just notice it, for ten breaths.' Then say: 'Now look at the lamp in this room. Name five things that must be there so that it can shine.' Listen to the five and don't add anything.
+- Ask: If every part of the loop is a cause of the light, is there anything at all that isn't a cause of it?
+- Ask: You closed the last gap. How much of the light did you make?
+- Ask: What in your own day works only because many things are joined?
 
 ## Deep and big questions
-- *deep:* With two switches in a row and the bulb lit, which switch turned the light on? (hint: Try taking each one away in your mind, and see what you would have to say about the other.)
-- *deep:* A gap is a place with nothing in it. How can nothing control a whole circuit? (hint: Think about what the gap is a gap in, and what the rest of the loop is waiting for.)
-- *deep:* A stay-put switch 'remembers' its last press. Is that the same kind of remembering that you do? (hint: List what is alike and what is different, and ask how you would test each one.)
-- *deep:* Is anything in the world purely on or purely off, or is there always an in-between if you look closely enough? (hint: Look at the moment a switch closes, a door shuts or day turns into night.)
-- *deep:* A flytrap waits for two touches before shutting. Is the plant counting? (hint: Decide first what you mean by counting. Then ask what the plant would have to do for you to say yes.)
-- *big:* A computer is crores of switches, each only open or closed. Can something built only from yes and no ever understand a 'maybe'? (hint: Think about how many yes-or-no answers it takes to describe a face, a tune or a feeling.)
-- *big:* Whoever stands at a switch can put a whole room in the dark. Who should hold the switches that many people depend on? (hint: Think of a water pump for a village or the lights of a street, and who is affected by one press.)
-- *big:* India says down is on, and America says up is on. Which other rules that feel like laws of nature are really only habits people agreed on? (hint: Look at the side of the road people drive on, the colours of traffic lights and the days of the week.)
+- *deep:* There are two switches in a row, and the bulb is lit. Which of them turned it on? (hint: Take one away in your mind. What happens? And now the other one?)
+- *deep:* There's nothing but a bit of air in the gap of a switch. How can almost nothing stop a whole circuit? (hint: What was in that place before, and what was it doing there?)
+- *deep:* A light switch remembers the last press. Is that the same kind of remembering that you do? (hint: What can you remember that the switch can't? And is there anything that's the same?)
+- *deep:* Is anything in the world only on or off? Or is there always something in between, if you look closely? (hint: Look at the moment when a door shuts, or when the day turns into night.)
+- *deep:* A flytrap waits for two touches before she shuts. Is she counting? (hint: Say first what you mean by counting. What would she have to do so that you'd say yes?)
+- *big:* A computer is made of crores of switches, and each of them knows only yes and no. Could it ever understand maybe? (hint: How many yes-or-no questions would you need to describe your friend's face, or a song?)
+- *big:* If you stand at a switch, you can make a whole room dark. Who should hold a switch that many people need? (hint: Think of the water pump of a village, or the street lights. Who notices if one person presses it?)
+- *big:* In India down is on, and in America up is on. What else do we think is a law of nature, when it's only a habit people agreed on? (hint: Think of the side of the road you drive on, the colours of traffic lights, or the number of days in a week.)
 
 ## Story: The Stair Switch That Could Not Say On or Off
-*A made-up story set in a block of flats in Kozhikode, Kerala. The people and the building are imagined. What is real: a stair light with two two-way switches is on when both switches touch the same wire, each flip of either switch changes the light, wall switches are usually on when down in India and usually on when up in the United States, and only an electrician opens a switch, with the main switch off.*
+*A made-up story from a block of flats in Kozhikode, Kerala. The people and the building are imagined. What's true is how a stair light with two switches works, that wall switches in India are usually on when they're down and in the United States when they're up, and that only an electrician opens a switch, with the main switch off.*
 
 Rafi, who was eight, lived on the ground floor of Jasmine Apartments in Kozhikode. The stairs had one light, halfway up. There was a switch for it at the bottom and another at the top, outside Ammini teacher's door. Rafi had one firm rule about switches. Down is on. Up is off.
 
@@ -281,13 +478,11 @@ On Sunday his cousin Leena, who was ten, came to stay from Chicago. At dusk Rafi
 
 'Hey!' said Rafi. He looked at his switch. It was still down. 'My switch says on. The light says off. It is broken.' 'Mine is up, and up is on,' Leena called. 'In Chicago every switch is on when it is up.' 'Then yours is on, mine is on, and the light is off!'
 
-Shaila, the electrician, was mending the pump board by the gate. She had heard all of it, and she was smiling. 'Nothing is broken,' she said. 'Come here. I will not open that switch for you. Behind it is mains electricity, and I open it only with the main switch off and my tester in my hand. I will draw it.'
+Shaila, the electrician, was mending the pump board by the gate. She had heard all of it. 'Nothing is broken,' she said. 'Come here. I will not open that switch for you. Behind it is mains electricity, and I open it only with the main switch off and my tester in my hand. I will draw it.'
 
 She drew two dots far apart on the back of a bill. 'These are your two switches.' Between them she drew two lines, one red and one blue. 'Two wires run up the stairs between the switches. Each switch is a little see-saw. It cannot open the circuit. It can only choose. Down, it touches the red wire. Up, it touches the blue.'
 
-'So when does the light come on?' asked Leena, who had come down. 'You tell me. Rafi's switch is on red. Yours is on blue.' Rafi traced the red line with his finger. It ran up the stairs and stopped at nothing. 'There is no way through,' he said. 'The loop has a gap.' 'And if Leena flips hers?' 'Then both are on red. The loop is complete.' He stopped. 'And if I flip mine as well, both are on blue. That is complete too.'
-
-'So the light is on when the two of you agree,' said Shaila, 'and off when you differ. Red or blue does not matter.'
+'So when does the light come on?' asked Leena, who had come down. 'You tell me. Rafi's switch is on red. Yours is on blue.' Rafi traced the red line with his finger. It ran up the stairs and stopped at nothing. 'There is no way through,' he said. 'The loop has a gap.' 'And if Leena flips hers?' 'Then both are on red. The loop is complete.' He stopped. 'And if I flip mine as well, both are on blue. That is complete too.' 'So the light is on when the two of you agree,' said Shaila, 'and off when you differ. Red or blue does not matter.'
 
 The door on the top landing opened. Ammini teacher had taught mathematics for thirty-five years. She had been blind since she was a young woman, and she knew every switch in the building by touch. 'Are you telling them about my lying switch?' she called down. 'It does not lie, teacher,' said Shaila. 'It tells half,' said Ammini teacher. 'I found that out years ago. With every other switch in my house, my finger tells me what I need. Down, and the fan is turning. But this one tells me only where my half stands. The other half is downstairs, under somebody else's finger.'
 
@@ -299,508 +494,551 @@ Rafi sat on the bottom step. His rule was in pieces. 'So my switch is not on,' h
 
 That night Rafi lay awake. He thought about the red wire and the blue wire inside the dark wall. He thought about Ammini teacher at the top of the stairs, holding half of an answer in her fingertip. Somewhere in the building somebody flipped a switch, and under his door the line of light went out.
 
-**For the parent:** Neither stair switch is on or off by itself. Each one holds a choice, and the light is what the two choices make together. Sometimes a fact we look for in one thing lives only between two.
+**For the parent:** A stair switch isn't on or off by itself. Each of the two only chooses a wire, and the lamp depends on what both have chosen. So there are questions that you can't answer by looking at one thing alone.
 
-- Ask: Rafi's switch was down and the light was off. Was his switch on, off, or neither? Why do you think so?
-- Ask: Ammini teacher could work out the light by counting flips. What else could she use to find out, without asking anyone?
-- Ask: Shaila says 'down is on' is a habit and not a law. How could you tell a habit from a law of nature?
+- Ask: Rafi's switch was down and the light was off. Was his switch on, was it off, or neither? Why do you think so?
+- Ask: Ammini teacher can't see the light, and she doesn't want to ask anybody. How else could she find out if it's on?
+- Ask: Shaila says that down is on is only a habit. How could you find out if something is a habit or a law of nature?
 
 ## Games
-### g1 · Lit or Dark?: a card game about open and closed switches (20 min)
-- **rules:** Lit or Dark? is for 1 to 4 players. Each round, one player reads a card and everyone guesses.; Shuffle the 12 cards and stack them face down. The reader takes the top card and reads only the front aloud. The reader does not look at the back.; Everyone, including the reader, thinks for ten seconds. On the count of three, everyone shows a thumb up for LIT or a thumb down for DARK at the same time.; The reader turns the card over and reads the back aloud. Each player who was right scores 1 point.; Any player who can say why in one sentence, using the words closed, open, gap or loop, scores 1 bonus point.; An ARGUE IT card has no right answer. Every player who gives a reason scores 1 point, whatever they chose.; After each round, the reader changes, passing to the left. With 12 rounds, every player reads the same number of times when there are 2, 3 or 4 players. A player alone reads every card.; The game ends after round 12. The player with the most points wins, and a tie is shared. A player alone tries to beat their own best score. The most that anyone can score is 23 points.; No wall socket, plug or anything that plugs in is used in this game.
-- **Printable cards: 12 circuit cards, front and back:** One cell and one bulb are in a loop with one switch. The switch is open. Lit or dark? (back: DARK. An open switch has a gap, and the gap stops the current everywhere in the loop.); A cell, a bulb and two switches in a row. The first is closed and the second is open. Lit or dark? (back: DARK. In a row, the current must pass through both. The open one leaves a gap.); A cell, a bulb and two switches side by side across the same gap. The first is open and the second is closed. Lit or dark? (back: LIT. Side by side, each switch gives the current its own path. One closed switch is enough.); A cell, a bulb and two switches in a row. Both are closed. Lit or dark? (back: LIT. With both closed, the loop is complete.); A cell, a bulb and two switches side by side across the same gap. Both are open. Lit or dark? (back: DARK. Neither path is complete, so the loop has a gap.); A cell, a bulb and three switches in a row. Two are closed and one is open. Lit or dark? (back: DARK. One open switch in a row breaks the whole loop.); A cell, a bulb and three switches side by side across the same gap. Two are open and one is closed. Lit or dark? (back: LIT. The one closed switch gives the current a path.); A stair light has two two-way switches. Both touch the red wire. Lit or dark? (back: LIT. When both switches touch the same wire, the loop is complete.); The same stair light. One switch touches the red wire and the other touches the blue wire. Lit or dark? (back: DARK. When the switches touch different wires, the loop has a gap.); The stair light is lit. One person flips a switch, and then another person flips the other switch. Lit or dark? (back: LIT. The first flip turned it off and the second flip turned it on again. An even number of flips leaves the light as it was.); A cell and a bulb are in a loop with a gap. A plastic ruler is laid across the gap, touching both foil ends. Lit or dark? (back: DARK. Plastic is an insulator, so it does not carry the current of a small cell.); ARGUE IT. A slide switch is stopped half way, so its metal strip only just touches, and the bulb glows faintly. Is the switch open, closed or in between? Give your reason. (back: There is no wrong answer. The loop is complete, so current flows and the switch is closed. A poor touch lets only a little current through, so it is neither fully on nor fully off. Everyone who gives a reason scores 1 point.)
+### g1 · Lit or Dark? A card game about switches (20 min)
+- **rules:** Lit or Dark? is for 1 to 4 players. You win if you have the most points after 12 cards.; Shuffle the 12 cards and put them face down in a pile. The first reader takes the top card and reads only the front aloud. Nobody looks at the back, not even the reader.; Everybody thinks for ten seconds, the reader too. Then count to three together, and all show their thumbs at the same time: thumb up for LIT, thumb down for DARK.; The reader turns the card over and reads the back. Everybody who was right gets 1 point.; If you can also say why in one sentence, with one of the words open, closed, gap or loop, you get 1 more point.; The card that says ARGUE IT has no right answer. Everybody who gives a reason gets 1 point.; Now the player on the left is the reader. With 2, 3 or 4 players everybody reads the same number of cards. If you play alone, you read them all.; After 12 cards the player with the most points wins. If two have the same, they both win. If you play alone, try to beat your own best score. The most you can get is 23: two points for each of 11 cards, and one for ARGUE IT.
+- **Printable cards: 12 circuit cards, front and back:** There's a battery, a bulb and one switch in a loop. The switch is open. Lit or dark? (back: DARK. An open switch has a gap, and a gap stops everything in the loop.); There's a battery, a bulb and two switches in a row. The first is closed and the second is open. Lit or dark? (back: DARK. In a row the electricity has to go through both, and the open one has a gap.); There's a battery, a bulb and two switches side by side. The first is open and the second is closed. Lit or dark? (back: LIT. Each switch has its own path, and the second path has no gap.); There's a battery, a bulb and two switches in a row. Both are closed. Lit or dark? (back: LIT. There's no gap anywhere.); There's a battery, a bulb and two switches side by side. Both are open. Lit or dark? (back: DARK. Both paths have a gap, so there's no way through.); There's a battery, a bulb and three switches in a row. Two are closed and one is open. Lit or dark? (back: DARK. One gap in the row is enough to stop everything.); There's a battery, a bulb and three switches side by side. Two are open and one is closed. Lit or dark? (back: LIT. The closed one gives the electricity a path.); A stair light has a switch at the bottom and one at the top. Both touch the red wire. Lit or dark? (back: LIT. They touch the same wire, so there's a way through.); It's the same stair light. One switch touches the red wire, and the other one touches the blue wire. Lit or dark? (back: DARK. They touch different wires, so there's a gap.); The stair light is lit. One person presses the switch at the bottom, and then somebody presses the one at the top. Lit or dark? (back: LIT. The first press turned it off, and the second one turned it on again.); There's a battery and a bulb in a loop with a gap. A plastic ruler lies across the gap and touches both ends. Lit or dark? (back: DARK. Plastic stops electricity.); ARGUE IT. Somebody moves a switch only half way. The two pieces of metal just barely touch, and the bulb glows weakly. Is the switch open, closed or something in between? Say why. (back: There's no wrong answer. Electricity goes round, so you can say that it's closed. But only a little gets through where the metal barely touches, so you can also say that it's in between. Everybody who gives a reason gets 1 point.)
 - **Printable score sheet: Score sheet to copy by hand: 12 rounds:** Round 1. Reader, who was right, who gave a reason.; Round 2. Reader, who was right, who gave a reason.; Round 3. Reader, who was right, who gave a reason.; Round 4. Reader, who was right, who gave a reason.; Round 5. Reader, who was right, who gave a reason.; Round 6. Reader, who was right, who gave a reason.; Round 7. Reader, who was right, who gave a reason.; Round 8. Reader, who was right, who gave a reason.; Round 9. Reader, who was right, who gave a reason.; Round 10. Reader, who was right, who gave a reason.; Round 11. Reader, who was right, who gave a reason.; Round 12. Reader, who was right, who gave a reason.; Total points for each player.
 - **g1s1 (4 min)**  
-  *Parent does:* Cut out the twelve cards and the score sheet. Shuffle the cards and stack them face down. Choose who reads first.  
-  *Parent says:* We will read out circuits and guess if the bulb is lit or dark. We will also say why. Who wants to read first?  
-  *Child mode:* Cut out the cards. Shuffle them. Choose who reads first.
-  - Note: A grown-up may do the cutting for a child under 8. Keep the backs hidden until everyone has answered.
+  *Parent does:* Cut out the cards and the score sheet, shuffle the cards and put them face down. Look at the picture of the two kinds of loops together.  
+  *Parent says:* I'll read out a loop, and we guess if the bulb is lit. Who wants to read first?  
+  *Know this first:* In this game every card is about a loop with a battery and a bulb. The bulb is lit if electricity can go all the way round, and dark if there's a gap in the way. An open switch is a gap, and a closed switch is no gap.
+
+Two switches in a row are one after the other on the same path. Two switches side by side have two paths, and the electricity can take either one.  
+  *Child mode:* Cut out the cards, shuffle them and put them face down in a pile. Choose who reads first. You win if you have the most points at the end, and you get points for being right and for saying why.
+  - Note: You can do the cutting for younger children. Nobody reads the backs before everybody has shown a thumb.
 - **g1s2 (12 min)**  
-  *Parent does:* Play twelve rounds. In each round, the reader reads a card. Everyone shows thumb up or down at once. Then the back is read. Score points for right answers and for reasons.  
-  *Parent says:* Reader, read the card. Think for ten seconds. Three, two, one, show! Now let us check the back. Who can say why?  
-  *Child mode:* Read a card. Show your thumb at the same time as everyone. Check the back. Say why.
-  - Ask: Which card was hardest, and what did you picture to work it out? (good: The three switches, because I had to check each one.; I pictured the loop and looked for a gap.)
-  - Note: Let your child draw the loop if it helps. A thumbs-together count stops anyone from copying the first answer.
+  *Parent does:* Play twelve rounds. The reader reads the front, everybody shows a thumb on three, and then the reader reads the back. Give points for right answers and for reasons.  
+  *Parent says:* Ten seconds to think. One, two, three, show!  
+  *Know this first:* Three cards are about a stair light. It has a switch at the bottom and one at the top, with a red and a blue wire between them. Each switch always touches one of the two wires. If both touch the same wire, there's a way through and the lamp is lit. If they touch different wires, there's a gap. And every press moves a switch to the other wire.  
+  *Child mode:* Listen to the card, and picture the loop in your head or draw it. Can you go all the way round, or is there a gap? Thumb up for lit, thumb down for dark, all at the same time. Then the reader turns the card over. Say why in one sentence, and you get one more point.
+  - Ask: Which card was the hardest? How did you work it out? (good: The one with three switches. I had to check each one.; I drew the loop and looked for a gap.)
+  - Note: Showing the thumbs at the same time means that nobody can copy. Let your child draw the loop if it helps.
 - **g1s3 (4 min)**  
-  *Parent does:* Add up the points. Say which card taught you the most. Say which rule made it easy: a row needs all, side by side needs one.  
-  *Parent says:* Who has the most points? Which card taught you something new? What is the rule for a row, and the rule for side by side?  
-  *Child mode:* Add up your points. Say the rule for a row. Say the rule for side by side.
-  - Note: Whatever the score, ask your child to say both rules in their own words.
-  - Think: What would you add to the game to make a card about three switches that is hard?
+  *Parent does:* Add up the points. Let your child say the rule for a row and the rule for side by side.  
+  *Parent says:* What's the rule for a row, and what's the rule for side by side?  
+  *Know this first:* A rule is useful if it works for every card, with two switches, with three or with ten.  
+  *Child mode:* Add up your points. Then say two rules in your own words: when is the bulb lit if the switches are in a row? And when is it lit if they're side by side?
+  - Note: In a row, all of them must be closed. Side by side, one closed switch is enough.
+  - Think: Can you invent a new card with three switches, where one is in a row with two others that are side by side?
 
 ## Experiments
-### e1 · Two Switches, One Bulb: does the place of a switch matter, and what do two switches do? (35 min)
-- **question:** A switch is a gap you can open and close. Does it matter where it goes in the loop? And when you have two switches, what must you do to light the bulb in a row and side by side?
-- **predict:** Before you build, guess two things. Will the switch work in the same way before the bulb and after it? Will two switches in a row light the bulb when only one is closed? Say why you think so.
-- **fair test:** The cell, the bulb and the foil stay the same. Only the place or the number of switches changes. Test every setting of the switches, open and closed, and test each one twice, because one try can be a fluke.
-- **safety:** Use only a 1.5 volt AA or D cell with a 1.5 volt bulb, or two AA cells with a 3 volt LED. Never use button or lithium cells, which are dangerous to swallow and can overheat. Never use a wall socket, a plug, a charger or anything that plugs in. Do not link a cell's two ends with just foil and no bulb, because the foil and the cell get hot. If a cell, a wire or the foil feels warm, lift a joint at once. Keep split pins and paper clips away from children under 5.
-- **record:** Fill in the table for every setting. Then write: 'I think..., I saw..., because...'. Draw one loop where the switch is before the bulb and one where it is after.
-- **results table:** Set-up | Switch 1 | Switch 2 | Bulb (lit or dark)
-- **s1 (6 min)**  
-  *Parent does:* Push two split pins through a piece of card, about 3 centimetres apart. Bend their legs flat at the back. Hook a paper clip round one pin so that it can swing onto the other. Fold the foil into strips about 1 centimetre wide. Then say where you think the switch can go, and whether it matters.  
-  *Parent says:* We are going to make a switch from a paper clip. The clip is the mover and the two pins are the contacts. Do you think the switch must go before the bulb, to stop the electricity from reaching it? Or could it go after the bulb too? Why do you think so?  
-  *Child mode:* Push two split pins through card. Hook a paper clip round one pin. Fold some foil strips. Guess if the switch must go before the bulb.
-  - Ask: Where can the switch go in the loop, and does it matter? Why do you think so? (good: It must be before the bulb, to stop the electricity reaching it.; It could be anywhere, because the loop is one whole.)
-  - Note: Do not correct the guess. A grown-up may press the pins through thick card. Fold each foil strip three or four times and press it flat, because thin, loose foil is the usual reason a bulb stays dark.
-- **s2 (6 min)**  
-  *Parent does:* Join the loop in this order. Use a foil strip from the cell's plus end to the first pin. Use a second strip from the second pin to the bulb. Use a third strip from the bulb to the cell's minus end. Press every joint firmly with tape. Swing the clip onto the second pin, then lift it, and record what the bulb does.  
-  *Parent says:* Let us join the loop. When the clip touches both pins, what should the bulb do? When you lift the clip a hair's width, what should it do?  
-  *Child mode:* Join the cell, the switch and the bulb with foil. Close the switch and open it. Write down if the bulb is lit or dark.
-  - Ask: What does the bulb do when the clip is lifted a tiny way? Why? (good: It goes dark, because the gap breaks the loop.; Air does not carry the current of the cell.)
-  - Note: If the bulb does not light, check these in order. Press each foil joint again. Try the spare cell. Check that the bulb is a 1.5 volt one and touches at both its tip and its side. If you use an LED, turn it round. Keep the switch open when you are not testing. The cell and foil may feel slightly warm, and if they get hot, lift a joint at once.
+### e1 · Two Switches, One Bulb: where can a switch go, and what can two of them do? (40 min)
+- **question:** Does it matter where in the loop you put the switch? And if you have two switches, which of them must be closed for the bulb to light?
+- **predict:** Guess before you build. If the switch comes after the bulb, will it still turn the bulb off? And if there are two switches one after the other, will the bulb light with only one of them closed? Say why you think so.
+- **fair test:** Use the same battery, bulb and foil all the time. Then only the place or the number of the switches changes, and if the bulb does something different, you know why. Try everything twice, because a loose bit of foil can fool you once.
+- **safety:** Use one ordinary AA battery, never a rechargeable, a lithium or a button battery. Those can get very hot, and a swallowed button battery burns a child from inside. Always keep the bulb in the loop. If a strip of foil joins the two ends of the battery without the bulb, both get hot in a few seconds and can burn you. If anything feels warm, take the foil off the battery and wait. Never use a wall socket, a charger or anything that's plugged in, because that electricity can kill. Keep the split pins and paper clips away from children under 5, who may swallow them.
+- **record:** Write every try in your table. At the end draw the two loops with two switches, and write one sentence about each: when does the bulb light?
+- **results table:** How the loop is built | Switch 1 (open or closed) | Switch 2 (open or closed) | Bulb (lit or dark)
+- **s1 (8 min) · grown-up needed**  
+  *Parent does:* Help your child to build the switch. Push the first split pin through the end of a foil strip and then through the card, and bend its legs apart at the back. Do the same with the second pin and another strip, 2.5 centimetres from the first. Slip one end of the clip under the head of the first pin. Then ask where in the loop the switch should go, and listen to the reason.  
+  *Parent says:* We're making a switch from a paper clip. Look, the clip can swing from one pin to the other. Do you think the switch must come before the bulb, or can it come after it too?  
+  *Know this first:* A bulb lights only if electricity can go all the way round: out of one end of the battery, through the bulb and back in at the other end. We call that a loop. A switch is a place in the loop where you can make a gap and close it again. Your switch has two metal pins. When the paper clip touches both, electricity can go across. When the clip is lifted, there's a gap with air in it, and a small battery can't push electricity through air.
+
+The foil strips are your wires. Foil is a metal, and metal lets electricity through. The card doesn't, so it can hold the two pins without joining them.  
+  *Child mode:* Push a split pin through the end of a foil strip and then through the card. Bend its two legs apart at the back, one up and one down. Put the second pin through another foil strip, 2 and a half centimetres from the first pin. That's close enough for the clip to reach. Now slip one end of the paper clip under the head of the first pin (if it's too tight, open the legs a little) and try if it can swing onto the second one. Before you go on, guess: must the switch come before the bulb, or can it come after it too?
+  - Ask: Where in the loop can the switch go? Why do you think so? (good: It must come before the bulb, so that it stops the electricity in time.; It can be anywhere, because it's all one loop.)
+  - Note: Don't say if the guess is right. Push the pins through thick card yourself. Check the back: if the legs of the two pins touch each other, the switch is always on. Fold the foil as the list says, because thin, loose foil is the usual reason for a dark bulb.
+- **s2 (7 min) · grown-up needed**  
+  *Parent does:* Build the loop. The foil from the first pin goes to the plus end of the battery, the foil from the second pin goes to one screw of the bulb holder, and a third strip goes from the other screw to the minus end. Tape the foil to the battery.  
+  *Parent says:* What will the bulb do when the clip touches both pins? And when you lift it, only a tiny bit?  
+  *Know this first:* An AA battery has two ends. The one with the little bump is called plus, and the flat one is called minus. Electricity goes out at one end and comes back in at the other. The bulb holder has two screws, and each is joined to one metal part of the bulb. So if the foil touches both screws, the electricity has to go through the bulb.  
+  *Child mode:* Leave the clip lifted while you build. Tape the foil from the first pin to the plus end of the battery, and press it on well. Put the foil from the second pin under one screw of the bulb holder. Take a third strip and join the other screw to the minus end. Now lay the clip on the second pin. What does the bulb do? Then lift the clip just a hair's width. And now? Write both in your table.
+  - Ask: Why does such a tiny gap make a difference? (good: Because the loop isn't complete any more.; There's air in the gap, and the battery can't push electricity through air.)
+  - Note: The bulb lights with the clip down and is dark with the clip lifted. If it stays dark all the time, press every place where foil touches metal, screw the bulb in firmly, and then try the spare battery. A bulb marked 2.5 V glows only weakly with one battery, so close the curtains. Lift the clip between tries, so that the battery lasts. An LED doesn't light with one AA battery.
 - **s3 (6 min)**  
-  *Parent does:* Move the switch to the other side of the bulb. The loop now goes from the cell's plus end to the bulb, then from the bulb to the first pin. A last strip goes from the second pin to the cell's minus end. Close the switch and open it, and record what the bulb does.  
-  *Parent says:* We moved the switch to the other side of the bulb. What do you think will happen when we close it and open it?  
-  *Child mode:* Move the switch to the other side of the bulb. Close it and open it. Write down what the bulb does.
-  - Ask: Does the switch work in the same way on this side? What does that tell you about the loop? (good: Yes, it works in the same way. The loop works as one whole.; A gap anywhere stops the current everywhere.)
-  - Note: The bulb should behave in the same way in both places. This surprises many children, who expect the switch to need to come first. Draw the two loops side by side and ask what is the same.
-- **s4 (8 min)**  
-  *Parent does:* Make a second switch card. Join the two switches in a row in the loop, one after the other. Test all four settings: both open, only the first closed, only the second closed, and both closed. Record the bulb each time, and then test each setting a second time.  
-  *Parent says:* With two switches in a row, which settings do you think will light the bulb? Test all four.  
-  *Child mode:* Put two switches in a row. Try all four settings. Write down lit or dark for each.
-  - Ask: Which settings lit the bulb? What do the two switches do together? (good: Only when both were closed.; Both must be closed, because the current goes through each one.)
-  - Note: Only one setting, both closed, should light the bulb. Check each of the four settings twice. If a result is odd, check the joints and test again.
-- **s5 (6 min)**  
-  *Parent does:* Now join the two switches side by side across the same gap. Use one foil strip to join the first pins of both cards. Use another to join the second pins. Test the four settings again and record the bulb each time.  
-  *Parent says:* With two switches side by side, which settings do you think will light the bulb now? Test all four.  
-  *Child mode:* Put the two switches side by side across the same gap. Try all four settings. Write down lit or dark.
-  - Ask: Which settings lit the bulb this time, and how is it different from a row? (good: Any setting with a closed switch lit it.; Either switch alone is enough, because each gives its own path.)
-  - Note: Three settings should light the bulb: first closed, second closed, and both closed. Only both open should leave it dark. If every setting lights the bulb, a foil strip is joining across the gap, so check the joints.
-- **s6 (3 min)**  
-  *Parent does:* Look at your table. Say what you think, what you saw, and why. Draw the row and the side-by-side loops.  
-  *Parent says:* Look at the table. Where could the switch go? What did the two switches do in a row, and what did they do side by side? Which of your guesses was wrong?  
-  *Child mode:* Say what you saw. Say what a row does and what side by side does. Draw both.
-  - Ask: With two switches and one bulb, which switch is the one that lights it? (good: Neither one alone. The bulb lights when the whole loop is closed.; The light is what the switches make together.)
-  - Note: The test shows how this small cell behaves. It does not tell us how a home is wired, where one more thing matters, which is safety. Ask what else your child would test, such as three switches.
-  - Think: If the bulb lit only when you closed the last switch, was that last switch the cause of the light?
-### e2 · The Gap Test: which things carry the current of a small cell? (25 min)
-- **question:** Which everyday things let the current of a small cell pass across a gap, and which ones stop it?
-- **predict:** Before you test, look at each object and guess if the bulb will light with it across the gap. Write 'lights' or 'dark' beside each one, and say why you think so.
-- **fair test:** The cell, the bulb and the gap stay the same. Only the object across the gap changes. Press the foil ends firmly onto the object each time, and test each object twice, because one try can be a fluke.
-- **safety:** Use only one AA cell of 1.5 volts. Never use a wall socket or anything that plugs in. Test only dry objects, and never test water, wet things or anyone's skin. Do not link the cell's two ends with just foil and no bulb. If a cell, a wire or the foil feels warm, lift a joint at once.
-- **record:** Fill in the table. Then make two piles: things that lit the bulb and things that did not. Write what the first pile has in common.
-- **results table:** Object | My guess (lights or dark) | What happened
-- **e2s1 (6 min)**  
-  *Parent does:* Make a working loop with a cell, a bulb and foil strips, leaving a gap between two foil ends. Touch the two foil ends together to check that the bulb lights. Then hold them apart and check that it goes dark.  
-  *Parent says:* We will make a loop with a gap in it. First we make sure that it works. What should the bulb do when the two ends touch? What should it do when they are apart?  
-  *Child mode:* Build the loop with a gap. Touch the ends together and see the bulb light. Pull them apart.
-  - Note: If the bulb does not light, press each joint, try the spare cell, and check the bulb. A dark bulb with the ends touching means the loop is not yet working, so fix it before testing.
+  *Parent does:* Move the switch to the other side of the bulb: plus end, then bulb, then switch, then minus end. Everything else stays the same.  
+  *Parent says:* Now the switch comes after the bulb. What will happen when we open it?  
+  *Know this first:* Now you change only one thing, the place of the switch. The battery, the bulb and the foil stay the same. So if the bulb does something different, it can only be because of the new place.  
+  *Child mode:* Lift the clip. Now build the loop in a new order: from plus straight to the bulb, from the bulb to your switch, and from the switch to minus. Say first what you think will happen. Then close the switch and open it, and write in your table what the bulb does.
+  - Ask: Is it different from before? What does that tell you about the loop? (good: No, it's the same. A gap stops everything, wherever it is.; The electricity in the whole loop stops together.)
+  - Note: It works the same in both places, and that surprises many children. The reason: the metal is full of tiny electrons all the way round. They start together and they stop together, so the bulb doesn't get anything before the gap stops it.
+- **s4 (8 min) · grown-up needed**  
+  *Parent does:* Build the second switch in the same way as the first. Join the two in a row: from plus to switch 1, from switch 1 to switch 2, from switch 2 to the bulb, and back to minus. Each switch has its own two foil strips already, so between the switches you only join two strip ends. Lay the last 3 centimetres of one foil on top of the other, press them flat and put tape over the top (not in between, because tape stops electricity). Try all four ways.  
+  *Parent says:* Now the electricity has to go through both switches. When will the bulb light?  
+  *Know this first:* In a row means one after the other. There's only one path, and both switches are on it. Each switch can be open or closed. That gives you four different ways to set them: both open, only the first closed, only the second closed, and both closed. Try all four, so that you don't miss anything.  
+  *Child mode:* Build a second switch, just like the first. Put the two switches one after the other into your loop: the second strip of switch 1 meets the first strip of switch 2. To join two strips, lay the last 3 centimetres of one on top of the other, press them flat and put tape over the top (not in between, because tape stops electricity). The other strip of switch 2 goes to the bulb. Now try all four ways: both open, only the first closed, only the second closed, both closed. Write down for each one if the bulb is lit or dark. Then try them all once more.
+  - Ask: When did the bulb light? Why only then? (good: Only when both were closed.; The electricity has to go through both, so one gap is enough to stop it.)
+  - Note: Only one way lights the bulb: both closed. If you get something else, a piece of foil is loose, or foil touches foil where it shouldn't.
+- **s5 (7 min) · grown-up needed**  
+  *Parent does:* Put switch 2 below switch 1, about 2 centimetres away, with the first pins on the same side. Each pin has its own foil strip already. Bend the two free strips of switch 2 up, lay the end of each one on the strip of switch 1 on the same side, and tape over the top. Then take switch 1's own strips to plus and to the bulb, as in the picture, and try all four ways again.  
+  *Parent says:* Now the electricity has two paths. When will the bulb light this time?  
+  *Know this first:* Side by side means that there are two paths, with one switch on each. Before the switches the foil splits into two, and behind them the two come together again. The electricity can take the one path or the other.  
+  *Child mode:* Lay switch 2 below switch 1, about 2 centimetres away. Every pin has its own strip of foil already, so you only have to join them. Bend the left strip of switch 2 up until its end lies on the left strip of switch 1. Press them together and put tape over the top. Do the same on the right side. Keep the left strips and the right strips apart, they mustn't touch. Now the left strip of switch 1 goes to plus, the right one goes to the bulb, and from the bulb a strip goes back to minus. Guess first. Then try all four ways again and write down what the bulb does.
+  - Ask: When did the bulb light this time? How is that different from the row? (good: One closed switch was enough.; It was dark only when both were open.)
+  - Note: Three of the four ways light the bulb. It's dark only when both are open. If it's lit even then, foil from the left side touches foil from the right side somewhere. You need five strips for this, and your child has them all: two on each switch, and one from the bulb to minus. At 20 centimetres, a strip of switch 2 is long enough to go past the card and up to switch 1.
+- **s6 (4 min)**  
+  *Parent does:* Look at the table together. Let your child say when the bulb lights in each loop, and draw the two loops.  
+  *Parent says:* Look at your table. What's the rule for the row, and what's the rule for side by side?  
+  *Know this first:* A table is useful because you can see all the tries at once. Look first at the four lines for the row, and then at the four lines for side by side. In each group, look for the lines where the bulb was lit.  
+  *Child mode:* Look at your table. In the row, which ways lit the bulb? And side by side? Say a rule for each. Then draw both loops. Were your guesses right?
+  - Ask: In the row you close the first switch and then the second, and the bulb lights. Which switch lit it? (good: Both together. One alone can't do it.; The second one was only the last one. Without the first it wouldn't have worked.)
+  - Note: This shows how a loop with a small battery works. In the walls of a home the place of the switch does matter, for safety. The card about the live wire explains it. At the end take the foil off the battery.
+  - Think: If the bulb lit just when you closed the second switch, was it only the second switch that did it?
+### e2 · The Gap Test: which things let electricity through? (25 min)
+- **question:** Which things from your home let the electricity of a small battery through, and which ones stop it?
+- **predict:** Look at each thing before you test it. Will the bulb light with it in the gap? Write lights or dark next to it, and say why you think so.
+- **fair test:** Use the same battery, bulb and foil for everything, and press the foil on equally hard. Then only the thing in the gap changes. Test each thing twice, because you may not have pressed hard enough the first time.
+- **safety:** Use one ordinary AA battery, never a rechargeable, a lithium or a button battery. Those can get very hot, and a swallowed button battery burns a child from inside. Always keep the bulb in the loop. If a strip of foil joins the two ends of the battery without the bulb, both get hot in a few seconds and can burn you. If anything feels warm, take the foil off the battery and wait. Never use a wall socket, a charger or anything that's plugged in, because that electricity can kill. Test only dry things, never water, and never test your own skin or anybody else's.
+- **record:** Fill in the table. Then make two piles, the things that lit the bulb and the things that didn't. Write down what the things in the first pile are made of.
+- **results table:** Thing | My guess (lights or dark) | Try 1 | Try 2
+- **e2s1 (6 min) · grown-up needed**  
+  *Parent does:* Build the loop: one strip from the plus end to one screw of the bulb holder, one strip from the other screw with a free end, and one strip from the minus end with a free end. Touch the two free ends together for a moment, then hold them apart.  
+  *Parent says:* We're building a loop with a gap. What should the bulb do when the two ends touch?  
+  *Know this first:* Electricity goes out at one end of the battery and has to come back in at the other end. The bulb lights only if it can go all the way round. Here you leave a gap in the loop on purpose. Later you put something into the gap, and then the bulb tells you if electricity gets through that thing. But first you have to know that your loop works, or a dark bulb wouldn't tell you anything.  
+  *Child mode:* Join the plus end of the battery (the one with the bump) to one screw of the bulb holder with a strip of foil. Put a second strip under the other screw and leave its end free. Tape a third strip to the minus end and leave its end free too. Now you have two free ends. Touch them together: the bulb should light. Hold them apart: it goes dark. Now your tester is ready.
+  - Note: If the bulb doesn't light when the two ends touch, press the foil on at the battery and the screws, screw the bulb in firmly, and then try the spare battery. Don't start to test before it works. The two free ends may touch, because the bulb is still in the loop.
 - **e2s2 (4 min)**  
-  *Parent does:* Look at the objects. For each one, guess: will the bulb light with it across the gap? Write your guesses in the table, with a reason for two of them.  
-  *Parent says:* Look at each thing. Do you think the bulb will light if I put it across the gap? Why do you think so?  
-  *Child mode:* Look at each object. Write 'lights' or 'dark' beside it, and give a reason for two.
-  - Ask: What is it about an object that you think makes the bulb light? (good: Metal things will light it.; Things that are hard or shiny will light it.)
-  - Note: Do not correct the guesses. Children often guess shiny or heavy things. Write down their reasons to read back.
+  *Parent does:* Lay out the eight things. Let your child guess for each one and write it in the table, and ask for a reason for two of them.  
+  *Parent says:* Will the bulb light if I put the spoon in the gap? Why do you think so?  
+  *Know this first:* Some materials let electricity through, and others stop it. You can't see that from outside, so at first you can only guess. A guess is useful even if it's wrong, because then you notice that something is different from what you thought.  
+  *Child mode:* Look at your eight things. For each one, write lights or dark in your table. Choose two of them and say why you think so.
+  - Ask: What is it about a thing that makes you think the bulb will light? (good: Because it's metal.; Because it's hard or shiny.)
+  - Note: Don't say what's right. Many children think that shiny or heavy things will light the bulb. Write down their reasons and read them out at the end.
 - **e2s3 (10 min)**  
-  *Parent does:* Press the two foil ends firmly onto each object in turn, and watch the bulb. Record what happens. Test each object twice. Test the pencil by pressing the ends onto the dark lead at both of its sharpened tips.  
-  *Parent says:* Press the ends on the spoon. What does the bulb do? Now the ruler. What do you notice about the things that light the bulb?  
-  *Child mode:* Press the foil ends on each object. Write if the bulb lights or stays dark.
-  - Ask: What do the things that light the bulb have in common? (good: They are all metal.; They are made of something that lets the current through.)
-  - Note: The spoon, coin, clip and foil should light the bulb brightly. The plastic ruler, rubber eraser, dry stick and paper should all leave it dark. The pencil lead may light the bulb dimly or not at all, because it is a weak conductor. Keep a dim glow or a dark result as an honest result. A soft, short pencil works better than a long, hard one.
+  *Parent does:* Press the two free foil ends onto each thing, about 1 centimetre apart, and watch the bulb. Test everything twice. With the pencil, press one end on the dark tip at each side.  
+  *Parent says:* Press hard on the spoon. What does the bulb do? And with the ruler?  
+  *Know this first:* The foil ends must not touch each other, or the electricity goes straight from foil to foil and not through the thing. That's why you leave about 1 centimetre between them. Press well, because electricity gets across only where foil really touches the thing.  
+  *Child mode:* Press the two free foil ends on the spoon, about 1 centimetre apart. They mustn't touch each other. Is the bulb lit or dark? Write it down. Test the other things in the same way, and then everything a second time. With the pencil, press one foil end on the dark tip at one side and the other foil end on the tip at the other side.
+  - Ask: What are the things made of that light the bulb? (good: They're all metal.; Metal, and maybe the dark stuff in the pencil.)
+  - Note: The spoon, the coin and the paper clip light the bulb. The ruler, the eraser, the stick and the paper leave it dark. With the pencil it may glow weakly or stay dark. The dark stuff is graphite. It isn't a metal, and it lets electricity through, but a long thin piece holds back a lot. Write down what you really see. A short pencil works better than a long one.
 - **e2s4 (5 min)**  
-  *Parent does:* Make two piles, one for the things that lit the bulb and one for the things that did not. Say what the first pile has in common and what the second has in common. Say what this test cannot tell us.  
-  *Parent says:* Look at the two piles. What is the same about the things in each one? This test used one small cell. What do you think could change if the push were much stronger?  
-  *Child mode:* Sort the objects into two piles. Say what is the same in each pile.
-  - Note: Metals and the pencil lead are conductors, and plastic, rubber, dry wood and dry paper are insulators. The test only used the gentle push of one cell. With a much stronger push, such as the mains, things that stop a small cell, like wet skin, can carry a harmful current. That is why hands stay off sockets.
-  - Think: Which of the things you tested would make a good body for a switch, and which would make a good wire?
+  *Parent does:* Make two piles and look for what the things in each pile have in common. Read out the first guesses again.  
+  *Parent says:* What's the same about all the things in this pile?  
+  *Know this first:* There are words for the two piles. A material that lets electricity through is called a conductor, and one that stops it is called an insulator.  
+  *Child mode:* Put the things that lit the bulb in one pile and the others in a second pile. What are the things in the first pile made of? Now imagine a switch made from two metal pins in a piece of card and a paper clip that can touch both. Which of your things could you use instead of the paper clip? And which instead of the card that holds the pins?
+  - Note: All metals are conductors. Plastic, rubber, dry wood and dry paper are insulators. But this is only true for the gentle push of a small battery. The electricity in the wall pushes about 150 times as hard and can go through wet skin and through a person, so nobody tests anything there.
+  - Think: What would happen if you built a switch on a steel plate and not on card?
 
 ## Activities
-### a1 · Match or not: be the two stair switches (15 min)
-- **record:** Write down the pattern you found for when the light is on, and the rule for even and odd numbers of flips.
-- **a1s1 (3 min)**  
-  *Parent does:* Choose two people to be the two stair switches, and give each one a red card and a blue card. A third person, or you alone, is the stair light. The rule: the light is on when the two cards match and off when they differ.  
-  *Parent says:* Two of us are the stair switches. Each holds a red card or a blue card, and that means which of the two wires the switch touches. The light is on when the two match. Ready?  
-  *Child mode:* Two switches hold red or blue cards. The light is on when the cards match.
-  - Note: If you are alone, hold one card in each hand. Make it clear that this is a model and the red and blue are the two wires that run up the stairs.
-- **a1s2 (6 min)**  
-  *Parent does:* Both switches start on red. Then one switch flips to blue. Say if the light is on or off. Flip the other switch to blue. Flip the first back to red. Write down each pair of colours and the light.  
-  *Parent says:* Both are on red. Is the light on? Now one of you flips to blue. What is the light? Which of you made the light go off?  
-  *Child mode:* Flip the cards one at a time. Write down the colours and the light each time.
-  - Ask: When the light went off, which switch made it go off? (good: Either one could have. It is when they differ that the light is off.; Neither alone. It is what the two together make.)
-  - Note: A good answer points out that every flip, by either person, changes the light. Try more flips and let your child find the rule.
-- **a1s3 (3 min)**  
-  *Parent does:* Count the flips. Start with the light off and do 6 flips, in any order, and say what the light will be. Then do 7 flips. Check by looking at the cards.  
-  *Parent says:* Can you work out the light without looking at the cards? How many flips have there been? Is it even or odd?  
-  *Child mode:* Start with the light off. Do 6 flips, and guess the light. Do 7 flips, and guess again.
-  - Note: After an even number of flips the light is as it started, and after an odd number it has changed. This is true because each flip changes the light.
-- **a1s4 (3 min)**  
-  *Parent does:* Say what you found. Say why a stair switch is not 'on' or 'off' by itself.  
-  *Parent says:* Is one stair switch on, or is it off? What does one switch tell you about the light by itself?  
-  *Child mode:* Can one switch alone tell you if the light is on? Say why.
-  - Note: One switch alone tells you nothing, because the light depends on the pair. This is what the story shows with Rafi and Leena.
-  - Think: What else in your life is decided by two people agreeing?
-### a2 · Switch hunt: find every switch at home, and open none (20 min)
-- **safety:** Hands stay off wall sockets and plugs. Look at switches and circuit breaker boxes without opening any. Only a grown-up presses a switch, and only a grown-up opens anything.
-- **record:** Make a list with the name of each switch, where it is, whether it springs back or stays put, and what it controls.
+### a2 · Switch hunt: find every switch at home (20 min)
+- **safety:** Look, and don't open anything. Never touch a socket or a plug, and dry your hands before you touch any switch. Behind every wall switch is the mains, the electricity from the power station, and that can kill. Only a grown-up opens the box with the circuit breakers.
+- **record:** Make a list with four columns: the name of the switch, where it is, what it switches, and if it springs back or stays put.
 - **a2s1 (4 min)**  
-  *Parent does:* Before you start, say the rules aloud: hands off sockets, open nothing, and only a grown-up presses a wall switch. Then guess how many different switches there are in your home.  
-  *Parent says:* Let us find every switch in our home. The rules are that we never touch a socket, and we never open anything. How many switches do you think we will find?  
-  *Child mode:* Say the rules. Guess how many switches you will find.
-  - Note: Say the rules clearly once. Count the wall switches only if a grown-up can reach them safely.
+  *Parent does:* Say the rules together. Then let your child guess how many switches there are in your home.  
+  *Parent says:* We're going to look for every switch in our home. How many do you think there are?  
+  *Know this first:* A switch is something that can stop electricity and let it go again. Inside there are two pieces of metal. When they touch, electricity can go through, and when they're apart, there's a gap and it stops. You find switches on walls, but also on a torch, in a doorbell, on toys and on the fridge.
+
+A socket isn't a switch. It's where a plug goes in, and nobody touches the holes, because the electricity in there can kill.  
+  *Child mode:* Say the three rules aloud: I don't touch sockets, I don't open anything, and my hands are dry. Now guess: how many switches are there in your home? Write your number down.
+  - Note: There are usually far more than children think, often more than 30. Count a small switch beside a socket too, but your child only looks at it.
 - **a2s2 (10 min)**  
-  *Parent does:* Walk round with the grown-up. For each switch, write its name and where it is. Look for a torch button, doorbell, fridge door switch, wall switch, stair switch and fan regulator. Look at the box of circuit breakers from a distance.  
-  *Parent says:* What does this switch control? Does it spring back, or stay where you leave it? Is there a second switch somewhere that controls the same thing?  
-  *Child mode:* Find each switch, write its name and say what it controls.
-  - Ask: Which switch does something without anybody touching it? (good: The fridge door switch, or a street light sensor.; One that is worked by a door or by light.)
-  - Note: Let a grown-up press the wall switches. Point out a stair light with a switch at each end if there is one.
+  *Parent does:* Go from room to room. For each switch write its name, where it is and what it switches. Look for the torch, the doorbell, the fridge door, the wall switches, the fan regulator and the stair light.  
+  *Parent says:* What does this one switch on? Is there another switch somewhere for the same lamp?  
+  *Know this first:* Some switches are hard to find, because no finger presses them. Open the fridge and look at the frame near the door. There's often a little button there. When the door shuts, it pushes the button, and the light inside goes off. The box with a row of small levers near the electricity meter has switches too. They're called circuit breakers, and they open by themselves if too much electricity goes through. Look at them from a distance.  
+  *Child mode:* Walk from room to room with your grown-up. Write one line for each switch: its name, where it is, and what it switches on. Don't forget the torch, the doorbell, your toys and the fridge door.
+  - Ask: Which switch works without a finger? (good: The one in the fridge door. The door presses it.; The circuit breakers. They open by themselves.)
+  - Note: Press the wall switches yourself, or let your child do it with dry hands. If there's a stair light or a bedroom light with two switches, try both. You'll meet it again in the story.
 - **a2s3 (6 min)**  
-  *Parent does:* Sort your list into switches that spring back and switches that stay put. Say which switch you would be happiest to make from a paper clip, and which would be hardest.  
-  *Parent says:* Which of these switches springs back when you let go? Which stays put? What is the same inside all of them?  
-  *Child mode:* Sort the switches into two groups. Choose the easiest one to build.
-  - Note: Inside every switch there are two contacts, a mover and an insulating body. A stay-put switch holds one yes-or-no answer, which is a tiny memory.
-  - Think: Which switch at home do you use most, and what would your day be like without it?
-### a3 · Open a torch: find the loop inside (20 min)
-- **safety:** Use only a torch that works with AA or D cells. Do not open a torch with a button cell, a lithium cell or a charging lead, and never open anything that plugs in. Do not use a torch whose cells have leaked. If the inside looks crusty or damp, wash your hands and tell a grown-up.
-- **record:** Draw the inside of the torch. Mark the cells, the bulb, the switch and the path of the current.
+  *Parent does:* Go through the list and write for each switch if it springs back or stays put.  
+  *Parent says:* When you let go of this one, what does it do?  
+  *Know this first:* There are two kinds. Some switches have a spring inside that pushes them back as soon as you let go, so they work only while you press. Others stay where you leave them.  
+  *Child mode:* Look at your list again. Which switches spring back when you let go, and which ones stay where you leave them? Write springs back or stays next to each one. Which kind do you have more of? And why do you think the doorbell is the kind it is?
+  - Note: Most switches at home stay put. Bells, remote buttons and the fridge switch spring back. A light switch has to stay, or you'd have to hold it all evening, and a bell that stayed on would never stop ringing.
+  - Think: What would it be like if your room light had a switch like a doorbell?
+### a1 · Be the two stair switches (15 min)
+- **record:** Make a table with three columns: switch at the bottom, switch at the top, lamp. Write one line for each flip.
+- **a1s1 (4 min)**  
+  *Parent does:* Choose two players for the two switches and give each a red and a blue card. Explain the two wires with the help of the text. If you're alone with your child, each of you is one switch, and you look at the cards together.  
+  *Parent says:* You're the switch at the bottom, and I'm the one at the top. Each of us shows one card, red or blue.  
+  *Know this first:* A stair light has one switch at the bottom and one at the top. Between them, two wires go up inside the wall. We call them red and blue here. Each switch always touches one of the two wires, and it can only choose which one.
+
+Electricity can get through to the lamp only if there's a way without a gap. If both switches touch the red wire, there is one. If both touch the blue wire, there is one too. But if one touches red and the other touches blue, the red wire ends where nobody touches it, and so does the blue one. So the lamp is on when the colours are the same, and off when they're different.  
+  *Child mode:* You're one switch, and somebody else is the other one. Pretend that two wires run between you, a red one and a blue one, and that a lamp is joined to them. Each of you has a red card and a blue card. The card that you show is the wire that you touch. If you both show the same colour, there's a way through, and the lamp is on. If the colours are different, it's off.
+  - Note: Trace it with a finger on the table: two lines from you to your child, one red and one blue. Put your finger on the red one and let your child put theirs on the blue one. Is there a way through?
+- **a1s2 (5 min)**  
+  *Parent does:* Both show red. Then take turns to flip: show the other card. After each flip say if the lamp is on or off, and write it down.  
+  *Parent says:* We both show red. Is the lamp on? Now you flip to blue. What happens?  
+  *Know this first:* To flip means to change to the other wire, like when somebody presses the switch on the stairs. Only one of you flips at a time.  
+  *Child mode:* Both of you show red. Is the lamp on or off? Now one of you flips to blue. And now? Then the other one flips. Take turns until you've done it six times, and write down the two colours and the lamp each time.
+  - Ask: The lamp went off. Who did that? (good: The one who flipped last, but only because the other one was on the same colour before.; Both. It's off because we're different.)
+  - Note: The lamp changes with every flip, whoever does it. Let your child find that out.
+- **a1s3 (3 min)**  
+  *Parent does:* Start with different colours, so the lamp is off. Flip 6 times in any order, and let your child say what the lamp does before you look at the cards. Then start again and flip 7 times.  
+  *Parent says:* The lamp is off now. After 6 flips, will it be on or off? Can you say it without looking?  
+  *Know this first:* Look at the table you've just made. What does the lamp do with each flip? 2, 4, 6 and 8 are even numbers, because you can make pairs and nothing is left over. 7 is odd, because one is left over. That may help you.  
+  *Child mode:* Start with one red and one blue, so the lamp is off. Now flip 6 times, and it doesn't matter who does it. Before you look, say: is the lamp on or off? Then start again with the lamp off and flip 7 times. How can you know it without looking at the cards?
+  - Note: Every flip changes the lamp, so two flips bring it back to where it was. After 6 flips it's off again, and after 7 it's on. With an even number of flips it's as it was at the start, and with an odd number it has changed.
+- **a1s4 (3 min)**  
+  *Parent does:* Hide one card. Let your child look at the other one only and say if the lamp is on.  
+  *Parent says:* My switch is on red. Is the lamp on?  
+  *Know this first:* With most switches at home, one look at the switch tells you if the lamp is on. Try if that works here too.  
+  *Child mode:* Let the other player hide their card. Look only at your own. Can you say if the lamp is on? What else do you need to know?
+  - Note: One card alone tells you nothing. The lamp depends on both together. In the story, Rafi and Leena find out the same.
+  - Think: What else in your life works only if two people agree?
+### a3 · Open a torch and find the loop (20 min)
+- **safety:** Use only a torch with ordinary AA or D batteries that you can take out. Don't open one with a button battery, a built-in battery or a charging wire, because those can get very hot. If a battery has leaked and there's white or crusty stuff on it, don't touch it. A grown-up throws it away, and you wash your hands, because that stuff can burn your skin.
+- **record:** Draw the inside of the torch. Write the names: batteries, spring, bulb, switch. Draw the way of the electricity with a red line.
 - **a3s1 (4 min)**  
-  *Parent does:* Look at the torch from outside. Find the button or slider, and press it to see the light come on and go off. Guess what is inside, and how the button works.  
-  *Parent says:* What do you think is inside the torch? What does the button do?  
-  *Child mode:* Press the torch button. Guess what is inside it.
-  - Note: Do not correct the guesses. Ask what must be inside to make the light come on.
+  *Parent does:* Let your child switch the torch on and off a few times and guess what's inside.  
+  *Parent says:* What do you think is inside? What does the switch do in there?  
+  *Know this first:* A bulb lights only if electricity can go all the way round: from one end of the battery, through the bulb, and back to the other end. So somewhere in this torch there must be a loop, and the switch must be able to make a gap in it. You're going to look for it.  
+  *Child mode:* Switch the torch on and off a few times. Listen to it and feel the switch. What do you think is inside? Draw your guess.
+  - Note: Keep the drawing for later and don't correct it.
 - **a3s2 (8 min) · grown-up needed**  
-  *Parent does:* A grown-up unscrews the head or the cap of the torch and slides the cells out. Look at the cells, the spring, the bulb, and the metal strip that the button moves. Notice which way round the cells sit.  
-  *Parent says:* Look at the cells. Which way round do they sit? Can you find the spring, the bulb and the strip the button moves?  
-  *Child mode:* Look inside. Find the cells, spring, bulb and moving strip.
-  - Note: Note which way round the cells sit before you take them out, and draw it. The metal case of many torches is part of the loop, and the button moves a strip to touch it.
+  *Parent does:* Unscrew the torch and let the batteries slide out. Look first how they lie, and draw it, so that you can put them back in the same way.  
+  *Parent says:* Which end of the battery points to the bulb? What could the spring be for?  
+  *Know this first:* Each battery has a bump at one end, called plus, and a flat end, called minus. The batteries lie in a row, the bump of one against the flat end of the next, so that they push in the same direction. The spring is metal. It presses the batteries together, so that there's no gap between them, and electricity can go through it as well.  
+  *Child mode:* Your grown-up opens the torch. Look closely before the batteries come out: which way do the bumps point? Now find these things: the batteries, the spring, the bulb (or a small flat light, an LED), and the metal under the switch.
+  - Note: In some torches you can't see the metal strip, because it's behind plastic. Then look at the case. If it's metal, the case itself is often part of the loop.
 - **a3s3 (5 min)**  
-  *Parent does:* Trace the loop with your finger. Start at one end of the cells, go through the switch and the bulb, and back to the other end. Say where the gap is when the torch is off.  
-  *Parent says:* Follow the loop with your finger. Where is the gap when the torch is off? Where does it close when the button is pressed?  
-  *Child mode:* Trace the loop with your finger. Find the gap.
-  - Ask: Where is the gap when the torch is off? (good: Between the strip and the contact that the button moves.; Where the switch has two metal parts apart.)
-  - Note: The torch is a simple loop with a switch in it. Compare it with the paper clip switch your child made.
+  *Parent does:* Follow the loop with a finger. Go from the bump of the front battery to the bulb, and from the bulb to the metal at the side. Go past the switch to the spring, and into the flat end of the last battery.  
+  *Parent says:* Show me the way with your finger. Where does it stop when the torch is off?  
+  *Know this first:* In the picture the torch is cut open. The electricity goes from the bump to the bulb. From the bulb it goes back along a metal strip at the side, or along the metal case, to the spring, and then into the battery again. The switch sits somewhere on this way back.  
+  *Child mode:* Put your finger on the bump of the battery that's next to the bulb. Go to the bulb, then along the metal at the side to the switch, then to the spring, and back into the battery. Did you come all the way round? Where is the gap when the torch is off?
+  - Ask: Where's the gap when the torch is off? (good: At the switch.; Where the metal strip doesn't touch.)
+  - Note: The gap is at the switch. Torches are built in different ways, and in some the switch is in the cap at the end. If you can't see all of it, use the picture.
 - **a3s4 (3 min) · grown-up needed**  
-  *Parent does:* A grown-up puts the cells back the way they were and closes the torch. Draw the loop and say how it is like the paper clip switch.  
-  *Parent says:* We put the cells back the way they came out. How is this torch like your paper clip switch?  
-  *Child mode:* Draw the loop you traced. Say how the torch is like your switch.
-  - Note: Check that the cells are the right way round, and that the torch lights. A torch with a spring needs the cells pushed firmly together.
-  - Think: Why do you think a torch has a switch and not a plug to pull out?
-### a4 · Count with cups: a row of switches stands for a number (15 min)
-- **record:** Make a table with the number in one column and the four cups in the next column, with 1 for up and 0 for down.
+  *Parent does:* Put the batteries back as they were and close the torch. Check that it works. Then draw the loop and compare it with the paper clip switch.  
+  *Parent says:* How is this like a switch made from a paper clip?  
+  *Know this first:* Every switch you can press has the same three parts. There are two pieces of metal that have to be joined. Something joins them or takes them apart. And around them is something that doesn't let electricity through, like plastic or card.  
+  *Child mode:* Help to put the batteries back the same way as before. Does the torch work? Now draw the loop with a red line and mark the gap. Look at the switch made from a paper clip in the picture. What's the same?
+  - Note: If the torch doesn't light, a battery is the wrong way or the cap isn't screwed on far enough, and then there's a gap at the spring.
+  - Think: You could also switch a torch off by taking out a battery. Why is a switch better?
+### a4 · Count with four cups (15 min)
+- **record:** Make a table. In the first column write the number, and in the next four columns write 1 for a cup that's standing up and 0 for one that's upside down.
 - **a4s1 (3 min)**  
-  *Parent does:* Put the four cups in a row with the papers 8, 4, 2 and 1 in front. Turn all the cups upside down. Right way up means 1, and upside down means 0. The number is the sum of the papers in front of the cups that are right way up.  
-  *Parent says:* A cup right way up means the number in front of it counts. Upside down means it does not. What number do we have with all four upside down?  
-  *Child mode:* Put the four cups in a row. Right way up counts and upside down does not.
-  - Note: Use paper cups, never coins, so that there are no small parts for under-5s.
+  *Parent does:* Put the four cups in a row, all upside down, and lay the papers 8, 4, 2 and 1 in front, with 8 on the left.  
+  *Parent says:* Each cup is a switch. If it stands up, it's on, and its number counts.  
+  *Know this first:* A switch can only be on or off. So how can switches show a number? We give each one a number of its own: 8, 4, 2 and 1. Each is twice as much as the next one. We chose them like that because with these four you can make every number from 0 to 15. If a switch is on, you add its number. If it's off, you don't.  
+  *Child mode:* Put your four cups in a row, upside down. Lay the papers 8, 4, 2 and 1 in front of them, with the 8 on the left. A cup that stands up is on, and its number counts. A cup that's upside down is off. Now all four are off. Which number is that?
+  - Note: It's 0. Let your child turn up one cup after the other and read the number in front of it.
 - **a4s2 (6 min)**  
-  *Parent does:* Make each number from 0 to 15 by turning the cups the right way up or upside down. Write each pattern in your table. Try 5 first, then 10 and 13.  
-  *Parent says:* How would you show the number 5? You need the 4 and the 1. Which cups are right way up?  
-  *Child mode:* Make 5, then 10, then 13 with the cups. Write down each pattern.
-  - Ask: Which cups are right way up for the number 10? (good: The 8 and the 2.; 8 plus 2 makes 10.)
-  - Note: If your child gets stuck, start with the biggest paper that fits and work down.
+  *Parent does:* Let your child make 5, then 10, then 13, and then the other numbers up to 15. Write each pattern in the table.  
+  *Parent says:* How can you make 5? Which two numbers give 5 together?  
+  *Know this first:* To find a pattern, start with the biggest number that fits. For 5, the 8 is too big. The 4 fits, and then 1 is still missing. So you turn up the 4 and the 1.  
+  *Child mode:* Make 5 first: turn up the 4 and the 1, because 4 + 1 = 5. Can you make 10? And 13? Write down each pattern, with 1 for a cup that stands up and 0 for one that's upside down. So 5 is 0101.
+  - Ask: Which cups stand up for 10? (good: The 8 and the 2.; 8 and 2, because 8 + 2 = 10.)
+  - Note: 10 is 1010, and 13 is 1101, because 8 + 4 + 1 = 13.
 - **a4s3 (4 min)**  
-  *Parent does:* Count from 0 up to 15, turning only the cups that must change each time. Notice which cup changes every time and which changes only now and then.  
-  *Parent says:* Count slowly from 0 to 15. Which cup turns over every time? Which turns over least?  
-  *Child mode:* Count up from 0, turning only the cups that must change. Which cup changes most?
-  - Note: The 1 cup turns every time, the 2 cup every other time, and the 8 cup only once. This is how a computer counts with rows of switches.
+  *Parent does:* Start with all cups upside down and count aloud to 15. Turn only the cups that have to change.  
+  *Parent says:* Which cup do you turn every single time?  
+  *Know this first:* When you count on by one, you don't have to build each number from the beginning. You change only what's needed. From 2 to 3, for example, you only turn up the 1.  
+  *Child mode:* Turn all the cups upside down. Now count from 0 to 15 and show every number with the cups. Turn only the cups that have to change. Which cup do you turn every time? Which one do you turn only once?
+  - Note: From 3 to 4 the 2 and the 1 go off and the 4 comes on. The 1 changes every time, the 2 every second time, the 4 every fourth time, and the 8 only once, from 7 to 8. Computers count just like that.
 - **a4s4 (2 min)**  
-  *Parent does:* Say how many numbers you could make with 5 cups, and how you worked it out.  
-  *Parent says:* Four cups made 16 patterns, counting 0. How many do you think 5 cups would make? Why?  
-  *Child mode:* Say how many patterns 5 cups would make.
-  - Note: Each cup doubles the patterns, so 5 cups make 32. This is the idea behind the memory of a computer.
-  - Think: How many switches would it take to show every number up to 100?
+  *Parent does:* Work out together how many patterns there are with five cups.  
+  *Parent says:* With four cups we made 16 numbers. How many would it be with one more cup?  
+  *Know this first:* A pattern is one way to set all the cups, each up or down. Imagine the fifth cup is down. Then you can make all your patterns with the other four. Now turn the fifth cup up. What can the other four do now?  
+  *Child mode:* With four cups you made 16 patterns, from 0 to 15. Now imagine a fifth cup. How many patterns can you make with five, and how do you know?
+  - Note: 32, because there are 16 with the new cup down and 16 more with the new cup up. Every new cup doubles it. The new cup would be worth 16.
+  - Think: How many cups would you need to get to 100?
 
 ## Projects
 ### p1 · A door alarm with a clothes-peg switch (65 min, 3 days)
-- **safety:** Use only one AA cell of 1.5 volts. Never use button or lithium cells, a wall socket, a charger or anything that plugs in. Lift a joint at once if the foil or the cell warms up. Keep small parts away from children under 5.
-- **record:** Keep a diary with a drawing and a note for each day: what you built, what worked, what you changed. Write what the alarm needs to work.
-- **schedule:** day 1: Make the peg switch and test it with the cell and the bulb. (20 min); day 2: Fit the peg to the box and join the tab to the flap, so opening the flap lights the bulb. (25 min); day 3: Add a second door in a side-by-side loop, test both doors, and improve the alarm. (20 min)
+- **safety:** Use one ordinary AA battery, never a rechargeable, a lithium or a button battery, and nothing that's plugged in. Always keep the bulb in the loop, because foil that joins the two ends of the battery directly gets hot and can burn you. If anything feels warm, take the foil off the battery. Keep the small parts away from children under 5.
+- **record:** Keep a page for each day: a drawing of what you built, what worked, and what you changed.
+- **schedule:** day 1: Build the peg switch and test it with the battery and the bulb. (20 min); day 2: Put it into the box, so that opening the door lights the bulb. (25 min); day 3: Add a second door, test both, and make the alarm better. (20 min)
 - **p1s1 (20 min)**  
-  *Parent does:* Tape a strip of foil inside each jaw of a clothes peg, near the tip. The two foils should touch when the peg shuts. Push a stiff card tab between the jaws to hold them apart. Tape a foil strip from one jaw's foil to the cell. Tape another from the other jaw's foil to the bulb, and one from the bulb to the cell. That makes a loop. Pull the tab out, and watch the bulb.  
-  *Parent says:* This peg will be our switch. With the card between the jaws, is the loop complete or open? What should happen when I pull the card out?  
-  *Child mode:* Tape foil inside the peg jaws. Put the card tab between them. Join the loop. Pull the tab out and watch the bulb.
-  - Ask: What is the gap in this switch, and what closes it? (good: The card tab holds the jaws apart, and the spring closes them when it is pulled out.; The gap is the card, and the spring is the mover.)
-  - Note: The tab must be thick enough to hold the foils apart. If the bulb stays dark when the tab is pulled out, check that the foils face each other and that every joint is pressed firmly. If the peg spring is weak, use a stiffer peg. Between days, keep the card tab between the jaws, so the loop stays open and the cell is not used up. If you miss a day, nothing spoils: carry on where you stopped.
+  *Parent does:* Tape the end of one foil strip inside one jaw of the peg and the end of another strip inside the other jaw, so that the two foils touch when the peg shuts. Push a card tab between them. Join one strip to the plus end of the battery and the other to the bulb, and the bulb to the minus end with a third strip. Then let your child pull out the tab.  
+  *Parent says:* When the card is between the jaws, is there a gap? What will happen when you pull it out?  
+  *Know this first:* A bulb lights only if electricity can go all the way round, from the battery through the bulb and back. Metal lets it through, and foil is metal. Card stops it. So two pieces of foil that touch are like a closed door for the gap, and a piece of card between them keeps the gap open. That makes the peg a switch.  
+  *Child mode:* Tape the end of one strip of foil inside one jaw of your peg, near the tip. Tape the end of another strip inside the other jaw, so that the two foils touch when the peg shuts. Now push the card tab between them. Join one strip to the plus end of the battery and the other one to a screw of the bulb holder. A third strip goes from the other screw to the minus end. Pull out the tab. What does the bulb do?
+  - Ask: Where's the gap in this switch, and what closes it? (good: The card makes the gap, and the spring closes it when the card is gone.)
+  - Note: When the tab is out, the spring presses the foils together and the bulb lights. If it doesn't, check that foil really touches foil in the peg and press all the joints. Put the tab back between the jaws for the night, or the battery will be empty in the morning. If you miss a day, just go on where you stopped.
   - Wait: Leave the peg switch, taped up, until tomorrow
-- **p1s2 (25 min)**  
-  *Parent does:* Tape the peg inside the frame of the box, with its jaws near the flap's edge. Tie a thread from the card tab to the inside of the flap. When the flap is shut, the tab sits between the jaws. When the flap opens, the thread pulls the tab out. Shut the flap and the bulb should be dark. Open it and the bulb should light.  
-  *Parent says:* We want the bulb to light only when the door is opened. Where does the card tab need to be when the door is shut? What pulls it out?  
-  *Child mode:* Tape the peg inside the box. Tie the tab to the flap with thread. Shut the flap and then open it.
-  - Ask: When the flap is shut, is the loop open or closed? Why? (good: Open, because the tab keeps the jaws apart.; Open, because there is a gap, so the bulb is dark.)
-  - Note: If the bulb lights even with the flap shut, the tab is not between the jaws. Adjust the thread length, and test several times. A longer thread can pull the tab out only when the flap is well open. If the alarm waits until tomorrow, shut the flap so the tab sits between the jaws.
+- **p1s2 (25 min) · grown-up needed**  
+  *Parent does:* A grown-up cuts a small door into the side of the box, about 8 centimetres wide, that stays joined on one side. Tape the peg inside, near the edge that opens. Put the tab between the jaws, make a small hole in the end that sticks out, tie the thread through it and tape the other end of the thread to the inside of the door.  
+  *Parent says:* The bulb should light only when the door opens. What could pull out the tab?  
+  *Know this first:* An alarm has to work by itself, without a finger. Here the door does the work: when it opens, it pulls the thread, and the thread pulls the tab out of the peg. Make a small hole in the tab for the thread, and leave the thread only a little loose when the door is shut. If it's too long, the door can open and nothing happens.  
+  *Child mode:* Your grown-up cuts a door into the box. Tape your peg inside, close to the edge that opens, and push the tab between its jaws. Make a small hole in the end of the tab that sticks out, tie one end of the thread through it, and tape the other end to the inside of the door. Shut the door. Now open it slowly. Does the alarm work?
+  - Ask: The door is shut. Is the switch open or closed? (good: Open, because the card is between the two foils.)
+  - Note: Cut away from your hand, and your child keeps back from the blade. If the bulb is lit with the door shut, the tab isn't all the way between the jaws. If it stays dark with the door open, the thread is too long. The bulb stays lit until somebody puts the tab back, even if the door is shut again. That's good for an alarm, isn't it?
   - Wait: Leave the alarm box set up until tomorrow
-- **p1s3 (20 min)**  
-  *Parent does:* Add a second flap and a second peg switch. Join the two pegs side by side in the same loop, so that opening either flap lights the bulb. Test: open the first flap only, the second only, then both. Then write one thing you would change to make the alarm better.  
-  *Parent says:* We want the bulb to light if either door is opened. Should the two switches be in a row, or side by side? Why?  
-  *Child mode:* Add a second door and peg. Join them side by side. Test each door, then both. Say what you would improve.
-  - Ask: Why are the two peg switches side by side and not in a row? (good: Either door should light the bulb, and side by side lets either switch do it.; In a row, both doors would have to open.)
-  - Note: Side by side, each peg gives its own path across the same gap. If the bulb stays lit with both flaps shut, a foil strip is touching across the gap. If it is hard to work out, draw the loop first.
-  - Think: What would you change so that the alarm also works if the cell runs flat?
+- **p1s3 (20 min) · grown-up needed**  
+  *Parent does:* Cut a second door and build a second peg switch. Let your child think about how to join the two, then build it and test each door alone and both together.  
+  *Parent says:* The bulb should light if the one door or the other one opens. In a row or side by side?  
+  *Know this first:* There are two ways to join two switches. In a row, they're one after the other on the same path, and both must be closed for the bulb to light. Side by side, each has a path of its own, and one closed switch is enough. To join them side by side, you join the foil of the upper jaws of both pegs with one strip, and the foil of the lower jaws with another strip.  
+  *Child mode:* Build a second door with a second peg. The bulb should light if any one of the doors opens. Do you have to join the pegs in a row or side by side? Draw it first, then build it. Test the first door alone, then the second one alone, then both. What would you still make better?
+  - Ask: Why did you join them like this? (good: Side by side, one open door is enough.; In a row, both doors would have to be open.)
+  - Note: It has to be side by side. If the bulb is lit with both doors shut, one tab has slipped out or two strips of foil touch.
+  - Think: The battery could be empty one day, and then the alarm says nothing. How could you notice that?
 
 ## Challenges
 ### ch1 · A switch for any hand: design a big, gentle pad switch (40 min)
-- **problem:** Design a big pad switch that lights a bulb when it is pressed gently anywhere on its surface. The bulb must stay dark when the pad is not pressed, even if the pad is shaken or carried.
-- **your turn:** Invent your own switch that anyone could use, using things at home. Draw it, build it and test it with a palm, an elbow and a foot. There is more than one good answer, so tell us who your switch suits best and what it costs.
-- **constraints:** Use only one AA cell of 1.5 volts, a 1.5 volt bulb, foil, card and tape. Never use button or lithium cells or anything that plugs in.; The pad must be at least as big as a hand.; It must work with a gentle press and not need a squeeze or a pinch.; It must stay off when nobody is pressing it, even if it is shaken.; Every foil joint must be pressed down firmly with tape.
-- **general:** A foil sandwich with a card spacer that has holes, pressed with the palm.; A lever pivoting on a pencil, with foil at one end that touches a contact when the lever is pushed.; A pull tab, where pulling a card tab between two foils lets them touch.; A big paper clip switch with a long arm that can be pushed with a whole hand.
-- **creative:** A flap of foil-covered paper that a puff of breath pushes onto a foil contact.; A foil-lined soft cushion that lights the bulb when someone sits or leans on it.; A switch made as a see-saw that tips when a hand rests on one side.; A foot pad made of a flat tray with foil on its underside that touches foil on the table.
+- **problem:** Build a big pad that lights a bulb when somebody presses it gently. When nobody presses it, the bulb must stay dark, even if you carry the pad around or shake it.
+- **your turn:** Invent your own switch that anyone could use, from things you have at home. Draw it, build it, and test it with a palm, an elbow and a foot. Tell us who it suits best, and what isn't so good about it yet.
+- **constraints:** Use one ordinary AA battery, never a rechargeable, a lithium or a button battery, and nothing that's plugged in.; Always keep the bulb in the loop. Without it, the foil and the battery get hot.; The pad must be at least as big as a hand.; A gentle press must be enough, without squeezing or pinching.; It must stay off when nobody presses it, even if you shake it.
+- **general:** A sandwich of foil, card with holes, and foil, that you press with your palm.; A see-saw on a pencil, with foil at one end that touches another piece of foil when you push the other end down.; A clothes peg with foil in its jaws and a card tab between them. Pull out the tab, and the foils touch.; A paper clip switch with a long arm of stiff card that you can move with your whole hand.
+- **creative:** A flap of paper with foil on it that touches a second foil when you blow on it.; A flat cushion with foil inside that lights the bulb when somebody leans on it.; A see-saw that tips when you lay your hand on one side.; A tray with foil under it that you push down with your foot.
 - **ch1s1 (6 min)**  
-  *Parent does:* Join a cell and a bulb into a loop with two foil strips left as loose ends. Touch the ends together to light the bulb. Try to hold the ends together with just one finger. Talk about why a big pad might be easier for some hands.  
-  *Parent says:* Some people cannot press a small button. Why might that be? Can you think of a switch that anyone could use, with a hand, an elbow or a foot?  
-  *Child mode:* Light the bulb by touching two foil ends. Say why a bigger switch might help some people.
-  - Note: Talk kindly and plainly about why some people find small buttons hard to press, and how a design can include everybody. Avoid any joke or pity.
-- **ch1s2 (10 min)**  
-  *Parent does:* Build the usual sandwich. Put foil on one card and foil on another. Put a spacer card with holes in the middle between them, with the two foils facing each other. Tape a foil strip from each foil to the loop. Press the sandwich and see if the bulb lights.  
-  *Parent says:* The two foils must touch when we press, and stay apart when we do not. What is the spacer card for? How big should the holes be?  
-  *Child mode:* Build the foil sandwich. Press it. Does the bulb light?
-  - Ask: What does the spacer do, and what is the gap in this switch? (good: It keeps the foils apart until someone presses.; The holes in the spacer are the gap, and pressing closes it.)
-  - Note: If the bulb lights without pressing, the holes are too big or the foil card sags. If the bulb does not light, the holes are too small or the card too stiff. Adjust the hole size, and try again.
+  *Parent does:* Build a loop with a battery, a bulb and two free foil ends. Touch the ends together to light the bulb. Then try to do it with one elbow, and talk about who would need a bigger switch.  
+  *Parent says:* Try to close this gap with your elbow. What makes it hard?  
+  *Know this first:* A switch is a gap in a loop that you can close. The bulb lights only if electricity can go all the way round, from the battery through the bulb and back. Your two free foil ends are a switch already, but you need good fingers to press them together.  
+  *Child mode:* Join a battery and a bulb with strips of foil and leave two ends free. Touch the two ends together, and the bulb lights. Now try to do it with only your elbow. Who would need a bigger switch, and why?
+  - Note: Talk about it plainly and with respect. Some people are born without hands, some have stiff or shaking hands, and everybody has wet or full hands now and then. Let your child come up with examples.
+- **ch1s2 (10 min) · grown-up needed**  
+  *Parent does:* Tape a square of foil in the middle of each thin card, so that about 1 centimetre of card stays free all round and the two foils can't touch at the edges. Cut 5 round holes of about 3 centimetres in the thick card, one near each corner and one in the middle, and put it between the other two, with the foil sides facing each other. Tape a foil strip to each foil square and join them to the loop.  
+  *Parent says:* What is the layer in the middle for?  
+  *Know this first:* The two foil squares are the two pieces of metal of your switch. They should touch only when somebody presses. So you need something between them that keeps them apart, and it must be an insulator, which means that it stops electricity. Card does that. The holes are there so that the foil can touch through them when the top card bends.  
+  *Child mode:* Tape a square of foil in the middle of each thin card. About 1 centimetre of card stays free all round, so that the two foils can't touch at the edges. Draw five circles on the thick card, each about 3 centimetres across, one near each corner and one in the middle. Your grown-up cuts them out. Now make a sandwich: a foil card with the foil facing down, the card with holes, and the other foil card with the foil facing up. Join each foil to your loop with a strip. Press the sandwich gently. What happens?
+  - Ask: Where is the gap in this switch? (good: In the holes. That's where the foils can touch.; Between the two foils.)
+  - Note: You cut the holes, because thick card is hard to cut and the blade can slip. If the bulb is always lit, the holes are too big or the top card hangs down. If it never lights, the holes are too small or the top card is too stiff. Start with holes of 3 centimetres and change them.
 - **ch1s3 (12 min)**  
-  *Parent does:* Test the pad with a palm, the back of a hand, an elbow and a foot. Test whether it stays dark when you shake it. Change the holes, the spacer or the card. It must work for all four and stay off when shaken. Record each test.  
-  *Parent says:* Does the pad work with your elbow? Does it stay dark when I shake it? What could you change?  
-  *Child mode:* Press the pad with your palm, elbow and foot. Shake it. Change it until it works for all and stays off.
-  - Note: A pad that lights too easily is a pad that will light by accident. Finding the balance is the heart of the problem. Test with each part of the body at least twice.
+  *Parent does:* Test the pad with a palm, the back of a hand, an elbow and a foot, each twice. Then shake it. Change one thing at a time and write down what it does.  
+  *Parent says:* Does it work with your elbow? And does it stay dark when I shake it?  
+  *Know this first:* Your pad has to do two things that pull in different directions. If it closes very easily, it also closes when you shake it. If it's stiff, nobody lights it by mistake, but a weak hand can't press it. You can change the size of the holes, how thick the middle layer is, and how stiff the top card is.  
+  *Child mode:* Press the pad with your palm, the back of your hand, your elbow and your foot, each one twice. Then shake it. Does the bulb do what it should? If not, change one thing, only one, and test it again. Write down what you changed.
+  - Note: Only one change at a time, or you won't know what helped. It's fine if it takes many tries, that's what designing is.
 - **ch1s4 (8 min)**  
-  *Parent does:* Try a different kind of switch for the same problem. Try a pull-tab, a flap that opens with a puff of breath, or a see-saw lever. Test it in the same way.  
-  *Parent says:* Is there a different kind of switch that could do the same job? Try one.  
-  *Child mode:* Invent a different kind of big switch. Test it in the same way.
-  - Note: There is no single right answer. Accept any idea that passes the test, and ask who it would suit best.
+  *Parent does:* Choose a completely different kind of switch for the same job and build it. Test it in the same way.  
+  *Parent says:* Could you build a switch that works without any pressing at all?  
+  *Know this first:* A switch needs only two pieces of metal and something that brings them together. That something can be a hand, but also a breath of air, a weight or a string.  
+  *Child mode:* Now build a different kind of switch for the same job. It could be a see-saw that tips, a card tab that you pull out, or a flap that bends when you blow on it. Or your own idea. Test it like the first one.
+  - Note: There's no single right answer. Everything that passes the same tests is good.
 - **ch1s5 (4 min)**  
-  *Parent does:* Say which design worked best, who it would suit best and what it cost. Say what one more test you would do.  
-  *Parent says:* Which design worked best? Who would it help most? What would you test next?  
-  *Child mode:* Say which design worked best, and who it would help.
-  - Note: Each design has a cost, such as being bigger, or taking more skill to make. Real switches for people with different needs are designed with those people, and not only for them.
-  - Think: If you were designing a switch with someone who could not use their hands, what would you ask them first?
+  *Parent does:* Compare the two switches. Say which one is better, for whom, and what you'd test next.  
+  *Parent says:* Who would like this one best?  
+  *Know this first:* A switch can be just right for one person and no good for another. That's why people who design such switches ask the person who will use them, and let them try.  
+  *Child mode:* Look at your two switches. Which one works better? Who would it be good for, and who couldn't use it? Draw your best one and say what you would test next.
+  - Note: Every design has something that's not so good: one is big, another one is hard to build. It's worth saying that aloud.
+  - Think: If you designed a switch for somebody who can't use their hands, what would you ask them first?
 
 ## Worksheets
 ### Switches, gaps and loops (core) (core, 15 questions)
 1. (mcq) Which sentence about a switch is true?  
    Options: It makes the electricity / It opens or closes a gap in the loop / It uses up the electricity  
-   **Answer:** It opens or closes a gap in the loop. *Why:* A switch only decides whether the loop is whole. The cell pushes the current, and the bulb is where the energy is used. If you chose the first or third, notice that a bulb works just as brightly with a closed switch in the loop.
-2. (fill) A circuit that is a complete loop, with no gap, is called a ____ circuit.  
-   **Answer:** ['closed']. *Why:* A closed circuit is a complete loop, and current flows round it. An open circuit has a gap.
-3. (truefalse) Air, dry paper and plastic let the current of a small cell pass easily.  
-   **Answer:** False. *Why:* False. They are insulators. They stop the current of a small cell, which is why a gap filled with air breaks the loop.
-4. (sort) Sort each one by what it does to the current of a small cell.  
-   **Answer:** a steel spoon → Conductor; a rubber eraser → Insulator; a coin → Conductor; a plastic comb → Insulator; a strip of aluminium foil → Conductor; a dry wooden stick → Insulator. *Why:* Metals carry the current, and plastic, rubber and dry wood do not. You can test each one by laying it across the gap of a loop.
-5. (match) Match each part of a switch to its job.  
-   **Answer:** Contacts → The two metal pieces that touch; Mover → Brings the contacts together or apart; Body → An insulator that holds the parts; Gap → The space where no current can pass. *Why:* A switch needs a conductor where the loop must be joined and an insulator everywhere else.
-6. (order) Put these steps for making a paper clip switch in order.  
-   **Answer:** ['Push two split pins through the card', 'Hook the paper clip round one pin', 'Tape foil strips from the pins to the cell and bulb', 'Swing the clip onto the second pin']. *Why:* The pins must be in place before the clip is hooked on, and the loop must be joined up before the bulb can light.
-7. (count) Each of two switches can be open or closed. How many different settings can the pair have?  
-   **Answer:** 4. *Why:* The first switch has 2 settings and the second has 2 for each of them, so 2 times 2 is 4. They are open-open, open-closed, closed-open and closed-closed.
-8. (mcq) A loop has two bulbs one after the other and one switch. Where can the switch go?  
-   Options: Only next to the cell / Only between the bulbs / Anywhere in the loop  
-   **Answer:** Anywhere in the loop. *Why:* A gap anywhere in a single loop stops the current everywhere in it. The place of the switch only matters for home wiring, for safety.
-9. (write) Explain why a switch works the same before the bulb as after it. Use a ring of children passing a squeeze.  
-   **Answer:** In a single loop the current is the same all the way round. In a ring of children, if any two let go, the squeeze stops everywhere. A switch is one place where the ring can be broken.. *Why:* A strong answer says that the loop works as one whole, so a gap anywhere stops the current in every part.
-10. (draw) Draw a circuit with a cell, a bulb and a switch. Draw it twice, once with the switch open and once closed.  
-   **Answer:** Two loops. In the open one, the switch has a visible gap and the bulb is dark. In the closed one, the switch is shut and the bulb is lit, with arrows going all the way round.. *Why:* The drawing should show a complete loop only when the switch is closed.
-11. (perspective) India's switches are on when pressed down, and America's are on when pressed up. Two ways to see it.  
-   **Answer:** Answers vary. A strong answer says that both customs work. What matters is that everyone in a place expects the same thing, so that nobody is surprised in the dark.. *Why:* The direction of a switch is a habit people agreed on and not a law of nature. Both customs work equally well.
-12. (mcq) Which material would you choose for the body of a switch?  
+   **Answer:** It opens or closes a gap in the loop. *Why:* The battery pushes the electricity. A closed switch is like a bit of wire, so it doesn't use any up. If you take it out and join the wires directly, the bulb is just as bright.
+2. (fill) A circuit that goes all the way round, with no gap, is called a ____ circuit.  
+   **Answer:** ['closed']. *Why:* Closed means that the gap is closed, so electricity can go round. An open circuit has a gap.
+3. (truefalse) The electricity of a small battery can go easily through air, dry paper and plastic.  
+   **Answer:** False. *Why:* It's false. All three are insulators and stop it. That's why a gap with nothing but air in it makes the bulb dark.
+4. (sort) Does it let the electricity of a small battery through? Sort the things.  
+   **Answer:** a steel spoon → Conductor; a rubber eraser → Insulator; a coin → Conductor; a plastic comb → Insulator; a strip of aluminium foil → Conductor; a dry wooden stick → Insulator. *Why:* The metal things let it through. Rubber, plastic and dry wood stop it. You can test each one in the gap of a loop.
+5. (match) What does each part of a switch do?  
+   **Answer:** Contacts → The two pieces of metal that have to be joined; Mover → Joins the contacts or takes them apart; Body → Holds everything and stops electricity; Gap → Only air is here, and electricity can't get across. *Why:* The contacts and the mover must be metal, so that electricity can go through. The body must be an insulator, or you could never switch the bulb off.
+6. (order) You're building a switch from a paper clip. Put the steps in order.  
+   **Answer:** ['Push each split pin through a strip of foil and the card', 'Hook the paper clip round one pin', 'Join the foil to the battery and the bulb', 'Swing the clip onto the second pin']. *Why:* First come the pins, because the clip hangs on one of them. And the bulb can only light when the loop is joined and the clip closes the last gap.
+7. (count) There are two switches, and each can be open or closed. How many different ways are there to set them?  
+   **Answer:** 4. *Why:* Both open, only the first closed, only the second closed, both closed. That's 2 times 2, so 4.
+8. (mcq) In one loop there are two bulbs, one after the other, and one switch. Where can the switch go so that it turns off both bulbs?  
+   Options: Only next to the battery / Only between the two bulbs / Anywhere in the loop  
+   **Answer:** Anywhere in the loop. *Why:* A gap anywhere stops the electricity in the whole loop. Only in the walls of a home does the place matter, and that's because of safety.
+9. (write) Some children stand in a ring and hold hands. One squeezes a hand, and the squeeze goes round. How is that like a loop with a switch that can come before the bulb or after it?  
+   **Answer:** The squeeze goes round only if all the hands are joined. If any two children let go, it can't go round any more, and it doesn't matter which two. A switch is one place where you can let go, so it can be anywhere in the loop.. *Why:* A good answer says that one gap anywhere stops everything. The ring isn't quite the same, because the squeeze takes time to go round, and in the loop everything starts and stops together.
+10. (draw) Draw a loop with a battery, a bulb and a switch. Draw it twice, first with the switch open and then with the switch closed.  
+   **Answer:** Two loops. In the first one you see a gap at the switch, and the bulb is dark. In the second one there's no gap, and the bulb is lit.. *Why:* Put your finger on the battery in your drawing and go round. Only in the second one can you come back to where you started.
+11. (perspective) In India most wall switches are on when they're down. In the United States most are on when they're up. Here are two ways to see it.  
+   **Answer:** Answers vary. Both work. What matters is that everybody in one place expects the same, so that you can find the right way in the dark.. *Why:* Which way is on is a habit that people agreed on. It isn't a law of nature.
+12. (mcq) You want to build a new switch. What would you use for the body, the part that holds the two pieces of metal?  
    Options: Hard plastic / Steel / Copper  
-   **Answer:** Hard plastic. *Why:* The body must be an insulator so that current cannot go from one contact to the other. Steel and copper are conductors, so a switch with a metal body could never be off.
-13. (truefalse) It is safe to test a switch with a wall socket, if a grown-up is watching.  
-   **Answer:** False. *Why:* False. Hands stay off wall sockets, whoever is watching. Every test in this lesson uses small cells only.
-14. (mcq) A child sees a person stuck to a damaged wire. What should the child do first?  
-   Options: Pull them away by the arm / Call 112, shout for a grown-up and keep back / Pour water on the wire  
-   **Answer:** Call 112, shout for a grown-up and keep back. *Why:* Touching the person could pass the current into the child, and water carries current. Calling 112 and shouting for a grown-up, while keeping back, is safe.
-15. (fill) India's emergency number, for police, fire and an ambulance, is ____.  
-   **Answer:** ['112']. *Why:* 112 is the single emergency number in India. It is worth saying aloud at home once, so that everyone knows it.
+   **Answer:** Hard plastic. *Why:* The body must stop electricity. Steel and copper are metals, so electricity would go through them from one contact to the other, and the switch would always be on.
+13. (truefalse) You may test your own switch in a wall socket if a grown-up is there.  
+   **Answer:** False. *Why:* It's false. Nobody does that, with or without a grown-up. The electricity in a socket can go through you and kill you. We use only small batteries.
+14. (mcq) Somebody is holding a damaged wire and can't let go. What do you do?  
+   Options: Pull them away by the arm / Stay back, shout for a grown-up and call 112 / Pour water on the wire  
+   **Answer:** Stay back, shout for a grown-up and call 112. *Why:* If you touch them, the electricity can go through you as well. Water makes it worse, because electricity can go through water from the tap.
+15. (fill) The emergency number in India, for the police, the fire brigade and an ambulance, is ____.  
+   **Answer:** ['112']. *Why:* It's 112. Say it aloud once at home, so that everybody knows it.
 ### Two switches, safety and sums (stretch) (stretch, 15 questions)
-1. (mcq) A lamp must light if any one of three buttons is pressed. How should the three switches be joined?  
+1. (mcq) A lamp should light if somebody presses any one of three buttons. How do you join the three switches?  
    Options: One after the other / Each in a separate loop / Side by side  
-   **Answer:** Side by side. *Why:* Side by side, each switch gives the current its own path. In a row, all three would have to be closed.
-2. (fill) For the small push of a 1.5 volt cell, air is an ____.  
-   **Answer:** ['insulator']. *Why:* Air does not carry the current of a small cell, which is why a thin gap of air breaks the loop.
-3. (truefalse) A stair light has two two-way switches. If both touch the same wire, the light is on.  
-   **Answer:** True. *Why:* True. When both switches touch the same wire, the loop is complete. If they touch different wires, there is a gap.
-4. (mcq) The stair light is off. Someone flips the top switch. What now?  
-   Options: Still off / On / It depends on the bottom switch being up  
-   **Answer:** On. *Why:* Every flip of either switch changes the light, whatever the other switch is doing. So the light goes from off to on.
-5. (order) Put these steps for testing an unknown object in order.  
-   **Answer:** ['Set up a loop with a cell, a bulb and a gap', 'Check that the bulb stays dark with the gap open', 'Lay the object across the gap', 'Watch the bulb and write down what happens']. *Why:* A good test starts with a loop that you know works, shows the bulb dark first, and then adds only one new thing at a time.
-6. (match) Match each machine to how its switches are joined.  
-   **Answer:** A washing machine that needs its door shut and its start pressed → In a row, so both are needed; A doorbell with a button at the front gate and another at the back door → Side by side, so either one works; A stair light with a switch at the top and another at the bottom → Two-way switches; A fridge light that goes off when the door shuts → A push switch held open by the door. *Why:* Each machine joins its switches in the way that makes the right choice. A row needs all, side by side needs any one, and two-way switches share a choice.
-7. (sort) Sort each one by whether a child may try it.  
-   **Answer:** laying a coin across the gap of a paper clip switch → Safe with a small cell and a grown-up nearby; pushing a pin into a wall socket → Never; opening a wall switch to look inside → Never; lighting a small bulb with a cell and foil strips → Safe with a small cell and a grown-up nearby; touching a plug that is in a socket → Never; testing a short piece of pencil lead across the gap → Safe with a small cell and a grown-up nearby. *Why:* The small cell pushes gently. The mains pushes far harder and can drive a harmful current through you.
-8. (write) Explain why a switch on the live wire is safer than a switch on the neutral wire.  
-   **Answer:** With the switch on the live wire, 'off' leaves the lamp holder unjoined to the live wire, so it is safe to touch. With the switch on the neutral wire, 'off' leaves the holder joined to the live wire, even though the lamp is dark. Someone changing the bulb could get a shock.. *Why:* A strong answer says what is left joined to the live wire when the lamp is off. It also says that children never touch a lamp holder.
-9. (draw) Draw a cell, a bulb and two switches side by side. Mark the current's path when only the second switch is closed.  
-   **Answer:** A loop with the two switches drawn across the same gap, both ends joined. Arrows go through the closed second switch and round to the bulb, and the first switch is open.. *Why:* Side by side, either switch can complete the loop, so one closed switch is enough.
-10. (perspective) A Venus flytrap shuts only if two hairs are touched within about half a minute. Does she 'count'?  
-   **Answer:** Answers vary. A strong answer notes that both sides agree on what the plant does. They differ on the word to use, so a test would have to decide what counts as counting.. *Why:* Scientists still argue about this. Each side has reasons, and neither has settled the question.
-11. (mcq) A pencil's dark core can carry the current of a small cell, yet it is not a metal. What does this show?  
-   Options: Some materials that are not metals conduct / The pencil is secretly metal / Wood carries current  
-   **Answer:** Some materials that are not metals conduct. *Why:* Graphite is a conductor that is not a metal. Conducting is a property of the material, so we test each material and do not guess from its look.
-12. (count) One stay-put switch has 2 settings. Two have 4. How many different patterns can 4 stay-put switches make?  
-   **Answer:** 16. *Why:* Each switch you add doubles the patterns: 2, 4, 8, 16.
-13. (truefalse) A kite is caught on an overhead wire. Pulling its string fast is the best way to get it back.  
-   **Answer:** False. *Why:* False. Overhead wires may be live, and some kite strings carry current, especially when wet. Leave the kite, keep away, and tell a grown-up, who can call the electricity office or 112.
-14. (mcq) Why does a wall switch have a spring that flicks the contacts apart?  
-   Options: To make a pleasing click / So the gap opens fast and no hot spark hangs on / To save the wires  
-   **Answer:** So the gap opens fast and no hot spark hangs on. *Why:* With a strong current, a hot spark can hang between contacts that part slowly. The spring flicks them apart fast, and the click is the sound of it.
-15. (write) A bulb stays dark in your switch loop. List three things to check, in the order you would check them.  
-   **Answer:** For example: press every foil joint firmly, then try a fresh cell. Then check that the bulb is a 1.5 volt one. For an LED, turn it round.. *Why:* Check the easiest and most likely thing first. Change one thing at a time so that you know which fix worked.
+   **Answer:** Side by side. *Why:* Side by side, each button has its own path, so one is enough. In a row, somebody would have to press all three at once.
+2. (fill) Air stops the electricity of a small battery. So for a small battery, air is an ____.  
+   **Answer:** ['insulator']. *Why:* A material that stops electricity is an insulator. That's why a thin gap with air in it is enough.
+3. (truefalse) A stair light has a switch at the bottom and one at the top, with a red and a blue wire between them. If both switches touch the same wire, the lamp is on.  
+   **Answer:** True. *Why:* It's true. On the same wire there's a way through. If they touch different wires, there's a gap.
+4. (mcq) The stair light is off. Somebody presses the switch at the top. What is the light now?  
+   Options: Still off / On / That depends on the switch at the bottom  
+   **Answer:** On. *Why:* Every press of either switch changes the light. So if it was off, it's on now, whatever the other switch is doing.
+5. (order) You have a thing and want to know if it lets electricity through. Put the steps in order.  
+   **Answer:** ['Build a loop with a battery, a bulb and a gap', 'Touch the two ends together for a moment to see that the bulb works', 'Lay the thing across the gap', 'Look at the bulb and write down what it does']. *Why:* First you have to know that the loop works. If you don't, a dark bulb could also mean that a bit of foil is loose.
+6. (match) How are the switches joined in each machine?  
+   **Answer:** A washing machine that starts only if the door is shut and somebody has pressed start → In a row, so both are needed; A bell with a button at the front gate and one at the back door → Side by side, so one is enough; A stair light with a switch at the top and one at the bottom → Two switches that each choose one of two wires; A fridge light that goes off when the door shuts → One switch that the door presses open. *Why:* People join switches in the way that gives them what they need. Look for the words and and or: this and that means in a row, this or that means side by side.
+7. (sort) What may you do, and what may nobody do?  
+   **Answer:** laying a coin across the gap of a paper clip switch → Fine with a small battery and a grown-up nearby; pushing a pin into a wall socket → Never; opening a wall switch to look inside → Never; lighting a small bulb with a battery and foil strips → Fine with a small battery and a grown-up nearby; touching a switch with wet hands → Never; testing a pencil in the gap of a loop → Fine with a small battery and a grown-up nearby. *Why:* A small battery pushes very gently. The electricity in the wall pushes about 150 times as hard, and it can kill.
+8. (write) A lamp at home is off. Why is it safer if the switch is on the live wire and not on the neutral wire?  
+   **Answer:** The live wire brings the push of 230 volts. If the switch is on the live wire, the gap is before the lamp, and the push doesn't get there. If it's on the neutral wire, the lamp is dark too, but the live wire still goes all the way to it. Somebody who changes the bulb could get a shock.. *Why:* A good answer follows the live wire and says where it stops. And it adds that children never touch a lamp holder, even when the lamp is dark.
+9. (draw) Draw a battery, a bulb and two switches side by side. Only the second switch is closed. Draw the way of the electricity with a red line.  
+   **Answer:** A loop that splits into two paths, with one switch on each. The red line goes through the closed second switch, through the bulb and back to the battery. The path with the first switch has a gap.. *Why:* Your red line must come back to the battery without crossing a gap.
+10. (perspective) A Venus flytrap usually shuts her leaf when the hairs are touched twice within about half a minute. Is she counting?  
+   **Answer:** Answers vary. Both sides agree about what the plant does, but not about the word. So you would first have to say what you mean by counting, and then look if she does that.. *Why:* Scientists still argue about this, and both sides have good reasons.
+11. (mcq) The dark stuff in a pencil is called graphite. It lets electricity through, and it isn't a metal. What does that tell you?  
+   Options: Some things that aren't metal let electricity through / There must be some metal hidden in the pencil / Wood lets electricity through  
+   **Answer:** Some things that aren't metal let electricity through. *Why:* All metals are conductors, but a few other materials are too. You can't see it from outside, so you have to test it.
+12. (count) With one light switch you can make 2 patterns, up and down. With two switches you can make 4. How many can you make with 4 switches?  
+   **Answer:** 16. *Why:* Every new switch doubles the number, because all the old patterns can go with the new switch up or down: 2, 4, 8, 16.
+13. (truefalse) Your kite is caught on an electric wire outside. The best thing is to pull hard on the string.  
+   **Answer:** False. *Why:* It's false. The wire may have thousands of volts, and the electricity can come down the string to you, above all if it's damp. Let go, leave the kite there, and tell a grown-up.
+14. (mcq) Inside a wall switch there's a spring that moves the two pieces of metal apart very fast. What is it good for?  
+   Options: It makes a nice click / The gap gets wide at once, so no hot spark can stay there / It saves wire  
+   **Answer:** The gap gets wide at once, so no hot spark can stay there. *Why:* The electricity in the wall pushes so hard that it can jump across a very thin gap as a spark. If the gap gets wide quickly, the spark is over at once. The click is the sound of the spring.
+15. (write) You've built a loop with your own switch, and the bulb stays dark. Write down three things that you would check, in the right order.  
+   **Answer:** For example: first press the foil on everywhere. Then see if the bulb is screwed in firmly. Then try a fresh battery.. *Why:* Begin with what's easy and what most often goes wrong. Change only one thing at a time, and then you know what helped.
 ### Switch puzzles and open questions (challenge) (challenge, 15 questions)
-1. (mcq) Switch A is in a row with B and C, which are side by side. What is needed to light the bulb?  
-   Options: A, B and C all closed / A or B or C closed / A closed, and B or C closed  
-   **Answer:** A closed, and B or C closed. *Why:* A is in a row, so it must be closed. The pair gives the current a choice of two paths, so closing B or C is enough.
-2. (truefalse) In a single loop, the bulb next to the cell's plus end gets the current first and the others later.  
-   **Answer:** False. *Why:* False. The current is the same all round a single loop, and it starts and stops everywhere at once.
-3. (fill) A socket gives roughly 230 volts. Two AA cells in a row give 3. The socket pushes about ____ times harder.  
-   **Answer:** ['77']. *Why:* 230 divided by 3 is about 77. Two cells push twice as hard as one, but the mains is still far harder, which is why only cells are used here.
-4. (mcq) A grown-up may use a dry wooden stick to push someone clear of a live wire. Why wood and not iron?  
-   Options: Wood is an insulator and iron is not / Wood is lighter to carry / Iron is more expensive  
-   **Answer:** Wood is an insulator and iron is not. *Why:* Iron is a conductor, so the current could pass along it into the grown-up. A dry wooden stick is an insulator. Only a grown-up does this, and children keep back. Call 112 first.
-5. (write) A corridor light should come on only when the door is open and it is dark. How would you join the switches?  
-   **Answer:** Join the door switch and the darkness switch in a row. A row needs both to be closed, so the light comes on only when the door is open and it is dark.. *Why:* A strong answer says that AND means both must be true, and that a row of switches does AND.
-6. (order) Put these in order of the push they give, from weakest to strongest.  
-   **Answer:** ['One AA cell', 'Two AA cells in a row', 'A wall socket in a home']. *Why:* One cell gives 1.5 volts and two in a row give 3 volts. The mains in a home gives roughly 230 volts.
-7. (match) Match each part to what it does.  
-   **Answer:** A fuse → A thin wire that melts when too much current flows; A circuit breaker → A switch that springs open by itself; A two-way switch → Chooses between two wires; A relay → A switch worked by a small current in a coil. *Why:* Each of these is a switch of some kind, and each opens or chooses without a finger.
-8. (mcq) A friend says: 'A switch uses up the electricity.' Which test shows she is wrong?  
-   Options: The switch gets very hot / The bulb is as bright with the closed switch as without it / The bulb is brighter when the switch is open  
-   **Answer:** The bulb is as bright with the closed switch as without it. *Why:* The test is to compare the loop with and without the closed switch. A closed switch does not change how bright the bulb is, so it does not use up the electricity.
-9. (odd) Which is the odd one out, and why? A steel spoon, copper wire, aluminium foil, a rubber glove.  
-   **Answer:** The rubber glove, because rubber is an insulator. The other three are metals and conduct.. *Why:* Rubber stops the current, and that is why it is used to cover the handles of tools.
-10. (perspective) Which way does the current go round a loop?  
-   **Answer:** It depends on the picture. Franklin's picture says the current goes from the plus end, round the loop, to the minus end. The electron picture says the opposite. Both say the loop moves as a whole, so a gap anywhere stops everything. The direction only matters for parts such as an LED, which works one way round.. *Why:* The two views give the same answer about switches. Franklin chose a direction before electrons were known, and the old way of drawing stayed.
-11. (count) Four cups: up is 1, down is 0. Up, down, down, up is 9. What does down, up, down, up show?  
-   **Answer:** 5. *Why:* The four places are 8, 4, 2 and 1. Down, up, down, up has the 4 and the 1, so the number is 4 + 1 = 5.
-12. (write) Write a plan to say aloud at home for an electric shock. Put the number to call first.  
-   **Answer:** Call 112. Shout for a grown-up. Do not touch the person. A grown-up switches off the main switch if it is safe to reach. Stay with the person, and tell the helpers what happened and where.. *Why:* A strong plan names 112, says not to touch, and gives a clear job to the grown-up.
-13. (draw) Draw a stair light with two two-way switches, a red wire and a blue wire. Show it lit.  
-   **Answer:** Two see-saw switches joined by a red wire and a blue wire, with the lamp and cell in the loop. Both switches touch the same wire, so the loop is complete and the lamp is lit.. *Why:* The light is on only when both switches touch the same wire. When they touch different wires, there is a gap.
-14. (truefalse) A foil strip may be used to join the two ends of a cell directly, with no bulb, to test the cell.  
-   **Answer:** False. *Why:* False. With no bulb in the loop, the foil and the cell get hot. Always keep a bulb in the loop.
-15. (write) Write one question about electricity or switches that nobody can answer yet. Say how someone might start to find out.  
-   **Answer:** Answers vary. A good question is open, such as what electric charge is, or whether the world is made of yes-or-no steps. A good start is a careful measurement or a test that changes one thing at a time.. *Why:* Good questions come from the edge of what we know, and scientists make progress by testing one thing at a time.
+1. (mcq) Switches B and C are side by side. Switch A comes before them in a row, so that everything has to go through A first. When does the bulb light?  
+   Options: If A, B and C are all closed, and only then / If any one of them is closed / If A is closed, and B or C as well  
+   **Answer:** If A is closed, and B or C as well. *Why:* Nothing gets past A if it's open. Behind A there are two paths, and one of them is enough.
+2. (truefalse) In one loop there are three bulbs in a row. When you close the switch, the bulb next to plus lights first and the others a little later.  
+   **Answer:** False. *Why:* It's false. The electrons are in the whole loop already, and they all start together. So all three light at once.
+3. (fill) A wall socket pushes with about 230 volts, and two AA batteries in a row push with 3 volts. Work out 230 divided by 3. The socket pushes about ____ times as hard.  
+   **Answer:** ['77']. *Why:* 230 divided by 3 is a little less than 77. With one battery of 1.5 volts it was about 150 times. Two batteries push twice as hard, so the number is only half as big.
+4. (mcq) A grown-up can push somebody away from a live wire with a dry stick. Why must it be wood and not iron?  
+   Options: Dry wood stops electricity, and iron lets it through / Wood is lighter / Iron costs more  
+   **Answer:** Dry wood stops electricity, and iron lets it through. *Why:* Through an iron rod the electricity could get to the grown-up. Dry wood is an insulator. Only a grown-up does this, and the best way is to turn off the main switch. Children stay back and call 112.
+5. (write) A light in the corridor should come on only if the door is open and it's dark. One switch closes when the door opens, and another one closes when it's dark. How do you join them?  
+   **Answer:** In a row, one after the other. Then both must be closed, so the door must be open and it must be dark.. *Why:* The word and in the question helps you. This and that means a row.
+6. (order) Which pushes the least, and which the most? Put them in order, beginning with the weakest.  
+   **Answer:** ['One AA battery', 'Two AA batteries in a row', 'A wall socket at home']. *Why:* One battery has 1.5 volts, two in a row have 3 volts, and the socket has about 230.
+7. (match) What does each of these do?  
+   **Answer:** A fuse → It's a thin wire that melts when too much electricity goes through; A circuit breaker → It's a switch that snaps open by itself when something is wrong; A two-way switch → It chooses one of two wires, like on the stairs; A relay → It's a switch that a magnet closes, and the magnet works with electricity. *Why:* All four are switches of some kind, but each is made for a different job.
+8. (mcq) A friend says that a switch uses up some of the electricity. Which test shows that this isn't true?  
+   Options: You feel if the switch gets hot / You compare the bulb with the closed switch in the loop and without the switch / You look at the bulb when the switch is open  
+   **Answer:** You compare the bulb with the closed switch in the loop and without the switch. *Why:* If the switch used up something, the bulb would be weaker with it. You see no difference, so the closed switch is just like a bit of wire.
+9. (odd) A steel spoon, a copper wire, a strip of foil, a rubber glove. Which one doesn't belong, and why?  
+   **Answer:** The rubber glove. Rubber is an insulator, and the other three are metals and let electricity through.. *Why:* You may find another answer too, and it's fine if you have a good reason.
+10. (perspective) Which way does the electricity go round a loop?  
+   **Answer:** No. Everything in the loop starts and stops together, whichever way it goes, so a gap anywhere stops it. It matters only for things like an LED, which lights only if it's joined the right way.. *Why:* Franklin had to choose a direction before anybody knew about electrons. The old way of drawing stayed, and for switches both give the same answer.
+11. (count) Four cups stand for the numbers 8, 4, 2 and 1. If a cup is up, its number counts. Up, down, down, up is 8 + 1 = 9. What is down, up, down, up?  
+   **Answer:** 5. *Why:* The 4 and the 1 are up, and 4 + 1 = 5.
+12. (write) Write down what your family should do if somebody gets an electric shock. Write it so that everybody can learn it.  
+   **Answer:** Don't touch the person. Shout for a grown-up. Call 112 and say what happened and where. A grown-up turns off the main switch. Stay close until help comes, and let a doctor check the person.. *Why:* A good plan begins with not touching, has the number 112 in it, and says what the grown-up does and what the child does.
+13. (draw) Draw a stair light with a switch at the bottom, a switch at the top, and a red and a blue wire between them. Draw it so that the lamp is on.  
+   **Answer:** Both switches touch the same wire, both the red one or both the blue one. The loop goes through that wire and through the lamp.. *Why:* Go round your drawing with a finger. If you get stuck between the two switches, they're on different wires.
+14. (truefalse) To find out if a battery is empty, you can join its two ends with a strip of foil.  
+   **Answer:** False. *Why:* It's false. Without a bulb in the loop, the foil and the battery get hot in a few seconds and can burn you. Put the battery into a loop with a bulb. If the bulb lights, the battery isn't empty.
+15. (write) Write down one question about electricity or switches that nobody can answer yet. How could somebody begin to find out?  
+   **Answer:** Answers vary. It could be: what is electric charge? Or: is the world made of steps, or is it smooth? To begin, you could measure something very exactly, or change one thing and see what happens.. *Why:* Scientists look for questions like these. Often the first step is to find a part of the question that you can test.
 
 ## Videos
-- **Simple Electric Circuit Explained | Battery, Bulb, Switch | Basic Science for Kids** (Simple experiments, 2 min) id `xurAVQ9sFtw`: To see a battery, a bulb and a switch joined in a loop, and the bulb go off when the loop is opened. *Check:* 
-- **ELECTRICITY for kids Episode 3 Create a Circuit: Conductive Materials and Insulating Materials** (Smile and Learn - English, 4 min) id `1Cq4v1ZXeRs`: To see which materials let a bulb light when they close the circuit, and which ones stop it. *Check:* 
-- **How Does a Transistor Work?** (Veritasium, 6 min) id `IcrBqCFLHIY`: To see how a tiny electric switch inside a phone chip works, and why a chip holds so many of them. *Check:* 
+- **Simple Electric Circuit Explained | Battery, Bulb, Switch | Basic Science for Kids** (Simple experiments, 2 min) id `xurAVQ9sFtw`: You see a battery, a bulb and a switch in a loop, and how the bulb goes dark when the loop is opened. *Check:* 
+- **ELECTRICITY for kids Episode 3 Create a Circuit: Conductive Materials and Insulating Materials** (Smile and Learn - English, 4 min) id `1Cq4v1ZXeRs`: You see which materials light the bulb when they're put into the circuit, and which ones stop the electricity. *Check:* 
+- **How Does a Transistor Work?** (Veritasium, 6 min) id `IcrBqCFLHIY`: You see how a switch with no moving parts works inside a phone chip, and why there are so many of them. *Check:* 
 
 ## Quiz
-1. (mcq) A loop with a cell and a bulb has a hair-thin gap opened in one wire. What happens?  
-   Options: The bulb dims a little / The bulb goes dark / The bulb gets brighter  
-   **Answer:** The bulb goes dark. *Why:* Air does not carry the current of a small cell, so even a hair-thin gap stops the whole loop. If you chose dims, remember that the loop is either complete or it is not.
-2. (mcq) A doorbell button springs back when you let go. What does that tell you?  
-   Options: It is closed only while pressed / It remembers the last press / It is open while pressed  
-   **Answer:** It is closed only while pressed. *Why:* A spring opens the gap again as soon as the finger lifts. A switch that stays put is different, because it keeps its state until someone moves it.
-3. (mcq) In a home-made paper clip switch, what job does the card do?  
-   Options: It carries the current / It makes the current / It keeps current from crossing between pins  
-   **Answer:** It keeps current from crossing between pins. *Why:* The card is an insulator. It holds the pins and stops current from sneaking between them. If you chose carries, remember that card is not a conductor.
-4. (mcq) A new paper clip switch is joined up and the bulb stays dark. What is the best first check?  
-   Options: Take the card off the switch / Press each foil joint and try a fresh cell / Add a second bulb  
-   **Answer:** Press each foil joint and try a fresh cell. *Why:* A loose foil joint or a tired cell is the usual reason. Fix one thing at a time, and test after each fix.
-5. (mcq) Which of these, laid across the gap, would leave the bulb dark?  
+1. (mcq) There's a battery and a bulb in a loop, and the bulb is lit. Now somebody makes a gap in one wire, as thin as a hair. What does the bulb do?  
+   Options: It gets a little weaker / It goes dark / It gets brighter  
+   **Answer:** It goes dark. *Why:* There's air in the gap, and a small battery can't push electricity through air, not even through a hair's width. So nothing goes round any more.
+2. (mcq) A doorbell button springs back when you let go. What does that mean?  
+   Options: It's closed only while you press it / It remembers the last press / It's open while you press it  
+   **Answer:** It's closed only while you press it. *Why:* A spring opens the gap again when your finger is gone. That's why the bell stops. A light switch is different, because it stays as you leave it.
+3. (mcq) You build a switch from two pins, a paper clip and a piece of card. What is the card good for?  
+   Options: It carries the electricity / It makes the electricity / It holds the pins and keeps electricity from going between them  
+   **Answer:** It holds the pins and keeps electricity from going between them. *Why:* Card is an insulator, so electricity can get from pin to pin only through the clip. On a metal plate you could never switch the bulb off.
+4. (mcq) You've just built a paper clip switch, and the bulb stays dark when it's closed. What should you check first?  
+   Options: If the card is big enough / If the foil is pressed on well everywhere / If you need a second bulb  
+   **Answer:** If the foil is pressed on well everywhere. *Why:* Loose foil is nearly always the reason. After that, try a fresh battery. Change only one thing at a time, so that you know what helped.
+5. (mcq) You lay one of these across the gap in a loop, and the bulb stays dark. Which one is it?  
    Options: A steel spoon / A coin / A plastic ruler  
-   **Answer:** A plastic ruler. *Why:* Steel and the coin are metals, which are conductors. Plastic is an insulator and does not carry the current.
-6. (mcq) A loop's switch is open, yet the bulb is lit. A foil strip is found lying across both pins. What is it doing?  
-   Options: Giving the current a second path past the open switch / Making more electricity for the bulb / Cooling the cell  
-   **Answer:** Giving the current a second path past the open switch. *Why:* Foil is a conductor. Laid across both pins, it bridges the gap, so the loop is complete even when the clip is lifted. If you chose the second, remember that foil makes no electricity.
-7. (mcq) A switch sits between the cell and the bulb. You move it to the other side of the bulb. What happens?  
+   **Answer:** A plastic ruler. *Why:* The spoon and the coin are metal, and metal lets electricity through. Plastic is an insulator and stops it.
+6. (mcq) The paper clip of a switch is lifted, but the bulb is still lit. Then you find a strip of foil that lies across both pins. What is it doing?  
+   Options: It gives the electricity another way past the gap / It makes more electricity / It cools the battery  
+   **Answer:** It gives the electricity another way past the gap. *Why:* Foil is metal, so electricity goes through it from one pin to the other, and the loop is complete without the clip.
+7. (mcq) In a small loop, the switch sits between plus and the bulb. You put it on the other side of the bulb. What happens now?  
    Options: The bulb stays dark for ever / The bulb is always lit / It still turns the bulb on and off  
-   **Answer:** It still turns the bulb on and off. *Why:* In a single loop, a gap anywhere stops the current everywhere. If you chose the first, remember that the loop is still whole when the switch is closed.
-8. (mcq) Which of these remembers the last press, even after you walk away?  
-   Options: A doorbell button / A slide switch on a toy / A torch button you are holding down  
-   **Answer:** A slide switch on a toy. *Why:* A slide switch stays where it was left, so it holds one yes-or-no answer. A doorbell button springs back and remembers nothing. If you chose the torch button, notice that it works only while your finger holds it.
-9. (mcq) A bell should ring if either of two buttons is pressed. How are the two switches joined?  
-   Options: Side by side / One after the other / It cannot be done  
-   **Answer:** Side by side. *Why:* Side by side, each switch gives the current its own path across the gap. That is OR. If you chose the second, both buttons would have to be pressed together.
-10. (mcq) A toy arm should move only if both its buttons are held down. How are they joined?  
-   Options: Side by side / Each on its own loop / One after the other, in a row  
-   **Answer:** One after the other, in a row. *Why:* In a row, the current must pass through both, so one open switch stops it. That is AND.
-11. (mcq) A stair light is on. You flip the top switch, a friend flips the bottom, and you flip the top again. What is the light?  
-   Options: Off / On / It cannot be told  
-   **Answer:** Off. *Why:* Every flip of either switch changes the light. Three flips change it three times: on to off, off to on, on to off. An odd number of flips leaves it changed.
-12. (mcq) Why does an electrician put a home light switch on the live wire?  
-   Options: It makes the light brighter / The lamp holder is safe when off / It saves electricity in the wire  
-   **Answer:** The lamp holder is safe when off. *Why:* With the switch on the live wire, an off switch leaves the lamp holder unjoined to it. A switch on the other wire would leave the holder joined to the live wire, even though the lamp is dark.
-13. (mcq) Why must a child never push a pin or foil into a wall socket?  
-   Options: It would wear out the socket / It would blow the bulb / The mains can drive a harmful current through you  
-   **Answer:** The mains can drive a harmful current through you. *Why:* The mains pushes far harder than a small cell, and its current can harm a person. That is why every test in this lesson uses small cells only.
-14. (mcq) Why should you not grab a person who is getting a shock from the mains?  
-   Options: The current may pass into you too / You may pull their arm / They may be too heavy  
-   **Answer:** The current may pass into you too. *Why:* A person who is part of the loop can pass the current on to anyone who touches them. Shout for a grown-up, and call 112.
-15. (mcq) Why are the wires in a home coated in plastic?  
-   Options: To make them heavier / To keep the current in the metal / To make the current stronger  
-   **Answer:** To keep the current in the metal. *Why:* Plastic is an insulator. It keeps the current inside the copper and away from your hand, and it keeps two wires from touching.
+   **Answer:** It still turns the bulb on and off. *Why:* The electrons in the whole loop start together and stop together. So it makes no difference where the gap is.
+8. (mcq) Which of these remembers how you left it, even when you go away?  
+   Options: A doorbell button / The slide switch on a toy / A torch button that you have to hold down  
+   **Answer:** The slide switch on a toy. *Why:* The slide switch stays on or off until somebody moves it. The other two spring back, so they remember nothing.
+9. (mcq) A bell should ring if somebody presses the button at the front gate or the one at the back door. How do you join the two switches?  
+   Options: Side by side / One after the other / It can't be done  
+   **Answer:** Side by side. *Why:* Side by side, each switch has its own path, so one closed switch is enough. One after the other, both buttons would have to be pressed at the same time.
+10. (mcq) A machine should start only if you hold down two buttons at once, so that both hands are safe. How do you join the two switches?  
+   Options: Side by side / Each in a loop of its own / One after the other, in a row  
+   **Answer:** One after the other, in a row. *Why:* In a row, the electricity has to go through both. If one is open, there's a gap and nothing starts.
+11. (mcq) The stair light is on. You press the switch at the top, a friend presses the one at the bottom, and you press the top one again. What is the light now?  
+   Options: Off / On / Nobody can know  
+   **Answer:** Off. *Why:* Every press changes the light: on to off, then off to on, then on to off.
+12. (mcq) Why does an electrician put the switch of a lamp on the live wire?  
+   Options: So that the lamp is brighter / So that the push of the mains doesn't get to the lamp when it's off / So that the wire uses less electricity  
+   **Answer:** So that the push of the mains doesn't get to the lamp when it's off. *Why:* The live wire is the dangerous one. If the gap is on the live wire, the 230 volts stop at the switch. On the other wire the lamp would go dark too, but the live wire would still go all the way to it.
+13. (mcq) Why must nobody ever push a pin or a piece of foil into a wall socket?  
+   Options: It could wear out the socket / It could break the bulb / The electricity could go through them and kill them  
+   **Answer:** The electricity could go through them and kill them. *Why:* The socket pushes about 150 times as hard as an AA battery. Electricity that goes through a person can burn and can stop the heart.
+14. (mcq) Somebody is getting an electric shock. Why mustn't you pull them away with your hands?  
+   Options: The electricity could go through you too / You could pull too hard on their arm / They could be too heavy  
+   **Answer:** The electricity could go through you too. *Why:* A body lets electricity through. If you touch them, you become a part of the loop. Shout for a grown-up and call 112.
+15. (mcq) Why do the wires at home have a plastic coat?  
+   Options: To make them heavier / To keep the electricity in the metal / To make the electricity stronger  
+   **Answer:** To keep the electricity in the metal. *Why:* Plastic is an insulator. It keeps the electricity in the copper, away from your hand and away from the other wires.
 
 ## Applications
-- A torch button, a doorbell and a fridge door all hold a push switch. With a grown-up, press each one and notice which stays on and which springs back when you let go.
-- Open a fridge door slowly, with a grown-up, and watch the small switch in the door frame spring out as the inside light comes on. A push switch like this is held down by the door.
-- Watch a street light from the pavement at dusk. Note the time it comes on and ask what it senses, since nobody is there to press anything.
-- At home, find a light that can be worked from two places, such as on a staircase or a long corridor. With a grown-up, try each switch in turn and notice what each flip does to the light.
-- Look at the box of small levers near the meter, from a distance and with a grown-up, and never open it. Ask what happens in the home when one lever is down.
-- If a water tank is on the roof of your building, ask a grown-up where its float is. The float is a switch that stops the pump when the tank is full.
-- Think of a game on a phone. Each picture on its screen is drawn by crores of tiny switches turning on and off, and each one holds a single yes-or-no answer.
-- In a village, one pump house may serve many homes through a single main switch. Ask who holds that switch, and what everyone does when it is off.
+- Press the button of a torch, a doorbell and a toy. Which ones work only while you press, and which ones stay on when you let go?
+- Open the fridge slowly, with a grown-up, and look for the little button in the frame. When does the light come on? The door is what presses this switch.
+- Watch a street light in the evening and write down when it comes on. Nobody is there to press anything, so what does it notice?
+- Look for a lamp at home that you can switch from two places, on the stairs, in a corridor or beside a bed. Try both switches with dry hands. What does each press do?
+- With a grown-up, look at the box with the small levers near the electricity meter. Look only, and don't open it. What would happen at home if one lever went down?
+- If there's a water tank on your roof, ask a grown-up how the pump knows when to stop. In many tanks a float moves a switch.
+- Think of a game on a phone. Crores of tiny switches go on and off to draw every picture, and each one knows only yes or no.
+- In a village one pump may bring water to many homes, and it has one main switch. Who decides when it's on? Ask somebody who knows.
 
 ## Spotted around us
-- Press a torch button on and off. If it springs back, it is closed only while your finger is on it. A slide switch stays put.
-- Look at the fridge door frame. Find the small switch that the door presses, and notice that the light goes off when the door shuts.
-- At the foot of a staircase, find the light switch. Then look at the top of the stairs and find the second one. Notice that either one changes the light.
-- Listen as a grown-up turns a wall switch on and off. Notice the click. It comes from a spring that flicks the contacts apart fast.
-- From the pavement at dusk, wait for a street light to come on. Notice the moment, and ask what told it to switch on.
-- Look at the wall sockets in a room from across the room, never closer. Count them, and keep your hands away.
+- Press the switch of a torch and let go. If the light goes off again, there's a spring inside. If it stays on, it's a switch that stays put.
+- Open the fridge and look at the frame near the door. Can you find the little button that the door presses? That's what switches off the light when the door shuts.
+- Find the light switch at the foot of a staircase, and then the second one at the top. Every press of either one changes the light.
+- Listen when somebody presses a wall switch. The click comes from a spring inside that moves the metal apart very fast.
+- In the evening, watch a street light until it comes on. Nobody pressed a switch. A sensor, a small part that notices light, did it.
+- Count the wall sockets in your room from where you're sitting. Look at them only from there. Nothing but a plug ever goes into a socket, and a grown-up puts it in.
 
 ## Open questions
-- **What is electric charge, and why does every electron carry exactly the same amount?** Physicists can measure charge and predict what it will do with great accuracy. No accepted theory explains why charge exists or why it comes in one fixed size.
-- **Is the world made of separate yes-or-no steps at the smallest scale, or is it smooth?** Physics has found steps in some things and none in others, so nobody can say which is deeper. The theories that might settle it cannot yet be tested.
-- **How much of what a brain does can be explained by treating nerve cells as switches?** Networks of simple on-off units in computers can do surprising things. Real nerve cells do far more than switch, and nobody yet knows which of those extra things are needed for thinking and feeling.
-- **How small can a switch be made?** The switches in computer chips are now only some tens of atoms across. At that size electrons can slip through barriers that should stop them. Researchers have made switches from single molecules and even single atoms in laboratories. It is not clear which of these can ever be built in large numbers.
+- **What is electric charge, and why does every electron have exactly the same amount?** We can measure charge very exactly and say what it will do. But no theory that people agree on tells us why there is charge at all, or why it comes in just this size.
+- **Is the world made of separate steps when you look closely enough, or is it smooth?** Some things come in steps and for others nobody has found any. The steps in space or time, if there are any, would be far too small for every instrument we have.
+- **How much of what a brain does can we explain if we think of nerve cells as switches?** Computers with networks of simple on-off parts can do surprising things. But real nerve cells do much more, and nobody knows yet which of those things we need for thinking and feeling.
+- **How small can a switch be?** Some parts of the switches in a chip are only some tens of atoms across. If they get much smaller, electrons start to get through places that should stop them. In laboratories people have built switches from a single molecule and even from one atom, but nobody knows if we'll ever be able to make crores of them.
 
 ## Questions to ask kids
-- A stay-put switch stays where you leave it. What else in your home remembers the last thing that was done to it?
-- If you could make a switch that nobody has to press, what would make it work by itself?
-- Where in your home does one light have a switch in two places, and who decided to put them there?
-- What is a switch you use every day without thinking about it, and what is it joining or breaking?
-- Why do you think a switch has a gap and not a wall? What does the gap let you do?
-- What do you think happens inside a phone when you tap the screen, if it is full of tiny switches?
-- Which part of today's lesson did you find hardest to believe, and what would you test to check it?
-- What do you still wonder about electricity?
+- A light switch stays as you left it. What else in your home remembers the last thing that somebody did to it?
+- If you could build a switch that nobody has to press, what would move it?
+- Is there a lamp at home that you can switch from two places? Why do you think somebody put two switches there?
+- Which switch do you use every day without thinking about it? What does it join?
+- When should a switch spring back, and when should it stay?
+- You tap on a phone, and a picture comes up. What do you think the tiny switches inside have to do for that?
+- What in this lesson did you find hardest to believe? How could you test it?
+- What would you still like to know about electricity?
 
 ## Jokes
 - Why did the paper clip get a job in the circuit? *It was good at making connections.*
-- What did the cell say to the bulb? *'You light up my life!'*
-- How did the fuse feel after it melted? *A little burnt out.*
-- What did the circuit breaker say to the stressed wire? *'Take a break!'*
-- What did the open switch say to the bulb? *'There's a bit of a gap between us.'*
-- Why did the bulb trust two switches side by side? *If one let it down, the other would not.*
-- Why is the stair light so easy-going? *It lets you change your mind at either end.*
-- Why is an open switch so good at listening? *It is always open to suggestions.*
-- What did the bulb say to the strip of foil? *'You are a wire-ly good friend.'*
+- What did the battery say to the bulb? *You light up my life!*
+- How did the fuse feel after work? *A little burnt out.*
+- What did the circuit breaker say to the hot wire? *Take a break!*
+- Why did the two pins never become friends? *There was always something missing between them.*
+- Why is the stair light never sure of anything? *Somebody at the other end keeps changing its mind.*
+- Why is an open switch such a good listener? *It's always open to suggestions.*
+- What does a switch say when you press it? *Click! It isn't very talkative.*
 
 ## Connected maths
-- You have 4 stay-put switches, each up or down. How many different patterns can they make? If up is 1 and down is 0, what number does the pattern up, down, up, down show? The first switch counts 8, then 4, 2 and 1. **16 patterns. Up, down, up, down shows 8 + 2 = 10.**. Each switch doubles the number of patterns: 2, 4, 8, then 16. For up, down, up, down the places are 8, 4, 2 and 1. The 8 is up and the 2 is up, so the number is 8 + 2 = 10. (queues `math.logic.counting-ways.L3`)
-- A wall socket gives roughly 230 volts and an AA cell gives 1.5 volts. About how many times harder does the socket push than the cell? **Roughly 150 times.**. 230 divided by 1.5 is a little over 153, so roughly 150 times. The comparison is a ratio, which says how many times bigger one number is than another. (queues `math.fractions.ratio-and-proportion.L4`)
-- A hall has 3 door switches that can each be open or closed. How many different settings are there? In how many of them does the bulb light if the switches are in a row, and in how many if they are side by side? **8 settings. In a row, the bulb lights in 1 of them. Side by side, it lights in 7 of them.**. Each switch doubles the settings: 2, 4, 8. In a row all three must be closed, and only one setting has all three closed. Side by side one closed switch is enough, so the bulb is dark only when all three are open. That leaves 8 minus 1, which is 7. (queues `math.logic.counting-ways.L3`)
-- Each AA cell gives 1.5 volts. A small toy needs 6 volts. How many AA cells in a row make 6 volts? A toy that needs 4.5 volts needs how many? **4 cells make 6 volts. 3 cells make 4.5 volts.**. Cells in a row add their volts. 6 divided by 1.5 is 4. 4.5 divided by 1.5 is 3. Always check that the cells match what the toy asks for, and use only the toy's own cells, never anything plugged in. (queues `math.division.division-facts.L3`)
-- The stair light is off at 6 in the morning. By evening, people have flipped its two switches 12 times in all. Is the light on or off? What if the number of flips was 13? **After 12 flips it is off. After 13 flips it is on.**. Every flip, from either switch, changes the light. An even number of flips brings it back to how it started, which was off. An odd number leaves it changed, so it is on. (queues `math.number-sense.odd-even.L3`)
+- You have 4 light switches in a row, and each can be up or down. How many different patterns can you make? Now give each switch a number: the first is worth 8, then 4, then 2, then 1. Up means that its number counts. What number does up, down, up, down show? **16 patterns. Up, down, up, down shows 8 + 2 = 10.**. With one switch you have 2 patterns. Each new switch doubles them, because all the old patterns can go with the new switch up or down. So it's 2, 4, 8, 16. In up, down, up, down the 8 and the 2 are up, and 8 + 2 = 10. (queues `math.logic.counting-ways.L3`)
+- A wall socket pushes electricity with about 230 volts, and an AA battery with 1.5 volts. About how many times as hard does the socket push? (A volt tells you how hard electricity is pushed.) **About 150 times.**. 230 divided by 1.5 is a little more than 153, so about 150 times. You can check it the other way: 150 times 1.5 is 225, and that's nearly 230. (queues `math.fractions.ratio-and-proportion.L4`)
+- There are 3 switches, and each can be open or closed. How many ways are there to set them? If the three are in a row, in how many of these ways does the bulb light? And if they're side by side? **8 ways. In a row, the bulb lights in 1 of them. Side by side, it lights in 7 of them.**. Each switch doubles the number of ways: 2, 4, 8. In a row all three must be closed, and there's only one way for that. Side by side one closed switch is enough, so the bulb is dark only if all three are open. 8 minus 1 is 7. (queues `math.logic.counting-ways.L3`)
+- One AA battery pushes with 1.5 volts. Batteries in a row add up. How many do you need for a toy that needs 6 volts? And for one that needs 4.5 volts? **4 batteries make 6 volts. 3 batteries make 4.5 volts.**. 6 divided by 1.5 is 4, and 4.5 divided by 1.5 is 3. Or add them up: 1.5, 3, 4.5, 6. Always put in just as many as the toy says, because too many can break it or make it hot. (queues `math.division.division-facts.L3`)
+- The stair light is off at 6 in the morning. By evening people have pressed its two switches 12 times in all. Is the light on or off? And if it was 13 times? **After 12 presses it's off. After 13 presses it's on.**. Every press changes the light, and it doesn't matter which of the two switches it was. Two presses bring it back to where it was. 12 is made of pairs, so the light is off again. With 13 there's one press left over, and that one switches it on. (queues `math.number-sense.odd-even.L3`)
 
 ## Song
 Round and Round the Loop (sci.electricity.L3): Topic-level song
 
 ## Links
-- [PhET Circuit Construction Kit: DC](https://phet.colorado.edu/en/simulations/circuit-construction-kit-dc) · simulation: A free online simulation. Drag cells, bulbs, wires and switches into a circuit and see which loops light the bulb.
-- [112 India](https://112.gov.in/) · website: The website of India's single emergency number. A grown-up can read how to call 112 for police, fire or an ambulance.
-- [NCERT textbooks](https://ncert.nic.in/) · website: The free textbooks of the National Council of Educational Research and Training, with chapters on electric circuits.
-- [Nehru Science Centre, Mumbai](https://nehrusciencecentre.gov.in/) · place · Worli, Mumbai: A science museum with hands-on displays about electricity. Check the website for opening times before going.
-- [CK-12](https://www.ck12.org/) · website: Free lessons and practice questions on circuits and switches. Search for 'simple circuits' inside the site.
+- [PhET Circuit Construction Kit: DC](https://phet.colorado.edu/en/simulations/circuit-construction-kit-dc) · simulation: You can build circuits on the screen with batteries, bulbs, wires and switches, and see which ones light the bulb. Nothing can get hot.
+- [112 India](https://112.gov.in/) · website: The website of India's emergency number. A grown-up can read there how to call 112 for the police, the fire brigade or an ambulance.
+- [NCERT textbooks](https://ncert.nic.in/) · website: The free school books of NCERT, with chapters about electric circuits.
+- [Nehru Science Centre, Mumbai](https://nehrusciencecentre.gov.in/) · place · Worli, Mumbai: A science museum where you can try things out with electricity. Look at the website for the opening times before you go.
+- [CK-12](https://www.ck12.org/) · website: Free lessons and questions about circuits and switches. Search for simple circuits on the site.
 
 ## Things to buy
-- [AA cells of 1.5 volts, a pack of 4](https://www.amazon.in/s?k=AA+cells+pack+of+4) (material): The small, gentle source for every circuit in this lesson. About Rs 40 to 80 at any shop. Fresh cells make the bulb brighter. Used in e1, e2, p1, ch1, a3. Use the cells from a torch or a remote control, if they are fresh. Never use button or lithium cells.
-- [1.5 volt torch bulbs with holders](https://www.amazon.in/s?k=1.5v+bulb+with+holder) (tool): The small bulb for the loop. About Rs 30 to 80 for a few, at an electrical or hobby shop. Used in e1, e2, p1, ch1. Instead, use a 3 volt LED (the packet says so) with two AA cells in a row, and turn it round if it stays dark.
-- [Split pins (paper fasteners), a box](https://www.amazon.in/s?k=split+pins+paper+fasteners) (material): For the contacts of the paper clip switch. About Rs 20 to 30 at a stationery shop. Keep away from children under 5. Used in e1. Instead, use two drawing pins pressed into thick card by a grown-up, with foil wrapped under their heads.
-- [Thin plastic-coated copper wire, 2 metres](https://www.amazon.in/s?k=thin+insulated+copper+wire) (material): A sturdier choice than foil if the foil strips keep tearing. About Rs 20 to 40 at an electrical shop. A grown-up strips the plastic from the ends. Used in e1, e2, p1, ch1. Foil strips folded three or four times work well, and cost nothing.
-- [Masking tape or sticky tape](https://www.amazon.in/s?k=masking+tape) (material): To hold every foil joint down firmly. About Rs 20 to 40 for a roll. Used in e1, e2, p1, ch1. Instead, use strips of paper and a little paste, or small clips.
-- [Printing for the game and worksheets](https://www.amazon.in/s?k=printer+paper+A4) (printing): To print the Lit or Dark? cards and score sheet, and the three worksheets. About 8 to 12 pages at Rs 2 each at a print shop. Used in g1, ws-core, ws-stretch, ws-challenge. Instead, copy the cards onto paper by hand and write the worksheet questions in a notebook.
+- [AA batteries, ordinary ones of 1.5 volts, a pack of 4](https://www.amazon.in/s?k=AA+cells+pack+of+4) (material): Every circuit in this lesson needs one. About Rs 40 to 80 in any shop. Take ordinary ones, never rechargeable or lithium. Used in e1, e2, p1, ch1, a3. The batteries from a remote or a clock work too, if they aren't empty. Never use button or lithium batteries.
+- [Small torch bulbs marked 1.5 V or 2.5 V, with holders](https://www.amazon.in/s?k=1.5v+bulb+with+holder) (tool): The bulb shows you if electricity goes round. About Rs 30 to 80 for a few, in an electrical or a hobby shop. In a holder it's much easier to join. Used in e1, e2, p1, ch1. You can also use an LED sold for 3 volts with two AA batteries in a row. Join its longer leg to plus. If it stays dark, swap its two legs.
+- [Split pins (paper fasteners), a box](https://www.amazon.in/s?k=split+pins+paper+fasteners) (material): The two pins are the metal pieces of your switch. About Rs 20 to 30 in a stationery shop. Keep them away from children under 5. Used in e1. A grown-up can press two drawing pins into thick card, each through the end of a strip of foil.
+- [Thin plastic-coated copper wire, 2 metres](https://www.amazon.in/s?k=thin+insulated+copper+wire) (material): You can use it in place of foil if the foil keeps tearing. About Rs 20 to 40 in an electrical shop. A grown-up takes the plastic off the ends. Used in e1, e2, p1, ch1. Strips of foil, folded twice along their length, work well.
+- [Masking tape or sticky tape](https://www.amazon.in/s?k=masking+tape) (material): It holds the foil on the battery. About Rs 20 to 40 for a roll. Used in e1, e2, p1, ch1. A tight rubber band round the battery, from end to end, can hold the foil too.
+- [Printing for the game and worksheets](https://www.amazon.in/s?k=printer+paper+A4) (printing): For the cards of the game and the three worksheets. About 8 to 12 pages, at about Rs 2 each in a print shop. Used in g1, ws-core, ws-stretch, ws-challenge. You can also copy the cards by hand and write the answers to the worksheets in a notebook.
 
 ## Warm-up
-- What is a circuit? → A complete loop that electric current can go round.
-- What does a closed switch do? → It closes the gap in the loop, so the current can flow.
-- Name two conductors you might find at home. → A steel spoon, a coin or aluminium foil.
-- Name two insulators you might find at home. → Plastic, rubber, glass or dry paper.
-- What is India's emergency number? → 112.
-- Can a switch go on either side of the bulb in a simple loop? → Yes. The loop works as one whole.
-- What do we use only for tests in this lesson, and never the wall socket? → Small cells of 1.5 volts, with foil and a small bulb.
+- What is a circuit? → A loop that electricity can go round, from the battery through the bulb and back.
+- What happens when you close a switch? → The gap is closed, so electricity can go round and the bulb lights.
+- Can you name two conductors that you have at home? → A steel spoon, a coin, a key or kitchen foil. Anything made of metal.
+- And two insulators? → Plastic, rubber, glass, dry wood or dry paper.
+- Which number do you call in an emergency in India? → 112.
+- Can the switch in a simple loop come after the bulb? → Yes. A gap anywhere in the loop stops everything.
+- What do we use for all our tests, and what never? → A small battery, and never a wall socket.
 
 ## Plan
 - Start options: e1, story, big_questions, cards, g1, ch1
-- Default order: intro → e1 → summary → terms → explanations → story → e2 → a1 → g1 → how_we_found_out → agreed → challenging → ch1 → big_questions → open_questions → roots → quiz → p1 → a2 → a3 → a4 → ws-core → ws-stretch → ws-challenge
+- Default order: intro → e1 → summary → terms → explanations → story → e2 → a2 → g1 → a1 → how_we_found_out → agreed → challenging → ch1 → big_questions → open_questions → roots → quiz → p1 → a3 → a4 → ws-core → ws-stretch → ws-challenge
 - Core: e1, e2, g1
 
 ## Sources
@@ -812,3 +1050,4 @@ Round and Round the Loop (sci.electricity.L3): Topic-level song
 - François Jacob and Jacques Monod, 1961, on how the milk sugar genes of E. coli are controlled.
 - Monica Gagliano and colleagues, 2014, on learning in the touch-me-not plant, and Lincoln Taiz and colleagues, 2019, in reply.
 - Histories of the transistor from Bell Laboratories, and of J. C. Bose's crystal detector.
+- J. T. Burri and colleagues, 2020, PLOS Biology, on how a single slow touch can shut a Venus flytrap.
