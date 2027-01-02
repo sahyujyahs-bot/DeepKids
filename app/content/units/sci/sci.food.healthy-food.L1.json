@@ -3,186 +3,426 @@
  "title": "Healthy food and drink: why we need water, and where it hides",
  "level": 1,
  "summary": {
-  "text": "Squeeze a piece of cucumber in a clean hanky and water runs out. Squeeze a biscuit and nothing comes. In this lesson you will squeeze different foods to find which hold water, sort foods into wet, damp and dry, and make a crunchy kosambari salad.",
-  "art": "A child's hands twisting a white hanky over a small glass, with drops falling in, and a row of foods on a steel plate: cucumber, watermelon, banana, biscuit."
+  "text": "You drink water from a tumbler, but is there water in your food too? In this lesson you squeeze six foods in a clean hanky to find out which ones have water inside. You also find out what your body does with food, where the water you drink goes, and why you get thirsty. And you see what sugar does on your teeth, and if you can learn to like a food you don't like now.",
+  "art": "Two hands holding a twisted hanky over an empty glass, with a question mark, and six foods in a row below."
  },
  "intro": {
-  "hook": "On a hot day you drink a whole tumbler of water, and you are not thirsty any more. A little later, you are thirsty again. You did not pour the water out. So where did it go? And why does your body keep asking for more?",
-  "again": "You drink water, and later you are thirsty again. Where did the water go? Why does your body keep asking for more?",
-  "answer": "More than half of your body is water, and every part of you needs water to work. Water leaves your body all day, in sweat, in your breath and when you wee. When your body is short of water, you feel thirsty. So you need to put water back every day. Some comes in drinks, and some comes inside foods like cucumber and watermelon.",
-  "text": "Your body needs water every day. You drink it from a tumbler. But some water also comes in your food. Which foods carry water inside them? Which carry almost none? In this lesson we squeeze foods to find out. We also ask why we feel thirsty, and why we like some foods more than others.",
-  "art": "A child holding a cucumber slice in one hand and a biscuit in the other, looking from one to the other."
+  "hook": "It's a hot day, you come in from playing and you drink a whole tumbler of water. Now you aren't thirsty any more. But an hour or two later you are thirsty again, and you never poured that water out. So where did it go, and why does your body keep asking for more?",
+  "again": "You drink water, and a little later you are thirsty again. Where did the water go, and why does your body keep asking for more?",
+  "answer": "The water went into your blood, and your blood took it to every part of you. More than half of your body is water, and every part needs it to work. But some of it leaves all day long, as sweat, in your breath and as wee. When your body runs short, your brain notices and you feel thirsty, so you have to keep putting water back. Most of it comes from what you drink, and some comes from inside your food.",
+  "text": "Your body needs water every day, and you drink it from a tumbler or a bottle. But could there be water inside your food as well? Which foods would have a lot of it, and which would have almost none? We can find out by squeezing them. We'll also see what food does in your body, what sugar does on your teeth, and why you like some foods and not others.",
+  "art": "A child holding a cucumber slice in one hand and a biscuit in the other, looking from one to the other.",
+  "hook_art": "A child drinking from a steel tumbler, and the same child later, holding the empty tumbler, with a question mark."
  },
  "outcomes": [
-  "By the end I can say why my body needs food and water: to grow, to move and to stay well.",
-  "By the end I can say that my body loses water all day, so I need to drink every day.",
-  "By the end I can show which foods have water inside them, by squeezing them.",
-  "By the end I can say that I may learn to like a food by tasting it many times.",
-  "By the end I can say why lots of sweet food and drink is hard on my teeth.",
-  "By the end I can make a guess, test it, and say what I saw."
+  "I can say why my body needs food.",
+  "I can name three ways water leaves my body, and say why I need to drink every day.",
+  "I can show which foods have water inside them, by squeezing them.",
+  "I can say how someone can learn to like a food.",
+  "I can say how sugar harms teeth.",
+  "I can make a guess, test it, and say what I saw."
  ],
- "cards_mins": 8,
+ "cards_mins": 20,
  "terms": [
   {
    "term": "Healthy",
-   "meaning": "Healthy means your body is well and strong, and can grow, play and mend.",
-   "example": "Fruit, vegetables, dal, rice, eggs, milk and water help keep you healthy.",
-   "art": "A child running happily across a room, with a tumbler of water and a plate of rice, dal and vegetables on the table."
+   "meaning": "You are healthy when your body is working well, so you can grow, play, learn and get better after you are hurt or ill. People of every size and shape can be healthy, and so can someone who uses a wheelchair or takes medicine every day.",
+   "example": "Eating many kinds of food, drinking water, sleeping and playing all help you stay healthy.",
+   "art": "A steel thali with many kinds of food: rice, dal, vegetables, curd and papad."
   },
   {
    "term": "Thirsty",
-   "meaning": "You are thirsty when your body needs water. Your mouth feels dry and you want a drink.",
-   "example": "After playing in the hot sun, you come home thirsty.",
+   "meaning": "You are thirsty when your body is short of water and wants you to drink. Your mouth feels dry and you keep thinking about a drink.",
+   "example": "You run about in the sun for half an hour, and when you come in you want water before anything else.",
    "art": "A hot, red-cheeked child coming in from the balcony and reaching for a steel tumbler of water."
   },
   {
    "term": "Sweat",
-   "meaning": "Sweat is water that comes out through your skin. It helps your body cool down.",
-   "example": "On a hot day in Chennai, sweat makes your forehead wet.",
+   "meaning": "Sweat is salty water that comes out through your skin from holes too small to see. When it dries off your skin, it takes some heat with it, and that cools you down.",
+   "example": "On a hot day in Chennai your forehead gets wet, even though nobody splashed you. That's sweat.",
    "art": "A child's forehead with small drops of sweat, and a bright sun outside the window."
   },
   {
    "term": "Taste",
-   "meaning": "Taste is what your tongue tells you about food: sweet, sour, salty or bitter.",
-   "example": "Jaggery tastes sweet. Tamarind tastes sour. Karela tastes bitter.",
-   "art": "A child's tongue poking out, with a lump of jaggery, a piece of tamarind and a slice of karela beside it."
+   "meaning": "Taste is what your tongue finds out about the food in your mouth. It can be sweet, sour, salty, bitter or savoury (the taste of ripe tomato, mushroom or a good dal).",
+   "example": "Jaggery is sweet, tamarind is sour, and karela, the bumpy green vegetable in the picture, is bitter.",
+   "art": "A heap of green, bumpy karela."
   }
  ],
  "explanations": [
   {
-   "concept": "Food and drink keep us healthy",
+   "concept": "What your body does with food",
    "status": "defined",
-   "definition": "Food gives your body what it needs to grow, to move and to mend itself. Water helps every part of your body work.",
-   "description": "Your body is always busy. It grows taller, mends a scraped knee and lets you run. All of this needs food. Eat many kinds: rice or ragi, dal, vegetables, fruit, curd or milk, and eggs or fish if your family eats them. Lots of sweet food is hard on your teeth.",
+   "definition": "Food gives your body what it needs to grow, to move and to mend itself.",
+   "description": "Think of a shirt that fitted you last year. It's too small now, isn't it? Your arms are longer, your feet are bigger, and there is more of you than there was. So where did the new part of you come from? It came from your food. The dal and rice and fruit you ate got turned into more of you.",
+   "more": [
+    "How can rice turn into a longer arm? First you chew it into small bits. Then your tummy, and the long tube after it, break those bits down into pieces much too small to see. These tiny pieces go into your blood, and your blood takes them to every part of your body, even your toes. Each part takes the pieces it needs and builds with them.",
+    "You need food to move as well. When you run, jump, breathe or even think, your body uses energy, which is what makes moving and working possible. Your energy comes from food. You use some of it even when you are fast asleep, because your heart is still beating and you are still breathing.",
+    "And when you fall and scrape your knee, your body makes new skin to close the scrape. That new skin is made from food too. It usually takes a week or two."
+   ],
+   "pics": [
+    {
+     "at": 1,
+     "art": "An outline of a child. A line runs from the mouth to the tummy, and red lines run from the tummy to the arms and legs.",
+     "caption": "Food goes from your mouth to your tummy. Then your blood carries tiny pieces of it to every part of you."
+    }
+   ],
    "examples": [
-    "A plate of rice, sambar, a vegetable and curd gives many kinds of food at once.",
-    "A scraped knee heals in about a week, and your body uses food to build the new skin.",
-    "Kamala Sohonie, a scientist from India, found vitamins in neera, the sweet sap of palm trees. She said it could be a cheap, healthy drink for children who did not get enough food.",
-    "A child in Kerala may eat rice and fish curry, and a child in Punjab may eat roti and dal. Both meals can keep them healthy."
+    "Most children of about six grow 5 or 6 centimetres taller in a year, which is about as long as your finger.",
+    "Your hair and nails keep growing because your body keeps making more of them, and it makes them from food.",
+    "A puppy, a calf and a baby crow grow in the same way, by turning their food into more of themselves."
    ],
    "perspectives": [],
-   "context": "This card says why we need food and drink.",
-   "art": "A banana-leaf meal with rice, sambar, a vegetable, curd and a tumbler of water, with a child's healed knee in the corner.",
+   "context": "This card says why you need food.",
+   "art": "Three small pictures: a child growing taller, a child running, and a scraped knee healing.",
    "tier": "req"
   },
   {
-   "concept": "Your body needs water every day",
+   "concept": "Why we eat many kinds of food",
    "status": "defined",
-   "definition": "More than half of your body is water. You lose some all day, so you need to drink every day.",
-   "description": "Your blood is mostly water. Water leaves your body all day: as sweat through your skin, in your breath, and when you wee. When your body is short of water, a part of your brain notices, and you feel thirsty. Thirst is your body asking for a drink.",
+   "definition": "Different foods do different jobs in your body, so you need a mix of them.",
+   "description": "If rice helps you grow and run, could you eat only rice, every day? You would feel full, but your body would be missing some things. No one food has everything you need.",
+   "more": [
+    "Rice, roti, ragi and potato give you a lot of energy for moving. Dal, chana, eggs, milk, curd, fish and meat give you plenty of the pieces that your body builds with, when it grows or mends. Vegetables and fruit have small amounts of many things that help you stay well. An orange, a guava or an amla, for example, has vitamin C, and your body needs vitamin C to mend your skin.",
+    "Most foods do more than one of these jobs. Dal gives you energy too, and ragi also has something that helps your bones get hard. So you don't have to count anything. Over a few days, eat some of each: something like rice or roti, something like dal or eggs or curd, and plenty of vegetables and fruit in different colours.",
+    "Does everyone have to eat the same things? No. A child in Kerala may eat rice and fish curry, and a child in Punjab may eat roti and dal, and both can be healthy. Some families never eat meat, fish or eggs, and some do. And some people get ill from a food that is fine for others, like milk or groundnuts, so they get what they need from other foods."
+   ],
+   "pics": [
+    {
+     "at": 1,
+     "art": "Three groups of food: rice, roti and potato for energy to move; dal, egg and curd to build and mend; carrot, orange and green leaves to stay well.",
+     "caption": "What each group has a lot of. Most foods do more than one job."
+    }
+   ],
    "examples": [
-    "After a game in the sun, your T-shirt is wet with sweat, and you feel thirsty.",
-    "In summer in Hyderabad or Nagpur, children need to drink more than in the cool months.",
-    "When you breathe onto a cold window, it mists up. That mist is water from your breath."
+    "Rice, sambar, a vegetable and curd on one plate give you many kinds of food in one meal.",
+    "Khichdi has rice and dal in one pot, and if you add carrot and peas you have all three groups.",
+    "Ragi mudde with a leafy saaru, poha with peas and groundnuts, or roti with rajma and salad are mixes too."
    ],
    "perspectives": [],
-   "context": "This card says why we drink water every day.",
-   "art": "A simple drawing of a child with blue arrows: water going in from a tumbler, and coming out as sweat on the skin and mist from the mouth.",
+   "context": "This card says why one food is not enough.",
+   "art": "A banana-leaf meal with rice, sambar, a vegetable, curd and a tumbler of water.",
    "tier": "req"
   },
   {
-   "concept": "Some water comes in your food",
+   "concept": "More than half of you is water",
    "status": "defined",
-   "definition": "Most foods have some water inside them. Some foods, like cucumber and watermelon, are mostly water.",
-   "description": "A cucumber is about 95 parts water out of every 100. The cucumber plant drank that water through their roots and kept it in the fruit. Cooked rice, dal and idli hold water too, because water is used to cook them. Dry foods, like biscuits, roasted chana and murmura, hold almost none.",
+   "definition": "More than half of your body is water, and every part of you needs it to work.",
+   "description": "Press your arm. It feels quite firm, doesn't it? You don't slosh when you walk. And still, more than half of your body is water. Imagine a child who weighs 20 kilos. About 12 of those kilos are water, as much as twelve big one-litre bottles.",
+   "more": [
+    "So where is all that water? It isn't in one big pool. Your blood is mostly water, and so are your spit, your tears and your wee. The rest is held inside your muscles, your skin and your brain, in spaces too tiny to see. Even your bones have some.",
+    "What does it do there? The water in your blood carries the tiny pieces of food around your body, because the pieces float along in it. The water in your spit makes dry food soft, so you can swallow it. Tears keep your eyes wet, so they don't hurt when you blink. Water also helps to keep you cool, when it comes out as sweat."
+   ],
+   "pics": [],
    "examples": [
-    "Cucumber and watermelon drip water when you squeeze them.",
-    "Dry rice grains are hard. Cooked rice is soft, because the grains took in water in the pot.",
-    "A biscuit stays dry when you squeeze it. If you dip it in milk, it soaks the milk up."
+    "Chew a dry biscuit and feel how it turns soft in your mouth. That is your spit wetting it.",
+    "A cow, a crow and a mango tree are mostly water too.",
+    "People measured how much water a body holds and found that babies have even more of it than grown-ups, for their size."
    ],
    "perspectives": [],
-   "context": "This card says where water hides in our food. It goes with the squeeze test.",
-   "art": "A cucumber cut open, with tiny drops on the cut face, next to a bowl of cooked rice and a heap of dry murmura.",
-   "tier": "rec"
+   "context": "This card says where the water in your body is, and what it does.",
+   "art": "An outline of a child next to twelve one-litre water bottles.",
+   "tier": "req"
   },
   {
-   "concept": "Why we like the foods we like",
+   "concept": "How water leaves your body",
+   "status": "defined",
+   "definition": "Water leaves your body all day, mostly as wee, as sweat and in your breath.",
+   "description": "You drank a tumbler of water this morning, and it isn't in your tummy any more. It went into your blood and all around your body. But it won't stay there for ever, because water is leaving you all the time, in ways you can see and ways you can't.",
+   "more": [
+    "One way is wee. As your body works, it makes some things it doesn't need, and they get into your blood. Two parts in your back, called kidneys, clean them out, along with some water. That is wee, and it leaves when you go to the toilet. (Some water leaves in your poo too.)",
+    "Another way is sweat. When you are hot, water comes out through your skin and dries into the air, and that cools you down. On a very hot day, or when you run about, you can lose a lot of water like this.",
+    "The third way is your breath, and most people never notice it. Hold a cold steel plate or a mirror near your mouth and breathe out on it slowly. Do you see it go cloudy? Those are tiny drops of water, and they came from inside you. That happens with every breath, even at night when you are asleep.",
+    "So the water you drank goes back out, a little at a time, and you need to drink again. That's why one big drink can't last you for days."
+   ],
+   "pics": [
+    {
+     "at": 3,
+     "art": "A child breathing out on a steel plate, with a cloudy patch on the plate.",
+     "caption": "Breathe out slowly on a cold steel plate. The cloudy patch is water from your breath."
+    }
+   ],
+   "examples": [
+    "After a game in the sun your T-shirt is wet, and nobody poured water on you.",
+    "In Nagpur in May, children lose much more water as sweat than they do in December.",
+    "When you cry, a little water leaves you as tears."
+   ],
+   "perspectives": [],
+   "context": "This card says where the water you drink goes.",
+   "art": "A child with three arrows going out, named sweat, breath and wee, and one arrow coming in, named drinks and food.",
+   "tier": "req"
+  },
+  {
+   "concept": "Why you get thirsty",
+   "status": "defined",
+   "definition": "You feel thirsty when your brain notices that your body is short of water.",
+   "description": "Nobody has to tell you that you are thirsty. You just know. But how does your body find out that it's short of water?",
+   "more": [
+    "A small part of your brain keeps checking your blood, all day and all night. When a lot of water has left you, your blood gets a tiny bit saltier, because the salt stayed behind when the water went. Your brain notices that, your mouth gets drier, and you start wanting a drink.",
+    "So when you are thirsty, drink some water. How much do you need in a day? There isn't one number for everybody. It depends on how big you are, how hot the day is and how much you run about. On a hot day, or when you are playing a lot, have a few gulps now and then even before you feel thirsty, because it's easy to forget when you're having fun.",
+    "Sometimes a body loses too much water, and then you need help quickly. Tell a grown-up if you feel dizzy or have a bad headache in the heat. Tell them too if you have hardly done any wee all day, if your wee is dark yellow, or if you keep being sick or have loose motions."
+   ],
+   "pics": [
+    {
+     "at": 1,
+     "art": "A child's head from the side with a small part of the brain marked, and a dry mouth marked.",
+     "caption": "A small part of your brain notices that there isn't enough water."
+    }
+   ],
+   "examples": [
+    "Salty chips make you thirsty, because the extra salt goes into your blood.",
+    "You may wake up thirsty, because you were breathing out water all night.",
+    "Some children and grown-ups find it hard to notice or say that they are thirsty, so it helps if someone offers them water."
+   ],
+   "perspectives": [],
+   "context": "This card says what thirst is, and what to do about it.",
+   "art": "A child coming in from the sun and reaching for a tumbler of water.",
+   "tier": "req"
+  },
+  {
+   "concept": "There is water inside food",
+   "status": "defined",
+   "definition": "Most foods have some water inside them, and some, like cucumber and watermelon, are mostly water.",
+   "description": "Hold a whole cucumber. It's hard and dry on the outside. But if you cut it into 100 pieces, all the same size, and could take the water out of every piece, you would have about 95 pieces' worth of water and only 5 of everything else. People know this because they weighed cucumber, dried it until no water was left, and weighed it again.",
+   "more": [
+    "How did the water get in? It rained, or someone watered the field, and the water went into the soil. The cucumber plant took it in through the roots, and it went up the stem and into the cucumber. Watermelons, oranges and tomatoes get their water in the same way.",
+    "If there's so much water, why doesn't it all run out when you cut the cucumber? Because it is held in lots of tiny closed rooms, far too small to see. When you squeeze hard, or when you bite, many of these rooms break, and the water comes out.",
+    "Can you tell which foods have water in them just by looking? Not always, so you have to test. First you make a guess, then you do the test, and then you say what you really saw, even if your guess was wrong. Many people guess that a banana is dry. But a piece of banana pressed on paper leaves a damp mark, so it does have water inside. About three-quarters of a banana is water, held so well in the soft paste that it hardly drips.",
+    "Not every food is wet. A biscuit has almost no water, because the water in the dough goes off into the air in the hot oven. Rice is the other way round: the hard, dry grains take in water while they cook in the pot."
+   ],
+   "pics": [
+    {
+     "at": 1,
+     "art": "A cucumber plant with rain falling, blue arrows from the soil into the roots, up the stem and into a cucumber.",
+     "caption": "Rain goes into the soil, into the roots, up the stem and into the cucumber."
+    }
+   ],
+   "examples": [
+    "Tender coconut is full of water that you can drink with a straw.",
+    "Spinach shrinks to a small heap in the pan, because much of its water comes out as it cooks.",
+    "Some of the water your body needs each day comes from food. You still need to drink as well."
+   ],
+   "perspectives": [],
+   "context": "This card says which foods have water inside, and how it got there.",
+   "art": "One hundred small squares. 95 are blue for water, and 5 are green for everything else in the cucumber.",
+   "tier": "req"
+  },
+  {
+   "concept": "Water from the cooking pot, and very dry foods",
+   "status": "defined",
+   "definition": "Some foods take in water when we cook them, and some lose it when we bake, roast or dry them.",
+   "description": "Raw rice grains are so hard that they click when you drop them on a plate. Cooked rice is soft, and there seems to be much more of it. What happened in the pot? The dry grains took in the water around them and swelled up. More than half of cooked rice is water. Dal and idli have water from the kitchen in them too.",
+   "more": [
+    "A biscuit goes the opposite way. Biscuit dough is soft and damp when it goes into the oven. The oven is so hot that the water in the dough goes off into the air, in bits too small to see, and a dry, crunchy biscuit is left. Chana loses its water when it's roasted, and papad loses most of its water when it dries in the sun.",
+    "Why would anyone want to take the water out? Because dry food keeps for weeks. Mould, the fuzzy stuff that grows on old bread, needs water to live, so it can't grow well on something very dry.",
+    "These dry foods still feed you. They just give you hardly any water, so you need a drink with them."
+   ],
+   "pics": [
+    {
+     "at": 1,
+     "art": "Soft biscuit dough going into an oven, water leaving into the air, and a dry biscuit coming out.",
+     "caption": "In the hot oven, the water in the dough goes into the air."
+    }
+   ],
+   "examples": [
+    "Dip a biscuit in milk and it goes soft, because it takes in the milk.",
+    "Murmura (puffed rice) left open in the monsoon goes soft, because it takes in water from the damp air.",
+    "Raisins are grapes that have been dried, so they are small and wrinkled."
+   ],
+   "perspectives": [],
+   "context": "This card says how cooking puts water into food or takes it out.",
+   "art": "Hard dry rice, a pot with rice and water, and a bowl of soft cooked rice.",
+   "tier": "opt"
+  },
+  {
+   "concept": "What sugar does to your teeth",
+   "status": "defined",
+   "definition": "Tiny living beings in your mouth turn sugar into acid, and the acid can make holes in teeth.",
+   "description": "Run your tongue over your teeth before you brush in the morning. Do they feel a bit furry? That's a layer of bacteria. Bacteria are living beings too small to see, and everybody has lots of them in their mouth. Most of them do you no harm, and some even help you.",
+   "more": [
+    "But some of them love sugar. When you eat something sweet, they eat the sugar too, and they make acid from it. An acid is a sour liquid, like the one in a lemon, and a strong enough acid can slowly wear away hard things. The acid sits on your teeth and takes tiny bits out of them.",
+    "Does one laddoo make a hole? No. Your spit washes the acid away in about half an hour or an hour, and it helps the tooth mend. But if you suck sweets or sip a sugary drink all day long, the acid keeps coming back and the tooth gets no time to mend. After many months there can be a hole, and it can hurt.",
+    "So it's easier on your teeth to have sweet things with a meal instead of all through the day, and to drink water afterwards. Brush twice a day, and make the last time just before you sleep, because you have less spit at night. If a tooth hurts or you see a dark spot on it, tell a grown-up. A dentist can mend it. Lots of people get holes in their teeth, and it's nothing to feel bad about."
+   ],
+   "pics": [],
+   "examples": [
+    "A toffee that sticks to your teeth stays there much longer than a piece of jaggery that melts away.",
+    "Cola, packet juice and rose milk have sugar in them. Plain water has none.",
+    "Sweets at a festival or a birthday are part of the fun, and your teeth can manage that."
+   ],
+   "perspectives": [],
+   "context": "This card says why lots of sweet food and drink is hard on teeth.",
+   "art": "Three pictures of a tooth: bacteria with sugar, acid on the tooth, and a small hole.",
+   "tier": "req"
+  },
+  {
+   "concept": "You can learn to like a food",
+   "status": "defined",
+   "definition": "Many children come to like a food after tasting a little of it many times, when nobody pushes them.",
+   "description": "Is there a food you used to push away, and now you eat it? Maybe curd, or brinjal, or something spicy. The food is still the same, so you must have changed.",
+   "more": [
+    "A new food can seem strange, and it's quite sensible to be careful with something you don't know. But each time you taste it and nothing bad happens, it gets a little less strange. Scientists gave young children tiny tastes of new foods, some only a few times and some many times. The more often a child had tasted a food, the more they liked it. It often took around ten tastes, and sometimes more.",
+    "What if someone makes you finish a whole bowl? That usually doesn't help. Scientists found that children who are pushed to eat a food can end up liking it less. So a tiny taste, on a day you feel like it, works better.",
+    "And it doesn't work every time. You may taste something many times and still not like it, and that's all right, because other foods can do the same job. But if a food makes your mouth itch or swell, gives you a rash or makes you sick, don't try it again. Tell a grown-up straight away, because that isn't about liking. Your body may not be able to manage that food."
+   ],
+   "pics": [],
+   "examples": [
+    "Many children who didn't like karela come to enjoy it when they are older.",
+    "Babies in Mexico, Korea and Andhra Pradesh are not born liking chilli. Children who grow up with it get used to it little by little.",
+    "Some people can't bear how a food feels in their mouth, even when the taste is fine. That can change slowly, or it may not."
+   ],
+   "perspectives": [],
+   "context": "This card is about foods you don't like yet.",
+   "art": "A small child tasting a tiny piece of karela from a spoon, while a grown-up stands beside her.",
+   "tier": "req"
+  },
+  {
+   "concept": "Born liking sweet, or learning to?",
    "status": "idea",
-   "description": "Babies are born liking sweet tastes and pulling a face at bitter ones. But liking is also learned. Many children push away a new food at first, and come to like it after many small tastes. Scientists are still finding out how much of liking is born in us, and how much is learned.",
+   "description": "In a hospital, scientists put a tiny drop of something sweet on the tongues of newborn babies, and the babies relaxed and sucked. With a drop of something bitter, they pulled a face. Nobody had taught them that, so some of our likes must be there from the start. (Don't try this with a baby at home. New babies should have only milk, and honey can make them very ill.)",
+   "more": [
+    "But we have just seen that children learn to like foods too. So which is it, born or learned? It's both, and scientists are still finding out how much of each. Here are three ways of looking at it."
+   ],
+   "pics": [
+    {
+     "at": 0,
+     "art": "Two baby faces. The first, marked sweet, looks calm. The second, marked bitter, screws up their face.",
+     "caption": "Babies make these faces before anyone has taught them about food."
+    }
+   ],
    "examples": [
-    "A baby smiles at a drop of something sweet, and screws up their face at something bitter.",
-    "Many children who disliked karela or pavakkai come to enjoy it when they are older.",
-    "Some people find that coriander leaves taste like soap. This seems to be partly because of how their bodies are made."
+    "To some people, coriander leaves taste like soap. Part of the reason is something they were born with, in how their nose smells the leaves.",
+    "Many of us love the food we ate with our family when we were small."
    ],
    "perspectives": [
     {
      "who": "Scientists who study babies",
-     "explanation": "Liking sweet and disliking bitter is there from birth. Sweet foods usually give the body energy, which is the power to grow and move. Many bitter things in nature can make you ill, so a baby pulls a face at them."
+     "explanation": "Liking sweet things and disliking bitter ones is there from birth. Sweet foods usually give a lot of energy, and many bitter plants can make you ill. So it may have helped babies, long ago, to like the one and spit out the other."
     },
     {
      "who": "Scientists who study how children learn to eat, like Leann Birch",
-     "explanation": "Most likes are learned. Children come to like the foods they taste many times, without being pushed."
+     "explanation": "Most of our likes are learned. Children come to like the foods they taste many times, as long as nobody forces them."
     },
     {
      "who": "Families and cooks across India",
-     "explanation": "We learn to enjoy many tastes together. On Ugadi, families in Karnataka, Andhra Pradesh and Telangana eat a pachadi with sweet, sour, salty, bitter and hot tastes in one spoonful."
+     "explanation": "We learn to enjoy many tastes by eating together. On Ugadi, the new year's day in Karnataka, Andhra Pradesh and Telangana, families eat a pachadi that is sweet, sour, salty, bitter and hot, all in one spoonful."
     }
    ],
-   "context": "This card is about the foods we like, and why our likes can change.",
-   "art": "A small child tasting a tiny piece of karela with a thoughtful face, while a grown-up smiles at her.",
-   "tier": "rec"
+   "context": "This card asks where our likes come from.",
+   "art": "Two baby faces, one tasting something sweet and one tasting something bitter.",
+   "tier": "opt"
+  },
+  {
+   "concept": "Kamala Sohonie and the palm sap drink",
+   "status": "defined",
+   "description": "In many parts of India, people climb tall palm trees early in the morning to collect neera. Neera is the sweet sap of the palm, the watery juice that flows inside the tree. People have been drinking it for a very long time.",
+   "more": [
+    "Kamala Sohonie was a scientist from India who studied what is inside foods. India's first President, Rajendra Prasad, suggested that she study neera. She tested it and found vitamins and iron, which are things the body needs in small amounts to stay well. She thought it could be a cheap way to help children who weren't getting enough good food, and she was given a President's award for this work.",
+    "She had to fight to become a scientist. When she first asked for a place at the Indian Institute of Science in Bengaluru, the head of the institute, C. V. Raman, said no because she was a woman. She didn't accept that, and she got in. Later she got a PhD in science, which is the highest degree you can study for, and she is often named as the first Indian woman to do that."
+   ],
+   "pics": [
+    {
+     "at": 0,
+     "art": "A tall palm tree with a clay pot tied near the top, where the sap drips in.",
+     "caption": "Neera drips from the palm into a pot tied near the top."
+    }
+   ],
+   "examples": [
+    "Neera has to be drunk fresh, because it turns into an alcoholic drink, toddy, within hours on a warm day. Toddy is not for children.",
+    "The same sap can be boiled down to make palm jaggery."
+   ],
+   "perspectives": [],
+   "context": "This card tells about a scientist who looked closely at an Indian drink.",
+   "art": "A tall palm tree with a clay pot tied near the top.",
+   "tier": "opt",
+   "definition": "Kamala Sohonie was an Indian scientist who found out that neera, the sweet sap of palm trees, has vitamins and iron in it."
+  },
+  {
+   "concept": "Who else gets thirsty?",
+   "status": "defined",
+   "description": "You aren't the only one who loses water all day. Look at a dog lying down on a hot day in May. Their mouth is open, their tongue is hanging out, and they are breathing very fast. Dogs hardly sweat, so they cool down by letting water dry off their tongue. Afterwards they need a drink, just like you.",
+   "more": [
+    "Crows and mynas open their beaks in the heat for the same reason. A plant loses water too, through holes in the leaves that are too small to see. If the soil has dried out, the leaves hang down. Water the plant, and a few hours later the leaves are often up again.",
+    "You can help on a hot day by keeping a bowl of water outside for birds, cats and dogs. Pour the old water out and put in fresh water every day, because mosquitoes lay their eggs in water that stands for days."
+   ],
+   "pics": [
+    {
+     "at": 1,
+     "art": "Two pots with the same plant. In the first the leaves hang down, and in the second they stand up.",
+     "caption": "The same plant when the soil is dry, and a few hours after watering."
+    }
+   ],
+   "examples": [
+    "Ants and bees come to drink at the edge of a puddle or a wet tap.",
+    "A frog takes in water through their skin."
+   ],
+   "perspectives": [],
+   "context": "This card is about thirst in other living beings.",
+   "art": "A dog lying down in the heat with their tongue out, beside a bowl of water.",
+   "tier": "opt",
+   "definition": "Every living being we know of loses water and has to take in more."
   }
  ],
  "agreed": [
   {
    "text": "Every person needs to drink water every day.",
-   "evidence": "Water leaves the body all the time, in sweat, breath and wee. Doctors everywhere see that people who go without water become ill within days."
+   "evidence": "Water leaves everyone's body all the time, as sweat, in breath and as wee. Doctors everywhere have seen that people who get no water become very ill within a few days."
   },
   {
    "text": "Eating many kinds of food, with plenty of vegetables and fruit, helps keep a body healthy.",
-   "evidence": "Scientists have followed what large numbers of people eat for many years. People who eat many kinds of food, with plenty of vegetables and fruit, tend to stay healthier."
+   "evidence": "Scientists have asked very large numbers of people what they eat, and then watched how they did for many years. Those who ate many kinds of food, with plenty of vegetables and fruit, were ill less often."
   },
   {
-   "text": "Sugar on your teeth for a long time can make holes in them.",
-   "evidence": "Tiny living beings called bacteria live in every mouth. They feed on sugar and make an acid that wears away teeth. Dentists see more holes in the teeth of people who eat sweet things often."
+   "text": "Sugar that stays on your teeth again and again can make holes in them.",
+   "evidence": "Some of the bacteria in your mouth eat sugar and make acid, and the acid wears teeth away. Dentists see more holes in the teeth of people who have sweet things many times a day."
   }
  ],
  "challenging": [
   {
    "claim": "Everyone must drink exactly 8 glasses of water every day.",
    "who": "A popular rule, often printed in magazines",
-   "for": "Our bodies do need water every day, and many people forget to drink.",
-   "against": "How much water a person needs depends on their size, the weather and how much they run about. Some water also comes in food. Doctors have found no proof for one exact number for everyone. Drinking when you feel thirsty, and more on hot days, works well for most healthy children.",
+   "for": "Our bodies do need water every day, and it's easy to forget to drink when we are busy.",
+   "against": "How much you need depends on your size, the weather and how much you run about, and some of it comes from food. A scientist who went looking for proof of this rule couldn't find any. Most healthy children do well if they drink when they are thirsty, and have more on hot days.",
    "status": "debated",
-   "context": "Some magazines say that every person should drink eight glasses of water each day. This card asks if one number can be right for everybody."
+   "context": "Some magazines say that every person should drink eight glasses of water a day. Can one number be right for everybody?"
   },
   {
    "claim": "Sweets make children wild and jumpy.",
    "who": "A very common belief among parents",
-   "for": "Children are often wild at parties, where there are lots of sweets.",
-   "against": "Scientists tested this carefully. Some children got sugar and some did not, and nobody knew who got which. Their behaviour was the same. Parties are exciting, sweets or no sweets. Sweets are still hard on teeth.",
+   "for": "Children are often wild at parties, and there are lots of sweets at parties.",
+   "against": "Scientists tested it. They gave some children sugar and others something sweet with no sugar in it, and nobody was told who had which until the end. Both groups behaved the same. A party is exciting even without sweets. (Lots of sugar is still hard on your teeth.)",
    "status": "rejected",
-   "context": "This card is about a common belief about sweets."
+   "context": "Many grown-ups say this. Scientists decided to check."
   },
   {
    "claim": "If a child does not like a food the first time, they will never like it.",
-   "who": "A common belief",
-   "for": "Many children make a face and push away a new food.",
-   "against": "Leann Birch and other scientists found that many children come to like a food after tasting it many times. Pushing a child to eat it can make them like it less.",
+   "who": "Many parents and grandparents",
+   "for": "Many children make a face and push a new food away, so it looks as if they have decided.",
+   "against": "Leann Birch and other scientists found that many children come to like a food after they have tasted it many times. Making a child eat it can have the opposite effect.",
    "status": "rejected",
-   "context": "This card is about whether our likes can change."
+   "context": "Can what you like change?"
   }
  ],
  "big_questions": [
   {
-   "q": "The water in a cucumber first fell as rain. Then the plant drank that water. Now you eat the cucumber. Who does the water belong to?",
+   "q": "The water in a cucumber fell as rain. The plant drank that water, and then you ate the cucumber. Whose water is it?",
    "kind": "deep",
-   "hint": "Think about where the water was before the plant drank that water, and where the water goes after it leaves you."
+   "hint": "Where was the water before it was rain? And where does it go after it leaves you?"
   },
   {
-   "q": "How does your body know it is short of water, before you even think about it?",
+   "q": "How does your body know that it needs water, before you have even thought about it?",
    "kind": "deep",
-   "hint": "Your body senses many things without asking you. Where do you feel thirst?"
+   "hint": "What else does your body do without asking you? Where do you feel thirst?"
   },
   {
-   "q": "If you can learn to like karela, are your likes really yours?",
+   "q": "If you can learn to like karela, did you choose the things you like?",
    "kind": "big",
-   "hint": "Think of a food you liked when you were small, and one you like now."
+   "hint": "Think of a food you liked when you were small and one you like now. What changed?"
   },
   {
    "q": "Every living being on Earth needs water. What would the world be like with no water at all?",
    "kind": "big",
-   "hint": "Think of plants, crows, ants, fish and you."
+   "hint": "Think of plants, crows, ants, fish and you. Who would be there?"
   }
  ],
  "story": {
@@ -191,28 +431,28 @@
   "read_aloud": true,
   "note": "Kavya, Arjun and their mother are made up. Cucumber really is about 95% water, and cucumber slices with salt and chilli really are sold at many Indian railway stations.",
   "text": [
-   "Kavya was six. She lived in Chennai with her mother and her little brother, Arjun, who was four. One hot day in May, the three of them took the train to visit their grandmother, Paati, in Madurai.",
-   "Amma had filled a big steel bottle with water. Kavya drank some. Arjun drank some. Then Arjun drank some more, and some more. By the time the train stopped at a big station, the bottle was empty.",
-   "'I'm thirsty,' said Arjun. His cheeks were pink. His hair was stuck to his forehead with sweat. 'I'm so thirsty, Amma.'",
-   "'We will buy water here,' said Amma. She looked out of the window. The water seller was at the far end of the platform, with a long line of people waiting. The train would leave in a few minutes.",
-   "Just then a woman walked past the window with a basket on her head. 'Vellarikkai! Vellarikkai!' she called. In her basket were long, green cucumbers. She cut them into slices and sprinkled them with salt and red chilli powder.",
-   "Amma bought a paper cone of cucumber slices. Kavya took a slice and bit it. It was cold and crunchy. Juice ran down her chin.",
-   "Kavya looked at the slice in her hand. She squeezed it between her fingers. Drops of water fell onto her frock. She squeezed again. More drops.",
-   "'Arjun,' she said. 'Look. The cucumber is full of water.'",
-   "Arjun did not believe her. So Kavya held a slice over his open hand and squeezed it hard. Three cool drops fell into his palm. Arjun stared at them. Then he licked them up.",
+   "Kavya was six, and she lived in Chennai with her mother and her little brother Arjun, who was four. One hot day in May, the three of them took the train to Madurai to visit their grandmother, whom they called Paati.",
+   "Amma had filled a big steel bottle with water. Kavya drank some, and Arjun drank some, and then he drank some more. By the time the train stopped at a big station, the bottle was empty.",
+   "'I'm thirsty,' said Arjun. His cheeks were hot and his hair was stuck to his forehead with sweat. 'I'm so thirsty, Amma.'",
+   "'We'll buy water here,' said Amma, and she looked out of the window. But the water seller was at the far end of the platform with a long line of people in front of him, and the train was going to leave in a few minutes.",
+   "Just then a woman came past the window with a basket on her head. 'Vellarikkai! Vellarikkai!' she called, which is Tamil for cucumber. She cut some into slices for them and sprinkled salt and red chilli powder on top.",
+   "Amma bought a paper cone full of slices. Kavya bit into one. It was cool and crunchy, and juice ran down her chin.",
+   "She looked at the rest of the slice in her hand, and then she squeezed it between her fingers. Drops of water fell onto her frock. She squeezed again, and there were more.",
+   "'Arjun, look,' she said. 'The cucumber is full of water.'",
+   "Arjun didn't believe her. So Kavya held a slice over his open hand and squeezed it hard, and three drops fell into his palm. Arjun stared at them. Then he licked them up.",
    "'It tastes like water,' he said, surprised. 'Water with a bit of cucumber.'",
-   "'It is mostly water,' said Kavya. 'The cucumber plant drank the water from the ground. Now the water is in the cucumber. So if you eat the cucumber, you get the water too.'",
-   "Arjun ate one slice. Then another. Then four more. He stopped asking for water. The chilli made his tongue tingle, and he laughed.",
-   "'Is a biscuit full of water too?' he asked. Kavya thought about it. She took a biscuit from Amma's bag and squeezed it. It broke into crumbs. Not one drop came out.",
-   "'No,' said Kavya. 'Biscuits are dry. Cucumbers are wet.'",
-   "At the next station, Amma bought a new bottle of water. 'The cucumber helped,' she said, 'but in this heat, your bodies need a proper drink too.' Arjun and Kavya both drank, slowly, all the way to Madurai.",
-   "That night in Madurai, Kavya lay on her mat and thought about all the water in the world. Rain falls into the ground. Plants drink the water. We eat the plants. The water goes into us. Then it comes out again, in our sweat and our breath. She wondered where the water in her cucumber would go next."
+   "'It is mostly water,' said Kavya. 'The cucumber plant drank water from the ground, and now that water is in here. So if you eat the cucumber, you get the water too.'",
+   "Arjun ate a slice, and another, and then four more. The chilli made his tongue tingle and he laughed. For a while he stopped asking for water.",
+   "'Is a biscuit full of water too?' he asked. Kavya had to think about that. She took a biscuit from Amma's bag and squeezed it, and it broke into crumbs, but not one drop came out.",
+   "'No,' she said. 'This one's dry all the way through.'",
+   "At the next station Amma bought a new bottle of water. 'The cucumber helped,' she said, 'but in this heat you two need a proper drink as well.' They drank a little at a time, all the way to Madurai.",
+   "That night, in Paati's house, Kavya lay on her mat and thought about the cucumber. The rain had gone into the ground, the plant had taken in that water, and she had eaten the cucumber, so now the water was in her. Some of it would come out again when she sweated, and when she breathed. Where would it go after that?"
   ],
-  "epiphany": "Kavya squeezes a cucumber slice and sees water drip out. She works out that food can carry water inside it, so eating a cucumber also gives you a drink.",
+  "epiphany": "Kavya squeezes a cucumber slice and sees water drip out. She works out that food can have water inside it, so you get some water when you eat a cucumber.",
   "ask": [
    "Why was Arjun so thirsty on the train?",
-   "Kavya squeezed a cucumber and a biscuit. What happened to each one?",
-   "Amma still bought water after the cucumbers. Why do you think she did?"
+   "Kavya squeezed a cucumber slice and a biscuit. What happened to each one?",
+   "Amma still bought water after they had eaten the cucumber. Why do you think she did?"
   ],
   "art": [
    "A crowded, sunny train compartment with a girl at the window bars and a little boy on his mother's lap holding an empty steel bottle.",
@@ -226,10 +466,10 @@
    "title": "The Squeeze Test: which foods have water inside?",
    "mins": 25,
    "days": 1,
-   "context": "In this experiment you squeeze small pieces of food in a clean hanky. Some foods drip water. Some stay dry. You guess first, then you find out. You will see for yourself which foods hide water, even when they feel dry.",
+   "context": "Some foods have water inside them, even when they feel dry on the outside. In this experiment you press small pieces of food on paper, and then squeeze them in a clean hanky, to find out which foods have water inside. Before you start, you make a guess about each one.",
    "question": "Which foods from our kitchen have water inside them, and which have almost none?",
-   "predict": "Look at each food and touch it. Which ones do you think have water inside? Which are dry inside? Why do you think so?",
-   "fair_test": "Each piece of food is about one big spoonful. A grown-up mashes or crushes each one with a fork or the back of a spoon first. We press each one on paper for the same count of ten. We squeeze each one in the same hanky, as hard as we can, and dry the hanky between foods.",
+   "predict": "Look at each food and touch it. Which ones do you think have water inside, and which are dry all the way through? Why do you think so?",
+   "fair_test": "To compare the foods, we do the same thing to each one. We use one big spoonful of every food, mashed or crushed by a grown-up. We press each one on paper for a count of ten, and we squeeze each one in the same hanky as hard as we can. We wipe the glass and pat the hanky dry in between, so that water from one food doesn't get mixed up with the next.",
    "results_table": [
     "Food",
     "My guess: wet or dry inside?",
@@ -289,10 +529,10 @@
      "what": "Guess, then do the paper test and the squeeze test on six foods."
     }
    ],
-   "record": "Line up the six foods from most drops to none. Take a photo, or tell your grown-up the order. Or draw a drop under each food that dripped.",
+   "record": "Put the six foods in a line, from the most water to none. Take a photo, or tell your grown-up the order. You can also draw the foods, with a drop under each one that dripped.",
    "example_chart": {
     "type": "table",
-    "title": "Made-up example results",
+    "title": "How to fill in the table. These two foods are not in the test, and the results are made up.",
     "cols": [
      "Food",
      "Guess",
@@ -301,64 +541,48 @@
     ],
     "rows": [
      [
-      "Cucumber",
+      "Grapes",
       "Wet",
       "Big wet mark",
-      "Lots of drops"
+      "Many drops"
      ],
      [
-      "Watermelon",
-      "Wet",
-      "Big wet mark",
-      "Lots of drops, pink"
-     ],
-     [
-      "Banana",
-      "Dry",
-      "Small damp mark",
-      "Few or no drops, just mush"
-     ],
-     [
-      "Cooked rice",
-      "Dry",
-      "Small damp mark",
-      "No drops, just sticky rice"
-     ],
-     [
-      "Biscuit",
+      "Cornflakes",
       "Dry",
       "No mark",
       "No drops, only crumbs"
-     ],
-     [
-      "Roasted chana",
-      "Dry",
-      "No mark",
-      "No drops"
      ]
     ]
    },
    "setup": [
     {
-     "art": "Six small heaps of food in a row on a steel plate: cucumber bits, watermelon, banana, cooked rice, a biscuit and roasted chana.",
-     "caption": "1. Put six foods in a row. Guess which are wet inside."
+     "art": "Six small heaps of food in a row on a steel plate, each with its name, and blank slips of paper below.",
+     "caption": "1. Put the six foods in a row. Guess: wet or dry inside?"
     },
     {
-     "art": "A child pressing a piece of cucumber onto a square of paper napkin, with a wet patch showing round it.",
-     "caption": "2. Press each food on paper. Count to ten. Look for a wet mark."
+     "art": "Six paper squares in two rows, each with a different mashed food on it, and a hand pressing one with a spoon.",
+     "caption": "2. Press each food on its own paper. Count to ten."
     },
     {
-     "art": "A grown-up and a child twisting a white hanky with cucumber bits inside over a small glass, with drops falling in.",
-     "caption": "3. Squeeze each food in the hanky over a glass. Watch for drops."
+     "art": "Two hands twisting a hanky with food inside over an empty glass.",
+     "caption": "3. Twist and squeeze over the glass. What comes out?"
+    },
+    {
+     "art": "An empty line with an arrow from 'most water' to 'no water', and the six foods waiting below.",
+     "caption": "4. Put the foods in order."
+    },
+    {
+     "art": "A child eating a piece of food at a table, with a plate of leftover pieces.",
+     "caption": "5. Eat the pieces that were not squeezed."
     }
    ],
    "flow": [
     {
      "id": "s1",
      "mins": 4,
-     "do": "1. Put the six foods in a row on the steel plate. 2. Let your child touch each food. 3. Ask them to guess which foods are wet inside.",
-     "say": "Here are six foods. Touch each one. Which ones do you think have water inside? Why do you think so?",
-     "kid": "Touch each food. Guess which ones have water inside.",
+     "do": "1. Put the six foods in a row on the steel plate, one big spoonful of each. 2. Let your child touch each food. 3. Write W (wet) or D (dry) on a slip of paper for each guess and put it next to the food.",
+     "say": "Here are six foods. Touch each one. Which ones do you think have water inside, and which are dry all the way through? Why do you think so?",
+     "kid": "Put the six foods in a row on the plate: cucumber, watermelon, banana, cooked rice, a biscuit and roasted chana. Touch each one. Which ones do you think have water inside? Say your guess for each food, wet or dry, and put a slip of paper next to it with W for wet or D for dry.",
      "ask": [
       {
        "q": "Why do you think so?",
@@ -369,14 +593,14 @@
        ]
       }
      ],
-     "parent": "Any guess is fine. Write each guess down, or put a small piece of paper marked W (wet) or D (dry) next to each food. Many children guess that banana is dry, because it feels dry on the outside."
+     "parent": "Any guess is fine, so don't say yet who is right. If you have no watermelon, use a piece of orange or tomato."
     },
     {
      "id": "s2",
      "mins": 5,
-     "do": "1. Put six paper squares (napkin, tissue or newspaper) on the table. 2. A grown-up mashes or crushes each food. 3. Spoon each food onto its own square and press. 4. Count to ten together. 5. Lift the food and look at the paper.",
-     "say": "Press the food down on the paper. Let's count to ten. Now lift it. Is the paper wet?",
-     "kid": "Press the food on the paper. Count to ten. Lift it and look at the paper.",
+     "do": "1. Put six paper squares (napkin, tissue or newspaper) on the table. 2. Mash or crush each food with a fork. 3. Spoon each food onto its own square. 4. Your child presses it with the back of a spoon while you count to ten together. 5. Lift the food and look at the paper. Keep the food for the next test.",
+     "say": "Press the food down on the paper and let's count to ten. Now lift it. Is there a wet mark? How big is it?",
+     "kid": "We want to see if any water comes out of each food. Put six paper squares on the table. A grown-up mashes each food with a fork and puts it on its own square. Press the food down with the back of a spoon while you count to ten. Now lift the food off and look at the paper. Is there a wet mark?",
      "ask": [
       {
        "q": "Which papers got wet?",
@@ -387,14 +611,15 @@
        ]
       }
      ],
-     "parent": "Mashed cucumber and watermelon make a big wet patch. Banana and cooked rice usually make a small damp, sticky mark. The biscuit and chana leave no wet mark."
+     "parent": "A wet mark feels cool and dries in a while. An oily spot from the biscuit stays see-through.",
+     "after": "Paper soaks up water. So if water comes out of the food, the paper gets a dark, wet mark, and a bigger mark means that more water came out. Cucumber and watermelon make a big one. Banana and cooked rice make a small, damp, sticky one. The biscuit and the chana leave no wet mark. (A biscuit has fat in it, so you may see a small see-through spot. That is oil, and it won't dry up the way water does.)"
     },
     {
      "id": "s3",
      "mins": 9,
-     "do": "1. Put the mashed cucumber in the middle of the hanky. 2. Gather the corners and twist them over the glass. 3. Squeeze hard. 4. Pat the hanky dry with a napkin, wipe the glass, and do the same with each food.",
-     "say": "Now the squeeze test. Hold the hanky over the glass. Twist and squeeze as hard as you can. What comes out?",
-     "kid": "Put the food in the hanky. Twist it over the glass. Squeeze hard!",
+     "do": "1. Put one mashed food in the middle of the hanky. 2. Pull the corners together and twist them over the glass. 3. Squeeze hard and count to ten. 4. Look in the glass. 5. Shake out the hanky and pat it dry, wipe the glass, and do the next food. Start with the foods your child guessed are dry, and end with the ones they guessed are wet.",
+     "say": "Hold the hanky over the glass. Let's twist it together and squeeze as hard as we can. What comes out?",
+     "kid": "Now squeeze harder. Start with the foods you guessed are dry. Put one food in the middle of the hanky, pull the corners together, and hold it over the glass. Twist the hanky and squeeze as hard as you can while you count to ten. Does anything fall into the glass? Wipe the glass, pat the hanky dry with a napkin, and do the next food.",
      "ask": [
       {
        "q": "What came out of the cucumber?",
@@ -411,14 +636,15 @@
        ]
       }
      ],
-     "parent": "Small children's hands may not be strong enough, so twist the hanky together. Cucumber and watermelon give clear drops within a few seconds. Squeeze the dry foods last. Pat the hanky dry and wipe the glass between foods, so you can compare the drops."
+     "parent": "Small hands may not be strong enough, so twist together. Starting with the dry foods keeps the hanky dry for longer. After a sticky food, like banana or rice, turn to a clean part of the cloth. If the hanky gets soaked, rinse it, wring it out hard and pat it dry.",
+     "after": "The food is made of lots of tiny closed rooms, too small to see, and the water is kept inside them. Mashing and squeezing breaks many of them, so the water runs out of the cucumber and the watermelon. The biscuit and the chana only turn to crumbs, because nearly all their water went away in the oven or the roasting pan."
     },
     {
      "id": "s4",
      "mins": 4,
-     "do": "1. Line up the foods from the one that gave the most water to the one that gave none. 2. Look at the guesses again. 3. Ask your child to say what they found, and what showed it.",
-     "say": "Which food gave the most water? Which gave none? Was your guess right? What did you see that tells you?",
-     "kid": "Put the foods in a line, from most water to no water. Was your guess right?",
+     "do": "1. Line up the foods from the most water to none. 2. Look at the W and D slips again. 3. Ask your child to say what they found and what they saw that shows it.",
+     "say": "Which food gave the most water? Which gave none? Did any of them surprise you? What did you see that tells you?",
+     "kid": "Put the foods in a line, from the one that gave the most water to the ones that gave none. Look at your W and D slips again. Which guesses were right, and which ones surprised you? Say what you found, and what you saw that shows it.",
      "check": {
       "t": "mcq",
       "q": "Which food gave the most water when you squeezed it?",
@@ -430,14 +656,15 @@
       "a": 1,
       "why": "Cucumber is mostly water. The water runs out when you squeeze it. The biscuit and the chana are dry, so no water came out."
      },
-     "parent": "A good answer says what your child found and what showed it, for example 'The cucumber has lots of water inside, because drops came out when I squeezed it.' If your child guessed banana was dry, praise the guess. A banana is about three-quarters water, but holds it tightly in a soft paste, so it does not drip."
+     "parent": "A good answer says what your child found and what showed it, for example 'The cucumber has lots of water inside, because drops came out when I squeezed it.'",
+     "after": "Did the banana fool you? It hardly drips, but it did leave a damp mark on the paper. About three-quarters of a banana is water, and the soft paste holds on to it. If your guess was different from what you saw, you've learned something, and that is what a test is for."
     },
     {
      "id": "s5",
      "mins": 3,
-     "do": "1. Ask your child what they get when they eat a cucumber. 2. Eat the leftover foods together, so nothing is wasted.",
-     "say": "So when you eat a cucumber, what does your body get? Now let's eat our test foods.",
-     "kid": "Now eat the foods you tested.",
+     "do": "1. Eat the leftover pieces together, sitting down. 2. Ask what your child's body gets when they eat a cucumber.",
+     "say": "Let's eat what is left. Which ones make your mouth wet, and which ones make you want a drink? So when you eat a cucumber, what does your body get?",
+     "kid": "Eat the pieces that were not squeezed, so that nothing is wasted. Chew them slowly. Which ones make your mouth wet, and which ones make you want a drink? So what does your body get when you eat a cucumber?",
      "ask": [
       {
        "q": "What does your body get when you eat a cucumber?",
@@ -447,10 +674,10 @@
        ]
       }
      ],
-     "parent": "Keep the squeezed foods for eating only if the hanky and hands were clean. Otherwise eat the leftover unsqueezed pieces."
+     "parent": "Eat the squeezed food only if the hanky and everyone's hands were clean. Roasted chana is small and hard, so eat it sitting still and chew it well, because a piece can go down the wrong way and make someone choke. For a child under five, crush it."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"The Squeeze Test: which foods have water inside?\": piece of cucumber, piece of watermelon, piece of ripe banana, cooked rice, plain biscuit, roasted chana, clean. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "The things for the test: a plate with six foods, a folded hanky, an empty glass, a fork and six squares of paper."
   }
  ],
  "activities": [
@@ -459,7 +686,7 @@
    "title": "The Feely Bag: guess the fruit or vegetable",
    "mins": 10,
    "days": 1,
-   "context": "In this activity you put your hand into a cloth bag and feel a fruit or vegetable you cannot see. You guess what it is by touch. You will find out how much your hands can tell you about food, and which food holds the most water.",
+   "context": "You put your hand in a bag and feel a fruit or vegetable that you can't see, and you guess what it is. Then you squeeze a piece of each one to find out which has the most water. How much can your hands tell you about food?",
    "materials": [
     {
      "item": "a cloth bag, a pillow cover or a dupatta tied into a bag",
@@ -474,27 +701,27 @@
     {
      "day": 1,
      "mins": 10,
-     "what": "Guess five fruits and vegetables by touch. Then squeeze a piece of each to find the wettest. Then pick one to eat today."
+     "what": "Guess five fruits and vegetables by touch. Then squeeze a piece of each to find the one with the most water, and pick one to eat today."
     }
    ],
-   "record": "Tell your grown-up which food gave the most drops. Or take a photo of it.",
+   "record": "Tell your grown-up which food gave the most drops, or take a photo of it.",
    "setup": [
     {
-     "art": "A grown-up putting a lemon, an onion, a banana, a tomato and a carrot into a cloth pillow cover, while a child covers their eyes.",
-     "caption": "1. A grown-up puts five foods in the bag."
+     "art": "A child with closed eyes and one hand inside a cloth bag.",
+     "caption": "1. Feel one food in the bag. What do you think it is?"
     },
     {
-     "art": "A child with one hand inside a cloth bag, eyes looking up, thinking hard.",
-     "caption": "2. Feel one food. Say what you feel. Guess what it is."
+     "art": "Five cut pieces in a row, lemon, onion, banana, tomato and carrot, and below them one hand squeezing a piece over another hand.",
+     "caption": "2. Squeeze a piece of each food over your palm."
     }
    ],
    "flow": [
     {
      "id": "s1",
      "mins": 6,
-     "do": "1. Put the five foods in the bag while your child is not looking. 2. Your child puts one hand in and feels one food. 3. They say what they feel, then guess, then pull it out. 4. Do the same for each food.",
-     "say": "Put your hand in the bag. Hold one thing. Is it smooth or bumpy? Hard or soft? What do you think it is?",
-     "kid": "Feel one thing in the bag. Then guess what it is!",
+     "do": "1. Put the five foods in the bag while your child's eyes are closed. 2. Your child puts one hand in and feels one food. 3. They say what they feel, then guess, then pull it out. 4. Do the same for the other four.",
+     "say": "Put your hand in the bag and hold one thing. Is it smooth or bumpy? Hard or soft? What do you think it is?",
+     "kid": "Close your eyes while a grown-up puts five fruits and vegetables in the bag. Then put one hand in, without looking, and hold one of them. Is it smooth or bumpy? Hard or soft? Round or long? Say what you feel, then guess what it is, and then pull it out to see. Do this for all five.",
      "ask": [
       {
        "q": "What does it feel like?",
@@ -505,25 +732,27 @@
        ]
       }
      ],
-     "parent": "Ask for describing words before the guess. A lemon has bumpy skin, a tomato is smooth and gives a little when pressed, an onion has dry papery skin."
+     "parent": "Ask for the describing words before the guess. A lemon's skin has tiny bumps, a tomato is smooth and gives a little when you press it, and an onion has dry, papery skin."
     },
     {
      "id": "s2",
      "mins": 4,
-     "do": "1. Line up the five foods. 2. Ask which one your child thinks has the most water inside. 3. A grown-up cuts a piece of each food. 4. Your child squeezes each piece over their palm, and sees which gives the most drops. 5. Let your child pick one to eat today.",
+     "do": "1. Line up the five foods and ask for a guess. 2. Cut a small piece of each. 3. Your child squeezes each piece over their palm and looks at the drops. 4. Let your child pick one to eat today. 5. Wash hands.",
      "say": "Which of these do you think has the most water inside? Squeeze a piece of each over your palm. Which gave the most drops? Now pick one to eat today.",
-     "kid": "Guess which has the most water. Squeeze a piece of each over your palm. Which gave the most drops?",
-     "parent": "Children often eat more of a food they have touched and chosen themselves."
+     "kid": "Put the five foods in a line. Which one do you think has the most water inside? A grown-up cuts a small piece of each. Hold a piece over your other hand and squeeze it hard. How many drops fall? Do the same with each food, and dry your hand in between. Then pick one of the five to eat today. Don't touch your eyes until you have washed your hands, because onion and lemon juice sting.",
+     "parent": "Keep the knife with the grown-up. If your child has a cut on their hand, let them squeeze the lemon with a spoon, because lemon juice stings. Children often eat more of a food they have touched and chosen themselves.",
+     "adult": true,
+     "after": "The lemon and the tomato usually drip the most, because their water is held in soft parts that break easily. A carrot is mostly water too, almost as much as a lemon. But it is so hard that your fingers can't break it, so the water stays in."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"The Feely Bag: guess the fruit or vegetable\": cloth bag, 5 fruits and vegetables from the kitchen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A cloth bag with lumps inside, a question mark on it, and a hand going in."
   },
   {
    "id": "a2",
    "title": "Make Kosambari: a crunchy salad from Karnataka",
    "mins": 20,
    "days": 1,
-   "context": "In this activity you help make kosambari, a salad of soaked moong dal, cucumber and carrot. It is made in Karnataka for festivals and everyday meals. You will find out how dry dal turns soft by soaking up water, and which parts of the salad hold water.",
+   "context": "Kosambari is a crunchy salad of soaked moong dal, cucumber and carrot. People in Karnataka make it for festivals and for everyday meals. You help to make it, and you find out what happens to hard, dry dal when it sits in water.",
    "materials": [
     {
      "item": "split yellow moong dal, soaked in water for 2 hours, and a few dry grains kept aside",
@@ -550,27 +779,31 @@
     {
      "day": 1,
      "mins": 20,
-     "what": "Soak the dal 2 hours before. Then make and eat the kosambari together."
+     "what": "A grown-up washes the dal and soaks it in drinking water 2 hours before. Then you make the kosambari and eat it together."
     }
    ],
-   "record": "Point to the parts of your kosambari that hold water, and tell your grown-up how you know. Or draw the bowl and colour those parts.",
+   "record": "Point to the parts of your kosambari that have water inside, and tell your grown-up how you know. Or draw the bowl and colour those parts.",
    "setup": [
     {
-     "art": "A small cup of dry yellow moong dal next to a bowl of the same dal soaked and swollen in water.",
-     "caption": "1. Soak the moong dal for 2 hours. Compare it with dry dal."
+     "art": "A small bowl of dry yellow dal and a bigger bowl of the same dal in water.",
+     "caption": "1. Press a dry grain. Then press a soaked one."
     },
     {
-     "art": "A child stirring a bowl of yellow dal, green cucumber bits and orange grated carrot, while a grown-up squeezes a lemon.",
-     "caption": "2. Mix the dal, cucumber and carrot. Add lemon and salt."
+     "art": "Bowls of dal, cucumber bits, grated carrot and half a lemon, with arrows going to a big empty bowl.",
+     "caption": "2. Tip everything into the big bowl and stir."
+    },
+    {
+     "art": "A child eating the salad from a bowl with a spoon.",
+     "caption": "3. Eat slowly. What does each part feel like?"
     }
    ],
    "flow": [
     {
      "id": "s1",
      "mins": 4,
-     "do": "1. Show your child a few dry moong dal grains next to the soaked dal. 2. Let them press one of each between finger and thumb.",
-     "say": "Press a dry dal grain. Now press a soaked one. What is different? Where did the water go?",
-     "kid": "Press a dry dal grain. Press a soaked one. Which one is soft?",
+     "do": "1. Two hours before, wash half a small cup of split moong dal and soak it in plenty of clean drinking water. Keep a few grains dry. 2. Show your child the dry grains next to the soaked ones. 3. Let them press one of each.",
+     "say": "Press a dry grain. Now press a soaked one. What is different? Where did the water go?",
+     "kid": "Look at the two bowls. One has dry moong dal. The other has the same dal, but it has been sitting in water for 2 hours. Press a dry grain hard between your finger and thumb. Now press a soaked one. What is different? Where do you think the water went?",
      "ask": [
       {
        "q": "Where did the water go?",
@@ -580,24 +813,26 @@
        ]
       }
      ],
-     "parent": "Soaked dal is bigger and soft enough to squash. The water went inside the grains."
+     "parent": "Use split, skinless yellow moong dal, which gets soft enough to eat without cooking. On a very hot day, soak it in the fridge. If you like it softer, steam the soaked dal for 5 minutes.",
+     "after": "The dry grains took in water, so they got bigger and soft enough to squash. That's what happens to rice and dal in the cooking pot too, only faster, because the water is hot."
     },
     {
      "id": "s2",
      "mins": 12,
-     "do": "1. A grown-up chops the cucumber and grates the carrot. 2. Your child drains the dal and tips everything into the bowl. 3. Your child squeezes the lemon, adds a pinch of salt and stirs.",
-     "say": "I will do the cutting. You tip in the dal, squeeze the lemon and stir. Which of these is the wettest?",
-     "kid": "A grown-up cuts. You tip, squeeze and stir. Which part is the wettest?",
+     "do": "1. Chop the cucumber and grate the carrot. 2. Your child drains the dal and tips everything into the bowl. 3. Your child squeezes the lemon, adds a pinch of salt and the coconut, and stirs.",
+     "say": "I'll do the cutting. You tip in the dal, squeeze the lemon and stir. Which of these do you think is the wettest?",
+     "kid": "A grown-up cuts the cucumber into small bits and grates the carrot. You pour the water off the dal and tip the dal into a bowl. Add the cucumber and the carrot. Squeeze in the juice of half a lemon, add a pinch of salt and some coconut if you have it, and stir. Which part do you think is the wettest?",
      "adult": true,
-     "parent": "Keep knives and the grater with the grown-up. Add the salt just before eating, because salt draws water out of the cucumber and makes the salad soggy."
+     "parent": "Keep the knife and the grater with the grown-up. Many families also add a little hot oil with mustard seeds. If you do that, keep your child well back, because the seeds jump and the oil burns.",
+     "after": "Look at the bottom of the bowl after a few minutes. Is there some water there? Salt pulls water out of the cucumber. That's why people add the salt just before they eat."
     },
     {
      "id": "s3",
      "mins": 4,
-     "do": "Eat the kosambari together. Ask your child to name each part as they eat it.",
+     "do": "Eat the kosambari together. Ask your child to name each part as they eat.",
      "say": "Let's eat. Which part is crunchy? Which part is juicy? Which part tastes sour?",
-     "kid": "Eat your salad! Which part is crunchy? Which is juicy? Which is sour?",
-     "parent": "If your child does not like one part, that is fine. They can taste a tiny bit and leave the rest."
+     "kid": "Eat your kosambari. Chew slowly and find each part with your tongue. Which part is crunchy? Which part is juicy? Which part is sour?",
+     "parent": "If your child doesn't like one part, that's fine. They can taste a tiny bit and leave the rest."
     }
    ],
    "art": "A tidy flat-lay on a plain table of everything for \"Make Kosambari: a crunchy salad from Karnataka\": split yellow moong dal, cucumber, carrot, half a lemon, bowl and a spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
@@ -607,7 +842,7 @@
    "title": "My Water Tumbler: drops on a chart",
    "mins": 10,
    "days": 1,
-   "context": "In this activity you keep a chart for one day. Every time you drink water, you make a drop on the chart. You will find out how much you drink in a day, and what makes you thirsty. If you do not like drawing, a tick is fine.",
+   "context": "For one whole day, you make a drop on a chart every time you drink water. At night you count the drops, and you look at what you were doing each time you got thirsty. If you don't like drawing, a tick is fine.",
    "materials": [
     {
      "item": "a sheet of paper and crayons",
@@ -625,41 +860,45 @@
      "what": "Make a drop for every drink of water, from morning to bedtime. Count them at night."
     }
    ],
-   "record": "Your chart of drops, with a word beside each drop for what you were doing when you felt thirsty.",
+   "record": "Your chart of drops, with a word beside each drop for what you were doing before you got thirsty.",
    "setup": [
     {
-     "art": "A boy writing his name at the top of a sheet of paper stuck on the wall, while his mother stands behind him with a hand on his shoulder and a steel tumbler waits on a table nearby.",
+     "art": "A boy writing his name at the top of a sheet of paper on the wall, with his mother beside him and a steel tumbler on a table.",
      "caption": "1. Write your name at the top of the paper."
     },
     {
-     "art": "The same sheet at bedtime, with seven blue drops and a small drawing of a child playing in the sun.",
-     "caption": "2. Make a drop every time you drink. Count them at night."
+     "art": "A hand drawing one blue drop on the chart, with the word 'running' next to it, and a tumbler.",
+     "caption": "2. Each time you drink water, draw one drop."
+    },
+    {
+     "art": "The sheet at bedtime, with blue drops on it.",
+     "caption": "3. Count your drops at bedtime."
     }
    ],
    "flow": [
     {
      "id": "s1",
      "mins": 3,
-     "do": "1. Help your child write their name at the top of a sheet. 2. Stick the sheet on the fridge or a wall.",
-     "say": "Today we will make a drop each time you drink water. Let's stick the chart where you can reach it.",
-     "kid": "Write your name on the chart. Each time you drink water today, make a drop.",
-     "parent": "Count a full tumbler or a good few gulps from a bottle as one drop."
+     "do": "1. Help your child write their name at the top of a sheet. 2. Stick it where they can reach it.",
+     "say": "Today you'll make a drop here each time you drink water. Let's stick the chart where you can reach it.",
+     "kid": "Write your name at the top of a sheet of paper, and stick it on a wall or the fridge, where you can reach it. This is your water chart. One drop on it will mean one full tumbler of water, or a few big gulps from a bottle.",
+     "parent": "Write the name for your child if they would rather not."
     },
     {
      "id": "s2",
      "mins": 3,
-     "do": "Each time your child drinks water, they make a drop on the chart. When they say they are thirsty, ask what they were doing. Write one word for it next to the drop, such as running.",
-     "say": "You're thirsty? What were you just doing? I will write it next to your drop.",
-     "kid": "Thirsty? Drink water, then make a drop. Tell what you were doing.",
+     "do": "Each time your child drinks water, they make a drop. Ask what they were doing just before, and write one word next to the drop.",
+     "say": "You're thirsty? What were you doing just now? I'll write it next to your drop.",
+     "kid": "Each time you drink water today, draw one drop on your chart. What were you doing just before you got thirsty? Tell a grown-up, and they will write one word for it next to your drop, like 'running' or 'chips'.",
      "wait": "Make a drop for each drink through the day.",
-     "parent": "Children usually feel thirsty after running about, after a hot walk, and after salty food."
+     "parent": "There's no target to reach, so please don't ask your child to drink more just to get more drops."
     },
     {
      "id": "s3",
      "mins": 4,
-     "do": "At bedtime, count the drops together. Read the words beside them.",
-     "say": "How many drops did you draw today? When did you feel most thirsty?",
-     "kid": "Count your drops. Read the words beside them.",
+     "do": "Count the drops together and read the words beside them.",
+     "say": "How many drops did you make today? When did you get most thirsty?",
+     "kid": "At bedtime, count your drops. Read the words next to them with a grown-up. When did you get thirsty the most?",
      "ask": [
       {
        "q": "When did you feel most thirsty?",
@@ -670,10 +909,11 @@
        ]
       }
      ],
-     "parent": "There is no right number. You will drink more on hot days. Food gives some water too."
+     "parent": "If you like, make another chart on a hotter or a cooler day, and compare the two.",
+     "after": "Running about and hot weather make you sweat, so you lose water and need more. Salty food makes you thirsty as well. There is no right number of drops. On a cool day you may have only a few, and some of your water came from food."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"My Water Tumbler: drops on a chart\": sheet of paper and crayons, your own tumbler or bottle. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A blank sheet of paper on a wall, a steel tumbler and a blue crayon."
   }
  ],
  "games": [
@@ -682,7 +922,7 @@
    "title": "Wet, Damp or Dry? A food sorting game",
    "mins": 15,
    "players": "1 to 4 players and a grown-up",
-   "context": "This is a sorting game about water in food. Each card names a food. Players decide if it is Wet, Damp or Dry, and the back of the card gives the answer. You will find out which foods hide the most water.",
+   "context": "Each card names a food, and you decide if it is wet, damp or dry. The back of the card tells you the answer. Which foods do you think have the most water?",
    "printables": [
     {
      "kind": "cards",
@@ -980,37 +1220,42 @@
     }
    ],
    "rules": [
-    "Put out three bowls and label them Wet, Damp and Dry on slips of paper. Mix the cards and put them face down in a pile.",
-    "Take turns. Turn over the top card and say the food. A grown-up can read the card aloud.",
-    "Say which basket it goes in, and why. Point to the basket.",
-    "The grown-up reads the back of the card. If you were right, put the card in that basket and make a tick for yourself on paper.",
-    "If you were wrong, say the right basket together and put the card there. No tick.",
-    "When the pile is empty, count the ticks. Most ticks wins. Then count the cards in each basket: which basket has the most?"
+    "Put out three bowls. Write Wet, Damp and Dry on three slips of paper and put one in front of each bowl. Wet foods are mostly water, and most of them drip, run or pour. Damp foods are soft and have water inside, but it doesn't drip. Dry foods are hard or crunchy and have almost no water.",
+    "Mix the 18 cards and put them in a pile with the food names on top, so that nobody sees the answers on the back.",
+    "Take turns. Take the top card and say the name of the food. A grown-up can read it to you.",
+    "Point to the bowl you think it goes in, and say why.",
+    "The grown-up turns the card over and reads the back. If you were right, put the card in that bowl and make one tick for yourself on a sheet of paper.",
+    "If you were wrong, put the card in the right bowl. You don't get a tick for that one.",
+    "When the pile is empty, count your ticks. The player with the most ticks wins. If you play alone, see how many ticks you can get out of 18, and try to get more next time."
    ],
    "setup": [
     {
-     "art": "A girl kneeling on a floor mat setting out three baskets, one blue, one green and one brown, with a small pile of cards beside them and her father watching and smiling.",
-     "caption": "1. Set out three baskets. Mix the cards."
+     "art": "A girl setting out three baskets on a mat, with a small pile of cards beside them and her father watching.",
+     "caption": "1. Put out three bowls or baskets. Mix the cards."
     },
     {
-     "art": "A child holding a card that says 'Watermelon' over the blue basket.",
-     "caption": "2. Turn a card, say why, and put it in a basket."
+     "art": "A hand holding a card with a question mark above three bowls named Wet, Damp and Dry.",
+     "caption": "2. Take a card. Which bowl does it go in?"
+    },
+    {
+     "art": "A sheet with ticks beside three bowls with some cards in them.",
+     "caption": "3. Count the ticks, then count the cards in each bowl."
     }
    ],
    "flow": [
     {
      "id": "s1",
      "mins": 3,
-     "do": "1. Cut out the 18 cards. 2. Put out the three labelled bowls. 3. Mix the cards and stack them face down.",
-     "say": "This game is about water hiding in food. Wet foods run or drip. Damp foods are soft, with water held inside. Dry foods are hard or crunchy.",
-     "kid": "Wet foods run or drip. Damp foods are soft. Dry foods are hard or crunchy. Let's sort!"
+     "do": "1. Cut out the 18 cards. 2. Put out the three labelled bowls. 3. Mix the cards and stack them with the names on top.",
+     "say": "Wet foods are mostly water, and most of them drip or pour. Damp foods are soft, with water held inside. Dry foods are hard or crunchy. Let's see where each card goes.",
+     "kid": "Put out three bowls or baskets and label them Wet, Damp and Dry. Wet foods are mostly water, and most of them drip, run or pour. Damp foods are soft and have water inside, but it doesn't drip. Dry foods are hard or crunchy, with almost no water. Now mix the 18 cards and put them in a pile, with the food names on top."
     },
     {
      "id": "s2",
      "mins": 10,
-     "do": "Take turns to turn a card, say the food, point to a basket and say why. The grown-up reads the back aloud.",
+     "do": "Take turns to take a card, say the food, point to a bowl and say why. Read the back aloud each time.",
      "say": "Where does this one go? Why do you think so? Let's read the back.",
-     "kid": "Turn a card. Wet, damp or dry? Say why.",
+     "kid": "Take the top card. Is this food wet, damp or dry? Point to a bowl and say why. Then the grown-up reads the back. If you were right, you get one tick. Put the card in the right bowl, and now it's the next player's turn.",
      "check": {
       "t": "mcq",
       "q": "Which basket does roasted chana go in?",
@@ -1020,16 +1265,16 @@
        "Damp"
       ],
       "a": 1,
-      "why": "Roasting drives the water out of chana, so the chana is crunchy and dry."
+      "why": "Roasting drives almost all the water out of chana, so it is crunchy and dry."
      },
-     "parent": "If you did the squeeze test, remind your child what the cucumber and the biscuit did."
+     "parent": "If you did the Squeeze Test, ask what happened to that food in the hanky."
     },
     {
      "id": "s3",
      "mins": 2,
-     "do": "Count the cards. Then ask which basket holds the foods that help most on a hot day.",
-     "say": "Which basket would you pick from on a hot day? Why?",
-     "kid": "Think of a hot day. Which basket would you pick from?",
+     "do": "Count the ticks, and then the cards in each bowl. Ask which bowl your child would pick from on a hot day.",
+     "say": "Which bowl has the most cards? Which bowl would you pick from on a hot day, and why?",
+     "kid": "When the pile is empty, count the ticks. Most ticks wins. Now count the cards in each bowl. Which bowl has the most? And if it were a very hot day, which bowl would you like to eat and drink from?",
      "ask": [
       {
        "q": "Why that basket?",
@@ -1046,7 +1291,7 @@
    "title": "Water Keeper: a bean counting game",
    "mins": 15,
    "players": "2 to 4 players",
-   "context": "In this game your cup of beans is the water in your body. Some cards make you lose water, and some help you get it back. Try to end with 5 to 12 beans in your cup: not too little water, and not too much.",
+   "context": "In this game, a cup of beans stands for the water in your body. Some cards take water out of you, and some put water back in. You try to finish with 5 to 12 beans in your cup, so that you have enough water and not too much.",
    "printables": [
     {
      "kind": "cards",
@@ -1090,7 +1335,11 @@
       },
       {
        "f": "You sat in a cool room and read a book.",
-       "b": "You lost only a little water. Take out 1 bean."
+       "b": "You lost only a little water. Take out 1 bean.",
+       "img": {
+        "src": "media/cards/healthy-food-L1-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You ate a bowl of salty chips.",
@@ -1103,7 +1352,11 @@
       },
       {
        "f": "You walked to the market in the afternoon heat.",
-       "b": "You sweated in the heat. Take out 2 beans."
+       "b": "You sweated in the heat. Take out 2 beans.",
+       "img": {
+        "src": "media/cards/healthy-food-L1-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You danced at a wedding.",
@@ -1232,37 +1485,42 @@
     }
    ],
    "rules": [
-    "Each player has a cup or katori with 8 dried beans in it, like rajma. Put a heap of about 20 spare beans in the middle.",
-    "Mix the cards and stack them face down.",
-    "Take turns. Turn over a card. A grown-up reads it aloud, then reads the back.",
-    "Take out beans or put in beans, as the back says. If your cup is empty, you cannot take out any more.",
-    "If you have 4 beans or fewer, say 'I'm thirsty!' On your next turn, you may drink instead of reading a card: put in 2 beans from the heap. Then take the top card off the pile and put it aside without reading it.",
-    "Play until the cards run out. Everyone who ends with 5 to 12 beans had a comfortable day. With more than 12 beans, you drank too much. With fewer than 5, you were thirsty. Then talk about which cards took water away, and which cards gave it back."
+    "Give each player a cup with 8 dried beans in it, like rajma. Put about 20 spare beans in a heap in the middle. The beans are for counting, so don't put them in your mouth.",
+    "Mix the 16 cards and put them in a pile, with the side that says 'You…' on top.",
+    "Take turns. A grown-up reads your card, then turns it over and reads the back. The back says how many beans to take out of your cup or put in.",
+    "Beans you take out go to the heap, and beans you put in come from the heap. If your cup is empty, you can't take any more out.",
+    "If you have 4 beans or fewer, say 'I'm thirsty!' On your next turn, have a drink instead of a card. Put in 2 beans from the heap. Then take the top card off the pile and put it aside without reading it.",
+    "Play until there are no cards left, and count your beans. Everyone who has 5 to 12 beans wins. With fewer than 5, you are thirsty. With more than 12, you drank more than you needed."
    ],
    "setup": [
     {
-     "art": "Three steel katoris, each with 8 rajma beans, and a heap of spare beans in the middle of a table, with a stack of cards.",
-     "caption": "1. Put 8 beans in each cup. Stack the cards."
+     "art": "Three steel katoris with 8 rajma beans each, a heap of spare beans and a pile of cards.",
+     "caption": "1. Put 8 beans in each cup. Put the cards in a pile."
     },
     {
-     "art": "A child turning over a card that shows a sun, and taking 2 beans out of her katori.",
-     "caption": "2. Turn a card. Take out or put in beans."
+     "art": "A child has turned over a card with a hot sun, and takes 2 beans out of the katori.",
+     "caption": "2. Turn a card. Take beans out or put beans in."
+    },
+    {
+     "art": "Cards face down, with two empty spaces named 'took water away' and 'gave water back'.",
+     "caption": "3. Sort the cards into two piles."
     }
    ],
    "flow": [
     {
      "id": "s1",
      "mins": 2,
-     "do": "1. Give each player a cup with 8 beans. 2. Explain that the beans stand for the water in your body.",
-     "say": "Your beans are the water in your body. Some things make you lose water. Some things give it back.",
-     "kid": "Your beans are your body's water. Try to end with 5 to 12 beans in your cup!"
+     "do": "1. Give each player a cup with 8 beans. 2. Put the spare beans and the pile of cards in the middle. 3. Say what the beans stand for.",
+     "say": "Your beans are the water in your body. Some things make you lose water, and some things give it back. Let's see who finishes with 5 to 12 beans.",
+     "kid": "Put 8 beans in your cup. They stand for the water in your body. Some cards will make you lose water, and some will give you water back. You win if you have 5 to 12 beans in your cup when all the cards are finished.",
+     "parent": "Keep the beans away from babies and toddlers, who may choke on them or put one in their nose. Raw rajma also makes people ill if they eat it."
     },
     {
      "id": "s2",
      "mins": 11,
-     "do": "Play the cards in turn. After each card, ask how the water got in or out.",
-     "say": "After each card, I will ask: did water leave your body, or come back in? How?",
-     "kid": "Read your card. Take out or put in beans.",
+     "do": "Play the cards in turn. Before you read the back, ask if water leaves the body or comes in, and how.",
+     "say": "Did water leave your body, or did it come in? How?",
+     "kid": "When it's your turn, a grown-up reads your card. Do you think you will lose water or get some? Turn the card over and see. Then take beans out of your cup, or put beans in. If you have 4 beans or fewer, say 'I'm thirsty!' and take a drink on your next turn: 2 beans from the heap.",
      "check": {
       "t": "mcq",
       "q": "A player ate a biscuit. How many beans do they put in?",
@@ -1272,16 +1530,16 @@
        "1 bean"
       ],
       "a": 1,
-      "why": "A biscuit is dry. It gives you food, but almost no water."
+      "why": "A biscuit is dry. It gives you food, but almost no water, so no beans go in."
      },
-     "parent": "The bean numbers are made up for the game. The idea is real: water leaves the body all day, and drinks and wet foods bring it back."
+     "parent": "The numbers of beans were made up for the game. What they show is true: water leaves the body all day, and drinks and wet foods bring it back."
     },
     {
      "id": "s3",
      "mins": 2,
-     "do": "At the end, put the cards in two piles: cards that took water away, and cards that gave it back. Ask which cards gave the most back.",
+     "do": "Count the beans. Then sort the cards into two piles, and look at which ones gave back the most.",
      "say": "Which cards made you lose the most water? Which gave the most back?",
-     "kid": "Sort the cards into two piles: took water away, and gave water back.",
+     "kid": "Count your beans. Did you finish with 5 to 12? Now put all the cards in two piles: cards that took water away, and cards that gave it back. Two cards did nothing at all, so put those to one side. Which cards gave back the most?",
      "ask": [
       {
        "q": "Which cards gave the most back?",
@@ -1300,7 +1558,7 @@
    "title": "Ten Tiny Tastes: can I learn to like a food?",
    "mins": 37,
    "days": 10,
-   "context": "In this project you pick one food you do not like yet. For ten days, you taste a tiny bit of it, as small as a pea. You will find out if tasting a food again and again can change how you feel about it. Each day you say how it tasted: yuck, okay or nice. A grown-up writes your word in a circle. You can draw a face instead if you like.",
+   "context": "You pick one food that you don't like yet, and you taste a tiny bit of it on ten days, a bit as small as a pea. Each day you say how it was: yuck, okay or nice. At the end you look at all ten words to see if anything changed.",
    "materials": [
     {
      "item": "one food your family often eats that your child does not like yet, for example karela, bhindi, raw tomato, curd or a green vegetable",
@@ -1319,89 +1577,93 @@
     {
      "day": 1,
      "mins": 5,
-     "what": "Pick the food. A grown-up draws 10 circles. Taste a pea-sized bit and write your word in circle 1."
+     "what": "Pick the food. A grown-up draws 10 circles. Taste a bit as small as a pea and put your word in circle 1."
     },
     {
      "day": 2,
      "mins": 3,
-     "what": "Taste a tiny bit again. Write your word in circle 2."
+     "what": "Taste a tiny bit again, and put your word in circle 2."
     },
     {
      "day": 3,
      "mins": 3,
-     "what": "Taste a tiny bit again. Write your word in circle 3."
+     "what": "Taste a tiny bit again, and put your word in circle 3."
     },
     {
      "day": 4,
      "mins": 3,
-     "what": "Taste a tiny bit again. Write your word in circle 4."
+     "what": "Taste a tiny bit again, and put your word in circle 4."
     },
     {
      "day": 5,
      "mins": 3,
-     "what": "Taste a tiny bit again. Write your word in circle 5."
+     "what": "Taste a tiny bit again, and put your word in circle 5."
     },
     {
      "day": 6,
      "mins": 3,
-     "what": "Taste a tiny bit again. Write your word in circle 6."
+     "what": "Taste a tiny bit again, and put your word in circle 6."
     },
     {
      "day": 7,
      "mins": 3,
-     "what": "Taste a tiny bit again. Write your word in circle 7."
+     "what": "Taste a tiny bit again, and put your word in circle 7."
     },
     {
      "day": 8,
      "mins": 3,
-     "what": "Taste a tiny bit again. Write your word in circle 8."
+     "what": "Taste a tiny bit again, and put your word in circle 8."
     },
     {
      "day": 9,
      "mins": 3,
-     "what": "Taste a tiny bit again. Write your word in circle 9."
+     "what": "Taste a tiny bit again, and put your word in circle 9."
     },
     {
      "day": 10,
      "mins": 8,
-     "what": "Taste for the tenth time. Write the last word. Look at all ten words together."
+     "what": "Taste for the tenth time and put in the last word. Then look at all ten words together."
     }
    ],
-   "record": "The ten words, one for each taste.",
+   "record": "Your ten words or faces, one for each taste.",
    "setup": [
     {
-     "art": "A sheet of paper with ten empty circles in two rows, and a small steel spoon holding a pea-sized piece of cooked karela.",
+     "art": "A sheet of paper with ten empty circles, and a spoon with a tiny bit of food.",
      "caption": "1. Draw ten circles. Put a tiny bit of the food on a spoon."
     },
     {
-     "art": "A boy at a table tasting a tiny bit of karela from a steel spoon with a scrunched face, while his mother holds a pencil over a sheet with empty circles, ready to write his answer.",
-     "caption": "2. Each day, taste and say how it was. Look at how the answers change."
+     "art": "A spoon with a pea-sized bit of food, and the three words yuck, okay and nice with a question mark.",
+     "caption": "2. Taste a tiny bit each day. Which word fits today?"
+    },
+    {
+     "art": "A sheet of ten circles numbered 1 to 10, with a magnifying glass.",
+     "caption": "3. Read all ten words, from the first to the last."
     }
    ],
    "flow": [
     {
      "id": "s1",
      "mins": 5,
-     "do": "1. Let your child pick one food they do not like yet, from your usual meals. 2. Draw 10 circles on a sheet. 3. Put a pea-sized bit on a spoon. 4. Your child tastes it and says yuck, okay or nice. Write that word in circle 1.",
-     "say": "Pick a food you don't like yet. Just taste a bit as small as a pea. You don't have to eat more.",
-     "kid": "Pick a food you don't like yet. Taste a tiny bit. Then say how it was.",
-     "parent": "Never push, bribe or praise heavily for eating it. Leann Birch found that pressure can make children like a food less. Spitting it into a napkin is allowed. The tasting is the whole job."
+     "do": "1. Let your child pick one food from your usual meals that they don't like yet. 2. Draw 10 circles on a sheet. 3. Put a pea-sized bit on a spoon. 4. Your child tastes it and says yuck, okay or nice. Write that word in circle 1.",
+     "say": "Pick a food you don't like yet. You only have to taste a bit as small as a pea, and you can spit it out.",
+     "kid": "Pick a food your family eats that you don't like yet. Don't pick one that makes you ill or itchy. A grown-up draws 10 circles on a sheet of paper, one for each day. Now put a bit as small as a pea in your mouth and chew it. How was it: yuck, okay or nice? The grown-up writes your word in circle 1, or you can draw a face. You don't have to eat any more, and you can spit it out if you want to.",
+     "parent": "Never choose a food that has given your child a rash, swelling, an itchy mouth or a stomach upset, because that could be an allergy. Don't push, and don't offer a prize for eating it. Leann Birch and others found that children who are pushed can end up liking a food less."
     },
     {
      "id": "s2",
      "mins": 3,
-     "do": "Give a pea-sized taste at a calm moment, for example at the start of a meal. Your child says yuck, okay or nice, and you write it in the next circle.",
+     "do": "Give a pea-sized taste at a calm moment, for example at the start of a meal. Write your child's word in the next circle.",
      "say": "Here is today's tiny taste. How was it: yuck, okay or nice?",
-     "kid": "Taste a tiny bit. Say yuck, okay or nice.",
+     "kid": "Taste a pea-sized bit of the same food again today. How was it this time: yuck, okay or nice? Say what you really think, even if it's the same word as yesterday. A grown-up writes it in the next circle.",
      "wait": "Taste again every day, on days 2 to 9.",
-     "parent": "Serve the food the same way each time, so the taste is the same. It is fine to eat it alongside a food your child likes."
+     "parent": "Cook the food the same way each time, so that the taste is the same. If you miss a day, just go on the next day. If your child would rather stop, stop."
     },
     {
      "id": "s3",
      "mins": 8,
      "do": "1. Give the tenth taste. 2. Write the last word. 3. Read all ten words in a row.",
      "say": "Look at your ten words. Did they change? Why do you think they changed, or stayed the same?",
-     "kid": "Look at your ten words. Did they change?",
+     "kid": "Taste it for the tenth time and fill in the last circle. Now read all ten words, from the first to the last. Did they change? If they did, when? Why do you think that happened?",
      "wait": "Come back on day 10.",
      "ask": [
       {
@@ -1419,10 +1681,11 @@
        ]
       }
      ],
-     "parent": "Many children go from yuck to okay over ten tastes, and some reach nice. Some do not change, and that is a real result too. Everyone has a few foods they never come to like."
+     "parent": "Please be as interested in ten yucks as in ten nices.",
+     "after": "For many children the words slowly change, because a taste they know is less strange than a new one. For others nothing changes in ten days. Some people need more tastes, and some never come to like that food, and that's a real result too."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Ten Tiny Tastes: can I learn to like a food?\": one food your family often eats that your child does not like yet, sheet of paper with 10 empty circles drawn on it, pencil or crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A sheet with ten empty circles and a spoon with a tiny bit of green food."
   }
  ],
  "challenges": [
@@ -1430,12 +1693,12 @@
    "id": "c1",
    "title": "A Tiffin for a Hot School Day",
    "mins": 20,
-   "context": "This is a planning challenge. On a hot day at school, there is no fridge, and you get thirsty. Can you plan a tiffin that helps? You will plan a tiffin with food, some water inside the food, and a drink.",
-   "problem": "Plan a tiffin for a hot day. It must give you food so you can play, some water inside the food, and a drink. It must stay fresh until lunch without a fridge.",
+   "context": "On a hot day at school you get thirsty, and there is no fridge for your food. Can you plan a tiffin that gives you food and water, and is still good at lunchtime?",
+   "problem": "Plan a tiffin for a hot school day. It must give you food so that you can learn and play, it must have a food with water inside it, and you need something to drink. There is no fridge, so everything has to stay fresh until lunch.",
    "constraints": [
-    "Use foods your family has at home.",
-    "It must include one wet food and one drink.",
-    "It must be something you like to eat."
+    "Use foods that your family has at home.",
+    "Put in at least one wet food (a food with lots of water inside) and one drink.",
+    "Choose things that you like to eat."
    ],
    "materials": [
     "your tiffin box and bottle",
@@ -1444,32 +1707,36 @@
    ],
    "general": [
     "Pack curd rice and a few cucumber slices, with a bottle of water.",
-    "Pack an orange or a few pieces of watermelon, with idli or chapati.",
-    "Fill the water bottle to the top, so you have plenty for the day."
+    "Pack a whole orange, which you peel at lunchtime, with idli or chapati. Fruit keeps best when nobody has cut it.",
+    "Fill your water bottle to the top, so that it lasts you all day."
    ],
    "creative": [
-    "Freeze a half-full bottle of water overnight, then fill it up in the morning. It stays cold for hours and keeps the tiffin cool too.",
-    "Wrap the bottle in a wet cotton cloth. When the water dries off the cloth, it takes some heat from the bottle. So the bottle stays cooler.",
-    "Pack a bottle of lemon water with a pinch of salt and a little sugar, for a drink that tastes good and replaces some of the water you sweat out."
+    "Fill a plastic bottle half full of water and freeze it overnight. Leave it half full, because ice takes up more room than water and could crack a full bottle. In the morning, fill it up with water. It stays cold for hours, and if the tiffin sits next to it, the food stays cooler too. Never put a glass bottle in the freezer.",
+    "Wrap the bottle in a wet cotton cloth. As the water in the cloth dries into the air, it takes some heat away from the bottle, so your water stays cooler.",
+    "Pack lemon water with a pinch of salt and a little sugar. It puts back some of the water and salt that you sweat out."
    ],
-   "your_turn": "Now plan your own tiffin. Lay the foods out in the box, or tell your grown-up what you will pack. Pack it on a real day, and see if it worked by lunchtime.",
+   "your_turn": "Now plan your own tiffin. Put the foods in the box, or tell your grown-up what you want to pack. Then take it along on a real day, and see how it is at lunchtime.",
    "setup": [
     {
-     "art": "A girl laying cucumber slices, curd rice and fruit into an open steel tiffin box, with a water bottle and a paper and pencil beside it and her mother watching and smiling.",
-     "caption": "1. Plan your tiffin. Put in one wet food."
+     "art": "A hot sun over a school bag with a tiffin inside, and a fridge crossed out.",
+     "caption": "1. Think: a hot day, a warm bag and no fridge."
     },
     {
-     "art": "An open steel tiffin with curd rice, cucumber slices and orange pieces, next to a water bottle wrapped in a damp cloth.",
-     "caption": "2. Pack it on a real day. Was it still good at lunch?"
+     "art": "An open, empty tiffin box and an empty bottle, with foods around them to choose from.",
+     "caption": "2. Choose one wet food, one other food and a drink."
+    },
+    {
+     "art": "A tiffin going into a school bag on a hot day, with a water bottle beside it.",
+     "caption": "3. Pack it on a real day, and see how it is at lunch."
     }
    ],
    "flow": [
     {
      "id": "s1",
      "mins": 5,
-     "do": "Read the problem aloud. Ask your child what goes wrong with a tiffin on a hot day.",
-     "say": "On a hot day at school, what goes wrong with a tiffin? What do you need most?",
-     "kid": "Think of a hot day at school, with no fridge.",
+     "do": "Read the problem aloud. Ask your child what can go wrong with food and water on a hot day.",
+     "say": "On a hot day at school, what could go wrong with a tiffin? What do you need most?",
+     "kid": "Think of a hot day at school. Your tiffin sits in your bag all morning, and there's no fridge. What could go wrong with your food? What could go wrong with your water?",
      "ask": [
       {
        "q": "What goes wrong?",
@@ -1479,22 +1746,23 @@
         "The food goes bad."
        ]
       }
-     ]
+     ],
+     "after": "Food goes bad faster when it's warm, because the tiny living beings that spoil it grow quickly in the heat. Your water gets warm too, and you may finish it too early."
     },
     {
      "id": "s2",
      "mins": 10,
-     "do": "Your child lays out, in the tiffin box, one wet food, one other food and a drink. Ask why they chose each one.",
-     "say": "Lay out your tiffin. Which food has water inside? Why did you pick it?",
-     "kid": "Lay out your tiffin. Put in one wet food and a drink. Say why you chose them.",
-     "parent": "Curd rice, idli and fruit keep well for a few hours. Very milky or creamy foods, and buttermilk, spoil faster in the heat."
+     "do": "Your child lays out one wet food, one other food and a drink. Ask why they chose each one, and if it will last until lunch.",
+     "say": "Lay out your tiffin. Which food has water inside? Why did you pick it? Will it still be good at lunch?",
+     "kid": "Plan your tiffin. Put in one wet food, one other food and a drink. Why did you choose each one? Do you think each food will still be good after a whole morning in a warm bag?",
+     "parent": "Idli, chapati, fresh curd rice and whole fruit usually last until lunch. Cut fruit, milky sweets and anything with cream or coconut chutney go bad quickly in the heat, so keep them next to a frozen bottle or leave them out."
     },
     {
      "id": "s3",
      "mins": 5,
      "do": "Pack the planned tiffin on a real day. Afterwards, ask how it was.",
-     "say": "Was your tiffin still good at lunch? Was your water cool? What would you change?",
-     "kid": "Was your tiffin good at lunch? What would you change?",
+     "say": "Was your tiffin still good at lunch? Was there enough water? What would you change?",
+     "kid": "Pack your tiffin on a real day and take it with you. At lunch, look at the food and smell it before you eat. If it smells bad or feels slimy, don't eat it, because it could make you ill. When you are home, tell a grown-up how it went. Was the food good? Was there enough water? What would you change?",
      "wait": "Pack it on a real school or outing day."
     }
    ],
@@ -1510,7 +1778,7 @@
    "items": [
     {
      "t": "sort",
-     "p": "Colour the wet foods blue. Colour the dry foods brown.",
+     "p": "Colour the wet foods blue. Colour the dry foods brown. Wet foods drip when you squeeze them, and dry foods don't.",
      "cats": [
       "Wet: drips when squeezed",
       "Dry: crunchy, no drips"
@@ -1542,16 +1810,15 @@
       ]
      ],
      "a": "see items",
-     "why": "Cucumber, watermelon and orange are full of water, so they drip when squeezed. Biscuit, murmura and papad are dried or baked, so they hold almost no water.",
-     "art": "Six small pictures: a cucumber, a biscuit, a slice of watermelon, a heap of murmura, an orange and a papad."
+     "why": "Cucumber, watermelon and orange are full of water, so they drip. Biscuit, murmura and papad were baked, puffed or dried, so there is almost no water left in them.",
+     "art": "Six drawings to colour: a cucumber, a biscuit, a slice of watermelon, a heap of murmura, an orange and a papad."
     },
     {
      "t": "draw",
-     "p": "Draw the squeeze test. Draw the hanky, the glass, and what dripped out.",
+     "p": "Draw the squeeze test with a cucumber. Draw the hanky, the glass, and what came out.",
      "a": "A twisted hanky over a glass, with drops falling from it.",
-     "why": "A strong drawing shows the food inside the hanky and the drops falling into the glass.",
-     "how": "e1",
-     "art": "An empty box with a small glass drawn at the bottom."
+     "why": "A good drawing shows the food inside the hanky, and the drops falling into the glass.",
+     "how": "e1"
     },
     {
      "t": "mcq",
@@ -1562,13 +1829,13 @@
       "From the cooking pot"
      ],
      "a": 2,
-     "why": "The grains take in water as they cook in the pot. That is why they swell and go soft."
+     "why": "The dry grains take in water while they cook in the pot. That's why they swell and go soft."
     },
     {
      "t": "truefalse",
      "p": "A biscuit gives your body as much water as a cucumber.",
      "a": false,
-     "why": "False. A biscuit is baked until almost all the water is gone. A cucumber is mostly water."
+     "why": "False. Almost all the water in a biscuit was driven out in the oven, and a cucumber is mostly water."
     },
     {
      "t": "odd",
@@ -1580,38 +1847,38 @@
       "Orange"
      ],
      "a": 2,
-     "why": "Roasted chana has been heated until almost all the water left. The other three are full of juice."
+     "why": "Chana was roasted until almost all its water was gone. The other three are full of juice."
     },
     {
      "t": "write",
      "p": "Say it out loud, and a grown-up writes it: why do we need to drink more water on a hot day?",
      "lines": 2,
      "a": "On a hot day we sweat more, so more water leaves our body. We drink more to put it back.",
-     "why": "A strong answer says that water leaves the body as sweat, and that drinking puts it back."
+     "why": "A good answer says that water leaves the body as sweat, and that drinking puts it back."
     },
     {
      "t": "perspective",
-     "p": "The first person, a girl of 6 in Kochi, has just eaten two small pieces of watermelon. It is a hot afternoon. Her grandmother is with her.",
+     "p": "Anna is 6 and lives in Kochi. It is a hot afternoon, and she has just eaten two small pieces of watermelon. Her grandmother is with her.",
      "views": [
       {
-       "who": "The first person",
+       "who": "Anna",
        "says": "I don't need a drink of water now. The watermelon was full of water."
       },
       {
-       "who": "The first person's grandmother",
+       "who": "Anna's grandmother",
        "says": "The watermelon helped. But on a hot day you still need a proper drink of water."
       }
      ],
      "ask": "Who do you agree with? Why? Then say one thing the other person has right.",
      "lines": 3,
-     "a": "A strong answer picks a side with a reason. For example: 'Grandmother, because a hot day takes a lot of water out of you.' Then it is fair to the other side: The first person is right that the watermelon gave her water.",
-     "why": "Both are partly right. Watermelon really does give water. But a few pieces of fruit may not put back all the water lost on a hot day, and thirst tells you when you need more."
+     "a": "A good answer picks one and gives a reason. For example: 'Grandmother, because you lose a lot of water on a hot day.' Then it is fair to the other one: Anna is right that the watermelon gave her some water.",
+     "why": "Both are partly right. Watermelon does give you water, but two small pieces hold much less than a full tumbler, and on a hot day you lose a lot."
     },
     {
      "t": "label",
-     "p": "Here are the six foods from the squeeze test. Write W under each food that dripped. Write D under each food that stayed dry.",
+     "p": "Here are the six foods from the squeeze test. Write W in the box under each food that dripped. Write D in the box under each food that did not drip.",
      "a": "W under cucumber and watermelon. D under banana, cooked rice, biscuit and roasted chana.",
-     "why": "Cucumber and watermelon dripped. The others did not drip. Banana and rice left a small damp mark on paper, but they hardly dripped.",
+     "why": "Cucumber and watermelon drip. Banana and cooked rice have water inside too, and leave a damp mark on paper, but they hardly drip. If your own test came out differently, write what you saw.",
      "how": "e1",
      "art": "Six foods in a row with an empty box under each: cucumber, watermelon, banana, cooked rice, biscuit, roasted chana."
     },
@@ -1619,8 +1886,7 @@
      "t": "draw",
      "p": "Draw one thing you ate or drank today that had water in it.",
      "a": "Any food or drink with water, such as a cucumber, fruit, curd, buttermilk or rice.",
-     "why": "A strong drawing shows a real food or drink from today, and the child can say where the water is.",
-     "art": "An empty box with a small tumbler drawn at the corner."
+     "why": "A good drawing shows a real food or drink from today, and the child can say where the water is."
     },
     {
      "t": "mcq",
@@ -1631,7 +1897,7 @@
       "I need a sweet"
      ],
      "a": 1,
-     "why": "A dry mouth and wanting a drink is thirst. Thirst is the body asking for water."
+     "why": "A dry mouth and wanting a drink mean that you are thirsty. Your body is short of water."
     }
    ]
   },
@@ -1645,16 +1911,16 @@
      "t": "order",
      "p": "Put these in order, from the most water inside to the least: banana, biscuit, watermelon.",
      "items": [
+      "biscuit",
       "watermelon",
-      "banana",
-      "biscuit"
+      "banana"
      ],
      "a": [
       "watermelon",
       "banana",
       "biscuit"
      ],
-     "why": "Watermelon is more than 90 parts water out of 100. Banana is about three-quarters water. A biscuit has almost none."
+     "why": "More than 90 parts out of every 100 in a watermelon are water. In a banana it's about 75, and in a biscuit only a few."
     },
     {
      "t": "mcq",
@@ -1665,39 +1931,39 @@
       "Nowhere at all"
      ],
      "a": 1,
-     "why": "Heat and moving air carry water away from the slices into the air. The water goes as vapour, which is water in bits too small to see. This is how foods like papad are dried too."
+     "why": "The heat of the sun and the moving air took the water out of the slices and into the air. It goes in bits too small to see. Papad is dried in the same way."
     },
     {
      "t": "write",
      "p": "Say it out loud, and a grown-up writes it: your body needs food and it needs water. Why is food alone not enough?",
      "lines": 2,
-     "a": "Food helps me grow and move, but my body also loses water all day. Dry food does not put that water back.",
-     "why": "A strong answer says that the body loses water all the time, and that many foods do not give enough water to replace it."
+     "a": "Food helps me grow and move, but my body also loses water all day. Dry food doesn't put that water back.",
+     "why": "A good answer says that the body loses water all the time, and that many foods don't have enough water to put it back."
     },
     {
      "t": "perspective",
-     "p": "Two sisters in Bhubaneswar, Lipi aged 7 and the first person aged 5, are at dinner. There is karela on the table.",
+     "p": "Lipi is 7 and her sister Mili is 5. They live in Bhubaneswar. They are at dinner, and there is karela on the table.",
      "views": [
       {
-       "who": "The first person",
+       "who": "Mili",
        "says": "I will never like karela. It is too bitter."
       },
       {
        "who": "Lipi",
-       "says": "I didn't like it either. Then I tasted a little bit lots of times. Now it is fine."
+       "says": "I didn't like it either. Then I tasted a little bit lots of times. Now it's fine."
       }
      ],
      "ask": "Who do you agree with? Why? Then say one thing the other sister has right.",
      "lines": 3,
-     "a": "A strong answer picks a side with a reason. For example: 'Lipi, because tasting many times helps people like a food.' Then it is fair to the other side: The first person is right that karela is very bitter, and some people never like it.",
-     "why": "Scientists found that many children come to like a food after tasting it many times. But tongues differ, and some people keep disliking a food. Both views have some truth."
+     "a": "A good answer picks one and gives a reason. For example: 'Lipi, because tasting many times helps people like a food.' Then it is fair to the other sister: Mili is right that karela is very bitter, and some people never like it.",
+     "why": "Scientists found that many children come to like a food after tasting it many times. But tongues are different, and some people go on disliking a food. So both sisters may be right about themselves."
     },
     {
      "t": "sort",
-     "p": "Some foods got their water from the plant. Some got it in the cooking pot. Sort them.",
+     "p": "Some foods got their water from the plant they grew on. Some got it in the kitchen, when dry grains were soaked or cooked in water. Sort them.",
      "cats": [
       "Water from the plant",
-      "Water from the cooking pot"
+      "Water from the kitchen"
      ],
      "items": [
       [
@@ -1706,7 +1972,7 @@
       ],
       [
        "cooked rice",
-       "Water from the cooking pot"
+       "Water from the kitchen"
       ],
       [
        "orange",
@@ -1714,7 +1980,7 @@
       ],
       [
        "idli",
-       "Water from the cooking pot"
+       "Water from the kitchen"
       ],
       [
        "coconut water",
@@ -1722,40 +1988,39 @@
       ],
       [
        "dal",
-       "Water from the cooking pot"
+       "Water from the kitchen"
       ]
      ],
      "a": "see items",
-     "why": "Cucumber, orange and coconut water held water when they grew. Rice, dal and idli batter are made from dry grains, and take in water when they are soaked and cooked.",
-     "art": "Six small pictures: a cucumber, a bowl of rice, an orange, an idli, a coconut with a straw, and a bowl of dal."
+     "why": "Cucumbers, oranges and coconuts already have their water when they are picked. Rice, dal and idli are made from dry grains, which take in water when people soak and cook them."
     },
     {
      "t": "count",
      "p": "You drew a drop each time you drank water. You drew 2 drops in the morning, 1 at lunch and 2 after playing. How many drops is that?",
      "a": 5,
-     "why": "2 and 1 make 3. 3 and 2 more make 5 drops.",
+     "why": "2 and 1 make 3. Then 2 more make 5 drops.",
      "how": "a3",
-     "art": "A chart with a tumbler at the top and five blue drops in three groups."
+     "art": "A water chart with 2 drops for the morning, 1 for lunch and 2 after playing."
     },
     {
      "t": "label",
-     "p": "Here is a picture of a child. Draw an arrow at each place where water leaves the body.",
-     "a": "An arrow at the skin, for sweat. An arrow at the mouth and nose, for breath. Going to the toilet is a third way.",
-     "why": "Water leaves the body as sweat through the skin, as water in the breath, and as wee.",
+     "p": "Here is a picture of a child. Draw an arrow at two places where water leaves the body.",
+     "a": "Any two of these: an arrow from the skin, for sweat. An arrow from the mouth or nose, for breath. An arrow from between the legs, for wee.",
+     "why": "Water leaves the body as sweat through the skin, in the breath, and as wee.",
      "art": "An outline of a child standing, with space around for arrows."
     },
     {
      "t": "draw",
-     "p": "Draw where the water in a cucumber came from, before the plant drank the water.",
-     "a": "Rain falling on the ground, soaking into the soil, and going up the roots of the cucumber plant.",
-     "why": "A strong drawing shows rain, soil, roots and the cucumber, in that order.",
-     "art": "An empty box with a cucumber plant drawn at the right-hand side."
+     "p": "Here is a cucumber plant. Draw where the water came from before the plant took it in. Then draw arrows to show how it got to the cucumber.",
+     "a": "Rain falling on the ground, soaking into the soil, going into the roots, up the stem and into the cucumber.",
+     "why": "A good drawing shows rain, soil, roots, stem and cucumber, with the arrows in that order.",
+     "art": "A cucumber plant with roots in the soil and a cucumber on the stem, and empty space above."
     },
     {
      "t": "truefalse",
      "p": "Cooked rice has water inside it.",
      "a": true,
-     "why": "True. The grains took in water in the cooking pot, and that is why they are soft."
+     "why": "True. The dry grains took in water in the pot, and that is why cooked rice is soft."
     },
     {
      "t": "mcq",
@@ -1766,27 +2031,19 @@
       "A packet of fruit juice"
      ],
      "a": 1,
-     "why": "Plain water has no sugar. Rose milk has sugar stirred in, and most packet juices have sugar added or are naturally very sweet."
+     "why": "Plain water has no sugar at all. Rose milk has sugar stirred in, and packet juice is very sweet, often with extra sugar added."
     },
     {
      "t": "write",
      "p": "Say it out loud, and a grown-up writes it: name one food your family eats that a friend's family may not eat, and say what it gives your body.",
      "lines": 2,
-     "a": "For example: my family eats ragi mudde with drumstick sambar, and my friend's family eats idli. Ragi gives my body energy and calcium.",
-     "why": "A strong answer names a real food and says what it gives the body. Foods differ between families, and many of them can keep us healthy."
+     "a": "For example: my family eats ragi mudde with drumstick sambar, and my friend's family eats idli. Ragi gives my body energy, and something that helps my bones get hard.",
+     "why": "A good answer names a real food and says one thing it does for the body. Families eat different foods, and many different meals can keep people healthy."
     }
    ]
   }
  ],
  "videos": [
-  {
-   "title": "A slow-motion or close-up video of water inside a cucumber or watermelon",
-   "channel": "",
-   "youtube": "jw2Pzrm-F2A",
-   "mins": 2,
-   "why": "Shows how juicy plant foods hold water in tiny cells.",
-   "check": "Found by YouTube search: Cucumber in Water | Slo Mo, Ryan Woods Title checked automatically; a parent may still preview it."
-  },
   {
    "title": "Why do we get thirsty? A short explainer for children",
    "channel": "It's AumSum Time",
@@ -1814,7 +2071,7 @@
     "To grow, move and mend"
    ],
    "a": 2,
-   "why": "Food gives your body what it needs to grow, move and mend itself. Fullness and taste are part of eating, but they are not why your body needs food.",
+   "why": "Your body builds new parts from food, mends itself with it, and gets its energy from it. Food does fill your tummy and it can taste good, but your body needs it for these three jobs.",
    "outcome": 0
   },
   {
@@ -1826,19 +2083,19 @@
     "Through your nails"
    ],
    "a": 0,
-   "why": "Water leaves as sweat through your skin, in your breath, and when you go to the toilet.",
+   "why": "Water leaves your body as sweat through your skin, in your breath and as wee.",
    "outcome": 1
   },
   {
    "t": "mcq",
-   "p": "A biscuit stays dry when you squeeze it. Why?",
+   "p": "A biscuit gives no water when you squeeze it. Why is it so dry?",
    "opts": [
-    "The hanky soaked up the water",
+    "It was made without any water",
     "It is baked until almost all the water is gone",
     "It was not squeezed hard enough"
    ],
    "a": 1,
-   "why": "Baking drives the water out of a biscuit. That is what makes it crunchy.",
+   "why": "In the hot oven, the water in the dough goes off into the air. That's why a biscuit is dry and crunchy.",
    "outcome": 2,
    "how": "e1"
   },
@@ -1851,7 +2108,7 @@
     "Just after waking up from a nap in a cool room"
    ],
    "a": 0,
-   "why": "On a hot day, and when you run about, you sweat more. So more water leaves your body.",
+   "why": "On a hot day, and when you run about, you sweat more. So more water leaves your body and you need to put more back.",
    "outcome": 1
   },
   {
@@ -1863,7 +2120,7 @@
     "Tasting a little many times, without being pushed"
    ],
    "a": 2,
-   "why": "Many children come to like a food after tasting it many times. Pushing them to eat it can make them like it less.",
+   "why": "Many children come to like a food after tasting a little of it many times. Being pushed to eat it can make them like it less.",
    "outcome": 3
   },
   {
@@ -1875,33 +2132,33 @@
     "Water"
    ],
    "a": 0,
-   "why": "The bacteria in your mouth feed on sugar and make acid. The acid can make holes in teeth over time.",
+   "why": "Some of the bacteria in your mouth eat the sugar and make acid. If that happens many times a day, the acid can make holes in your teeth.",
    "outcome": 4
   },
   {
    "t": "truefalse",
    "p": "Some of the water your body needs comes inside your food.",
    "a": true,
-   "why": "True. Watery foods like cucumber, fruit, curd and cooked rice all give your body water.",
+   "why": "True. Cucumber, fruit, curd and cooked rice all give your body some water. You still need to drink as well.",
    "outcome": 2
   },
   {
    "t": "truefalse",
    "p": "Eating many kinds of food, with plenty of vegetables and fruit, helps keep your body healthy.",
    "a": true,
-   "why": "True. Different foods help your body in different ways, so a mix of many kinds works best.",
+   "why": "True. Different foods do different jobs in your body, so a mix of many kinds works best.",
    "outcome": 0
   },
   {
    "t": "mcq",
-   "p": "You guess that a banana is dry. Then a banana makes a damp mark on paper. What should you say?",
+   "p": "You guess that a banana is dry inside. Then a piece of banana leaves a damp mark on paper. What should you say?",
    "opts": [
     "The test is broken.",
     "Bananas are dry, whatever the test shows.",
     "My guess was wrong. The banana has some water inside."
    ],
    "a": 2,
-   "why": "A good scientist changes their idea when the test shows something new. The damp mark showed the banana has water.",
+   "why": "The damp mark shows that there is water in the banana. When a test shows you something new, you change your idea.",
    "outcome": 5,
    "how": "e1"
   },
@@ -1914,7 +2171,7 @@
     "Eat a biscuit"
    ],
    "a": 1,
-   "why": "Thirst is your body asking for water. A biscuit has almost no water in it.",
+   "why": "You feel thirsty because your body is short of water. A biscuit has almost no water in it.",
    "outcome": 1
   },
   {
@@ -1926,15 +2183,15 @@
     "Healthy food is the same in every family"
    ],
    "a": 1,
-   "why": "Families in different places eat different foods, and a healthy meal can look very different. What matters is that the food gives many kinds of food.",
+   "why": "A healthy meal can look very different from family to family. Rice and fish curry, or roti and dal, can both give many kinds of food.",
    "outcome": 0
   }
  ],
  "applications": [
-  "Families keep drinking water in clay pots in summer. A little water seeps through the clay to the outside. When that water dries off, it takes heat with it, so the water inside stays cool.",
-  "Doctors give water with a little salt and sugar to people who have lost a lot of water from a tummy upset.",
-  "Farmers and cooks know which vegetables keep well and which wilt fast, because of how much water they hold.",
-  "Dentists teach children to rinse their mouths after sweets, to wash the sugar off their teeth."
+  "Many families keep drinking water in a clay pot in summer. A little water comes through the clay to the outside and dries into the air. As it dries it takes heat away, so the water inside stays cool.",
+  "When someone has loose motions or keeps being sick, they lose a lot of water and salt. Doctors and health workers give them ORS, a powder of salts and sugar mixed in clean water, to put both back.",
+  "Farmers and shopkeepers know that spinach goes limp in a day while potatoes keep for weeks. Thin leaves lose their water quickly, so the seller sprinkles water on them.",
+  "Dentists ask children to drink water after something sweet, because it washes some of the sugar off their teeth."
  ],
  "spotted": [
   {
@@ -1942,11 +2199,11 @@
    "art": "A vendor's tray of cucumber slices sprinkled with red chilli powder at a railway platform."
   },
   {
-   "text": "Tender coconut sellers at the roadside, cutting open green coconuts full of coconut water.",
+   "text": "Tender coconut sellers at the roadside, cutting open green coconuts that are full of water.",
    "art": "A roadside cart heaped with green tender coconuts, and a seller cutting the top off one."
   },
   {
-   "text": "Buttermilk given out free at street stalls in summer.",
+   "text": "Buttermilk, or a sharbat, given out free at street stalls in summer, so that people who pass by in the heat can drink.",
    "art": "A street stall with a big clay pot of buttermilk and steel tumblers lined up in a row."
   },
   {
@@ -1954,28 +2211,28 @@
    "art": "A handcart piled with dark green watermelons, with one cut open to show the red inside."
   },
   {
-   "text": "A clay matka or paanai of drinking water in a kitchen corner, with a tumbler on top.",
+   "text": "A clay pot of drinking water in a kitchen corner (a matka or a paanai), with a tumbler on top.",
    "art": "A round clay pot on a stand in a kitchen corner, with a steel tumbler upside down on its lid."
   }
  ],
  "open_questions": [
   {
-   "q": "How does thirst go away so quickly when we drink?",
-   "why_open": "Thirst fades within a minute of drinking, before the water has reached the blood. Scientists studying mice have found brain cells that quieten as soon as water is swallowed. How exactly the body knows that water is on its way is still being worked out."
+   "q": "Why does thirst go away so quickly when we drink?",
+   "why_open": "You stop feeling thirsty within about a minute, long before the water has got into your blood. Scientists who study mice found brain cells that go quiet as soon as the mouse starts to swallow. How the body knows that water is on the way is still being worked out."
   },
   {
    "q": "Why do some people love a taste that others cannot stand?",
-   "why_open": "Genes, family meals and how often we taste a food all play a part. Nobody knows yet how much each one matters."
+   "why_open": "What we were born with, what our family cooks and how often we have tasted a food all matter. Nobody knows yet how much each of them counts."
   },
   {
-   "q": "What does thirst feel like to other living beings, such as a crow, an ant or a plant?",
-   "why_open": "Every living being needs water, and senses when they are short of it. A drooping plant and a panting crow are both showing that they need water. What it feels like from the inside, nobody knows."
+   "q": "What does thirst feel like to a crow, an ant or a plant?",
+   "why_open": "All of them need water, and all of them change what they do when they are short of it. A crow opens their beak, and a plant's leaves hang down. But we can only see that from the outside, and nobody knows what they feel, if a plant feels anything at all."
   }
  ],
  "ask_kids": [
-  "Which food on your plate today has the most water inside?",
-  "When did you last feel thirsty? What were you doing?",
-  "Is there a food you did not like before, but like now?",
+  "Which food on your plate today do you think has the most water inside?",
+  "When did you last feel thirsty? What had you been doing?",
+  "Is there a food you didn't like before, but like now?",
   "Where do you think the water in a watermelon came from?",
   "Why do we need to drink more on a hot day than on a cool day?"
  ],
@@ -1985,8 +2242,8 @@
    "a": "She saw the salad dressing!"
   },
   {
-   "j": "What do you call a sad strawberry?",
-   "a": "A blueberry!"
+   "j": "Why did nobody believe the papad?",
+   "a": "The story kept falling to pieces!"
   },
   {
    "j": "Why did the orange stop rolling?",
@@ -2005,50 +2262,50 @@
    "a": "He couldn't ketchup!"
   },
   {
-   "j": "What do clouds wear under their raincoats?",
-   "a": "Thunderwear!"
+   "j": "What did the curd say to the milk?",
+   "a": "Stay warm tonight, and you'll be set by morning!"
   },
   {
-   "j": "Why did the cow go to space?",
-   "a": "To see the Milky Way!"
+   "j": "Why did the dal go for a long swim before lunch?",
+   "a": "To soften up!"
   }
  ],
  "maths": [
   {
-   "problem": "In the squeeze test, 6 foods were tested. 2 foods dripped water. How many did not drip?",
+   "problem": "Meera squeezed 6 foods in a hanky. 2 of them dripped. How many did not drip?",
    "answer": "4 foods did not drip.",
-   "explain": "Start with 6 foods. Take away the 2 that dripped. 4 are left. Those 4 were damp or dry.",
+   "explain": "Start with 6 foods and take away the 2 that dripped. 4 are left.",
    "math_unit": "math.addition-subtraction.word-problems.L1",
    "how": "e1",
    "context": "This is about the squeeze test, where you squeezed six foods in a hanky.",
-   "why_maths": "Counting how many foods dripped and how many did not shows how many of our foods are juicy."
+   "why_maths": "When you know how many dripped and how many didn't, you can compare the two groups."
   },
   {
    "problem": "You drank 3 tumblers of water on a cool day and 6 tumblers on a hot day. On which day did you drink more? How many more?",
    "answer": "The hot day. You drank 3 more tumblers.",
-   "explain": "6 is more than 3. Count on from 3 to 6: 4, 5, 6. That is 3 more. On hot days we sweat more, so we drink more.",
+   "explain": "6 is more than 3. Count on from 3 to 6: 4, 5, 6. That's 3 more. People sweat more on hot days, so they need to drink more.",
    "math_unit": "math.number-sense.comparing-ordering.L1",
    "how": "a3",
-   "context": "This is about the water tumbler chart, where you draw a drop for each drink.",
-   "why_maths": "Comparing the two days shows that the weather changes how much water a body needs."
+   "context": "This is like your water chart, where you draw a drop for each drink.",
+   "why_maths": "Comparing two days shows how much the weather changes what your body needs."
   },
   {
    "problem": "In the Wet, Damp or Dry game, there are 8 cards in the Wet basket, 4 in Damp and 6 in Dry. Which basket has the most cards?",
    "answer": "The Wet basket, with 8 cards.",
-   "explain": "8 is more than 6, and 6 is more than 4. So Wet has the most, then Dry, then Damp.",
+   "explain": "8 is more than 6, and 6 is more than 4. So Wet has the most, then Dry, and Damp has the fewest.",
    "math_unit": "math.data.sorting-and-tallies.L1",
    "how": "g1",
    "context": "This is about the Wet, Damp or Dry sorting game.",
-   "why_maths": "Counting the cards in each basket shows which basket got the most foods."
+   "why_maths": "Counting tells you which group is biggest, even when the piles look nearly the same."
   },
   {
-   "problem": "In Ten Tiny Tastes, you drew a frown on days 1 to 4, a flat face on days 5 to 8, and a smile on days 9 and 10. Which faces did you draw most often?",
-   "answer": "The frown and the flat face, 4 times each. The smile came 2 times.",
-   "explain": "Days 1, 2, 3, 4 make 4 frowns. Days 5, 6, 7, 8 make 4 flat faces. Days 9 and 10 make 2 smiles. The faces changed as the tastes went on.",
+   "problem": "Ravi did Ten Tiny Tastes. He said 'yuck' on days 1 to 4, 'okay' on days 5 to 8, and 'nice' on days 9 and 10. Which words did he say most often?",
+   "answer": "'Yuck' and 'okay', 4 times each. He said 'nice' 2 times.",
+   "explain": "Days 1, 2, 3 and 4 make 4 yucks. Days 5, 6, 7 and 8 make 4 okays. Days 9 and 10 make 2 nices. Ravi is made up, and your own ten words may be quite different.",
    "math_unit": "math.data.sorting-and-tallies.L1",
    "how": "p1",
    "context": "This is about the Ten Tiny Tastes project, where you taste a tiny bit of one food for ten days.",
-   "why_maths": "Counting each kind of face shows whether a taste changed over the ten days."
+   "why_maths": "Counting each word shows whether someone's taste changed over the ten days."
   }
  ],
  "song": {
@@ -2068,7 +2325,7 @@
    "url": "",
    "kind": "place",
    "where": "Mysuru",
-   "why": "An old covered market with heaps of fruit, vegetables, flowers and spices. Count the watery fruits."
+   "why": "An old covered market with heaps of fruit, vegetables, flowers and spices. Look for the fruits with the most water in them."
   },
   {
    "title": "Mahatma Jyotiba Phule Market (Crawford Market)",
@@ -2088,32 +2345,31 @@
  "buy": [
   {
    "id": "b-whole-seeds-for-sprouting--m",
-   "item": "Whole seeds for sprouting (moong, chana or beans)",
+   "item": "Split yellow moong dal",
    "kind": "material",
-   "why": "Used in The Squeeze Test: which foods have water inside?, Make Kosambari: a crunchy salad from Karnataka. Less than ₹20. Use whole seeds from the grocery shop, never split dal.",
-   "url": "https://www.amazon.in/s?k=whole+moong+dal",
+   "why": "For Make Kosambari. Half a small cup is enough, and most kitchens already have it.",
+   "url": "https://www.amazon.in/s?k=split+yellow+moong+dal",
    "used_in": [
-    "e1",
     "a2"
    ],
-   "plan": "Get it before The Squeeze Test: which foods have water inside?."
+   "plan": "Get it before Make Kosambari."
   },
   {
    "id": "b-a-roll-of-kitchen-tissue",
    "item": "A roll of kitchen tissue",
    "kind": "material",
-   "why": "Used in The Squeeze Test: which foods have water inside?. About ₹30 to ₹60. Newspaper cut into strips also works.",
+   "why": "For The Squeeze Test. About ₹30 to ₹60. Old newspaper works too.",
    "url": "https://www.amazon.in/s?k=kitchen+tissue+roll",
    "used_in": [
     "e1"
    ],
-   "plan": "Get it before The Squeeze Test: which foods have water inside?."
+   "plan": "Get it before you do the experiment."
   },
   {
    "id": "b-printing",
    "item": "Printed pages for the game cards and the worksheets",
    "kind": "material",
-   "why": "The game pieces and the worksheets are meant to be printed. A copy shop charges about ₹1 to ₹2 a page. Plain paper is fine.",
+   "why": "The game cards and the worksheets are easier to use on paper. A copy shop charges about ₹1 to ₹2 a page, and plain paper is fine.",
    "url": "",
    "used_in": [
     "g1",
@@ -2131,11 +2387,11 @@
   },
   {
    "q": "Name one way water leaves your body.",
-   "a": "Sweat, breath, or going to the toilet."
+   "a": "As sweat, in your breath, or as wee."
   },
   {
    "q": "What is your body telling you when you feel thirsty?",
-   "a": "It needs water."
+   "a": "That it is short of water, so drink some."
   },
   {
    "q": "Do you need more water on a hot day or a cool day?",
@@ -2143,11 +2399,11 @@
   },
   {
    "q": "Can you learn to like a food you didn't like before?",
-   "a": "Often, yes, by tasting a little many times."
+   "a": "Often, yes, by tasting a little of it many times."
   },
   {
    "q": "What do the bacteria in your mouth make from sugar?",
-   "a": "An acid that can harm your teeth."
+   "a": "Acid, which can make holes in your teeth."
   }
  ],
  "plan": {
@@ -2217,23 +2473,23 @@
   ]
  },
  "roots": {
-  "context": "In the Squeeze Test, water dripped out of a cucumber, and we found that some foods are mostly water. Now we ask what that tells us about our bodies, and about the world.",
+  "context": "In the Squeeze Test, water came out of some foods and not out of others. What does that tell us about our bodies, and about the world we live in?",
   "deep_truth": {
-   "truth": "In the Squeeze Test, cucumber and watermelon dripped water when you squeezed them in a hanky, but the biscuit stayed dry. That water was inside the food all along. So eating a cucumber also gives your body a drink. Some of the water you need each day comes inside your food.",
-   "habit": "We think of food and drink as two separate things. But a cucumber is mostly water, so eating a cucumber is partly drinking too.",
-   "evidence": "In the squeeze test, cucumber and watermelon dripped water into the glass and made big wet marks on paper, while the biscuit and roasted chana gave no water at all."
+   "truth": "In the Squeeze Test, water dripped out of the cucumber and the watermelon when you squeezed them, and the biscuit stayed dry. That water had been inside the food all along. So when you eat a cucumber, you are also getting a drink, and some of the water you need each day comes to you in this way.",
+   "habit": "We think of eating and drinking as two different things, because one comes on a plate and the other in a tumbler. But a cucumber is mostly water, so eating one is partly drinking.",
+   "evidence": "The cucumber and the watermelon dripped into the glass and made big wet marks on the paper. The biscuit and the roasted chana gave no water at all."
   },
   "three": {
-   "who_am_i": "More than half of your body is water. That water came in through your drinks and your food.",
-   "what_is_life": "Every living being needs water. The cucumber plant drank water through their roots and kept it in their fruit.",
-   "what_is_this_world": "The same water goes round and round: rain, the soil, a plant, a cucumber, you, the air, and rain again."
+   "who_am_i": "More than half of your body is water, and all of it came in through what you drank and what you ate.",
+   "what_is_life": "Every living being we know of needs water. The cucumber plant takes in water through the roots, a dog laps up water from a bowl, and you drink from a tumbler.",
+   "what_is_this_world": "The same water keeps going round. It falls as rain, goes into the soil, into a plant, into you, out into the air, and one day it falls as rain again."
   },
-  "thread": "The water in a cucumber was rain once. The rain soaked into the soil. Then a cucumber plant stored that water in their fruit. You eat the cucumber, and the water becomes part of you. Then it leaves you in your sweat and breath, and rises to make clouds again.",
+  "thread": "The water in your cucumber was once rain. It went into the soil, and the cucumber plant took it in and kept it in the fruit. You eat the cucumber, and for a while that water is part of you. Then it leaves in your sweat and your breath and goes into the air, and some day it may be in a cloud again.",
   "teachings": [
    {
     "source": "Taittiriya Upanishad 3.2",
-    "teaching": "The sage Bhrigu thought hard about where living beings come from. He understood that living beings are born from food, live by food, and go back into food.",
-    "link": "Your body is built from what you eat and drink. Even the water in you came in through your food and your tumbler.",
+    "teaching": "A young man called Bhrigu wanted to know where living beings come from. He thought about it for a long time and understood that they are born from food, that they live by food, and that in the end they go back into food.",
+    "link": "Your body is built from what you eat and drink. After any living being dies, their body becomes food for the soil, and plants grow from that.",
     "verse": [
      "अन्नं ब्रह्मेति व्यजानात्",
      "अन्नाद्ध्येव खल्विमानि भूतानि जायन्ते",
@@ -2244,8 +2500,8 @@
    },
    {
     "source": "Thirukkural 12, by Thiruvalluvar",
-    "teaching": "Rain grows the food that people eat. Rain is also a drink for them.",
-    "link": "Rain grew the cucumber, and the water that drips from it is that rain.",
+    "teaching": "Rain grows the food that people eat, and rain is also what they drink.",
+    "link": "The cucumber grew because of rain, and the water inside it was rain as well. So you get the rain twice over, as food and as a drink.",
     "verse": [
      "துப்பார்க்குத் துப்பாய துப்பாக்கித் துப்பார்க்குத்",
      "துப்பாய தூஉம் மழை."
@@ -2255,23 +2511,23 @@
   ],
   "science": [
    {
-    "text": "A cucumber is about 95 parts water out of 100. The water is held in tiny living cells, and it keeps the cucumber firm and crisp.",
+    "text": "About 95 parts out of every 100 in a cucumber are water. It is held in tiny living cells, and it is what makes the cucumber firm and crisp.",
     "status": "settled"
    },
    {
-    "text": "When your body is short of water, a small part of your brain senses it and makes you feel thirsty. Exactly how thirst switches off so fast when you drink is still being studied.",
+    "text": "When your body is short of water, a small part of your brain senses it and you feel thirsty. How thirst switches off so fast when you drink is still being studied.",
     "status": "open"
    }
   ],
   "other_view": {
    "who": "Many doctors and nutrition scientists",
-   "view": "Some doctors say a thirsty child should drink water first. A few slices of cucumber or watermelon hold much less water than a tumbler does."
+   "view": "A thirsty child should have water first. A few slices of cucumber or watermelon hold much less water than a full tumbler, so food alone is not enough on a hot day."
   },
   "practice": {
    "title": "One slow bite",
    "mins": 3,
-   "say": "Take one slice of cucumber. Hold it and feel how cool it is. Now take one small bite, and chew very slowly. Feel the water come out on your tongue. Close your eyes. This water was rain once. Then a cucumber plant drank this water. Now the water is becoming part of you.",
-   "kid": "Hold a cucumber slice. Feel how cool it is. Take one slow bite. Feel the water on your tongue. That water was rain once. Now it is part of you."
+   "say": "Take one slice of cucumber and hold it. Feel how cool it is. Now take one small bite and chew it very slowly, and notice the water coming out on your tongue. You can close your eyes if you like. This water was rain once, and then it was in a cucumber plant. Now you are swallowing it, and it is going to be part of you.",
+   "kid": "Hold a slice of cucumber and feel how cool it is. Take one small bite and chew it very slowly. Can you feel the water coming out on your tongue? That water was rain once, and soon it will be part of you."
   },
   "ask": [
    "When you eat a cucumber, are you eating or drinking?",
@@ -2281,11 +2537,11 @@
   "art": "A child with eyes closed, taking a slow bite of a cucumber slice, with a faint picture of rain clouds and a cucumber vine behind them."
  },
  "how_we_found_out": {
-  "context": "Can a child learn to like a food? This card tells the true story of a scientist who found out.",
-  "story": "For a long time, many grown-ups thought that a child who pushed away a new food simply did not like it, and never would. Others thought the answer was to make the child eat it. Leann Birch, an American scientist, decided to test these ideas. She studied how small children learn to eat, first at the University of Illinois and, from 1992, at Penn State University. In one study, she and David Marlin gave two-year-olds small tastes of foods that were new to them. Some foods were offered only a few times, and others many times. The more often a child had tasted a food, the more they came to like it. Birch also found that pushing children to eat a food could make them like it less. So the old idea was wrong. A first 'no' is often not a forever 'no'. Liking a food is something a child learns, one small taste at a time. Leann Birch died in 2019. Parents and doctors around the world still use what she found.",
+  "context": "Can a child learn to like a food? This is the true story of a scientist who tested it.",
+  "story": "Picture a two-year-old who turns their head away from a spoon. For a long time, many grown-ups thought that was the end of it, and that this child would never like that food. Others thought the child should be made to eat it.\n\nLeann Birch, a scientist in America who studied how small children learn to eat, wanted to check. With David Marlin, she gave two-year-olds little tastes of foods they had never had before. Some of the foods were offered only a few times, and others many times. Then the children got to choose. The foods they picked most were the ones they had tasted most often.\n\nIn later studies she and others looked at what happens when children are pushed or given a prize to eat something. Often they ended up liking it less.\n\nSo when you say no to a food the first time, that may not be your answer for ever. Leann Birch went on studying how children eat until the end of her life. She died in 2019, and doctors and parents still use what she found.",
   "who": "Leann Birch, an American scientist who studied how children learn to eat, with David Marlin",
   "when": "Her first tasting study with David Marlin was published in 1982. She went on studying children's eating until her death in 2019.",
-  "wrong_idea": "People thought that a child who dislikes a new food will always dislike it, or that making a child eat a food will make them like it. Birch showed that liking grows with many small tastes, and that pressure can make a child like a food less.",
+  "wrong_idea": "People thought that a child who doesn't like a new food will never like it, or that making a child eat a food will teach them to like it.",
   "art": "A woman scientist kneeling at a low table with a small child, offering a tiny spoonful from one of several little bowls, with a notebook beside her."
  },
  "playtest": "Walked through every card, game and experiment as a parent and a Class 1 child would, in a city flat. Fixed the squeeze test so the paper test and the squeeze test use the same mashed food, the napkin count is explained, and the hanky is tightly woven. Made the sorting game end clearly with ticks and baskets that match the maths question, gave the bean game a spare heap and a rule for skipped cards, made the feely bag and day-one taste steps match their minutes and schedules, shortened the story and the explanation cards, removed repeated worksheet questions (sweets, sugar, 8 glasses), gave the jokes she/he instead of it, renamed a repeated name. The three videos still have no checked link, so they stay marked to find; I did not invent any.",
@@ -2301,42 +2557,42 @@
    [
     "Every person needs to drink water every day.",
     true,
-    "Your body loses water all day, so you must put some back."
+    "Water leaves your body all day, so you have to put some back."
    ],
    [
     "Only drinks have water in them.",
     false,
-    "Foods like cucumber and watermelon are mostly water."
+    "Foods have water in them too, and some fruits and vegetables are mostly water."
    ],
    [
     "A biscuit is full of water.",
     false,
-    "A biscuit is dry, so nothing comes out when you squeeze it."
+    "The water was driven out in the hot oven."
    ],
    [
     "A cucumber has a lot of water inside it.",
     true,
-    "When you squeeze it, drops of water come out."
+    "About 95 parts out of every 100 are water."
    ],
    [
     "Sweat is water that comes out of your skin.",
     true,
-    "It helps your body cool down when you are hot."
+    "When it dries off your skin, it cools you down."
    ],
    [
     "Everyone needs exactly the same amount of water each day.",
     false,
-    "A bigger body, a hot day or lots of running means you need more."
+    "It depends on your size, the weather and how much you run about."
    ],
    [
     "Sweets make children wild and jumpy.",
     false,
-    "Careful tests found that sugar did not change how children behaved."
+    "Careful tests found that children behaved the same with sugar and without."
    ],
    [
     "You may start to like a new food after you taste it a few times.",
     true,
-    "Liking can be learned, one small taste at a time."
+    "Liking a food can be learned, one small taste at a time."
    ],
    [
     "If you do not like a food once, you will never like it.",
@@ -2346,7 +2602,7 @@
    [
     "Eating many kinds of food helps keep your body healthy.",
     true,
-    "Different foods give your body different things it needs."
+    "Different foods do different jobs in your body."
    ]
   ],
   "odd": [
@@ -2358,7 +2614,7 @@
      "Biscuit"
     ],
     "Biscuit",
-    "Cucumber, watermelon and orange are full of water. A biscuit is dry."
+    "A cucumber, a watermelon and an orange have lots of water inside. A biscuit has almost none."
    ],
    [
     [
@@ -2368,7 +2624,7 @@
      "Stone"
     ],
     "Stone",
-    "Plants, cows and children are alive and need water. A stone is not alive."
+    "Plants, cows and children are alive and need water. A stone isn't alive."
    ],
    [
     [
@@ -2378,7 +2634,7 @@
      "Sitting in a cool room"
     ],
     "Sitting in a cool room",
-    "The first three make your body lose water and feel thirsty. A cool room does not."
+    "The other three make you sweat, so you lose more water."
    ],
    [
     [
@@ -2388,7 +2644,7 @@
      "Brushing teeth"
     ],
     "Brushing teeth",
-    "The first three leave sugar on teeth, and sugar can make holes in them. Brushing cleans the sugar off."
+    "The other three leave sugar on your teeth. Brushing cleans it off."
    ],
    [
     [
@@ -2398,7 +2654,7 @@
      "Being forced to eat it"
     ],
     "Being forced to eat it",
-    "The first three help you learn to like a food. Pushing you does not."
+    "The other three can help you learn to like a food. Being forced usually doesn't."
    ]
   ]
  }

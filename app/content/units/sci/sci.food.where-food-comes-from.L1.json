@@ -3,53 +3,54 @@
  "title": "Where food comes from: food from plants and food from animals",
  "level": 1,
  "summary": {
-  "text": "A mango tree never eats, yet it grows big and makes mangoes. How? In this lesson you will sort your lunch into food from plants and food from animals, and turn thin sugar water thick to see how bees make honey from nectar.",
+  "text": "A mango tree never sits down to eat, yet the tree grows big and makes mangoes. You have to eat every day. In this lesson you find out why, and you sort your own lunch into food from plants and food from animals. You also leave two drops of sugar water on plates overnight, to find out how bees make honey.",
   "art": "A mango tree in sunshine on one side, and a child eating idli with a cup of milk and a spoon of honey on the other, with small drawings of a cow, a hen and a bee."
  },
  "intro": {
-  "hook": "A cow eats grass for most of the day. A crow hunts for scraps. You eat breakfast, lunch and dinner. But the mango tree outside never eats anything at all. The tree still grows tall and makes mangoes every year. Why do you and the cow have to eat, when the mango tree does not?",
+  "hook": "A cow eats grass for most of the day. A crow flies around looking for scraps of roti, and you eat breakfast, lunch and dinner. But look at a mango tree. Nobody gives the tree lunch, and the tree never goes anywhere to find some. Still, the tree grows taller every year and makes big sweet mangoes. Why do you and the cow have to eat, when the mango tree does not?",
   "again": "Why do you and a cow have to eat, when a mango tree does not?",
-  "answer": "A green plant does not eat. Plants make their own food in their leaves, from sunlight, air and water. Animals cannot make food from sunlight, so every animal eats plants, or other animals, or both. Humans are animals too. So most of your food comes from plants, or from animals such as a cow, who ate plants herself.",
-  "text": "Every food we eat comes from somewhere. Most of it comes from plants or from animals. In this lesson you sort your lunch into food from plants and food from animals.  Then you test what happens to thin sugar water under a fan. Bees make honey in a similar way.",
-  "art": "A child tipping two steel spoons side by side: honey creeping off one in a slow golden ribbon, water splashing off the other."
+  "answer": "A mango tree makes food inside the leaves, using sunlight, air and water, so the tree doesn't need to eat. Your body can't do that, and a cow's body can't either. Humans are animals, and every animal has to eat plants, or other animals, or both. That is why most of your food is a part of a plant, or was made by an animal such as a cow, who ate plants herself.",
+  "text": "Think of what you ate today. Most of it came from a plant or from an animal. In this lesson you sort your lunch into those two groups, and some foods will be tricky. Then you put two drops of sugar water on plates and leave them overnight, to find out what bees do to make honey.",
+  "art": "A child tipping two steel spoons side by side: honey creeping off one in a slow golden ribbon, water splashing off the other.",
+  "hook_art": "A cow eating grass, a crow with a piece of roti, a child eating rice, and a mango tree with mangoes and no food near the tree."
  },
  "outcomes": [
-  "By the end I can sort foods into food from plants and food from animals, and give two examples of each.",
-  "By the end I can say that plants make their own food from sunlight, air and water, and that animals, including us, eat plants or other animals.",
-  "By the end I can say how bees make honey from flower nectar, using what I saw in my sugar water test.",
-  "By the end I can say where milk, eggs and honey come from, and what the animals who make them eat.",
-  "By the end I can make a guess, say why, watch carefully and say what I saw."
+  "I can sort foods into food from plants and food from animals.",
+  "I can explain why animals have to eat and a mango tree does not.",
+  "I can explain how bees make honey from the nectar in flowers.",
+  "I can tell where milk and eggs come from, starting from what the cow and the hen eat.",
+  "I can guess what will happen in a test and say why I think so."
  ],
- "cards_mins": 8,
+ "cards_mins": 14,
  "terms": [
   {
    "term": "Food",
-   "meaning": "Food is what a living being takes in to grow, move and stay alive.",
-   "example": "Rice, a banana and a glass of milk are all food.",
+   "meaning": "Food is what an animal or a plant uses to grow, to move and to stay alive. Animals get food by eating. Green plants make their own.",
+   "example": "Rice, a banana and a glass of milk are all food for you.",
    "art": "A steel plate with rice, a banana and a glass of milk."
   },
   {
    "term": "Food from plants",
-   "meaning": "Some of our food is a part of a plant: a seed, a fruit, a leaf, a root or a stem.",
-   "example": "Rice is a seed. A mango is a fruit. Palak is a leaf. A carrot is a root.",
+   "meaning": "This is food that was once a part of a plant, such as a seed, a fruit, a leaf, a root or a stem.",
+   "example": "Rice is a seed, a mango is a fruit, palak is a leaf and a carrot is a root.",
    "art": "Rice grains, a mango, a palak leaf and a carrot in a row, each with a small drawing of the plant they came from."
   },
   {
    "term": "Food from animals",
-   "meaning": "Some of our food comes from animals. Animals make milk, eggs and honey, and some people also eat fish and meat.",
-   "example": "A cow makes milk. A hen lays eggs. Honey bees make honey.",
+   "meaning": "This is food that an animal made, such as milk, eggs or honey. Fish and meat are in this group too, because they are the bodies of animals.",
+   "example": "A cow makes milk, a hen lays eggs, and honey bees make honey.",
    "art": "A cow with a pot of milk, a hen with an egg, and a bee on a honeycomb."
   },
   {
    "term": "Nectar",
-   "meaning": "Nectar is a thin, sweet juice that flowers make inside them. Bees and butterflies drink nectar.",
-   "example": "A bee pushes her head into a flower to drink the nectar.",
-   "art": "A honey bee with her head inside a pink flower, and a tiny shining drop of nectar."
+   "meaning": "Nectar is a sweet juice, thin like water, that flowers make deep inside them. Bees, butterflies and sunbirds drink it.",
+   "example": "A bee pushes her head into a flower to reach the nectar.",
+   "art": "A flower cut in half, so that we can see the nectar at the bottom, and a bee reaching in with her tongue."
   },
   {
    "term": "Evaporate",
-   "meaning": "When water evaporates, it goes into the air as tiny bits too small to see.",
-   "example": "Wet clothes on a line dry because the water evaporates into the air.",
+   "meaning": "When water evaporates, it goes into the air in tiny bits, too small for us to see.",
+   "example": "Wet clothes on a line get dry because the water in them evaporates.",
    "art": "Clothes drying on a balcony line, with faint wavy lines rising from them into the air."
   }
  ],
@@ -57,206 +58,385 @@
   {
    "concept": "Plants make their own food",
    "status": "defined",
-   "definition": "Green plants make food in their leaves, from sunlight, air and water.",
-   "description": "A plant does not eat. Roots drink water, and leaves take in air. Sunlight gives the leaves the energy to make sugar. That sugar is the plant's food.",
+   "definition": "Green plants make their own food in their leaves, from sunlight, air and water.",
+   "description": "Have you ever seen a mango tree eat? You haven't, because the tree makes food inside the leaves. A leaf is like a tiny kitchen, and three things come into it. Water comes up from the soil through the roots. Air goes in through very small holes in the leaf, too small for you to see. Sunlight falls on top of the leaf.",
    "examples": [
-    "A mango tree makes all the food in every mango from sunlight, air and water.",
-    "Sugarcane stores sweet juice in the stem. The plant made that sugar in the leaves.",
-    "In the 1930s, Janaki Ammal, a plant scientist from Kerala, helped breed sweeter sugarcane in Coimbatore."
+    "Sugarcane plants make sugar in their leaves and keep it in the stem. That is why the stem is so sweet to chew.",
+    "Tulsi in a pot by the window is making food too, whenever there is enough light."
    ],
    "perspectives": [],
-   "context": "This card is about how plants get their food.",
-   "art": "A green leaf in sunlight, with a blue arrow of water coming up from the roots and a small arrow of air going into the leaf.",
-   "tier": "req"
+   "context": "How a plant gets food without eating.",
+   "art": "A big green leaf with three things coming in: sunlight from above, air from the side and water from below.",
+   "tier": "req",
+   "more": [
+    "The leaf uses the sunlight to join the water and a part of the air together, and that makes sugar. This sugar is the tree's food. It is the same kind of sweet thing you taste in a ripe mango.",
+    "Now the sugar has to reach the rest of the tree, so it moves out of the leaf through thin tubes in the branches. Some goes to the trunk and the roots, which use it to grow, and some goes into the mangoes.",
+    "But don't plants eat soil? Not really. They take water from the soil, and a tiny amount of other useful things that are mixed in it, like the pinch of salt in your dal. The food itself is made in the leaves.",
+    "Some plants even catch insects! The pitcher plant, who lives in the hills of Meghalaya, has leaves like little jugs, and insects fall in. The plant takes those useful extra things from the insects, because the soil there has very few of them. Pitcher plants still make their sugar from sunlight, like the mango tree."
+   ],
+   "fold": 3,
+   "pics": [
+    {
+     "at": 1,
+     "art": "A mango tree with arrows from the leaves down to a mango, the trunk and the roots.",
+     "caption": "The red arrows show sugar moving out of the leaves to the rest of the tree."
+    }
+   ]
   },
   {
    "concept": "Animals, including us, must eat",
    "status": "defined",
-   "definition": "Animals cannot make food from sunlight. So every animal eats plants, or eats other animals, or both.",
-   "description": "Humans are animals too. A cow eats grass. A hen pecks grain and insects. A crow eats almost anything. You eat rice, dal, vegetables, and maybe milk, eggs or fish.",
+   "definition": "Animals can't make food from sunlight, so every animal eats plants, or other animals, or both.",
+   "description": "Stand in the sun for a while and you will feel warm. But will you feel full? No, because your skin can't make sugar from sunlight the way a leaf can. Your body still needs food, though. You use it to run, to think, to keep warm and to grow, even when you are asleep.",
    "examples": [
-    "A goat eats leaves. A tiger eats deer. A crow eats seeds, insects and leftovers.",
-    "A baby drinks milk from their mother before they can eat anything else.",
-    "A child in Kolkata may eat rice and fish. A child in Madurai may eat idli and sambar."
+    "A goat eats leaves, and a hen eats grain and insects.",
+    "A new baby drinks milk, from a parent's body or from a bottle, before they can eat anything else.",
+    "A child in Kolkata may eat rice and fish, and a child in Madurai may eat idli and sambar."
    ],
    "perspectives": [],
-   "context": "This card is about why animals, including people, must eat.",
+   "context": "Why you, a cow and a crow have to eat.",
    "art": "A cow eating grass, a hen pecking grain, a crow with a seed, and a child eating rice, all in one row.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "So you have to get food that somebody else has made, and that is what eating is. Humans are animals, and it's the same for all other animals. A cow eats grass. A tiger eats deer. A crow eats almost anything: seeds, insects, and the roti someone left on the wall.",
+    "What about the tiger, who doesn't eat plants? The deer ate grass before the tiger ate the deer. So without plants there would be no deer, and no food for the tiger either."
+   ],
+   "pics": [
+    {
+     "at": 0,
+     "art": "Sunlight on a leaf, with sugar being made, and sunlight on a child, who only gets warm.",
+     "caption": "The same sunlight falls on both. Only the leaf can make sugar from it."
+    },
+    {
+     "at": 2,
+     "art": "Grass, then a deer, then a tiger, joined by arrows that mean is eaten by.",
+     "caption": "Each arrow means 'is eaten by'. The tiger's food began with grass."
+    }
+   ]
   },
   {
    "concept": "Food from plants",
    "status": "defined",
-   "definition": "Much of our food is a part of a plant: seeds, fruits, leaves, roots, stems and even flowers.",
-   "description": "Rice, wheat, ragi and dal are seeds. Mangoes, bananas and tomatoes are fruits. Palak and curry leaves are leaves. Carrots are roots. Banana flower is a flower.",
+   "definition": "Much of our food is a part of a plant: a seed, a fruit, a leaf, a root, a stem or a flower.",
+   "description": "From most plants, we eat only one part. Rice, wheat, ragi and dal are seeds, the small hard parts that a new plant can grow from. A mango, a banana and a tomato are fruits. A fruit is the part that holds the seeds.",
    "examples": [
-    "A dosa is made from rice and urad dal. Both are seeds.",
     "Coconut is the fruit of the coconut palm.",
-    "In the 1940s, Kamala Sohonie, the first Indian woman to earn a PhD in science, studied neera. Neera is the sweet sap of palm trees.",
-    "A raw carrot and a carrot poriyal both come from a plant. Cooking changes how the food tastes, but not where it came from.",
-    "At Pongal, a harvest festival in Tamil Nadu, families make sweet pongal from rice, moong dal and jaggery. The rice, dal and jaggery come from plants. The milk comes from a cow."
+    "Jaggery is made by boiling sugarcane juice until it is thick.",
+    "A raw carrot and a carrot poriyal both come from a plant."
    ],
    "perspectives": [],
-   "context": "This card is about the parts of plants that we eat.",
-   "art": "A banana leaf thali with rice, sambar, a banana, palak and a coconut chutney, each with a small leaf mark.",
-   "tier": "rec"
+   "context": "Which part of a plant each food is.",
+   "art": "Six foods with the name of the plant part under each: rice, seed; mango, fruit; palak, leaf; carrot, root; sugarcane, stem; banana flower, flower.",
+   "tier": "req",
+   "more": [
+    "Palak is a leaf, and so is a curry leaf. A carrot is a root, and it was under the soil before somebody pulled it out. Sugarcane is a stem, the part that holds a plant up. We even eat some flowers, like the banana flower and the cauliflower.",
+    "Some food doesn't look like a plant any more. Where is the plant in a dosa? To make dosa we soak rice and urad dal, grind them to a batter and cook it. Rice and dal are seeds, so a dosa is food from plants. Cooking changes how food looks and tastes, but it can't change where the food came from."
+   ],
+   "pics": [
+    {
+     "at": 2,
+     "art": "A bowl of rice and a bowl of urad dal, then a bowl of batter, then a dosa on a tawa, joined by arrows.",
+     "caption": "Rice and urad dal are ground into batter, and the batter is cooked into a dosa."
+    }
+   ]
   },
   {
    "concept": "Food from animals",
    "status": "defined",
-   "definition": "Animals give us milk, eggs and honey. Some people also eat fish and meat.",
-   "description": "A cow, buffalo or goat makes milk for her calf or kid. A hen lays eggs. Honey bees make honey to feed their hive. Curd, ghee and paneer are all made from milk. Many families eat no meat, and some eat no eggs or honey either.",
+   "definition": "Animals make milk, eggs and honey. Some people also eat fish and meat.",
+   "description": "A cow, a buffalo or a goat makes milk in her body after she has a baby, because the baby needs to drink it. People take some of that milk too. A hen lays eggs. Honey bees make honey, and they keep it in their hive, which is the bees' home, to eat when there are few flowers.",
    "examples": [
-    "In Rajasthan and Kutch, some families drink camel milk.",
-    "Most eggs from a shop cannot hatch. There was no rooster, so no chick began inside.",
-    "A cow makes milk from the grass she eats. So the milk began as a plant."
+    "In Rajasthan and in Kutch, in Gujarat, some families drink camel milk.",
+    "Most eggs in a shop can't hatch into a chick, because the hen lived without a rooster. A chick can begin in an egg only when a rooster has mated with the hen."
    ],
    "perspectives": [],
-   "context": "This card is about food that comes from animals.",
+   "context": "The foods that animals make, and the foods made from milk.",
    "art": "A buffalo with her calf, a hen sitting near an egg, and a honeycomb dripping honey.",
-   "tier": "rec"
+   "tier": "req",
+   "more": [
+    "Curd, ghee and paneer don't look like milk, but all of them are made from it. So they are food from an animal too.",
+    "Fish and meat are the bodies of animals. Some families eat them and many don't. Some families eat eggs but no meat, and some take no milk, eggs or honey at all, because they don't want to use food from animals. What does your family eat?"
+   ],
+   "pics": [
+    {
+     "at": 1,
+     "art": "A glass of milk in the middle, with arrows to a bowl of curd, a jar of ghee and a block of paneer.",
+     "caption": "Curd, ghee and paneer are all made from milk."
+    }
+   ]
+  },
+  {
+   "status": "defined",
+   "examples": [
+    "A buffalo in a village may eat rice straw, which is the dry stems left after the rice is picked.",
+    "Ghee comes from milk, and milk comes from a cow who ate grass. So ghee began with plants too."
+   ],
+   "perspectives": [],
+   "concept": "What did the cow eat first?",
+   "tier": "req",
+   "context": "Where milk and eggs begin.",
+   "definition": "A cow makes milk from the plants she eats, and a hen makes eggs from the grain and insects she eats.",
+   "description": "Your milk may come in a packet from a shop, but the shop only sells it. A cow or a buffalo made the milk. What did she make it from? She eats grass, hay (which is dried grass) and other plants all day long. Her body breaks the grass into very tiny bits, and uses some of those bits to make milk.",
+   "more": [
+    "So is milk just white grass? No, because the cow's body has changed it into something new. But without the grass there would be no milk.",
+    "It's the same with a hen. She pecks at grain, which is the seeds of plants, and at insects, and her body uses that food to make eggs. And the grass and the grain made their food from sunlight. So if you follow your glass of milk backwards, you go from the shop to the cow, then to the grass, and then to the Sun."
+   ],
+   "pics": [
+    {
+     "at": 2,
+     "art": "Grain and an insect, then a hen, then an egg, joined by arrows.",
+     "caption": "A hen eats grain and insects, and her body uses that food to make an egg."
+    }
+   ],
+   "art": "The Sun, grass, a cow and a glass of milk in a row, joined by arrows."
+  },
+  {
+   "status": "defined",
+   "examples": [
+    "Payasam made with rice, jaggery and milk is both.",
+    "Lemon water with salt has a fruit in it, and two things that are neither: the water and the salt."
+   ],
+   "perspectives": [],
+   "concept": "Both, and neither",
+   "tier": "rec",
+   "context": "Foods that don't fit on one plate.",
+   "definition": "Some foods come from a plant and an animal together, and a few things come from neither.",
+   "description": "Where would you put curd rice? The rice is a seed from a plant, and the curd is made from a cow's milk. So curd rice is both. Sweet pongal, which many families in Tamil Nadu cook for the harvest festival, is both too. The rice, the moong dal and the jaggery come from plants, and the milk comes from a cow.",
+   "more": [
+    "Now think about salt. Nobody grew it, and no animal made it. People get salt by letting sea water dry up in the sun, or by digging it out of the ground. Water comes from rain, rivers and wells. So salt and water are neither.",
+    "And a mushroom? Mushrooms grow up from the ground, so they look like plants, but they have no green leaves and can't make food from sunlight. They take in food from dead leaves and wood. Mushrooms are not animals either. They belong to a third group, called fungi (you can say it 'fun-guy')."
+   ],
+   "art": "Four plates with labels: from plants, with rice; from animals, with an egg; both, with curd rice; neither, with salt and a mushroom."
   },
   {
    "concept": "How bees make honey",
    "status": "defined",
-   "definition": "Honey bees drink flower nectar, carry it home, and dry it into thick honey.",
-   "description": "A worker bee sucks up nectar and carries it home in her body. At the hive, the bees mix the nectar with juices from their own bodies. They spread it in the wax cells and fan their wings over it. The moving air makes water evaporate. When the honey is thick, they close the cell with wax.",
+   "definition": "Honey bees collect nectar from flowers, carry it home and dry it until it is thick honey.",
+   "description": "Deep inside many flowers there is a little sweet juice called nectar. It is as thin as water. A honey bee pushes her long tongue into the flower and drinks the nectar up. She is a worker bee, and all the worker bees are female. They do the work of finding nectar and making honey, and the male bees don't make any.",
    "examples": [
-    "All the honey-making bees in a hive are female. The male bees make no honey.",
-    "One worker bee makes less than one teaspoon of honey in her whole life.",
-    "In Kerala, people also collect cheruthen, honey from tiny bees who do not sting."
+    "One worker bee makes less than one teaspoon of honey in her whole life, so a jar of honey is the work of a very large number of bees.",
+    "In Kerala, people also collect cheruthen, which is honey from tiny bees who do not sting.",
+    "Honey is not safe for a baby under one year old, because it can make a baby very ill."
    ],
    "perspectives": [],
-   "context": "This card is about how bees make honey from flower nectar.",
-   "art": "Bees on a honeycomb fanning their wings over open cells of honey, with soft wavy lines of moving air.",
-   "tier": "rec"
+   "context": "How thin flower juice becomes thick honey.",
+   "tier": "req",
+   "more": [
+    "She doesn't use all of that nectar as her own food. Most of it goes into a small bag inside her body, separate from the stomach she uses for her own meals. When the bag is full, she flies home. There she gives the nectar to other worker bees, and they pass it from mouth to mouth and mix in juices from their own bodies, which help to change it.",
+    "Then the bees put the nectar into the comb. The comb is made of wax, and it has hundreds of little rooms with six sides. But the nectar is still thin and watery, so the bees stand over the rooms and beat their wings very fast. This makes moving air, like a fan does.",
+    "The moving air helps the water in the nectar to evaporate. That means the water goes into the air in tiny bits, too small to see, just as it does from wet clothes on a line. The sugar can't go into the air, so it stays behind. With less and less water, the nectar gets thicker, and after a few days it is honey. The bees close each full room with a lid of wax and keep the honey to eat later."
+   ],
+   "pics": [
+    {
+     "at": 0,
+     "art": "A flower cut in half, with nectar at the bottom and a bee reaching it with her tongue.",
+     "caption": "The flower is cut in half here so that you can see the nectar at the bottom."
+    },
+    {
+     "at": 1,
+     "art": "A bee from the side, with a yellow bag of nectar drawn inside the back part of her body.",
+     "caption": "The yellow bag is where she carries the nectar home."
+    },
+    {
+     "at": 2,
+     "art": "Three bees standing on a comb of six-sided rooms and beating their wings, with curved lines for moving air.",
+     "caption": "Bees beat their wings over the open rooms. The curved lines show the moving air."
+    },
+    {
+     "at": 3,
+     "art": "Two rooms of the comb: nectar with many blue dots for water, and honey with a few, and the same number of orange dots for sugar in both.",
+     "caption": "Blue dots are water and orange dots are sugar. The water has gone into the air, and all the sugar is still there."
+    }
+   ]
+  },
+  {
+   "status": "defined",
+   "examples": [
+    "You could guess which will dry first, a wet steel plate or a wet towel, and then watch.",
+    "You could guess which food the ants will visit first, and say why, before you put the food down."
+   ],
+   "perspectives": [],
+   "concept": "Guess first, then look",
+   "tier": "rec",
+   "context": "How to find something out with a test.",
+   "definition": "To test something, first guess and say why, then look carefully, and then say what you really saw.",
+   "description": "How can you find out something nobody has told you? You can test it. Suppose you want to know if a wet hanky dries faster under a fan. Before you do anything, make a guess and say why. You may say, 'Under the fan, because my hair dries fast there.' A guess with a reason makes you think, and it also tells you what to look for.",
+   "more": [
+    "Then you need two hankies. They should be the same size and equally wet, and only one should be under the fan. Why? If one hanky was also smaller, you wouldn't know if it dried fast because of the fan or because it was small. So we change only one thing and keep everything else the same.",
+    "In the sugar water test, we cover one drop with a katori for the same reason. Moving air can reach one drop and can't reach the other, and everything else about them is the same.",
+    "After that, look carefully and say what you really saw, even if your guess was wrong. A wrong guess is not a bad thing, because now you know something you didn't know before."
+   ],
+   "art": "Three boxes: a child thinking with a question mark, two hankies with one under a fan, and a child looking at both hankies."
+  },
+  {
+   "status": "defined",
+   "examples": [
+    "Mustard, pumpkin and coconut flowers are all visited by bees.",
+    "Rice flowers don't need bees. Their pollen falls or is blown by the wind."
+   ],
+   "perspectives": [],
+   "concept": "What does the flower get?",
+   "tier": "opt",
+   "context": "How bees help flowers while they drink nectar.",
+   "definition": "A bee carries pollen from flower to flower, and that helps flowers make seeds and fruits.",
+   "description": "Flowers use up some of their own sugar to make nectar. So what do they get when a bee drinks it? Look at a flower and you may see yellow dust inside. This is pollen. When a bee pushes in to drink, pollen sticks to the hairs on her body.",
+   "more": [
+    "Then she flies to the next flower of the same kind, and some of the pollen rubs off there. Many flowers can make seeds only after pollen from another flower reaches them. And the fruit grows around the seeds, so many of the fruits and vegetables we eat need bees or other insects to visit their flowers."
+   ],
+   "pics": [
+    {
+     "at": 1,
+     "art": "A bee leaving one pumpkin flower with pollen on her body, flying to a second pumpkin flower, and then a pumpkin.",
+     "caption": "The small dots are pollen. The bee takes them from the first pumpkin flower to the second one, and then a pumpkin can grow."
+    }
+   ],
+   "art": "A honey bee covered in pale yellow pollen, resting on a leaf."
   },
   {
    "concept": "Do bees and flowers choose?",
    "status": "debated",
-   "description": "Bees choose which flowers to visit, and they remember where the best ones are. A honey bee can tell her sisters where flowers are by dancing on the comb. Flowers make nectar and bright colours, and bees carry their pollen. Some scientists say this is all instinct, not choosing. Instinct means doing something without having to learn it or decide it.",
+   "description": "A honey bee doesn't stop at every flower. She remembers where she found good nectar and goes back there. She can also tell her sisters in the hive about it, by dancing on the comb. She walks in a shape like the number 8 and shakes her body, and this shows the other bees which way to fly and how far.",
    "examples": [
-    "Karl von Frisch, an Austrian scientist, found that honey bees dance to show the way to flowers.",
-    "A bee visits the same kind of flower again and again on one trip.",
-    "Flowers that bees visit grow fruits and seeds."
+    "Karl von Frisch, a scientist from Austria, worked out what the bees' dance means by watching thousands of bees.",
+    "On one trip, a honey bee mostly visits the same kind of flower again and again."
    ],
    "perspectives": [
     {
-     "who": "Many scientists who study bee behaviour",
-     "explanation": "Bees learn, remember, decide and tell each other where food is. Flowers sense and respond too. These scientists say both bees and flowers have a kind of mind."
+     "who": "Many scientists who study how bees behave",
+     "explanation": "Bees learn, remember, decide, and tell each other where food is. Flowers can sense what is around them and do something about it. These scientists say that bees have a mind, and some of them say that plants have a kind of mind too."
     },
     {
      "who": "Many other scientists",
-     "explanation": "Bees and flowers follow instincts built over a very long time. These scientists prefer words like 'behaviour' and 'response' to 'choose'."
+     "explanation": "Bees and flowers do what bees and flowers before them have done for millions of years, and it works well. These scientists like to say 'behave' and 'respond', and they are careful with the word 'choose'."
     }
    ],
-   "context": "This card is about whether bees and flowers make choices.",
+   "context": "Whether bees and flowers decide what they do.",
    "art": "A honey bee dancing in a figure of eight on a honeycomb, with other bees gathered round her.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "So is she choosing, the way you choose a mango from a basket? Or is it instinct? Instinct means doing something without having to learn it or think about it, like a newborn baby sucking milk. Scientists don't all agree about this.",
+    "Flowers do things too. They open and close, and they make nectar that brings bees to them. In one test in Israel, evening primrose flowers made their nectar sweeter within three minutes of hearing the sound of a bee's wings. Is that choosing? What do you think?"
+   ]
+  },
+  {
+   "status": "defined",
+   "examples": [
+    "When Kamala Sohonie first asked to study at the Indian Institute of Science in Bengaluru, in 1933, she was refused because she was a woman. She did not give up, and in the end they let her in."
+   ],
+   "perspectives": [],
+   "concept": "Scientists who studied sweet plants",
+   "tier": "opt",
+   "context": "Two Indian scientists who worked on sugarcane and palm juice.",
+   "definition": "Janaki Ammal helped to make sweeter sugarcane, and Kamala Sohonie studied the sweet juice of palm trees.",
+   "description": "Long ago, much of the sugarcane that grew well in India was not very sweet. In the 1930s a plant scientist from Kerala, Janaki Ammal, worked on this in Coimbatore, in Tamil Nadu. She took pollen from one kind of cane and put it on the flowers of another kind. The seeds grew into new plants, and she looked for the ones with more sugar in their stems.",
+   "more": [
+    "Kamala Sohonie was one of the first Indian women to earn a PhD in science, which is the highest course of study at a university. She studied neera, the sweet juice that people collect from palm trees. Rajendra Prasad, India's first President, had suggested it to her. She found that neera and palm jaggery have vitamins and iron, which are things our bodies need in small amounts."
+   ],
+   "art": "A sugarcane plant with sweet stems on one side, and a palm tree with a pot tied near the top to collect neera on the other."
   }
  ],
  "agreed": [
   {
-   "text": "Green plants make their own food from sunlight, air and water.",
-   "evidence": "A plant in a dark cupboard goes pale and weak. A plant in light grows, though nobody feeds the plant."
+   "text": "Plants need light to make their food.",
+   "evidence": "If a potted plant is kept in a dark cupboard for many days, the leaves turn pale and the plant grows weak. The same kind of plant near a window stays green, and nobody has to feed either of them."
   },
   {
-   "text": "Every animal, including people, gets food by eating plants, other animals, or both.",
-   "evidence": "Watch any animal for a while: a crow, an ant, a cow, a cat. Each one is looking for food or eating."
+   "text": "All animals spend time finding food, because they have to eat.",
+   "evidence": "Watch a crow, an ant, a cat or a cow for a while. Sooner or later you will see them looking for food or eating."
   },
   {
-   "text": "Honey bees make honey from flower nectar.",
-   "evidence": "Beekeepers see bees going into flowers and coming home. When there are few flowers, the bees make little honey."
+   "text": "Honey bees make honey from flower nectar, so they need flowers.",
+   "evidence": "Beekeepers see bees going into flowers and then coming home. In months when few flowers are open, the bees make very little honey."
   }
  ],
  "challenging": [
   {
-   "claim": "Honey falls from the air like dew, and bees only gather it.",
+   "claim": "Honey falls from the air like dew, and the bees only collect it.",
    "who": "Aristotle, a Greek thinker, about 2,350 years ago",
-   "for": "Bees sometimes gather sweet drops from leaves, and the drops seem to appear from nowhere.",
-   "against": "Bees drink nectar from flowers and dry it in the hive. The sweet drops on leaves are mostly made by tiny insects sucking the plant.",
+   "for": "Bees do sometimes collect sweet drops from leaves, and those drops seem to come from nowhere.",
+   "against": "Bees drink nectar from flowers and dry it in their hive. The sweet drops on leaves mostly come from tiny insects who drink the juice of the plant.",
    "status": "rejected",
-   "context": "This card is about an old idea of where honey comes from."
+   "context": "An old idea about where honey comes from."
   },
   {
    "claim": "Every food comes from a plant or an animal.",
-   "who": "A common idea",
-   "for": "Almost everything on our plate does come from a plant or an animal.",
-   "against": "Salt comes from sea water or from the ground. Water comes from rain, rivers and wells. Mushrooms are fungi, which are neither plants nor animals.",
+   "who": "Many people who have not thought about salt yet",
+   "for": "Almost everything on our plates does come from a plant or an animal.",
+   "against": "Salt comes from sea water or from the ground, and water comes from rain, rivers and wells. Mushrooms are fungi, and fungi are neither plants nor animals.",
    "status": "rejected",
-   "context": "This card is about foods that are neither plant nor animal."
+   "context": "Is there any food that comes from neither?"
   },
   {
    "claim": "Milk comes from the shop.",
-   "who": "What many small children think",
-   "for": "We buy milk in a packet or from a milk booth.",
-   "against": "The shop only sells the milk. A cow, a buffalo or a goat made the milk, from the plants she ate.",
+   "who": "Many children who have only seen milk in a packet",
+   "for": "We do buy milk there, in a packet or from a milk booth.",
+   "against": "The shop only sells the milk. A cow, a buffalo or a goat made it in her body from the plants she ate.",
    "status": "rejected",
-   "context": "This card is about where milk really comes from."
+   "context": "Where milk is really made."
   }
  ],
  "big_questions": [
   {
-   "q": "Honey is made by bees from flower nectar. Is honey food from a plant, food from an animal, or both?",
-   "kind": "deep",
-   "hint": "Think about who made the nectar, and who made it thick."
+   "q": "Bees make honey to eat themselves. When people take some of it, who should the honey belong to?",
+   "kind": "big",
+   "hint": "Think about the bees, the flowers and the person who looks after the bees."
+  },
+  {
+   "q": "Plants make food from sunlight. If you could do that too, how would your day be different?",
+   "kind": "big",
+   "hint": "Think about meals, cooking, shopping and where you would want to sit."
   },
   {
    "q": "A cow makes milk from the grass she eats. Is the milk made of grass?",
    "kind": "deep",
-   "hint": "Think about what goes into the cow, and what comes out."
+   "hint": "Think about what goes into the cow, what comes out, and what her body did in between."
   },
   {
-   "q": "Plants make their own food. If you could make food from sunlight, how would your day be different?",
-   "kind": "big",
-   "hint": "Think about meals, cooking and going to the shop."
-  },
-  {
-   "q": "Bees make honey for their own hive. When we take honey, who should it belong to?",
-   "kind": "big",
-   "hint": "Think about the bees, the flowers and the beekeeper."
+   "q": "Is honey food from a plant, food from an animal, or both?",
+   "kind": "deep",
+   "hint": "Think about who made the nectar, and who made it thick."
   }
  ],
  "story": {
   "title": "The Hum Under the Water Tank",
   "mins": 6,
   "read_aloud": true,
-  "note": "Divya, her Ajji (grandmother) and her Appa (father) are made up. The bee facts are true: rock bees build one large open comb, often under ledges and water tanks in Indian cities. They sting if disturbed, and they move to a new place after some months.",
+  "note": "Divya, her Ajji (grandmother) and her Appa (father) are made up. The bee facts are true: rock bees build one large open comb, often under ledges and water tanks in Indian cities. They sting if somebody disturbs them, and they move to a new place after some months. If you find a comb like this, stay far away and never throw anything at it.",
   "text": [
-   "Divya lived on the fourth floor of a tall building in Bengaluru. She was six. One morning she heard a soft, steady hum outside her window.",
-   "Under the water tank of the next building hung a huge brown shape. It was as big as a door, and it was moving.",
-   "'Ajji!' she called. Ajji, her grandmother, came slowly with her glasses.",
-   "'Rock bees,' said Ajji. 'They have built a honeycomb. Thousands of bees are sitting on the comb, keeping it safe.'",
-   "Appa, her father, came to look. 'We must call someone to burn it,' he said. 'Bees sting.'",
-   "'Rock bees sting if you disturb them,' said Ajji. 'So we will not disturb them. We will watch from inside, with the window shut. Rock bees move on after some months.'",
-   "So every day, Divya watched through the glass. Bees flew away from the comb in a stream. Other bees flew back.",
+   "Divya was six, and she lived on the fourth floor of a tall building in Bengaluru. One morning she heard a soft hum outside her window, and it didn't stop.",
+   "She looked out. Under the water tank of the next building hung a huge brown shape, as big as a door, and it was moving.",
+   "'Ajji!' she called, and her grandmother came slowly, putting on her glasses.",
+   "'Those are rock bees,' said Ajji. 'They have built a honeycomb there. What you see moving is thousands of bees, sitting all over the comb to keep it safe.'",
+   "Her father, Appa, came to look too. 'We must call someone to burn it,' he said. 'Bees sting.'",
+   "'Rock bees sting if you disturb them,' said Ajji, 'so we won't disturb them. We'll keep the window shut and watch from inside. After some months they will move on by themselves.'",
+   "So every day Divya watched through the glass. Some bees flew away from the comb in a long stream, and other bees came flying back.",
    "'Where do they go?' she asked.",
-   "'To the flowers,' said Ajji. 'Look at the drumstick tree in the park, and the yellow flowers on the gulmohar road. Inside each flower is a drop of sweet juice called nectar. A bee drinks the nectar and carries it home inside her.'",
+   "'To the flowers,' said Ajji. 'Look at the drumstick tree in the park, and all those yellow flowers. Inside each flower there is a little sweet juice called nectar. A bee drinks it, and she carries it home in a small bag inside her body.'",
    "'Is it honey already?' asked Divya.",
-   "'Not yet. Nectar is thin and watery. The bees spread it in little wax rooms in the comb. Then they fan their wings over it, hour after hour. The moving air dries it. Slowly it turns thick. Then it is honey.'",
-   "Appa put down his phone. 'I did not know that,' he said. 'I thought honey just came in a bottle.'",
-   "Divya laughed. 'Appa, the bottle cannot make honey. Only bees can.'",
-   "That night at dinner, Divya looked at her plate. There were dosas, coconut chutney and a small cup of curd.",
+   "'Not yet. Nectar is thin and watery. The bees put it into the little wax rooms in the comb, and then they fan it with their wings, hour after hour. The moving air dries it, so it gets thicker and thicker, until it is honey.'",
+   "Appa put down his phone. 'I did not know that,' he said. 'I only thought of honey as something in a bottle.'",
+   "Divya laughed. 'Appa, a bottle can't make honey! The bees made it.'",
+   "That night there were dosas for dinner, with coconut chutney and a small cup of curd. Divya looked at her plate for a while.",
    "'Ajji, did bees make my dosa?'",
-   "'No,' said Ajji. 'A dosa is rice and urad dal. Both are seeds from plants. The coconut grew on a coconut palm.'",
+   "'No,' said Ajji. 'We made the dosa from rice and urad dal, and both of those are seeds from plants. The coconut in the chutney grew on a coconut palm.'",
    "'And the curd?'",
-   "'The curd was milk. A cow made the milk from the grass she ate.'",
-   "Divya put a leaf drawing next to the dosa and the chutney. She put a cow drawing next to the curd. 'Food from plants, and food from animals,' she said.",
-   "'And honey?' asked Appa.",
-   "Divya thought for a long time. 'Honey is both,' she said. 'The flower made the nectar. The bees made the nectar into honey.'",
-   "Ajji smiled. 'And the flower got something back. When a bee drinks, yellow pollen sticks to her. She carries the pollen to the next flower, and that helps the flowers make seeds.'",
-   "The weeks went by. The rains came. One morning the hum was gone. The rock bees had flown away, all together, to a new home somewhere else.",
-   "Only the empty comb was left, pale and full of little holes.",
-   "Divya pressed her nose to the window. 'Thank you for not burning them, Appa,' she said.",
-   "'Thank Ajji,' said Appa. 'She taught me to look first.'",
-   "The next day, Divya tried drying nectar herself. She made sugar water, thin like nectar. She put a little on a plate under the fan. By morning it was thick and sticky, just like honey.",
-   "'The fan did the bees' job,' she said. 'It moved the air over the sugar water, and the water dried out.'"
+   "'The curd was milk before. A cow made that milk from the grass she ate.'",
+   "Divya got her crayons. She drew a leaf and put it next to the dosas and the chutney, because they came from plants. Then she drew a cow and put it next to the curd.",
+   "'And where would you put honey?' asked Appa.",
+   "Divya thought for a long time. 'Honey needs the leaf and the animal,' she said. 'The flower made the nectar, and then the bees made the nectar into honey.'",
+   "'The flower got something too,' said Ajji. 'When a bee drinks, yellow dust called pollen sticks to her. She carries it to the next flower, and that helps the flowers make seeds.'",
+   "The weeks went by and the rains came. One morning Divya woke up and there was no hum. The rock bees had all flown away together, to a new home somewhere else.",
+   "Only the comb was left under the tank, pale and empty and full of little holes.",
+   "Divya pressed her hands on the window. 'Thank you for not burning it, Appa,' she said.",
+   "'Thank Ajji,' said Appa. 'I wanted to burn it before I had even looked properly.'",
+   "The next day Divya stirred some sugar into water, so that it was thin and sweet like nectar. She put a little on a plate and left it under the fan all night. In the morning she touched it, and it was thick and sticky.",
+   "'The fan did what the bees do with their wings,' she told Ajji. 'It moved the air over the sugar water, and the water went away.'"
   ],
-  "epiphany": "For the parent: Divya sorts her dinner into food from plants and food from animals, and then sees that honey belongs to both. A flower made the nectar, and the bees dried it into honey.",
+  "epiphany": "For the parent: Divya sorts her dinner into food from plants and food from animals. Then she finds that honey belongs to both groups, because a flower made the nectar and the bees dried it into honey.",
   "ask": [
-   "Where did the bees fly to every day, and why?",
-   "How do bees make thin nectar into thick honey?",
-   "Why did Divya say honey is both?"
+   "Where did the bees fly to every day, and what did they bring back?",
+   "What did the bees do to the nectar in the comb?",
+   "Why did Divya say that honey needs the leaf and the animal?"
   ],
   "art": [
    "A girl at a fourth-floor window in Bengaluru, looking at a huge brown honeycomb hanging under a water tank on the next building.",
@@ -272,7 +452,7 @@
    "title": "Leaf Plate, Cow Plate: a food sorting game",
    "mins": 15,
    "players": "1 to 4 players and a reader",
-   "context": "This is a card game about where food comes from. You will find out which foods come from plants, which from animals, and which are both or neither. Each card names a food. Players put the card on the leaf plate for food from plants, or the cow plate for food from animals. A few tricky cards are both, or neither.",
+   "context": "You will find out which foods come from plants, which come from animals, and which are both or neither. Each card has the name of a food. You put the card on the leaf plate if the food comes from a plant, or on the cow plate if it comes from an animal. A few cards are tricky, because they are both or neither. You get a mark each time you choose the right place.",
    "printables": [
     {
      "kind": "cards",
@@ -313,7 +493,7 @@
       },
       {
        "f": "Egg",
-       "b": "Animal. A hen lays the egg.",
+       "b": "Animal. A hen makes the egg in her body and lays it.",
        "img": {
         "src": "media/cards/where-food-comes-from-L1-g1-0-03.jpg",
         "credit": "drawn for DeepKids",
@@ -361,7 +541,7 @@
       },
       {
        "f": "Ghee",
-       "b": "Animal. Ghee is made from the cream of milk.",
+       "b": "Animal. Ghee is made from butter or cream, and both come from milk.",
        "img": {
         "src": "media/cards/where-food-comes-from-L1-g1-0-07.jpg",
         "credit": "drawn for DeepKids",
@@ -415,7 +595,7 @@
       },
       {
        "f": "Fish",
-       "b": "Animal. A fish lives in the sea, a river or a pond.",
+       "b": "Animal. Fish live in the sea, in rivers and in ponds.",
        "img": {
         "src": "media/cards/where-food-comes-from-g1-0-11.jpg",
         "credit": "Rejoice Gassah, CC BY, via iNaturalist",
@@ -433,7 +613,7 @@
       },
       {
        "f": "Moong dal",
-       "b": "Plant. Moong are the seeds of the moong plant.",
+       "b": "Plant. Moong dal is the seed of the moong plant.",
        "img": {
         "src": "media/cards/where-food-comes-from-L1-g1-0-13.jpg",
         "credit": "drawn for DeepKids",
@@ -448,7 +628,7 @@
       },
       {
        "f": "Jaggery",
-       "b": "Plant. Jaggery is made from sugarcane juice. Sugarcane is a stem.",
+       "b": "Plant. Jaggery is made from sugarcane juice, and sugarcane is a stem.",
        "img": {
         "src": "media/cards/where-food-comes-from-L1-g1-0-14.jpg",
         "credit": "drawn for DeepKids",
@@ -502,7 +682,7 @@
       },
       {
        "f": "Honey",
-       "b": "Both. A flower made the nectar, and bees made it into honey.",
+       "b": "Both. A flower made the nectar, and bees dried it into honey.",
        "img": {
         "src": "media/cards/where-food-comes-from-L1-g1-0-18.jpg",
         "credit": "drawn for DeepKids",
@@ -547,7 +727,7 @@
       },
       {
        "f": "Salt",
-       "b": "Neither. Salt comes from sea water or from the ground. No plant or animal made salt.",
+       "b": "Neither. Salt comes from sea water or from the ground.",
        "img": {
         "src": "media/cards/where-food-comes-from-L1-g1-0-21.jpg",
         "credit": "drawn for DeepKids",
@@ -562,7 +742,7 @@
       },
       {
        "f": "Water",
-       "b": "Neither. No plant or animal makes water. It comes from rain, rivers and wells.",
+       "b": "Neither. Water comes from rain, rivers and wells.",
        "img": {
         "src": "media/cards/where-food-comes-from-L1-g1-0-22.jpg",
         "credit": "drawn for DeepKids",
@@ -577,7 +757,7 @@
       },
       {
        "f": "Mushroom",
-       "b": "Neither. A mushroom is a fungus, not a plant and not an animal.",
+       "b": "Neither. A mushroom is a fungus. Fungi are not plants and not animals.",
        "img": {
         "src": "media/cards/where-food-comes-from-g1-0-23.jpg",
         "credit": "Lucian Clanet, CC BY, via iNaturalist",
@@ -598,27 +778,28 @@
     }
    ],
    "rules": [
-    "Before you play, the reader reads out the word on each card, so a child who cannot read can play.",
-    "Put the four plate labels on the floor. Put the leaf plate and the cow plate in front, and Both and Neither at the side.",
-    "Mix the cards and put them in a pile, words up.",
-    "On your turn, take the top card and say the food. Put the card on the plate where you think it belongs.",
-    "The reader turns the card over and reads the back. If you were right, make a mark by your name on a sheet of paper. If you were wrong, move the card to the correct plate.",
-    "When the pile is empty, count your marks. The player with the most marks wins. If two players have the same number, they both win. If you are playing alone, try to beat your marks from last time."
+    "A grown-up or a child who can read is the reader. Before you play, the reader reads out the word on each card, so that everyone can play.",
+    "Put the four plate labels on the floor: Leaf plate for food from plants, Cow plate for food from animals, Both, and Neither.",
+    "Mix the cards and put them in a pile, with the food names facing up.",
+    "On your turn, take the top card, say the food, and put the card next to the label where you think it belongs.",
+    "Then the reader turns the card over and reads the answer on the back. If you were right, draw a mark next to your name on a sheet of paper. If you were not, move the card to the right place, and don't draw a mark.",
+    "When the pile is finished, count your marks. The player with the most marks wins, and if two players have the same number, they both win. If you play alone, try to get more marks than last time."
    ],
    "flow": [
     {
      "id": "s1",
      "mins": 4,
-     "do": "1. Read each card to your child. 2. Your child says the food, and whether they have eaten it. 3. Lay out the four plate labels.",
-     "say": "Each card is a food. Tell me if you have eaten it. Then we sort them.",
-     "kid": "Listen to each card. Say if you have eaten the food."
+     "do": "1. Read each card to your child. 2. Your child says the food, and whether they have eaten it. 3. Put the four plate labels on the floor.",
+     "say": "Each card has the name of a food. I'll read them out, and you tell me which ones you have eaten.",
+     "kid": "Listen to the name of each food and say if you have eaten it. Then put the four labels on the floor: Leaf plate, Cow plate, Both and Neither.",
+     "know": "Leaf plate is for food from plants. Cow plate is for food from any animal, and not only from cows. Both is for food that needs a plant and an animal. Neither is for food that comes from no plant and no animal."
     },
     {
      "id": "s2",
      "mins": 8,
-     "do": "1. Take turns with the cards. 2. Read the back of each card aloud. 3. Stop at the tricky cards and talk about them.",
-     "say": "Take the top card. Say the food, and where you think it goes.",
-     "kid": "Put your card on a plate. Say why you chose that plate.",
+     "do": "1. Take turns with the cards. 2. After each card is put down, read the back aloud. 3. When a card is tricky, stop and talk about it.",
+     "say": "Take the top card. What food is it, and where do you think it goes?",
+     "kid": "Take the top card, say the food, and put the card next to one of the four labels. Say why you chose that one. Then listen to the answer on the back. If you were right, draw a mark by your name.",
      "ask": [
       {
        "q": "Why does curd go on the cow plate?",
@@ -628,14 +809,14 @@
        ]
       }
      ],
-     "parent": "The tricky cards are the point. Let your child argue for a plate before you read the back. On the honey card, ask who made the nectar and who made the honey."
+     "parent": "Let your child say why before you read the back, even if the choice is wrong. When the honey card comes, ask who made the nectar (the sweet juice in the flower) and who made it into honey."
     },
     {
      "id": "s3",
      "mins": 3,
-     "do": "Count the cards on each plate together. Count each player's marks. Then ask the check question.",
-     "say": "Let's count the cards on each plate. Which plate has the most? Why do you think so?",
-     "kid": "Count the cards on each plate, and count your marks.",
+     "do": "1. Count the cards at each label together. 2. Count each player's marks. 3. Ask the question below.",
+     "say": "Let's count the cards on each plate. Which one has the most, and why do you think so?",
+     "kid": "Count the cards at each of the four labels. Then count your own marks. The player with the most marks wins.",
      "check": {
       "t": "mcq",
       "q": "Which plate does a banana go on?",
@@ -645,18 +826,22 @@
        "Neither"
       ],
       "a": 0,
-      "why": "A banana is the fruit of the banana plant. So a banana is food from a plant."
+      "why": "A banana is the fruit of the banana plant, so it is food from a plant."
      }
     }
    ],
    "setup": [
     {
      "art": "A mother holds up one food card and reads it aloud to her daughter, with more cards laid out in rows on a floor mat.",
-     "caption": "1. Read out each food card."
+     "caption": "The reader reads out each food card."
     },
     {
-     "art": "Two steel plates on the floor, one with a leaf drawn on paper beside it and one with a cow, with cards being placed on each, and two small paper squares marked Both and Neither.",
-     "caption": "2. Put each card on the leaf plate, the cow plate, Both or Neither."
+     "art": "Two steel plates with a leaf label and a cow label, a card going to each, and two labels marked Both and Neither.",
+     "caption": "Put each card where you think it belongs."
+    },
+    {
+     "art": "A sheet of paper with two players' names and marks, and a hand counting a pile of cards.",
+     "caption": "Count the cards, and then count your marks."
     }
    ]
   },
@@ -665,7 +850,7 @@
    "title": "Who Made My Food? a memory game",
    "mins": 15,
    "players": "2 to 4 players",
-   "context": "This is a memory game. You will find out who, or what, made each food. Half the cards show a food, and half show the plant or animal who made that food. Players turn over two cards at a time to find a food and its maker.",
+   "context": "This is a memory game, and you will find out which plant or animal each food comes from. Ten cards show a food, and the other ten show the plant or animal who made it. The cards lie face down, and you turn over two at a time to find a food and its maker. You win by finding the most pairs.",
    "printables": [
     {
      "kind": "cards",
@@ -895,32 +1080,32 @@
     }
    ],
    "rules": [
-    "Before you play, read out each card, so a child who cannot read can play.",
-    "Mix the cards and lay them face down in rows of five.",
-    "On your turn, turn over two cards. If one is a food and the other is the plant or animal who made that food, keep both. Then take another turn.",
-    "If they do not match, turn them face down again. The next player has a turn.",
-    "When all the cards are matched, the player with the most pairs wins. If two players have the same, they both win."
+    "Before you play, read out every card, so that a child who can't read yet can play too.",
+    "Mix the 20 cards and lay them face down in four rows, with five cards in each row.",
+    "On your turn, turn over two cards so that everyone can see them. If one is a food and the other is the plant or animal who made it, keep both cards and take another turn.",
+    "If they don't go together, turn them face down again in the same places. Try to remember where they are. Now it is the next player's turn.",
+    "When all the cards have been taken, count your pairs. The player with the most pairs wins, and if two players have the same number, they both win."
    ],
    "flow": [
     {
      "id": "s1",
      "mins": 4,
-     "do": "1. Read each card to your child. 2. Lay the cards face down in four rows of five.",
-     "say": "Each food has a maker. Let's read all the cards, then turn them face down.",
-     "kid": "Listen to each card. Then help turn them face down."
+     "do": "1. Read each card to your child and say which food goes with which maker. 2. Mix the cards. 3. Lay them face down in four rows of five.",
+     "say": "Every food here has a plant or an animal who made it. Let's read all the cards first, and then we'll turn them face down.",
+     "kid": "Listen to all 20 cards. Ten are foods, and ten are the plants and animals who made them. Then mix them and lay them face down in four rows, five in each row."
     },
     {
      "id": "s2",
      "mins": 9,
-     "do": "1. Take turns turning over two cards. 2. Each time someone finds a pair, say the pair out loud.",
-     "say": "Honey and honey bees! The bees made the honey from flower nectar.",
-     "kid": "Turn over two cards. Are they a food and its maker?",
+     "do": "1. Take turns turning over two cards. 2. When someone finds a pair, say both names out loud.",
+     "say": "Turn over two cards. What food is it? Who made it?",
+     "kid": "Turn over two cards. Are they a food and the plant or animal who made it? If yes, keep them and go again. If not, turn them back and try to remember where they are.",
      "ask": [
       {
-       "q": "You found milk and a cow. What does the cow eat to make the milk?",
+       "q": "When someone finds milk and a cow: what does the cow eat to make the milk?",
        "good": [
         "Grass.",
-        "Grass and leaves and other plants."
+        "Grass and hay and other plants."
        ]
       }
      ]
@@ -928,9 +1113,9 @@
     {
      "id": "s3",
      "mins": 2,
-     "do": "Count the pairs. Then ask the check question.",
-     "say": "Who found the most pairs? Now one question.",
-     "kid": "Count your pairs.",
+     "do": "Count the pairs each player has. Then ask the question below.",
+     "say": "How many pairs did each of us find? Then there is one question.",
+     "kid": "Count your pairs. The player with the most pairs wins.",
      "check": {
       "t": "mcq",
       "q": "Which of these makers is a plant?",
@@ -940,18 +1125,22 @@
        "Honey bees"
       ],
       "a": 0,
-      "why": "Sugarcane is a plant. The sweet juice in the stem becomes jaggery. A hen and honey bees are animals."
+      "why": "Sugarcane is a plant, and the sweet juice in the stem is made into jaggery. A hen and honey bees are animals."
      }
     }
    ],
    "setup": [
     {
-     "art": "Twenty cards face down in four rows on a floor, with two turned up: a drawing of honey and a drawing of bees.",
-     "caption": "1. Lay the cards face down. Turn over two at a time."
+     "art": "Twenty cards face down in four rows of five, with two turned up: honey and a bee.",
+     "caption": "Lay the cards face down in four rows of five. Turn over two at a time."
     },
     {
      "art": "A child holding up a matched pair: a card with a coconut and a card with a coconut palm.",
-     "caption": "2. A food and their maker make a pair."
+     "caption": "A food and the plant or animal who made it are a pair."
+    },
+    {
+     "art": "Three pairs of cards in a row on a mat, with a question mark.",
+     "caption": "Count your pairs."
     }
    ]
   }
@@ -959,13 +1148,13 @@
  "experiments": [
   {
    "id": "e1",
-   "title": "Nectar to Honey: what turns thin sugar water thick?",
+   "title": "Nectar to Honey: will the sugar water turn thick?",
    "mins": 24,
    "days": 2,
-   "context": "You will find out how bees turn thin nectar into thick honey. In this experiment you make pretend flower nectar from sugar water. You put a drop under a fan and cover another drop with a katori. The next morning you tilt both plates and see which drop runs.",
-   "question": "Bees make honey from thin, watery nectar. Here we make pretend nectar from sugar and water. We leave one drop open to the moving air, and we cover one drop with a katori. Which one will turn thick, like honey?",
-   "predict": "Guess first. Tomorrow, will the drop under the fan be runny like water, or thick like honey? What about the covered drop? Why do you think so?",
-   "fair_test": "Both drops are the same sugar water, the same size, on the same kind of plate, in the same room. Only one thing is different: one drop is open to the moving air, and one is covered by a katori.",
+   "context": "You will find out how bees change thin nectar into thick honey. Nectar is the sweet juice inside flowers, and we can make something like it from sugar and water. You put a drop on each of two plates. One drop stays open under a fan, and the other is covered with a katori. The next day you tilt both plates and see what each drop does.",
+   "question": "Honey is thick, but the nectar that bees make it from is as thin as water. We make pretend nectar and leave one drop open to the moving air from a fan. We cover the other drop with a katori. Will either drop turn thick, like honey?",
+   "predict": "Guess before you start. Tomorrow morning, will the open drop be runny like water or thick like honey? What about the covered drop? Why do you think so?",
+   "fair_test": "Both drops are the same sugar water and the same size, on the same kind of plate, in the same room. Only one thing is different: moving air can reach the open drop, and the katori keeps it away from the covered drop. So if the drops turn out different, we know why.",
    "results_table": [
     "Which drop",
     "How the drop looks and feels",
@@ -974,18 +1163,18 @@
    "materials": [
     {
      "item": "sugar",
-     "qty": "1 spoon"
+     "qty": "1 teaspoon"
     },
     {
      "item": "water",
-     "qty": "4 spoons"
+     "qty": "4 teaspoons"
     },
     {
      "item": "a small cup or katori, to mix in",
      "qty": 1
     },
     {
-     "item": "a spoon",
+     "item": "a teaspoon",
      "qty": 1
     },
     {
@@ -993,7 +1182,7 @@
      "qty": 2
     },
     {
-     "item": "a katori or small bowl to cover one drop",
+     "item": "a katori (a small steel bowl) to cover one drop",
      "qty": 1
     },
     {
@@ -1001,7 +1190,7 @@
      "qty": 1
     },
     {
-     "item": "a little honey, if your family eats honey, to compare",
+     "item": "a little honey to compare, if your family eats it (never for a baby under one year old)",
      "qty": "a few drops"
     }
    ],
@@ -1009,120 +1198,122 @@
     {
      "day": 1,
      "mins": 10,
-     "what": "Make sugar water. Feel how runny it is. Guess which drop will turn thick. Put one drop under the fan, and cover one drop with a katori."
+     "what": "Make sugar water and feel how runny it is. Guess what each drop will do. Put a drop on each plate under the fan, and cover one of them with a katori."
     },
     {
      "day": 1,
      "mins": 3,
-     "what": "In the evening, peep at both drops without touching them."
+     "what": "In the evening, look at both drops without touching them."
     },
     {
      "day": 2,
      "mins": 11,
-     "what": "Touch both drops. Tilt both plates. Say what you saw and why."
+     "what": "Touch both drops, tilt both plates, and say what you saw and why you think it happened."
     }
    ],
-   "record": "Draw the two plates after you tilted them, and show which drop ran and which one stayed. Or take a photo, or tell your grown-up what you saw.",
+   "record": "Draw the two plates as they looked when you tilted them, and show what each drop did. Or take a photo, or tell your grown-up and let them write it down.",
    "flow": [
     {
      "id": "s1",
      "mins": 4,
-     "do": "1. Put 4 spoons of water in a cup. 2. Your child adds 1 spoon of sugar. 3. Stir until the water is clear again. 4. Your child tastes a drop on a clean finger.",
-     "say": "This is pretend nectar. Flower nectar is thin and sweet like this. Taste a drop.",
-     "kid": "Stir the sugar into the water. Taste one drop. Feel how runny it is.",
+     "do": "1. Put 4 teaspoons of water in a cup. 2. Your child adds 1 teaspoon of sugar. 3. Stir until you can't see any sugar. 4. Your child tastes a drop from a clean finger.",
+     "say": "This is our pretend nectar. The nectar in a flower is thin and sweet like this too.",
+     "kid": "Put 4 teaspoons of water in a cup and add 1 teaspoon of sugar. Stir until you can't see the sugar any more. Now taste a drop, and rub a little between your fingers to feel how runny it is.",
      "ask": [
       {
-       "q": "How is this sugar water like honey? How is it different?",
+       "q": "How is this sugar water like honey, and how is it different?",
        "good": [
         "Both are sweet.",
-        "The sugar water is runny. Honey is thick."
+        "The sugar water is runny, and honey is thick."
        ]
       }
      ],
-     "parent": "If you have honey, let your child tip a spoon of honey too, and see how slowly it moves."
+     "parent": "If you have honey, tip a spoonful slowly and let your child see how it moves. Never give honey to a baby under one year old.",
+     "know": "Nectar is a sweet juice that flowers make. Bees drink it and make honey from it. We can't collect enough nectar from flowers, so we use sugar water, which is thin and sweet in the same way."
     },
     {
      "id": "s2",
      "mins": 2,
-     "do": "Ask your child to guess, and to say why. Write the guess down, or draw it.",
-     "say": "One drop will stay open under the fan all night. One drop will hide under a katori. Which one will turn thick?",
-     "kid": "Pick the drop you think will turn thick.",
+     "do": "1. Show your child the two plates and the katori. 2. Ask for a guess about each drop, and the reason. 3. Write the guess down, or let your child draw it.",
+     "say": "We'll put one drop on each plate. One will be open under the fan all night, and the other will be under this katori. What will each drop be like tomorrow?",
+     "kid": "We will leave two drops of sugar water overnight, one open under the fan and one under a katori. Guess what each one will be like tomorrow: runny like water, or thick like honey? Say why you think so.",
      "ask": [
       {
        "q": "Why do you think so?",
        "good": [
-        "The fan one, because the fan will dry it.",
-        "Both will stay the same, because nothing is added."
+        "Any answer with a reason is fine, such as 'The fan blows on that one' or 'Both will stay the same, because we didn't add anything'."
        ]
       }
      ],
-     "parent": "Any guess with a reason is a good guess. Do not say which is right. The test will show."
+     "parent": "Any guess with a reason is a good one. Don't say if it is right, because your child will see tomorrow."
     },
     {
      "id": "s3",
      "mins": 4,
-     "do": "1. Put a few drops of sugar water on each plate. 2. Spread each drop with the back of the spoon, to the size of a coin. 3. Cover one drop with an upside-down katori. 4. Put both plates on a high table under the fan.",
-     "say": "Both drops are the same. Only one has a cover. Now we leave them all night.",
-     "kid": "Put a drop on each plate. Cover one drop with a katori.",
+     "do": "1. Put about 5 drops of sugar water on each plate. 2. Spread each with the back of the spoon to the size of a coin. 3. Cover one with an upside-down katori. 4. Put both plates on a high table under the fan, and keep the fan on. An adult should place them, so that nobody climbs near the fan.",
+     "say": "Both drops are the same, and only one has a cover. Now we leave them.",
+     "kid": "Put about 5 drops of sugar water on each plate, and spread them to the size of a coin. Cover one with the katori turned upside down. Ask a grown-up to put both plates under the fan.",
      "wait": "Leave both plates under the fan until the evening.",
-     "parent": "Sugar brings ants. If ants visit your home, stand each plate on an upside-down bowl inside a tray with a little water. Ants do not cross the water."
+     "parent": "Sugar brings ants. If ants come to your home, stand each plate on an upside-down bowl in a tray with a little water, and throw the water away the next morning. If the fan can't stay on all night, leave the plates for one more day.",
+     "adult": true
     },
     {
      "id": "s4",
      "mins": 3,
-     "do": "In the evening, look at both drops together. Do not touch them yet.",
-     "say": "Look at the two drops. Is either one smaller? Does either look different?",
-     "kid": "Look closely, but do not touch yet.",
+     "do": "In the evening, look at both drops together. Lift the katori for only a moment, and don't touch the drops.",
+     "say": "Look at the two drops. Do they still look the same as each other?",
+     "kid": "Look closely at both drops, but don't touch them yet. Lift the katori only for a moment and put it back. Do the drops look the same size as when you put them down?",
      "wait": "Leave both plates under the fan overnight."
     },
     {
      "id": "s5",
      "mins": 6,
-     "do": "1. Lift the katori. 2. Your child touches each drop with a clean fingertip. 3. Tilt each plate slowly, and watch each drop. 4. If you have honey, put a drop on a plate and tilt that too.",
-     "say": "Touch each drop gently. Now tilt each plate slowly, and watch.",
-     "kid": "Tilt each plate slowly. Watch which drop runs.",
+     "do": "1. Lift the katori. 2. Your child touches each drop with a clean fingertip. 3. Hold each plate up on one side, slowly, and watch the drop. 4. If you have honey, put a drop on a plate and tilt that too.",
+     "say": "Touch each drop first. Now lift one side of the plate slowly and watch what the drop does.",
+     "kid": "It is the next morning. Take off the katori and touch each drop with a clean finger. Then lift one side of each plate slowly. What does each drop do?",
      "ask": [
       {
-       "q": "What happened to the drop under the fan? What happened to the covered drop?",
+       "q": "What did the open drop do, and what did the covered drop do?",
        "good": [
-        "The fan drop went thick and sticky. It hardly moved.",
-        "The covered drop was still wet and ran down the plate."
+        "Your child says what they really saw and felt, such as sticky, wet, smaller, ran down or stayed."
        ]
       }
      ],
-     "parent": "The open drop is usually thick, sticky and smaller. It may even dry into a hard, shiny crust. The covered drop stays runny, and you may see tiny water drops inside the katori. In very damp weather, leave the plates one more day."
+     "parent": "If both drops are still runny, which can happen in very damp weather, leave the plates for one more day and look again.",
+     "after": "Most families find that the open drop has become smaller, thick and sticky, and that it hardly moves. Sometimes it dries into a hard, shiny layer. The covered drop is usually still wet and runs down the plate, and there may be tiny drops of water inside the katori."
     },
     {
      "id": "s6",
      "mins": 5,
-     "do": "1. Ask your child what they saw, and why they think it happened. 2. Then tell them how bees make honey.",
-     "say": "The moving air took water out of the open drop. The water evaporated, which means it went into the air as tiny bits too small to see. Bees fan their wings over nectar in the same way, until the nectar turns thick. That is honey.",
-     "kid": "The fan dried the open drop. Bees fan nectar with their wings. Then nectar turns into honey.",
+     "do": "1. Ask your child what they saw, and why they think it happened. 2. Ask the question below. 3. Then open 'Tried it? See why' and read it together.",
+     "say": "Was your guess right? Why do you think the two drops did that?",
+     "kid": "Tell a grown-up what each drop did, and if your guess was right. Why do you think it happened? Remember that only one thing was different: one drop had moving air over it, and the other was under the katori.",
      "ask": [
       {
-       "q": "Why did the covered drop stay runny?",
+       "q": "What could the katori stop from happening?",
        "good": [
-        "The katori kept the moving air away.",
-        "The water could not go off into the room."
+        "It kept the moving air away.",
+        "It didn't let the water go out into the room."
        ]
       }
      ],
      "check": {
       "t": "mcq",
-      "q": "The open drop turned thick, and the covered drop stayed runny. Why?",
+      "q": "Two drops of the same sugar water were left overnight, one open under a fan and one under a katori. What was different for the open drop?",
       "options": [
-       "The fan added sugar",
-       "Moving air made the water evaporate from the open drop",
-       "The katori made the drop cold"
+       "It had more sugar in it",
+       "Moving air could carry its water away",
+       "It was colder, so it froze"
       ],
       "a": 1,
-      "why": "Nothing was added to either drop. Moving air carried water away from the open drop, so less water was left with the sugar. Under the katori, the water could not get away."
-     }
+      "why": "Nobody added anything to either drop. Moving air carried water away from the open drop, and the sugar stayed behind. Under the katori the water couldn't get away."
+     },
+     "after": "The water in the open drop evaporated. That means it went into the air in tiny bits, too small to see, and the moving air from the fan carried them away. Sugar can't go into the air like that, so it stayed on the plate, and the drop got thicker. Under the katori the water had nowhere to go, so that drop stayed runny. Bees do the same thing with their wings. They fan the nectar in the comb until enough water has gone, and then it is honey. Bees also mix in juices from their own bodies, so our thick sugar water is not real honey."
     }
    ],
    "example_chart": {
     "type": "table",
-    "title": "Made-up example results",
+    "title": "How to fill the table: both drops when they were fresh",
     "cols": [
      "Which drop",
      "How the drop looks and feels",
@@ -1130,29 +1321,41 @@
     ],
     "rows": [
      [
-      "Open, under the fan",
-      "Smaller, thick and sticky",
-      "Stays almost still, like honey"
+      "Open, just after we put it down",
+      "As big as a coin, clear and wet",
+      "Runs down like water"
      ],
      [
-      "Covered by a katori",
-      "Same size, wet and runny",
-      "Runs down the plate, like water"
+      "Covered, just after we put it down",
+      "As big as a coin, clear and wet",
+      "Runs down like water"
      ]
     ]
    },
    "setup": [
     {
-     "art": "A child stirring a spoon of sugar into a small steel cup of water until the water is clear.",
-     "caption": "1. Stir 1 spoon of sugar into 4 spoons of water."
+     "art": "Four teaspoons of water and one teaspoon of sugar going into a small steel cup.",
+     "caption": "Stir 1 teaspoon of sugar into 4 teaspoons of water."
     },
     {
-     "art": "Two steel plates on a table under a ceiling fan, each with a coin-sized drop, one drop covered by an upside-down katori.",
-     "caption": "2. Put a drop on each plate. Cover one drop. Leave them under the fan overnight."
+     "art": "A child looking at two plates with a question mark over each, one plate open and one covered by a katori.",
+     "caption": "What will each drop be like tomorrow? Guess, and say why."
     },
     {
-     "art": "Next morning: two plates tilted, the open drop thick and staying put, the covered drop running down in a thin line.",
-     "caption": "3. Next morning, tilt both plates. Which drop runs?"
+     "art": "Two plates on a table under a ceiling fan, one with an open drop and one with a katori over it.",
+     "caption": "One drop stays open, and the other is under the katori."
+    },
+    {
+     "art": "Evening: a child stands at the table and looks at the two plates without touching them.",
+     "caption": "In the evening, only look."
+    },
+    {
+     "art": "A hand lifting one side of a plate, with a curved arrow, and a question mark where the drop is.",
+     "caption": "Lift one side of each plate slowly. What does the drop do?"
+    },
+    {
+     "art": "A child and a grandparent at a table with two plates, and a speech bubble with the word why.",
+     "caption": "Say what you saw, and why you think it happened."
     }
    ],
    "art": "A tidy flat-lay on a plain table of everything for \"Nectar to Honey: what turns thin sugar water thick?\": sugar, water, small cup or katori, spoon, two steel plates, katori or small bowl, ceiling fan or table fan. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
@@ -1164,18 +1367,18 @@
    "title": "Leaf Plate, Cow Plate: sort your lunch",
    "mins": 10,
    "days": 1,
-   "context": "You will find out how much of your food comes from plants and how much from animals. In this activity you sort the foods from your kitchen or your lunch. Food from plants goes on one plate, and food from animals goes on the other.",
+   "context": "You will find out how much of your food comes from plants and how much comes from animals. You take small bits of food from your kitchen and sort them onto two plates, one for food from plants and one for food from animals. Some foods may be hard to place.",
    "materials": [
     {
-     "item": "two steel plates, with a paper label beside each: Leaf plate and Cow plate",
+     "item": "two steel plates, each with a paper label: Leaf plate and Cow plate",
      "qty": 2
     },
     {
-     "item": "small bits of 8 to 10 foods from the kitchen: a few grains of rice, some dal, a banana, a coconut piece, a curry leaf, a spoon of curd, a little ghee, salt, and an egg if your family eats eggs",
-     "qty": "8 to 10"
+     "item": "small bits of 8 to 10 foods from your kitchen. Rice, dal, banana, coconut, a curry leaf, curd, ghee and salt work well, and egg if your family eats it",
+     "qty": "8 to 10 foods"
     },
     {
-     "item": "a small katori for foods that fit neither plate",
+     "item": "a small katori for a food that fits on neither plate",
      "qty": 1
     }
    ],
@@ -1183,7 +1386,7 @@
     {
      "day": 1,
      "mins": 10,
-     "what": "Set out small bits of kitchen foods. Sort them onto the leaf plate and the cow plate. Talk about the tricky ones."
+     "what": "Put out small bits of food from the kitchen and sort them onto the leaf plate and the cow plate. Talk about the tricky ones."
     }
    ],
    "record": "Take a photo of your two plates and the foods on them, or draw them.",
@@ -1191,68 +1394,73 @@
     {
      "id": "s1",
      "mins": 2,
-     "do": "1. Write Leaf plate and Cow plate on two pieces of paper. Your child may add a small drawing. 2. Put one beside each plate. 3. Set out the foods.",
-     "say": "This is the leaf plate, for food from plants. This is the cow plate, for food from animals.",
-     "kid": "Look at the two plates and the foods.",
+     "do": "1. Write Leaf plate and Cow plate on two pieces of paper, and let your child draw a leaf and a cow on them. 2. Put one by each plate. 3. Put out small bits of 8 to 10 foods.",
+     "say": "The leaf plate is for food from plants, and the cow plate is for food from animals.",
+     "kid": "Put out two plates. One is the leaf plate, for food that was a part of a plant. The other is the cow plate, for food that any animal made. Put small bits of 8 to 10 foods in front of them, and a small katori at the side.",
      "ask": [
       {
-       "q": "Point to one food from a plant and one food from an animal. How do you know?",
+       "q": "Which food here do you think came from a plant? How do you know?",
        "good": [
-        "Rice and banana came from plants.",
-        "Milk and eggs came from animals."
+        "Banana, because it grows on a banana plant.",
+        "Any true answer with a reason."
        ]
       }
-     ]
+     ],
+     "parent": "If someone at home is allergic to a food, such as peanuts, egg or milk, leave that food out.",
+     "know": "Food from plants was once a part of a plant, such as a seed, a fruit, a leaf or a root. Food from animals was made by an animal, or made from something an animal gave us."
     },
     {
      "id": "s2",
      "mins": 5,
-     "do": "Your child picks up each food, says what it is, and puts it on a plate. Ask why each time.",
-     "say": "Where does this go? Who made this food, a plant or an animal?",
-     "kid": "Pick a food. Put it on a plate. Say why you chose that plate.",
+     "do": "Your child picks up one food at a time, says what it is, and puts it on a plate. Ask why each time.",
+     "say": "What is this food? Did it come from a plant or from an animal?",
+     "kid": "Pick up one food and say what it is. Did it come from a plant or from an animal? Put it on that plate and say why. If you think it came from neither, put it in the katori.",
      "ask": [
       {
-       "q": "Where does ghee go? Why?",
+       "q": "Where did you put the ghee, and why?",
        "good": [
-        "The cow plate, because ghee is made from milk."
+        "On the cow plate, because it is made from milk."
        ]
       },
       {
-       "q": "Where does salt go, and why?",
+       "q": "Where did you put the salt, and why?",
        "good": [
-        "On the side, because no plant or animal makes salt.",
-        "It is neither, because salt comes from sea water or the ground."
+        "In the katori, because no plant and no animal made it."
        ]
       }
      ],
-     "parent": "Salt fits neither plate. Put it in a small katori (a small bowl) to one side. Salt comes from sea water or the ground, and no plant or animal made salt. Don't explain the others yet. Let your child argue."
+     "parent": "Let your child explain before you say anything. If they don't know how a food is made, tell them how, and let them decide again. Curd and ghee are made from milk, and dal is a seed.",
+     "after": "Curd, ghee and paneer are all made from milk, so they go on the cow plate. Rice and dal are seeds, and a coconut is a fruit, so they go on the leaf plate. Salt goes in the katori. People get it from sea water or from the ground, and no plant or animal made it."
     },
     {
      "id": "s3",
      "mins": 3,
      "do": "Count the foods on each plate together.",
-     "say": "Count the foods on each plate with me. Which plate has more?",
-     "kid": "Count the foods on each plate.",
+     "say": "Count with me. Which plate has more?",
+     "kid": "Count the foods on the leaf plate, and then the foods on the cow plate. Which has more?",
      "ask": [
       {
        "q": "Why do you think that plate has more?",
        "good": [
-        "We eat lots of plants.",
-        "Rice and dal and vegetables are all plants."
+        "Your child gives any reason, such as 'We eat a lot of rice and vegetables'."
        ]
       }
      ],
-     "parent": "In most Indian kitchens, the leaf plate wins easily. Even in families who eat fish or meat, most of a meal is rice, wheat, dal and vegetables."
+     "after": "In most kitchens in India there is more on the leaf plate. Even in families who eat fish or meat, a big part of the meal is rice, wheat, dal and vegetables, and all of those come from plants."
     }
    ],
    "setup": [
     {
-     "art": "Two steel plates on a kitchen floor, one beside a paper with a leaf drawn on it and one beside a paper with a cow, and small bits of food in a line in front.",
-     "caption": "1. Make a leaf plate and a cow plate."
+     "art": "Two empty steel plates, one with a leaf label and one with a cow label, and eight foods in a row in front with an empty katori.",
+     "caption": "Make a leaf plate and a cow plate, and put the foods in front."
     },
     {
-     "art": "A child putting a banana on the leaf plate, with rice and a curry leaf already there, and a spoon of curd on the cow plate.",
-     "caption": "2. Sort each food onto a plate. Say why."
+     "art": "A hand holding a banana above the two empty plates, with a question mark.",
+     "caption": "Pick up one food. Which plate does it go on?"
+    },
+    {
+     "art": "A child pointing at the foods on a plate, with the numbers 1, 2, 3 beside the finger.",
+     "caption": "Count the foods on each plate."
     }
    ],
    "art": "A tidy flat-lay on a plain table of everything for \"Leaf Plate, Cow Plate: sort your lunch\": two steel plates, small bits of 8, small katori. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
@@ -1262,14 +1470,14 @@
    "title": "The Feely Bag: guess the food by touch",
    "mins": 10,
    "days": 1,
-   "context": "You will find out how much you can tell about a food with only your hands. In this activity you put your hand in a cloth bag and feel a food you cannot see. You guess the food, then say if it came from a plant or an animal.",
+   "context": "You will find out how much your hands can tell you about a food. You put your hand in a cloth bag and feel a food that you can't see. You guess which food it is, and then you say if it came from a plant or from an animal.",
    "materials": [
     {
      "item": "a cloth bag, or a pillow cover",
      "qty": 1
     },
     {
-     "item": "7 whole foods to feel: a potato, an onion, a lemon, a banana, a peanut in the shell, a piece of coconut, and one animal food, a boiled egg in the shell or a piece of paneer in a small bag",
+     "item": "7 foods to feel: a potato, an onion, a lemon, a banana, a peanut in its shell, a piece of coconut, and a boiled egg in its shell. If you don't eat eggs, use paneer in a small closed bag",
      "qty": 7
     }
    ],
@@ -1277,30 +1485,31 @@
     {
      "day": 1,
      "mins": 10,
-     "what": "Put whole foods in a bag. Feel each one, guess it, and say if it came from a plant or an animal."
+     "what": "Put 7 foods in a bag. Feel each one, guess what it is, and say if it came from a plant or from an animal."
     }
    ],
-   "record": "Line up the foods in two groups on the mat, plant foods and animal foods. Take a photo, or draw them with a green dot by each plant food and a red dot by each animal food.",
+   "record": "Put the foods in two groups on the mat, from plants and from animals. Take a photo, or draw them with a green dot by each food from a plant and a red dot by each food from an animal.",
    "flow": [
     {
      "id": "s1",
      "mins": 2,
-     "do": "Without your child seeing, put the foods in the bag.",
-     "say": "There are some foods in this bag. You can only use your hands. No peeping!",
-     "kid": "Put your hand in the bag and feel one food. Keep your eyes shut."
+     "do": "1. Put the 7 foods in the bag when your child is not looking. 2. Hold the bag open, just wide enough for a hand.",
+     "say": "There are some foods in this bag. You can use only your hands, so no peeping!",
+     "kid": "A grown-up has put 7 foods in the bag. Close your eyes, put one hand in, and hold one food.",
+     "parent": "Keep the peanut away from children under five, because they could choke on it. Leave out any food that someone at home is allergic to."
     },
     {
      "id": "s2",
      "mins": 6,
-     "do": "1. Your child feels one food and describes the food out loud. 2. They guess what it is. 3. They take it out to check. 4. They say if it came from a plant or an animal.",
-     "say": "Is it smooth or rough? Hard or soft? What do you think it is? Did a plant or an animal make this food?",
-     "kid": "Feel one food. Guess what it is. Then take it out to check.",
+     "do": "1. Your child feels one food and tells you about it. 2. They guess what it is. 3. They take it out and look. 4. They say if it came from a plant or from an animal. 5. Do this for all 7 foods.",
+     "say": "Is it smooth or rough? Is it hard or soft? What do you think it is?",
+     "kid": "Feel one food in the bag. Is it smooth or rough, hard or soft, long or round? Guess what it is, and then take it out to see. Did it come from a plant or from an animal? Do this until the bag is empty.",
      "ask": [
       {
-       "q": "What did you feel that told you what the food was?",
+       "q": "What did you feel that helped you guess?",
        "good": [
-        "It was bumpy and light.",
-        "It rattled when I shook it."
+        "It was long and a little curved, so I thought of a banana.",
+        "It was rough, and it made a small sound when I shook it."
        ]
       }
      ]
@@ -1308,29 +1517,33 @@
     {
      "id": "s3",
      "mins": 2,
-     "do": "Lay all the foods on the mat in two groups, plant foods and animal foods.",
-     "say": "How many came from plants? How many came from animals?",
-     "kid": "Count each group.",
+     "do": "Put all the foods on the mat in two groups, the ones from plants and the ones from animals.",
+     "say": "How many came from plants, and how many came from animals?",
+     "kid": "Make two groups on the mat, food from plants and food from animals. Count each group.",
      "ask": [
       {
-       "q": "Which part of a plant is the potato, and which part is the peanut?",
+       "q": "Which of these foods do you think grew under the soil?",
        "good": [
-        "The potato is a stem that grows under the soil.",
-        "The peanut is a seed."
+        "Potato, onion and peanut all grow in the soil.",
+        "Any guess, and then you can look at 'See why' together."
        ]
       }
      ],
-     "parent": "A potato is a fat stem that grows under the soil. A peanut is a seed, and peanut pods grow under the soil too. An onion is made of thick leaves."
+     "after": "A potato is a fat part of the stem that grows under the soil, and not a root. An onion is made of thick leaves, packed one around the other, and it grows half in the soil. A peanut is a seed, and it grows in a shell under the soil. The lemon, the banana and the coconut are fruits, and they grew above the ground."
     }
    ],
    "setup": [
     {
-     "art": "A cloth bag on a floor mat, with a child's hand inside it and a parent watching.",
-     "caption": "1. Feel a food in the bag. No peeping."
+     "art": "A child with eyes closed and one hand inside a tied cloth bag on a mat.",
+     "caption": "Close your eyes and feel one food in the bag."
     },
     {
-     "art": "A potato, an onion, a lemon, a banana, a peanut in the shell and a coconut piece in a row on a mat.",
-     "caption": "2. Take each food out. Plant or animal?"
+     "art": "A hand coming out of the cloth bag with a lemon, and the words plant or animal with a question mark.",
+     "caption": "Take the food out. Did it come from a plant or an animal?"
+    },
+    {
+     "art": "A mat divided in two empty halves marked from plants and from animals, with seven foods in front of it.",
+     "caption": "Put the foods in two groups and count them."
     }
    ],
    "art": "A tidy flat-lay on a plain table of everything for \"The Feely Bag: guess the food by touch\": cloth bag, 7 whole foods. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
@@ -1340,14 +1553,14 @@
    "title": "The Ants' Menu: what do ants carry home?",
    "mins": 15,
    "days": 1,
-   "context": "You will find out what ants eat. In this activity you put tiny bits of different foods near where ants walk. Then you watch which foods the ants find and carry away. Ants eat food from plants and from animals, like many people do.",
+   "context": "You will find out what ants like to eat. You put tiny bits of four foods near a place where ants walk. Then you watch which foods they find, and which ones they carry home.",
    "materials": [
     {
      "item": "a piece of paper or a small steel lid",
      "qty": 1
     },
     {
-     "item": "tiny bits of 4 foods: a few grains of sugar, a crumb of chapati or idli, a tiny bit of boiled egg white or paneer, and a grain of raw rice",
+     "item": "tiny bits of 4 foods: a few grains of sugar, a crumb of chapati or idli, a tiny bit of boiled egg white or paneer, and one grain of raw rice",
      "qty": 4
     }
    ],
@@ -1355,60 +1568,65 @@
     {
      "day": 1,
      "mins": 15,
-     "what": "Put four tiny food bits near an ant trail. Watch for 5 minutes, then check again after half an hour."
+     "what": "Put four tiny bits of food near a line of ants. Watch for 5 minutes, and look again after half an hour."
     }
    ],
-   "record": "Write down each food and how many ants you counted at it. You can also take a photo of the paper.",
+   "record": "Write the name of each food and how many ants you counted there, or ask a grown-up to write it. You can also take a photo.",
    "flow": [
     {
      "id": "s1",
      "mins": 4,
-     "do": "1. Find where ants walk: the kitchen floor, a window ledge, or near the dustbin. 2. Put a sheet of paper there. 3. Put the four food bits in a row on the paper, a finger apart.",
-     "say": "We will put four foods near the ants. Which food will the ants like best?",
-     "kid": "Put the four foods on the paper, a finger apart.",
+     "do": "1. Find a place where small ants walk, such as the kitchen floor near a wall. 2. Put a sheet of paper there. 3. Your child puts the four foods in a row on it, one finger apart.",
+     "say": "We'll put four foods near the ants. Which one do you think they'll go to first?",
+     "kid": "Find a place where ants walk, and put a sheet of paper there. Put 4 foods on it in a row, one finger apart: a few grains of sugar, a crumb of chapati, a tiny bit of boiled egg white or paneer, and a grain of rice. Which one do you think the ants will go to first?",
      "ask": [
       {
        "q": "Why do you think so?",
        "good": [
-        "Sugar, because ants like sweet things.",
-        "The egg, because ants eat insects."
+        "Any food, with a reason, such as 'Sugar, because it is sweet'."
        ]
       }
-     ]
+     ],
+     "parent": "Some ants bite, and red ants can hurt. Choose small black ants if you can. Look at them without touching or blowing on them."
     },
     {
      "id": "s2",
      "mins": 6,
-     "do": "Watch together for 5 minutes. Count the ants at each food.",
-     "say": "Look closely. Which food has the most ants?",
-     "kid": "Watch. Count the ants at each food.",
+     "do": "Watch together for 5 minutes. Count the ants at each food, and write the numbers down.",
+     "say": "Look closely. How many ants are at each food?",
+     "kid": "Sit still and watch for 5 minutes. Don't touch the ants. Count how many are at each food. Then leave the paper there for half an hour.",
      "wait": "Leave the paper for half an hour, then look again."
     },
     {
      "id": "s3",
      "mins": 5,
-     "do": "Look again after half an hour. Then clean up.",
-     "say": "Which foods did the ants find? Did they carry any away?",
-     "kid": "Look at each food again. Which ones are gone?",
+     "do": "1. Look again after half an hour. 2. Talk about what you see. 3. Take the paper away and throw the food bits in the dustbin.",
+     "say": "Which foods did the ants find? Did they carry any of them away?",
+     "kid": "Look at each food again. Has any food become smaller, or gone? Where are the ants taking it? Then throw the bits of food in the dustbin and wash your hands.",
      "ask": [
       {
-       "q": "Do ants eat food from plants, from animals, or both?",
+       "q": "Did your ants take food from plants, food from animals, or both?",
        "good": [
-        "Both. They went to the sugar and the egg."
+        "Your child answers from what they saw. Sugar, chapati and rice come from plants. Egg and paneer come from animals."
        ]
       }
      ],
-     "parent": "Many kinds of ants live in Indian homes, and they like different foods. Sugar is usually found first. If no ants come in an hour, try again near the kitchen sink on another day."
+     "parent": "If no ants come in an hour, try again near the kitchen sink on another day.",
+     "after": "Many kinds of ants live in our homes, and they like different foods. Lots of them find the sugar first. Many ants eat food from plants and food from animals, as a crow does and as many people do. They carry bits home because the other ants and the young ants in the nest need to eat too."
     }
    ],
    "setup": [
     {
-     "art": "A small paper on a kitchen floor near an ant trail, with four tiny food bits in a row: sugar, a chapati crumb, a bit of egg white and a rice grain.",
-     "caption": "1. Put four tiny food bits near the ants."
+     "art": "A sheet of paper near a line of ants with four tiny food bits in a row: sugar, a chapati crumb, egg white and a rice grain.",
+     "caption": "Put four tiny foods in a row, one finger apart."
     },
     {
-     "art": "Close-up of small black ants gathered round the sugar grains and a few carrying a crumb away.",
-     "caption": "2. Watch which foods the ants visit."
+     "art": "A child sitting beside the paper, watching, with a clock that says 5 minutes.",
+     "caption": "Watch for 5 minutes and count the ants at each food."
+    },
+    {
+     "art": "The paper with four circles marked sugar, chapati, egg white and rice, and a question mark in each.",
+     "caption": "Look again after half an hour. What is left of each food?"
     }
    ],
    "art": "A tidy flat-lay on a plain table of everything for \"The Ants' Menu: what do ants carry home?\": piece of paper or a small steel lid, tiny bits of 4 foods: a few grains of sugar. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
@@ -1420,10 +1638,10 @@
    "title": "My Food Week: a leaf and cow diary",
    "mins": 35,
    "days": 7,
-   "context": "You will find out whether you eat more food from plants or from animals. In this one-week project you write down what you eat for lunch each day. You put a green dot next to food from plants and a red dot next to food from animals. At the end you count the dots.",
+   "context": "You will find out if you eat more food from plants or more food from animals. For one week, you write down what you have for lunch each day. You put a green dot by each food from a plant and a red dot by each food from an animal. On day 7 you count the dots.",
    "materials": [
     {
-     "item": "a sheet of paper folded into 7 boxes, one for each day",
+     "item": "a sheet of paper folded into 8 boxes: one for each day, and the last one for the numbers",
      "qty": 1
     },
     {
@@ -1435,7 +1653,7 @@
     {
      "day": 1,
      "mins": 5,
-     "what": "Fold the paper into 7 boxes. Write today's lunch in the first box. Add green and red dots."
+     "what": "Fold the paper into 8 boxes. Write today's lunch in the first box, and add green and red dots."
     },
     {
      "day": 2,
@@ -1465,61 +1683,66 @@
     {
      "day": 7,
      "mins": 10,
-     "what": "Write today's lunch. Count all the green dots and all the red dots. Talk about what you found."
+     "what": "Write today's lunch and add the dots. Count all the green dots and all the red dots, and talk about what you found."
     }
    ],
-   "record": "Keep the food week sheet, with the number of green dots and red dots written at the bottom.",
+   "record": "Keep the sheet, with the number of green dots and the number of red dots in the last box.",
    "flow": [
     {
      "id": "s1",
      "mins": 5,
-     "do": "1. Fold a sheet into 7 boxes. 2. Write a day in each box. 3. Your child tells you the foods in today's lunch, and you write each food in the first box. 4. Put a green dot by each food from a plant and a red dot by each food from an animal.",
-     "say": "Tell me what is in your lunch, and I will write each food. Then put a green dot by each food from a plant and a red dot by each food from an animal.",
-     "kid": "Say the foods in your lunch. Green dot for plants. Red dot for animals.",
-     "wait": "Do the same every day for six more days."
+     "do": "1. Fold a sheet in half three times and open it, so that you have 8 boxes. 2. Number the boxes 1 to 7 for the days, and leave the last one empty. 3. In box 1, write each food your child had for lunch. 4. Your child adds the dots.",
+     "say": "Tell me what was in your lunch. I'll help you write it, and you add the dots.",
+     "kid": "Fold a sheet of paper in half three times and open it. Now you have 8 boxes. Write 1 to 7 in the first seven, one for each day. In box 1, write or draw the foods you had for lunch. Put a green dot by each food from a plant, and a red dot by each food from an animal.",
+     "wait": "Do the same every day for six more days.",
+     "know": "A food can get two dots if it has a plant food and an animal food in it. Curd rice gets a green dot for the rice and a red dot for the curd."
     },
     {
      "id": "s2",
      "mins": 4,
-     "do": "Each day, your child says the foods in lunch, you write them, and your child adds the dots. Talk about one food each day.",
-     "say": "Look at today's lunch. Pick one food. Did a plant make this food, or an animal?",
-     "kid": "Say what is in today's lunch. Add a dot to each food.",
+     "do": "Each day, your child says what was in lunch. You write it or they draw it, and they add the dots.",
+     "say": "What did you have for lunch today? Pick one food. Did it come from a plant or from an animal?",
+     "kid": "Do this every day until day 7. Write or draw today's lunch in today's box, and put a green or a red dot by each food.",
      "ask": [
       {
-       "q": "Suppose lunch is sambar with dal, tomato and drumstick. Which dot does each one get?",
+       "q": "Suppose lunch is sambar with dal, tomato and drumstick. Which colour does each one get?",
        "good": [
-        "All green. They are all from plants."
+        "All three get green dots, because they all come from plants."
        ]
       }
      ],
-     "parent": "One food can get two dots. Curd rice gets a green dot for the rice and a red dot for the curd."
+     "parent": "Salt and water don't come from a plant or an animal, so they get no dot."
     },
     {
      "id": "s3",
      "mins": 10,
-     "do": "1. On day 7, count all the green dots. 2. Count all the red dots. 3. Write both numbers at the bottom.",
+     "do": "1. On day 7, count all the green dots together. 2. Count all the red dots. 3. Write both numbers in the last box.",
      "say": "Let's count the dots. Which colour has more?",
-     "kid": "Count the green dots. Count the red dots.",
+     "kid": "On day 7, count all the green dots and then all the red dots. Write the two numbers in the last box. Which colour has more?",
      "ask": [
       {
-       "q": "Why do you think that colour has more dots?",
+       "q": "Why do you think that colour has more?",
        "good": [
-        "We eat lots of rice and vegetables.",
-        "Most of our food is from plants."
+        "Any reason from what your family eats."
        ]
       }
      ],
-     "parent": "Every family is different. A family who eats fish every day will have more red dots. The point is to look closely at what is on the plate."
+     "parent": "Every family eats differently, and no number is better than another here.",
+     "after": "In many homes there are more green dots, because rice, wheat, dal, vegetables and fruit all come from plants. A family who has fish, eggs, curd or milk every day will have more red dots than a family who doesn't."
     }
    ],
    "setup": [
     {
-     "art": "A boy writes his lunch in the first box of a sheet folded into seven boxes, with a green crayon and a red crayon beside it and his mother watching.",
-     "caption": "1. Write lunch each day. Add green and red dots."
+     "art": "A boy writes his lunch on a folded sheet, with a green crayon and a red crayon beside it and his mother watching.",
+     "caption": "Write or draw your lunch in the first box."
     },
     {
-     "art": "The full sheet on day 7, with a child counting the green dots with a finger.",
-     "caption": "2. On day 7, count the dots."
+     "art": "One box of the sheet, marked day 2, with a drawing of a plate and a green and a red crayon beside it.",
+     "caption": "Each day, fill one box and add the dots."
+    },
+    {
+     "art": "The sheet with eight boxes, seven numbered, and the last with a green dot and a red dot, each followed by an empty line.",
+     "caption": "On day 7, count each colour and write the numbers in the last box."
     }
    ],
    "art": "A tidy flat-lay on a plain table of everything for \"My Food Week: a leaf and cow diary\": sheet of paper folded into 7 boxes, green crayon and a red crayon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
@@ -1530,45 +1753,46 @@
    "id": "c1",
    "title": "Be a Bee: which tongue carries the most nectar?",
    "mins": 20,
-   "context": "This is a making and testing challenge. You try different tools as a pretend bee's tongue. You find out which one carries the most sugar water from a cup to a bottle cap.",
-   "problem": "A bee must carry nectar home from many flowers. Which of five tools carries the most sugar water from a cup to a bottle cap in 10 dips?",
+   "context": "You pretend to be a bee and try five tools as your tongue. You find out which one carries the most sugar water from a glass to a small bowl in 10 dips. Then you make a bee tongue of your own and test it.",
+   "problem": "A bee has to carry nectar home from many flowers. Nectar is the sweet juice inside a flower. Which of five tools carries the most sugar water from a glass to a small bowl in 10 dips?",
    "constraints": [
     "Use only things from home.",
-    "Each tool gets exactly 10 dips.",
-    "Dip, carry, and tap or squeeze the water into the cap each time. No pouring."
+    "Each tool gets exactly 10 dips, and each tool has its own small bowl.",
+    "Each time, dip the tool, carry it over, and tap or squeeze the sugar water into the bowl. You can't lift the glass and pour."
    ],
    "materials": [
-    "a cup of sugar water, the pretend nectar from the experiment",
-    "5 bottle caps, the 'hives'",
+    "a glass of water with 2 teaspoons of sugar stirred in, as pretend nectar",
+    "5 small bowls or cups of the same size, as the hives",
     "a straw",
     "a cotton bud",
-    "a small paintbrush",
+    "a small clean paintbrush",
     "a teaspoon",
-    "a strip of cloth"
+    "a strip of clean cloth, as long as your hand",
+    "a tray, for the drips"
    ],
    "general": [
-    "A spoon, because a spoon can scoop.",
-    "A straw, with a finger over the top to hold the water in.",
-    "A strip of cloth, which soaks up the water."
+    "A teaspoon, which can scoop up water.",
+    "A straw, with a finger over the top to keep the water in.",
+    "A strip of cloth, which soaks up water."
    ],
    "creative": [
-    "A paintbrush, whose hairs hold water between them, like a real honey bee's hairy tongue.",
+    "A paintbrush, which holds water between the hairs.",
     "Two cotton buds tied together.",
-    "A fold of paper shaped like a little cup."
+    "A piece of paper folded like a tiny cup."
    ],
-   "your_turn": "Make your own bee tongue from things at home. Give your tool 10 dips. Did it carry more sugar water than the best of the five tools?",
+   "your_turn": "Make your own bee tongue from things at home and give it 10 dips. Did it carry more than the best of the five tools?",
    "flow": [
     {
      "id": "c1s1",
      "mins": 3,
-     "do": "Read the challenge to your child. Show the cup of sugar water, the five bottle caps and the five tools.",
-     "say": "You are a bee. This cup is a flower full of nectar. These caps are your hives.",
-     "kid": "Look closely at the five tools.",
+     "do": "1. Stir 2 teaspoons of sugar into a glass of water. 2. Put the glass, the five bowls and the five tools on a tray. 3. Read the challenge to your child.",
+     "say": "You are a bee. This glass is a flower full of nectar, and these bowls are your hives.",
+     "kid": "You are a bee, and the glass of sugar water is your flower. Your five tongues are a straw, a cotton bud, a paintbrush, a teaspoon and a strip of cloth. Which one do you think will carry the most sugar water to a bowl in 10 dips?",
      "ask": [
       {
-       "q": "Which tool do you think will carry the most? Why?",
+       "q": "Why do you think so?",
        "good": [
-        "The spoon, because the spoon is the biggest.",
+        "The spoon, because it is the biggest.",
         "The cloth, because cloth soaks up water."
        ]
       }
@@ -1577,57 +1801,67 @@
     {
      "id": "c1s2",
      "mins": 10,
-     "do": "1. Your child dips one tool into the cup, carries it to a bottle cap, and taps or squeezes the sugar water into the cap. 2. Do this 10 times. 3. Do the same with each tool, using a new cap each time. 4. Line up the caps.",
-     "say": "Dip, carry, drip. Ten times. Count with me.",
-     "kid": "Dip, carry, drip. Do it ten times with each tool."
+     "do": "1. Your child dips one tool in the glass, carries it to a bowl, and taps or squeezes the water out. 2. Do this 10 times. 3. Do the same with each tool, with a new bowl each time.",
+     "say": "Dip it, carry it, let it drip. Count ten with me.",
+     "kid": "Take one tool and dip it in the glass. Carry it to a bowl, and tap or squeeze the sugar water out. Do this 10 times. Then do 10 dips with each of the other tools, using a new bowl for each.",
+     "parent": "Put a little paper by each bowl with a drawing of the tool, so that you remember which is which."
     },
     {
      "id": "c1s3",
      "mins": 4,
-     "do": "Line up the five caps and look at them together.",
-     "say": "Which cap has the most nectar? Which tool filled it?",
-     "kid": "Compare the caps. Pick the fullest one.",
+     "do": "Put the five bowls in a row and look at them together.",
+     "say": "Which bowl has the most sugar water in it? Which tool filled it?",
+     "kid": "Put the five bowls in a row and look into each one. Which has the most sugar water? Which has the least?",
      "ask": [
       {
-       "q": "Why did that tool carry the most?",
+       "q": "Why do you think that tool carried the most?",
        "good": [
-        "It held lots of drops between the hairs.",
-        "It was big."
+        "It could scoop up a lot of water.",
+        "It soaked up a lot of water."
        ]
       }
      ],
-     "parent": "Results differ with the tools you have. The spoon often carries the most, and the paintbrush often beats the straw and the cotton bud."
+     "after": "Your results depend on your tools. The teaspoon and the cloth usually carry the most. The cotton bud and the paintbrush carry only a little each time, in the spaces between their threads or hairs. A bee also carries only a tiny amount from each flower, so she has to visit very many flowers."
     },
     {
      "id": "c1s4",
      "mins": 3,
-     "do": "Tell your child about a real bee's tongue.",
-     "say": "A real honey bee has a long, hairy tongue. Nectar sticks between the hairs, like water on your paintbrush. Then she sucks the nectar up.",
-     "kid": "A real bee's tongue is hairy. Nectar sticks to the hairs.",
+     "do": "1. Ask your child the question. 2. Then read 'See why' together.",
+     "say": "Which of our tools do you think is most like a real bee's tongue?",
+     "kid": "Look at your five tools again. Which one do you think is most like a real honey bee's tongue? Say why. Then answer the question.",
      "check": {
       "t": "mcq",
-      "q": "How does a honey bee's tongue pick up nectar?",
+      "q": "Which part of a bee do you think picks up the nectar from a flower?",
       "options": [
-       "Nectar sticks between the tiny hairs on her tongue",
-       "She scoops nectar with her legs",
-       "She waits for rain to wash nectar into the hive"
+       "Her tongue, which has tiny hairs",
+       "Her legs, which scoop it up",
+       "Her wings, which soak it up"
       ],
       "a": 0,
-      "why": "A honey bee's tongue is covered in tiny hairs. Nectar clings between the hairs, like water on a paintbrush, and she draws the nectar into her mouth."
-     }
+      "why": "A honey bee's tongue is covered with tiny hairs. Nectar sticks between them, like water on a paintbrush, and she draws it into her mouth."
+     },
+     "after": "A honey bee's tongue is most like the paintbrush. It is long and thin and covered with tiny hairs. Nectar sticks in the spaces between the hairs, and then she draws it up into her mouth. She does this again and again, very fast."
     }
    ],
    "setup": [
     {
-     "art": "A cup of sugar water on a tray with five bottle caps in a row, and a straw, a cotton bud, a paintbrush, a teaspoon and a strip of cloth beside them.",
-     "caption": "1. One cup of nectar, five caps, five tools."
+     "art": "A glass of sugar water, five small empty bowls, and a straw, a cotton bud, a paintbrush, a teaspoon and a strip of cloth.",
+     "caption": "One glass of pretend nectar, five bowls and five tools."
     },
     {
-     "art": "A child dipping a small paintbrush in the cup and dripping it into a bottle cap.",
-     "caption": "2. Give each tool 10 dips. Which cap fills most?"
+     "art": "A hand holding a paintbrush above a small bowl, with an arrow from the glass to the bowl and the words 10 dips.",
+     "caption": "Give each tool 10 dips, with a new bowl for each."
+    },
+    {
+     "art": "Five small bowls in a row with a question mark over each and the tool it belongs to below.",
+     "caption": "Which bowl has the most?"
+    },
+    {
+     "art": "A bee on a flower with a question mark near her mouth.",
+     "caption": "Which tool is most like a bee's tongue?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Be a Bee: which tongue carries the most nectar?\": cup of sugar water, 5 bottle caps, straw, cotton bud, small paintbrush, teaspoon, strip of cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A glass of sugar water, 5 small empty bowls, a straw, a cotton bud, a small paintbrush, a teaspoon, a strip of cloth and a tray."
   }
  ],
  "videos": [
@@ -1697,11 +1931,11 @@
       ]
      ],
      "a": "see items",
-     "why": "Rice, bananas and palak are parts of plants. Milk and eggs are made by animals, and curd is made from milk."
+     "why": "Rice, banana and palak are parts of plants. A cow made the milk, a hen laid the egg, and curd is made from milk."
     },
     {
      "t": "match",
-     "p": "Draw a line from each food to the plant or animal who made that food.",
+     "p": "Draw a line from each food to the plant or animal who made it.",
      "pairs": [
       [
        "honey",
@@ -1721,7 +1955,7 @@
       ]
      ],
      "a": "pairs as given",
-     "why": "Bees make honey from nectar. A cow makes milk. A hen lays eggs. A coconut grows on a coconut palm.",
+     "why": "Bees make honey from nectar, a cow makes milk, a hen lays eggs, and a coconut grows on a coconut palm.",
      "art": "Four foods on the left and four makers on the right, mixed up: honey, milk, an egg, a coconut, and a hen, a coconut palm, bees, a cow."
     },
     {
@@ -1733,51 +1967,51 @@
       "A mango"
      ],
      "a": 2,
-     "why": "A mango is the fruit of the mango tree. Eggs and milk are made by animals."
+     "why": "A mango is the fruit of the mango tree. A hen makes eggs, and a cow makes milk."
     },
     {
      "t": "draw",
-     "p": "In the Nectar to Honey experiment, you left one drop of sugar water under a fan and covered another drop with a katori. Draw the two plates as they looked the next morning. Show which drop ran when you tilted the plate.",
-     "a": "The open drop thick and still. The covered drop running down the plate.",
-     "why": "A strong drawing shows the open drop staying put and the covered drop running in a line.",
+     "p": "Draw your two plates from the Nectar to Honey experiment, the way they looked when you tilted them the next morning. Show what each drop did.",
+     "a": "What your child really saw. In most homes the open drop stays almost still, and the covered drop runs down the plate.",
+     "why": "A good drawing shows both drops, and it's easy to see which one was under the katori.",
      "how": "e1",
      "art": "An empty box with two plate outlines."
     },
     {
      "t": "truefalse",
-     "p": "Green plants make their own food, using sunlight, air and water.",
+     "p": "Green plants make their own food from sunlight, air and water.",
      "a": true,
-     "why": "True. Leaves use the energy in sunlight to make sugar from air and water. The sugar is the plant's food."
+     "why": "True. Leaves use sunlight to make sugar from water and a part of the air, and that sugar is the plant's food."
     },
     {
      "t": "write",
-     "p": "In the Nectar to Honey experiment, why did the drop of sugar water under the fan turn thick? Say your answer out loud, and a grown-up writes it down.",
+     "p": "In the Nectar to Honey experiment, why did the drop under the fan get thick? Say your answer, and a grown-up writes it down.",
      "lines": 2,
-     "a": "The moving air made the water evaporate. Less water was left, so the sugar water turned thick.",
-     "why": "A strong answer says the water went into the air, and uses what the child saw: the open drop got smaller and stickier.",
+     "a": "Its water evaporated, which means it went into the air. The sugar stayed behind, so the drop got thicker.",
+     "why": "A good answer says where the water went. It may also say what the child saw, such as the drop getting smaller and sticky.",
      "how": "e1"
     },
     {
      "t": "perspective",
-     "p": "The first child, aged 7, and her brother the second child, aged 5, live in Chennai. They are eating honey on dosa.",
+     "p": "A sister who is 7 and her brother who is 5 live in Chennai. They are eating dosa with honey, and they don't agree about the honey.",
      "views": [
       {
-       "who": "The first child",
-       "says": "Honey is food from an animal, because bees make honey."
+       "who": "The sister",
+       "says": "Honey is food from an animal, because bees make it."
       },
       {
-       "who": "The second child",
-       "says": "Honey is food from a plant, because honey comes from flowers."
+       "who": "The brother",
+       "says": "Honey is food from a plant, because it comes from flowers."
       }
      ],
-     "ask": "Who do you agree with? Why? Then say one thing the other one has right.",
+     "ask": "Who do you agree with, and why? Then say one thing the other one is right about.",
      "lines": 3,
-     "a": "A strong answer picks a side with a reason, then sees the other side. The flower made the nectar, and the bees dried the nectar into honey. So both are right.",
-     "why": "Honey needs both a plant and an animal. Some foods do not fit only one group."
+     "a": "Any side with a reason. The flower made the nectar, and the bees dried it into honey, so both of them are right about something.",
+     "why": "Honey needs a plant and an animal. Some foods don't fit in only one group."
     },
     {
      "t": "odd",
-     "p": "Three of these grew on a plant. Which one did not?",
+     "p": "Three of these came from plants. Which one did not?",
      "opts": [
       "An idli",
       "A coconut",
@@ -1785,35 +2019,35 @@
       "A tomato"
      ],
      "a": 2,
-     "why": "An idli is made from rice and urad dal, which are seeds. A coconut and a tomato are fruits. A hen laid the egg."
+     "why": "A hen laid the egg. An idli is made from rice and urad dal, which are seeds, and a coconut and a tomato are fruits."
     },
     {
      "t": "count",
-     "p": "A lunch is rice, sambar, curd, a banana and a glass of buttermilk. How many of these came from an animal?",
+     "p": "Lunch is rice, sambar, curd, a banana and a glass of buttermilk. How many of these came from an animal?",
      "a": 2,
-     "why": "Curd and buttermilk are both made from milk, so 2 came from an animal. Rice, sambar and the banana came from plants."
+     "why": "Curd is made from milk, and buttermilk is made from curd, so those 2 came from an animal. The rice, the sambar and the banana came from plants."
     },
     {
      "t": "label",
-     "p": "Here is the journey of honey. Write or say what is in each box: flower, bee, honeycomb, honey jar.",
+     "p": "Look at the four pictures. They show how honey is made, from the first box to the last. Write or say the name of each one: flower, bee, honeycomb, honey jar.",
      "labels": [
-      "where the nectar is made",
-      "who carries the nectar home",
-      "where the nectar is dried",
-      "what we eat"
+      "Box 1: where the nectar is made",
+      "Box 2: who carries the nectar home",
+      "Box 3: where the nectar is dried",
+      "Box 4: what we eat"
      ],
      "a": [
-      "where the nectar is made: flower",
-      "who carries the nectar home: bee",
-      "where the nectar is dried: honeycomb",
-      "what we eat: honey jar"
+      "Box 1: where the nectar is made: flower",
+      "Box 2: who carries the nectar home: bee",
+      "Box 3: where the nectar is dried: honeycomb",
+      "Box 4: what we eat: honey jar"
      ],
-     "why": "The flower makes nectar. A worker bee carries the nectar home. Bees dry the nectar in the honeycomb. Then it is honey.",
-     "art": "Four boxes in a row joined by arrows: a flower, a bee flying, a honeycomb, a jar of honey, each with an empty label."
+     "why": "A flower makes the nectar, and a worker bee carries it home. The bees dry it in the honeycomb, and then it is honey.",
+     "art": "Four boxes in a row joined by arrows, numbered 1 to 4: a flower, a bee flying, a honeycomb, a jar of honey, each with an empty line below for the name."
     },
     {
      "t": "order",
-     "p": "Put these in order, from first to last.",
+     "p": "Put these in order, from what happens first to what happens last.",
      "items": [
       "Bees fan the nectar until it is thick.",
       "A flower makes nectar.",
@@ -1826,21 +2060,21 @@
       "Bees fan the nectar until it is thick.",
       "We eat the honey."
      ],
-     "why": "Nectar is made first, then carried, then dried into honey, and last of all eaten."
+     "why": "The flower makes the nectar before a bee can drink it. She has to carry it home before the bees can dry it, and we can eat honey only after it has been made."
     },
     {
      "t": "draw",
-     "p": "Draw one food from a plant and one food from an animal that you ate today.",
+     "p": "Draw one food from a plant and one food from an animal. Choose foods that you ate this week, or that you have seen someone eat.",
      "a": "Any two true examples, such as a dosa and a glass of milk.",
-     "why": "A strong drawing names both foods and can say who made each one.",
+     "why": "A good drawing has the name of each food, and your child can say which plant or animal it came from.",
      "art": "An empty box split into two halves, one with a small leaf at the top and one with a small cow."
     },
     {
      "t": "write",
-     "p": "Say it out loud, and a grown-up writes it: a carrot can be eaten raw or cooked. Why does cooking not change which group the carrot is in?",
+     "p": "You can eat a carrot raw, or cook it in a poriyal. Is a cooked carrot still food from a plant? Say why, and a grown-up writes it down.",
      "lines": 2,
-     "a": "Cooking changes how the carrot tastes and feels. It does not change the plant the carrot came from.",
-     "why": "A strong answer says that cooking changes the food but not where it came from."
+     "a": "Yes. Cooking changes how the carrot tastes and feels, but it still came from a carrot plant.",
+     "why": "A good answer says that cooking can't change where a food came from."
     }
    ]
   },
@@ -1852,28 +2086,28 @@
    "items": [
     {
      "t": "write",
-     "p": "In the Nectar to Honey experiment, the drop of sugar water under the fan turned thick overnight. What would the drop look like after two more days under the fan? Why?",
+     "p": "In the Nectar to Honey experiment, we left a drop of sugar water under the fan for one night. What would it be like after two more days there? Why?",
      "lines": 3,
-     "a": "Even smaller and harder, maybe a shiny crust. The moving air keeps taking water away until almost none is left.",
-     "why": "A strong answer says what the child would see and says the water keeps leaving into the air.",
+     "a": "Smaller and harder, maybe a shiny, dry layer of sugar. The moving air keeps carrying water away until almost none is left.",
+     "why": "A good answer says what we would see, and that more water has gone into the air.",
      "how": "e1"
     },
     {
      "t": "write",
-     "p": "A hen eats grain. A cow eats grass. Where did the food inside an egg and inside milk first come from?",
+     "p": "A hen eats grain, and a cow eats grass. So where did the food inside an egg and inside milk first come from?",
      "lines": 3,
      "a": "From plants. The hen made the egg from the grain she ate, and the cow made the milk from the grass she ate.",
-     "why": "Animals make milk and eggs from the food they eat, and that food was mostly plants."
+     "why": "Animals make milk and eggs from what they eat, and for a hen and a cow most of that is plants."
     },
     {
      "t": "truefalse",
      "p": "Every food we eat comes from a plant or an animal.",
      "a": false,
-     "why": "False. Salt comes from sea water or from the ground, and no plant or animal makes water. A mushroom is a fungus, neither a plant nor an animal."
+     "why": "False. Salt comes from sea water or from the ground. A mushroom is a fungus, and fungi are neither plants nor animals."
     },
     {
      "t": "sort",
-     "p": "Sort these dishes: from plants only, from animals only, or both?",
+     "p": "Sort these foods. Are they from plants only, from animals only, or both?",
      "cats": [
       "Plants only",
       "Animals only",
@@ -1898,48 +2132,48 @@
       ]
      ],
      "a": "see items",
-     "why": "Plain rice is a seed. A boiled egg is from a hen. Curd rice and payasam mix rice with milk, so they are both."
+     "why": "Plain rice is a seed, and a boiled egg is from a hen. Curd rice and payasam have rice from a plant and milk or curd from a cow, so they are both."
     },
     {
      "t": "perspective",
-     "p": "Meera keeps honey bees in wooden boxes in Kodagu. Her friend the first person does not eat honey.",
+     "p": "Meera keeps honey bees in wooden boxes in Kodagu, in Karnataka. Her friend doesn't eat honey.",
      "views": [
       {
-       "who": "Meera, a beekeeper",
-       "says": "I take some honey and leave plenty for the bees. My bees also visit the coffee flowers, and that helps the coffee plants make more fruit."
+       "who": "Meera, who keeps bees",
+       "says": "I take some of the honey and leave plenty for the bees. My bees also visit the coffee flowers, and that helps the coffee plants make more fruit."
       },
       {
-       "who": "The first person",
-       "says": "The bees made the honey for their own hive. I would rather leave all of it for them."
+       "who": "Her friend",
+       "says": "The bees made the honey to eat themselves. I would rather leave all of it for them."
       }
      ],
-     "ask": "Who do you agree with? Why? Then say one good reason the other one has.",
+     "ask": "Who do you agree with, and why? Then say one good reason the other one has.",
      "lines": 3,
-     "a": "A strong answer gives a reason for one side and a fair reason for the other: the beekeeper's bees help flowers make fruit, and the honey was made for the bees' own hive.",
-     "why": "This is a real choice families make. Both sides care about the bees."
+     "a": "Any side with a reason, and one fair reason for the other. The bees help the coffee flowers make fruit, and the bees made the honey for their own hive.",
+     "why": "Families really do choose differently about this, and both of these friends care about bees."
     },
     {
      "t": "draw",
-     "p": "A real bee's tongue is hairy, and nectar sticks between the hairs. Draw a tool from home that works in the same way.",
-     "a": "A paintbrush, with drops of sugar water held between its hairs.",
-     "why": "A strong drawing shows a tool with hairs or a soft surface that holds drops, and the child can say why nectar sticks to it.",
+     "p": "A real bee's tongue is covered with tiny hairs, and nectar sticks between them. Draw something from your home that could pick up water in the same way.",
+     "a": "A paintbrush, an old toothbrush or a feather, with drops of water between the hairs.",
+     "why": "A good drawing shows something with hairs or threads, and your child can say where the water sticks.",
      "how": "c1",
-     "art": "An empty box with a bottle cap outline at the bottom."
+     "art": "An empty box with a small bowl drawn at the bottom."
     },
     {
      "t": "mcq",
-     "p": "Why do bees fan their wings over the honeycomb?",
+     "p": "Why do bees beat their wings over the honeycomb?",
      "opts": [
-      "To keep the flowers away",
-      "To make the honey colder",
+      "To keep flowers away",
+      "To make the honey cold",
       "To dry the nectar into honey"
      ],
      "a": 2,
-     "why": "The moving air from their wings makes water evaporate from the nectar, until it is thick honey."
+     "why": "Their wings make moving air, and this helps the water in the nectar to evaporate. Then the nectar gets thick and becomes honey."
     },
     {
      "t": "match",
-     "p": "Match each food to the plant part we eat.",
+     "p": "Which part of the plant do we eat? Match each food to its part.",
      "pairs": [
       [
        "rice",
@@ -1959,7 +2193,7 @@
       ]
      ],
      "a": "pairs as given",
-     "why": "Rice grains are seeds. A mango is a fruit. Palak is a leaf. A carrot is a root."
+     "why": "Rice grains are seeds, a mango is a fruit, palak is a leaf, and a carrot is a root."
     },
     {
      "t": "odd",
@@ -1971,7 +2205,7 @@
       "Curd"
      ],
      "a": 2,
-     "why": "Ghee, paneer and curd are all made from milk. Jaggery is made from sugarcane juice, so jaggery comes from a plant."
+     "why": "Jaggery is made from sugarcane juice, so it comes from a plant. Ghee, paneer and curd are all made from milk."
     },
     {
      "t": "fill",
@@ -1979,14 +2213,14 @@
      "a": [
       "nectar"
      ],
-     "why": "Nectar is the thin sweet juice that flowers make. Bees carry nectar home and dry it into honey."
+     "why": "Nectar is the thin, sweet juice that flowers make. Bees carry it home and dry it into honey."
     },
     {
      "t": "write",
-     "p": "Plants make their own food from sunlight. You cannot. So where does all your food come from?",
+     "p": "A plant can make its own food from sunlight, and you can't. So where does your food come from?",
      "lines": 3,
-     "a": "From plants and from animals. A little, like salt and water, comes from the Earth.",
-     "why": "A strong answer says that people, like other animals, must eat food that plants or other animals made."
+     "a": "From plants and from animals, and the animals ate plants or other animals. Salt and water come from the sea, the ground and the rain.",
+     "why": "A good answer says that people, like other animals, have to eat what plants or other animals made."
     }
    ]
   }
@@ -2001,7 +2235,7 @@
     "A banana"
    ],
    "a": 0,
-   "why": "A cow, buffalo or goat makes milk. Idli is made from seeds, and a banana is a fruit.",
+   "why": "A cow, a buffalo or a goat makes milk. Idli is made from rice and dal, which are seeds, and a banana is a fruit.",
    "outcome": 0
   },
   {
@@ -2013,7 +2247,7 @@
     "A coconut"
    ],
    "a": 2,
-   "why": "A coconut is the fruit of the coconut palm. An egg comes from a hen, and curd is made from milk.",
+   "why": "A coconut is the fruit of the coconut palm. A hen laid the egg, and curd is made from milk.",
    "outcome": 0
   },
   {
@@ -2034,22 +2268,22 @@
    "opts": [
     "The tree eats insects",
     "The tree eats the soil",
-    "The tree makes food in the leaves, from sunlight, air and water"
+    "The leaves make food from sunlight, air and water"
    ],
    "a": 2,
-   "why": "Green plants make their own food in their leaves. The soil gives the tree water and small amounts of minerals, but not food.",
+   "why": "The leaves make sugar from sunlight, air and water, and that is the tree's food. The roots take water and a few useful things from the soil, but the soil is not the tree's food.",
    "outcome": 1
   },
   {
    "t": "mcq",
    "p": "A goat eats leaves all day. Why does the goat need to eat?",
    "opts": [
-    "Goats, like all animals, get their food by eating",
-    "Goats eat only for fun",
-    "Goats make food from sunlight"
+    "A goat can't make food from sunlight",
+    "A goat eats only for fun",
+    "A goat eats to help the leaves grow"
    ],
    "a": 0,
-   "why": "Animals, including goats and people, cannot make food from sunlight. So they eat plants, or other animals, or both.",
+   "why": "A goat's body can't make food from sunlight, and your body can't either. So animals eat plants, or other animals, or both.",
    "outcome": 1
   },
   {
@@ -2061,19 +2295,19 @@
     "Flower nectar"
    ],
    "a": 2,
-   "why": "Bees drink nectar from flowers, carry it home and dry it into honey.",
+   "why": "Bees drink nectar from flowers, carry it home, and dry it until it is honey.",
    "outcome": 2
   },
   {
    "t": "mcq",
    "p": "In the sugar water test, why did we cover one drop with a katori?",
    "opts": [
-    "To see what happens when moving air cannot reach the drop",
-    "To keep ants off the drop",
+    "To keep moving air away from one drop",
+    "To keep the drop warm",
     "To make the drop sweeter"
    ],
    "a": 0,
-   "why": "One drop was open and one was covered. Everything else was the same, so we could see what the moving air did.",
+   "why": "The katori keeps the moving air away from one drop. Everything else is the same for both, so if the drops turn out different, it must be because of the air.",
    "how": "e1",
    "outcome": 2
   },
@@ -2086,19 +2320,19 @@
     "The female worker bees"
    ],
    "a": 2,
-   "why": "The worker bees, who are all female, gather nectar and make honey. Male bees make no honey. The beekeeper only takes some out.",
+   "why": "Worker bees collect the nectar and make the honey, and all of them are female. A beekeeper only takes some of the honey out.",
    "outcome": 2
   },
   {
    "t": "mcq",
-   "p": "What does a cow eat to make her milk?",
+   "p": "What does a cow use to make her milk?",
    "opts": [
-    "Milk",
-    "Grass and other plants",
-    "Stones"
+    "Milk from the shop",
+    "The grass and other plants she eats",
+    "Only water"
    ],
    "a": 1,
-   "why": "A cow makes milk from the grass, hay and other plants she eats.",
+   "why": "Her body makes the milk from the grass, hay and other plants she eats.",
    "outcome": 3
   },
   {
@@ -2110,84 +2344,83 @@
     "Eggs are made in shops"
    ],
    "a": 0,
-   "why": "A hen lays eggs. The shop only sells them.",
+   "why": "A hen makes the egg in her body and lays it. The shop only sells it.",
    "outcome": 3
   },
   {
    "t": "mcq",
-   "p": "You are about to test whether a fan makes a drop of sugar water dry faster. What should you do first?",
+   "p": "You want to test if a wet hanky dries faster under a fan. What should you do first?",
    "opts": [
-    "Eat the sugar",
+    "Dry the hanky with a towel",
     "Make a guess and say why",
-    "Wash the plates"
+    "Use one big hanky and one small one"
    ],
    "a": 1,
-   "why": "Scientists guess first and give a reason. Then the test shows if the guess was right.",
-   "how": "e1",
+   "why": "If you guess first and say why, you know what to look for. Then the test shows if your guess was right.",
    "outcome": 4
   },
   {
    "t": "mcq",
-   "p": "Sweet pongal is a festival food made from rice, moong dal, jaggery and milk. Which part comes from an animal?",
+   "p": "Sweet pongal is made from rice, moong dal, jaggery and milk. Which of these comes from an animal?",
    "opts": [
     "The rice",
     "The jaggery",
     "The milk"
    ],
    "a": 2,
-   "why": "Rice, moong dal and jaggery all come from plants. Milk comes from a cow, so it is food from an animal.",
+   "why": "Milk comes from a cow, so it is food from an animal. Rice and moong dal are seeds, and jaggery is made from sugarcane juice.",
    "outcome": 0
   }
  ],
  "applications": [
-  "Beekeepers in Kodagu, Kerala and many other places keep honey bees in wooden boxes. The bees make honey and also carry pollen to coffee, coconut and fruit flowers.",
-  "India makes more milk than any other country. Most of it comes from cows and buffaloes kept by small farming families.",
-  "Farmers grow rice, wheat, ragi, dal and vegetables, which make up most of the food eaten in India.",
-  "Honey keeps for a very long time without spoiling, because it has so little water in it."
+  "Beekeepers in Kodagu, in Kerala and in many other places keep honey bees in wooden boxes. The bees make honey there, and they also carry pollen between the flowers of coffee, coconut and fruit trees, so that more fruits can grow.",
+  "India makes more milk than any other country in the world. Most of it comes from cows and buffaloes who live with small farming families.",
+  "Farmers grow rice, wheat, ragi, dal and vegetables, and these are the biggest part of what people in India eat.",
+  "Honey can be kept for a very long time without going bad. It has very little water in it and a lot of sugar, so the tiny living beings who spoil other food can't grow there."
  ],
  "spotted": [
   {
-   "text": "A huge rock bee comb hanging under a ledge or a water tank on a tall building. Watch from far away and never disturb it.",
+   "text": "A huge rock bee comb hanging under a ledge or a water tank on a tall building. Rock bees sting if somebody disturbs them, so look from far away.",
    "art": "A large brown rock bee comb hanging under the ledge of a city building, seen from a distance."
   },
   {
-   "text": "A milk booth or a milk van in the early morning, bringing milk from the dairy.",
+   "text": "A milk booth or a milk van early in the morning. The milk was inside a cow or a buffalo only a day or two before.",
    "art": "A small milk booth at dawn with crates of milk packets and a woman buying milk."
   },
   {
-   "text": "Green rice fields from a train window.",
+   "text": "Green rice fields, perhaps from a train window. The rice grains grow at the top of the plants.",
    "art": "Bright green rice fields with coconut palms beside them, seen from a train window."
   },
   {
-   "text": "A fish market, with fish just brought in from the sea or the river.",
+   "text": "A fish market, where people sell fish who were caught in the sea or in a river.",
    "art": "A busy fish market with women selling fish laid out on ice in steel trays."
   },
   {
-   "text": "A bee visiting a flower on a balcony pot, like tulsi, a hibiscus or a marigold.",
+   "text": "A bee visiting a flower in a balcony pot, such as tulsi, hibiscus or marigold. Stand still and watch her, but don't touch her.",
    "art": "A honey bee on a small tulsi flower spike in a balcony pot."
   }
  ],
  "open_questions": [
   {
    "q": "How does a bee know which flowers still have nectar?",
-   "why_open": "Scientists have found that bees use colour and smell, and that bees leave scent marks on flowers they have emptied. How bees put all these clues together is still being worked out."
+   "why_open": "Scientists know that bees use colour and smell. Bees also leave a little of their own smell on a flower they have just emptied, so the next bee can tell. Nobody knows yet how a bee puts all of these together."
   },
   {
    "q": "How many kinds of bees live in India?",
-   "why_open": "Scientists have named hundreds of kinds of bees in India, but many small wild bees have never been studied. Nobody has counted them all."
+   "why_open": "Scientists have given names to hundreds of kinds of bees in India. Many small wild bees have never been studied, so nobody has a full count yet."
   },
   {
    "q": "Do bees feel happy?",
-   "why_open": "In 2016, scientists in London found that bumblebees given a sweet treat acted more hopeful about a new flower. Some scientists say this shows feelings. Others say it is too early to tell."
+   "why_open": "In 2016, scientists in London gave bumblebees a small sweet drink. After that, the bees flew faster to a new flower when they couldn't be sure it had anything sweet. Some scientists say this looks like a good mood. Others say we can't tell yet what a bee feels."
   }
  ],
  "ask_kids": [
-  "Which food on your plate came from a plant? Which came from an animal?",
+  "Which food on your plate came from a plant, and which came from an animal?",
   "Who made the milk in your glass, and what did she eat?",
   "Why do bees visit flowers?",
-  "Can you find a food at dinner that is from a plant and an animal at once?",
-  "Why do you need to eat, when a mango tree does not?",
-  "Where do you think the rice in your house was grown?"
+  "Can you find one food at dinner that needed a plant and an animal?",
+  "Why do you need to eat, when a mango tree doesn't?",
+  "Where do you think the rice in our house was grown?"
  ],
  "jokes": [
   {
@@ -2207,7 +2440,7 @@
    "a": "The moos-paper!"
   },
   {
-   "j": "Where do cows go on a holiday?",
+   "j": "Where do cows go on a Sunday evening?",
    "a": "To the moo-vies!"
   },
   {
@@ -2219,8 +2452,8 @@
    "a": "I'm not peeling well!"
   },
   {
-   "j": "Why did the egg go to school?",
-   "a": "To get egg-cellent marks!"
+   "j": "Why did the egg get full marks?",
+   "a": "The answers were egg-cellent!"
   },
   {
    "j": "What is a bee's favourite haircut?",
@@ -2229,31 +2462,31 @@
  ],
  "maths": [
   {
-   "problem": "A lunch is sorted onto two plates. 5 foods go on the leaf plate, for food from plants. 2 foods go on the cow plate, for food from animals. How many more foods are on the leaf plate?",
+   "problem": "You sort your lunch onto two plates. There are 5 foods on the leaf plate, for food from plants, and 2 foods on the cow plate, for food from animals. How many more foods are on the leaf plate?",
    "answer": "3 more foods are on the leaf plate.",
-   "explain": "Start at 2 and count on to 5: 3, 4, 5. That is 3 more. Most of this lunch came from plants.",
+   "explain": "Start at 2 and count on until you reach 5: 3, 4, 5. You counted 3 numbers, so there are 3 more on the leaf plate.",
    "math_unit": "math.addition-subtraction.meaning.L1",
    "how": "a1",
-   "context": "This is about Leaf Plate, Cow Plate, where you sort foods from plants and from animals. These are made-up results.",
-   "why_maths": "Finding how many more shows at a glance which kind of food made up most of the lunch."
+   "context": "This is about the activity Leaf Plate, Cow Plate. The numbers here are made up, so yours may be different.",
+   "why_maths": "When you find how many more, you know which kind of food was the bigger part of lunch, and by how much."
   },
   {
-   "problem": "In a second go at the Be a Bee challenge, count the dips each tool needs to fill a bottle cap. The spoon needs 4 dips, the paintbrush 7 and the cotton bud 12. Put them in order, from the fewest dips to the most.",
-   "answer": "Spoon 4, paintbrush 7, cotton bud 12.",
-   "explain": "4 is less than 7, and 7 is less than 12. The fewer dips a tool needs, the more it carries each time. So the spoon carried most each dip, and the cotton bud least.",
+   "problem": "You play Be a Bee again, and this time you count how many dips each tool needs to fill a bottle cap with sugar water. The teaspoon needs 2 dips, the paintbrush needs 20 and the straw needs 6. Put the tools in order, from the fewest dips to the most.",
+   "answer": "Teaspoon 2, straw 6, paintbrush 20.",
+   "explain": "2 is less than 6, and 6 is less than 20. The teaspoon needed the fewest dips, so it carried the most each time. The paintbrush needed the most dips, so it carried the least each time.",
    "math_unit": "math.number-sense.comparing-ordering.L1",
    "how": "c1",
-   "context": "This is about the Be a Bee challenge, where tools carry sugar water like a bee's tongue. These are made-up results.",
-   "why_maths": "Putting the numbers in order tells us which tool works best, and fewer dips means more carried each time."
+   "context": "This is about the challenge Be a Bee, where tools carry sugar water the way a bee's tongue carries nectar. The numbers here are made up.",
+   "why_maths": "When the numbers are in order, you can see which tool carries the most in one dip."
   },
   {
-   "problem": "Zoya's food week had 30 green dots and 6 red dots. Her cousin Bindu, who eats fish every day, had 24 green dots and 14 red dots. Who ate more food from animals? Who ate more food from plants?",
-   "answer": "Bindu had more red dots, so she ate more food from animals. Zoya had more green dots, so she ate more food from plants.",
-   "explain": "14 is more than 6, so Bindu had more red dots. 30 is more than 24, so Zoya had more green dots. Both girls still had more green dots than red dots.",
+   "problem": "Zoya and her cousin Bindu each kept a food week sheet, with a green dot for each food from a plant and a red dot for each food from an animal. Zoya had 30 green dots and 6 red dots. Bindu eats fish every day, and she had 24 green dots and 14 red dots. Who ate more foods from animals? Who ate more foods from plants?",
+   "answer": "Bindu ate more foods from animals, and Zoya ate more foods from plants.",
+   "explain": "14 is more than 6, so Bindu had more red dots. 30 is more than 24, so Zoya had more green dots. Both girls had more green dots than red dots.",
    "math_unit": "math.data.sorting-and-tallies.L1",
    "how": "p1",
-   "context": "This is about the food week project, where you put a green dot for each plant food and a red dot for each animal food. These are made-up results.",
-   "why_maths": "Comparing the two sets of dots shows how two families eat differently, and what is the same for both."
+   "context": "This is about the project My Food Week. The numbers here are made up.",
+   "why_maths": "When you compare the dots, you can see how two families eat differently, and also what is the same for both."
   }
  ],
  "song": {
@@ -2266,29 +2499,84 @@
    "title": "iNaturalist",
    "url": "https://www.inaturalist.org/",
    "kind": "interactive",
-   "why": "For the parent: photograph a bee on a flower near your home and find out which kind of bee she is."
+   "why": "For the parent: take a photograph of a bee on a flower near your home, and find out which kind of bee she is."
   },
   {
    "title": "Central Bee Research and Training Institute",
    "url": "",
    "kind": "place",
    "where": "Pune",
-   "why": "A government institute that studies bees and trains beekeepers. Ask before you visit."
+   "why": "A government institute where scientists study bees and people learn to keep them. Ask before you visit."
   },
   {
    "title": "Lalbagh Botanical Garden",
    "url": "",
    "kind": "place",
    "where": "Bengaluru",
-   "why": "Many flowering trees, where you can watch bees visiting flowers from a safe distance."
+   "why": "There are many flowering trees here, and you can watch bees at the flowers from a safe distance."
   }
  ],
  "buy": [
   {
+   "id": "b-drinking-straw",
+   "item": "A drinking straw",
+   "kind": "material",
+   "why": "Used in Be a Bee, as one of the tongues. A pack is about ₹20 to ₹50 at a stationery or general shop. A hollow papaya leaf stalk or a rolled strip of paper also works.",
+   "url": "https://www.amazon.in/s?k=drinking+straws",
+   "used_in": [
+    "c1"
+   ],
+   "plan": "Get it before Be a Bee."
+  },
+  {
+   "id": "b-cotton-buds",
+   "item": "Cotton buds",
+   "kind": "material",
+   "why": "Used in Be a Bee, as one of the tongues. About ₹20 to ₹50 at a medical or general shop. A small twist of cotton wool on a matchstick without the head also works.",
+   "url": "https://www.amazon.in/s?k=cotton+buds",
+   "used_in": [
+    "c1"
+   ],
+   "plan": "Get it before Be a Bee."
+  },
+  {
+   "id": "b-small-paintbrush",
+   "item": "A small, clean paintbrush",
+   "kind": "tool",
+   "why": "Used in Be a Bee, as one of the tongues. About ₹20 to ₹60 at any stationery shop. Use a new or well washed one.",
+   "url": "https://www.amazon.in/s?k=small+paint+brush+for+kids",
+   "used_in": [
+    "c1"
+   ],
+   "plan": "Get it before Be a Bee."
+  },
+  {
+   "id": "b-green-red-crayons",
+   "item": "A green crayon and a red crayon",
+   "kind": "material",
+   "why": "Used in My Food Week. A small box is about ₹20 to ₹60 at any stationery shop. Green and red pencils or pens also work.",
+   "url": "https://www.amazon.in/s?k=crayons",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Get them before you start My Food Week."
+  },
+  {
+   "id": "b-feely-bag-foods",
+   "item": "Foods for the feely bag that you may not have at home",
+   "kind": "material",
+   "why": "Used in The Feely Bag: groundnuts in the shell, a piece of coconut, and eggs or a little paneer. About ₹50 to ₹100 at a grocery shop. Any other food with its own shape also works.",
+   "url": "https://www.amazon.in/s?k=groundnuts+in+shell",
+   "used_in": [
+    "a2"
+   ],
+   "plan": "Check your kitchen before The Feely Bag."
+  },
+  {
    "id": "b-printing",
    "item": "Printed pages for the game cards and the worksheets",
    "kind": "material",
-   "why": "The game pieces and the worksheets are meant to be printed. A copy shop charges about ₹1 to ₹2 a page. Plain paper is fine.",
+   "why": "The game cards and the worksheets have to be printed. A copy shop charges about ₹1 to ₹2 a page, and plain paper is fine.",
    "url": "",
    "used_in": [
     "g1",
@@ -2309,20 +2597,20 @@
    "a": "Any two, such as milk and eggs."
   },
   {
-   "q": "How does a plant get food?",
-   "a": "Plants make their own food in their leaves, from sunlight, air and water."
+   "q": "How does a mango tree get food?",
+   "a": "The leaves make it, from sunlight, air and water."
   },
   {
    "q": "What do bees make honey from?",
-   "a": "Flower nectar."
+   "a": "Nectar, the sweet juice inside flowers."
   },
   {
    "q": "Is curd from a plant or an animal?",
-   "a": "From an animal. Curd is made from milk."
+   "a": "From an animal, because curd is made from milk."
   },
   {
-   "q": "In the Nectar to Honey experiment, why did the sugar water under the fan turn thick?",
-   "a": "The moving air made the water evaporate."
+   "q": "In the Nectar to Honey experiment, what happened to the water in the open drop?",
+   "a": "It evaporated, which means it went into the air in tiny bits."
   }
  ],
  "plan": {
@@ -2384,27 +2672,31 @@
    "Jan Swammerdam's dissections of the queen bee, 1669 to the 1670s, published in Biblia Naturae (1737 to 1738).",
    "von Frisch, K. (1967). The Dance Language and Orientation of Bees. Nobel Prize 1973.",
    "Solvi, C., Baciadonna, L. and Chittka, L. (2016). Unexpected rewards induce dopamine-dependent positive emotion-like state changes in bumblebees. Science 353: 1529-1531.",
-   "Brihadaranyaka Upanishad 2.5.1, the Madhu Vidya. Dhammapada verse 49."
+   "Brihadaranyaka Upanishad 2.5.1, the Madhu Vidya. Dhammapada verse 49.",
+   "Veits, M. et al. (2019). Flowers respond to pollinator sound within minutes by increasing nectar sugar concentration. Ecology Letters 22: https://pubmed.ncbi.nlm.nih.gov/31286633/",
+   "Chandogya Upanishad 6.9.1 (bees make honey by collecting the juices of different trees): https://www.wisdomlib.org/hinduism/book/chandogya-upanishad-english/d/doc239304.html",
+   "Kamala Sohonie (PhD, Cambridge, 1939; neera work suggested by Rajendra Prasad): https://en.wikipedia.org/wiki/Kamala_Sohonie",
+   "Janaki Ammal (PhD, Michigan, 1931; sugarcane breeding at Coimbatore): https://www.smithsonianmag.com/science-nature/pioneering-female-botanist-who-sweetened-nation-and-saved-valley-180972765/"
   ]
  },
  "roots": {
-  "context": "We have sorted foods from plants and foods from animals, and turned thin sugar water thick. Now we ask what honey shows about how plants, animals and people depend on each other.",
+  "context": "You have sorted foods from plants and foods from animals, and you have seen what happens to sugar water overnight. Now think about who it takes to make a spoon of honey.",
   "deep_truth": {
-   "truth": "In the Nectar to Honey experiment, thin sugar water left under the fan turned thick and sticky like honey. The moving air took its water away. Bees thicken flower nectar the same way, by fanning it. A flower made the nectar and bees made the honey, so honey needs a plant and an animal.",
-   "habit": "We sort every food into two boxes, plant or animal, as if each food has one maker. Honey needs both: a flower made the nectar, and bees changed it into honey.",
-   "evidence": "In the sugar water test, the open drop under the fan turned thick and barely moved when tilted, while the covered drop stayed runny. Bees dry nectar in the comb by fanning it with their wings."
+   "truth": "In the Nectar to Honey experiment, the sugar water under the fan got thick when its water went into the air. Bees do the same to nectar with their wings. But the bees could not make honey if the flower had not made the nectar first. So honey doesn't come from one maker. It needs a plant and an animal, and so does a lot of the food we eat.",
+   "habit": "We like to put every food into one of two groups, plant or animal, as if only one of them had made it. But the cow needed the grass to make milk, and the bees needed the flower to make honey.",
+   "evidence": "In the sugar water test, the open drop turned thick and hardly moved when we tilted the plate, and the covered drop stayed runny. Beekeepers also see that bees make very little honey when few flowers are open."
   },
   "three": {
-   "who_am_i": "You are an animal too. Like every animal, you must eat what plants and other animals made.",
-   "what_is_life": "Life passes food along. A flower makes nectar, a bee makes honey, and you eat the honey.",
-   "what_is_this_world": "In this world, flowers and bees help each other. The bee gets nectar from the flower, and the bee carries the flower's pollen to the next flower."
+   "who_am_i": "You are an animal, and like all animals you live on food that plants and other animals have made.",
+   "what_is_life": "Living beings keep passing food on. A flower makes nectar, the bees make it into honey, and then you eat the honey.",
+   "what_is_this_world": "Flowers and bees need each other here. The bee gets nectar from the flower, and she carries the flower's pollen to the next one, so that new seeds can grow."
   },
-  "thread": "Sunlight falls on a leaf, and the plant makes sugar. The flower turns some of that sugar into nectar. A bee drinks the nectar, and the bees dry it into honey. Then you eat the honey. The same sunlight has become a plant's food, a bee's food and your food.",
+  "thread": "Sunlight falls on a leaf, and the plant makes sugar. Some of that sugar goes into the nectar in the flower. A bee drinks the nectar and takes it home, and the bees dry it into honey. Then you eat the honey. So you, the bees and the flower are all living on the same sunlight.",
   "teachings": [
    {
     "source": "Brihadaranyaka Upanishad 2.5.1 (the Madhu Vidya, the teaching of honey)",
     "teaching": "This earth is honey for all beings, and all beings are honey for this earth.",
-    "link": "To make honey, a flower feeds the bees, and the bees help the flower make seeds. Each one is food and help for the other, as the teaching says.",
+    "link": "The flower feeds the bees, and the bees help the flower make seeds. The teaching says that it is like this for everyone: the Earth feeds all beings, and all beings give something to the Earth.",
     "verse": [
      "इयं पृथिवी सर्वेषां भूतानां मधु",
      "अस्यै पृथिव्यै सर्वाणि भूतानि मधु"
@@ -2414,7 +2706,7 @@
    {
     "source": "Dhammapada, verse 49",
     "teaching": "A bee gathers nectar from a flower without harming the flower's colour or smell, and flies away. A wise person moves through the village in the same way.",
-    "link": "A bee takes nectar but leaves the flower whole, and carries the flower's pollen on. Taking food does not have to mean harming.",
+    "link": "A bee drinks the nectar and leaves the flower whole, and she even carries the pollen on. So it is possible to take food from someone without hurting them.",
     "verse": [
      "Yathāpi bhamaro pupphaṁ,",
      "vaṇṇagandhamaheṭhayaṁ;",
@@ -2426,37 +2718,37 @@
   ],
   "science": [
    {
-    "text": "Many fruits and vegetables grow only when bees and other insects carry pollen between their flowers.",
+    "text": "Many fruits and vegetables can grow only after bees and other insects have carried pollen from flower to flower.",
     "status": "settled"
    },
    {
-    "text": "A honey bee dances on the comb to tell her sisters which way the flowers are, and how far.",
+    "text": "A honey bee dances on the comb to show her sisters which way the flowers are, and how far.",
     "status": "settled"
    }
   ],
   "other_view": {
    "who": "Many scientists who study evolution",
-   "view": "They say bees and flowers do not mean to help each other. Each one does what helps their own life, and the help to the other happens along the way."
+   "view": "They say that a bee doesn't visit a flower to help the flower, and the flower doesn't make nectar to be kind to the bee. Each of them does what helps them to live and have young, and the other one is helped too."
   },
   "practice": {
    "title": "One Slow Drop",
    "mins": 3,
-   "say": "Put one drop of honey, or a crumb of jaggery, on your tongue. Close your eyes. Let it melt slowly. Think of the flower that made the sweet juice. Think of the bee, or the sugarcane field. Breathe in slowly, and breathe out slowly, three times. Now open your eyes.",
-   "kid": "Put one drop of honey on your tongue. Close your eyes. Let it melt. Think of the flower. Breathe in and out, three times. Open your eyes."
+   "say": "Put one drop of honey, or a crumb of jaggery, on your tongue, and close your eyes. Don't chew. Let it melt slowly. Think of the flower who made the nectar, or the sugarcane who made the juice. Think of the bees, and of the people who brought it to us. Now breathe in slowly and breathe out slowly, three times, and open your eyes.",
+   "kid": "Put one drop of honey or a crumb of jaggery on your tongue. Close your eyes and let it melt. Think of everyone who helped to make it. Breathe in and out slowly, three times, and then open your eyes. (A baby under one year old must not have honey.)"
   },
   "ask": [
-   "If honey is from a flower and from bees, are there other foods that came from more than one living being?",
-   "The bees made the honey for their own hive. What do you think the bees would say about us eating it?",
-   "A plant makes food from sunlight, and you eat the plant. Is some of that sunlight now inside you?"
+   "Honey needs a flower and bees. Can you think of another food that needs more than one living being to make it?",
+   "The bees made the honey for their own hive. What do you think they would say about us eating it?",
+   "A plant makes food from sunlight, and then you eat the plant. So is some of that sunlight in you now?"
   ],
   "art": "A child with eyes closed and a drop of honey on a spoon, with a faint flower and a bee drawn above them."
  },
  "how_we_found_out": {
-  "context": "Who makes the honey in a hive? This card tells the true story of how people found out.",
-  "story": "For a very long time, people in Europe believed that a king bee ruled every hive. The Greek thinker Aristotle wrote about the king bee about 2,350 years ago. He also wrote that honey falls from the air, and the bees only gather it. Beekeepers watched their bees closely, and saw them drinking from flowers. In 1586, a Spanish beekeeper named Luis Méndez de Torres wrote that the big bee in the hive is a female who lays eggs. In 1609, the English beekeeper Charles Butler said the same in a book called The Feminine Monarchie. Many people still did not believe it. Then, around 350 years ago, the Dutch scientist Jan Swammerdam cut open the big bee and looked inside with a microscope. He found the parts that make eggs. The king was a queen, the mother of the whole hive. Today we know more. The queen lays the eggs. The worker bees, who are all female too, gather nectar and make the honey. The male bees make no honey at all.",
-  "who": "Luis Méndez de Torres, Charles Butler and Jan Swammerdam",
+  "context": "Who makes the honey, and who is the big bee in the middle of the hive? It took people a very long time to find out.",
+  "story": "In every beehive there is one bee who is bigger than all the others. About 2,350 years ago a Greek thinker called Aristotle wrote that this big bee was a king. He also wrote that honey falls from the air, and that bees only collect it. People in Europe believed him for hundreds and hundreds of years.\n\nIn India, a very old book called the Chandogya Upanishad says something different about honey. It says that bees make honey by collecting the juices of many different trees and making them into one.\n\nThen some beekeepers in Europe began to look at their own bees more carefully. In 1586 Luis Méndez de Torres, who was from Spain, wrote that the big bee is a female and that she lays the eggs. In 1609 an English beekeeper, Charles Butler, wrote a whole book that called her a queen. Many people still didn't believe it.\n\nAbout 350 years ago Jan Swammerdam, a scientist from the Netherlands, opened the body of a big bee who had died and looked inside with a microscope, which makes tiny things look big. He found the parts where eggs are made. So the 'king' was the mother of the bees in the hive.\n\nToday we know who does what. The queen lays the eggs. The worker bees, who are all female too, collect the nectar and make the honey, and the male bees make no honey.",
+  "who": "Beekeepers and scientists, among them Luis Méndez de Torres, Charles Butler and Jan Swammerdam",
   "when": "1586, 1609, and Swammerdam's dissections between 1669 and the 1670s",
-  "wrong_idea": "People believed that a male king bee rules the hive, and that honey falls from the air. Swammerdam's microscope showed that the big bee makes eggs, so she is a mother. Watching bees showed that honey is made from flower nectar.",
+  "wrong_idea": "People believed that the big bee in a hive was a male king who ruled the others, and that honey fell from the air for the bees to collect.",
   "art": "An old wooden table with a microscope, a large bee on a glass slide, and a drawing of a honeycomb beside it."
  },
  "playtest": "Walked through the sugar water test, the lunch sort, the feely bag, the ants' menu, the food week, both games and the bee tongue challenge as a parent and a six-year-old in a city flat would. Fixed: the sorting game scored two ways (cards kept versus cards left on plates), so wrong guesses now move the card and right guesses earn a mark; the bee challenge listed five tools but said four caps and four tools; the feely bag could have no animal food, so paneer is the swap for families without eggs; the sugar water step said to leave plates until morning but the evening look came first; 'was never alive' lines for salt and water now say what is true without denying anything; the story note lost its internal wording; video titles lost their working notes; the food week question no longer assumes sambar; and repeated sugar water questions in the sheets and quiz were replaced with new ones. The sugar water test needs only sugar, water, two steel plates, a katori and a fan, and is checked the next morning. Both games have every card written out.",
@@ -2472,7 +2764,7 @@
    [
     "Green plants make their own food from sunlight, air and water.",
     true,
-    "Leaves use sunlight, air and water to make food, so a plant does not need to eat."
+    "Leaves make the food, so a plant doesn't need to eat."
    ],
    [
     "Honey falls from the sky like dew, and bees only pick it up.",
@@ -2482,42 +2774,42 @@
    [
     "Every animal eats plants, or other animals, or both.",
     true,
-    "Animals cannot make food from sunlight, so they must eat something."
+    "Animals can't make food from sunlight, so they have to eat what plants and other animals have made."
    ],
    [
-    "Everything we eat comes from a plant or an animal.",
+    "Every food we eat comes from a plant or an animal.",
     false,
-    "Salt and water are also things we take in. They come from the Earth, not from a plant or an animal."
+    "Salt and water come from the sea, the ground and the rain, and a mushroom is a fungus."
    ],
    [
     "Honey is thick because water goes out of the nectar into the air.",
     true,
-    "Nectar is thin and watery. Bees dry it, and the water leaves into the air as tiny bits too small to see."
+    "Nectar is thin and watery. Bees dry it with moving air, and the water goes into the air in bits too small to see."
    ],
    [
     "A lion that eats only meat does not depend on plants at all.",
     false,
-    "The animals a lion eats ate plants, so plants feed the lion too."
+    "The animals a lion eats have eaten plants. Without plants there would be no food for the lion."
    ],
    [
     "Palak is food from a leaf, and carrot is food from a root.",
     true,
-    "We eat different parts of plants: seeds, fruits, leaves, roots and stems."
+    "We eat many parts of plants: seeds, fruits, leaves, roots, stems and flowers."
    ],
    [
-    "Bees choose flowers at random and never remember them.",
+    "Bees go to any flower and never remember where they have been.",
     false,
-    "Bees choose flowers, remember where the best ones are, and can tell other bees by dancing."
+    "Bees remember where the best flowers are, and they can tell other bees by dancing."
    ],
    [
     "Milk is made by a cow, buffalo or goat from the plants she eats.",
     true,
-    "The shop only sells milk. The animal's body makes the milk from the food she ate."
+    "The shop only sells the milk. The animal made it in her body."
    ],
    [
-    "People can make food from sunlight, the way plants do.",
+    "People can make food from sunlight, as plants do.",
     false,
-    "Only green plants can do that, so people must eat plants or animals."
+    "Green plants can do that, and people can't. So people have to eat."
    ]
   ],
   "odd": [
@@ -2529,7 +2821,7 @@
      "Milk"
     ],
     "Milk",
-    "Rice, coconut and palak are parts of plants. Milk is made by an animal."
+    "Rice, coconut and palak are parts of plants. An animal made the milk."
    ],
    [
     [
@@ -2539,7 +2831,7 @@
      "Cow"
     ],
     "Cow",
-    "Mango tree, tulsi and grass make their own food from sunlight. A cow must eat."
+    "A mango tree, tulsi and grass make their own food from sunlight. A cow has to eat."
    ],
    [
     [
@@ -2549,7 +2841,7 @@
      "Tiger"
     ],
     "Tiger",
-    "Cow, goat and rabbit eat only plants. A tiger eats other animals."
+    "A cow, a goat and a rabbit eat plants. A tiger eats other animals."
    ],
    [
     [
@@ -2559,7 +2851,7 @@
      "Spinach"
     ],
     "Spinach",
-    "Carrot, radish and beetroot are roots we eat. Spinach is a leaf."
+    "A carrot, a radish and a beetroot grow under the soil. Spinach is a leaf."
    ],
    [
     [
@@ -2569,7 +2861,7 @@
      "Buffalo"
     ],
     "Buffalo",
-    "Bee, butterfly and sunbird drink flower nectar. A buffalo eats grass and does not drink nectar."
+    "A bee, a butterfly and a sunbird drink nectar from flowers. A buffalo eats grass."
    ]
   ]
  }

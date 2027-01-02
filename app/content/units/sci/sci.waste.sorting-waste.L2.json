@@ -3,100 +3,139 @@
  "title": "Wet and dry waste: which bin, and where does it go?",
  "level": 2,
  "summary": {
-  "text": "A dry onion skin goes in the wet waste bin, but a milk packet goes in the dry one. How can that be? In this lesson you will press waste on napkins to see which leaves a wet mark, weigh one meal's waste on a hanger, and sort a kitchen's waste into two bowls.",
+  "text": "A dry onion skin goes in the wet waste bin, and a milk packet with drops of milk inside goes in the dry one, once you have rinsed it. That sounds like a mix-up, doesn't it? In this lesson you find out what really decides the bin. You press eight kinds of waste on napkins and look for wet marks, hang one meal's waste from a clothes hanger to see which bag is heavier, and sort a whole kitchen's scraps into two bowls.",
   "art": "Two bins side by side, a green one with peels, onion skins and a dry leaf, and a blue one with a rinsed milk packet, a newspaper and a tin, with a child pointing at the dry leaf in the green bin."
  },
  "intro": {
-  "hook": "Hold a dry onion skin in your hand. It feels as dry as paper. Now think of a milk packet with a few drops of milk still inside. The dry onion skin goes in the wet waste bin. The milk packet goes in the dry waste bin. Why do you think each one goes there?",
-  "again": "A dry onion skin goes in the wet waste bin, and a milk packet goes in the dry waste bin. Why?",
-  "answer": "Wet waste is waste that rots, even when it feels dry. The onion skin came from a plant, and decomposers slowly eat it, so it goes in the wet bin. The milk packet is plastic, which does not rot quickly, so it goes in the dry bin after a rinse. We sort this way because wet waste can become compost. Clean dry waste can be made into new things.",
-  "text": "How a thing feels does not tell you which bin it goes in. So how can you tell? The Napkin Press Test in this lesson will help you find out.",
-  "art": "A child's two hands, one holding a shiny wet banana peel and one holding a crackly brown onion skin, with a question mark between them."
+  "hook": "Next time somebody peels an onion at home, ask for the brown outer skin and hold it. It is so dry that it crackles like paper. Now think of an empty milk packet with a few drops of milk still inside, so it is wet. We have two bins, one for wet waste and one for dry waste, and the dry onion skin goes in the wet bin, while the milk packet goes in the dry bin. Why?",
+  "again": "So why does a dry onion skin go in the wet waste bin, and a milk packet with drops of milk inside go in the dry waste bin?",
+  "answer": "Because the bin depends on whether a thing will rot, and not on how it feels today. To rot is to be eaten, bit by bit, by tiny living beings until only soil is left. They can eat an onion skin, because it came from a plant, so it goes in the wet bin and can become soil for new plants. They can hardly eat plastic, so the milk packet goes in the dry bin, rinsed first, and can be made into something new.",
+  "text": "You can touch a thing and feel if it is wet or dry, but that does not tell you the bin. What should you ask instead? Try the Napkin Press Test first, and see what you think.",
+  "art": "A wet banana peel and a dry brown onion skin side by side, with a question mark between them.",
+  "hook_art": "A dry brown onion skin and a milk packet with a few drops of milk inside, and a green wet bin and a blue dry bin with a question mark between them."
  },
  "outcomes": [
-  "By the end I can say what wet waste and dry waste are, and give three examples of each.",
-  "By the end I can put everyday things in the right bin, even tricky ones like a dry leaf or a dirty milk packet.",
-  "By the end I can test which waste leaves a wet mark, and say why the mark does not decide the bin.",
-  "By the end I can compare one meal's wet waste and dry waste by how heavy they are and how much space they take.",
-  "By the end I can say where wet waste and dry waste go after they leave my home.",
-  "By the end I can guess first, give a reason, and then say what my test showed."
+  "I can say what wet waste and dry waste are, and give three examples of each.",
+  "I can put everyday things in the right bin, even tricky ones like a dry leaf or a dirty milk packet.",
+  "I can test which waste leaves a wet mark, and say why the mark does not decide the bin.",
+  "I can compare one meal's wet waste and dry waste by how heavy they are and how much space they take.",
+  "I can say where wet waste and dry waste go after they leave my home.",
+  "I can guess first, give a reason, and then say what my test showed."
  ],
- "cards_mins": 10,
+ "cards_mins": 20,
  "terms": [
   {
    "term": "Waste",
-   "meaning": "Things we throw away because we do not need them any more.",
-   "example": "Banana peels, an empty biscuit packet and old newspaper are all waste.",
+   "meaning": "Things we throw away because we have no more use for them.",
+   "example": "A banana peel, an empty biscuit packet and yesterday's newspaper are all waste once we are done with them.",
    "art": "A small heap of a banana peel, an empty biscuit packet and a folded newspaper."
   },
   {
    "term": "Rot",
-   "meaning": "To be slowly eaten by tiny living beings, until the thing breaks down into soil.",
-   "example": "A tomato left in a warm corner for many days goes soft, grows fuzzy mould and starts to rot.",
-   "art": "Three tomatoes in a row: fresh, soft and wrinkled, and soft with white fuzzy mould."
+   "meaning": "To be slowly eaten by tiny living beings, until the thing falls apart and becomes part of the soil.",
+   "example": "Leave a banana peel out for some days and it turns brown, then black and soft. It has started to rot.",
+   "art": "A banana peel that has turned brown and black."
   },
   {
    "term": "Wet waste",
-   "meaning": "Waste that rots. It comes from plants or animals. It may feel wet or dry.",
+   "meaning": "Waste that rots. Nearly all of it came from a plant or an animal. Some of it feels wet and some feels quite dry.",
    "example": "Vegetable peels, leftover rice, used tea leaves, eggshells, old flowers and dry leaves.",
    "art": "A green bin holding vegetable peels, used tea leaves, an old marigold garland and a dry leaf."
   },
   {
    "term": "Dry waste",
-   "meaning": "Waste that does not rot quickly. Much of it can be made into new things if it is kept clean and dry.",
+   "meaning": "Waste that does not rot, or is more useful kept out of the rotting heap, like clean paper. Much of it can be made into new things if we keep it clean and dry.",
    "example": "A rinsed milk packet, a newspaper, a glass jar, a tin and a cardboard box.",
    "art": "A blue bin holding a rinsed milk packet, a newspaper, a glass jar and a cardboard box."
   },
   {
    "term": "Sort",
-   "meaning": "To put things into groups, so that things that are alike go together.",
-   "example": "We sort waste into a wet bin and a dry bin.",
+   "meaning": "To put things into groups, so that things that belong together are together.",
+   "example": "We sort our waste into a wet bin and a dry bin.",
    "art": "A child dropping a peel into a green bin with one hand and a paper into a blue bin with the other."
   },
   {
    "term": "Decomposer",
-   "meaning": "A living being that eats dead plants and animals and turns them into soil. Bacteria, fungi and earthworms are decomposers.",
-   "example": "Fungi grow on an old bread crust and slowly eat it. That fuzzy mould is a fungus.",
-   "art": "A close-up of an earthworm in dark soil next to a bit of peel, with tiny dots for bacteria."
+   "meaning": "A living being who eats dead plants and animals, and what is left of them turns into soil. Bacteria, fungi and earthworms are decomposers.",
+   "example": "The fuzzy mould on an old slice of bread is a fungus, and the bread is the fungus's food.",
+   "art": "An earthworm beside a ruler, a little over 3 centimetres long."
   },
   {
    "term": "Bacteria",
-   "meaning": "Very tiny living beings, each made of one cell. They are far too small to see without a microscope.",
-   "example": "Bacteria in curd turn milk into curd. Other bacteria in soil help peels rot.",
+   "meaning": "Very tiny living beings, each with a body of just one cell. You need a microscope to see them.",
+   "example": "Some bacteria turn milk into curd. Others live in soil and eat peels.",
    "art": "A bowl of curd, and a round magnifying circle showing tiny rod-shaped bacteria."
   },
   {
    "term": "Compost",
-   "meaning": "Dark, crumbly soil made when wet waste rots. Plants grow well in it.",
-   "example": "Many buildings put their peels in a compost pot, and later use the compost for their plants.",
+   "meaning": "Dark, crumbly soil that is made when wet waste rots. Plants grow well in it.",
+   "example": "Some families keep a compost pot on the balcony, put their peels in it, and later feed the compost to their plants.",
    "art": "A hand holding a scoop of dark crumbly compost over a pot with a tulsi plant."
   },
   {
    "term": "Recycle",
-   "meaning": "To make old things into new things. Old paper is soaked and pressed into new paper.",
-   "example": "Old newspapers can be made into new paper, egg trays and paper bags.",
+   "meaning": "To make a new thing out of the material of an old one.",
+   "example": "Old newspapers are soaked in water, mashed and pressed, and become egg trays and new paper.",
    "art": "An arrow going from a pile of old newspapers to a stack of egg trays and new paper bags."
   },
   {
    "term": "Waste collector",
-   "meaning": "A person whose work is to collect waste from homes and take it away, often in a cart or a small truck.",
-   "example": "In many buildings, a waste collector comes every morning with a cart that has a green drum and a blue drum.",
+   "meaning": "A person whose work is to collect the waste from homes and take it away, in a cart or a small truck.",
+   "example": "In many buildings the waste collector comes every morning, with one drum for wet waste and one for dry waste.",
    "art": "A woman waste collector in a sari and gloves pushing a handcart with a green drum and a blue drum."
   },
   {
    "term": "Dump",
    "meaning": "A big open place where a town's waste is thrown in a heap. Mixed waste often ends up there.",
-   "example": "A dump smells bad, and the heap can catch fire.",
+   "example": "You can smell a dump from far away, and sometimes the heap catches fire.",
    "art": "A large grey heap of mixed waste with crows flying above it and smoke rising from one side."
   }
  ],
  "explanations": [
   {
+   "concept": "What does it mean when something rots?",
+   "status": "defined",
+   "context": "This card explains what rotting is, because the rest of the lesson depends on it.",
+   "definition": "To rot is to be slowly eaten by tiny living beings, until the thing falls apart and becomes part of the soil.",
+   "description": "Have you ever found an old tomato at the bottom of the basket, with grey or white fuzz on it? That fuzz is alive. What you see is a living being called a fungus (when there are many, we say fungi), and the tomato is food for the fungus. We also call this fuzz mould.",
+   "more": [
+    "Bacteria are eating that tomato too, but they are so tiny that you can't see them without a microscope. In soil there are earthworms as well, and you can see them easily. Fungi, bacteria and earthworms eat plants and animals who have died, and the bits we throw away from them, like peels. We call these eaters decomposers.",
+    "So when we say a banana peel is rotting, we mean that decomposers are eating it. It gets soft and dark, then it breaks into small bits, and after some weeks or months you can't find the peel any more. What is left of it is dark, crumbly soil.",
+    "Can they eat everything? No. They can eat what came from a plant or an animal, because that is the kind of food their bodies can break up. Hardly any of them can eat plastic, and nobody can eat glass or a steel spoon."
+   ],
+   "examples": [
+    "The green or white fuzz on old bread is also a fungus, who is eating the bread.",
+    "A fallen leaf in the park gets holes, goes soft and becomes part of the soil.",
+    "A plastic spoon lying next to that leaf still looks like a spoon."
+   ],
+   "perspectives": [],
+   "art": "An old tomato with grey fuzzy mould growing on one side.",
+   "pics": [
+    {
+     "at": 1,
+     "art": "Three decomposers in three circles: a fungus on a tomato, bacteria seen through a microscope, and an earthworm in soil.",
+     "caption": "Three kinds of decomposers. The bacteria are drawn much, much bigger than they are."
+    },
+    {
+     "at": 2,
+     "art": "A banana peel in three stages on soil: fresh yellow, brown and soft, and dark crumbs of soil.",
+     "caption": "A peel being eaten. The whole change takes weeks or months, and it is faster where it is warm and damp."
+    }
+   ],
+   "tier": "req"
+  },
+  {
    "concept": "Wet waste: waste that rots",
    "status": "defined",
-   "context": "This card explains what wet waste is, and why a dry leaf belongs with it.",
-   "definition": "Wet waste is waste that rots. It comes from plants or animals: food, peels, shells, leaves and flowers.",
-   "description": "Wet waste got its name because most kitchen scraps are wet. But the real rule is that it rots. A peel, an onion skin and a dry leaf all came from plants, and decomposers slowly eat them. So a dry leaf goes in the wet bin, even though it feels dry.",
+   "context": "This card explains what wet waste is, and why a dry onion skin belongs with it.",
+   "definition": "Wet waste is waste that rots. Nearly all of it came from a plant or an animal: peels, leftover food, shells, leaves and flowers.",
+   "description": "Look at what's left after cooking: potato peels, a bit of rice, used tea leaves. Most of it is full of water and will wet your hand, and that is how wet waste got its name. But the name can fool you, because some wet waste isn't wet at all.",
+   "more": [
+    "Take the brown skin of an onion. It feels like paper, because the water in it has already dried up. So why doesn't it go with the dry things? Because being dry today does not stop it from rotting. It came from a plant, so decomposers can eat it. Decomposers do need some water, and in the bin the onion skin soon gets damp from the peels around it, and then they begin.",
+    "So don't ask, \"Does it feel wet?\" Ask, \"Will it rot?\" If the answer is yes, it goes in the wet bin. That's true for a juicy banana peel, and just as true for a crackly dry leaf or the shell of a groundnut.",
+    "In many Indian homes the wet bin is green. Yours may be another colour, and that is fine, as long as everybody at home knows which bin it is.",
+    "Some things take much longer than others. A bit of cooked rice can be gone in days or weeks, while a mango stone or an eggshell needs many months, or longer. They still go in the wet bin, because in the end they also crumble into the soil."
+   ],
    "examples": [
     "Peels of banana, potato, carrot and onion.",
     "Leftover rice, idli, sambar or chapati.",
@@ -104,168 +143,378 @@
     "Eggshells, groundnut shells, old flowers and dry leaves."
    ],
    "perspectives": [],
-   "art": "A green bin with a peel, a groundnut shell, a dry leaf and some leftover rice, and tiny decomposers drawn near them.",
-   "tier": "req"
+   "art": "A green bin with a banana peel, a dry onion skin, a dry leaf and some leftover rice beside it, each with its name.",
+   "pics": [
+    {
+     "at": 1,
+     "art": "Two things side by side: a banana peel with the words wet now, will rot, and an onion skin with the words dry now, will rot, and arrows from both to one green bin.",
+     "caption": "One is wet and one is dry, but both of them will rot, so both go in the wet bin."
+    }
+   ],
+   "tier": "req",
+   "fold": 4
   },
   {
    "concept": "Dry waste: waste that does not rot quickly",
    "status": "defined",
-   "context": "This card explains what dry waste is, and why a wet milk packet still belongs with it.",
-   "definition": "Dry waste is waste that does not rot quickly, like plastic, paper, glass, metal and cloth.",
-   "description": "Decomposers cannot easily eat plastic, glass or metal, so these do not rot quickly. Much dry waste can be recycled, which means made into new things, but only if it is clean and dry. So a milk packet with milk inside must be rinsed and dried first. Paper comes from trees, but it goes in the dry bin, because clean paper can be made into new paper.",
+   "context": "This card explains what dry waste is, and why it is kept apart.",
+   "definition": "Dry waste is waste that does not rot quickly, or that we want to keep from rotting, like plastic, glass, metal, cloth and clean paper.",
+   "description": "Now look at the other things we throw away: a biscuit packet, a glass jar, a tin, a broken plastic comb. If you bury a peel and a biscuit packet in the same pot of soil, the peel will be gone after some months, and the packet will still be a packet. Decomposers have hardly touched it.",
+   "more": [
+    "Why not? Plastic is made in factories, mostly out of oil from deep under the ground, and it is joined together so strongly that almost no living being can break it up and eat it. Glass is made from melted sand, and metal comes out of rocks, so there is no food in them for anybody.",
+    "These things are called dry waste because most of them are dry, and because we need them to stay dry. Much of this waste can be recycled, which means the material is used again to make a new thing. Glass can be melted and made into a new bottle, and a tin can be melted to make new metal.",
+    "And what about paper? Paper is made from trees, so it does rot. But clean paper can be made into new paper, so we keep it in the dry bin, away from the wet peels.",
+    "The dry bin is often blue, just as the wet bin is often green."
+   ],
    "examples": [
     "A rinsed milk packet or oil packet.",
-    "Old newspaper and cardboard boxes.",
+    "Old newspapers and cardboard boxes.",
     "A glass jar, a tin, a steel lid.",
-    "An old torn cloth."
+    "An old torn T-shirt."
    ],
    "perspectives": [],
-   "art": "A blue bin with a rinsed milk packet drying on a tap, a newspaper, a glass jar and a tin.",
+   "art": "A blue bin with a rinsed milk packet, a newspaper, a glass jar and a tin beside it, each with its name.",
+   "pics": [
+    {
+     "at": 0,
+     "art": "A pot of soil on the day a peel and a biscuit packet are buried, and the same pot after many months, with only the packet left.",
+     "caption": "The soil is cut open so that you can see inside. After many months the peel is gone and the packet is still there."
+    },
+    {
+     "at": 2,
+     "art": "An old glass bottle, an arrow, and a new glass jar; an old tin, an arrow, and a new tin.",
+     "caption": "Recycling: the glass is melted and used again, and so is the metal."
+    }
+   ],
    "tier": "req"
   },
   {
-   "concept": "Where our waste goes",
+   "concept": "Why should we rinse the milk packet first?",
    "status": "defined",
-   "context": "This card explains what happens to the waste from our bins after it leaves home.",
-   "definition": "Waste does not disappear when it leaves home. Sorted wet waste can go to a compost place. Sorted dry waste can go to a sorting shed and then for recycling. Mixed waste often goes to a dump.",
-   "description": "A waste collector takes the bins from your home. In many cities, wet waste goes to a compost place, where decomposers turn it into compost for plants. Dry waste goes to a sorting shed, where workers, many of them women, sort it into paper, plastic, glass and metal to be sold and made into new things. Mixed waste is hard to use, so it often goes to a dump outside the town.",
+   "context": "This card explains why dry waste has to be clean before it goes in the bin.",
+   "definition": "Rinse a packet that has food or milk in it, let it dry, and then put it in the dry bin.",
+   "description": "A milk packet is plastic, so it belongs in the dry bin. But if there is still milk in it, what do you think happens in there? The milk drips onto the newspaper and the cardboard. Bacteria start eating the milk, and by the next day the milk has gone bad and the whole bin smells sour.",
+   "more": [
+    "The wet, smelly paper is now a problem, because paper soaked with milk or food can't be made into good new paper. So one dirty packet can spoil many clean things that were lying next to it.",
+    "It is easy to stop this. Pour a little water into the packet, swish it, pour the water out, and hang the packet up till it is dry. (The milky water can go to a plant.) Do the same for a curd cup, a jam jar or a sauce bottle.",
+    "You don't have to scrub it till it shines. It only needs to have no food left in it and no water dripping from it."
+   ],
    "examples": [
-    "Peels from a sorted green bin can become compost in a few weeks.",
-    "A rinsed milk packet from a blue bin can be sold and made into new plastic things.",
-    "A bag of mixed waste usually goes to the dump."
+    "A curd cup is rinsed and turned upside down to dry.",
+    "An oil packet is emptied well and wiped or rinsed.",
+    "A dry biscuit packet needs no water, you only shake out the crumbs."
    ],
    "perspectives": [],
-   "art": "A picture map: a home in the middle, one road to a compost place with plants, one road to a sorting shed where women sort paper and bottles, and a dashed road from a mixed bag to a smoking dump.",
+   "art": "A milk packet dripping milk onto a newspaper inside a blue bin.",
+   "pics": [
+    {
+     "at": 1,
+     "art": "Three steps in a row: pour in a little water and swish, pour it out, hang it up to dry.",
+     "caption": "Rinse, pour out, and let it dry. Then it can go in the dry bin."
+    }
+   ],
+   "tier": "req"
+  },
+  {
+   "concept": "Where do the two bins go?",
+   "status": "defined",
+   "context": "This card follows the wet waste and the dry waste after they leave home.",
+   "definition": "Sorted wet waste can go to a compost place and become soil. Sorted dry waste can go to a sorting shed, and from there to places that make new things.",
+   "description": "Your bins are full in the evening and empty in the morning. So where did everything go? It didn't vanish. The waste collector took it away, and it is now in another place. The collector comes with a cart or a small truck, often with one part for wet waste and another for dry waste.",
+   "more": [
+    "In many cities the wet waste goes to a compost place. There it is piled up in heaps or pits, and decomposers eat it. After some weeks or a few months it has become compost, which is dark, crumbly soil that plants grow well in. People put it in parks, farms and flower pots, so your peel may end up helping a tree.",
+    "The dry waste goes to a sorting shed. A blue bin has many things in it, and a paper factory can't use glass, so people at the shed pick it all apart again into paper, plastic, glass and metal. Many of these workers are women. Each pile is then sold to a place that makes new things out of it.",
+    "It isn't the same everywhere. In some places the wet and the dry waste still go into one truck. Ask at home where yours goes, and if nobody knows, ask the collector."
+   ],
+   "examples": [
+    "A potato peel can become compost that goes under a tree in the park.",
+    "An old newspaper can become an egg tray.",
+    "A tin can be melted and made into something new."
+   ],
+   "perspectives": [],
+   "art": "A home with a green road going to a compost place and a blue road going to a sorting shed.",
+   "pics": [
+    {
+     "at": 1,
+     "art": "A heap of peels on the left, an arrow marked some weeks or a few months, and a heap of dark compost on the right with a plant growing in it.",
+     "caption": "At the compost place, the peels slowly become compost."
+    },
+    {
+     "at": 2,
+     "art": "A long table in a sorting shed where two women put things into four boxes marked paper, plastic, glass and metal.",
+     "caption": "At the sorting shed, people separate the dry waste into piles of one kind."
+    }
+   ],
+   "tier": "req"
+  },
+  {
+   "concept": "What happens if we mix everything in one bin?",
+   "status": "defined",
+   "context": "This card explains why the two kinds of waste are kept apart at home.",
+   "definition": "Mixed waste is hard to use again, so it often goes to a dump, which is a big open heap of waste.",
+   "description": "Wouldn't it be easier to have just one bin? It would be easier for us, for about one minute a day. But think about what happens inside that bin. The dal runs over the newspaper, tea leaves stick to the plastic, and a bit of glass falls in with the rice.",
+   "more": [
+    "Now who can use it? The compost place doesn't want it, because there is plastic and glass in it. The sorting shed can't do much with it either, because the paper is soggy and the plastic is dirty. Somebody could pick it all apart by hand, but that is slow, smelly work, and people get cut by the glass.",
+    "So mixed waste often goes to a dump. A dump is a big open place where waste is thrown in a heap, and some heaps have grown as tall as buildings. Deep inside the heap, rotting food makes a gas that can burn, so dumps sometimes catch fire. When it rains, dirty water runs out from under the heap into the ground. All of this is hardest on the people who live close by.",
+    "That is why we sort at home, right when we throw something away. At that moment the peel and the packet are still two clean, separate things, and putting them in two bins takes no extra work."
+   ],
+   "examples": [
+    "A newspaper with dal on it can't be made into good paper.",
+    "A plastic spoon in the peels has to be picked out by hand.",
+    "A bag with everything in it usually goes to a dump."
+   ],
+   "perspectives": [],
+   "art": "One bin with a newspaper, peels, tea leaves, a jar and a plastic packet all mixed together.",
+   "pics": [
+    {
+     "at": 1,
+     "art": "A mixed bag in the middle with two closed roads, one to the compost place and one to the sorting shed, and an open road to a dump.",
+     "caption": "Neither place can easily use a mixed bag, so it often ends up at a dump."
+    }
+   ],
+   "tier": "req"
+  },
+  {
+   "concept": "Is a bigger bag always a heavier bag?",
+   "status": "defined",
+   "context": "This card helps you compare two bags of waste in two different ways.",
+   "definition": "How heavy a thing is and how much space it takes are two different things. A small thing can be heavier than a big one.",
+   "description": "Lift a pillow, and then lift a bucket half full of water. The pillow is bigger, but the bucket is much heavier. So you can't tell how heavy a thing is just by looking at how big it is.",
+   "more": [
+    "What makes the difference is what the thing is made of and what is inside it. Water is heavy, and food and fresh peels have a lot of water in them. Air is very light, and an empty box or a puffed-up packet is mostly air with a thin wall around it.",
+    "So how do we find out which of two bags is heavier? Hang them from the two ends of a clothes hanger. The side with the heavier bag goes down, and it does not matter which bag looks bigger. To find out how much space each one takes, fill a tumbler again and again and count how many tumblers you need.",
+    "Before you do it, make a guess about your own two bags, and say why you think so. Then do the test and say what you saw. If your guess was wrong, don't change it. You have just found out something you didn't know."
+   ],
+   "examples": [
+    "A full water bottle is heavier than a big empty carton.",
+    "A small wet towel is heavier than the same towel when it is dry.",
+    "Ten empty packets fill a whole bag and you can lift it with one finger."
+   ],
+   "perspectives": [],
+   "art": "A child's pillow and a half-full bucket of water, with the question: which is heavier?",
+   "pics": [
+    {
+     "at": 0,
+     "art": "An empty cardboard box cut open to show only air inside, and a cut piece of cucumber with drops of water inside.",
+     "caption": "Inside an empty box there is mostly air. Inside fresh food there is a lot of water."
+    },
+    {
+     "at": 1,
+     "art": "A hanger balance with a water bottle on the lower side and a big empty carton on the higher side.",
+     "caption": "The heavier side goes down. Here that is the water bottle, though the carton is bigger."
+    }
+   ],
    "tier": "rec"
+  },
+  {
+   "concept": "What should go in neither bin?",
+   "status": "defined",
+   "context": "This card is about waste that can hurt somebody, and what to do with it.",
+   "definition": "Old medicines, batteries and bulbs are kept apart from both bins, and so are used nappies and pads. A grown-up deals with them.",
+   "description": "Is every single thing either wet waste or dry waste? Not quite. Some waste could hurt the person who picks it up, so it should not be lying in the wet bin or the dry bin.",
+   "more": [
+    "One group is old medicines, used batteries, bulbs, thermometers and paint tins. They have things in them that can make people or other animals ill, or poison the soil. They are collected in a bag or box of their own, and the rules call this special care waste. If you find a battery or a tablet lying around, don't put it in your mouth and don't open it. Give it to a grown-up. Small round batteries are very dangerous if somebody swallows one.",
+    "The other group is used nappies, and the pads many people use during their periods (a period is the few days, about once a month, when some blood comes out through the vagina of a girl or woman whose body has grown up enough; it is not an illness). These have pee, poo or blood on them, and germs can live there. Grown-ups wrap them in paper and keep them apart, and this is called sanitary waste.",
+    "Broken glass needs care too. Don't pick it up, call a grown-up, who will wrap it in thick paper and write GLASS on it, so that the collector's hands are safe.",
+    "Since April 2026, India's rules ask every home to keep four kinds of waste apart: wet, dry, sanitary and special care. It will take time before every town does this, so your street may still have only two bins."
+   ],
+   "examples": [
+    "A dead torch battery goes in a small box, not in the dry bin.",
+    "Old tablets go to a grown-up, never to the plant pot or the sink.",
+    "A broken tumbler is wrapped in thick paper and marked GLASS."
+   ],
+   "perspectives": [],
+   "art": "Four containers side by side: a green wet bin, a blue dry bin, a wrapped packet marked sanitary waste, and a box marked special care.",
+   "pics": [
+    {
+     "at": 1,
+     "art": "An old battery, a strip of tablets, a bulb and a thermometer beside a box marked special care, with the words: ask a grown-up.",
+     "caption": "These go in a box of their own. Ask a grown-up to do it."
+    }
+   ],
+   "tier": "rec"
+  },
+  {
+   "concept": "Paper comes from trees. So why is it dry waste?",
+   "status": "defined",
+   "context": "This card is about paper, which could go in either bin.",
+   "description": "If you were thinking that paper should be wet waste, you have a good reason. Paper is made from wood, wood comes from trees, and wet paper does rot.",
+   "more": [
+    "But paper can do something that a peel can't. We can soak old paper in water, mash it into a soft paste, spread it flat and dry it, and we have new paper. This can be done a few times with the same paper, until the tiny threads in it get too short to hold together. So for clean paper, the dry bin is the better choice, because fewer new trees have to be cut.",
+    "And the greasy paper that came around your dosa? Oil and food have soaked into it, and the oil doesn't come out in the water, so it makes poor new paper. It will rot together with the food, so most guides put it with the wet waste. If the paper has a shiny plastic layer, it can't rot properly, and then it doesn't belong there."
+   ],
+   "examples": [
+    "Newspaper, old notebooks and cardboard boxes go in the dry bin.",
+    "Greasy paper and a used paper napkin go in the wet bin.",
+    "A paper cup usually has a thin plastic layer inside, so it is not plain paper."
+   ],
+   "perspectives": [],
+   "art": "A newspaper beside a blue bin, and a greasy dosa paper beside a green bin.",
+   "pics": [
+    {
+     "at": 0,
+     "art": "Old newspaper, then a bucket of grey paper paste, then a new sheet of paper.",
+     "caption": "Old paper is soaked, mashed and spread out to dry as new paper."
+    }
+   ],
+   "tier": "opt",
+   "definition": "Clean paper goes in the dry bin, because it can be made into new paper. Greasy paper rots with the wet waste."
   },
   {
    "concept": "Where should dry leaves go?",
    "status": "debated",
-   "context": "This card is about dry leaves, a thing people do not all agree about.",
-   "description": "Dry leaves rot, so most city guides say they go with wet waste. Some people burn them, and some cities collect leaves separately. People still argue about the best way.",
+   "context": "This card is about dry leaves, and people do not all agree about them.",
+   "description": "We know that dry leaves rot, so most city guides say: put them in the wet bin. But if you have a garden or a big tree outside, there can be sacks full of leaves, and people have different ideas about what to do with so many.",
+   "more": [
+    "Some cities collect leaves separately and make compost only from leaves. Some people keep them at home for their own compost. And some people still burn them, which is quick, but the smoke gets into everybody's lungs and it is not allowed in many places.",
+    "There is one more choice, which is to do nothing. Leaves left under a tree slowly rot there, and insects and worms live among them. The tree's own roots then use what comes back into the soil."
+   ],
    "examples": [
-    "A dry leaf from a potted plant can go in the wet bin or in a compost pot.",
-    "Burning a heap of leaves makes thick smoke."
+    "A dry leaf from a potted plant can go in the wet bin or the compost pot.",
+    "Burning a heap of leaves makes thick smoke.",
+    "Leaves left under a tree become soil right there."
    ],
    "perspectives": [
     {
      "who": "Most city guides",
-     "explanation": "Dry leaves rot like peels, so they go in the green bin, with wet waste."
+     "explanation": "Dry leaves rot like peels do, so put them in with the wet waste."
     },
     {
      "who": "People who compost at home",
-     "explanation": "Dry leaves are best kept in a separate bag. A handful mixed with wet peels each day stops the compost from getting slimy and smelly."
+     "explanation": "Keep dry leaves in a bag of their own. Mix in a handful each time you add wet peels, because the dry leaves let air in and stop the compost from getting slimy and smelly."
     },
     {
      "who": "Some people with big gardens",
-     "explanation": "Burning leaves is quick. But the smoke is bad for everyone's lungs, so many cities ask people not to burn leaves."
+     "explanation": "Burning is the quickest way to get rid of a big heap. But the smoke hurts people's lungs, so many cities do not allow it."
     }
    ],
    "art": "A pile of dry leaves with three arrows: one to a green bin, one to a separate bag beside a compost pot, and one to a small fire crossed out.",
+   "pics": [],
    "tier": "opt"
+  },
+  {
+   "concept": "Who were sorting our waste long before the two bins?",
+   "status": "defined",
+   "context": "This card is about the people who did this work before cities had rules for it.",
+   "description": "Long before there was a green bin and a blue bin, people in India were already saving paper, bottles and tins. The kabadiwala, a person who buys old things, comes to the door, weighs your old newspapers and pays you for them.",
+   "more": [
+    "And there are people called waste pickers, who walk through the streets and search the dumps for anything that can be sold and used again. Most of them have very little money, and many are women. Because of them, a lot of our plastic, paper and metal is recycled and doesn't stay in a heap. They were hardly ever thanked for it, and often they were chased away.",
+    "In Pune, waste pickers joined together and started SWaCH, which belongs to the workers themselves. They come to people's doors, collect the waste that has been sorted, and are paid for the work. When the waste is already sorted, they don't have to search through wet, smelly bags with their hands.",
+    "So when you sort your waste, a real person's work that day gets cleaner and safer."
+   ],
+   "examples": [
+    "A kabadiwala buys old newspapers by the kilogram.",
+    "Waste pickers collect bottles that other people have thrown on the road.",
+    "SWaCH in Pune is owned by the waste pickers who work in it."
+   ],
+   "perspectives": [],
+   "art": "A kabadiwala with a cart of tied newspapers and bottles, weighing a bundle on a hand scale.",
+   "pics": [],
+   "tier": "opt",
+   "definition": "Kabadiwalas and waste pickers were collecting paper, plastic and metal to be used again long before cities asked homes to sort."
   }
  ],
  "agreed": [
   {
-   "text": "Things from plants and animals, like peels, food and leaves, rot, because decomposers eat them.",
-   "evidence": "A tomato or a bread crust left out for a week grows mould and goes soft. The mould is a fungus eating it."
+   "text": "What comes from plants and animals, like peels, food and leaves, rots, because decomposers can eat it.",
+   "evidence": "Leave a tomato or a slice of bread out for a week or two and mould grows on it. Under a microscope you can see that the mould is a fungus who grows into the bread and eats."
   },
   {
-   "text": "Plastic, glass and metal stay the same for a very long time.",
-   "evidence": "A plastic wrapper found in a drain can still be read years after it was thrown away. Glass bottles hundreds of years old are found whole."
+   "text": "Plastic, glass and metal do not rot the way a peel does.",
+   "evidence": "People find plastic wrappers that have been lying in soil for years, and you can still read the words on them. Glass beads thousands of years old have been dug up in India, still whole."
   },
   {
-   "text": "Sorting at home makes waste much easier to use.",
-   "evidence": "Clean, dry paper and plastic can be sold and recycled. Paper soaked with food cannot be made into good paper."
+   "text": "Waste that is sorted at home is much easier to use again.",
+   "evidence": "Sorting sheds can sell clean, dry paper and plastic. Paper soaked with food can't be made into good new paper."
   }
  ],
  "challenging": [
   {
    "claim": "Wet waste is anything that feels wet.",
-   "who": "A common first guess",
-   "for": "Most kitchen waste, like peels and leftover rice, is wet, so the name seems to fit.",
-   "against": "A dry onion skin or a dry leaf goes in the wet bin, because it rots. A wet milk packet goes in the dry bin, because plastic does not rot. The Napkin Press Test shows this: the dry onion skin leaves no wet mark, and the unrinsed milk packet does.",
+   "who": "A first guess many of us make",
+   "for": "Most kitchen waste, like peels and leftover rice, really is wet, so the name seems to fit.",
+   "against": "A dry leaf and a dry onion skin go in the wet bin, because they rot. And a milk packet with milk in it is wet, but it is plastic and hardly rots, so it goes in the dry bin after a rinse. The name tells you about most of the things in the bin, not about all of them.",
    "status": "rejected",
-   "context": "This card is about a guess many children make about the names wet and dry."
+   "context": "This is a guess many children and grown-ups make because of the names wet and dry."
   },
   {
-   "claim": "Once waste is in the dustbin, it is gone.",
+   "claim": "Once the waste is in the dustbin, it is gone.",
    "who": "Many people",
-   "for": "We do not see our waste again after the collector takes it, so it seems to have gone away.",
-   "against": "Waste always goes somewhere: to a compost place, a sorting shed or a dump. A dump near a town can smell, catch fire and spoil the water under it.",
+   "for": "The collector takes it away and we never see it again, so it feels as if it has gone.",
+   "against": "It has only gone from our home. It is now at a compost place, at a sorting shed or on a dump. People who live near a dump see it, smell it and breathe the smoke when it burns.",
    "status": "rejected",
-   "context": "This card is about what happens after the waste leaves home."
+   "context": "This is about what happens to waste after it leaves home."
   },
   {
    "claim": "Paper comes from trees, so paper is wet waste.",
    "who": "A clever guess some children make",
-   "for": "Paper is made from wood, and wet paper does rot, slowly.",
-   "against": "Clean paper is more useful when it is made into new paper than when it is left to rot. So cities ask for paper in the dry bin. Paper soaked with food, like a greasy dosa wrapper, can go with wet waste.",
+   "for": "Paper is made from wood, and wet paper does rot.",
+   "against": "Clean paper can be made into new paper, which saves trees, so cities ask for it in the dry bin. Greasy paper can't be recycled well, so it can rot along with the food. Both sides have something right here.",
    "status": "debated",
-   "context": "This card is about paper, which comes from a plant but goes in the dry bin."
+   "context": "This is about paper, which comes from a plant but goes in the dry bin."
   }
  ],
  "big_questions": [
   {
-   "q": "Why does a dry onion skin go in the wet bin?",
+   "q": "A dry onion skin feels like paper. Why does it go in the wet bin?",
    "kind": "deep",
-   "hint": "Think about what will happen to it next. Will it rot?"
+   "hint": "Think about what will happen to it in the next few months. Who can eat it?"
   },
   {
-   "q": "Which tiny living beings eat our peels, and how do they find them?",
-   "kind": "deep",
-   "hint": "Think about the fuzzy mould on old bread."
+   "q": "When we throw something away, where is \"away\"?",
+   "kind": "big",
+   "hint": "Follow one peel and one packet as far as you can. Who touches them next?"
   },
   {
-   "q": "Where does your waste go after the collector takes it away?",
+   "q": "A banana peel is waste to us. Is it waste to a worm?",
+   "kind": "big",
+   "hint": "What do we do with the peel, and what does the worm do with it?"
+  },
+  {
+   "q": "How do tiny living beings who have no eyes and no nose find a peel?",
+   "kind": "deep",
+   "hint": "Think about the fuzz on old bread. What could tell a fungus that there is food here?"
+  },
+  {
+   "q": "Where does the waste from your own home go after the collector takes it?",
    "kind": "big",
    "hint": "Ask the collector, or a grown-up who knows."
-  },
-  {
-   "q": "Is anything really thrown away, or does it always go somewhere?",
-   "kind": "big",
-   "hint": "Follow one peel and one packet as far as you can."
-  },
-  {
-   "q": "A peel is waste to us. Is it waste to a worm?",
-   "kind": "big",
-   "hint": "What is it to us, and what is it to the worm?"
   }
  ],
  "story": {
   "title": "Thangam Akka's Two Drums",
   "mins": 8,
   "read_aloud": true,
-  "note": "Kavya, her Paati, Arun, Appa, Thangam Akka and Muniyamma are made up. Kodungaiyur is a real waste dump in Chennai. Many Indian cities use a green bin for wet waste and a blue bin for dry waste.",
+  "note": "Kavya, her Paati, Arun, Appa, Thangam Akka and Muniyamma are made up. Kodungaiyur is a real waste dump in Chennai. Many Indian cities use a green bin for wet waste and a blue bin for dry waste. Since April 2026 India's rules ask for four kinds of waste to be kept apart, so a cart today may have more drums than the one in the story.",
   "text": [
-   "Kavya lived on the third floor of a building in Chennai. She was seven. Every morning at seven o'clock, the bell rang twice. That was Thangam Akka, who collected the waste.",
-   "Thangam Akka pushed a cart with two big drums on it. One drum was green. One drum was blue. She wore a bright orange sari and thick yellow gloves, and she knew every child in the building by name.",
-   "Kavya's family had two bins in the kitchen, a small green one and a small blue one. Kavya's Paati, her grandmother, had stuck a picture on each. The green bin had a picture of a peel. The blue bin had a picture of a newspaper.",
-   "One morning Kavya ran to the door with both bins. Thangam Akka tipped the green bin into the green drum. Then she lifted the blue bin, looked inside, and stopped.",
-   "'Kavya,' she said, 'what is this?' She held up a dry brown leaf from the tulsi pot on the balcony.",
+   "Kavya was seven, and she lived on the third floor of a building in Chennai. Every morning at seven o'clock the bell rang twice, and that was Thangam Akka, who collected the waste.",
+   "Thangam Akka pushed a cart with two big drums on it, a green one and a blue one. She wore a bright orange sari and thick yellow gloves, and she knew every child in the building by name.",
+   "Kavya's family kept two bins in the kitchen, a small green one and a small blue one. Her grandmother, whom she called Paati, had stuck a picture on each, a peel on the green bin and a newspaper on the blue one.",
+   "One morning Kavya ran to the door with both bins. Thangam Akka tipped the green bin into the green drum. Then she picked up the blue bin, looked inside, and stopped.",
+   "'Kavya, what is this?' she said, and held up a dry brown leaf that had fallen from a plant on the balcony.",
    "'That is dry,' said Kavya. 'So I put it in the dry bin.'",
-   "Thangam Akka smiled. 'Feel it. Yes, it is dry. But tell me. If you leave this leaf in a pot of soil, what will happen to it?'",
-   "Kavya thought. 'It will go soft. Then it will go into the soil.'",
-   "'It will rot,' said Thangam Akka. 'Tiny living beings in the soil will eat it. Anything that rots goes in the green drum. Dry leaves, onion skins, groundnut shells, even eggshells. They all came from plants or animals, and they all rot.'",
-   "She dropped the leaf into the green drum. Then she pulled out a milk packet from the blue bin. It was dripping.",
-   "'And this,' she said, 'is the opposite trouble. A milk packet is plastic. It does not rot, so it is dry waste. But you did not rinse it. Milk will drip onto the newspapers, and they will go sour and soggy. Nobody can make new paper from soggy paper.'",
-   "Kavya looked at the newspaper at the bottom of the bin. One corner was already wet and smelly.",
-   "'Where do the drums go?' Kavya asked.",
-   "'The green drum goes to the compost place behind the ward office,' said Thangam Akka. 'In a few weeks, the peels turn into dark soil. The park gardener puts it under the trees. The blue drum goes to the sorting shed. My friend Muniyamma and the other women there sort it into paper, plastic, glass and tins. Then it is sold, and made into new things.'",
+   "Thangam Akka smiled. 'It is dry, you are right. But tell me something. If you leave this leaf on the soil in the pot, and we have a lot of rain, what will happen to it?'",
+   "Kavya thought about the pots on the balcony. 'It will get soft and break into bits,' she said slowly. 'And then it will be part of the soil.'",
+   "'That means it rots,' said Thangam Akka. 'Tiny living beings in the soil eat it. Whatever rots goes in my green drum. Dry leaves, onion skins, groundnut shells, even eggshells, because they all came from a plant or an animal.'",
+   "She dropped the leaf into the green drum. Then she pulled a milk packet out of the blue bin, and it was dripping.",
+   "'And with this one you have the opposite problem,' she said. 'The packet is plastic, so it doesn't rot, and the blue bin is right. But there is still milk in it. The milk drips on the newspapers, they get wet and sour, and then nobody can make new paper from them.'",
+   "Kavya looked at the newspaper at the bottom of the bin. One corner was already wet, and it smelled.",
+   "'Where do the drums go?' she asked.",
+   "'The green drum goes to the compost place behind the ward office,' said Thangam Akka. 'After some weeks the peels have turned into dark soil, and the gardener puts it under the trees in the park. The blue drum goes to the sorting shed. My friend Muniyamma works there with other women. They sort everything into paper, plastic, glass and tins, and then it is sold and made into new things.'",
    "'And if I mix them?' asked Kavya.",
-   "'Then the shed cannot use it, and the compost place cannot use it. It goes to the big dump at Kodungaiyur. There it sits in a heap for years. It smells, and sometimes it burns.' Thangam Akka shook her head. 'Your waste does not vanish, Kavya. It only goes where you send it.'",
-   "That evening, Appa came home and threw a banana peel in the blue bin, and a dry pen with no ink in the green bin. Kavya's little brother Arun laughed.",
-   "Kavya did not laugh. She stood next to the bins like a teacher.",
-   "'Appa,' she said, 'there is a test. Ask: will it rot? A peel rots, so it goes in green. A pen does not rot, so it goes in blue. And if it is a packet, rinse it first.'",
-   "Appa moved the peel and the pen. Then he asked, 'And what about this dry onion skin?'",
-   "'Will it rot?' asked Kavya.",
-   "Appa thought for a moment. 'Yes,' he said, and put it in the green bin.",
-   "The next morning, the bell rang twice. Thangam Akka looked in both bins and gave Kavya a thumbs up with her yellow glove."
+   "'Then the compost place doesn't want it, and Muniyamma can't use it. It goes to the big dump at Kodungaiyur and lies there for years. It smells, and some days it burns.' Thangam Akka shook her head. 'People think I make it disappear, Kavya. I only carry it to the next place.'",
+   "That evening Appa came home, ate a banana and threw the peel in the blue bin. Then he threw an empty pen in the green one. Kavya's little brother Arun laughed out loud.",
+   "Kavya went and stood next to the bins like a teacher.",
+   "'Appa, you have to ask, will it rot?' she said. 'The peel will rot, so it goes in green. The pen won't, so it goes in blue. And if it is a milk packet, you rinse it first.'",
+   "Appa took out the peel and the pen and put each one in the other bin. Then he picked up a dry onion skin from the counter. 'And this?'",
+   "'You tell me,' said Kavya. 'Will it rot?'",
+   "Appa thought for a moment. 'It came from a plant,' he said, 'so yes.' And he put it in the green bin.",
+   "The next morning the bell rang twice. Thangam Akka looked into both bins, and then she gave Kavya a thumbs up with her yellow glove."
   ],
-  "epiphany": "To choose a bin, ask what will happen to the thing next. If it will rot, it goes in the wet bin, even when it feels dry. Waste never vanishes. It goes where we send it.",
+  "epiphany": "When Kavya asked what will happen to a thing next, and stopped asking how it feels now, she could choose the bin for anything. And she found out that the waste doesn't disappear when the cart leaves. It goes to the next place, and somebody works with it there.",
   "ask": [
    "Why did the dry leaf belong in the green drum?",
-   "What went wrong with the milk packet?",
+   "The milk packet was in the right bin. So what was wrong with it?",
    "Where does the green drum go, and where does the blue drum go?",
    "What question did Kavya teach Appa to ask?"
   ],
@@ -280,24 +529,24 @@
    "title": "Two Roads: a board game about where waste goes",
    "mins": 15,
    "players": "2 to 4 players",
-   "context": "This is a board game about sorting waste. Players pick a waste card, say which bin it goes in, and move along the road from home to a clean town. You will practise the question that tells you the bin: will it rot?",
+   "context": "This is a board game about sorting waste. You pick a waste card, say which bin it goes in and why, and move along the road from home to a clean town. Ask one question for every card: will it rot?",
    "printables": [
     {
      "kind": "board",
-     "title": "A board of 12 squares to draw or cut out",
+     "title": "A road of 12 squares to draw or cut out",
      "items": [
       "Square 1: Home. Everyone starts here.",
       "Square 2: The kitchen bins.",
       "Square 3: The waste collector's cart.",
-      "Square 4: Oops! A bag of mixed waste. Go back 1 square.",
+      "Square 4: Oops! The bag is mixed. Miss one turn while you sort it.",
       "Square 5: The green road begins.",
       "Square 6: The compost place. Peels turn into soil.",
       "Square 7: The blue road begins.",
-      "Square 8: The sorting shed. Women sort paper, plastic and tins.",
-      "Square 9: Oops! Someone burnt leaves. Miss a turn.",
-      "Square 10: New paper is made from old paper.",
+      "Square 8: The sorting shed. People sort paper, plastic, glass and tins.",
+      "Square 9: Oops! Somebody burnt leaves. Miss one turn till the smoke clears.",
+      "Square 10: Old paper is made into new paper.",
       "Square 11: Compost goes under a tree.",
-      "Square 12: A clean town. The first player here wins."
+      "Square 12: A clean town. The first player to get here wins."
      ]
     },
     {
@@ -590,67 +839,73 @@
     }
    ],
    "rules": [
-    "Draw or cut out the 12-square board. Put a small token for each player on Home.",
-    "Shuffle the waste cards. Put them face down in a pile.",
-    "On your turn, pick the top card and read the front aloud.",
-    "Say which bin it goes in: wet or dry. Say why.",
-    "Turn the card over. If you were right, move forward 1 square. If it was a star card and you were right, move forward 2 squares.",
-    "If you were wrong, stay where you are, and read the back aloud.",
-    "If you land on an Oops square, do what it says.",
-    "The first player to reach Square 12, the clean town, wins."
+    "Draw the road of 12 squares, or cut it out. Each player puts a small token, like a button, on square 1, Home.",
+    "Mix up the 20 waste cards and put them in a pile with the thing facing up and the answer hidden underneath.",
+    "On your turn, take the top card, without looking at the back, and read out what it is.",
+    "Say which bin it goes in, wet or dry, and say why.",
+    "Now turn the card over. If you were right, move forward 1 square. If it is a star card and you were right, move 2 squares, because star cards are the tricky ones.",
+    "If you were wrong, stay where you are and read the back of the card aloud to everyone.",
+    "If you land on an Oops square, miss your next turn, and then play on as usual.",
+    "If the pile is finished, mix up the used cards and use them again.",
+    "The first player to reach square 12, the clean town, wins."
    ],
    "setup": [
     {
-     "art": "A hand-drawn board of 12 squares in a winding road, from a house to a clean town with trees, with two tokens on the house.",
-     "caption": "1. Draw the road of 12 squares. Put the tokens on Home."
+     "art": "A road of 12 numbered squares from a house to a clean town with trees, with two tokens on the house.",
+     "caption": "Draw the road of 12 squares. All the tokens start on Home."
     },
     {
-     "art": "A child holding up a card that says 'Dry onion skin' and pointing to a green bin drawn on paper.",
-     "caption": "2. Pick a card. Say wet or dry, and why. Move if you are right."
+     "art": "A child holding up a card that says Dry onion skin, in front of two drawn bins.",
+     "caption": "Pick a card. Wet or dry? Say why, then turn it over."
+    },
+    {
+     "art": "Six waste cards lying face up on a table, with a question mark.",
+     "caption": "Which card was the hardest?"
     }
    ],
    "flow": [
     {
      "id": "s1",
      "mins": 3,
-     "do": "1. Draw the 12 squares on a sheet of paper, or cut them out. 2. Cut out the 20 cards. 3. Give each player a token, like a button.",
-     "say": "This road goes from our home to a clean town. You move when you sort a card the right way.",
-     "kid": "Put your token on Home. Shuffle the cards."
+     "do": "1. Draw a road of 12 squares on a sheet of paper and write what is on each one, or cut out the printed one. 2. Cut out the 20 cards. 3. Give each player a token, like a button.",
+     "say": "This road goes from our home to a clean town. Each time you put a card in the right bin, you move ahead. The first one to reach square 12 wins.",
+     "kid": "You want to be the first to get from Home, square 1, to the clean town, square 12. Put your token on Home. Mix up the cards and put them in a pile with the answers hidden underneath.",
+     "know": "Wet waste is waste that rots, which means tiny living beings eat it until it becomes soil. Most things that came from a plant or an animal rot. Dry waste does not rot quickly, or can be made into new things, like plastic, glass, metal and clean paper."
     },
     {
      "id": "s2",
      "mins": 10,
-     "do": "1. Take turns picking a card. 2. Each player says wet or dry, and why. 3. Turn the card over and move.",
-     "say": "This card says groundnut shells. They feel dry. Will they rot? Which bin do they go in?",
-     "kid": "Pick a card. Ask: will it rot? Say wet or dry.",
+     "do": "1. Take turns to pick the top card. 2. The player says wet or dry, and why. 3. Turn the card over. Right: move 1 square, or 2 for a star card. Wrong: stay, and read the back aloud. 4. On an Oops square, miss the next turn.",
+     "say": "This card says groundnut shells. What do you think, will they rot? So which bin?",
+     "kid": "Take the top card and don't look at the back. Ask yourself: will it rot? Say wet bin or dry bin, and say why. Then turn the card over. If you were right, move 1 square, or 2 squares if it is a star card. If you were wrong, stay where you are. On an Oops square, miss your next turn.",
      "ask": [
       {
-       "q": "Why did you put the groundnut shells in the wet bin?",
+       "q": "How did you decide about the groundnut shells?",
        "good": [
-        "Because they rot, even though they are dry.",
-        "Because they come from a plant."
+        "They will rot, even though they are dry.",
+        "They came from a plant."
        ]
       }
      ],
-     "parent": "The star cards are the tricky ones. Let your child think aloud. Praise the reason, not only the answer.",
+     "parent": "The star cards are the ones that fool people. Let your child think aloud, and listen to the reason as much as to the answer.",
      "check": {
       "t": "mcq",
-      "q": "Which bin does a dry leaf go in?",
+      "q": "Your card says: a dry leaf. Which bin?",
       "options": [
        "The wet bin, because it rots",
        "The dry bin, because it feels dry",
        "Neither bin"
       ],
       "a": 0,
-      "why": "A dry leaf came from a plant, and decomposers eat it. Things that rot go in the wet bin, even if they feel dry."
+      "why": "A dry leaf came from a plant, and decomposers, the tiny living beings who make things rot, can eat it. So it goes in the wet bin, though it feels dry."
      }
     },
     {
      "id": "s3",
      "mins": 2,
-     "do": "Ask which card was the hardest, and why.",
-     "say": "Which card was hardest to sort? What helped you choose?",
-     "kid": "Tell your grown-up about the hardest card."
+     "do": "Look through the cards together and ask which one was the hardest, and why.",
+     "say": "Which card was the hardest for you? What helped you decide?",
+     "kid": "Find the card that was hardest for you. Tell the others why it was hard, and what helped you decide."
     }
    ]
   }
@@ -661,10 +916,10 @@
    "title": "The Napkin Press Test: is wet waste always wet?",
    "mins": 22,
    "days": 1,
-   "context": "In this experiment you press eight kinds of waste between paper napkins under a heavy book. Then you look for wet marks, and compare them with the bin each thing goes in. You will find out if a wet mark tells you which bin a thing goes in.",
-   "question": "Which kinds of waste leave a wet mark on a paper napkin? Do all the things that go in the wet bin leave a wet mark?",
-   "predict": "Look at the eight things and touch each one. Which ones will leave a wet mark on the napkin? Why do you think so? Then say which bin each one goes in.",
-   "fair_test": "Every piece is about the size of a one-rupee coin. Every piece sits on the same kind of napkin, under the same heavy book, for the same time, 10 minutes. Only the kind of waste is different.",
+   "context": "Is wet waste always wet? You press eight kinds of waste in paper napkins under a heavy book. Then you open the napkins and look for wet marks, and compare the marks with the bin each thing goes in.",
+   "question": "Which kinds of waste leave a wet mark on a paper napkin? And do all the things from the wet bin leave one?",
+   "predict": "Look at the eight things and touch each one. Which ones will leave a wet mark on the napkin, and why do you think so? Then say which bin you would put each one in.",
+   "fair_test": "Every piece is about as big as a one-rupee coin. Each one is pressed in the same kind of napkin, under the same book, for the same 10 minutes. Only the kind of waste is different, so if one napkin is wet and another is not, the waste made the difference.",
    "results_table": [
     "Thing",
     "My guess: wet mark?",
@@ -693,7 +948,7 @@
      "qty": 1
     },
     {
-     "item": "a piece of an empty milk packet with a few drops of milk still in it, not rinsed",
+     "item": "a piece of an empty milk packet, cut by a grown-up, not rinsed, with a few drops of milk still on it",
      "qty": 1
     },
     {
@@ -709,7 +964,7 @@
      "qty": 8
     },
     {
-     "item": "a big tray or an old newspaper to work on",
+     "item": "a big tray, or an old newspaper to work on",
      "qty": 1
     },
     {
@@ -725,61 +980,34 @@
      "qty": 1
     }
    ],
-   "safety": "Wash hands with soap after touching the waste. Use a peel from today's cooking, not old smelly waste. Leave out glass and sharp tin edges.",
+   "safety": "Use today's peels and leftovers, not old smelly waste. Leave out glass and tins with sharp edges. Keep hands away from the mouth, and wash them with soap at the end.",
    "schedule": [
     {
      "day": 1,
      "mins": 22,
-     "what": "Touch the eight pieces and guess which will leave a wet mark. Press them under a book for 10 minutes. Look for wet marks. Sort the pieces into bins."
+     "what": "Touch the eight pieces and guess which will leave a wet mark. Press them under a book for 10 minutes. Look for wet marks. Then sort the napkins by bin."
     }
    ],
-   "record": "Fill in the table. Take a photo of one napkin that has a wet mark and one that does not, or draw them. Circle the things that go in the wet bin but left no wet mark. Those are the ones that show a wet mark does not decide the bin.",
+   "record": "Fill in one line of the table for each thing. Then take a photo of two napkins, one with a wet mark and one without, or draw them. Look down your table and put a circle around anything from the wet bin that left no wet mark.",
    "example_chart": {
     "type": "table",
-    "title": "Made-up example results",
+    "title": "How to fill in the table (made-up example with two other things)",
     "cols": [
      "Thing",
-     "Wet mark?",
-     "Bin"
+     "My guess: wet mark?",
+     "Wet mark: yes or no?",
+     "Which bin does it go in?"
     ],
     "rows": [
      [
-      "Banana peel",
+      "A slice of cucumber",
+      "Yes",
       "Yes",
       "Wet"
      ],
      [
-      "Cooked rice",
-      "Yes",
-      "Wet"
-     ],
-     [
-      "Tea leaves",
-      "Yes",
-      "Wet"
-     ],
-     [
-      "Onion skin",
+      "A plastic spoon",
       "No",
-      "Wet"
-     ],
-     [
-      "Dry leaf",
-      "No",
-      "Wet"
-     ],
-     [
-      "Milk packet, not rinsed",
-      "Yes",
-      "No (dry after rinsing)"
-     ],
-     [
-      "Plastic wrapper",
-      "No",
-      "Dry"
-     ],
-     [
-      "Newspaper",
       "No",
       "Dry"
      ]
@@ -787,65 +1015,67 @@
    },
    "setup": [
     {
-     "art": "Eight napkins laid in two rows on a tray, each with a number, and a small piece of waste on each: peel, rice, tea leaves, onion skin, dry leaf, milk packet, wrapper, newspaper.",
-     "caption": "1. Put one piece on each numbered napkin."
+     "art": "Eight things on a tray, each with its name: peel, rice, tea leaves, onion skin, dry leaf, milk packet, wrapper, newspaper.",
+     "caption": "Touch all eight. Which ones will leave a wet mark?"
     },
     {
-     "art": "Each piece covered with a second napkin, and a heavy book pressing down on top of all of them.",
-     "caption": "2. Fold each napkin over its piece. Cover with a cloth and press with a heavy book for 10 minutes."
+     "art": "Eight numbered folded napkins side by side on a tray, a folded cloth over them and a heavy book on top.",
+     "caption": "Fold each napkin over its piece. Put the cloth over all of them, and the book on the cloth, for 10 minutes."
     },
     {
-     "art": "The book lifted and the pieces removed, showing wet grey spots on some napkins and clean white napkins under the onion skin, dry leaf, wrapper and newspaper.",
-     "caption": "3. Lift the book. Which napkins have a wet mark?"
+     "art": "Two hands holding an opened napkin with the number 1 up to a window, with the words: is there a wet mark?",
+     "caption": "Hold each napkin up to the light and look for a wet mark."
     },
     {
-     "art": "The napkins sorted into a green box and a blue box drawn on paper, with the onion skin and dry leaf napkins clean but in the green box.",
-     "caption": "4. Sort the napkins by bin. Which ones surprise you?"
+     "art": "Two sheets of paper marked WET BIN and DRY BIN, and eight folded napkins waiting beside them.",
+     "caption": "Put each napkin on the sheet for its bin. What do you notice?"
     }
    ],
    "flow": [
     {
      "id": "s1",
      "mins": 4,
-     "do": "1. Lay out the eight pieces of waste. 2. Let your child touch each one. 3. Ask the questions below. 4. Write the guesses in the table.",
-     "say": "Here are eight things. We will press each one on a napkin. A wet mark is a damp patch. Which ones will leave one?",
-     "kid": "Touch each thing. Point to the ones you think will leave a wet mark.",
+     "do": "1. Lay out the eight pieces of waste on the tray. 2. Let your child touch each one. 3. Write the eight names in the first column of the table and the guesses in the second.",
+     "say": "Here are eight things we would throw away. Later we press each one in a napkin. Which ones will leave a wet mark, do you think?",
+     "kid": "We want to find out which kinds of waste leave a wet mark on a napkin. Here are eight: a peel, cooked rice, tea leaves, a dry onion skin, a dry leaf, a piece of milk packet with drops in it, a plastic wrapper and a piece of newspaper. Touch each one. For each, guess yes or no: will it leave a wet mark?",
      "ask": [
       {
-       "q": "Why do you think the onion skin will or will not leave a mark?",
+       "q": "What do you think the onion skin will do, and why?",
        "good": [
         "No mark, because it feels dry and papery.",
-        "Maybe a mark, because it comes from an onion, and onions are juicy."
+        "A mark, because it comes from an onion, and onions are juicy."
        ]
       }
      ],
-     "parent": "Write the guesses down word for word. Don't say if they are right. The test will show the answer.",
-     "context": "This is the first step of the Napkin Press Test. You touch eight kinds of waste and guess which will leave a wet mark."
+     "parent": "Write down the guesses in your child's own words, and don't say if they are right.",
+     "context": "You touch eight kinds of waste and guess which ones will leave a wet mark.",
+     "know": "A wet mark is a damp, darker patch that stays on a paper napkin when something wet has touched it."
     },
     {
      "id": "s2",
      "mins": 4,
-     "do": "1. Write the numbers 1 to 8 on eight napkins. 2. Lay them on the tray. 3. Put one piece on each napkin and fold the napkin over it. 4. Lay a folded cloth over all eight. 5. Put the heavy book on top.",
-     "say": "Every piece is the same size. Every piece gets the same book on top. So only the kind of waste is different.",
-     "kid": "Put one piece on each napkin. Cover them. Put the book on top.",
-     "parent": "Put the peel with its inside facing down on the napkin. The folded cloth helps the book press thick and thin pieces equally. If the book is too small, use a steel plate with a full bottle on it."
+     "do": "1. Write the numbers 1 to 8 on eight napkins, and the same numbers beside the names in the table. 2. Put one piece on each napkin and fold the napkin over it. 3. Lay all eight side by side on the tray. 4. Spread a folded cloth over them. 5. Put the heavy book on top and start a timer for 10 minutes.",
+     "say": "All the pieces are about the same size, and they all get the same book for the same time. So what is the only thing that's different?",
+     "kid": "Write 1 to 8 on the napkins. Put one piece on each napkin and fold the napkin over it, so the piece is wrapped. Lay them side by side, spread a folded cloth on top, and put the heavy book on the cloth. Leave it for 10 minutes.",
+     "parent": "Put the peel with its inner side on the napkin. The folded cloth helps the book press thick and thin pieces about equally. If the book is too small for all eight, use a steel tray with two full bottles on it.",
+     "know": "The numbers are there so that you still know which napkin had which piece, after the pieces are taken out."
     },
     {
      "id": "s3",
      "mins": 10,
-     "do": "1. Wait 10 minutes. 2. While you wait, ask which bin each piece goes in. 3. Then lift the book and take the pieces off. 4. Hold each napkin up to the light.",
-     "say": "While we wait, which bin does each piece go in? Now let's lift the book and look.",
-     "kid": "While you wait, say which bin each piece goes in. Then lift the book and look at the napkins.",
+     "do": "1. While you wait, ask which bin each piece goes in and write it in the last column. 2. After 10 minutes lift the book and the cloth. 3. Unfold the napkins, take the pieces out and keep each napkin with its number up. 4. Hold each napkin up to the light and fill in yes or no.",
+     "say": "While we wait, which bin would each piece go in? And now let's lift the book and look.",
+     "kid": "While you wait, say which bin each piece goes in. After 10 minutes, lift the book and open the napkins. Hold each one up to the light. Is there a wet mark, yes or no? Write it in the table.",
      "ask": [
       {
        "q": "Which napkins have a wet mark?",
        "good": [
         "The peel, the rice, the tea leaves and the milk packet.",
-        "The onion skin and the dry leaf left no mark."
+        "Mine was a bit different: the peel left only a small mark."
        ]
       }
      ],
-     "parent": "The peel, rice and tea leaves usually leave a clear damp grey patch. The unrinsed milk packet leaves white drops. The onion skin, dry leaf, wrapper and newspaper leave the napkin clean and dry.",
+     "parent": "The peel, rice and tea leaves usually leave a clear damp patch, and tea leaves a brown one. The milk packet leaves small wet drops. The onion skin, dry leaf, wrapper and newspaper usually leave nothing. Write down what you really see, even if it is different.",
      "check": {
       "t": "mcq",
       "q": "Why does every piece get the same book and the same time?",
@@ -855,32 +1085,34 @@
        "So the test is fair, and only the kind of waste is different"
       ],
       "a": 2,
-      "why": "If one piece were pressed longer or harder, it might leave a bigger mark only because of that. With the same book and time, any difference comes from the waste."
-     }
+      "why": "If one piece were pressed longer or harder, it might leave a bigger mark only because of that. With the same book and the same time, any difference comes from the waste itself."
+     },
+     "know": "Wet waste is waste that rots, which means tiny living beings eat it until it becomes soil. Dry waste does not rot quickly, or can be made into new things, like plastic, glass, metal and clean paper."
     },
     {
      "id": "s4",
      "mins": 4,
-     "do": "1. Put the napkins in two groups: wet bin and dry bin. 2. Ask your child what they see. 3. Ask them to say what they think, what they saw and why.",
-     "say": "So what decides the bin? Why do you think so?",
-     "kid": "Look at the napkins in the wet bin group. Did every one leave a mark?",
+     "do": "1. Put two sheets of paper on the table, one marked WET BIN and one marked DRY BIN. 2. Move each napkin to the sheet for the bin its piece goes in. 3. Ask your child what they notice.",
+     "say": "Here are all the napkins from the wet bin. What do you notice? So what decides the bin?",
+     "kid": "Write WET BIN on one sheet of paper and DRY BIN on another. Put each napkin on the sheet for the bin its piece goes in. Now look at the WET BIN sheet. Did every one of those napkins get a wet mark? And is there a napkin with a wet mark on the DRY BIN sheet?",
      "ask": [
       {
-       "q": "Why does the dry onion skin go in the wet bin?",
+       "q": "The onion skin feels dry. So why does it go in the wet bin?",
        "good": [
-        "Because it rots, even if it is dry.",
-        "Because it comes from a plant, and tiny living beings eat it."
+        "It will rot, even if it is dry now.",
+        "It came from a plant, and tiny living beings can eat it."
        ]
       },
       {
-       "q": "Why does the wet milk packet go in the dry bin?",
+       "q": "The milk packet was wet. So why does it go in the dry bin?",
        "good": [
-        "Because it is plastic, and plastic does not rot.",
-        "But we must rinse it first."
+        "It is plastic, and plastic doesn't rot quickly.",
+        "Only the milk was wet, so we rinse it first."
        ]
       }
      ],
-     "parent": "A strong answer uses what they saw: 'The onion skin left no mark, but it still goes in the wet bin, because it rots.' Read the card 'Wet waste: waste that rots' only after your child has had their say."
+     "parent": "A strong answer uses what they saw, for example: the onion skin left no mark, but it still goes in the wet bin, because it rots.",
+     "after": "The onion skin and the dry leaf most likely left no wet mark, and they still go in the wet bin, because they came from plants and will rot. The milk packet did leave a mark, but it is plastic, so it goes in the dry bin after a rinse. So a wet mark tells you how much water is on a thing today. It doesn't tell you the bin. For that you have to ask if it will rot."
     }
    ],
    "art": "A tidy flat-lay on a plain table of everything for \"The Napkin Press Test: is wet waste always wet?\": small piece of banana peel or potato peel, spoon of leftover cooked rice, spoon of used tea leaves or filter coffee powder, dry onion skin, dry leaf from a potted plant, piece of an empty milk packet with a few drops of milk still in it, piece of a dry plastic wrapper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
@@ -890,14 +1122,14 @@
    "title": "The Hanger Balance: is our wet waste or dry waste heavier?",
    "mins": 20,
    "days": 1,
-   "context": "In this experiment you keep the waste from one meal in two bags, one wet and one dry. You hang them from the two ends of a clothes hanger, and see which side goes down. Then you see which bag takes more space. You will find out if the heavier bag is also the bigger one.",
+   "context": "Which is heavier, our wet waste or our dry waste, and which one takes more space? You keep the waste of one meal in two bags and hang them from the two ends of a clothes hanger. Then you fill tumblers with the waste to compare the space.",
    "question": "After one meal, which is heavier: our wet waste or our dry waste? And which one takes up more space?",
-   "predict": "Look at the two bags before you hang them. Which one will be heavier? Which one looks bigger? Why do you think so?",
-   "fair_test": "Both bags are the same kind of bag, and the waste comes from the same meal. Both bags hang from the same hanger, at the very ends, the same distance from the hook.",
+   "predict": "Look at the two bags before you hang them. Which one is heavier, do you think? Which one takes more space? Say why you think so.",
+   "fair_test": "Both bags are of the same kind, and the waste comes from the same meal. They hang from the two ends of one hanger, equally far from the hook. And the same tumbler is used to measure both.",
    "results_table": [
     "Bag",
     "My guess: heavier?",
-    "Which side went down?",
+    "Did its side go down?",
     "Number of things in the bag",
     "How many tumblers it filled"
    ],
@@ -907,7 +1139,7 @@
      "qty": 1
     },
     {
-     "item": "the dry waste from the same meal and day, like packets, wrappers, a paper bag or a box",
+     "item": "the dry waste from the same meal and the same day, like packets, wrappers, a paper bag or a small box",
      "qty": 1
     },
     {
@@ -935,116 +1167,130 @@
      "qty": 1
     }
    ],
-   "safety": "Wash hands with soap after handling the waste. Tie the wet bag shut so nothing drips. Leave glass, tins and other sharp things out of the bags.",
+   "safety": "Keep glass, tins and anything sharp out of the bags. Tie the wet bag shut so that nothing drips. Plastic bags never go over anybody's head or face. Wash hands with soap at the end.",
    "schedule": [
     {
      "day": 1,
      "mins": 20,
-     "what": "Keep one meal's waste in two bags. Guess which bag is heavier. Hang them on the hanger. Count the things. Fill tumblers to compare space."
+     "what": "Keep one meal's waste in two bags. Guess which bag is heavier. Hang them on the hanger. Count the things. Fill tumblers to compare the space."
     }
    ],
-   "record": "Fill in the table. Take a photo of the hanger with the bags on it, or draw it, and show which side went down.",
+   "record": "Fill in the table. Take a photo of the hanger with both bags on it, or draw it, and show which side went down.",
    "example_chart": {
     "type": "table",
-    "title": "Made-up example results",
+    "title": "How to fill in the table (made-up example with two other bags)",
     "cols": [
      "Bag",
-     "Went down?",
-     "Things in it",
-     "Tumblers filled"
+     "My guess: heavier?",
+     "Did its side go down?",
+     "Number of things in the bag",
+     "How many tumblers it filled"
     ],
     "rows": [
      [
-      "Wet waste",
+      "A bag of marbles",
       "Yes",
-      "9",
+      "Yes",
+      "30",
       "2"
      ],
      [
-      "Dry waste",
+      "A bag of socks",
       "No",
-      "6",
+      "No",
+      "4",
       "5"
      ]
     ]
    },
    "setup": [
     {
-     "art": "A clothes hanger hanging from a door handle, with a string loop at each end of its bar.",
-     "caption": "1. Hang a hanger from a door handle."
+     "art": "Two closed bags of the same kind on a table, one marked wet and one marked dry, with a question mark.",
+     "caption": "The waste from one meal, in two bags. Which is heavier?"
     },
     {
-     "art": "A bag of peels and leftover food on one end of the hanger and a bag of packets and a small box on the other end, with the wet side hanging lower.",
-     "caption": "2. Hang the wet bag on one end and the dry bag on the other."
+     "art": "An empty clothes hanger hanging level from a hook, a string loop at each end, and the two bags standing below.",
+     "caption": "Check that the empty hanger is level. Then hang one bag from each loop."
     },
     {
-     "art": "A child pressing packets into a steel tumbler and counting tumblers, with a row of tally marks beside them.",
-     "caption": "3. Count the things. Fill tumblers to see which takes more space."
+     "art": "Packets, a small box and a wrapper on a tray, and a card with four tally marks and a fifth across them.",
+     "caption": "One tally mark for each thing. The fifth mark goes across the other four."
+    },
+    {
+     "art": "A steel tumbler filled to the top with dry waste, a tray with more waste, and a card that says tumblers: ?",
+     "caption": "Fill the tumbler, tip it out, fill it again. How many tumblers?"
+    },
+    {
+     "art": "The empty results table with the rows wet bag and dry bag.",
+     "caption": "Look at your whole table. What did you guess, and what did you see?"
     }
    ],
    "flow": [
     {
      "id": "s1",
      "mins": 3,
-     "do": "1. After one meal, keep the wet waste in one bag and the dry waste in the other. 2. Show both bags to your child. 3. Ask the questions below.",
-     "say": "Here is the waste from our lunch. Which bag will be heavier? Which one looks bigger?",
-     "kid": "Look at the two bags. Point to the one you think is heavier.",
+     "do": "1. After one meal, put the wet waste in one bag and the dry waste in the other. 2. Show both bags to your child, and let them look without lifting. 3. Write down the guesses.",
+     "say": "This is all the waste from our lunch. Which bag is heavier, do you think? And which one takes more space?",
+     "kid": "We want to find out which is heavier, our wet waste or our dry waste, and which one takes more space. Here are the two bags from one meal. Look at them, but don't lift them yet. Which one do you think is heavier? Which one takes more space?",
      "ask": [
       {
-       "q": "Why did you pick that bag as heavier?",
+       "q": "Why did you pick that bag as the heavier one?",
        "good": [
         "The wet one, because wet things are heavy.",
-        "The dry one, because it is bigger."
+        "The dry one, because it looks bigger."
        ]
       }
      ],
-     "parent": "Write the guesses down. Any guess with a reason is good."
+     "parent": "Write the guesses down. Any guess with a reason is a good one.",
+     "know": "Wet waste is what rots, like peels and leftover food. Dry waste is what doesn't rot quickly, like packets, or what can be made into new things, like clean paper."
     },
     {
      "id": "s2",
      "mins": 5,
-     "do": "1. Tie a string loop at each end of the hanger. 2. Hang the hanger from a door handle. 3. Check that it hangs level when empty. 4. Hang the wet bag from one loop and the dry bag from the other.",
-     "say": "When nothing hangs on it, the hanger is level. Now watch. Which side goes down?",
-     "kid": "Hang one bag on each end. Watch. Which side goes down?",
-     "parent": "If the empty hanger tips, slide one string loop until it hangs level. The heavier bag goes down. In most Indian homes the wet bag goes down, because peels and food hold a lot of water."
+     "do": "1. Tie a loop of string at each end of the hanger, both loops equally long. 2. Hang the hanger from a door handle or curtain rod so that it can swing freely. 3. Check that it hangs level while it is empty. 4. Hang the wet bag from one loop and the dry bag from the other.",
+     "say": "Look, with nothing on it the hanger is level. Now hang the bags, let go, and watch.",
+     "kid": "Tie a loop of string at each end of the hanger and hang the hanger up. First check that it is level while it is empty. Now hang the wet bag from one loop and the dry bag from the other, let go, and watch. Which side goes down?",
+     "parent": "If the empty hanger tips, slide one loop a little until it is level. Keep the bags from touching the door. In many homes the wet bag goes down, but it depends on the meal.",
+     "know": "Level means that both ends are at the same height. A hanger tips down on the side that is heavier, just as a see-saw does."
     },
     {
      "id": "s3",
      "mins": 6,
-     "do": "1. Take the bags down. 2. Empty each bag on a tray, one at a time. 3. Count the things in each and make tally marks. 4. Put the waste back in its bag.",
-     "say": "Let's count. Make a tally mark for each thing. Which bag has more things? Is it the same bag that was heavier?",
-     "kid": "Count the things in each bag. Make a tally mark for each one.",
-     "parent": "Count a heap of rice or tea leaves as one thing. Wash hands after this step. The bag with more things is not always the heavier bag, so this count shows that the number of things does not tell us the weight."
+     "do": "1. Take the bags down. 2. Empty one bag on a tray and count the things in it, with one tally mark for each. 3. Put the waste back, and do the same with the other bag.",
+     "say": "Let's count what is in each bag. Is the bag with more things also the heavier one?",
+     "kid": "Empty one bag on a tray. Draw one tally mark for each thing in it and count them. Put everything back, and do the same with the other bag. Does the bag with more things also weigh more?",
+     "parent": "Count a heap of rice or tea leaves as one thing. The bag with more things isn't always the heavier one.",
+     "know": "A tally mark is a short line you draw for each thing you count. Four lines stand side by side, and the fifth is drawn across them, so the marks are easy to count in fives."
     },
     {
      "id": "s4",
      "mins": 4,
-     "do": "1. Press dry waste into the tumbler until it is full. Empty it and fill it again, until all the dry waste has been used. Count how many times you filled it. 2. Do the same with the wet waste, using a spoon. 3. Write both numbers.",
-     "say": "Now let's see which takes more space. How many tumblers does each bag fill?",
-     "kid": "Fill the tumbler again and again. Count how many for each bag.",
+     "do": "1. Put dry waste into the tumbler until it is full, without squashing it. Empty the tumbler onto the tray and fill it with what is left, until all of it has been measured. Count the tumblers. 2. Do the same with the wet waste, using a spoon. 3. Write down both numbers, and wash the tumbler well.",
+     "say": "Now we find out which one takes more space. How many tumblers does each bag fill?",
+     "kid": "Fill the tumbler with dry waste up to the top, but don't squash it. Tip it out on the tray and fill the tumbler again with what is left, till all of it has been measured. How many tumblers was that? Now do the same with the wet waste, with a spoon. Which one filled more tumblers?",
      "ask": [
       {
-       "q": "Which bag took more tumblers?",
+       "q": "Which bag filled more tumblers?",
        "good": [
-        "The dry bag, because packets are light but big.",
-        "The wet bag."
+        "The dry one.",
+        "The wet one, because we had a lot of peels."
        ]
       }
      ],
-     "parent": "Dry waste is often light but takes a lot of space, because packets and boxes are full of air. Wet waste is often heavy but small. Your home may be different, and that is a result too."
+     "parent": "If a box is too big for the tumbler, hold the tumbler beside it and guess how many would fit inside. Your home may give a different result from your neighbour's, and that is a result too."
     },
     {
      "id": "s5",
      "mins": 2,
-     "do": "Ask your child to say what they think, what they saw and why.",
-     "say": "So which is heavier, and which takes more space? What did you see? Why do you think that is?",
-     "kid": "Tell your grown-up what you found out.",
+     "do": "Look at the table together. Ask your child to say what they guessed, what they saw, and why they think it happened.",
+     "say": "What did you guess, and what did you see? Why do you think it came out like that?",
+     "kid": "Look at your table. Say what you guessed first, then what you saw. Was the heavier bag also the one that filled more tumblers? Why do you think that is?",
      "ask": [
       {
-       "q": "Why can a small bag be heavier than a big bag?",
+       "q": "How can a small bag be heavier than a big bag?",
        "good": [
-        "Because the wet things have a lot of water in them.",
-        "Because the packets are light and full of air."
+        "The wet things have a lot of water in them.",
+        "The packets are big, but they are mostly air."
        ]
       }
      ],
@@ -1057,8 +1303,9 @@
        "The bag on the left"
       ],
       "a": 0,
-      "why": "A hanger balance tips towards the heavier side. A big bag of light packets can rise while a small bag of wet peels goes down."
-     }
+      "why": "The hanger tips down on the heavier side. It doesn't matter which bag looks bigger, or which side the bag is on."
+     },
+     "after": "Fresh peels and leftover food have a lot of water in them, and water is heavy. Packets and boxes are thin, with a lot of air in them, and air is very light. That is why in many homes the wet bag goes down, while the dry bag fills more tumblers. Your meal may have given a different answer, if it had few peels or a lot of paper."
     }
    ],
    "art": "A tidy flat-lay on a plain table of everything for \"The Hanger Balance: is our wet waste or dry waste heavier?\": wet waste from cooking and eating one meal, dry waste from the same meal and day, two plastic bags or cloth bags of the same kind and size, plastic or wire clothes hanger with a notch or bar at each end, two pieces of string, door handle or a curtain rod, steel tumbler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
@@ -1070,7 +1317,7 @@
    "title": "Kitchen Sort: two steel bowls",
    "mins": 10,
    "days": 1,
-   "context": "In this activity you sort the scraps from cooking into two steel bowls, wet and dry, while a grown-up cooks. You will find out which scraps are wet waste and which are dry, one scrap at a time.",
+   "context": "You sort the scraps from cooking into two steel bowls, one for wet waste and one for dry waste, while a grown-up cooks. You will have to decide about every scrap, one at a time.",
    "materials": [
     {
      "item": "two steel bowls or plates",
@@ -1092,48 +1339,54 @@
      "what": "Sort the cooking waste into a wet bowl and a dry bowl. Then empty the bowls into the home bins."
     }
    ],
-   "record": "Tell your grown-up what went in each bowl, and count the scraps in each.",
+   "record": "Count the scraps in each bowl, and tell your grown-up which one was the hardest to decide.",
    "setup": [
     {
-     "art": "Two steel bowls on a kitchen counter, one marked with a green peel and one with a blue newspaper.",
-     "caption": "1. Put out two bowls and label them."
+     "art": "Two empty steel bowls on a table, with a green label WET and a blue label DRY.",
+     "caption": "Two bowls and two labels, away from the stove."
     },
     {
-     "art": "A child dropping a carrot peel into the green bowl and an empty dal packet into the blue bowl, while a woman cooks at the stove.",
-     "caption": "2. Sort each scrap as it comes. Ask: will it rot?"
+     "art": "A child at a table with two empty bowls, holding a peel, while a grown-up hands over an empty packet.",
+     "caption": "Will it rot? Choose a bowl for each scrap."
+    },
+    {
+     "art": "The two bowls beside the two home bins, a green one and a blue one.",
+     "caption": "Each bowl goes into its own bin."
     }
    ],
    "flow": [
     {
      "id": "s1",
      "mins": 2,
-     "do": "1. Put the two bowls near the counter, away from the stove. 2. Put a green label by one bowl and a blue label by the other.",
-     "say": "Green is for things that rot. Blue is for things that do not rot quickly.",
-     "kid": "Put the green label by one bowl and the blue label by the other."
+     "do": "1. Put the two bowls on a table or counter away from the stove. 2. Put the green label by one bowl and the blue label by the other.",
+     "say": "Green is for what rots. Blue is for what doesn't rot quickly, and for clean paper.",
+     "kid": "You are going to sort all the scraps from cooking one meal. Put two bowls away from the stove. Put the green label, WET, by one bowl and the blue label, DRY, by the other.",
+     "know": "Wet waste is waste that rots, which means tiny living beings eat it until it becomes soil. Dry waste doesn't rot quickly, or can be made into new things, like clean paper.",
+     "adult": true
     },
     {
      "id": "s2",
      "mins": 6,
      "do": "1. As you cook, hand each scrap to your child. 2. Let them choose a bowl. 3. Ask why.",
-     "say": "Here is the onion skin. Will it rot? Which bowl?",
-     "kid": "Take each scrap. Ask: will it rot? Put it in a bowl.",
+     "say": "Here is the next one. What do you think, will it rot? So which bowl?",
+     "kid": "Your grown-up hands you one scrap at a time. Ask yourself: will it rot? If yes, put it in the WET bowl. If not, put it in the DRY bowl. Say why each time.",
      "ask": [
       {
-       "q": "Where does the dal packet go?",
+       "q": "An empty dal packet comes along. Where does it go?",
        "good": [
-        "Blue, because it is plastic and does not rot.",
-        "Blue, after we shake out the dal dust."
+        "In the dry bowl, because it is plastic and doesn't rot.",
+        "In the dry bowl, after we shake out the dal dust."
        ]
       }
      ],
-     "parent": "Keep your child away from the stove and knives. Hand them the scraps."
+     "parent": "Keep your child away from the stove and the knives, and don't hand over anything sharp, like a tin lid. If a scrap goes in the other bowl, ask: what will happen to it after some months in soil?"
     },
     {
      "id": "s3",
      "mins": 2,
-     "do": "Empty each bowl into the matching home bin, and wash the bowls.",
-     "say": "The green bowl goes in the green bin. The blue bowl goes in the blue bin.",
-     "kid": "Empty each bowl into its bin. Wash your hands."
+     "do": "Empty each bowl into the matching bin at home, and wash the bowls. If you have only one bin, use a box or a bag as the second one.",
+     "say": "Now where does each bowl go?",
+     "kid": "Count the scraps in each bowl. Empty the WET bowl into the wet bin and the DRY bowl into the dry bin. Then wash your hands with soap."
     }
    ],
    "art": "A tidy flat-lay on a plain table of everything for \"Kitchen Sort: two steel bowls\": two steel bowls or plates, two slips of paper, waste from cooking one meal. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
@@ -1143,7 +1396,7 @@
    "title": "Watch the Waste Leave: who takes it, and where to?",
    "mins": 15,
    "days": 1,
-   "context": "In this activity you watch your waste being collected, and find out where the wet and dry waste go. Then you draw a map of the two roads.",
+   "context": "You watch your waste being collected and find out where the wet waste and the dry waste go from there. Then you draw a map of both roads.",
    "materials": [
     {
      "item": "a sheet of paper and crayons",
@@ -1158,54 +1411,59 @@
     {
      "day": 1,
      "mins": 15,
-     "what": "Watch the waste collector come. Ask one question. Draw the map of where wet and dry waste go."
+     "what": "Watch the waste collector come. Ask one question. Draw a map of where the wet and the dry waste go."
     }
    ],
-   "record": "A map with your home in the middle, a green road for wet waste and a blue road for dry waste. Or say it out loud to a grown-up.",
+   "record": "A map with your home in the middle, a green road for wet waste and a blue road for dry waste. You can also just say it to a grown-up.",
    "setup": [
     {
-     "art": "A child and her mother at a flat door, handing two bins to a woman waste collector with a cart that has two drums.",
-     "caption": "1. Hand over the bins. Look at the cart."
+     "art": "A child and a grown-up at a door with a green and a blue bin, and a woman waste collector with a cart.",
+     "caption": "Look at the cart. How many parts does it have?"
     },
     {
-     "art": "A child's crayon map: a house in the middle, a green road to a compost place with plants, and a blue road to a shed with bottles and papers.",
-     "caption": "2. Draw where each road goes."
+     "art": "A child asking the waste collector a question, with two speech marks: where does the wet waste go, and where does the dry waste go?",
+     "caption": "Ask one short question, and listen."
+    },
+    {
+     "art": "A map with a house in the middle, a green road and a blue road, each ending in a question mark.",
+     "caption": "Draw what is at the end of each road."
     }
    ],
    "flow": [
     {
      "id": "s1",
      "mins": 5,
-     "do": "1. When the collector comes, go to the door with your child. 2. Look at the cart or truck together. 3. Count how many parts it has.",
-     "say": "Look at the cart. Does it keep wet and dry waste apart? How many drums or parts can you count?",
-     "kid": "Count the drums or parts on the cart.",
+     "do": "1. When the collector comes, go to the door or gate with your child. 2. Look at the cart or truck together, without touching it. 3. Count how many parts it has.",
+     "say": "Look at the cart. Is there one place for all the waste, or more than one? How many can you count?",
+     "kid": "We want to find out where our waste goes. When the waste collector comes, go to the door with a grown-up. Look at the cart or truck. How many drums or parts does it have? Is the wet waste kept apart from the dry waste?",
      "adult": true,
-     "parent": "Many carts have two drums, and many trucks have two sections. If yours has only one, that is worth noticing too. Greet the collector by name, and thank them."
+     "parent": "Many carts have two drums and many trucks have two parts, and some now have four. If yours has only one, that is worth noticing too. Ask the collector's name if you don't know it, and say thank you."
     },
     {
      "id": "s2",
      "mins": 3,
-     "do": "Help your child ask the collector one short question, if the collector has time.",
-     "say": "Let's ask the collector where the wet waste goes, and where the dry waste goes.",
-     "kid": "Ask the collector, then listen to the answer.",
+     "do": "Help your child ask the collector one short question, if there is time.",
+     "say": "Shall we ask where the wet waste goes from here, and where the dry waste goes?",
+     "kid": "Ask the collector: \"Where does the wet waste go from here, and where does the dry waste go?\" Then listen, and say thank you.",
      "adult": true,
-     "parent": "If the collector is busy, ask your building secretary or look on your city's website later. Some cities send wet waste to a compost place and dry waste to a sorting shed."
+     "parent": "If the collector is in a hurry, ask your building's secretary, or look at your city's website later. In some cities the wet waste goes to a compost place and the dry waste to a sorting shed. In others both still go to a dump."
     },
     {
      "id": "s3",
      "mins": 7,
-     "do": "1. Give your child paper and crayons. 2. Ask them to draw their home in the middle. 3. Ask them to draw a green road and a blue road, and the place where each road ends. If they prefer not to draw, they can tell you the way each road goes.",
-     "say": "Draw our home in the middle. Where does the green road go? Where does the blue road go? What happens to mixed waste?",
-     "kid": "Draw your home, a green road and a blue road. Or tell your grown-up where each road ends.",
+     "do": "1. Give your child paper and crayons. 2. Ask them to draw your home in the middle, a green road for wet waste and a blue road for dry waste. 3. At the end of each road they draw the place they heard about.",
+     "say": "Where does the green road end? And the blue one? What happens there?",
+     "kid": "Draw your home in the middle of the paper. Draw a green road for the wet waste and a blue road for the dry waste. At the end of each road, draw the place where that waste goes. If you could not find out, draw a question mark there.",
      "ask": [
       {
        "q": "What happens at the end of the green road?",
        "good": [
-        "The peels rot and turn into compost.",
-        "The compost helps plants grow."
+        "The peels rot and become compost.",
+        "We don't know yet, we have to ask somebody."
        ]
       }
-     ]
+     ],
+     "know": "Compost is dark, crumbly soil that is made when wet waste rots. A sorting shed is a place where people separate dry waste into paper, plastic, glass and metal."
     }
    ],
    "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a blank sheet of paper with a box of crayons, and beside them two home waste bins, one green and one blue, with a few bags of rubbish at the door ready for collection."
@@ -1215,14 +1473,14 @@
    "title": "Rinse It, Dry It: getting a milk packet ready",
    "mins": 8,
    "days": 1,
-   "context": "In this activity you get an empty milk packet ready for the dry bin, by rinsing and drying it. You will find out why a packet must be rinsed and dry before it goes in the dry bin.",
+   "context": "You get an empty milk packet ready for the dry bin. What does a packet need, so that it doesn't spoil the other things in there?",
    "materials": [
     {
      "item": "an empty milk packet, curd packet or oil packet",
      "qty": 1
     },
     {
-     "item": "a little water in a mug",
+     "item": "a little water in a mug, about half a tumbler",
      "qty": 1
     },
     {
@@ -1237,7 +1495,7 @@
      "what": "Rinse the packet. Hang it to dry. Put it in the dry bin the next day."
     }
    ],
-   "record": "Take a photo of the packet before and after rinsing, or tell your grown-up what changed.",
+   "record": "Smell the packet before you rinse it and again when it is dry, and tell your grown-up what changed.",
    "setup": [
     {
      "art": "A child pouring a little water into a cut milk packet over a sink and swishing it.",
@@ -1252,27 +1510,28 @@
     {
      "id": "s1",
      "mins": 3,
-     "do": "1. Cut the packet fully open along one side with scissors. 2. Let your child pour in a little water and swish it. 3. Pour the water into a plant pot or the sink.",
-     "say": "Let's get this packet ready for the dry bin. Pour in a little water and swish it around.",
-     "kid": "Pour in a little water. Swish it. Pour it out.",
+     "do": "1. Cut the packet fully open along the top with scissors. Leave the small corner hanging on, because tiny bits get lost. 2. Let your child pour in about half a tumbler of water, hold the top shut and swish. 3. Pour the water into a plant pot or the sink.",
+     "say": "Let's get this packet ready for the dry bin. What is still inside it?",
+     "kid": "A grown-up cuts the packet open along the top. Look inside. Is there still milk in it? Pour in half a tumbler of water, hold the top shut, and swish it about ten times. Pour the water into a plant pot or the sink. Is the packet clean now? If not, do it once more.",
      "adult": true,
      "ask": [
       {
-       "q": "Why do we rinse the milk packet?",
+       "q": "What would happen in the dry bin if we didn't rinse it?",
        "good": [
-        "So the milk does not make the paper wet and smelly.",
-        "So it can be sold and recycled."
+        "The milk would make the newspapers wet and smelly.",
+        "Nobody could make new paper from them."
        ]
       }
      ],
-     "parent": "The milky rinse water can go into a plant pot. A grown-up does the cutting."
+     "parent": "The milky water from a packet or two is fine for a plant. An oil packet should be emptied well and wiped with a bit of used paper, because oil should not go down the sink."
     },
     {
      "id": "s2",
      "mins": 5,
-     "do": "1. Hang the packet on a peg or tap to dry. 2. The next day, put it flat in the dry bin.",
-     "say": "When the packet is dry, it is ready for the dry bin. The sorting shed needs dry waste to be clean and dry.",
-     "kid": "Hang it up. When it is dry, put it in the dry bin."
+     "do": "1. Hang the packet on a peg or over a tap, open side down. 2. When it is dry, perhaps the next day, put it flat in the dry bin.",
+     "say": "Now it has to dry. How will we know that it is ready?",
+     "kid": "Hang the packet up with the open side down, so that the water can run out. Touch the inside tomorrow. If it feels dry, put it in the dry bin.",
+     "after": "The packet has to be clean because bacteria eat whatever milk is left, and then the packet smells sour. And it has to be dry because the paper in the same bin gets soggy from the drops, and soggy, dirty paper can't be made into good new paper."
     }
    ],
    "art": "A tidy flat-lay on a plain table of everything for \"Rinse It, Dry It: getting a milk packet ready\": empty milk packet, little water in a mug, clothes peg or a tap. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
@@ -1284,12 +1543,12 @@
    "id": "c1",
    "title": "A Bin Label Everyone Can Read",
    "mins": 20,
-   "context": "This is a design challenge. You make labels for your home's two bins that everyone can use, even someone who cannot read English.",
-   "problem": "Make one label for the wet bin and one for the dry bin. Everyone at home must know which bin to use, from Paati to a visitor who reads another language.",
+   "context": "You make labels for the two bins at home so that everybody can use them, even somebody who can't read English.",
+   "problem": "Make one label for the wet bin and one for the dry bin. Everyone at home must be able to tell which bin to use, from your grandmother to a visitor who reads another language.",
    "constraints": [
-    "Use only paper, crayons or pictures cut from old magazines.",
-    "At most 5 words on each label.",
-    "Each label must show at least one tricky thing, like a dry leaf or a rinsed packet."
+    "Use only paper, crayons and pictures cut from old magazines or newspapers.",
+    "Write at most 5 words on each label.",
+    "Each label must show at least one thing that people often put in the wrong bin."
    ],
    "materials": [
     {
@@ -1301,23 +1560,27 @@
     "glue and sticky tape"
    ],
    "general": [
-    "A green label with a drawn peel, and a blue label with a drawn newspaper.",
+    "A green label with a drawing of a peel, and a blue label with a drawing of a newspaper.",
     "The words WET and DRY in big letters."
    ],
    "creative": [
-    "A label with the question 'Will it rot?' and a tick or a cross.",
-    "Labels in English and in the language your family speaks at home, like Tamil, Telugu, Bengali or Marathi.",
-    "A drawing of a worm on the green label, to show who eats the waste."
+    "A label that asks \"Will it rot?\", with a tick on one bin and a cross on the other.",
+    "Labels in English and in the language you speak at home, like Tamil, Telugu, Bengali or Marathi.",
+    "A worm on the green label, to show who eats what is inside."
    ],
-   "your_turn": "Make your labels and stick them on. Ask someone at home to sort five things using only your labels. If they make a mistake, change the label.",
+   "your_turn": "Make your labels and stick them on the bins. Then ask somebody at home to sort five things, using only your labels. If they make a mistake, change the label and try again.",
    "setup": [
     {
-     "art": "A child drawing a peel, an onion skin and a dry leaf on a green card, with crayons around.",
-     "caption": "1. Draw your label for the wet bin."
+     "art": "A girl thinking of three people: a grandmother, a small child and a visitor, with a question mark.",
+     "caption": "Who might mix up the bins?"
     },
     {
-     "art": "A grandmother sorting a dry leaf into a green bin with a child's picture label stuck on it.",
-     "caption": "2. Stick it on. Watch someone use it."
+     "art": "Two blank labels, one green and one blue, with crayons, scissors, glue and an old magazine.",
+     "caption": "Make one label for each bin."
+    },
+    {
+     "art": "A grandmother holding a dry leaf in front of two bins with covered labels, and a child watching.",
+     "caption": "Watch somebody use your labels, and don't help."
     }
    ],
    "flow": [
@@ -1325,22 +1588,24 @@
      "id": "s1",
      "mins": 4,
      "do": "Read the challenge together. Then ask your child the question.",
-     "say": "Who at home might find the bins confusing? What would help them?",
-     "kid": "Think of one person at home who might be confused."
+     "say": "Who at home might mix up the two bins? What would help them?",
+     "kid": "Your labels have to work for everybody, even for somebody who can't read English. Think of one person who might mix up the two bins. What would that person need to see on the label?",
+     "know": "Wet bin: things that rot, which means tiny living beings eat them until they become soil. Dry bin: things that don't rot quickly, and clean paper."
     },
     {
      "id": "s2",
      "mins": 10,
      "do": "Let your child make the two labels. Help only with cutting and sticking.",
-     "say": "Remember the Napkin Press Test? The dry onion skin and the dry leaf left no wet mark, but they still went in the wet bin. Which tricky things like these should your label show?",
-     "kid": "Make your labels. Draw or stick on a picture of one tricky thing on each."
+     "say": "Which things do people often put in the wrong bin? How can your label help with that?",
+     "kid": "Make two labels, one for the wet bin and one for the dry bin. Use at most 5 words on each. On each label draw or stick at least one tricky thing, something that people often put in the wrong bin.",
+     "parent": "If your child is stuck, think back to the Napkin Press Test or the story, and ask which things were a surprise there."
     },
     {
      "id": "s3",
      "mins": 6,
-     "do": "1. Stick the labels on the bins. 2. Give someone at home five things to sort. 3. Watch.",
-     "say": "Let's see if your labels work. Did anyone make a mistake? What will you change?",
-     "kid": "Give someone five things to sort. Watch, but do not help."
+     "do": "1. Stick the labels on the bins. 2. Give somebody at home five clean, safe things to sort. 3. Watch without helping.",
+     "say": "Did the label tell them enough? What would you change?",
+     "kid": "Stick the labels on the bins. Give somebody five things to sort. Watch, and don't help, even if it's hard to keep quiet. If they make a mistake, ask what confused them, and change your label."
     }
    ],
    "art": "A tidy flat-lay on a plain table of everything for \"A Bin Label Everyone Can Read\": two sheets of paper or card, crayons or sketch pens, old magazines or newspaper pictures, glue and sticky tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
@@ -1387,7 +1652,7 @@
       ]
      ],
      "a": "see items",
-     "why": "Peels, tea leaves and eggshells rot, so they are wet waste. Glass, paper and metal do not rot quickly, so they are dry waste."
+     "why": "Peels, tea leaves and eggshells rot, so they are wet waste. Glass and metal don't rot, and clean paper can be made into new paper, so they go in the dry bin."
     },
     {
      "t": "mcq",
@@ -1398,24 +1663,23 @@
       "The plastic wrapper"
      ],
      "a": 0,
-     "why": "The onion skin is dry, so it left the napkin clean. But it rots, so it goes in the wet bin. The plastic wrapper also left no mark, but it does not rot, so it goes in the dry bin.",
-     "context": "This question is about the Napkin Press Test. You press peels, shells, packets and paper between paper napkins under a heavy book, and look for wet marks.",
+     "why": "The onion skin is dry, so it left the napkin clean. But it will rot, so it goes in the wet bin. The plastic wrapper left no mark either, but it doesn't rot, so it goes in the dry bin.",
+     "context": "This question is about the Napkin Press Test. You press eight kinds of waste in paper napkins under a heavy book, and then look for wet marks.",
      "how": "e1"
     },
     {
      "t": "draw",
-     "p": "Draw two napkins from the Napkin Press Test: one with a wet mark, and one with no mark. Write what was on each.",
-     "a": "One napkin with a grey patch, labelled peel, rice or tea leaves. One clean napkin, labelled onion skin, dry leaf, wrapper or newspaper.",
-     "why": "A strong drawing shows the mark clearly and names the waste. The best ones pick a clean napkin from the wet bin group, like the onion skin.",
-     "context": "This question is about the Napkin Press Test. You press peels, shells, packets and paper between paper napkins under a heavy book, and look for wet marks.",
-     "how": "e1",
-     "art": "Two empty squares side by side for drawing napkins."
+     "p": "Draw two big squares for two napkins from the Napkin Press Test. Draw one napkin with a wet mark and one without. Write under each what was pressed in it.",
+     "a": "One napkin with a damp patch, for example from a peel, rice or tea leaves. One clean napkin, for example from an onion skin, a dry leaf, a wrapper or newspaper.",
+     "why": "A strong drawing shows the mark clearly and names the waste. You can also say which bin each thing goes in.",
+     "context": "This question is about the Napkin Press Test. You press eight kinds of waste in paper napkins under a heavy book, and then look for wet marks.",
+     "how": "e1"
     },
     {
      "t": "truefalse",
      "p": "Everything in the wet bin feels wet.",
      "a": false,
-     "why": "False. Dry leaves, onion skins and groundnut shells feel dry, but they rot, so they go in the wet bin."
+     "why": "Dry leaves, onion skins and groundnut shells feel dry, but they rot, so they go in the wet bin."
     },
     {
      "t": "match",
@@ -1427,19 +1691,19 @@
       ],
       [
        "Dry waste",
-       "waste that does not rot quickly"
+       "waste that does not rot quickly, and clean paper"
       ],
       [
        "Rot",
-       "to be eaten by tiny living beings until it turns into soil"
+       "to be eaten by tiny living beings until only soil is left"
       ],
       [
        "Compost",
-       "dark soil made from rotted wet waste"
+       "dark, crumbly soil made from rotted wet waste"
       ]
      ],
      "a": "pairs as given",
-     "why": "These are the four words the child needs to sort waste and say where it goes."
+     "why": "With these four words you can say what goes in each bin and what happens to it."
     },
     {
      "t": "odd",
@@ -1451,18 +1715,18 @@
       "Leftover idli"
      ],
      "a": 2,
-     "why": "A plastic pen does not rot. The other three came from plants and rot."
+     "why": "A pen is plastic, so it doesn't rot. The other three came from plants, and they do."
     },
     {
      "t": "write",
-     "p": "What question can you ask to choose the bin for any waste? Say it out loud, and ask a grown-up to write it down.",
+     "p": "Which question can you ask to choose the bin for almost any waste? Say it aloud, and write it down or ask a grown-up to write it.",
      "lines": 2,
      "a": "Will it rot? If yes, the wet bin. If no, the dry bin.",
-     "why": "A strong answer asks about what happens to the thing next, not how it feels."
+     "why": "A strong answer asks what will happen to the thing, and not how it feels."
     },
     {
      "t": "label",
-     "p": "Label each picture: wet bin or dry bin.",
+     "p": "Look at the four pictures. Write wet bin or dry bin under each one.",
      "labels": [
       "a dry leaf",
       "a rinsed milk packet",
@@ -1476,39 +1740,39 @@
       "cardboard box: dry bin"
      ],
      "why": "The leaf and the flowers rot. The packet is plastic, and the box can be made into new cardboard.",
-     "art": "Four small pictures with an empty label under each."
+     "art": "Four pictures, a dry leaf, a rinsed milk packet, a marigold garland and a cardboard box, each with an empty line under it."
     },
     {
      "t": "count",
      "p": "You throw away 4 peels, 2 packets, 1 tin and 3 eggshells. How many things go in the wet bin?",
      "a": 7,
-     "why": "The peels and eggshells rot. 4 peels and 3 eggshells make 7. The packets and the tin go in the dry bin."
+     "why": "Peels and eggshells rot, and 4 peels and 3 eggshells make 7. The packets and the tin go in the dry bin."
     },
     {
      "t": "mcq",
      "p": "Where does sorted wet waste go in many cities?",
      "opts": [
       "Into the sea",
-      "To a compost place, where it turns into soil",
-      "To a shop to be sold"
+      "To a compost place, where it turns into compost",
+      "To a shop, to be sold as it is"
      ],
      "a": 1,
-     "why": "Wet waste rots, so it can be made into compost for plants. Picking 'a shop' mixes it up with dry waste, which can be sold."
+     "why": "Wet waste rots, so it can become compost for plants. It is the sorted dry waste that is sold."
     },
     {
      "t": "fill",
-     "p": "Tiny living beings that eat dead plants and turn them into soil are called ____.",
+     "p": "The living beings who eat dead plants and animals, so that soil is left, are called ____.",
      "a": [
       "decomposers"
      ],
-     "why": "Bacteria, fungi and earthworms are decomposers."
+     "why": "Bacteria, fungi and earthworms are all decomposers."
     },
     {
      "t": "write",
-     "p": "Your milk packet still has milk in it. Say what you will do before it goes in the dry bin, and why.",
+     "p": "Your milk packet still has milk in it. What will you do before you put it in the dry bin, and why?",
      "lines": 2,
-     "a": "Rinse it and let it dry, so the milk does not make the paper in the dry bin wet and smelly.",
-     "why": "A strong answer gives both the action and the reason: clean, dry waste can be recycled."
+     "a": "Rinse it and let it dry, so that the milk doesn't make the paper in the dry bin wet and smelly.",
+     "why": "A strong answer says what you do and also why, because only clean, dry waste can be recycled well."
     }
    ]
   },
@@ -1531,10 +1795,10 @@
        "says": "It will rot, so it goes in the wet bin."
       }
      ],
-     "ask": "Who do you agree with? Use the Napkin Press Test to say why. Then say one thing the other child has right.",
+     "ask": "Who do you agree with? Use what you saw in the Napkin Press Test to say why. Then say one thing that the other child has right.",
      "lines": 4,
-     "a": "A strong answer agrees with the second child: the dry leaf left no wet mark, but it rots, so it goes in the wet bin. It also says the first child is right that the leaf is dry to touch.",
-     "why": "Both children notice something true. The test shows the leaf is dry, and the bin depends on whether it rots.",
+     "a": "A strong answer agrees with the second child: the dry leaf left no wet mark, but it will rot, so it goes in the wet bin. It also says that the first child is right that the leaf is dry.",
+     "why": "Both children noticed something true. The leaf really is dry, but the bin depends on whether it rots.",
      "how": "e1"
     },
     {
@@ -1543,22 +1807,22 @@
      "opts": [
       "The big bag was heavier",
       "The hanger was broken",
-      "The wet bag was heavier, because peels and food hold water"
+      "The small bag was heavier, because peels and food have a lot of water in them"
      ],
      "a": 2,
-     "why": "A hanger tips towards the heavier side. Packets are big but light. Picking 'the big bag' may mean thinking bigger is always heavier.",
+     "why": "The hanger tips down on the heavier side. Packets look big, but there is mostly air in them.",
      "context": "This question is about the Hanger Balance. You hang one meal's wet waste and dry waste from the two ends of a clothes hanger, and see which side goes down.",
      "how": "e2"
     },
     {
      "t": "order",
-     "p": "Put the journey of a banana peel in order.",
+     "p": "Put what happens to a banana peel in order.",
      "items": [
       "The peel goes in the green bin at home.",
-      "The waste collector takes the green bin.",
-      "The peel goes to a compost place.",
+      "The waste collector takes the peel away.",
+      "The peel arrives at a compost place.",
       "Decomposers eat the peel.",
-      "The peel becomes compost, and the compost is put under a tree."
+      "The compost is put under a tree."
      ],
      "a": [
       0,
@@ -1567,30 +1831,30 @@
       3,
       4
      ],
-     "why": "The peel leaves home sorted, reaches a compost place, and is eaten until it becomes soil."
+     "why": "The peel has to get to the compost place before the decomposers there can turn it into compost, and only then can the compost go to the tree."
     },
     {
      "t": "draw",
-     "p": "Draw what happens to a bag of mixed waste, with peels and packets together. Where does it end up?",
+     "p": "Draw what happens to a bag in which peels and packets are mixed together. Where does it end up?",
      "a": "A bag going to a big heap at a dump, perhaps with crows, flies or smoke.",
-     "why": "A strong drawing shows that mixed waste cannot easily go to the compost place or the sorting shed, so it often goes to a dump."
+     "why": "Neither the compost place nor the sorting shed can use a mixed bag easily, so it often goes to a dump."
     },
     {
      "t": "truefalse",
-     "p": "When the waste collector takes our bin, the waste is gone for ever.",
+     "p": "When the waste collector empties our bin, our waste is gone for ever.",
      "a": false,
-     "why": "False. Waste always goes somewhere: a compost place, a sorting shed or a dump."
+     "why": "It has only gone from our home. It is now at a compost place, a sorting shed or a dump."
     },
     {
      "t": "write",
-     "p": "Paper comes from trees, but it goes in the dry bin. Say why.",
+     "p": "Paper comes from trees, but clean paper goes in the dry bin. Why?",
      "lines": 3,
-     "a": "Because clean paper can be made into new paper. If it got wet and rotted, it could not be used again.",
-     "why": "A strong answer says that the dry bin is for things that can be made into new things, and paper is one of them."
+     "a": "Because clean paper can be made into new paper. If it gets wet and dirty in the wet bin, that is not possible any more.",
+     "why": "A strong answer says that the paper can be used again if it stays clean and dry."
     },
     {
      "t": "label",
-     "p": "Label the map: write compost place, sorting shed or dump at the end of each road.",
+     "p": "Look at the map. Write compost place, sorting shed or dump at the end of each road.",
      "labels": [
       "the green road",
       "the blue road",
@@ -1601,14 +1865,14 @@
       "blue road: sorting shed",
       "mixed road: dump"
      ],
-     "why": "Sorted wet waste goes to compost, sorted dry waste to a sorting shed, and mixed waste often to a dump.",
+     "why": "Sorted wet waste goes to a compost place, sorted dry waste to a sorting shed, and mixed waste often to a dump.",
      "art": "A home in the middle with a green road, a blue road and a grey dashed road, each ending in an empty box."
     },
     {
      "t": "count",
      "p": "You fill 5 tumblers with your dry waste and 2 tumblers with your wet waste. How many more tumblers did the dry waste fill?",
      "a": 3,
-     "why": "5 take away 2 is 3. The dry waste took more space, even though the wet waste may be heavier.",
+     "why": "5 take away 2 is 3. So the dry waste took more space. That alone doesn't tell you which one was heavier.",
      "context": "This question is about the Hanger Balance. You hang one meal's wet waste and dry waste from the two ends of a clothes hanger, and see which side goes down.",
      "how": "e2"
     },
@@ -1616,19 +1880,19 @@
      "t": "mcq",
      "p": "A dosa came wrapped in greasy paper. Which bin is best for the greasy paper?",
      "opts": [
-      "The wet bin, because it is soaked with food and will rot",
+      "The wet bin, because it is soaked with oil and food and will rot",
       "The dry bin, because all paper is dry waste",
       "Neither, it must be burnt"
      ],
      "a": 0,
-     "why": "Paper soaked with food cannot be made into new paper, but it rots with the food. Burning makes smoke that is bad for everyone's lungs."
+     "why": "Paper soaked with oil and food can't be made into good new paper, but it rots along with the food. Burning it makes smoke that is bad for our lungs."
     },
     {
      "t": "write",
-     "p": "Many people think waste is wet waste if it feels wet. What test would you do to show a friend this is not always true?",
+     "p": "A friend says, \"Wet waste is waste that feels wet.\" Which test would you do to show your friend that this is not always true?",
      "lines": 3,
-     "a": "Press a dry onion skin and a peel between napkins under a book. The onion skin leaves no mark, but it still rots, so it goes in the wet bin.",
-     "why": "A strong answer names a real test and says what result would show the idea is wrong.",
+     "a": "Press a dry onion skin and a fresh peel in napkins under a book. The onion skin leaves no mark, but it will rot, so it goes in the wet bin too.",
+     "why": "A strong answer names a real test and says what your friend would see.",
      "how": "e1"
     },
     {
@@ -1649,7 +1913,7 @@
       ]
      ],
      "a": "pairs as given",
-     "why": "People and other living beings all work on our waste. Decomposers are living beings too."
+     "why": "Many people work on our waste, and so do living beings who are not people."
     }
    ]
   }
@@ -1660,11 +1924,11 @@
    "p": "What is wet waste?",
    "opts": [
     "Waste that rots",
-    "Waste that is wet",
+    "Waste that feels wet",
     "Waste made of plastic"
    ],
    "a": 0,
-   "why": "Wet waste is waste that rots, like peels and food. Picking 'waste that is wet' is the common mix-up: a dry leaf is wet waste too.",
+   "why": "Wet waste is waste that rots, like peels and food. A dry leaf doesn't feel wet at all, but it rots, so it is wet waste too.",
    "outcome": 0
   },
   {
@@ -1676,7 +1940,7 @@
     "An eggshell"
    ],
    "a": 1,
-   "why": "Glass does not rot. Rice and eggshells rot, so they are wet waste.",
+   "why": "Glass doesn't rot. Rice and eggshells do, so they are wet waste.",
    "outcome": 0
   },
   {
@@ -1688,7 +1952,7 @@
     "Neither"
    ],
    "a": 0,
-   "why": "The onion skin feels dry, but it rots. So it goes in the wet bin.",
+   "why": "It feels dry, but it came from a plant and it will rot. So it goes in the wet bin.",
    "outcome": 1
   },
   {
@@ -1700,19 +1964,19 @@
     "Put it in the dry bin with the milk inside"
    ],
    "a": 1,
-   "why": "The packet is plastic, so it is dry waste. Rinsing stops the milk from spoiling the paper in the dry bin.",
+   "why": "The packet is plastic, so it is dry waste. Rinse it first, or the milk will spoil the paper in the dry bin.",
    "outcome": 1
   },
   {
    "t": "mcq",
-   "p": "In the Napkin Press Test, which piece usually leaves a wet mark?",
+   "p": "In the Napkin Press Test, which of these usually leaves a wet mark?",
    "opts": [
     "The banana peel",
     "The newspaper",
     "The dry leaf"
    ],
    "a": 0,
-   "why": "A peel is full of water, so it wets the napkin. Paper and dry leaves leave it clean.",
+   "why": "A fresh peel is full of water, so it makes the napkin wet. Dry paper and dry leaves don't.",
    "outcome": 2,
    "how": "e1"
   },
@@ -1720,38 +1984,38 @@
    "t": "mcq",
    "p": "In the Napkin Press Test, the dry onion skin left no wet mark, but it goes in the wet bin. What does this tell us?",
    "opts": [
-    "The onion skin goes in the dry bin",
-    "A wet mark does not decide the bin. Whether it rots does.",
+    "The onion skin belongs in the dry bin",
+    "A wet mark doesn't decide the bin. What matters is whether the thing will rot.",
     "The test went wrong"
    ],
    "a": 1,
-   "why": "The onion skin is dry, but it rots. So the napkin mark does not tell us the bin.",
+   "why": "The onion skin is dry today, but it will rot. So the mark on the napkin can't tell us the bin.",
    "outcome": 2,
    "how": "e1"
   },
   {
    "t": "mcq",
-   "p": "On the Hanger Balance, which side goes down?",
+   "p": "You hang two bags from the two ends of a hanger. Which side goes down?",
    "opts": [
     "The bigger bag",
     "The bag with more colours",
     "The heavier bag"
    ],
    "a": 2,
-   "why": "A hanger balance tips towards the heavier side. A big bag can be light.",
+   "why": "The hanger tips down on the heavier side. A big bag can still be a light one.",
    "outcome": 3,
    "how": "e2"
   },
   {
    "t": "mcq",
-   "p": "Packets and boxes take a lot of space but are light. Why?",
+   "p": "Empty packets and boxes take a lot of space, but they are light. Why?",
    "opts": [
-    "They are full of air",
-    "They are full of water",
+    "There is mostly air in them",
+    "There is mostly water in them",
     "They are made of stone"
    ],
    "a": 0,
-   "why": "Packets and boxes hold air, so they are big but light. Peels hold water, so they are small but heavy.",
+   "why": "An empty box is a thin wall around a lot of air, and air is very light.",
    "outcome": 3,
    "how": "e2"
   },
@@ -1761,10 +2025,10 @@
    "opts": [
     "To a compost place",
     "Into a river",
-    "To a sorting shed, then to be made into new things"
+    "To a sorting shed, and then to places that make new things"
    ],
    "a": 2,
-   "why": "Workers sort dry waste into paper, plastic, glass and metal, and sell it to be recycled.",
+   "why": "People at the shed sort it into paper, plastic, glass and metal, and it is sold to be recycled.",
    "outcome": 4
   },
   {
@@ -1776,20 +2040,32 @@
     "Back in our home"
    ],
    "a": 1,
-   "why": "Mixed waste is hard to compost or recycle, so it often goes to a dump.",
+   "why": "The compost place can't use it and the sorting shed can hardly use it, so it often goes to a dump.",
    "outcome": 4
   },
   {
    "t": "mcq",
-   "p": "You guess that the tea leaves will leave a wet mark on the napkin. What should you do next?",
+   "p": "You guess that the tea leaves will leave a wet mark. What should you do next?",
    "opts": [
-    "Change your guess to be safe",
-    "Ask someone else to guess",
-    "Test it, and see if you were right"
+    "Change the guess, to be safe",
+    "Ask somebody else to guess",
+    "Test it, and see what really happens"
    ],
    "a": 2,
-   "why": "A guess with a reason is a good start. The test tells us what really happens.",
+   "why": "A guess with a reason is a good start, and the test then shows what really happens. If the guess was wrong, you have learnt something.",
    "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "You find an old battery. What should you do with it?",
+   "opts": [
+    "Put it in the wet bin",
+    "Put it in the dry bin with the paper",
+    "Give it to a grown-up, who keeps it apart from both bins"
+   ],
+   "a": 2,
+   "why": "A battery has things in it that can poison the soil or hurt somebody, so it goes in neither bin.",
+   "outcome": 1
   }
  ],
  "videos": [
@@ -1798,7 +2074,7 @@
    "channel": "The Planet Voice",
    "youtube": "0ZiD_Lb3Tm0",
    "mins": 2,
-   "why": "Shows children why waste is kept apart at home, so it can be collected and handled the right way.",
+   "why": "Shows why waste is kept apart at home, so that it can be used again.",
    "check": "Found by search: \"Why Waste Segregation is Important | Waste Management | The Planet Voice\" by The Planet Voice, 2 minutes, 7 seconds. A parent may preview it."
   },
   {
@@ -1806,7 +2082,7 @@
    "channel": "SciShow Kids",
    "youtube": "26IO95Xt5WU",
    "mins": 7,
-   "why": "Shows scraps being eaten by decomposers and becoming soil, which a child cannot watch at home in one day.",
+   "why": "Shows food scraps being eaten by decomposers until they are soil, which takes too long to watch at home in one day.",
    "check": "Found by search: \"How Compost Is Made: A Field Trip!\" by SciShow Kids, 6 minutes, 43 seconds. A parent may preview it."
   },
   {
@@ -1814,130 +2090,134 @@
    "channel": "",
    "youtube": "RV96feEKhuk",
    "mins": 4,
-   "why": "Shows why dry waste must be clean and dry, and who does the sorting.",
+   "why": "Shows who sorts the dry waste by hand, and why it should be clean and dry when they get it.",
    "check": "Found by YouTube search: How waste is sorted for recycling, CNA Title checked automatically; a parent may still preview it."
   }
  ],
  "applications": [
-  "Homes and buildings in many Indian cities keep a green bin for wet waste and a blue bin for dry waste.",
-  "Compost made from sorted wet waste is used in parks, farms and balcony pots.",
-  "Clean dry waste is sold to kabadiwalas and sorting centres, and made into new paper, plastic and metal things.",
-  "Some temples and wedding halls send old flowers to be made into compost.",
-  "Schools and railway stations put two coloured bins side by side."
+  "Homes in many Indian cities keep a green bin for wet waste and a blue bin for dry waste. Since April 2026 the rules ask for two more, for sanitary waste and special care waste.",
+  "Compost made from sorted wet waste is used in parks, on farms and in flower pots on balconies.",
+  "Kabadiwalas and sorting sheds buy or collect clean dry waste, and factories make new paper, plastic and metal things from it.",
+  "Some temples and wedding halls send their old flowers to be made into compost, or into incense sticks.",
+  "Schools and railway stations put two coloured bins side by side, so that the waste is sorted from the start."
  ],
  "spotted": [
   {
-   "text": "A green bin and a blue bin side by side at a railway station or a bus stand.",
+   "text": "A green bin and a blue bin side by side at a railway station or a bus stand. Look inside without touching: did people use them the right way?",
    "art": "A green bin and a blue bin on a railway platform, with a train in the background."
   },
   {
-   "text": "The waste collector's cart or truck with two drums or two parts.",
+   "text": "The waste collector's cart or truck, with two or more drums or parts.",
    "art": "A small white truck with two sections, one marked wet and one marked dry, in a city lane."
   },
   {
-   "text": "A heap of old marigold and jasmine flowers after a festival like Onam, Ganesh Chaturthi or Durga Puja, waiting to rot.",
+   "text": "A heap of old marigold and jasmine flowers after a festival like Onam, Ganesh Chaturthi or Durga Puja. They are wet waste, if the threads and plastic are taken out.",
    "art": "A heap of old orange marigold and white jasmine flowers beside a temple wall."
   },
   {
-   "text": "A kabadiwala's shop stacked with bundles of newspaper, cardboard and bottles.",
+   "text": "A kabadiwala's shop, with bundles of newspaper, cardboard and bottles up to the ceiling.",
    "art": "A small shop with tied bundles of newspaper, flattened cardboard boxes and sacks of bottles."
   },
   {
-   "text": "Fuzzy mould on an old bread crust or a forgotten lemon: decomposers at work.",
+   "text": "Fuzzy mould on an old slice of bread or a forgotten lemon. Look, but don't smell it up close, because the dust from mould can make you cough.",
    "art": "A lemon with green and white fuzzy mould on one side."
   }
  ],
  "open_questions": [
   {
-   "q": "Can we find living beings that eat plastic quickly?",
-   "why_open": "In 2016, scientists in Japan described bacteria that can eat one kind of plastic, the kind used for water bottles. But they eat it very slowly. Nobody knows yet if any living being can eat most plastics quickly."
+   "q": "Can we find living beings who eat plastic quickly?",
+   "why_open": "In 2016, scientists in Japan described bacteria who can eat one kind of plastic, the kind that water bottles are made of. But they eat very slowly, and even a thin piece takes weeks. Nobody knows yet if any living being can eat most kinds of plastic quickly."
   },
   {
    "q": "How long does a dry leaf take to rot?",
-   "why_open": "It depends on the leaf, the heat, the water and which decomposers are there. A soft leaf may rot in weeks, a tough one in months. Scientists still measure this for different leaves and places."
+   "why_open": "It depends on the leaf, the warmth, the water and which decomposers live there. A soft leaf may be gone in weeks, and a tough one may take a year or more. Scientists still put leaves in net bags on the ground, in many places, and measure how much is left."
+  },
+  {
+   "q": "What do fungi and bacteria notice about a peel?",
+   "why_open": "Scientists know that they can sense some of what leaks out of food, like sugar, and that they grow or move towards it. What that is like for a fungus or for bacteria, nobody has been able to find out yet."
   }
  ],
  "ask_kids": [
-  "Will it rot? Ask that about the next thing you throw away.",
-  "What did we throw away today that was wet waste but felt dry?",
-  "Who takes our waste, and what is her name or his name?",
-  "Which do you think we throw away more of: wet waste or dry waste?",
-  "If our bin could talk, what would it say about where it goes?"
+  "Look at the next thing you throw away. Will it rot?",
+  "What did we throw away today that is wet waste but feels dry?",
+  "Who takes our waste away, and do we know that person's name?",
+  "Which do you think we throw away more of, wet waste or dry waste? How could we find out?",
+  "Is there something in our dry bin that we could have used again?"
  ],
  "jokes": [
   {
    "j": "Why did the onion skin go to the wet bin?",
-   "a": "Because it knew it was going to rot, sooner or later."
+   "a": "Everybody was crying, so it seemed wet enough."
   },
   {
    "j": "What did the banana peel say to the napkin?",
-   "a": "Sorry for leaving a mark on you!"
+   "a": "Sorry, I always leave a mark on people."
   },
   {
-   "j": "Why was the milk packet so clean?",
-   "a": "It had a good rinse before bed."
+   "j": "Why did the milk packet hang on the washing line?",
+   "a": "It was drying out after a very milky bath."
   },
   {
-   "j": "Which bin is the greenest?",
-   "a": "The one full of peels."
+   "j": "What does a worm call the green bin?",
+   "a": "The fridge."
   },
   {
    "j": "What did the dry leaf say to Kavya?",
-   "a": "Don't judge me by how I feel!"
-  },
-  {
-   "j": "Why did the worm love the green bin?",
-   "a": "It was a full lunch box."
-  },
-  {
-   "j": "What did the hanger say to the bag of peels?",
-   "a": "You're weighing me down!"
+   "a": "I'm not really dry, I just have a dry sense of humour."
   },
   {
    "j": "Why did the newspaper stay out of the wet bin?",
-   "a": "It didn't want to get soggy news."
+   "a": "Nobody likes soggy news."
   },
   {
-   "j": "What did the tin say at the sorting shed?",
-   "a": "Can I go next?"
+   "j": "What did the hanger say to the bag of peels?",
+   "a": "You're really getting me down."
+  },
+  {
+   "j": "Why was the fungus never lonely?",
+   "a": "Such a fun-guy gets invited to every slice of bread."
+  },
+  {
+   "j": "What did the old tin say at the sorting shed?",
+   "a": "See you again soon, I'll be a new can!"
   }
  ],
  "maths": [
   {
-   "problem": "In the Napkin Press Test, 8 pieces were pressed. 4 left a wet mark. How many left no mark?",
+   "problem": "In the Napkin Press Test, 8 pieces were pressed and 4 of them left a wet mark. How many left no mark?",
    "answer": "4 left no mark.",
    "explain": "8 take away 4 is 4. So half the pieces left a mark and half did not.",
    "math_unit": "math.data.sorting-and-tallies.L2",
    "how": "e1",
-   "context": "This question is about the Napkin Press Test. You press peels, shells, packets and paper between paper napkins under a heavy book, and look for wet marks.",
-   "why_maths": "Counting each group helps us see that the wet-mark group and the wet-bin group are not the same."
+   "context": "This question is about the Napkin Press Test. You press eight kinds of waste in paper napkins under a heavy book, and then look for wet marks.",
+   "why_maths": "When we count both groups, we can compare them with the two bins and see if they match."
   },
   {
    "problem": "5 things go in the wet bin: a peel, rice, tea leaves, an onion skin and a dry leaf. 3 of them left a wet mark. How many wet bin things left no mark?",
    "answer": "2: the onion skin and the dry leaf.",
-   "explain": "5 take away 3 is 2. These two are the surprise: they rot, but they are dry.",
+   "explain": "5 take away 3 is 2. Those two are dry, but they will rot.",
    "math_unit": "math.data.sorting-and-tallies.L2",
    "how": "e1",
-   "context": "This question is about the Napkin Press Test. You press peels, shells, packets and paper between paper napkins under a heavy book, and look for wet marks.",
-   "why_maths": "Finding the difference between the two groups shows exactly which things break the 'wet means wet' idea."
+   "context": "This question is about the Napkin Press Test. You press eight kinds of waste in paper napkins under a heavy book, and then look for wet marks.",
+   "why_maths": "The number tells us that it happened with more than one thing, so the onion skin was not just an odd one out."
   },
   {
-   "problem": "A family made tally marks for their waste: wet waste |||| ||, dry waste ||||. Which has more, and by how many?",
+   "problem": "A family made one tally mark for each thing they threw away. In a tally, every fifth mark goes across the four before it. Their wet waste has one full group of five and 2 more marks. Their dry waste has 4 marks. Which has more, and by how many?",
    "answer": "Wet waste, by 3.",
-   "explain": "|||| || is 7 and |||| is 4. 7 take away 4 is 3. So the family threw away 3 more wet things than dry things.",
+   "explain": "Five and 2 more is 7. The dry waste is 4. 7 take away 4 is 3, so they threw away 3 more wet things than dry things.",
    "math_unit": "math.data.sorting-and-tallies.L2",
    "how": "e2",
    "context": "This question is about the Hanger Balance. You hang one meal's wet waste and dry waste from the two ends of a clothes hanger, and see which side goes down.",
-   "why_maths": "Tally marks let us count waste as it comes, then compare the two bins at a glance."
+   "why_maths": "With tally marks we can count things one by one as they come, and compare them at the end."
   },
   {
    "problem": "On the Hanger Balance, the wet bag went down. But the dry bag filled 6 tumblers and the wet bag filled 2. Which bag takes more space? Does bigger always mean heavier?",
    "answer": "The dry bag takes more space. No, bigger does not always mean heavier.",
-   "explain": "6 is more than 2, so the dry bag is bigger. But the wet bag went down, so it is heavier. Packets are big and full of air. Peels are small and full of water.",
+   "explain": "6 tumblers is more than 2, so the dry bag takes more space. But the wet bag went down, so the wet bag is heavier. There is a lot of air in packets and a lot of water in peels.",
    "math_unit": "math.measurement-basics.comparing-and-non-standard.L2",
    "how": "e2",
    "context": "This question is about the Hanger Balance. You hang one meal's wet waste and dry waste from the two ends of a clothes hanger, and see which side goes down.",
-   "why_maths": "Comparing two ways, by weight and by space, shows that one number does not tell the whole story."
+   "why_maths": "We measured the bags in two ways, and each way told us something different."
   }
  ],
  "song": {
@@ -1950,14 +2230,14 @@
    "title": "NCERT textbooks online",
    "url": "https://ncert.nic.in/textbook.php",
    "kind": "interactive",
-   "why": "For the parent: the Class 3 science book, Our Wondrous World, has a chapter on waste, which comes next after this lesson."
+   "why": "For the parent: the Class 3 book Our Wondrous World has a chapter called Taking Charge of Waste, which is a good next step after this lesson."
   },
   {
    "title": "A dry waste collection centre in your ward",
    "url": "",
    "kind": "place",
    "where": "Bengaluru, and similar centres in many other cities",
-   "why": "If your city has one, a short visit with a grown-up shows where the blue bin goes and who sorts it."
+   "why": "If your city has one, go there with a grown-up and see where the blue bin goes and who sorts it."
   }
  ],
  "buy": [
@@ -1965,7 +2245,7 @@
    "id": "b-chart-waste",
    "item": "Chart paper, two sheets",
    "kind": "material",
-   "why": "The bin labels are drawn on it so that everyone at home can read them. About ₹10 to ₹25 a sheet at a stationery shop. Thick card from an old cardboard box is the household alternative.",
+   "why": "The bin labels are drawn on it, big enough for everyone at home to see. About ₹10 to ₹25 a sheet at a stationery shop. Card cut from an old cardboard box works just as well.",
    "url": "https://www.amazon.in/s?k=chart+paper",
    "used_in": [
     "c1"
@@ -1976,7 +2256,7 @@
    "id": "b-print-waste",
    "item": "Printed pages for the game board, waste cards and worksheets, about 12 pages",
    "kind": "material",
-   "why": "The board game needs a printed board of 12 squares and 20 waste cards, and the worksheets are printed too. A copy shop charges about ₹1 to ₹2 a page, so the set costs about ₹12 to ₹25.",
+   "why": "The game needs a board of 12 squares and 20 waste cards, and the worksheets can be printed too. A copy shop charges about ₹1 to ₹2 a page, so the set costs about ₹12 to ₹25. You can also draw the board yourselves.",
    "url": "",
    "used_in": [
     "g1",
@@ -1984,24 +2264,35 @@
     "ws-stretch"
    ],
    "plan": "Print these before the board game."
+  },
+  {
+   "id": "b-napkins-waste",
+   "item": "Paper napkins, one small pack",
+   "kind": "material",
+   "why": "For the Napkin Press Test, where a wet mark has to show clearly on pale paper. You need 8. A small pack costs about ₹30 to ₹60. Squares of white tissue work too.",
+   "url": "https://www.amazon.in/s?k=paper+napkins",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Check that you have 8 before the Napkin Press Test."
   }
  ],
  "warmup": [
   {
    "q": "What is wet waste?",
-   "a": "Waste that rots, like peels and food."
+   "a": "Waste that rots, like peels and leftover food."
   },
   {
    "q": "Which bin does a dry leaf go in?",
-   "a": "The wet bin, because it rots."
+   "a": "The wet bin, because it rots, though it feels dry."
   },
   {
    "q": "What should you do to a milk packet before it goes in the dry bin?",
    "a": "Rinse it and let it dry."
   },
   {
-   "q": "Name one decomposer.",
-   "a": "Bacteria, fungi or an earthworm."
+   "q": "Who are decomposers? Name one.",
+   "a": "Living beings who eat dead plants and animals. Fungi, bacteria and earthworms are decomposers."
   },
   {
    "q": "Where does mixed waste often go?",
@@ -2009,7 +2300,7 @@
   },
   {
    "q": "What is compost?",
-   "a": "Dark soil made when wet waste rots."
+   "a": "Dark, crumbly soil that is made when wet waste rots."
   }
  ],
  "plan": {
@@ -2071,28 +2362,29 @@
    "Supreme Court of India, Almitra H. Patel and another versus Union of India, Writ Petition (Civil) 888 of 1996; the Barman Committee report of 1998; Municipal Solid Wastes (Management and Handling) Rules, 2000; Solid Waste Management Rules, 2016, which ask every home to separate biodegradable, non-biodegradable and domestic hazardous waste.",
    "S. Yoshida and others, 'A bacterium that degrades and assimilates poly(ethylene terephthalate)', Science 351 (2016), 1196-1199: Ideonella sakaiensis.",
    "Decomposition of plant litter by bacteria and fungi: any ecology textbook.",
-   "Tao Te Ching 16. Thich Nhat Hanh's teaching on interbeing, the flower and the garbage."
+   "Tao Te Ching 16. Thich Nhat Hanh's teaching on interbeing, the flower and the garbage.",
+   "Ministry of Environment, Forest and Climate Change, Solid Waste Management Rules, 2026, notified 27 January 2026, in force from 1 April 2026: wet, dry, sanitary and special care waste kept apart at source (Press Information Bureau, PRID 2219676 and 2246814)."
   ],
   "walkthrough": "The Napkin Press Test was thought through for a city flat. A coin-sized piece of fresh banana or potato peel pressed inside face down, a spoon of cooked rice and a spoon of used tea leaves each leave a clear damp grey patch on a paper napkin within 10 minutes under a heavy book. An unrinsed milk packet leaves white drops. A dry onion skin, a dry leaf, a dry wrapper and newspaper leave the napkin dry. On the Hanger Balance, one meal's peels and leftovers usually outweigh its packets, but homes differ, and the step says so. The spine is the intro, the Napkin Press Test and the explanations (session 1, about 35 minutes), then the Kitchen Sort, Roots and the quiz (session 2, about 30 minutes)."
  },
  "roots": {
-  "context": "In the Napkin Press Test, we found that a wet mark does not decide the bin. Now we ask what that tells us about waste, about the living beings who eat it, and about ourselves.",
+  "context": "In the Napkin Press Test, a wet mark did not tell us the bin. What does that say about waste, about the living beings who eat it, and about us?",
   "deep_truth": {
-   "truth": "In the Napkin Press Test, the dry onion skin left no wet mark, but the unrinsed milk packet did. Still, the onion skin goes in the wet bin and the packet in the dry bin. We choose a bin by what can happen to the thing next. Wet waste rots into soil, and clean dry waste can often be made into new things.",
-   "habit": "We name things by how they look or feel now, like wet and dry. The Napkin Press Test showed that how a thing feels today does not tell us what will become of it.",
-   "evidence": "In the Napkin Press Test, the peel, rice and tea leaves wet the napkin, and so did the unrinsed milk packet. The onion skin and the dry leaf left it dry. Yet the onion skin and the leaf rot, so they go in the wet bin. The packet does not rot, so after a rinse it goes in the dry bin."
+   "truth": "The dry onion skin left no wet mark, and the milk packet did. Still, the onion skin goes in the wet bin and the packet in the dry bin. We choose the bin by what can happen to a thing next. An onion skin can become soil, and a clean packet can often be made into something new. So waste is only what we call a thing at the moment when we are done with it.",
+   "habit": "We name things by how they look or feel now, like wet and dry, or useful and useless. The napkins showed us that how a thing feels today doesn't tell us what will become of it.",
+   "evidence": "In the Napkin Press Test the peel, the rice and the tea leaves wet the napkin, and so did the milk packet that was not rinsed. The onion skin and the dry leaf left it dry. But the onion skin and the leaf will rot, so they go in the wet bin, and the packet hardly rots, so it goes in the dry bin after a rinse."
   },
   "three": {
-   "who_am_i": "You are an animal who eats food and leaves peels. What you throw away becomes food for other living beings.",
-   "what_is_life": "Bacteria, fungi and worms eat what is left of plants and animals. Their eating turns it back into soil, where new plants grow.",
-   "what_is_this_world": "Nothing we throw away leaves the world. Every peel and every packet goes somewhere."
+   "who_am_i": "You are an animal who eats fruit and leaves the peel behind. That peel is food for somebody else, so you are feeding others even when you throw something away.",
+   "what_is_life": "Bacteria, fungi and worms eat what is left of plants and animals, and after them there is soil in which new plants can grow. They live from what has died, and we live from the plants that grow after that.",
+   "what_is_this_world": "Nothing we throw away leaves the world. Every peel and every packet is still somewhere, and somebody lives there."
   },
-  "thread": "A peel was part of a living banana plant. In the bin, bacteria and fungi find the peel, choose it as food and eat it. Their bodies grow, and what is left becomes soil. New plants can grow in that soil. Plastic sits outside this circle for now, because almost no decomposer eats it.",
+  "thread": "The banana peel was part of a living plant. In the wet bin, bacteria and fungi find the peel, and it is food for them, so they eat and grow. What they leave becomes soil, and a new plant can take in what is in that soil. Plastic doesn't go around like this, because almost no living being can eat it.",
   "teachings": [
    {
     "source": "Tao Te Ching 16",
     "teaching": "All things grow and flourish, and then each one goes back to its root.",
-    "link": "A peel goes back to the soil it came from, when decomposers eat it. That is what the green bin is for.",
+    "link": "When decomposers eat the peel, what was in it goes back into the soil that the banana plant grew from.",
     "verse": [
      "夫物芸芸，各復歸其根。",
      "歸根曰靜，是謂復命。"
@@ -2102,47 +2394,47 @@
    {
     "source": "Thich Nhat Hanh, teachings on interbeing",
     "teaching": "Look deeply at a flower and you can see the compost it will become. Look deeply at compost and you can see the flowers it will grow.",
-    "link": "The onion skin in the wet bin looks like rubbish. But it will become soil, and then part of a new plant."
+    "link": "The onion skin in the wet bin looks like rubbish to us. But it can become soil, and then part of a new plant."
    }
   ],
   "science": [
    {
-    "text": "Bacteria and fungi break down dead plants and animals, and return what was in them to the soil. Without them, dead leaves would pile up for ever.",
+    "text": "Bacteria and fungi break down dead plants and animals, and what was in them goes back into the soil. Without them, dead leaves would pile up year after year.",
     "status": "settled"
    },
    {
-    "text": "In 2016, scientists in Japan described bacteria that can slowly eat one kind of plastic. Whether such living beings could ever deal with most of our plastic is still an open question.",
+    "text": "In 2016, scientists in Japan described bacteria who can slowly eat one kind of plastic. We don't know yet if living beings could ever deal with most of our plastic.",
     "status": "open"
    },
    {
-    "text": "Bacteria and fungi sense food and grow towards it. They are conscious beings, and thinking is not only done by brains.",
+    "text": "Bacteria and fungi can sense food and move or grow towards it. Does that mean they feel and choose? We think that they are conscious beings and that you don't need a brain to think, but many scientists do not agree.",
     "status": "debated"
    }
   ],
   "other_view": {
    "who": "Many biologists",
-   "view": "Many scientists who study microbes describe bacteria and fungi breaking down a peel as chemistry: the microbes make juices called enzymes that cut the peel into small pieces. They do not use the words choose or want for this."
+   "view": "Many scientists who study microbes describe rotting as chemistry. The microbes let out juices called enzymes, which cut the peel into pieces small enough to take in. These scientists don't use words like choose or want for this."
   },
   "practice": {
    "title": "Where will it go?",
    "mins": 3,
-   "say": "Hold one peel or one dry leaf in your open hand. Look at it slowly. Feel how heavy it is. Now close your eyes. Think of it going into the green bin. Think of it on the cart. Think of tiny living beings eating it. Think of it becoming dark soil, and a small plant growing there. Open your eyes. Put it in the green bin gently.",
-   "kid": "Hold a peel or a dry leaf. Look at it. Close your eyes. Think where it will go. Picture the soil. Picture a small plant. Open your eyes. Put it in the green bin."
+   "say": "Hold one peel or one dry leaf on your open hand, and look at it for a while. Feel how heavy or light it is. Now close your eyes. Think of it in the wet bin, and then on the cart. Think of tiny living beings eating it, until there is dark soil. Think of a small plant growing in that soil. Now open your eyes, and put it in the wet bin.",
+   "kid": "Hold a peel or a dry leaf on your open hand and look at it for a while. Close your eyes. Where will it go from here? Who will eat it? What might grow there afterwards? Open your eyes, and put it in the wet bin. Then wash your hands."
   },
   "ask": [
-   "A peel is waste to us. Is it waste to a worm?",
-   "If a thing will become soil, is it rubbish, or something else?",
-   "What do you throw away that might become part of a plant one day?"
+   "A peel is waste to us. What is it to a worm?",
+   "If a thing is going to be soil and then a plant, should we still call it rubbish?",
+   "Which thing that you threw away this week could become part of a plant one day?"
   ],
-  "art": "A child holding a dry onion skin over a green bin, with a dotted path from the bin into the soil and up into a small green plant."
+  "art": "A big circle: an onion skin going into a green bin, then a heap of compost with an earthworm in it, then a new onion plant growing, and back to the onion skin."
  },
  "how_we_found_out": {
-  "story": "For a long time, many towns in India took mixed garbage out of town and tipped it onto open land. Many people thought the problem was gone once it was out of sight. Almitra Patel, a scientist and campaigner near Bengaluru, looked at what those dumps were really like. They smelled and caught fire. Rain washed dirty water out of them, into the ground and into wells. She said cities must collect waste every day, keep wet and dry waste apart, and make compost from wet waste. In 1996 she took the problem to the Supreme Court of India. The court set up a committee to study it. Its work led to India's first national rules for city waste, in 2000. Rules from 2016 say every home must sort its waste. The dump was never the end of the waste. Dumping only moved the waste somewhere else.",
-  "who": "Almitra Patel, scientist and campaigner, near Bengaluru; the Supreme Court of India and its committee",
-  "when": "1996 (court case); 2000 (first national rules); 2016 (newer rules)",
-  "wrong_idea": "That taking mixed garbage out of town and dumping it solved the problem. Almitra Patel showed that dumps poison air, soil and water, and that sorting at home, collecting every day and composting wet waste work better.",
-  "art": "A woman in her sixties with short grey hair and a notebook, standing at the edge of a smoking garbage dump outside a town, writing down what she sees.",
-  "context": "Does dumping mixed garbage outside a town solve the problem? This card tells the true story of a campaigner near Bengaluru who showed what dumps do."
+  "story": "For a long time, many towns in India took their mixed waste out of town in trucks and tipped it on open land. People in the town didn't see it any more, so they thought the problem was solved. Almitra Patel, an engineer who lived near Bengaluru, saw waste being dumped beside the roads at the edge of the city, and she looked at what such dumps were really like. They smelled, and they caught fire. When it rained, dirty water ran from them into the ground and into people's wells. So the waste was still causing trouble, only for other people and other animals. She said that cities must collect waste every day, keep wet and dry waste apart, and make compost from the wet waste. In 1996 she took the matter to the Supreme Court, the highest court in India. The court set up a committee, a group of people who study a question together, and she was one of them. After their work, India got its first rules for city waste in the year 2000. Newer rules in 2016 asked every home to sort its waste, and since April 2026 the rules ask for four kinds to be kept apart: wet, dry, sanitary and special care. Many towns still have big dumps, so the work isn't finished.",
+  "who": "Almitra Patel, an engineer near Bengaluru; the Supreme Court of India and its committee",
+  "when": "1996 (court case); 2000 (first rules for city waste); 2016 and 2026 (newer rules)",
+  "wrong_idea": "People thought that once the mixed waste was tipped outside the town, the problem was solved.",
+  "art": "A heap of mixed waste outside a town, with smoke rising and dirty water running from under it towards a well.",
+  "context": "Is the problem solved when a town tips its waste somewhere outside? This is the true story of a woman who went to look."
  },
  "playtest": "Every experiment, activity, game and challenge was walked through as if in a city flat today, with the materials listed. The Napkin Press Test uses only kitchen scraps, napkins and a heavy book, and the damp patches from peel, rice and tea leaves are easy to see within 10 minutes. The pieces are coin-sized so a single book presses all eight. The Hanger Balance works with an ordinary hanger on a door handle. The step tells the parent to level the empty hanger first, and says that homes may get different results. Watching the collector needs a grown-up at the door, and offers another way if the collector is busy. Cutting the milk packet is done by a grown-up. No item needs to be bought."
 }

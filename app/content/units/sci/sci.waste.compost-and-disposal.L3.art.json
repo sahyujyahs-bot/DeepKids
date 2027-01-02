@@ -1,161 +1,123 @@
 {
  "expl.0": {
   "src": "media/img/sci.waste.compost-and-disposal.L3/expl.0.webp",
-  "drawn": true,
-  "ar": 1.937,
-  "crop": [
-   0.0388,
-   0.285,
-   0.9588,
-   0.495
-  ]
+  "drawn": true
+ },
+ "expl.0.0": {
+  "src": "media/img/sci.waste.compost-and-disposal.L3/expl.0.0.webp",
+  "drawn": true
  },
  "expl.1": {
   "src": "media/img/sci.waste.compost-and-disposal.L3/expl.1.webp",
-  "drawn": true,
-  "ar": 1.141,
-  "crop": [
-   0.0138,
-   0.0425,
-   0.98,
-   0.8588
-  ]
+  "drawn": true
+ },
+ "expl.1.0": {
+  "src": "media/img/sci.waste.compost-and-disposal.L3/expl.1.0.webp",
+  "drawn": true
+ },
+ "expl.1.1": {
+  "src": "media/img/sci.waste.compost-and-disposal.L3/expl.1.1.webp",
+  "drawn": true
+ },
+ "expl.10": {
+  "src": "media/img/sci.waste.compost-and-disposal.L3/expl.10.webp",
+  "drawn": true
+ },
+ "expl.11": {
+  "src": "media/img/sci.waste.compost-and-disposal.L3/expl.11.webp",
+  "drawn": true
+ },
+ "expl.11.0": {
+  "src": "media/img/sci.waste.compost-and-disposal.L3/expl.11.0.webp",
+  "drawn": true
+ },
+ "expl.12": {
+  "src": "media/img/sci.waste.compost-and-disposal.L3/expl.12.webp",
+  "drawn": true
+ },
+ "expl.13": {
+  "src": "media/img/sci.waste.compost-and-disposal.L3/expl.13.webp",
+  "drawn": true
+ },
+ "expl.14": {
+  "src": "media/img/sci.waste.compost-and-disposal.L3/expl.14.webp",
+  "drawn": true
  },
  "expl.2": {
   "src": "media/img/sci.waste.compost-and-disposal.L3/expl.2.webp",
-  "drawn": true,
-  "ar": 1.466,
-  "crop": [
-   0.0062,
-   0.0888,
-   0.9875,
-   0.6738
-  ]
+  "drawn": true
  },
  "expl.3": {
   "src": "media/img/sci.waste.compost-and-disposal.L3/expl.3.webp",
-  "drawn": true,
-  "ar": 1.132,
-  "crop": [
-   0.0812,
-   0.1988,
-   0.8462,
-   0.7475
-  ]
+  "drawn": true
  },
  "expl.4": {
   "src": "media/img/sci.waste.compost-and-disposal.L3/expl.4.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
  },
  "expl.5": {
   "src": "media/img/sci.waste.compost-and-disposal.L3/expl.5.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
  },
  "expl.6": {
   "src": "media/img/sci.waste.compost-and-disposal.L3/expl.6.webp",
-  "drawn": true,
-  "ar": 1.633,
-  "crop": [
-   0.0,
-   0.3875,
-   1.0,
-   0.6125
-  ]
+  "drawn": true
+ },
+ "expl.6.0": {
+  "src": "media/img/sci.waste.compost-and-disposal.L3/expl.6.0.webp",
+  "drawn": true
  },
  "expl.7": {
   "src": "media/img/sci.waste.compost-and-disposal.L3/expl.7.webp",
-  "drawn": true,
-  "ar": 1.149,
-  "crop": [
-   0.0,
-   0.13,
-   1.0,
-   0.87
-  ]
+  "drawn": true
  },
  "expl.8": {
   "src": "media/img/sci.waste.compost-and-disposal.L3/expl.8.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
+ },
+ "expl.8.0": {
+  "src": "media/img/sci.waste.compost-and-disposal.L3/expl.8.0.webp",
+  "drawn": true
+ },
+ "expl.8.1": {
+  "src": "media/img/sci.waste.compost-and-disposal.L3/expl.8.1.webp",
+  "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.waste.compost-and-disposal.L3/expl.9.webp",
+  "drawn": true
  },
  "flow.a1": {
   "src": "media/img/sci.waste.compost-and-disposal.L3/flow.a1.webp",
-  "drawn": true,
-  "ar": 1.269,
-  "crop": [
-   0.0325,
-   0.2262,
-   0.9488,
-   0.7475
-  ]
+  "drawn": true
  },
  "flow.a2": {
   "src": "media/img/sci.waste.compost-and-disposal.L3/flow.a2.webp",
-  "drawn": true,
-  "ar": 1.39,
-  "crop": [
-   0.0188,
-   0.1662,
-   0.9675,
-   0.6962
-  ]
+  "drawn": true
  },
  "flow.a3": {
   "src": "media/img/sci.waste.compost-and-disposal.L3/flow.a3.webp",
-  "drawn": true,
-  "ar": 1.628,
-  "crop": [
-   0.005,
-   0.1737,
-   0.995,
-   0.6112
-  ]
+  "drawn": true
  },
  "flow.c1": {
   "src": "media/img/sci.waste.compost-and-disposal.L3/flow.c1.webp",
-  "drawn": true,
-  "ar": 1.109,
-  "crop": [
-   0.09,
-   0.18,
-   0.85,
-   0.7662
-  ]
+  "drawn": true
  },
  "flow.e1": {
   "src": "media/img/sci.waste.compost-and-disposal.L3/flow.e1.webp",
-  "drawn": true,
-  "ar": 1.075,
-  "crop": [
-   0.075,
-   0.1075,
-   0.8638,
-   0.8038
-  ]
+  "drawn": true
  },
  "flow.e2": {
   "src": "media/img/sci.waste.compost-and-disposal.L3/flow.e2.webp",
-  "drawn": true,
-  "ar": 1.219,
-  "crop": [
-   0.0675,
-   0.2025,
-   0.905,
-   0.7425
-  ]
+  "drawn": true
  },
  "flow.p1": {
   "src": "media/img/sci.waste.compost-and-disposal.L3/flow.p1.webp",
-  "drawn": true,
-  "ar": 1.178,
-  "crop": [
-   0.0838,
-   0.2312,
-   0.835,
-   0.7088
-  ]
+  "drawn": true
+ },
+ "hook": {
+  "src": "media/img/sci.waste.compost-and-disposal.L3/hook.webp",
+  "drawn": true
  },
  "intro": {
   "src": "media/img/sci.waste.compost-and-disposal.L3/intro.webp",
@@ -180,14 +142,11 @@
  },
  "setup.a1.1": {
   "src": "media/img/sci.waste.compost-and-disposal.L3/setup.a1.1.webp",
-  "drawn": true,
-  "ar": 2.192,
-  "crop": [
-   0.0,
-   0.3152,
-   1.0,
-   0.6848
-  ]
+  "drawn": true
+ },
+ "setup.a1.2": {
+  "src": "media/img/sci.waste.compost-and-disposal.L3/setup.a1.2.webp",
+  "drawn": true
  },
  "setup.a2.0": {
   "src": "media/img/sci.waste.compost-and-disposal.L3/setup.a2.0.webp",
@@ -196,17 +155,18 @@
  },
  "setup.a2.1": {
   "src": "media/img/sci.waste.compost-and-disposal.L3/setup.a2.1.webp",
-  "drawn": true,
-  "ar": 1.887,
-  "crop": [
-   0.0,
-   0.2045,
-   1.0,
-   0.7955
-  ]
+  "drawn": true
+ },
+ "setup.a2.2": {
+  "src": "media/img/sci.waste.compost-and-disposal.L3/setup.a2.2.webp",
+  "drawn": true
  },
  "setup.a3.0": {
   "src": "media/img/sci.waste.compost-and-disposal.L3/setup.a3.0.webp",
+  "drawn": true
+ },
+ "setup.a3.1": {
+  "src": "media/img/sci.waste.compost-and-disposal.L3/setup.a3.1.webp",
   "drawn": true,
   "ar": 1.891,
   "crop": [
@@ -216,38 +176,21 @@
    0.7936
   ]
  },
- "setup.a3.1": {
-  "src": "media/img/sci.waste.compost-and-disposal.L3/setup.a3.1.webp",
-  "drawn": true,
-  "ar": 1.432,
-  "crop": [
-   0.0588,
-   0.0038,
-   0.8825,
-   0.925
-  ]
+ "setup.a3.2": {
+  "src": "media/img/sci.waste.compost-and-disposal.L3/setup.a3.2.webp",
+  "drawn": true
  },
  "setup.c1.0": {
   "src": "media/img/sci.waste.compost-and-disposal.L3/setup.c1.0.webp",
-  "drawn": true,
-  "ar": 1.498,
-  "crop": [
-   0.0562,
-   0.0,
-   0.9438,
-   0.9
-  ]
+  "drawn": true
  },
  "setup.c1.1": {
   "src": "media/img/sci.waste.compost-and-disposal.L3/setup.c1.1.webp",
-  "drawn": true,
-  "ar": 1.301,
-  "crop": [
-   0.0575,
-   0.0286,
-   0.885,
-   0.9714
-  ]
+  "drawn": true
+ },
+ "setup.c1.2": {
+  "src": "media/img/sci.waste.compost-and-disposal.L3/setup.c1.2.webp",
+  "drawn": true
  },
  "setup.e1.0": {
   "src": "media/img/sci.waste.compost-and-disposal.L3/setup.e1.0.webp",
@@ -262,6 +205,10 @@
  },
  "setup.e1.1": {
   "src": "media/img/sci.waste.compost-and-disposal.L3/setup.e1.1.webp",
+  "drawn": true
+ },
+ "setup.e1.2": {
+  "src": "media/img/sci.waste.compost-and-disposal.L3/setup.e1.2.webp",
   "drawn": true,
   "ar": 0.975,
   "crop": [
@@ -271,26 +218,26 @@
    0.8588
   ]
  },
- "setup.e1.2": {
-  "src": "media/img/sci.waste.compost-and-disposal.L3/setup.e1.2.webp",
-  "drawn": true,
-  "ar": 1.0
- },
  "setup.e1.3": {
   "src": "media/img/sci.waste.compost-and-disposal.L3/setup.e1.3.webp",
   "drawn": true,
-  "ar": 1.158,
-  "crop": [
-   0.0,
-   0.1362,
-   1.0,
-   0.8638
-  ]
+  "ar": 1.0
+ },
+ "setup.e1.4": {
+  "src": "media/img/sci.waste.compost-and-disposal.L3/setup.e1.4.webp",
+  "drawn": true
+ },
+ "setup.e1.5": {
+  "src": "media/img/sci.waste.compost-and-disposal.L3/setup.e1.5.webp",
+  "drawn": true
+ },
+ "setup.e1.6": {
+  "src": "media/img/sci.waste.compost-and-disposal.L3/setup.e1.6.webp",
+  "drawn": true
  },
  "setup.e2.0": {
   "src": "media/img/sci.waste.compost-and-disposal.L3/setup.e2.0.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
  },
  "setup.e2.1": {
   "src": "media/img/sci.waste.compost-and-disposal.L3/setup.e2.1.webp",
@@ -300,29 +247,23 @@
  "setup.e2.2": {
   "src": "media/img/sci.waste.compost-and-disposal.L3/setup.e2.2.webp",
   "drawn": true,
-  "ar": 1.158,
-  "crop": [
-   0.0,
-   0.1362,
-   1.0,
-   0.8638
-  ]
+  "ar": 1.0
+ },
+ "setup.e2.3": {
+  "src": "media/img/sci.waste.compost-and-disposal.L3/setup.e2.3.webp",
+  "drawn": true
  },
  "setup.g1.0": {
   "src": "media/img/sci.waste.compost-and-disposal.L3/setup.g1.0.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
  },
  "setup.g1.1": {
   "src": "media/img/sci.waste.compost-and-disposal.L3/setup.g1.1.webp",
-  "drawn": true,
-  "ar": 1.13,
-  "crop": [
-   0.0,
-   0.115,
-   1.0,
-   0.885
-  ]
+  "drawn": true
+ },
+ "setup.g1.2": {
+  "src": "media/img/sci.waste.compost-and-disposal.L3/setup.g1.2.webp",
+  "drawn": true
  },
  "setup.p1.0": {
   "src": "media/img/sci.waste.compost-and-disposal.L3/setup.p1.0.webp",
@@ -353,6 +294,10 @@
  },
  "setup.p1.3": {
   "src": "media/img/sci.waste.compost-and-disposal.L3/setup.p1.3.webp",
+  "drawn": true
+ },
+ "setup.p1.4": {
+  "src": "media/img/sci.waste.compost-and-disposal.L3/setup.p1.4.webp",
   "drawn": true,
   "ar": 1.587,
   "crop": [
@@ -384,39 +329,27 @@
  },
  "story.0": {
   "src": "media/img/sci.waste.compost-and-disposal.L3/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true
  },
  "story.2": {
   "src": "media/img/sci.waste.compost-and-disposal.L3/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true
  },
  "story.3": {
   "src": "media/img/sci.waste.compost-and-disposal.L3/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true
  },
  "story.4": {
   "src": "media/img/sci.waste.compost-and-disposal.L3/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true
  },
  "story.5": {
   "src": "media/img/sci.waste.compost-and-disposal.L3/story.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true
  },
  "summary": {
   "src": "media/img/sci.waste.compost-and-disposal.L3/summary.webp",
-  "drawn": true,
-  "ar": 1.187,
-  "crop": [
-   0.0412,
-   0.105,
-   0.9588,
-   0.8075
-  ]
+  "drawn": true
  },
  "term.0": {
   "src": "media/img/sci.waste.compost-and-disposal.L3/term.0.webp",
@@ -477,6 +410,10 @@
    0.9438,
    0.8012
   ]
+ },
+ "term.14": {
+  "src": "media/img/sci.waste.compost-and-disposal.L3/term.14.webp",
+  "drawn": true
  },
  "term.2": {
   "src": "media/img/sci.waste.compost-and-disposal.L3/term.2.webp",
@@ -553,5 +490,17 @@
   "src": "media/img/sci.waste.compost-and-disposal.L3/term.9.webp",
   "credit": "R K, CC BY, via iNaturalist",
   "ar": 0.562
+ },
+ "ws.ws-challenge.11": {
+  "src": "media/img/sci.waste.compost-and-disposal.L3/ws.ws-challenge.11.webp",
+  "drawn": true
+ },
+ "ws.ws-core.8": {
+  "src": "media/img/sci.waste.compost-and-disposal.L3/ws.ws-core.8.webp",
+  "drawn": true
+ },
+ "ws.ws-stretch.5": {
+  "src": "media/img/sci.waste.compost-and-disposal.L3/ws.ws-stretch.5.webp",
+  "drawn": true
  }
 }

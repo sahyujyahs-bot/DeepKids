@@ -3,352 +3,632 @@
  "title": "Finding food and staying alive: how animals hunt, graze and hide",
  "level": 3,
  "summary": {
-  "text": "Why do cows and elephants spend most of the day eating? In this lesson you will cut paper caterpillars to test which ones a hunter misses, hide a paper animal at home, and play a game of hunt, graze or hide.",
+  "text": "Why does a cow eat almost all day, when a tiger can eat once and then rest for days? You will cut paper caterpillars and hunt them like a hungry bird, hide a paper animal somewhere at home, and sort animals by how they find food and how they stay alive.",
   "art": "A sunny Indian forest meadow: a herd of spotted deer grazing under a tree full of grey langur monkeys, a tiger lying low in golden grass at the edge, and a brown nightjar sitting on dry leaves in the foreground."
  },
  "intro": {
-  "hook": "A moth lands on the trunk of a tree where hungry birds hunt all day. She does not rest at once. She walks a little and turns round, this way and that, and then she stops. After that she does not move at all until dark. Why does she turn about before she stops? And why does she keep so still all day?",
-  "again": "A moth turns about on a tree trunk before she rests, and then keeps still all day. Why does she turn about, and why does she keep so still?",
-  "answer": "A body is hidden only where her colour and pattern match the place she is in. The moth turns until her pattern lines up with the cracks in the bark. The same moth on a white wall would be easy to see. She keeps still because many hunters notice movement first, even when the colours match. Over many generations, prey who were easy to see were eaten more often, so colours that stay hidden became common.",
-  "text": "A bird hunts insects on a tree every day. The insects stay alive only if the bird misses them. In this lesson you find out how animals find their food: by grazing, browsing, chasing, waiting and trapping. You also find out how prey animals stay alive.",
-  "art": "A child kneeling over a newspaper spread on a floor, quickly picking up small white paper strips, while strips cut from newspaper lie unnoticed all around her hand."
+  "hook": "A moth lands on the trunk of a tree where birds hunt for insects all day long. She doesn't settle where she landed. She walks a little, turns her body this way and that, and only then does she stop, and after that she doesn't move until it gets dark. Why does she turn about before she stops? And why does she keep so still all day?",
+  "again": "A moth walks and turns on a tree trunk before she rests, and then she keeps still all day. Why does she turn about, and why does she keep so still?",
+  "answer": "The moth is hard to see only when her colours and lines match the bark she is sitting on. So she walks and turns until the lines on her wings run the same way as the cracks in the bark. On a white wall, the same moth would be easy to find. Then she keeps still, because birds notice something that moves very quickly, even when the colours match.",
+  "text": "Every animal has to eat, and most animals also have to take care that nobody eats them. In this lesson you find out how animals get their food, by grazing, browsing, chasing, waiting and building traps, and what the animals who are hunted do to stay alive.",
+  "art": "A child kneeling over a newspaper spread on a floor, quickly picking up small white paper strips, while strips cut from newspaper lie unnoticed all around her hand.",
+  "hook_art": "A grey-brown striped moth sitting across the cracks of a tree trunk, just after landing.",
+  "pics": []
  },
  "outcomes": [
-  "I can explain what foraging means, and name ways animals get food: grazing, browsing, hunting, scavenging and filtering.",
-  "I can describe three ways predators hunt, which are chasing, waiting in ambush and setting a trap, with an Indian animal for each.",
-  "I can explain why plant eaters such as cows and elephants spend most of the day eating.",
-  "I can run a fair test with paper prey, and use my results to explain how camouflage works and why it depends on the background.",
-  "I can name ways prey animals stay alive: watching, keeping still, running, living in groups, alarm calls, shells and spines.",
-  "I can explain that hunters and their prey have shaped each other over a very long time, and say what scientists still do not know."
+  "I can explain what foraging is, and name ways animals get food: grazing, browsing, hunting, scavenging and filtering.",
+  "I can describe three ways of hunting (chasing, waiting in ambush and building a trap), with an animal for each.",
+  "I can explain why cows and elephants spend most of the day eating.",
+  "I can use my paper caterpillar test to explain why camouflage works in one place and not in another.",
+  "I can name ways animals stay alive when they are hunted: watching, keeping still, running, living in groups, alarm calls, shells and spines.",
+  "I can explain how hunters and the animals they hunt have changed each other over a very long time.",
+  "I can name one thing scientists still do not know about hunters and the animals they hunt."
  ],
  "cards_mins": 15,
  "terms": [
   {
    "term": "Forage",
-   "meaning": "To forage is to search for food and get it, by finding, collecting or catching it. Every animal forages in their own way.",
-   "example": "A myna walking across a lawn and pecking at insects in the grass is foraging.",
+   "meaning": "To forage is to look for food and get hold of it, by finding, picking or catching it. Every animal does it in some way.",
+   "example": "A myna walking across the grass and pecking up insects is foraging.",
    "art": "A myna bird walking on short grass with an insect in her yellow beak."
   },
   {
    "term": "Predator",
-   "meaning": "A predator is an animal who hunts and eats other animals.",
-   "example": "A pond heron standing in a paddy field is a predator of small fish and frogs.",
+   "meaning": "A predator is an animal who hunts other animals and eats them.",
+   "example": "A tiger is a predator of deer. A house gecko is a predator too, of the insects on your wall.",
    "art": "A brown pond heron standing in shallow water in a paddy field, neck pulled in, watching the water."
   },
   {
    "term": "Prey",
    "meaning": "Prey are the animals that a predator hunts and eats.",
-   "example": "Moths and mosquitoes are prey for the house gecko on your wall.",
+   "example": "This gecko has caught a dragonfly. The gecko is the predator, and the dragonfly is the prey.",
    "art": "A house gecko on a wall beside a tube light, a moth fluttering close by."
   },
   {
    "term": "Herbivore",
-   "meaning": "A herbivore is an animal who eats only plants.",
-   "example": "Cows, goats, elephants and spotted deer are herbivores.",
+   "meaning": "A herbivore is an animal who eats plants.",
+   "example": "Elephants, cows, goats and deer are herbivores.",
    "art": "A cow, a goat and an elephant, each eating a different plant."
   },
   {
    "term": "Carnivore",
-   "meaning": "A carnivore is an animal who eats mainly other animals.",
-   "example": "Tigers, spiders, frogs and kingfishers are carnivores.",
+   "meaning": "A carnivore is an animal who eats mostly other animals.",
+   "example": "A kingfisher is a carnivore, because she eats fish, insects, frogs and lizards. Tigers and spiders are carnivores too.",
    "art": "A kingfisher on a wire with a small silver fish in her beak."
   },
   {
    "term": "Omnivore",
    "meaning": "An omnivore is an animal who eats both plants and animals.",
-   "example": "Crows eat grain, fruit, insects and leftovers. Most humans are omnivores too.",
+   "example": "A crow eats grain, fruit, insects and our leftovers. Most humans are omnivores too.",
    "art": "A crow on a wall pecking at a bowl with rice, a piece of banana and a beetle beside it."
   },
   {
    "term": "Scavenger",
-   "meaning": "A scavenger eats animals that are already dead, or food that others have left behind.",
-   "example": "Vultures and crows are scavengers. They clear away dead animals.",
+   "meaning": "A scavenger is an animal who eats animals that are already dead, or food that others have left.",
+   "example": "An Egyptian vulture, like this one, eats animals who have died. Crows and kites scavenge too.",
    "art": "Three vultures standing around a dead animal in a dry field."
   },
   {
    "term": "Graze",
-   "meaning": "To graze is to eat grass or other low plants, bite after bite, while moving slowly along.",
-   "example": "Buffaloes eating grass on the bank of a canal near Thanjavur are grazing.",
+   "meaning": "To graze is to eat grass and other low plants, bite after bite, moving slowly along.",
+   "example": "Cows eating grass in a meadow are grazing.",
    "art": "Two water buffaloes with their heads down, grazing on a green canal bank."
   },
   {
    "term": "Browse",
-   "meaning": "To browse is to eat leaves, shoots and twigs from bushes and trees.",
-   "example": "A goat standing on her back legs to reach the leaves of a bush is browsing.",
+   "meaning": "To browse is to eat leaves, soft new stems and twigs from bushes and trees.",
+   "example": "This goat is browsing. She has climbed on a rock to reach the leaves of a bush.",
    "art": "A goat standing on her back legs, front hooves on a branch, nibbling leaves."
   },
   {
    "term": "Ambush",
-   "meaning": "An ambush is a hunt in which the predator waits, still and hidden, and attacks when the prey comes close.",
-   "example": "A mugger crocodile lying still in a river, with only her eyes above the water, is waiting in ambush.",
+   "meaning": "In an ambush, the predator waits, still and hidden, and attacks when the prey comes close.",
+   "example": "This mugger crocodile is resting in the sun. When she hunts, she lies still in the water with little more than her eyes and nose showing, and waits for an animal to come and drink.",
    "art": "Two crocodile eyes and a nose just above the surface of a brown river, a deer drinking at the bank."
   },
   {
    "term": "Camouflage",
-   "meaning": "Camouflage is colour, pattern or shape that makes a body hard to see against the place where they are.",
-   "example": "An oakleaf butterfly with her wings closed looks just like a dry brown leaf.",
+   "meaning": "Camouflage is a colour, pattern or shape that makes an animal hard to see in the place where they are.",
+   "example": "A leaf insect has the colour and the shape of a leaf, so she is hard to find among real leaves.",
    "art": "An oakleaf butterfly with closed wings among real dry leaves on a twig, hard to tell apart."
   },
   {
    "term": "Countershading",
-   "meaning": "Countershading means being darker on the back and paler on the belly. Sunlight shines from above, so a plain back is bright and a plain belly is in shadow. A dark back makes the bright light look weaker. A pale belly makes the shadow look weaker. The back and the belly end up the same shade, so the body looks flat and is harder to see.",
-   "example": "A mackerel, called bangda in many Indian markets, is dark blue on top and silvery white underneath.",
+   "meaning": "Countershading means being darker on the back and paler on the belly. It helps an animal hide, and you can find out why in Shadow Belly, with two paper tubes and a light.",
+   "example": "A mackerel, called bangda in many Indian markets, is dark on top and silvery white underneath.",
    "art": "A mackerel fish seen from the side, dark blue-green back and silver-white belly."
   },
   {
    "term": "Alarm call",
-   "meaning": "An alarm call is a sound an animal makes when they spot danger. Others who hear it look up, run or hide.",
-   "example": "When crows spot a cat, they caw loudly again and again, and more crows fly in.",
+   "meaning": "An alarm call is a sound an animal makes when they notice danger. Others who hear it look up, run or hide.",
+   "example": "When a langur in a tree sees a leopard, the langur barks, and the whole troop climbs higher.",
    "art": "Several crows on a wall cawing with beaks open, a cat below looking up at them."
   },
   {
    "term": "Herd",
-   "meaning": "A herd is a big group of animals, such as deer or cattle, who feed and move together. A group of birds is a flock, and a group of fish is a school.",
-   "example": "Spotted deer, called chital, graze in herds in Bandipur and Kanha.",
+   "meaning": "A herd is a group of animals, such as elephants, deer or cattle, who feed and move together. For birds we say a flock, and for fish a school.",
+   "example": "These elephants walk and feed together as a herd, with the little ones close to the grown-ups.",
    "art": "A herd of spotted deer grazing in a meadow, two of them with heads raised, looking around."
   },
   {
    "term": "Chewing the cud",
-   "meaning": "Cows, buffaloes, goats and deer swallow their food quickly, then later bring it back up into the mouth and chew it again. This is called chewing the cud.",
-   "example": "A cow lying on the road, chewing slowly with no food in front of her, is chewing the cud.",
+   "meaning": "Cows, buffaloes, goats and deer swallow their food quickly. Later they bring it back up into the mouth and chew it again, and this is called chewing the cud.",
+   "example": "A cow who is lying down and chewing, with no food in front of her, is chewing the cud.",
    "art": "A cow lying down on a quiet street, eyes half closed, jaw moving."
   }
  ],
  "explanations": [
   {
-   "concept": "What foraging is",
+   "concept": "Foraging: looking for food and getting it",
    "status": "defined",
-   "definition": "Foraging is searching for food and getting it: finding it, catching or collecting it, and eating it.",
-   "description": "Every animal forages, from an ant to an elephant. Humans are animals, and we forage too. For most of human history, people gathered fruit, seeds and roots, fished and hunted. Many people still pick wild greens, fish and collect honey. Foraging always costs something. It takes time and energy, and it can be dangerous, because a hungry animal out in the open may be seen by a predator. So every forager balances two needs: eat enough, and stay safe.",
+   "definition": "Foraging is looking for food and getting hold of it, by finding, picking or catching it.",
+   "description": "Think of how a squirrel gets her breakfast. Nobody puts it on a plate for her, so she has to go out, look for it, pick it up and eat it, and that is called foraging. An ant forages, an elephant forages, and so do we, because humans are animals too. For most of human history people gathered fruit, seeds and roots, and fished and hunted, and many people in India still pick wild greens, catch fish and collect honey.",
    "examples": [
-    "A purple sunbird visits flower after flower, drinking nectar with a long, curved beak.",
-    "Flamingos in the Rann of Kutch dip their heads upside down in shallow water and strain out tiny animals and plants with their beaks.",
-    "In the Nilgiris, Kurumba honey gatherers climb cliffs to collect honey from the nests of wild rock bees."
+    "A purple sunbird goes from flower to flower and drinks the sweet nectar with a long, curved beak.",
+    "Thousands of flamingos filter their food from the shallow, salty water of the Rann of Kutch in Gujarat.",
+    "In the Nilgiris, Kurumba honey gatherers climb down cliffs to collect honey from the nests of wild rock bees."
    ],
    "perspectives": [],
-   "art": "A wheel of foragers: a sunbird at a flower, a flamingo with her head upside down in water, a goat at a bush, a gecko at a tube light, and a woman gathering greens.",
-   "context": "This card says what foraging means. Every animal, including you, forages every day.",
-   "tier": "req"
+   "art": "A palm squirrel holding a piece of food in both hands and eating.",
+   "context": "This card says what foraging means, and what it costs an animal to get a meal.",
+   "tier": "req",
+   "more": [
+    "But does food cost anything when there is no shop? It does. Looking for food takes time, and it uses up energy, which is what the body needs to move, grow and keep warm. It can also be dangerous, because while the squirrel is out on the open ground, a cat or a kite may see her. So every animal has to manage two things together, eating enough and staying safe.",
+    "Animals get their food in many different ways. Some pick grass or leaves, some hunt, some eat what others leave behind, and some even use their mouth like a tea strainer. A flamingo does that. She dips her head upside down into shallow water, takes in a mouthful, and pushes the water out again through the edges of her beak. Tiny shrimps and tiny plants are too big to go through, so they stay inside and she swallows them. Getting food out of water like this is called filtering."
+   ],
+   "pics": [
+    {
+     "at": 2,
+     "art": "A flamingo's head upside down in shallow water, with arrows showing water going in and out, and small dots of food staying inside the beak.",
+     "caption": "The flamingo's head is upside down. Water goes out at the edges of her beak, and the food stays in."
+    }
+   ]
   },
   {
-   "concept": "Grazers and browsers eat for most of the day",
+   "concept": "Who eats what?",
    "status": "defined",
-   "definition": "Herbivores who eat grass are called grazers. Herbivores who eat the leaves and twigs of bushes and trees are called browsers.",
-   "description": "Grass and leaves are easy to find, but each mouthful gives little energy. They are also tough and slow to digest. So a plant eater must eat a lot, and spend much of the day eating. Cows, buffaloes, goats and deer have a stomach with four parts. Tiny living things called microbes live in it and help break down the tough plants. These animals swallow quickly while feeding. Later, while resting, they chew the cud, which grinds the food finer. Every moment spent with the head down to eat is a moment the animal cannot watch for danger. That is one reason grazers feed in herds.",
+   "definition": "A herbivore eats plants, a carnivore eats mostly other animals, and an omnivore eats both. A scavenger eats animals that are already dead, or food others have left.",
+   "description": "We have a word for animals by what they eat. A cow, a goat or an elephant eats plants, so each of them is a herbivore. A tiger, a spider or a kingfisher eats mostly other animals, and we call them carnivores. And what about a crow, who eats rice, figs, beetles and your leftover chapati? An animal who eats both plants and animals is an omnivore, and most humans are omnivores too.",
    "examples": [
-    "An adult Asian elephant feeds for most of the day and part of the night, and can eat well over 100 kilograms of plants in a day.",
-    "A goat browses on a thorny bush, picking the leaves out between the thorns with her lips.",
-    "Chital deer often feed under trees where grey langur monkeys are eating, and pick up the leaves and fruit the langurs drop."
+    "A crow carries a dry piece of chapati to a water tank and dips it in to make it soft.",
+    "A black kite swoops down for fish scraps at the markets in Chennai and Kolkata.",
+    "A jackal eats fruit, insects and what is left of animals that others have hunted."
    ],
    "perspectives": [],
-   "art": "An elephant pulling a bunch of grass with her trunk, and a sun moving across the sky above her from morning to night.",
-   "context": "This card explains why plant eaters such as cows and elephants spend so much of the day eating.",
-   "tier": "req"
+   "art": "A black kite flying with wings spread.",
+   "context": "This card gives the words for what an animal eats, and for the hunter and the hunted.",
+   "tier": "req",
+   "more": [
+    "When an animal hunts another animal, there are two more words we need. The hunter is called the predator, and the animal who is hunted is called the prey. The same animal can be both. A frog is the predator when she catches a fly, and she is the prey when a heron catches her.",
+    "Does everyone who eats meat have to hunt for it? No. A vulture flies high up, looks for an animal who has already died, and comes down to eat. An animal who does this, or who eats the food others have left, is a scavenger. The black kites you see circling over a fish market are scavenging when they pick up the scraps. Crows do it too, so a crow is an omnivore and a scavenger.",
+    "Scavengers do a very useful job for everyone else. A dead body that lies around starts to rot, and the germs in it can make other animals ill, but a group of vultures can finish most of a dead cow within hours."
+   ],
+   "pics": [
+    {
+     "at": 0,
+     "art": "Three plates under the heads of a cow, a tiger and a crow: grass for the cow, meat for the tiger, and both for the crow.",
+     "caption": "What goes on each plate decides the word we use."
+    }
+   ]
   },
   {
-   "concept": "Three ways to hunt: chase, ambush and trap",
+   "concept": "Why plant eaters eat for most of the day",
    "status": "defined",
-   "definition": "A predator who chases runs, flies or swims after prey. A predator in ambush waits, still and hidden, until prey comes close. A predator with a trap builds something that catches prey for them.",
-   "description": "Chasing uses a lot of energy, so chasers usually hunt in short bursts, or hunt together. Dholes, India's wild dogs, hunt in packs and chase deer for a long way. Ambush hunters save energy by waiting. A pond heron stands still in shallow water, then stabs at a fish. A tiger creeps close through tall grass, keeping low, and then rushes. Trappers build. A spider spins a sticky web and waits. An antlion larva, the young of a winged insect, digs a cone-shaped pit in dry dust and waits at the bottom for an ant to slip in. Most hunts fail. A tiger often has to try many times before she makes a kill.",
+   "definition": "Herbivores who eat grass are grazers. Herbivores who eat leaves and twigs from bushes and trees are browsers.",
+   "description": "A blackbuck or a cow eats grass with her head down near the ground, and that is called grazing. A goat likes the leaves and twigs of bushes, and eating those is called browsing. Some animals do both, and an elephant pulls up grass and also breaks branches off trees. Now, if you have watched a cow, you know that she hardly ever seems to stop. Why does she need so much?",
    "examples": [
-    "A house gecko waits beside a tube light, where moths and flies gather, then darts.",
-    "Dragonflies catch other insects in the air. In one study, some dragonflies caught their prey in more than 9 out of every 10 tries.",
-    "Banded archerfish in the mangroves of the Sundarbans spit a jet of water to knock insects off leaves into the water."
+    "A goat picks the leaves out from between the thorns of a bush with her lips.",
+    "Chital (spotted deer) often feed under trees where langur monkeys are eating, and pick up the leaves and fruit the langurs drop.",
+    "In the Graze or Hunt race, you picked up many tiny rice grains but only a few big beans."
    ],
    "perspectives": [],
-   "art": "Three small pictures side by side: a pack of dholes running after a deer; a tiger crouched low in grass; a spider waiting in the middle of a web.",
+   "art": "A male blackbuck walking in a field of grass.",
+   "context": "This card explains why a cow or an elephant spends so much of the day eating.",
+   "tier": "req",
+   "more": [
+    "It isn't that grass is hard to find, because it is all around her. The trouble is in the mouthful. A mouthful of fresh grass is mostly water and tough, stringy stuff, so there is only a little energy in it for her body to use. A mouthful of meat the same size has more, and it's easier to digest. (To digest is to break food down inside the body, so that the body can use it.) So a plant eater has to make up for it by eating many, many mouthfuls.",
+    "A big body needs more energy too. A grown-up Asian elephant eats for most of the day and for part of the night, and can eat more than 100 kilograms of plants in one day. That's about as much as four children of your age weigh together! A tiger, on the other hand, may eat so much from one big deer that she doesn't have to hunt again for some days.",
+    "All this eating brings a danger with it. When a deer has her head down in the grass, she can't see who is coming, and she has to put her head down again and again, all day."
+   ],
+   "pics": [
+    {
+     "at": 1,
+     "art": "Two mouthfuls of the same size, one of grass and one of meat, each with a bar beside it for the energy the body gets: a short bar for grass, a longer bar for meat.",
+     "caption": "The two mouthfuls are the same size. The yellow bars show which one gives the body more energy (a rough picture, not exact amounts)."
+    }
+   ]
+  },
+  {
+   "status": "defined",
+   "perspectives": [],
+   "concept": "Why does a cow chew when she isn't eating?",
+   "description": "You may have seen a cow lying by the road, chewing and chewing, with no grass anywhere near her. What is she chewing? It's the grass she ate this morning.",
+   "more": [
+    "Your stomach is one bag, but a cow's stomach has four parts. In the field she bites and swallows quickly, without chewing much, and the grass goes down into the first two parts. Microbes live there, which are living beings so tiny that you need a microscope to see them, and they begin to break down the tough grass. Later, when she is lying down somewhere, small lumps of this soft grass come back up into her mouth. That lump is called the cud, and now she chews it properly.",
+    "After that she swallows it again. The finely chewed grass goes on through the other two parts of her stomach, and her body can take much more out of it than before. Buffaloes, goats, sheep and deer do this too.",
+    "Doing it in two goes also helps a deer in the forest. She can fill up fast out in the open, where her head is down and she can't see well, and do the slow chewing later in a safer place with her head up."
+   ],
+   "examples": [
+    "A buffalo sitting in a pond, moving her jaw from side to side, is chewing the cud.",
+    "An elephant has one simple stomach and doesn't chew the cud. Her microbes live further along, in the intestines."
+   ],
+   "context": "This card is about cows, goats and deer, who chew their food twice.",
+   "tier": "opt",
+   "art": "A cow lying down.",
+   "pics": [
+    {
+     "at": 1,
+     "art": "A side view of a cow with the four parts of the stomach drawn inside. Arrow 1 goes from the mouth down to the first two parts, arrow 2 comes back up to the mouth, arrow 3 goes down to the last two parts.",
+     "caption": "The same grass goes down (1), comes back up to be chewed (2), and goes down again to the last two parts (3). The real parts are folded together more tightly than this."
+    }
+   ],
+   "definition": "Chewing the cud is bringing swallowed food back up into the mouth to chew it again."
+  },
+  {
+   "concept": "Three ways to hunt: chase, wait or build a trap",
+   "status": "defined",
+   "definition": "A chaser goes after the prey. A hunter in ambush waits, still and hidden, until the prey comes close. A trapper builds something that catches the prey.",
+   "description": "If you were a hunter, how would you get close to somebody who doesn't want to be caught? One way is to go after them. A dragonfly chases flies and mosquitoes through the air and catches them with her legs. Dholes, the wild dogs of India, run after a deer together, as a pack. Chasing takes a lot of energy, so if the prey gets away, the hunter has used up that energy and still has nothing to eat.",
+   "examples": [
+    "A house gecko waits beside a tube light, where moths and flies gather, and then darts at one.",
+    "A mugger crocodile lies in the water with little more than her eyes and nose showing, and waits for an animal who comes to drink.",
+    "A signature spider sits in the middle of her web and feels the threads shake when an insect is caught."
+   ],
+   "perspectives": [],
+   "art": "A green praying mantis on the ground with her front legs folded.",
    "context": "This card is about how predators catch their food. There are three main ways.",
-   "tier": "req"
-  },
-  {
-   "concept": "Scavengers and omnivores eat what they find",
-   "status": "defined",
-   "definition": "A scavenger eats animals that are already dead, or food others leave. An omnivore eats both plants and animals.",
-   "description": "Not every meat eater hunts. Vultures can spot a dead animal from high in the sky and clear the body away within hours. This stops the dead body rotting and spreading disease. Crows are both omnivores and scavengers. They eat grain, fruit, insects, eggs and leftovers. Because they eat so many kinds of food, crows do well almost anywhere, including in big cities. Humans are omnivores too.",
-   "examples": [
-    "A crow carries a piece of chapati to a water tank and dips it to soften it.",
-    "Kites circle over fish markets in Chennai and Kolkata, swooping down for scraps.",
-    "Jackals eat fruit, insects and the leftovers of other hunters' kills."
+   "tier": "req",
+   "more": [
+    "The second way is to let the prey come to you. A pond heron stands in shallow water without moving and waits until a fish swims close, and then shoots out that long beak and grabs the fish. The praying mantis in the photograph does the same with her folded front legs. This is called an ambush. Waiting uses very little energy, but the hunter has to stay hidden and may wait for a long time. A tiger mixes the two. She creeps closer and closer through the grass, keeping low, and only at the very end does she rush.",
+    "The third way is to build a trap. A spider makes a web with sticky threads, and when an insect flies into it, the insect is stuck. An antlion, who is the young of a flying insect, digs a pit in dry sand, sits buried at the bottom with jaws open, and waits for an ant to slip in. Building takes work at the beginning, but then the trap does the catching.",
+    "So do hunters get a meal every time? Not at all. Deer hear them, smell them or see them, and run, and most of a tiger's hunts end with no food."
    ],
-   "perspectives": [],
-   "art": "A kite swooping low over a busy fish market, a crow on the roof edge watching.",
-   "context": "This card is about animals who eat what they find, instead of hunting or grazing.",
-   "tier": "rec"
+   "pics": [
+    {
+     "at": 0,
+     "art": "A dragonfly flying after a small fly, with a dashed line showing the path of the chase.",
+     "caption": "Chasing: a dragonfly goes after a fly."
+    },
+    {
+     "at": 1,
+     "art": "A pond heron standing still in shallow water, looking at a fish who is swimming closer.",
+     "caption": "Ambush: the heron keeps still, and the fish swims closer."
+    },
+    {
+     "at": 2,
+     "art": "A spider sitting in the middle of a round web with a fly stuck near the edge.",
+     "caption": "Trap: the sticky web holds the fly until the spider comes."
+    }
+   ]
   },
   {
-   "concept": "Camouflage: a match between a body and a place",
-   "status": "defined",
-   "definition": "Camouflage is colour, pattern or shape that makes a body hard to see in the place where they are.",
-   "description": "Camouflage works only against the right background. A green leaf insect is hidden among green leaves, but easy to see on a white wall. The Paper Caterpillars experiment shows the same thing: newspaper strips are hard to find on a newspaper, but easy to find on a plain sheet. Many camouflaged animals also choose where to rest. Some moths land on bark, then walk and turn until their pattern lines up with the cracks in the bark. A team of scientists in South Korea filmed this in 2012. Stripes and spots break up the outline of a body, so a hunter's eye cannot easily find the edge. Countershading, a dark back and a pale belly, cancels the shadow under the body, so it looks flat.",
-   "examples": [
-    "Oakleaf butterflies in India's forests look like a dry leaf when their wings are closed, with a line like the middle vein of a leaf.",
-    "Ghost crabs on the beaches of Chennai and Puri are the colour of sand, and dash into their burrows when something comes near.",
-    "A jungle nightjar lays her eggs on bare ground and sits on them all day, her streaky brown feathers matching the dead leaves around her."
-   ],
-   "perspectives": [],
-   "art": "A grey moth on a tree trunk, half-hidden, next to the same moth on a white wall, where she is easy to see.",
-   "context": "This card explains camouflage, which you test in the Paper Caterpillars experiment. Hiding depends on the place as well as the body.",
-   "tier": "rec"
-  },
-  {
-   "concept": "What does a deer see when a tiger is near?",
    "status": "idea",
-   "description": "To us, a tiger is bright orange. But deer have eyes that see fewer colours than ours do. Scientists who studied deer eyes think that, to a deer, orange looks much like green. If they are right, a tiger in green grass is better hidden from a deer than from us. So camouflage depends on three things together: the body, the place, and the eyes that look. Many birds can also see ultraviolet light, which human eyes cannot see at all. A pattern that looks plain to us might stand out to a bird.",
-   "examples": [
-    "Bees see ultraviolet patterns on flowers that we cannot see.",
-    "A tiger's orange coat may look green to a deer in tall grass, but bright to a person in a jeep."
-   ],
    "perspectives": [],
-   "art": "The same tiger in grass drawn twice: on the left in bright orange as people see her, on the right in dull greens as a deer might see her.",
-   "context": "This card asks whether other animals see a hunter the way we do. Scientists have ideas, but nobody can look through a deer's eyes.",
-   "tier": "opt"
+   "concept": "How often does a hunt work?",
+   "description": "Films about tigers nearly always show the moment when the tiger catches somebody. So it's easy to think that she catches whoever she wants, every time. But what about the hunts that nobody puts in the film?",
+   "more": [
+    "George Schaller, an animal scientist, watched tigers and deer in the forest of Kanha in Madhya Pradesh in the 1960s. He thought that only about 1 hunt out of 20 worked there. Other people think it's more than that in other forests, maybe even 1 out of 2. Nobody has an exact number, because tigers mostly hunt in the dark and in thick grass and bushes, where it's very hard to count.",
+    "Not everyone misses so often. When scientists counted how often dragonflies catch a flying insect, some of them did it in more than 9 out of 10 tries. A dragonfly doesn't just follow the fly, she flies to the place where the fly is going to be, the way you run to where a ball will come down."
+   ],
+   "examples": [
+    "The banded archerfish, who lives among the mangrove trees of the Sundarbans, spits a jet of water at an insect on a leaf to knock the insect down.",
+    "A tiger who has been seen by the deer usually walks away, because they would all run before she could get close."
+   ],
+   "context": "This card is about how many hunts go wrong, and why that is hard to count.",
+   "tier": "opt",
+   "art": "A tiger leaping through dry grass.",
+   "pics": [
+    {
+     "at": 1,
+     "art": "Twenty squares in rows, one for each hunt. One square is filled and has a deer in it, the other nineteen are empty.",
+     "caption": "Each square is one hunt. If 1 hunt in 20 works, the tiger goes hungry after the other 19."
+    }
+   ]
   },
   {
-   "concept": "Staying alive: watch, keep still, run and stay together",
+   "concept": "Camouflage: hidden in one place, easy to see in another",
    "status": "defined",
-   "definition": "Prey animals stay alive by noticing danger early, keeping still, running away, living in groups, and carrying protection such as shells or spines.",
-   "description": "Many hunters notice movement first. So a prey animal who keeps still is harder to spot. The Still or Moving experiment shows this: a wriggling paper strip is spotted much sooner than a still one. Living in a group helps too. A herd or flock has many eyes, so someone spots the predator sooner, and each animal can spend more time eating. An alarm call warns everyone. Chital deer and langur monkeys listen to each other's alarm calls. Langurs sitting high in trees can see a tiger or leopard from far away, and chital have a sharp sense of smell. Some animals carry protection. A tortoise pulls into her shell, an Indian pangolin rolls into a ball of hard scales, and a porcupine raises and rattles sharp quills.",
+   "definition": "Camouflage is a colour, pattern or shape that makes an animal hard to see in the place where they are.",
+   "description": "In Paper Caterpillars you hunted strips of newspaper lying on a newspaper, and they were hard to find. Then you put the very same strips on a plain sheet, and there they were! The strips hadn't changed at all, only the place under them had. Animals hide in the same way, by looking like the place they are in, and this is called camouflage.",
    "examples": [
-    "In a study in England, a trained hawk caught fewer pigeons from big flocks than from small ones, because big flocks noticed the hawk and flew off sooner.",
-    "A chital who senses danger stamps a front foot, gives a sharp alarm call and raises her tail to show its white underside.",
-    "A frog in a pond freezes and stays very still when a heron's shadow passes."
+    "An oakleaf butterfly with her wings closed looks like a dry brown leaf, even with a line down the middle like the vein of a leaf.",
+    "Ghost crabs on the beaches of Chennai and Puri are the colour of the sand.",
+    "A jungle nightjar sits on her eggs on the bare ground all day, and her streaky brown feathers look like the dead leaves around her."
    ],
    "perspectives": [],
-   "art": "A flock of pigeons bursting up from a road all at once, a hawk shape high above them.",
-   "context": "This card is about how prey animals stay alive. Hiding is only one of their ways.",
-   "tier": "rec"
+   "art": "A speckled grey and white moth resting on grey concrete.",
+   "context": "This card explains camouflage, which you tested in the Paper Caterpillars experiment.",
+   "tier": "req",
+   "more": [
+    "Look at the moth in the drawing. On the bark, her brown colour and dark lines look like more bark, and a bird may fly past without noticing her. On a white wall, everyone can see her. So we can't really say that a moth has camouflage wherever she goes. She has it on this bark, or on that stone, where her body and the place match.",
+    "Does she know where to sit, then? Scientists in South Korea wanted to find out, so they let moths land on tree trunks and watched. Many of the moths didn't stay where they had landed. They walked about and turned, and then settled. The scientists took photographs of each moth before and after, and asked people to find the moth in them. The moths were harder to find after they had moved.",
+    "One thing that helps is the direction of the lines. The bark has long cracks, and the moth has lines on her wings. If her lines go across the cracks, you notice them, but if she turns so that her lines run along with the cracks, it's hard to tell which line is hers."
+   ],
+   "pics": [
+    {
+     "at": 1,
+     "art": "The same brown striped moth drawn twice: on a tree trunk, where she is hard to see, and on a white wall, where she is easy to see.",
+     "caption": "It is the same moth in both places. Can you find her on the bark?"
+    },
+    {
+     "at": 3,
+     "art": "Two pieces of bark with cracks going up and down. On the left the moth's wing lines go across the cracks, on the right she has turned and her lines go along with the cracks.",
+     "caption": "Left: her lines go across the cracks. Right: she has turned, and they run the same way as the cracks."
+    }
+   ]
   },
   {
-   "concept": "Hunters and prey shape each other",
    "status": "defined",
-   "definition": "Over a very long time, predators and prey change together. When prey get better at hiding or escaping, the predators who survive are the ones better at finding and catching them. Scientists sometimes call this an arms race.",
-   "description": "This happens over many, many generations, not in one animal's life. Prey who were easy to see were eaten more often, so fewer of them had young. Over thousands of generations, the colours that stay hidden became common. Hunters who could not find enough prey also had fewer young. A deer's sharp ears and fast legs, and a tiger's stripes and quiet paws, make sense only together. Hunting is very old. Jellyfish, corals and sea anemones belong to one of the oldest groups of animals known to hunt with venom. Their tentacles carry stinging cells that fire like tiny harpoons.",
-   "examples": [
-    "Bats hunt moths by listening for echoes. Some moths can hear a bat's calls and drop to the ground or fly in loops to escape.",
-    "A tiger's soft paw pads let her walk almost silently, and a deer's large ears can turn to catch tiny sounds."
-   ],
    "perspectives": [],
-   "art": "A long ribbon of time showing a tiger and a deer changing side by side over many generations, each one turned towards the other.",
-   "context": "This card explains how hunters and prey change each other, very slowly, over many generations.",
-   "tier": "rec"
+   "concept": "How can bold stripes hide anybody?",
+   "description": "A tiger has big black stripes, and you would think that they make her easier to see. But think of how you find a friend in a crowd. You look for the shape of their head and shoulders, the edge where your friend stops and the background starts. That edge is called an outline.",
+   "more": [
+    "Now look at the tiger among grass stems. Some stripes run right up to the edge of her body, and next to them are the dark gaps between the stems, so you can't easily say where the tiger stops and where the grass starts. Her outline is broken into pieces, and your eyes see some stripes and some grass but no tiger.",
+    "Spots can do the same. A leopard lying in a tree, with patches of sunlight and shadow falling through the leaves, is very hard to find."
+   ],
+   "examples": [
+    "A chital has white spots, which look like the little spots of sunlight on a forest floor.",
+    "Zebra stripes are a different story, and scientists still argue about them. Some tests show that they confuse biting flies, who then find it hard to land."
+   ],
+   "context": "This card is about stripes and spots, and how they can hide the edge of a body.",
+   "tier": "opt",
+   "art": "A tiger standing among grass.",
+   "pics": [
+    {
+     "at": 1,
+     "art": "The same animal shape twice among grass stems: on the left in plain orange with a clear edge, on the right with dark stripes that mix with the gaps between the stems.",
+     "caption": "The two bodies have the same shape and the same colour. Only the one on the right has stripes."
+    }
+   ],
+   "definition": "An outline is the edge where a body stops and the background starts. Stripes and spots can make this edge hard to see."
   },
   {
-   "concept": "Do animals think and feel while they hunt and hide?",
+   "status": "defined",
+   "perspectives": [],
+   "concept": "Why do so many fish have a dark back and a pale belly?",
+   "description": "If you go to a fish market and look at a mackerel (bangda), the back is dark and the belly is silvery white. Many deer, sharks and birds are coloured like that too. In Shadow Belly you lit two paper tubes from above, and the tube with the grey top looked flatter than the white one. What does a dark top do?",
+   "more": [
+    "The light outside comes from above, from the Sun and the sky. So if a fish was the same colour all over, her back would look bright and her belly would be in her own shadow. Your eyes use exactly this, bright on top and dark below, to tell that a thing is round and solid, like a ball.",
+    "Now paint the back dark and the belly pale. The light makes the dark back look lighter, and the shadow makes the pale belly look darker, so both end up nearly the same. The fish looks flat, and a flat grey patch in grey water is easy to miss. This is called countershading."
+   ],
+   "examples": [
+    "A chital is brown on the back and white on the belly.",
+    "When scientists put pastry caterpillars on branches, wild birds ate fewer of the ones with a dark back and a pale belly."
+   ],
+   "context": "This card explains the dark back and pale belly of many animals, which you can test in Shadow Belly.",
+   "tier": "opt",
+   "art": "Mackerel with dark backs and silvery bellies.",
+   "pics": [
+    {
+     "at": 2,
+     "art": "Three fish in a column. First: one colour all over, lit from above, bright back and dark belly. Second: painted dark on the back and pale on the belly, with no light. Third: the painted fish lit from above, nearly the same grey all over.",
+     "caption": "The light comes from above. In the last fish, the light and the paint cancel each other out."
+    }
+   ],
+   "definition": "Countershading is being darker on the back and paler on the belly."
+  },
+  {
+   "concept": "What colour is a tiger to a deer?",
+   "status": "idea",
+   "description": "To most of us a tiger is bright orange, and we wonder how anyone so orange can hide in green grass. But the tiger isn't hiding from us, she is hiding from the deer. Does a deer see what we see?",
+   "examples": [
+    "Bees see ultraviolet patterns on some flowers that look plain yellow to us.",
+    "A green parrot in a green tree is hard for us to find, but a hawk's eyes may pick out more than ours do."
+   ],
+   "perspectives": [],
+   "art": "A tiger and two cubs walking on a red forest track.",
+   "context": "This card asks whether a deer sees the tiger the way we do. Scientists can test eyes, but nobody can look through a deer's eyes.",
+   "tier": "opt",
+   "more": [
+    "At the back of your eye there are tiny parts that sense colour. Most people have three kinds of them, and a deer has only two. Scientists who have studied the eyes of deer think that, with these two kinds, orange and green look much alike. So to a deer, the tiger may be a greenish tiger in greenish grass. (Some people also have two kinds, and we say they are colour-blind. They may find red and green hard to tell apart.)",
+    "So for hiding we need three things: the body, the place, and the eyes that are looking. It works in the other direction too. Many birds can see ultraviolet, a kind of light that our eyes can't see at all, so an animal who looks plain to us may have a pattern for a bird."
+   ],
+   "pics": [
+    {
+     "at": 1,
+     "art": "A patch of striped tiger coat next to grass, drawn twice: orange beside green as most people see it, and yellow-green beside yellow-green as a deer may see it.",
+     "caption": "The stripes are the same. Left: as most people see them. Right: as scientists think a deer may see them."
+    }
+   ]
+  },
+  {
+   "concept": "Why do animals freeze?",
+   "status": "defined",
+   "definition": "To freeze is to stop moving completely. A still animal is harder to notice than one who moves.",
+   "description": "Have you seen a frog or a lizard go completely still when you come near? You would think they should run at once. But in Still or Moving, you found the wriggling strip much faster than the strip that lay still, although it was the same strip on the same newspaper. Eyes are very good at noticing anything that moves.",
+   "examples": [
+    "A baby chital lies still in the grass when the mother goes off to feed.",
+    "A moth on a tree trunk stays still until it gets dark and the birds have stopped hunting.",
+    "A house gecko freezes on the wall when you switch on the light."
+   ],
+   "perspectives": [],
+   "art": "A frog sitting still.",
+   "context": "This card explains why keeping still helps an animal stay hidden.",
+   "tier": "req",
+   "more": [
+    "Why is that? When you look at a place where nothing moves, everything stays where it was a moment ago. If just one thing changes its place, it's the only thing that is different, and your eyes go straight to it. This is true for your eyes, and also for a heron's or a cat's.",
+    "So if a frog has the colour of the pond plants and doesn't move, the heron may walk past. If the frog jumps too early, the heron knows where to look. But when the heron has already seen the frog and is coming, staying still doesn't help any more, and then it's better to jump."
+   ],
+   "pics": [
+    {
+     "at": 1,
+     "art": "Two pictures of the same pond plants, a moment ago and now. All the leaves are in the same place in both, but the frog has moved, and a ring is drawn around the frog.",
+     "caption": "A moment ago, and now. Only one thing has changed its place."
+    }
+   ]
+  },
+  {
+   "concept": "Many eyes: living in a group",
+   "status": "defined",
+   "definition": "Animals who live in a group share the work of watching for danger, and warn each other with alarm calls.",
+   "description": "Remember the deer with her head down in the grass, who can't see who is coming? If she is alone, she has to keep lifting her head to look around, and she gets less to eat. In a herd there are others who look up while she is eating, so each of them can look up less often, and still somebody notices the tiger early.",
+   "examples": [
+    "When crows see a cat, they caw again and again, and more crows come.",
+    "Small fish swim together in a school, and a bigger fish finds it hard to pick out one of them."
+   ],
+   "perspectives": [],
+   "art": "A flock of pigeons flying up from a road, with a hawk above them.",
+   "context": "This card explains how living together helps animals who are hunted.",
+   "tier": "req",
+   "more": [
+    "A scientist in England tested this with a trained hawk and wild pigeons. He let the hawk fly at pigeons who were alone, and at small and big flocks. The hawk caught fewer pigeons from the big flocks, because a big flock noticed the hawk from further away and flew off sooner.",
+    "When somebody notices danger, they often make a sound, and this is called an alarm call. A chital stamps a front foot and gives a sharp call, and the whole herd looks up. Animals of different kinds listen to each other as well. Langur monkeys sit high in the trees and can see a tiger or a leopard from far away, and the chital on the ground have a very good sense of smell. So when a langur barks, the chital stop eating, and when a chital calls, the langurs look down."
+   ],
+   "pics": [
+    {
+     "at": 0,
+     "art": "Top: one pigeon alone with head raised, and the grain in front not eaten. Below: a flock of six pigeons, one with head raised and five eating.",
+     "caption": "Alone, one bird has to do all the looking. In the flock, one looks up while the others eat."
+    }
+   ]
+  },
+  {
+   "concept": "If they are found: run, or carry protection",
+   "status": "defined",
+   "definition": "Armour is a hard covering, such as a shell or scales, that protects the soft body inside.",
+   "description": "What can an animal do once the hunter has seen them? Most of them run, fly or swim away as fast as they can. A chital runs, a pigeon takes off, and a ghost crab on the beach runs down into a burrow. Running works well if you noticed the danger early, and that's why watching is so important.",
+   "examples": [
+    "A star tortoise, who lives in dry parts of India, has a high, domed shell.",
+    "A snail pulls the whole soft body into the shell.",
+    "A skink (a shiny lizard) can drop the end of her tail. It wriggles on the ground while she runs off, and later a new one grows."
+   ],
+   "perspectives": [],
+   "art": "An Indian star tortoise with the head pulled back into the shell.",
+   "context": "This card is about running away, shells, scales and spines.",
+   "tier": "req",
+   "more": [
+    "But a tortoise can't run fast. She carries a hard shell instead, and when a jackal comes near, she pulls her head and legs inside. A shell like this is called armour, like the metal clothes that soldiers once wore. An Indian pangolin is covered in hard scales and rolls up into a ball, so that only scales are on the outside. Even a tiger finds it hard to open a rolled-up pangolin.",
+    "A porcupine has long, sharp spines called quills. She raises them and rattles them first, as a warning, and if the hunter still comes, she runs backwards into them. People say that she shoots her quills like arrows, but she can't do that. They come off when they stick in someone.",
+    "Hunters sometimes get hurt, too. So a warning can be good for both of them, because the hunter goes away with no quills in their face and the porcupine gets to walk on."
+   ],
+   "pics": [
+    {
+     "at": 1,
+     "art": "A tortoise with the head and legs pulled in, and a pangolin rolled up into a ball of scales.",
+     "caption": "A tortoise inside her shell, and a pangolin rolled into a ball."
+    },
+    {
+     "at": 2,
+     "art": "A porcupine with long black and white quills raised.",
+     "caption": "A porcupine with her quills raised."
+    }
+   ]
+  },
+  {
+   "concept": "How hunters and prey change each other",
+   "status": "defined",
+   "definition": "Over many generations, the animals who are hunted get better at staying alive, and their hunters get better at catching them. Scientists sometimes call this an arms race.",
+   "description": "How did the moth get wings that look like bark? She didn't choose them, and she can't paint them. She got her colours from her parents, and they got them from theirs, going back and back. Each of these steps, from parents to children, is called a generation. Your grandparents, your parents and you are three generations.",
+   "examples": [
+    "Bats find moths in the dark by calling and listening to the echo. Some moths can hear the calls, and they drop to the ground or fly in loops.",
+    "A deer can turn her large ears towards a small sound, without moving her head."
+   ],
+   "perspectives": [],
+   "art": "Tree bark with moths on it in three generations, with more brown moths each time.",
+   "context": "This card explains how hunters and the hunted have changed each other, very slowly.",
+   "tier": "req",
+   "more": [
+    "Now imagine a group of moths on a tree long ago, some of them pale and some of them brown like the bark. Birds come every day, and they find more of the pale ones, because those are easy to see. So more brown moths live long enough to lay eggs, and their young are mostly brown too. In the next generation there are more brown moths, and in the one after that, still more. No moth changed her own colour, but after many, many generations nearly all of them are brown.",
+    "And the birds? A bird with sharper eyes still finds some of the brown moths, so that bird has enough food for her chicks, and the chicks get her sharp eyes. So the birds change too. In the same way, deer with good ears and fast legs escaped from tigers more often, and tigers who were quieter and better hidden caught more deer. The tiger's soft paws make more sense when you know the deer's ears.",
+    "This has been going on for a very long time. Jellyfish, corals and sea anemones belong to one of the oldest groups of animals, and they already hunt with tiny stinging threads full of venom. (Venom is a poison that an animal puts into another one by stinging or biting.)"
+   ],
+   "pics": [
+    {
+     "at": 1,
+     "art": "Three pieces of bark side by side, each with eight moths. First: two brown, six pale. Second: four brown, four pale. Third: seven brown, one pale.",
+     "caption": "Brown moths are found less often, so there are more of them each time. (The numbers are made up, and it really takes far more than three steps.)"
+    }
+   ],
+   "fold": 3
+  },
+  {
+   "concept": "What does a hunted deer feel?",
    "status": "debated",
-   "description": "Hunters and prey make decisions all the time: where to look, when to strike, when to give up, where to rest. A spider who catches little often moves her web somewhere else. A moth turns on the bark until she is hidden. A tiger who has been seen walks away instead of wasting a chase. These are choices made by thinking, feeling beings. Some scientists call much of this automatic behaviour, shaped over many generations. Scientists still argue about what each animal feels.",
+   "description": "A deer hears a langur's alarm call and stops eating at once. She looks towards the trees, and her body gets ready to run. We know that the heart of a frightened animal beats faster, just like yours does when you get a fright. So is she afraid, in the way you are afraid?",
    "examples": [
-    "A house gecko picks the spot beside the tube light, where insects gather, and comes back to it night after night.",
-    "A chital who hears a langur's alarm call stops eating and looks towards the danger."
+    "A house gecko comes back to the same place beside the tube light, night after night.",
+    "A chital looks towards the langur's call before running, as if finding out where the danger is."
    ],
    "perspectives": [
     {
-     "who": "Many animal behaviour scientists",
-     "explanation": "Hunting and hiding are full of choices that change with the situation. Prey animals show fear in their bodies the way we do: their hearts race, and they freeze or run. It makes sense to say they think and feel."
+     "who": "Many scientists who study animals",
+     "explanation": "They feel. Their hearts race, they freeze or run, and they choose differently when things are different. All of this looks like our own fear and our own choices, and we are animals too, so it makes sense to think that other animals feel and think."
     },
     {
      "who": "Other scientists",
-     "explanation": "Much of hunting and hiding is behaviour an animal is born with, shaped over many generations. We should be careful not to assume an animal feels exactly what a human would feel in the same place."
+     "explanation": "We should be careful. Much of this is something the animals are born with, and it has been shaped over many generations. A deer may feel something, but we can't just say that it's the same as what a human would feel."
     }
    ],
-   "art": "A tiger lying in grass with a thought bubble showing a herd of deer, and a deer with raised head and a thought bubble showing the tall grass.",
+   "art": "A chital with head raised and ears turned forward.",
    "context": "This card asks what goes on inside a hunter and a hunted animal. Scientists do not all agree.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Scientists can measure how fast her heart beats, and they can watch what she does. But nobody has found a way to feel what she feels, so this is something we still don't know. We also don't know exactly what she sees, because we can test which colours her eyes sense, but we can't look out through them.",
+    "We can see that animals decide things. A spider who catches very little in one place often moves and builds her web somewhere else. A moth turns until she settles, and a tiger who has been seen gives up. What goes on inside them while they do it? Scientists don't all agree, and here are two of their views."
+   ],
+   "pics": [
+    {
+     "at": 1,
+     "art": "A chital with head raised. Labels on one side for what can be measured: the heart beats faster, the ears turn, the legs are ready. On the other side a question mark: what does she feel?",
+     "caption": "We can measure her heart and watch her ears. What she feels, nobody can measure yet."
+    }
+   ]
   }
  ],
  "agreed": [
   {
-   "text": "Every animal must find food, and most must also avoid being eaten. Different animals do this in very different ways.",
-   "evidence": "Scientists have watched how thousands of kinds of animals feed, in the wild and in zoos."
+   "text": "Every animal has to find food, and most animals also have to avoid being eaten. They do it in many different ways.",
+   "evidence": "Scientists have watched what thousands of kinds of animals eat and how they get it, both in the wild and in zoos."
   },
   {
-   "text": "Camouflage helps prey survive.",
-   "evidence": "In experiments, wild birds were given paper or pastry 'insects' of different colours. They ate fewer of the ones that matched the background. The Paper Caterpillars experiment shows the same thing with paper strips on a newspaper."
+   "text": "Camouflage helps animals who are hunted to stay alive.",
+   "evidence": "Scientists gave wild birds paper or pastry 'insects' of different colours. The birds ate fewer of the ones that matched the background."
   },
   {
-   "text": "Grass and leaves give less energy in each mouthful than meat does, so plant eaters spend more of their day eating.",
-   "evidence": "Scientists have timed how long animals feed, and measured the energy in their food."
+   "text": "A mouthful of grass or leaves gives less energy than a mouthful of meat, so plant eaters spend more of their day eating.",
+   "evidence": "Scientists have timed how long animals eat, and have measured how much energy there is in their food."
   },
   {
-   "text": "Living in a group helps prey notice predators sooner.",
-   "evidence": "In a study in England, a trained hawk caught fewer pigeons from big flocks than from small ones. Studies of many birds and deer found that animals in bigger groups each look up less, yet the group notices danger sooner."
+   "text": "Animals in a group notice a hunter sooner.",
+   "evidence": "In a study in England, a trained hawk caught fewer pigeons from big flocks than from small ones. Studies of many birds and deer found that in bigger groups each animal looks up less often, and the group still notices danger sooner."
   },
   {
-   "text": "Most hunts by tigers and lions end without a kill.",
-   "evidence": "People who have watched tigers and lions for years have counted many more failed hunts than successful ones."
+   "text": "Most hunts by tigers end without food.",
+   "evidence": "People who have spent years watching tigers have seen many more hunts go wrong than go right, though nobody has an exact count."
   }
  ],
  "challenging": [
   {
-   "claim": "A tiger can catch any animal she chooses.",
-   "who": "A very common idea",
-   "for": "Tigers are big, strong and fast, and they are top predators in Indian forests.",
-   "against": "Most of a tiger's hunts fail. Deer hear, smell or see her, and run. Once she has been seen, she usually gives up. A tiger may go several days without a kill.",
+   "claim": "A tiger can catch any animal she wants.",
+   "who": "Many people believe this",
+   "for": "Tigers are big, strong and fast, and in the forests of India hardly any other animal hunts them.",
+   "against": "Deer hear her, smell her or see her, and run. Once they have seen her she usually gives up, and she may go several days without food.",
    "status": "rejected",
-   "context": "This card is about a common idea: that big hunters always win."
+   "context": "This is something many people believe about big hunters. Is it true?"
   },
   {
-   "claim": "Prey animals are helpless.",
-   "who": "A common idea, from films that show only the kills",
-   "for": "Films and photos usually show the moment a hunter catches someone.",
-   "against": "Prey animals escape most attacks. They keep watch, give alarm calls, run, kick, hide, and live in groups. Films show the kills because they are rare and dramatic.",
+   "claim": "Animals who are hunted are helpless.",
+   "who": "Many people believe this, from watching films",
+   "for": "In films and photographs we usually see the moment when somebody gets caught.",
+   "against": "They escape most of the time. They watch, call, run, kick, hide and stay together. A film shows the catch because it's exciting to watch, and leaves out all the times when nothing was caught.",
    "status": "rejected",
-   "context": "This card is about the idea that prey animals cannot defend themselves."
+   "context": "This is about deer and other prey. Can they do anything about being hunted?"
   },
   {
-   "claim": "Chameleons change colour mainly to hide.",
-   "who": "A very common idea",
-   "for": "A resting chameleon's greens and browns do help them hide among leaves.",
-   "against": "Studies by Devi Stuart-Fox, a scientist in Australia, and her colleagues suggest that chameleons change colour most when signalling to other chameleons, for example in a contest or when courting. Temperature matters too.",
+   "claim": "Chameleons change colour mostly to hide.",
+   "who": "Many people believe this",
+   "for": "A chameleon who is resting is often green or brown, and that does help them hide among leaves.",
+   "against": "Devi Stuart-Fox, a scientist in Australia, and the people who worked with her found that chameleons change colour most when they show something to other chameleons, for example in a fight or when looking for a partner. They also turn darker or paler when they are cold or hot.",
    "status": "debated",
-   "context": "This card is about why chameleons change colour. The answer surprised many people."
+   "context": "This is about why chameleons change colour. Many people give the same answer."
   },
   {
    "claim": "Every colour on every animal is there to hide them.",
    "who": "Abbott Thayer, an American painter, in a book of 1909",
-   "for": "Many animals really are hidden by their colours. Thayer was right about countershading.",
-   "against": "Some colours are for showing off, such as a peacock's tail, or for warning that an animal tastes bad. A pink flamingo is not hidden against the sunset.",
+   "for": "Many animals really are hidden by their colours. The painter who said this had also found out something true, about dark backs and pale bellies.",
+   "against": "Some colours are there to be seen. A peacock shows his tail to peahens, and the bright colours of some insects and frogs warn others that they taste bad or are poisonous.",
    "status": "rejected",
-   "context": "This card is about a man who was right about one kind of camouflage, then went too far."
+   "context": "This is about a painter who was right about one thing, and then said it about everything."
   },
   {
    "claim": "Chimpanzees eat only plants.",
    "who": "What many scientists thought before 1960",
-   "for": "Chimpanzees eat mostly fruit and leaves.",
-   "against": "In 1960, Jane Goodall saw wild chimpanzees in Gombe, Tanzania, eating meat. Later she saw them hunt monkeys together. Our closest cousins are omnivores, like most humans.",
+   "for": "Chimpanzees do eat mostly fruit and leaves.",
+   "against": "In 1960 Jane Goodall saw wild chimpanzees in Gombe, in Tanzania, eating meat, and later she saw them hunt monkeys together. So our closest relatives among the animals are omnivores, like most of us.",
    "status": "rejected",
-   "context": "This card is about a mistake scientists made about our closest animal cousins."
+   "context": "This is about what many scientists believed about chimpanzees until somebody went and watched them for a long time."
   }
  ],
  "big_questions": [
   {
-   "q": "In the Paper Caterpillars experiment, the same newspaper strip was hard to find on newspaper but easy to find on plain paper. Does a strip hide because of the strip itself, or because of the place it is in?",
+   "q": "To us a tiger is orange, and to a deer she may look green. So what colour is the tiger really?",
    "kind": "deep",
-   "hint": "Did anything about the strip change when it moved from the newspaper to the plain sheet?"
+   "hint": "Is the colour in her fur, in the light that falls on her, or in the eyes that look at her?"
   },
   {
-   "q": "A deer may see a tiger's orange coat as green. Which is the real colour of the tiger: the one we see, or the one the deer sees?",
+   "q": "Is it wrong for a tiger to hunt a deer? And is it wrong to feel sad for the deer?",
+   "kind": "big",
+   "hint": "Think of what happens to the tiger's cubs if she never catches anybody."
+  },
+  {
+   "q": "How do people in a city forage? Is a market a bit like a forest for a hungry animal?",
+   "kind": "big",
+   "hint": "Think of how your family finds food, chooses it, pays for it, and keeps safe on the way."
+  },
+  {
+   "q": "A deer eats grass, and a tiger eats the deer. When the tiger dies, vultures, beetles and the soil are fed by her. Is there anyone who only eats, and is never food?",
+   "kind": "big",
+   "hint": "The soil feeds the grass, and who does the grass feed? Go round once and see where you come out."
+  },
+  {
+   "q": "Why is somebody who keeps still so much harder to see?",
    "kind": "deep",
-   "hint": "Is colour in the tiger's fur, in the light, or in the eyes? Could it be in all three together?"
+   "hint": "Play statues with someone. Which do your eyes notice first, the person who is standing or the one who wobbles?"
   },
   {
-   "q": "Why does keeping still make an animal so much harder to see?",
+   "q": "In Paper Caterpillars, the same strip was hard to find on a newspaper and easy to find on a plain sheet. So is the hiding something in the strip, or something in the place?",
    "kind": "deep",
-   "hint": "Think of the Still or Moving experiment, where one paper strip kept still and one wriggled. Which did your eyes notice first?"
-  },
-  {
-   "q": "Every eater is also food for someone. When a tiger dies, her body feeds vultures, beetles and the soil. Is anyone only an eater and never food?",
-   "kind": "big",
-   "hint": "The soil feeds the grass, and the grass feeds the deer. Who does the deer feed? And who feeds the soil?"
-  },
-  {
-   "q": "Is it wrong for a tiger to hunt a deer? Is it wrong to feel sad for the deer?",
-   "kind": "big",
-   "hint": "Think about what happens to the tiger's cubs if she never catches anything."
-  },
-  {
-   "q": "Humans are animals. How do people forage in a city? In what ways is a market like a forest for a hungry animal?",
-   "kind": "big",
-   "hint": "Think of how your family finds food, chooses it, and stays safe while doing it."
+   "hint": "Did the strip itself change when you moved it?"
   }
  ],
  "story": {
@@ -367,28 +647,28 @@
    "'I looked for something that did not belong,' said Meenakshi. 'Her eye was shiny. Leaves are not shiny.'",
    "Further on, the track opened into a grassy meadow near a waterhole. A herd of chital, the spotted deer, was grazing. Above them, in a big tree, a troop of grey langur monkeys sat eating leaves. Every now and then a langur dropped a leafy twig, and a deer nibbled it up.",
    "'Why do the deer stand under the monkeys?' Meenakshi asked.",
-   "'Watch how they eat,' said Lakshmi Chikkamma. 'Each deer takes a bite, chews, and lifts their head to look and listen. Then they bite again. Grass gives so little energy that they must eat for most of the day. But while a deer's head is down, they cannot see. So they eat together, and many eyes keep watch. The langurs sit high up, where they can see far. And the leaves they drop are a gift.'",
+   "'Watch how they eat,' said Lakshmi Chikkamma. 'Each deer takes a bite, chews, and lifts their head to look and listen. Then they bite again. Grass gives so little energy that they must eat for most of the day. But while a deer's head is down, they cannot see. So they eat together, and many eyes keep watch. The langurs sit high up, where they can see far. And the deer get to eat the leaves they drop.'",
    "Arun was counting. 'Twenty-two deer. Twenty-two times two is forty-four eyes. And the monkeys have more.'",
    "Suddenly a langur gave a loud, harsh bark. Then another. Every chital lifted their head at once. One stamped a front foot. A deer gave a high, sharp call, and white tails went up all over the herd.",
    "'Alarm calls,' whispered Lakshmi Chikkamma. 'The langurs have seen something. Now the deer are telling everyone, even the hunter, that they have seen her.' She switched off the engine. Nobody spoke.",
    "Arun stared at the tall golden grass at the edge of the meadow. 'There's nothing there,' he whispered.",
    "Meenakshi stared too. She tried her trick. What did not belong? Then she saw it. Two black stripes curved a little differently from the shadows of the grass stems. A round ear, with a white spot on the back, gave a flick. 'Tiger,' she breathed.",
-   "The tiger was lying flat, perhaps forty steps from the nearest deer. Her orange and black coat melted into the dry grass and the stripes of shadow between the stems. She must have been creeping closer for a long time. Now every deer was looking straight at her.",
-   "The tiger lifted her head and looked at the herd. The herd looked back. For a long moment, nothing moved. Then the tiger stood up, stretched, and walked slowly away into the trees.",
+   "The tiger was lying flat, perhaps forty steps from the nearest deer. Her orange coat looked like the dry grass, and her black stripes looked like the shadows between the stems. She must have been creeping closer for a long time. Now every deer was looking straight at her.",
+   "The tiger lifted her head and looked at the herd. The herd looked back. Nobody moved for a while, and then the tiger stood up, stretched, and walked slowly away into the trees.",
    "Arun let out his breath. 'She didn't even try! I thought tigers caught whatever they wanted.'",
-   "'Most of a tiger's hunts fail,' said Lakshmi Chikkamma. 'She has to get very close without being noticed, and then rush. Once the deer have seen her, a chase would only waste her energy. A good hunter knows when to stop. She will try again somewhere else, perhaps tonight.'",
+   "'Most of a tiger's hunts fail,' said Lakshmi Chikkamma. 'She has to get very close without being noticed, and then rush. Once the deer have seen her, a chase would only waste her energy. She will try again somewhere else, perhaps tonight.'",
    "'So the deer won,' said Arun.",
    "'Today,' said Lakshmi Chikkamma. 'Tomorrow the tiger may win. She has to eat too. If tigers never caught a deer, there would be no tigers. If tigers caught every deer, there would soon be no deer, and then no tigers either.'",
-   "On the way back they passed the nightjar again, still as a leaf. This time Arun saw her first. 'I looked for the eye,' he said proudly. 'Meenakshi taught me.'",
+   "On the way back they passed the nightjar again, sitting just where she had been. This time Arun saw her first. 'I looked for the eye,' he said proudly. 'Meenakshi taught me.'",
    "That night, at the forest quarters, a house gecko sat very still on the wall beside the tube light. A moth fluttered close. The gecko waited, and waited, and then darted. Meenakshi laughed. 'Look, Arun,' she said. 'A tiny tiger. She hunts by waiting too.'"
   ],
-  "epiphany": "For the parent: the nightjar and the tiger were both hidden by camouflage, because their colours and patterns matched the dry leaves and grass where they lay. Meenakshi found them by looking for what did not match: a shiny eye, a stripe curving the wrong way, an ear that moved. The chital graze for most of the day because grass gives little energy, so they eat in a herd, where many eyes keep watch, and they feed near langurs, who see far from the treetops. Once the alarm calls showed the tiger that she had been seen, her ambush could no longer work, so she gave up rather than waste energy on a chase. Most hunts fail. Tigers need deer to eat, but if tigers caught every deer, there would soon be no deer, and then no tigers either.",
+  "epiphany": "For the parent: the nightjar and the tiger were both hard to see because their colours and patterns matched the dry leaves and the grass they were lying in. Meenakshi found them by looking for what didn't match: a shiny eye, a stripe that curved the wrong way, an ear that moved. Grass gives little energy, so the chital have to eat for most of the day, and they do it in a herd where many eyes keep watch, near langurs who can see far from the trees. Once the alarm calls started, the tiger had lost her surprise, so she gave up and saved her energy. Tigers need deer to live, but if they caught every deer, soon there would be no deer and then no tigers.",
   "ask": [
    "How did the nightjar stay safe without a nest?",
-   "What trick did Meenakshi use to find the nightjar and the tiger?",
-   "Why did the chital graze under the langurs' tree?",
+   "What did Meenakshi look for, to find the nightjar and the tiger?",
+   "Why did the chital eat under the langurs' tree?",
    "Why did the tiger walk away without chasing the deer?",
-   "Arun knew a lot from films, but Meenakshi spotted the animals first. What did she do that he did not?"
+   "Arun knew a lot from films, but Meenakshi saw the animals first. What did she do that he didn't?"
   ],
   "art": [
    "A forest jeep stopped on a red mud track in a dry forest, a woman forest watcher at the wheel pointing at the ground, a girl and a boy leaning forward.",
@@ -2524,28 +2804,28 @@
  ],
  "open_questions": [
   {
-   "q": "Do prey animals feel fear the way we do?",
-   "why_open": "Their bodies react like ours: hearts race, and they freeze or run. But nobody can feel what another animal feels, so scientists still argue."
+   "q": "Do hunted animals feel fear the way we do?",
+   "why_open": "Their hearts beat faster, and they freeze or run, as we do. But nobody can feel what another animal feels, so scientists still argue about it."
   },
   {
-   "q": "How does a hunter decide when to give up?",
-   "why_open": "Hunters seem to weigh how close they are, how tired they are and whether they have been seen. How they put all this together is not fully known."
+   "q": "How does a hunter decide to give up?",
+   "why_open": "It seems to matter how close they are, how tired they are and whether they have been seen. How they put all this together, we don't know yet."
   },
   {
-   "q": "What does the world look like through a deer's eyes, or a bird's?",
-   "why_open": "Scientists can test which colours an eye can sense, but not what the animal experiences when they look."
+   "q": "What does the world look like to a deer, or to a bird?",
+   "why_open": "Scientists can test which colours an eye can sense. They can't test what it is like to be the animal who is looking."
   },
   {
-   "q": "How many animals hide in ways we cannot see?",
-   "why_open": "Some animals may hide or show patterns in ultraviolet light, or hide their smell. Humans cannot sense these, so many may still be undiscovered."
+   "q": "How many animals are hiding in ways we can't notice?",
+   "why_open": "Some animals may have patterns in ultraviolet light, or hide their smell. We can't see the one or smell the other, so there may be many we haven't found."
   },
   {
-   "q": "How did hunting first begin?",
-   "why_open": "The first hunters lived in the sea hundreds of millions of years ago and left few traces. Scientists piece the story together from fossils and from living animals such as jellyfish."
+   "q": "How did hunting begin?",
+   "why_open": "The first hunters lived in the sea, more than 500 million years ago, and left very few traces. Scientists try to work it out from fossils and from animals living today, such as jellyfish."
   },
   {
-   "q": "Does a camouflaged moth know that she is hidden?",
-   "why_open": "Some moths turn on bark until they are better hidden. Whether they know they are hidden, or simply settle when the bark feels right under their feet, is not known."
+   "q": "Does a hidden moth know that she is hidden?",
+   "why_open": "Some moths turn on the bark until they are harder to see. Maybe they know, or maybe they just stop when the bark feels right under their wings and feet."
   }
  ],
  "ask_kids": [
@@ -2838,12 +3118,12 @@
    "summary",
    "terms",
    "e1",
-   "explanations",
    "e2",
+   "a2",
+   "explanations",
    "g2",
    "videos",
    "ws-core",
-   "a2",
    "g1",
    "agreed",
    "challenging",
@@ -2902,23 +3182,23 @@
   ]
  },
  "roots": {
-  "context": "We have learned how animals find food, and how prey stay alive by watching, keeping still and hiding. Now we ask what hunting and hiding tell us about ourselves and the world.",
+  "context": "You have seen how animals find food, and how others stay alive by watching, keeping still and hiding. What does all this say about us, and about the world we live in?",
   "deep_truth": {
-   "truth": "In the Paper Caterpillars test, newspaper strips were hard to find on newspaper but easy to find on plain paper. The strips stayed exactly the same, and only the place under them changed. So hiding is a match between a body and a place. A moth hidden on bark is seen at once on a white wall.",
-   "habit": "We say an animal 'is camouflaged', as if hiding were a part of their body, like their legs. But the same body is hidden in one place and seen in another. Hiding belongs to the body and the place together, and to the eyes that look.",
-   "evidence": "In the Paper Caterpillars test, the hunter missed most newspaper strips on the newspaper, then caught most of them on the plain sheet. Nothing about the strips changed. Only the background did."
+   "truth": "A strip of newspaper is hard to find on a newspaper and easy to find on a plain sheet. Nothing about the strip has changed, so the hiding can't be something inside the strip. It needs the strip and the place together, and somebody's eyes that look. A moth on bark is the same. Put her on a white wall and everyone sees her.",
+   "habit": "We say that an animal 'is camouflaged', as if it was a part of their body, like their legs. But they can take their legs everywhere, and they can't take the hiding with them to a white wall.",
+   "evidence": "In the Paper Caterpillars test you missed most of the newspaper strips on the newspaper, and on the plain sheet you found them easily. They were the same strips, and only the background was different."
   },
   "three": {
-   "who_am_i": "You are an animal who forages too. Like a bird's, your eyes notice what moves and what does not match.",
-   "what_is_life": "Every living being needs food, and most animals must also avoid becoming food. Hunter and hunted each stay alive by noticing the other.",
-   "what_is_this_world": "In this world, how a thing looks depends on where it is and who is looking. A tiger we call orange may look green to a deer."
+   "who_am_i": "You are an animal who forages too. Your eyes notice whatever moves and whatever doesn't match, just like a bird's eyes do.",
+   "what_is_life": "Everyone alive needs food, and most animals also have to take care not to become food. The hunter and the hunted stay alive by noticing each other.",
+   "what_is_this_world": "How a thing looks depends on where it is and on who is looking. We call the tiger orange, and to a deer she may look green."
   },
-  "thread": "Sunlight feeds the grass, the grass feeds the chital, and the chital feed the tiger. Over millions of years, the tiger's stripes and quiet paws were shaped by the deer's sharp eyes and ears. The deer's watchfulness was shaped by the tiger. So you cannot explain a tiger without the deer, or a deer without the tiger. The same energy from sunlight passes from the grass to the deer to the tiger, and each animal's body was shaped by the others.",
+  "thread": "The grass grows with the energy of sunlight, the chital eat the grass, and the tiger eats the chital, so the tiger is running on sunlight too. And they have shaped each other. Tigers who were quiet and hard to see caught more deer, and deer who listened and watched well got away from tigers, and this went on for millions of years. So if you want to explain why a tiger has soft paws, you have to talk about the deer's ears, and if you want to explain the deer's ears, you have to talk about the tiger.",
   "teachings": [
    {
     "source": "Taittiriya Upanishad 3.10.6",
     "teaching": "The one who understands sings: I am food, I am food, I am food. I am the eater of food, I am the eater of food, I am the eater of food.",
-    "link": "Every forager in this lesson is both. The chital eat grass and are food for the tiger. When the tiger dies, her body feeds vultures, beetles and the soil, and the soil feeds the grass.",
+    "link": "Every forager in this lesson eats and is also food. The chital eat grass, and the tiger eats them. When the tiger dies, her body feeds vultures, beetles and the soil, and from the soil the grass grows.",
     "verse": [
      "अहमन्नमहमन्नमहमन्नम्",
      "अहमन्नादो३ऽहमन्नादो३ऽअहमन्नादः"
@@ -2928,7 +3208,7 @@
    {
     "source": "Thirukkural 490, in the chapter on knowing the right time",
     "teaching": "When the time is not right, wait, as still as the heron. When the time is right, strike, as surely as the heron strikes.",
-    "link": "This is hunting by ambush. The pond heron in the paddy field, the gecko by the tube light and the tiger in the grass all wait, still, and strike only when the prey comes close.",
+    "link": "This is hunting by ambush. The pond heron in the paddy field, the gecko by the tube light and the tiger in the grass all wait without moving, and strike only when the prey is close.",
     "verse": [
      "கொக்கொக்க கூம்பும் பருவத்து மற்றதன்",
      "குத்தொக்க சீர்த்த இடத்து."
@@ -2938,7 +3218,7 @@
    {
     "source": "Nagarjuna, Mulamadhyamakakarika 24.18",
     "teaching": "Whatever comes into being by depending on other things has no being of its own, apart from them.",
-    "link": "Being hidden depends on other things in the same way. It needs a body, a place and eyes that look, all together. Take away any one of them, and the hiding is gone.",
+    "link": "Hiding depends on other things in the same way. It needs a body, a place, and eyes that look. If you take away any one of them, there is no hiding left.",
     "verse": [
      "यः प्रतीत्यसमुत्पादः शून्यतां तां प्रचक्ष्महे",
      "सा प्रज्ञप्तिरुपादाय प्रतिपत् सैव मध्यमा"
@@ -2948,39 +3228,39 @@
   ],
   "science": [
    {
-    "text": "In experiments with wild birds and paper or pastry prey, prey who matched the background were eaten less often.",
+    "text": "Wild birds who were given paper or pastry prey ate fewer of the ones that matched the background.",
     "status": "settled"
    },
    {
-    "text": "What another animal sees and feels when they look at the world can be studied only from outside, by testing their eyes and watching what they do.",
+    "text": "What another animal sees and feels can be studied only from outside, by testing their eyes and watching what they do.",
     "status": "open"
    }
   ],
   "other_view": {
    "who": "Many biologists",
-   "view": "A moth's colour came about over many generations, because moths who were easier to see were eaten more often. That explains camouflage fully. It is a fact about bodies, backgrounds and hungry birds. It does not tell us anything deeper about how everything is connected."
+   "view": "A moth has her colour because, over many generations, the moths who were easy to see were eaten more often. That is a full explanation, with bodies, backgrounds and hungry birds. We don't need to take anything deeper from it about how everything is connected."
   },
   "practice": {
    "title": "Still as a heron",
    "mins": 3,
-   "say": "Let's stand still like a pond heron in a paddy field. Keep your arms by your sides and your feet together. Move nothing except your eyes. For one minute, notice everything in this room that moves. It might be a curtain, a fan, a fly or a shadow. When the minute is up, tell me what you noticed first. Was it something still, or something moving? Most people notice the moving thing first. Eyes notice movement before anything else, and that is why prey animals freeze.",
-   "kid": "Stand still like a heron. Move only your eyes. For one minute, watch what moves. A fan? A curtain? A fly? What did you notice first? Most people notice what moves. That is why prey animals freeze."
+   "say": "Let's stand like a pond heron in a paddy field, with our arms by our sides and our feet together, and move nothing except our eyes. We'll do it for one minute, and breathe as we always do. Look for anything in this room that moves, maybe a curtain, a fan, a fly or a shadow. When the minute is over, tell me what you noticed first.",
+   "kid": "Stand still like a heron for one minute, and breathe as you always do. Move only your eyes, and look for anything in the room that moves, like a fan, a curtain or a fly. What did you notice first?"
   },
   "ask": [
-   "When a moth rests on the wrong wall, is she still camouflaged?",
-   "A deer may see a tiger's orange as green. Whose colour is the true one?",
-   "The chital eat, and are eaten. Is anyone in the forest only an eater, and never food?",
-   "When you freeze in a game of statues, can people still see you? What does freezing stop them from noticing?"
+   "If a brown moth sits down on a white wall, does she still have camouflage?",
+   "A deer may see the tiger's orange as green. Who is seeing the right colour?",
+   "The chital eat, and they are eaten. Is there anyone in the forest who only eats and is never food?",
+   "When you freeze in a game of statues, people can still see you. So what does freezing change?"
   ],
   "art": "A pond heron standing still in a paddy field at dawn, a grey moth half-hidden on a tree trunk at the edge of the field, and faint shapes of a chital and a tiger reflected in the water."
  },
  "playtest": "Walked through every experiment, activity, game, project and challenge as a parent and child in a city flat. Fixed: one true-or-false answer marked False although its explanation said True; a porcupine card that said 'their' for one animal; the three video entries, now cleaned of internal notes (no video id could be checked from here, so each says what to look for and to preview it first); Freeze, Tiger! now says where the grass comes from and who wins, for two players and for four. Timings, fair tests, checks and step minutes agree, and the spine needs no living animals.",
  "how_we_found_out": {
-  "story": "Abbott Thayer was an American painter who loved birds. In the 1890s he noticed that many animals are darker on their backs and paler on their bellies. He worked out why. Light comes from the sky, so it brightens an animal's back and leaves the belly in shadow. A pale belly cancels that shadow, so the body looks flat and blends into the background. In 1896 he showed this to bird scientists with painted model birds. A model painted dark on top and pale below almost vanished. This is called countershading, and Thayer was right. But then he went too far. In a book he wrote with his son Gerald in 1909, he said that almost every colour on every animal is for hiding. He even said a flamingo's pink hides her against the sky at dawn or dusk. Other naturalists, including Theodore Roosevelt, said this was wrong, because some colours are for showing off or for warning. For about a hundred years, few people tested countershading with real hunters. Then Hannah Rowland and her team in Britain made small pastry caterpillars, coloured in different ways, and laid them on branches. Wild birds ate fewer of the countershaded ones.",
+  "story": "Abbott Thayer was an American painter who loved birds and looked at them very carefully. In the 1890s he noticed that many animals have a dark back and a pale belly, and as a painter he knew why this could matter. To make a ball look round in a painting, you paint the top light and the bottom dark, because light comes from above. So an animal with a dark top and a pale bottom is painted the other way, and should look flat.\n\nIn 1896 he showed this to bird scientists with model birds. The ones he had painted dark on top and pale below were very hard to see from a little way off. He was right, and today this is called countershading.\n\nBut then he went too far. In 1909 he and his son Gerald made a book that said almost every colour on every animal is for hiding. He even wrote that a flamingo is pink so that nobody sees her against a pink evening sky. Other people who knew animals well, such as Theodore Roosevelt, who had been the president of the United States, said that this couldn't be true.\n\nFor about a hundred years hardly anybody tested countershading on real hunters. Then Hannah Rowland and her team in Britain made small caterpillars out of pastry, coloured them in different ways and laid them on branches outdoors. The wild birds ate fewer of the ones with a dark back and a pale belly.",
   "who": "Abbott Thayer, an American painter, with his son Gerald Thayer, and later Hannah Rowland and her team in Britain",
   "when": "1896 (the painted model birds), 1909 (the Thayers' book), and the 2000s (the pastry caterpillar tests)",
-  "wrong_idea": "Abbott Thayer believed that almost every animal colour, even a flamingo's pink, is for hiding. Other naturalists showed that some colours are for showing off or warning. His idea of countershading was right, and a century later Hannah Rowland's tests with wild birds and pastry caterpillars showed that it really helps prey survive.",
-  "context": "Why are so many animals darker on their backs and paler on their bellies? This card tells the true story of a painter who worked out the answer, and of the scientists who tested his ideas later."
+  "wrong_idea": "Abbott Thayer believed that almost every colour on every animal is there for hiding, even the pink of a flamingo.",
+  "context": "Why do so many animals have a dark back and a pale belly? A painter found the answer, and it was about a hundred years before scientists tested it with wild birds."
  },
  "warm": {
   "words": [

@@ -1,13 +1,57 @@
 {
  "expl.0": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/expl.0.webp",
-  "drawn": true,
-  "ar": 1.331
+  "drawn": true
+ },
+ "expl.0.0": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L3/expl.0.0.webp",
+  "drawn": true
  },
  "expl.1": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/expl.1.webp",
   "credit": "Morten Ross, CC BY, via iNaturalist",
   "ar": 1.501
+ },
+ "expl.1.0": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L3/expl.1.0.webp",
+  "drawn": true
+ },
+ "expl.10": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L3/expl.10.webp",
+  "drawn": true
+ },
+ "expl.11": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L3/expl.11.webp",
+  "drawn": true
+ },
+ "expl.11.0": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L3/expl.11.0.webp",
+  "drawn": true
+ },
+ "expl.12": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L3/expl.12.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
+ },
+ "expl.13": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L3/expl.13.webp",
+  "drawn": true
+ },
+ "expl.14": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L3/expl.14.webp",
+  "drawn": true
+ },
+ "expl.14.0": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L3/expl.14.0.webp",
+  "drawn": true
+ },
+ "expl.15": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L3/expl.15.webp",
+  "drawn": true
+ },
+ "expl.15.0": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L3/expl.15.0.webp",
+  "drawn": true
  },
  "expl.2": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/expl.2.webp",
@@ -20,41 +64,67 @@
    0.4975
   ]
  },
+ "expl.2.0": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L3/expl.2.0.webp",
+  "drawn": true
+ },
+ "expl.2.1": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L3/expl.2.1.webp",
+  "drawn": true
+ },
  "expl.3": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/expl.3.webp",
-  "credit": "Firos AK, CC BY, via iNaturalist",
-  "ar": 1.331
+  "drawn": true
  },
  "expl.4": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/expl.4.webp",
-  "drawn": true,
-  "ar": 1.684,
-  "crop": [
-   0.0,
-   0.2097,
-   1.0,
-   0.7903
-  ]
+  "credit": "Firos AK, CC BY, via iNaturalist",
+  "ar": 1.331
+ },
+ "expl.4.0": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L3/expl.4.0.webp",
+  "drawn": true
  },
  "expl.5": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/expl.5.webp",
-  "drawn": true,
-  "ar": 1.331
+  "drawn": true
+ },
+ "expl.5.0": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L3/expl.5.0.webp",
+  "drawn": true
+ },
+ "expl.5.1": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L3/expl.5.1.webp",
+  "drawn": true
  },
  "expl.6": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/expl.6.webp",
-  "drawn": true,
-  "ar": 1.331
+  "drawn": true
+ },
+ "expl.6.0": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L3/expl.6.0.webp",
+  "drawn": true
+ },
+ "expl.6.1": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L3/expl.6.1.webp",
+  "drawn": true
  },
  "expl.7": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/expl.7.webp",
-  "credit": "Ramesh Shenai, CC BY, via iNaturalist",
-  "ar": 1.501
+  "drawn": true
  },
  "expl.8": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/expl.8.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L3/expl.9.webp",
+  "credit": "Ramesh Shenai, CC BY, via iNaturalist",
+  "ar": 1.501
+ },
+ "expl.9.0": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L3/expl.9.0.webp",
+  "drawn": true
  },
  "flow.a1": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/flow.a1.webp",
@@ -63,18 +133,15 @@
  },
  "flow.a2": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/flow.a2.webp",
-  "drawn": true,
-  "ar": 1.331
+  "drawn": true
  },
  "flow.a3": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/flow.a3.webp",
-  "drawn": true,
-  "ar": 1.331
+  "drawn": true
  },
  "flow.a4": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/flow.a4.webp",
-  "drawn": true,
-  "ar": 1.331
+  "drawn": true
  },
  "flow.a5": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/flow.a5.webp",
@@ -83,35 +150,23 @@
  },
  "flow.c1": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/flow.c1.webp",
-  "drawn": true,
-  "ar": 1.379,
-  "crop": [
-   0.045,
-   0.06,
-   0.91,
-   0.88
-  ]
+  "drawn": true
  },
  "flow.e1": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/flow.e1.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
  },
  "flow.e2": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/flow.e2.webp",
-  "drawn": true,
-  "ar": 1.591,
-  "crop": [
-   0.0375,
-   0.1575,
-   0.925,
-   0.5812
-  ]
+  "drawn": true
  },
  "flow.p1": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/flow.p1.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
+ },
+ "hook": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L3/hook.webp",
+  "drawn": true
  },
  "intro": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/intro.webp",
@@ -125,171 +180,111 @@
  },
  "setup.a1.0": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/setup.a1.0.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
  },
  "setup.a1.1": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/setup.a1.1.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
+ },
+ "setup.a1.2": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L3/setup.a1.2.webp",
+  "drawn": true
  },
  "setup.a2.0": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/setup.a2.0.webp",
-  "drawn": true,
-  "ar": 1.063,
-  "crop": [
-   0.0388,
-   0.0338,
-   0.9325,
-   0.8775
-  ]
+  "drawn": true
  },
  "setup.a2.1": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/setup.a2.1.webp",
-  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief",
-  "ar": 1.333
+  "drawn": true
+ },
+ "setup.a2.2": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L3/setup.a2.2.webp",
+  "drawn": true
  },
  "setup.a3.0": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/setup.a3.0.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
  },
  "setup.a3.1": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/setup.a3.1.webp",
-  "drawn": true,
-  "ar": 1.0,
-  "crop": [
-   0.0475,
-   0.0362,
-   0.905,
-   0.905
-  ]
+  "drawn": true
+ },
+ "setup.a3.2": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L3/setup.a3.2.webp",
+  "drawn": true
  },
  "setup.a4.0": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/setup.a4.0.webp",
-  "drawn": true,
-  "ar": 1.111,
-  "crop": [
-   0.0138,
-   0.0338,
-   0.9738,
-   0.8762
-  ]
+  "drawn": true
  },
  "setup.a4.1": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/setup.a4.1.webp",
-  "drawn": true,
-  "ar": 1.11,
-  "crop": [
-   0.0138,
-   0.0338,
-   0.9725,
-   0.8762
-  ]
+  "drawn": true
+ },
+ "setup.a4.2": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L3/setup.a4.2.webp",
+  "drawn": true
  },
  "setup.a5.0": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/setup.a5.0.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
  },
  "setup.a5.1": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/setup.a5.1.webp",
-  "drawn": true,
-  "ar": 0.813,
-  "crop": [
-   0.115,
-   0.0262,
-   0.77,
-   0.9475
-  ]
+  "drawn": true
  },
  "setup.c1.0": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/setup.c1.0.webp",
-  "drawn": true,
-  "ar": 1.45,
-  "crop": [
-   0.0,
-   0.3225,
-   0.9825,
-   0.6775
-  ]
+  "drawn": true
  },
  "setup.c1.1": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/setup.c1.1.webp",
-  "drawn": true,
-  "ar": 1.161,
-  "crop": [
-   0.0175,
-   0.17,
-   0.9638,
-   0.83
-  ]
+  "drawn": true
+ },
+ "setup.c1.2": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L3/setup.c1.2.webp",
+  "drawn": true
+ },
+ "setup.c1.3": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L3/setup.c1.3.webp",
+  "drawn": true
  },
  "setup.e1.0": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/setup.e1.0.webp",
-  "drawn": true,
-  "ar": 1.288,
-  "crop": [
-   0.0,
-   0.0,
-   1.0,
-   0.7762
-  ]
+  "drawn": true
  },
  "setup.e1.1": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/setup.e1.1.webp",
-  "drawn": true,
-  "ar": 1.024,
-  "crop": [
-   0.0512,
-   0.0812,
-   0.8988,
-   0.8775
-  ]
+  "drawn": true
  },
  "setup.e1.2": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/setup.e1.2.webp",
-  "drawn": true,
-  "ar": 1.047,
-  "crop": [
-   0.0175,
-   0.065,
-   0.9262,
-   0.885
-  ]
+  "drawn": true
+ },
+ "setup.e1.3": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L3/setup.e1.3.webp",
+  "drawn": true
+ },
+ "setup.e1.4": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L3/setup.e1.4.webp",
+  "drawn": true
  },
  "setup.e2.0": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/setup.e2.0.webp",
-  "drawn": true,
-  "ar": 1.11,
-  "crop": [
-   0.0588,
-   0.0825,
-   0.8825,
-   0.795
-  ]
+  "drawn": true
  },
  "setup.e2.1": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/setup.e2.1.webp",
-  "drawn": true,
-  "ar": 0.916,
-  "crop": [
-   0.03,
-   0.0362,
-   0.8725,
-   0.9525
-  ]
+  "drawn": true
  },
  "setup.e2.2": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/setup.e2.2.webp",
-  "drawn": true,
-  "ar": 0.95,
-  "crop": [
-   0.0388,
-   0.0275,
-   0.9212,
-   0.97
-  ]
+  "drawn": true
+ },
+ "setup.e2.3": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L3/setup.e2.3.webp",
+  "drawn": true
  },
  "setup.g1.0": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/setup.g1.0.webp",
@@ -301,37 +296,34 @@
   "drawn": true,
   "ar": 1.0
  },
+ "setup.g1.2": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L3/setup.g1.2.webp",
+  "drawn": true
+ },
  "setup.g2.0": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/setup.g2.0.webp",
-  "drawn": true,
-  "ar": 1.072,
-  "crop": [
-   0.015,
-   0.0475,
-   0.97,
-   0.905
-  ]
+  "drawn": true
  },
  "setup.g2.1": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/setup.g2.1.webp",
   "drawn": true,
   "ar": 1.0
  },
+ "setup.g2.2": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L3/setup.g2.2.webp",
+  "drawn": true
+ },
  "setup.p1.0": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/setup.p1.0.webp",
-  "drawn": true,
-  "ar": 0.94,
-  "crop": [
-   0.0738,
-   0.0362,
-   0.8662,
-   0.9212
-  ]
+  "drawn": true
  },
  "setup.p1.1": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/setup.p1.1.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
+ },
+ "setup.p1.2": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L3/setup.p1.2.webp",
+  "drawn": true
  },
  "story.0": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/story.0.webp",
@@ -401,13 +393,11 @@
  },
  "term.14": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/term.14.webp",
-  "drawn": true,
-  "ar": 1.331
+  "drawn": true
  },
  "term.2": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/term.2.webp",
-  "drawn": true,
-  "ar": 1.331
+  "drawn": true
  },
  "term.3": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/term.3.webp",
@@ -443,5 +433,13 @@
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/term.9.webp",
   "credit": "Sagnik Dutta Roy, CC BY, via iNaturalist",
   "ar": 1.331
+ },
+ "ws.ws-core.12": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L3/ws.ws-core.12.webp",
+  "drawn": true
+ },
+ "ws.ws-stretch.12": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L3/ws.ws-stretch.12.webp",
+  "drawn": true
  }
 }
