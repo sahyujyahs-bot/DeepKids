@@ -2680,14 +2680,14 @@
       {
        "f": "FOOLED: A light microscope, asked to show single atoms.",
        "img": {
-        "src": "media/cards/L5-finding-out-whats-inside-g1-0-c18.jpg",
+        "src": "media/cards/L5-finding-out-whats-inside-g1-0-c18b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.344,
+        "ar": 0.93,
         "crop": [
-         0.0229,
-         0.0139,
-         0.8146,
-         0.8083
+         0.1612,
+         0.0117,
+         0.6775,
+         0.9717
         ]
        }
       },

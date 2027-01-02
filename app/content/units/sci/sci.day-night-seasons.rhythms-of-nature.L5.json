@@ -1173,14 +1173,14 @@
        "f": "A four o'clock flower is open.",
        "b": "Active in: Day, Dusk",
        "img": {
-        "src": "media/cards/rhythms-of-nature-L5-g1-0-08.jpg",
+        "src": "media/cards/rhythms-of-nature-L5-g1-0-08b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.421,
+        "ar": 1.106,
         "crop": [
-         0.0612,
-         0.175,
-         0.86,
-         0.8067
+         0.15,
+         0.0583,
+         0.7812,
+         0.9417
         ]
        }
       },
@@ -1320,15 +1320,9 @@
        "f": "A gecko hunts insects by a lamp.",
        "b": "Active in: Night",
        "img": {
-        "src": "media/cards/rhythms-of-nature-L5-g1-0-19.jpg",
+        "src": "media/cards/rhythms-of-nature-L5-g1-0-19b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.498,
-        "crop": [
-         0.1038,
-         0.0433,
-         0.8275,
-         0.7367
-        ]
+        "ar": 1.333
        }
       },
       {

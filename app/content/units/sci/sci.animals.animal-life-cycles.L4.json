@@ -783,7 +783,7 @@
        "f": "A kangaroo joey is born.",
        "b": "Helpless. A joey is the size of a jelly bean and must crawl into her mother's pouch to grow.",
        "img": {
-        "src": "media/cards/animal-life-cycles-L4-g1-0-18.jpg",
+        "src": "media/cards/animal-life-cycles-L4-g1-0-18b.jpg",
         "credit": "drawn for DeepKids",
         "ar": 1.333
        }
@@ -796,14 +796,14 @@
        "f": "A crow chick hatches in a nest.",
        "b": "Helpless. She is naked and blind, and both parents bring food for weeks.",
        "img": {
-        "src": "media/cards/animal-life-cycles-L4-g1-0-20.jpg",
+        "src": "media/cards/animal-life-cycles-L4-g1-0-20b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.317,
+        "ar": 1.481,
         "crop": [
-         0.165,
-         0.3,
-         0.665,
-         0.6733
+         0.0,
+         0.1,
+         1.0,
+         0.9
         ]
        }
       },
@@ -824,9 +824,15 @@
        "f": "A swallow chick hatches in a mud nest.",
        "b": "Helpless. She is naked and blind, and both parents bring insects.",
        "img": {
-        "src": "media/cards/animal-life-cycles-L4-g1-0-23.jpg",
+        "src": "media/cards/animal-life-cycles-L4-g1-0-23b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.333
+        "ar": 1.1,
+        "crop": [
+         0.0,
+         0.0,
+         0.825,
+         1.0
+        ]
        }
       }
      ]

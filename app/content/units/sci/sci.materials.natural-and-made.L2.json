@@ -1154,14 +1154,14 @@
        "f": "A mango",
        "b": "Natural: stand up",
        "img": {
-        "src": "media/cards/natural-and-made-L2-g2-0-00.jpg",
+        "src": "media/cards/natural-and-made-L2-g2-0-00b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 0.877,
+        "ar": 0.967,
         "crop": [
-         0.2,
-         0.0,
-         0.6175,
-         0.9383
+         0.1762,
+         0.0533,
+         0.6587,
+         0.9083
         ]
        }
       },

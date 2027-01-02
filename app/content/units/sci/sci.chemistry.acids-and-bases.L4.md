@@ -1,9 +1,13 @@
 # The pH scale, stomach acid and antacids: why does the burning go away?
 `sci.chemistry.acids-and-bases.L4`
 
-**Summary.** Your stomach makes strong acid, so why does a spoonful of antacid stop the burning? In this lesson you will test which powder cancels the same acid with the fewest scoops, find out if fruit salt is an acid or a base, and place liquids on the pH ladder.
+**Summary.** Your stomach makes strong acid, so why does it only sometimes burn, and how does a small tablet stop the burning? In this lesson you will race four powders against a glass of pretend stomach acid. You will find out if fruit salt is an acid or a base, and place liquids on the pH ladder.
 
-**Intro.** *After a big wedding feast, a grown-up chews a white tablet, and the burning in their chest goes away within minutes. The burning is in the chest, but the tablet goes down into the stomach. So how did it stop the burn?* A burning in the chest after a meal is called heartburn. It has nothing to do with the heart. Acid from the stomach has splashed up into the food pipe, and the food pipe has no shield against it. A tablet that stops the burning must change that acid. In this lesson you make a glass of 'stomach acid' with vinegar and cabbage water. You also learn to read the pH scale with real numbers, and you find out why the stomach does not burn itself.
+**Intro.** *Your stomach makes a strong acid, and most days you feel nothing at all. But after a big wedding feast, a grown-up feels a burning in the chest. They chew a white tablet, and within minutes the burning is gone. Why did the acid burn this time, when most days it does not? And how did a small tablet stop it?* A burning in the chest after a meal is called heartburn. It has nothing to do with the heart. In this lesson you make a glass of 'stomach acid' with vinegar and cabbage water. You also learn to read the pH scale with real numbers, and you find out why the stomach does not burn itself.
+
+**The big question, asked again at the end.** Your stomach makes a strong acid, and most days you feel nothing. Why does it sometimes burn in the chest after a big meal? And how does a small white tablet stop the burning?
+
+**The idea a true answer holds (only IAm sees this).** The stomach makes strong acid on purpose, to kill germs and help break down food. The stomach wall is safe because a coat of mucus holds a base that neutralises the acid. The food pipe has no such coat, so acid that splashes up burns it. The tablet is an antacid, which is a base. It reacts with the acid and uses some of it up, but the stomach goes on making more.
 
 ## Learning outcomes
 0. I can read the pH scale from 0 to 14 and say whether a number means an acid, neutral or a base.
@@ -30,12 +34,27 @@
 - **Bicarbonate**: A gentle base, with the formula HCO3−. Cooking soda is sodium bicarbonate. Your own body also makes bicarbonate to protect the stomach wall and to neutralise acid after the stomach. *e.g.* Fruit salt such as Eno holds bicarbonate and a dry acid. It fizzes in water, because the two meet and react.
 - **Helicobacter pylori**: A spiral-shaped bacterium that lives in the stomachs of more than half of all people. Most of the time it does no harm. Sometimes it causes sore patches, called ulcers. *e.g.* Barry Marshall and Robin Warren showed in the 1980s that this bacterium causes most stomach ulcers.
 - **Ulcer**: A sore patch in the stomach wall or the first part of the small intestine, where the protective layer has worn away. *e.g.* Some painkillers, taken often on an empty stomach, can thin the mucus until an ulcer forms.
+- **Atom**: The smallest piece of an element. It has a middle called the nucleus, with electrons moving around it. *e.g.* One atom of hydrogen has 1 proton and 1 electron.
+- **Electron**: A tiny particle with a minus charge that moves around the middle of an atom. *e.g.* A chlorine atom has 17 electrons. An atom has as many electrons as protons.
+- **Shell**: A layer around an atom's middle where electrons are. The first shell holds 2 electrons, the second 8, and the third up to 8 in the first 20 elements. *e.g.* Oxygen has 8 electrons: 2 in the first shell and 6 in the second.
+- **Ion**: An atom or group of atoms that has gained or lost electrons, so it carries a charge. *e.g.* Chlorine gains 1 electron and becomes the chloride ion, Cl−. A hydrogen atom that loses its electron is a hydrogen ion, H+.
+- **Molecule**: Atoms joined by sharing electrons, so that they move as one piece. *e.g.* A water molecule is 1 oxygen and 2 hydrogens, sharing 2 pairs of electrons.
 
 ## Explanations
 ### pH counts hydrogen ions · *defined*
 **Definition:** pH is a number that tells how many free hydrogen ions a watery liquid holds. The more hydrogen ions, the lower the pH.
 
 pH is a number that tells how many free hydrogen ions a watery liquid holds. The more hydrogen ions, the lower the pH. Acids give out tiny charged particles of hydrogen when they dissolve in water. Those are hydrogen ions, and pH counts them. For example, hydrochloric acid does this: HCl + H2O → H3O+ + Cl−. The hydrogen ion rides on a water particle as H3O+, and the acid leaves behind chloride, Cl−. Even pure water has a very few hydrogen ions. About one water particle in every 550 million splits in two: 2 H2O ⇌ H3O+ + OH−. The two-way arrow ⇌ means the change runs both ways all the time. It makes one hydrogen ion and one partner particle called a hydroxide ion, OH−, always in equal numbers. So pure water is balanced, and its pH is 7. An acid adds hydrogen ions, so the pH falls below 7. A base takes hydrogen ions out of the water or adds hydroxide ions, so the pH rises above 7. Most everyday liquids lie between 0 and 14. Very strong acids go below 0, and very strong bases go above 14.
+
+Here is what is inside a particle first. Every atom has a middle called the nucleus. It holds protons, which carry a plus charge. Electrons, which carry a minus charge, move around it in layers called shells.
+
+An atom has as many electrons as protons, so the plus and minus cancel. The first shell holds 2 electrons. The second holds 8. The third holds up to 8 more in the first 20 elements. Electrons fill the inner shells first.
+
+A hydrogen atom has 1 proton and 1 electron. Take that electron away, and only the proton is left. That bare proton is the hydrogen ion, H+. It has no shell at all.
+
+An atom that gains an electron becomes a minus ion. Chlorine has room for 1 more, so it can take one and become chloride, Cl−. Its outer shell is then full with 8.
+
+Hydrochloric acid, HCl, is a hydrogen atom sharing one pair of electrons with chlorine. In water, the hydrogen leaves as an ion and does not take the shared electron. The chlorine keeps it and becomes Cl−. The ion lands on a water particle, and together they are H3O+.
 - e.g. Lemon juice has a pH of about 2. It holds a great many hydrogen ions.
 - e.g. Pure water has a pH of 7. Its hydrogen ions and hydroxide ions are equal in number.
 - e.g. Soapy water has a pH of about 9 or 10. It holds very few hydrogen ions and many hydroxide ions.
@@ -50,6 +69,8 @@ On a ruler, every step is the same size. The pH scale is different. Each step mu
 **Definition:** An indicator is a dye whose colour changes with the number of hydrogen ions around it.
 
 A dye particle is made of atoms joined in a shape. When hydrogen ions attach to it, or leave it, the shape changes a little: HIn ⇌ H+ + In−. Here HIn is the dye with its hydrogen ion on, and In− is the dye with it off. A different shape soaks up different colours of light, so we see a different colour. Red cabbage holds a dye called anthocyanin. It is red at pH 1 to 3, purple near pH 6 to 7, blue near pH 8 to 9, green near pH 10 to 12, and yellow above that. Litmus, a dye from lichens, is red in acids and blue in bases. Turmeric is yellow in acids and turns red in bases. That is why kumkum, which is made from turmeric and lime, is red. Universal indicator is a mixture of several dyes, so it gives a different colour at almost every number. Cabbage colours are only rough. They change with the cabbage, the water and the light.
+
+A dye particle is far too big to draw atom by atom here, so we call it HIn. The picture below is the change of its hydrogen ion, H+, going on and coming off.
 - e.g. Red cabbage water turns pink in vinegar and green in washing powder water.
 - e.g. Turmeric water turns red when a pinch of cooking soda is stirred in.
 - e.g. Butterfly pea flower tea is blue, turns purple in lemon juice and turns green in soapy water.
@@ -57,6 +78,8 @@ A dye particle is made of atoms joined in a shape. When hydrogen ions attach to 
 **Definition:** A pH strip gives a number by matching its colour to a chart. A pH meter gives a number by measuring a tiny electric voltage.
 
 pH paper is a strip soaked in several indicators. You dip it, wait a few seconds, and match its colour to the chart on the pack. Most strips read whole numbers, so they are right to within about one step. A step is ten times, so even that is a very useful reading. A pH meter has a thin glass bulb on a probe. The glass makes a tiny voltage that changes with the number of hydrogen ions in the liquid it is dipped in. The meter turns the voltage into a number, and a good one reads to one hundredth of a step. A dark or coloured liquid can hide a strip's colour, and a dirty probe gives a wrong number. So scientists measure again, rinse between samples, and say how sure they are.
+
+The drop in the open glass comes from carbon dioxide, CO2. It is one carbon atom sharing two pairs of electrons with each of two oxygen atoms. In water, a little of it makes a hydrogen ion and a bicarbonate ion.
 - e.g. A strip dipped in lemon juice turns red-orange and reads about 2.
 - e.g. A school pH meter reads a glass of plain water at 7.1 and a glass of left-open water at 6.4. The open glass is lower because carbon dioxide from the air dissolves in it: CO2 + H2O ⇌ H+ + HCO3−.
 - e.g. Cabbage water can tell pink from purple from green, but it cannot tell pH 4 from pH 5.
@@ -64,6 +87,8 @@ pH paper is a strip soaked in several indicators. You dip it, wait a few seconds
 **Definition:** Stomach acid is hydrochloric acid, which cells in the stomach wall make and pour into the stomach.
 
 Cells in the wall of your stomach pump hydrogen ions and chloride ions into the stomach, so it holds hydrochloric acid: HCl + H2O → H3O+ + Cl−. On an empty stomach the pH is about 1 to 2. While food is inside, the pH rises for a while, and then the stomach makes more. The acid does three jobs. It kills many germs that arrive on food. It unfolds the long protein chains in dal, egg and paneer, so they can be cut. And it wakes up pepsin, an enzyme that the stomach makes in a sleeping form. Pepsin cuts protein into smaller pieces. The stomach can start making acid before the food even arrives. The sight and smell of a hot sambar are enough.
+
+The stomach wall pumps out hydrogen ions and chloride ions. Together they are hydrochloric acid in water. Chloride is a chlorine atom with one extra electron, and a hydrogen ion is a hydrogen atom with its electron gone.
 - e.g. Pepsin works best at about pH 2. In plain water, pepsin hardly works at all.
 - e.g. People with too little stomach acid get some infections of the gut more easily.
 - e.g. The sight and smell of food can start the stomach making acid, a few minutes before the first bite.
@@ -71,6 +96,8 @@ Cells in the wall of your stomach pump hydrogen ions and chloride ions into the 
 **Definition:** The stomach wall is protected by a coat of mucus that holds a base, and by cells that are replaced every few days.
 
 The stomach wall has three defences. First, a thick coat of mucus covers the wall, like a wet gel. Second, the mucus traps bicarbonate, which is a base. The middle of the stomach is at about pH 2, but the layer touching the wall is close to pH 7. The acid is neutralised on its way through the coat: HCO3− + H3O+ → 2 H2O + CO2. The bicarbonate takes the hydrogen ions, and they end up as water and carbon dioxide. Third, the cells of the wall live only a few days. New cells keep replacing the worn ones. So the stomach is not safe because it is tough. It is safe because it is being made again, all the time. If the coat thins or the cells are damaged, acid reaches them, and a sore patch called an ulcer can form.
+
+Bicarbonate is a group of atoms with one extra electron, so it is a minus ion. A hydrogen ion joins it, and then a second hydrogen ion joins in the form of H3O+. The pieces then rearrange into two waters and carbon dioxide.
 - e.g. Painkillers such as aspirin can thin the mucus, which is why a doctor says to take them after food.
 - e.g. A small crack in the mucus lets acid reach the cells, and an ulcer can start there.
 - e.g. The mucus coat is a thin gel layer, less than a millimetre thick.
@@ -78,6 +105,12 @@ The stomach wall has three defences. First, a thick coat of mucus covers the wal
 **Definition:** An antacid is a base. It reacts with acid and uses some of it up, so the pH rises.
 
 At the top of your stomach, a ring of muscle works like a door. It lets food in and keeps acid down. Sometimes it opens when it should not, and a little acid splashes up into the food pipe. The food pipe has no mucus shield, so it burns. That is heartburn. An antacid is a base such as sodium bicarbonate, calcium carbonate, magnesium hydroxide or aluminium hydroxide. It reacts with the acid and makes a salt and water: NaHCO3 + HCl → NaCl + H2O + CO2 for sodium bicarbonate, CaCO3 + 2 HCl → CaCl2 + H2O + CO2 for calcium carbonate, Mg(OH)2 + 2 HCl → MgCl2 + 2 H2O for magnesium hydroxide, and Al(OH)3 + 3 HCl → AlCl3 + 3 H2O for aluminium hydroxide. With a hydroxide, the real change is H3O+ + OH− → 2 H2O: the hydrogen ions of the acid are taken up by the base. The carbonates also make carbon dioxide gas, which may bring a burp. Antacids do not stop the stomach making acid. They only use up what is already there, so the relief lasts from less than an hour to a few hours. Heartburn that comes often needs a doctor, because it can hide other problems. Children should not be given medicines without asking a doctor.
+
+Many antacids are salts or bases made of ions. A sodium atom has 11 electrons: 2, 8 and 1. Sodium gives its 1 outer electron to chlorine, which had 7 and now has 8. Sodium becomes Na+ and chlorine becomes Cl−. The two ions pull together and make the salt, sodium chloride.
+
+Calcium has 20 electrons: 2, 8, 8 and 2. It gives 2 and becomes Ca2+. Magnesium has 12: 2, 8 and 2. It gives 2 and becomes Mg2+. Aluminium has 13: 2, 8 and 3. It gives 3 and becomes Al3+. Then each has a full shell of 8 below.
+
+Here is each reaction, drawn with the ions it makes. The salt is shown as its separate ions, as it is in water. Each equation has the same atoms on both sides.
 - e.g. Cooking soda in water, milk of magnesia and chewable tablets all work as antacids.
 - e.g. Eno fruit salt holds bicarbonate and a dry acid. In water, they react and fizz: H+ + HCO3− → H2O + CO2. The liquid left is usually a little basic.
 - e.g. Lying down straight after a big meal makes it easier for acid to splash up.
@@ -92,6 +125,8 @@ Saliva in your mouth is close to neutral. The stomach is a pool of acid, at pH 1
 **Definition:** Helicobacter pylori is a spiral-shaped bacterium that lives in the mucus of the stomach and makes a base to protect herself from the acid.
 
 Helicobacter pylori swims through the mucus until she reaches the layer near the wall, where the pH is close to neutral. On the way, she makes an enzyme called urease. Urease breaks down urea, a chemical that is always present in the stomach, into ammonia: (NH2)2CO + H2O → 2 NH3 + CO2. Urea and water become ammonia and carbon dioxide. Ammonia is a base that takes up hydrogen ions: NH3 + H+ → NH4+. It makes a little cloud of neutral liquid around her. More than half of all people carry this bacterium, and most people notice nothing. Sometimes she irritates the wall, and the damage can become an ulcer. Other living beings also thrive in acid. The bacteria that make curd work at pH 4. Some tiny microbes live in volcanic hot springs at a pH close to 0.
+
+Urea is one carbon with a double bond to oxygen and a single bond to each of two NH2 groups. Her urease cuts it with water. Ammonia, NH3, is one nitrogen sharing a pair with each of 3 hydrogens. It keeps one pair to itself, and that pair can grab a hydrogen ion.
 - e.g. The urea breath test looks for Helicobacter pylori by checking a person's breath for the carbon dioxide that her urease makes.
 - e.g. Lactic acid bacteria in curd grow at pH 4, and their own acid slows them down.
 - e.g. Picrophilus, a microbe from hot volcanic soil in Japan, grows best at a pH of about 0.7.
@@ -108,6 +143,8 @@ In 2015, a group of scientists led by DeAnna Beasley compared the stomach acidit
 **Definition:** Living cells keep a difference in hydrogen ions across a thin wall, and use it like a battery.
 
 Inside every cell of your body, tiny parts called mitochondria pump hydrogen ions across a thin wall. There are more hydrogen ions on one side than on the other, like water held behind a dam. The ions can flow back only through a tiny machine in the wall, called ATP synthase. As they pour through, they turn the machine like a mill wheel, and it makes ATP: ADP + phosphate → ATP + H2O. ATP is the small packet of energy that every cell spends. Peter Mitchell worked out this idea in 1961. His colleague Jennifer Moyle did many of the experiments that proved it. Mitchell won the Nobel Prize in 1978. Your stomach cells use a similar pump to make stomach acid. Some scientists think the first living cells may have used a difference in pH at warm vents on the sea floor. That idea is not settled.
+
+ADP and ATP are large molecules made of many atoms, so this equation is written as words and letters only. The energy to build ATP comes from the hydrogen ions rushing back through the machine.
 - e.g. Every breath you take feeds a hydrogen ion pump in each of your cells.
 - e.g. The pump in your stomach wall, which makes acid, is the target of some heartburn medicines.
 - e.g. Plants use a hydrogen ion difference in their leaves to turn sunlight into stored energy.
@@ -115,6 +152,10 @@ Inside every cell of your body, tiny parts called mitochondria pump hydrogen ion
 **Definition:** Soil and dye vats each have a pH, and the plants and microbes that live in them do best in a certain range.
 
 Tea plants grow best in acidic soil, at about pH 4.5 to 5.5, and the hills of the Nilgiris and Assam have soil like that. Many vegetables do better in soil closer to pH 6 to 7. A farmer can spread lime on soil that is too acidic, and the lime acts as an antacid for the soil: CaCO3 + 2 H+ → Ca2+ + H2O + CO2. The hydrangea flowers of Ooty and Kodaikanal are blue in acidic soil and pink in less acidic soil, because soil acidity changes how much aluminium the roots can take up. A traditional indigo dye vat is kept basic, at about pH 10 to 11, and the dye stops working if the vat turns sour. Dyers add slaked lime to keep it right, which gives hydroxide ions: Ca(OH)2 → Ca2+ + 2 OH−.
+
+Lime in soil is calcium carbonate. Calcium has given away 2 electrons, and carbonate has gained 2, so the two ions hold together. Hydrogen ions from the acid soil react with the carbonate, and the lime is used up.
+
+Slaked lime is Ca(OH)2. It is already made of Ca2+ and two OH−. In water, the ions come apart and float free. The free hydroxide ions make the vat basic.
 - e.g. Tea in the Nilgiris grows in acidic soil, at about pH 5.
 - e.g. Blue hydrangeas grow where the soil is acidic. Pink ones grow where it is less acidic.
 - e.g. A dyer adds lime to an indigo vat when its pH has fallen.
@@ -246,7 +287,7 @@ Vimala tore him a strip. That evening, she dipped one into the glass of buttermi
 ### g1 · The pH Ladder: where does it belong? (20 min)
 - **rules:** The ladder has 15 rungs, numbered 0 to 14. Lay them in a row on the table with 0 on the left.; Shuffle the cards into a pile with the front side up. One player is the reader.; The reader shows the top card. It names a liquid. Everyone decides which rung it sits on and puts a marker there.; The reader turns the card over and reads the back. The back gives a range of two numbers, such as 2 to 3.; A marker on one of the two numbers scores 2 points. A marker one rung away scores 1 point.; After each card, the reader's job passes to the player on the left. If you play alone, you are your own reader and you keep your own score.; The game ends when all 20 cards have been read. The most points wins. If you play alone, try to beat your last score. The highest score possible is 40.
 - **Printable board: 15 ladder rungs, from 0 to 14, to lay in a row on the table:** 0: the strongest acids; 1: very strong acid; 2: strong acid; 3: acid; 4: weak acid; 5: very weak acid; 6: almost neutral, a little acid; 7: neutral; 8: almost neutral, a little base; 9: weak base; 10: base; 11: strong base; 12: very strong base; 13: very strong base; 14: the strongest bases
-- **Printable cards: 20 two-sided cards: a liquid on the front, and its pH range with a fact on the back:** Toilet cleaner, which holds a strong acid (back: 0 to 1. A strong acid. Never touch it. Never mix it with bleach, because the mixture makes a poison gas.); Stomach acid in an empty stomach (back: 1 to 2. Hydrochloric acid, made on purpose by cells in the stomach wall.); Lemon juice (back: 2 to 3. Citric acid. Lemon juice holds about 100,000 times as many hydrogen ions as pure water.); Vinegar (back: 2 to 3. Acetic acid. Vinegar is a weak acid, so it is safe on food, but it stings in a cut.); A fizzy cold drink (back: 2 to 3. The fizz and the acids in the drink make it sour, and sugar hides the taste.); Orange juice (back: 3 to 4. Citric acid and other fruit acids.); Tomato juice (back: 4 to 5. A mild acid, which is why tomatoes taste a little sour.); Buttermilk (back: 4 to 5. Lactic acid, made by bacteria that turned milk into curd.); Black coffee (back: 4 to 5. Coffee holds several mild acids.); The surface of healthy skin (back: 5 to 6. A little acidic, which keeps many germs down.); Rainwater in the open air (back: 5 to 6. Rain takes in carbon dioxide from the air, which makes it a little acidic.); Fresh milk (back: 6 to 7. Very close to neutral, and a little acidic.); Saliva, the water in your mouth (back: 6 to 7. Close to neutral, so it does not hurt your teeth or tongue.); Tap water (back: 7 to 8. Close to neutral, and a little basic in many places because it carries minerals from rock.); Blood in your body (back: 7 to 8. Held between 7.35 and 7.45 by your lungs, kidneys and chemical buffers.); Sea water (back: 8 to 9. A little basic, because the sea holds salts from rock.); Cooking soda stirred into water (back: 8 to 9. Sodium bicarbonate, a gentle base that is used as an antacid.); Soapy water (back: 9 to 10. Soap is a base, which is why soap feels slippery.); Milk of magnesia, a medicine for heartburn (back: 10 to 11. A white liquid of magnesium hydroxide, a base that uses up stomach acid.); The clear water above slaked lime, or lime water (back: 12 to 13. A strong base that burns skin. Only a grown-up touches it.)
+- **Printable cards: 20 two-sided cards: a liquid on the front, and its pH range with a fact on the back:** Toilet cleaner, which holds a strong acid (back: 0 to 1. A strong acid. Never touch it. Never mix it with bleach, because the mixture makes a poison gas.) [picture]; Stomach acid in an empty stomach (back: 1 to 2. Hydrochloric acid, made on purpose by cells in the stomach wall.) [picture]; Lemon juice (back: 2 to 3. Citric acid. Lemon juice holds about 100,000 times as many hydrogen ions as pure water.) [picture]; Vinegar (back: 2 to 3. Acetic acid. Vinegar is a weak acid, so it is safe on food, but it stings in a cut.) [picture]; A fizzy cold drink (back: 2 to 3. The fizz and the acids in the drink make it sour, and sugar hides the taste.) [picture]; Orange juice (back: 3 to 4. Citric acid and other fruit acids.) [picture]; Tomato juice (back: 4 to 5. A mild acid, which is why tomatoes taste a little sour.) [picture]; Buttermilk (back: 4 to 5. Lactic acid, made by bacteria that turned milk into curd.) [picture]; Black coffee (back: 4 to 5. Coffee holds several mild acids.) [picture]; The surface of healthy skin (back: 5 to 6. A little acidic, which keeps many germs down.) [picture]; Rainwater in the open air (back: 5 to 6. Rain takes in carbon dioxide from the air, which makes it a little acidic.) [picture]; Fresh milk (back: 6 to 7. Very close to neutral, and a little acidic.) [picture]; Saliva, the water in your mouth (back: 6 to 7. Close to neutral, so it does not hurt your teeth or tongue.) [picture]; Tap water (back: 7 to 8. Close to neutral, and a little basic in many places because it carries minerals from rock.) [picture]; Blood in your body (back: 7 to 8. Held between 7.35 and 7.45 by your lungs, kidneys and chemical buffers.) [picture]; Sea water (back: 8 to 9. A little basic, because the sea holds salts from rock.) [picture]; Cooking soda stirred into water (back: 8 to 9. Sodium bicarbonate, a gentle base that is used as an antacid.) [picture]; Soapy water (back: 9 to 10. Soap is a base, which is why soap feels slippery.) [picture]; Milk of magnesia, a medicine for heartburn (back: 10 to 11. A white liquid of magnesium hydroxide, a base that uses up stomach acid.) [picture]; The clear water above slaked lime, or lime water (back: 12 to 13. A strong base that burns skin. Only a grown-up touches it.)
 - **s1 (3 min)**  
   *Parent does:* Cut out the 15 rungs and the 20 cards. Lay the rungs in a row from 0 to 14. Shuffle the cards.  
   *Parent says:* This ladder runs from 0 to 14. Seven is the middle. Low numbers are acids, and high numbers are bases.  

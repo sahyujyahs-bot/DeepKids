@@ -625,14 +625,14 @@
        "f": "Has feathers",
        "b": "Both. Sinosauropteryx, found in China in 1996, had short feathers and could not fly.",
        "img": {
-        "src": "media/cards/birds-L4-g2-0-00.jpg",
+        "src": "media/cards/birds-L4-g2-0-00b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.291,
+        "ar": 1.231,
         "crop": [
-         0.1988,
-         0.15,
-         0.5825,
-         0.6017
+         0.05,
+         0.0467,
+         0.865,
+         0.9367
         ]
        }
       },

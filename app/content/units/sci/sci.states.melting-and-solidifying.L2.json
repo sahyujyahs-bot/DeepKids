@@ -1247,7 +1247,7 @@
        "f": "Hailstones disappearing on a warm road",
        "b": "Melt. Hailstones are ice, and the warm road melts them.",
        "img": {
-        "src": "media/cards/melting-and-solidifying-L2-g1-0-10.jpg",
+        "src": "media/cards/melting-and-solidifying-L2-g1-0-10b.jpg",
         "credit": "drawn for DeepKids",
         "ar": 1.333
        }
@@ -1273,14 +1273,14 @@
        "f": "Melted jaggery syrup setting into chikki",
        "b": "Set. The hot syrup cools and goes hard.",
        "img": {
-        "src": "media/cards/melting-and-solidifying-L2-g1-0-14.jpg",
+        "src": "media/cards/melting-and-solidifying-L2-g1-0-14b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 2.194,
+        "ar": 1.427,
         "crop": [
-         0.145,
-         0.31,
-         0.735,
-         0.4467
+         0.0488,
+         0.13,
+         0.9025,
+         0.8433
         ]
        }
       },

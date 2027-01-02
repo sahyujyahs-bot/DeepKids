@@ -1646,43 +1646,37 @@
       {
        "f": "Mango. First grown in South Asia.",
        "img": {
-        "src": "media/cards/L5-unity-in-diversity-g1-0-mango.jpg",
+        "src": "media/cards/L5-unity-in-diversity-g1-0-mangob.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 0.777,
+        "ar": 1.015,
         "crop": [
-         0.2938,
-         0.075,
-         0.4271,
-         0.7333
+         0.1438,
+         0.0533,
+         0.6912,
+         0.9083
         ]
        }
       },
       {
        "f": "Brinjal. First grown in South Asia.",
        "img": {
-        "src": "media/cards/L5-unity-in-diversity-g1-0-brinjal.jpg",
+        "src": "media/cards/L5-unity-in-diversity-g1-0-brinjalb.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.443,
+        "ar": 0.671,
         "crop": [
-         0.2688,
-         0.25,
-         0.55,
-         0.5083
+         0.2988,
+         0.13,
+         0.3825,
+         0.76
         ]
        }
       },
       {
        "f": "Black pepper. First grown in South Asia.",
        "img": {
-        "src": "media/cards/L5-unity-in-diversity-g1-0-pepper.jpg",
+        "src": "media/cards/L5-unity-in-diversity-g1-0-pepperb.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 2.604,
-        "crop": [
-         0.1292,
-         0.1389,
-         0.7542,
-         0.3861
-        ]
+        "ar": 1.333
        }
       },
       {
@@ -1856,14 +1850,14 @@
       {
        "f": "Coriander. First grown in West Asia and the Mediterranean.",
        "img": {
-        "src": "media/cards/L5-unity-in-diversity-g1-0-coriander.jpg",
+        "src": "media/cards/L5-unity-in-diversity-g1-0-corianderb.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 0.488,
+        "ar": 1.15,
         "crop": [
-         0.3854,
-         0.325,
-         0.2208,
-         0.6028
+         0.0688,
+         0.0,
+         0.8625,
+         1.0
         ]
        }
       },
@@ -1926,14 +1920,14 @@
       {
        "f": "Okra. First grown in Africa.",
        "img": {
-        "src": "media/cards/L5-unity-in-diversity-g1-0-okra.jpg",
+        "src": "media/cards/L5-unity-in-diversity-g1-0-okrab.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 0.529,
+        "ar": 1.134,
         "crop": [
-         0.3562,
-         0.1333,
-         0.2875,
-         0.725
+         0.2138,
+         0.19,
+         0.5725,
+         0.6733
         ]
        }
       },
@@ -1968,14 +1962,14 @@
       {
        "f": "Cowpea. First grown in Africa.",
        "img": {
-        "src": "media/cards/L5-unity-in-diversity-g1-0-cowpea.jpg",
+        "src": "media/cards/L5-unity-in-diversity-g1-0-cowpeab.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 2.0,
+        "ar": 1.547,
         "crop": [
-         0.1,
-         0.2583,
-         0.8125,
-         0.5417
+         0.0188,
+         0.1033,
+         0.9438,
+         0.8133
         ]
        }
       },

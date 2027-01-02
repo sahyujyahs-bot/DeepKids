@@ -1037,14 +1037,14 @@
        "f": "A bullet",
        "b": "About 1 kilometre a second",
        "img": {
-        "src": "media/cards/black-holes-L3-g1-1-01.jpg",
+        "src": "media/cards/black-holes-L3-g1-1-01b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 3.905,
+        "ar": 2.449,
         "crop": [
-         0.055,
-         0.3583,
-         0.825,
-         0.2817
+         0.015,
+         0.2367,
+         0.9675,
+         0.5267
         ]
        }
       },

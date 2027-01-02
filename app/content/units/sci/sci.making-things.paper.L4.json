@@ -7,7 +7,9 @@
   "art": "A torn corner of a newspaper page seen close up, with fine fibres sticking out of the torn edge, and a small tree and a sugarcane stalk drawn faintly behind it."
  },
  "intro": {
-  "hook": "Hold one sheet of newspaper up to a bright window. The light is cloudy in patches. Now tear a corner off slowly and look very closely at the torn edge. Tiny hairs stick out. Then think of a paper bag. Dry, the bag carries your shopping. Wet, the same bag tears open. So what holds a dry page together? And why does water make the same page fall apart?", "again": "What holds a dry page together, and why does water make the same page fall apart?", "answer": "Paper is a mat of thin plant fibres that lie across each other. When wet fibres dry while they touch, weak attractions form between their surfaces. A sheet has so many of these that it holds with no glue. Water slips between the surfaces and the fibres let go, so wet paper tears and soaked paper turns back into pulp. Which attraction counts for most is still being studied.",
+  "hook": "Hold one sheet of newspaper up to a bright window. The light is cloudy in patches. Now tear a corner off slowly and look very closely at the torn edge. Tiny hairs stick out. Then think of a paper bag. Dry, the bag carries your shopping. Wet, the same bag tears open. So what holds a dry page together? And why does water make the same page fall apart?",
+  "again": "What holds a dry page together, and why does water make the same page fall apart?",
+  "answer": "Paper is a mat of thin plant fibres that lie across each other. When wet fibres dry while they touch, weak attractions form between their surfaces. A sheet has so many of these that it holds with no glue. Water slips between the surfaces and the fibres let go, so wet paper tears and soaked paper turns back into pulp. Which attraction counts for most is still being studied.",
   "text": "The cloudy patches are places where more fibres landed than in the places beside them. The fuzz on the torn edge is the fibres themselves. Every page you have ever touched is made of these thin threads, and each thread was built by a plant. Nobody glued them together. Today you will take a newspaper apart in water until the page is gone, and then get a page back.",
   "art": "A child holding a newspaper sheet against a sunlit window, with the uneven cloudy pattern of the sheet showing."
  },
@@ -1022,14 +1024,14 @@
        "f": "5. An egg tray",
        "b": "Best (3): Old newspaper. Good (2): Wheat straw and Bagasse. Workable (1): Eucalyptus wood. All others 0. Why: the tray is pressed from soft pulp and needs little strength. It is a good last use for worn fibres.",
        "img": {
-        "src": "media/cards/paper-L4-g1-0-04.jpg",
+        "src": "media/cards/paper-L4-g1-0-04b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 2.305,
+        "ar": 1.775,
         "crop": [
-         0.1312,
-         0.3633,
-         0.7375,
-         0.4267
+         0.0188,
+         0.225,
+         0.945,
+         0.71
         ]
        }
       },

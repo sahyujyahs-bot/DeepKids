@@ -645,9 +645,9 @@
        "f": "A roundworm and a person",
        "b": "PARASITE. The roundworm lives in the person's gut and takes food from them.",
        "img": {
-        "src": "media/cards/parasites-L3-g2-0-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.332
+        "src": "media/cards/parasites-L3-g2-0-06b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -669,15 +669,9 @@
        "f": "A hookworm and a person",
        "b": "PARASITE. The hookworm lives in the person's gut and drinks blood.",
        "img": {
-        "src": "media/cards/parasites-L3-g2-0-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.517,
-        "crop": [
-         0.0,
-         0.0767,
-         0.9578,
-         0.8414
-        ]
+        "src": "media/cards/parasites-L3-g2-0-08b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {

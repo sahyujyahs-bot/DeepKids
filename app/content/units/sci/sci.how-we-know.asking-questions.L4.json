@@ -628,15 +628,9 @@
        "f": "There are 14 ants on the sugar crumb.",
        "b": "I SAW. You can count them, and someone else can count too.",
        "img": {
-        "src": "media/cards/asking-questions-L4-g1-0-08.jpg",
+        "src": "media/cards/asking-questions-L4-g1-0-08b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.358,
-        "crop": [
-         0.1938,
-         0.2217,
-         0.6075,
-         0.5967
-        ]
+        "ar": 1.333
        }
       },
       {

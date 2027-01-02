@@ -671,14 +671,14 @@
        "f": "a row of three triangles",
        "b": "STAND. Every part is a triangle.",
        "img": {
-        "src": "media/cards/houses-and-shelter-L3-g2-0-06.jpg",
+        "src": "media/cards/houses-and-shelter-L3-g2-0-06b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 2.565,
+        "ar": 2.486,
         "crop": [
-         0.0912,
-         0.2883,
-         0.8175,
-         0.425
+         0.04,
+         0.3867,
+         0.92,
+         0.4933
         ]
        }
       },

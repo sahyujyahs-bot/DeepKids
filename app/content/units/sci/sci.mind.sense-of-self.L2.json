@@ -928,9 +928,15 @@
        "f": "Your name",
        "b": "Your family chose your name. It was not part of you when you were born.",
        "img": {
-        "src": "media/cards/sense-of-self-L2-g1-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.332
+        "src": "media/cards/sense-of-self-L2-g1-0-07b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.04,
+        "crop": [
+         0.1362,
+         0.015,
+         0.7525,
+         0.965
+        ]
        }
       },
       {
@@ -1333,7 +1339,9 @@
     {
      "t": "fill",
      "p": "In the tickle test we used the same feather, the same spot and the same number of ___ each time.",
-     "a": ["strokes"],
+     "a": [
+      "strokes"
+     ],
      "why": "Keeping everything the same except who strokes makes the test fair.",
      "how": "e1"
     },
@@ -1417,7 +1425,9 @@
     {
      "t": "fill",
      "p": "When you hum with two fingers on your throat, your throat ___.",
-     "a": ["vibrates"],
+     "a": [
+      "vibrates"
+     ],
      "why": "Sound is made by things that vibrate, which means they shake back and forth very fast. You can feel your throat shaking.",
      "how": "a1"
     }

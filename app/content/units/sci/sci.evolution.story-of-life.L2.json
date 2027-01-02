@@ -987,15 +987,9 @@
        "f": "Sea animals with shells, eyes and legs.",
        "b": "About 18 November. About 540 million years ago.",
        "img": {
-        "src": "media/cards/story-of-life-L2-g1-0-05.jpg",
+        "src": "media/cards/story-of-life-L2-g1-0-05b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.402,
-        "crop": [
-         0.195,
-         0.21,
-         0.61,
-         0.58
-        ]
+        "ar": 1.333
        }
       },
       {

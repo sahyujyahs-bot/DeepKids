@@ -691,9 +691,15 @@
        "f": "Falcon, kite, parrot",
        "b": "Odd one out: kite. DNA shows that falcons are closer to parrots and songbirds than to kites and eagles. Falcons and kites look alike because both hunt from the air.",
        "img": {
-        "src": "media/cards/body-plans-L5-g1-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.332
+        "src": "media/cards/body-plans-L5-g1-0-04b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.53,
+        "crop": [
+         0.0,
+         0.1283,
+         1.0,
+         0.8717
+        ]
        }
       },
       {
@@ -778,14 +784,14 @@
        "f": "Sugar glider, flying squirrel, kangaroo",
        "b": "Odd one out: flying squirrel. Sugar glider and kangaroo are marsupials: the tiny newborn finishes growing in the mother's pouch. A flying squirrel is a rodent, like a rat. Gliding skin arose separately in the two.",
        "img": {
-        "src": "media/cards/body-plans-L5-g1-0-11.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.468,
+        "src": "media/cards/body-plans-L5-g1-0-11b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.844,
         "crop": [
-         0.0307,
-         0.0691,
-         0.9693,
-         0.8798
+         0.0,
+         0.135,
+         0.9912,
+         0.7167
         ]
        }
       }

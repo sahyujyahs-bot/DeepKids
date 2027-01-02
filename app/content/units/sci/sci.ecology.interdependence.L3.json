@@ -1535,9 +1535,15 @@
       {
        "f": "Peepal fig (her flowers are inside, and the fig wasp's young grow up there)",
        "img": {
-        "src": "media/cards/interdependence-g1-0-03.jpg",
-        "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist",
-        "ar": 0.75
+        "src": "media/cards/interdependence-g1-0-03b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.747,
+        "crop": [
+         0.0162,
+         0.1917,
+         0.9675,
+         0.7383
+        ]
        }
       },
       {
@@ -1551,9 +1557,15 @@
       {
        "f": "Neem fruit (the crow eats the fruit and drops the neem seed far away)",
        "img": {
-        "src": "media/cards/interdependence-g1-0-05.jpg",
-        "credit": "P Jeganathan, CC BY, via iNaturalist",
-        "ar": 1.331
+        "src": "media/cards/interdependence-g1-0-05b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.534,
+        "crop": [
+         0.0462,
+         0.08,
+         0.9088,
+         0.79
+        ]
        }
       },
       {

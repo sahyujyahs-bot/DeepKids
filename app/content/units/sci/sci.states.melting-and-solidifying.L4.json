@@ -1517,15 +1517,9 @@
        "f": "Tin, used to join wires",
        "b": "232",
        "img": {
-        "src": "media/cards/melting-and-solidifying-L4-g1-0-12.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.501,
-        "crop": [
-         0.0,
-         0.1023,
-         0.9827,
-         0.8721
-        ]
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-12b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {

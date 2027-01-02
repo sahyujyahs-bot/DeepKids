@@ -3,7 +3,11 @@
 
 **Summary.** English has one word, uncle, for four different relations. Why? In this lesson you will find the relation words in your home language, count and time every job done in your home for one evening, draw a family tree of three generations, and play a game about who raises animal babies.
 
-**Intro.** *Who in your home works the most? Before you answer, think about yesterday. Who cooked, washed the vessels, folded clothes, and put the baby to sleep?* A family is a group of people who look after each other. Some families are big, with grandparents, aunts and cousins under one roof. Some are small, with one parent and one child. In every family, someone cooks, cleans, shops and cares for the youngest and the oldest. This work takes many hours, and in most homes nobody is paid for it. In this lesson you find out exactly how many minutes of work your own home needs in one evening, and who does it.
+**Intro.** *A cook is paid to make dinner in someone's home, and everyone says she is at work. In another home, a grandmother makes the same dinner. Then she washes the vessels and puts the baby to sleep. Nobody pays her, and people often say, 'She doesn't work.' Why do people say that about her, and is it true?* A family is a group of people who look after each other. Some families are big, with grandparents, aunts and cousins under one roof. Some are small, with one parent and one child. In every family, someone cooks, cleans, shops and cares for the youngest and the oldest.  In this lesson you find out exactly how many minutes of work your own home needs in one evening, and who does it.
+
+**The big question, asked again at the end.** A grandmother cooks, washes and cares for the baby all evening, and people say 'she doesn't work'. Why do people say that, and is it true?
+
+**The idea a true answer holds (only IAm sees this).** Cooking, washing, cleaning and caring are work, and they take hours every day in every home. When a house help or a cook does this work she is paid, but a family member is not. Because no money is paid, it is left out when India counts its income, and people hardly notice it. In India's 2019 survey, women who did this work spent about five hours a day, and men about one and a half.
 
 ## Learning outcomes
 0. I can name the people in my family, say how each one is related to me, and use the right relation word in my home language and in English.

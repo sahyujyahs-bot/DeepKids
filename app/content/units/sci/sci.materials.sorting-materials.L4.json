@@ -780,14 +780,14 @@
        "f": "Dry khakhra. Squish score 2.",
        "b": "Very firm. It is dry and crisp, and it snaps instead of squashing.",
        "img": {
-        "src": "media/cards/sorting-materials-L4-g1-0-18.jpg",
+        "src": "media/cards/sorting-materials-L4-g1-0-18b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 2.198,
+        "ar": 1.377,
         "crop": [
-         0.0,
-         0.3933,
-         1.0,
-         0.6067
+         0.0438,
+         0.0667,
+         0.9125,
+         0.8833
         ]
        }
       },

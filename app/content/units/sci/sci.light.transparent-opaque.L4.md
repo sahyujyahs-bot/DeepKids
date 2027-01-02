@@ -621,7 +621,7 @@ The bus stand was built beside the school instead. And every evening I still sit
    **Answer:** It is easy to see again, because there is a big bend at the edge, this time in the other direction. *Why:* A clear thing vanishes only when the liquid matches. If the liquid bends light much more than glass, there is a big bend at the edge again, so the marble stands out. Matching means equal, not just bigger.
 
 ## Videos
-- **Why a glass rod disappears in oil** (to be found, 4 min) id `YdfQzWkgeYQ`: To see a heat-proof glass rod or glass beads vanish in oil, and an explanation of matching refractive indexes. *Check:* Found by YouTube search: WHY DOES THE GLASS ROD DISAPPEAR WHEN DIPPED IN OIL?#physics #magic , Tejas Bhatade Title checked automatically; a parent may still preview it.
+- **Why a glass rod disappears in oil** (Tejas Bhatade, 4 min) id `YdfQzWkgeYQ`: To see a heat-proof glass rod or glass beads vanish in oil, and an explanation of matching refractive indexes. *Check:* Found by YouTube search: WHY DOES THE GLASS ROD DISAPPEAR WHEN DIPPED IN OIL?#physics #magic , Tejas Bhatade Title checked automatically; a parent may still preview it.
 - **Three polarizing filters: a simple demo of a creepy quantum effect** (Orion Lawlor, 4 min) id `5SIxEiL8ujA`: To see two polarising filters turned against each other make darkness, and the surprising third filter between them. *Check:* Id confirmed with YouTube (title and channel match). A parent should preview it first.
 - **@OperationOuch - The Power of X-Rays! | Science for Kids** (Operation Ouch, 6 min) id `bjaQTpxqZgs`: To see how X-rays pass through soft parts of the body and are stopped by bone. *Check:* Id confirmed with YouTube (title and channel match). A parent should preview it first.
 

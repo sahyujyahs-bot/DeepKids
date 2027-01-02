@@ -1071,14 +1071,14 @@
        "f": "Bite into a guava.",
        "b": "The jaw joint. It works as a hinge, and it can also slide forward and sideways.",
        "img": {
-        "src": "media/cards/skeleton-L5-g2-0-15.jpg",
+        "src": "media/cards/skeleton-L5-g2-0-15b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.653,
+        "ar": 1.286,
         "crop": [
-         0.0,
-         0.1933,
-         1.0,
-         0.8067
+         0.1,
+         0.0583,
+         0.8438,
+         0.875
         ]
        }
       },
@@ -1086,14 +1086,14 @@
        "f": "Tap the top of your head.",
        "b": "No movement. The skull bones meet at fixed joints called sutures.",
        "img": {
-        "src": "media/cards/skeleton-L5-g2-0-16.jpg",
+        "src": "media/cards/skeleton-L5-g2-0-16b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 0.839,
+        "ar": 1.139,
         "crop": [
-         0.2325,
-         0.0733,
-         0.535,
-         0.85
+         0.1625,
+         0.0,
+         0.8375,
+         0.98
         ]
        }
       },

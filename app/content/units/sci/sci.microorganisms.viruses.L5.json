@@ -806,14 +806,14 @@
        "f": "RNA CUTTER. Stops: COPY",
        "b": "A warned cell makes an enzyme that cuts up RNA, including the virus's.",
        "img": {
-        "src": "media/cards/viruses-L5-g1-1-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.51,
+        "src": "media/cards/viruses-L5-g1-1-07b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.606,
         "crop": [
          0.0,
-         0.1176,
+         0.1067,
          1.0,
-         0.8824
+         0.83
         ]
        }
       },

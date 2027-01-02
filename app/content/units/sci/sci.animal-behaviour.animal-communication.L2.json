@@ -868,9 +868,9 @@
        "f": "High barks with gaps, and a play bow",
        "b": "A dog: 'Let's play!'",
        "img": {
-        "src": "media/cards/animal-communication-L2-g1-0-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.332
+        "src": "media/cards/animal-communication-L2-g1-0-01b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1002,15 +1002,9 @@
        "f": "A soft 'cluck-cluck', and chicks running",
        "b": "A mother hen: 'Come here, there is food.'",
        "img": {
-        "src": "media/cards/animal-communication-L2-g1-0-13.jpg",
+        "src": "media/cards/animal-communication-L2-g1-0-13b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 2.078,
-        "crop": [
-         0.01,
-         0.255,
-         0.87,
-         0.5583
-        ]
+        "ar": 1.333
        }
       },
       {
@@ -1500,7 +1494,9 @@
     {
      "t": "fill",
      "p": "When a cat's voice box buzzes very fast while she breathes in and out, the sound is called a ________.",
-     "a": ["purr"],
+     "a": [
+      "purr"
+     ],
      "why": "A purr is made by the voice box, which shakes more than 20 times every second. It goes on while the cat breathes in and while she breathes out."
     },
     {
@@ -1662,7 +1658,9 @@
     {
      "t": "fill",
      "p": "A short sound that warns others that danger is near is called an ________ call.",
-     "a": ["alarm"],
+     "a": [
+      "alarm"
+     ],
      "why": "An alarm call warns others of danger, like a crow's loud caws at a cat or a squirrel's fast 'chip-chip-chip'."
     }
    ]

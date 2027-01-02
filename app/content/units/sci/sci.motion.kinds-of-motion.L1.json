@@ -1003,15 +1003,9 @@
        "f": "A chappal on a wet bathroom floor",
        "b": "SLIDE",
        "img": {
-        "src": "media/cards/kinds-of-motion-L1-g1-0-01.jpg",
+        "src": "media/cards/kinds-of-motion-L1-g1-0-01b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 2.712,
-        "crop": [
-         0.0,
-         0.5083,
-         1.0,
-         0.4917
-        ]
+        "ar": 1.333
        }
       },
       {
@@ -1075,9 +1069,15 @@
        "f": "Your arms when you walk",
        "b": "SWING",
        "img": {
-        "src": "media/cards/kinds-of-motion-L1-g1-0-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.332
+        "src": "media/cards/kinds-of-motion-L1-g1-0-08b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 0.879,
+        "crop": [
+         0.155,
+         0.0,
+         0.6462,
+         0.98
+        ]
        }
       },
       {
@@ -1640,7 +1640,9 @@
     {
      "t": "fill",
      "p": "A thing that hangs from one point and goes back and forth is ___.",
-     "a": ["swinging"],
+     "a": [
+      "swinging"
+     ],
      "why": "Swinging is going back and forth while hanging from one point, like the bag on the door handle."
     }
    ]
@@ -1736,7 +1738,9 @@
     {
      "t": "fill",
      "p": "A thing that turns round and round in one place is ___.",
-     "a": ["spinning"],
+     "a": [
+      "spinning"
+     ],
      "why": "Spinning is turning round in one place, like a fan or a top."
     },
     {

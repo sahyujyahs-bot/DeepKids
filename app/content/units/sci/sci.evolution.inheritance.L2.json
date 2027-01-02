@@ -366,14 +366,14 @@
        "f": "A newborn baby holding a finger tightly",
        "b": "Born with it. Babies can grip a finger tightly from the day they are born.",
        "img": {
-        "src": "media/cards/inheritance-L2-g1-0-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.484,
+        "src": "media/cards/inheritance-L2-g1-0-09b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.525,
         "crop": [
-         0.0,
-         0.0,
-         1.0,
-         0.8977
+         0.0562,
+         0.15,
+         0.9438,
+         0.825
         ]
        }
       },
@@ -405,15 +405,9 @@
        "f": "Being left-handed",
        "b": "Both. It runs partly in families. But even identical twins can use different hands.",
        "img": {
-        "src": "media/cards/inheritance-L2-g1-0-12.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.401,
-        "crop": [
-         0.0,
-         0.0946,
-         0.952,
-         0.9054
-        ]
+        "src": "media/cards/inheritance-L2-g1-0-12b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1282,13 +1276,17 @@
     {
      "t": "fill",
      "p": "To get better at a skill, you need to ________.",
-     "a": ["practise"],
+     "a": [
+      "practise"
+     ],
      "why": "A skill gets better each time you practise it."
     },
     {
      "t": "fill",
      "p": "The shape of your hair comes from your ________.",
-     "a": ["genes"],
+     "a": [
+      "genes"
+     ],
      "why": "Hair shape is an inherited feature. It comes from the genes you got from your parents."
     }
    ]

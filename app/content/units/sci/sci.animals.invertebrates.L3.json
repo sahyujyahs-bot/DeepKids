@@ -717,14 +717,14 @@
        "f": "Leech",
        "b": "NO BACKBONE. A soft worm with a body in rings.",
        "img": {
-        "src": "media/cards/invertebrates-L3-g1-0-15.jpg",
+        "src": "media/cards/invertebrates-L3-g1-0-15b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 2.342,
+        "ar": 2.12,
         "crop": [
-         0.2025,
-         0.4367,
-         0.7875,
-         0.4483
+         0.055,
+         0.255,
+         0.88,
+         0.5533
         ]
        }
       },

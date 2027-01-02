@@ -1487,14 +1487,14 @@
        "f": "Golden rice has vitamin A, so everyone should eat it.",
        "b": "The hidden step could be: the need for vitamin A outweighs other worries. Or: genetically modified food is safe enough for all.",
        "img": {
-        "src": "media/cards/L5-science-and-right-wrong-g1-0-rice.jpg",
+        "src": "media/cards/L5-science-and-right-wrong-g1-0-riceb.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.264,
+        "ar": 1.385,
         "crop": [
-         0.1708,
-         0.1944,
-         0.6583,
-         0.6944
+         0.05,
+         0.1117,
+         0.9225,
+         0.8883
         ]
        }
       },

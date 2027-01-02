@@ -1329,15 +1329,9 @@
        "f": "A deer who swims well",
        "b": "Ocean: Stuck; River: Gets across; Hot valley: Gets across; Busy road: Maybe. A deer can swim a river and walk through a valley. A wide ocean is too far to swim. A busy road is risky.",
        "img": {
-        "src": "media/cards/where-life-lives-L4-g1-0-04.jpg",
+        "src": "media/cards/where-life-lives-L4-g1-0-04b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.677,
-        "crop": [
-         0.0,
-         0.205,
-         1.0,
-         0.795
-        ]
+        "ar": 1.333
        }
       },
       {
