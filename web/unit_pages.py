@@ -117,6 +117,17 @@ def count(u, key, unit):
     if isinstance(v, list) and unit and len(v) == 1: return f'1 {unit[:-1] if unit.endswith("s") else unit}'
     return ''
 
+# a big question that leans on something done in the lesson ("In the Dough Test, you squashed…") means nothing to a reader who has not done it
+DONE_IN = re.compile(r"\b(?:[Ii]n|[Aa]fter|[Ff]rom|[Dd]uring) (?:the|our|your|this|that) [^,.?]*\b(?:[Tt]est|[Ee]xperiment|[Gg]ame|[Aa]ctivity|[Mm]odel|[Ss]tory|[Ll]esson|[Cc]hallenge|[Pp]roject)\b"
+                     r"|\b(?:[Tt]he|[Yy]our|[Tt]his|[Oo]ur) (?:[\w'-]+ ){0,4}(?:Test|Experiment|Game|Model|Challenge|Race|Lab)\b|\b(?:this|the) (?:lesson|experiment|activity|story|game|test)\b"
+                     r"|\byou (?:made|built|tested|measured|counted|timed|squashed|rolled|taped|folded|dropped|stripped|poured)\b|\b(?:your|the) results?\b")
+# softer signs of the same: something the reader is told they saw, held or did. Such a question is shown only when a lesson has none better
+SEEN = re.compile(r"^(?:With|When|After|Before) (?:your|you|we|the) |\b[Ii]n (?:the|your|our) [^.?]*\?? (?:test|drop|outbreak|box)\b|\b(?:you|we) (?:saw|found|felt|heard|put|used|turned|kept|drew|let|cut|mixed|watched|blew|heated|tried)\b"
+                  r"|^(?:The|Your|Our) (?:[\w'-]+ ){1,9}(?:were|was|did|had|stood|stopped|looked|cooled|showed|fell|went|turned|stayed|came|left|joins|stays|has)\b|\bthe (?:bottle|tumbler|jar|strip|cup|box|beans)\b")
+def stands_alone(q, u):
+    names = [x.get('title', '').split(':')[0] for k in ('experiments', 'activities', 'projects', 'challenges', 'games') for x in u.get(k) or []]
+    return not DONE_IN.search(q) and not any(len(n) > 5 and re.search(r'\b' + re.escape(n.removeprefix('The ')) + r'\b', q) for n in names)
+
 def unit_page(u, siblings):
     uid = u['id']; subj, topic, sub = uid.split('.')[:3]
     topic_name, sub_name, subj_name = nice(topic), nice(sub), SUBJECT.get(subj, subj.capitalize())
@@ -134,15 +145,16 @@ def unit_page(u, siblings):
     where = f'<a href="/class-{u["level"]}-science/">Class {u["level"]} science</a>' if subj == 'sci' else esc(subj_name)
     b = [f'<p class="crumbs"><a href="/learn/">Lessons</a> › {where} › {esc(topic_name)}</p>',
          f'<header class="chero"><p class="eyebrow">{esc(subj_name)} · Class {u["level"]} · {esc(sub_name)}</p><h1>{esc(title)}</h1><p class="lead">{esc(sm)}</p></header>', hero]
-    outs = [o for o in u.get('outcomes') or [] if o]
+    outs = [o[0].upper() + o[1:] for o in u.get('outcomes') or [] if o]
     if outs:
-        b.append('<section><h2>What your child will learn</h2><ul class="pts">' + ''.join(f'<li>{esc(o)}</li>' for o in outs[:3]) + '</ul>')
+        b.append('<section><h2>What you will learn</h2><ul class="pts">' + ''.join(f'<li>{esc(o)}</li>' for o in outs[:3]) + '</ul>')
         if len(outs) > 3: b.append(f'<p class="more">+ {len(outs) - 3} more learning points in the app</p>')
         b.append('</section>')
-    qs = [q['q'] for q in u.get('big_questions') or [] if q.get('q')]
+    allq = [q['q'] for q in u.get('big_questions') or [] if q.get('q')]
+    qs = sorted((q for q in allq if stands_alone(q, u)), key=lambda q: bool(SEEN.search(q)))[:2]
     if qs:
-        b.append('<section><h2>Big questions to wonder about</h2>' + ''.join(f'<div class="card"><p>{esc(q)}</p></div>' for q in qs[:2]))
-        if len(qs) > 2: b.append(f'<p class="more">{len(qs) - 2} more big questions, with hints, in the app</p>')
+        b.append('<section><h2>Big questions to wonder about</h2>' + ''.join(f'<div class="card"><p>{esc(q)}</p></div>' for q in qs))
+        if len(allq) > len(qs): b.append(f'<p class="more">{len(allq) - len(qs)} more big questions, with hints, in the app</p>')
         b.append('</section>')
     st = u.get('story') or {}
     paras = st.get('text') or []
