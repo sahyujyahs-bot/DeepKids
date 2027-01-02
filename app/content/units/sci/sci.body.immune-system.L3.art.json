@@ -1,24 +1,20 @@
 {
  "expl.0": {
   "src": "media/img/sci.body.immune-system.L3/expl.0.webp",
+  "drawn": true
+ },
+ "expl.0.0": {
+  "src": "media/img/sci.body.immune-system.L3/expl.0.0.webp",
   "drawn": true,
   "ar": 1.0
  },
  "expl.1": {
   "src": "media/img/sci.body.immune-system.L3/expl.1.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
  },
  "expl.10": {
   "src": "media/img/sci.body.immune-system.L3/expl.10.webp",
-  "drawn": true,
-  "ar": 1.084,
-  "crop": [
-   0.0175,
-   0.0362,
-   0.965,
-   0.89
-  ]
+  "drawn": true
  },
  "expl.11": {
   "src": "media/img/sci.body.immune-system.L3/expl.11.webp",
@@ -27,6 +23,25 @@
  },
  "expl.12": {
   "src": "media/img/sci.body.immune-system.L3/expl.12.webp",
+  "drawn": true
+ },
+ "expl.13": {
+  "src": "media/img/sci.body.immune-system.L3/expl.13.webp",
+  "drawn": true,
+  "ar": 0.921,
+  "crop": [
+   0.0462,
+   0.0462,
+   0.86,
+   0.9338
+  ]
+ },
+ "expl.14": {
+  "src": "media/img/sci.body.immune-system.L3/expl.14.webp",
+  "drawn": true
+ },
+ "expl.15": {
+  "src": "media/img/sci.body.immune-system.L3/expl.15.webp",
   "drawn": true,
   "ar": 1.0,
   "crop": [
@@ -36,8 +51,8 @@
    0.945
   ]
  },
- "expl.13": {
-  "src": "media/img/sci.body.immune-system.L3/expl.13.webp",
+ "expl.16": {
+  "src": "media/img/sci.body.immune-system.L3/expl.16.webp",
   "drawn": true,
   "ar": 0.853,
   "crop": [
@@ -50,72 +65,65 @@
  "expl.2": {
   "src": "media/img/sci.body.immune-system.L3/expl.2.webp",
   "drawn": true,
-  "ar": 0.909,
-  "crop": [
-   0.105,
-   0.0362,
-   0.8725,
-   0.96
-  ]
+  "ar": 1.0
+ },
+ "expl.2.0": {
+  "src": "media/img/sci.body.immune-system.L3/expl.2.0.webp",
+  "drawn": true
  },
  "expl.3": {
   "src": "media/img/sci.body.immune-system.L3/expl.3.webp",
-  "drawn": true,
-  "ar": 1.334,
-  "crop": [
-   0.0088,
-   0.1562,
-   0.9825,
-   0.7362
-  ]
+  "drawn": true
+ },
+ "expl.3.0": {
+  "src": "media/img/sci.body.immune-system.L3/expl.3.0.webp",
+  "drawn": true
  },
  "expl.4": {
   "src": "media/img/sci.body.immune-system.L3/expl.4.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
+ },
+ "expl.4.0": {
+  "src": "media/img/sci.body.immune-system.L3/expl.4.0.webp",
+  "drawn": true
  },
  "expl.5": {
   "src": "media/img/sci.body.immune-system.L3/expl.5.webp",
-  "drawn": true,
-  "ar": 0.521,
-  "crop": [
-   0.2475,
-   0.0262,
-   0.5038,
-   0.9675
-  ]
+  "drawn": true
+ },
+ "expl.5.0": {
+  "src": "media/img/sci.body.immune-system.L3/expl.5.0.webp",
+  "drawn": true
+ },
+ "expl.5.1": {
+  "src": "media/img/sci.body.immune-system.L3/expl.5.1.webp",
+  "drawn": true
  },
  "expl.6": {
   "src": "media/img/sci.body.immune-system.L3/expl.6.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
+ },
+ "expl.6.0": {
+  "src": "media/img/sci.body.immune-system.L3/expl.6.0.webp",
+  "drawn": true
  },
  "expl.7": {
   "src": "media/img/sci.body.immune-system.L3/expl.7.webp",
   "drawn": true,
-  "ar": 1.092,
-  "crop": [
-   0.045,
-   0.1138,
-   0.9462,
-   0.8662
-  ]
+  "ar": 1.0
  },
  "expl.8": {
   "src": "media/img/sci.body.immune-system.L3/expl.8.webp",
   "drawn": true,
-  "ar": 0.921,
-  "crop": [
-   0.0462,
-   0.0462,
-   0.86,
-   0.9338
-  ]
+  "ar": 1.0
+ },
+ "expl.8.0": {
+  "src": "media/img/sci.body.immune-system.L3/expl.8.0.webp",
+  "drawn": true
  },
  "expl.9": {
   "src": "media/img/sci.body.immune-system.L3/expl.9.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
  },
  "flow.a1": {
   "src": "media/img/sci.body.immune-system.L3/flow.a1.webp",
@@ -206,41 +214,19 @@
  },
  "flow.e2": {
   "src": "media/img/sci.body.immune-system.L3/flow.e2.webp",
-  "drawn": true,
-  "ar": 0.851,
-  "crop": [
-   0.12,
-   0.0612,
-   0.7988,
-   0.9388
-  ]
+  "drawn": true
  },
  "flow.e3": {
   "src": "media/img/sci.body.immune-system.L3/flow.e3.webp",
-  "drawn": true,
-  "ar": 1.021,
-  "crop": [
-   0.08,
-   0.0275,
-   0.8412,
-   0.8238
-  ]
+  "drawn": true
  },
  "flow.g1": {
   "src": "media/img/sci.body.immune-system.L3/flow.g1.webp",
-  "drawn": true,
-  "ar": 0.917,
-  "crop": [
-   0.065,
-   0.0388,
-   0.8712,
-   0.95
-  ]
+  "drawn": true
  },
  "flow.g2": {
   "src": "media/img/sci.body.immune-system.L3/flow.g2.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
  },
  "flow.p1": {
   "src": "media/img/sci.body.immune-system.L3/flow.p1.webp",
@@ -252,6 +238,10 @@
    0.9838,
    0.6775
   ]
+ },
+ "hook": {
+  "src": "media/img/sci.body.immune-system.L3/hook.webp",
+  "drawn": true
  },
  "intro": {
   "src": "media/img/sci.body.immune-system.L3/intro.webp",
@@ -332,8 +322,7 @@
  },
  "setup.a5.1": {
   "src": "media/img/sci.body.immune-system.L3/setup.a5.1.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
  },
  "setup.a6.0": {
   "src": "media/img/sci.body.immune-system.L3/setup.a6.0.webp",
@@ -348,14 +337,7 @@
  },
  "setup.a6.1": {
   "src": "media/img/sci.body.immune-system.L3/setup.a6.1.webp",
-  "drawn": true,
-  "ar": 1.011,
-  "crop": [
-   0.0475,
-   0.025,
-   0.9038,
-   0.8938
-  ]
+  "drawn": true
  },
  "setup.a6.2": {
   "src": "media/img/sci.body.immune-system.L3/setup.a6.2.webp",
@@ -380,8 +362,7 @@
  },
  "setup.c1.2": {
   "src": "media/img/sci.body.immune-system.L3/setup.c1.2.webp",
-  "drawn": true,
-  "ar": 1.501
+  "drawn": true
  },
  "setup.c2.0": {
   "src": "media/img/sci.body.immune-system.L3/setup.c2.0.webp",
@@ -400,95 +381,67 @@
  },
  "setup.e1.0": {
   "src": "media/img/sci.body.immune-system.L3/setup.e1.0.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
  },
  "setup.e1.1": {
   "src": "media/img/sci.body.immune-system.L3/setup.e1.1.webp",
-  "drawn": true,
-  "ar": 1.171,
-  "crop": [
-   0.0,
-   0.1462,
-   1.0,
-   0.8538
-  ]
+  "drawn": true
  },
  "setup.e1.2": {
   "src": "media/img/sci.body.immune-system.L3/setup.e1.2.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
  },
  "setup.e1.3": {
   "src": "media/img/sci.body.immune-system.L3/setup.e1.3.webp",
-  "drawn": true,
-  "ar": 1.37,
-  "crop": [
-   0.0,
-   0.2325,
-   1.0,
-   0.73
-  ]
+  "drawn": true
+ },
+ "setup.e1.4": {
+  "src": "media/img/sci.body.immune-system.L3/setup.e1.4.webp",
+  "drawn": true
+ },
+ "setup.e1.5": {
+  "src": "media/img/sci.body.immune-system.L3/setup.e1.5.webp",
+  "drawn": true
  },
  "setup.e2.0": {
   "src": "media/img/sci.body.immune-system.L3/setup.e2.0.webp",
-  "drawn": true,
-  "ar": 1.337,
-  "crop": [
-   0.0188,
-   0.28,
-   0.9625,
-   0.72
-  ]
+  "drawn": true
  },
  "setup.e2.1": {
   "src": "media/img/sci.body.immune-system.L3/setup.e2.1.webp",
-  "drawn": true,
-  "ar": 2.055,
-  "crop": [
-   0.0462,
-   0.3988,
-   0.8938,
-   0.435
-  ]
+  "drawn": true
  },
  "setup.e2.2": {
   "src": "media/img/sci.body.immune-system.L3/setup.e2.2.webp",
-  "drawn": true,
-  "ar": 1.109,
-  "crop": [
-   0.0375,
-   0.0462,
-   0.925,
-   0.8338
-  ]
+  "drawn": true
+ },
+ "setup.e2.3": {
+  "src": "media/img/sci.body.immune-system.L3/setup.e2.3.webp",
+  "drawn": true
+ },
+ "setup.e2.4": {
+  "src": "media/img/sci.body.immune-system.L3/setup.e2.4.webp",
+  "drawn": true
  },
  "setup.e3.0": {
   "src": "media/img/sci.body.immune-system.L3/setup.e3.0.webp",
-  "drawn": true,
-  "ar": 1.373,
-  "crop": [
-   0.0238,
-   0.175,
-   0.975,
-   0.71
-  ]
+  "drawn": true
  },
  "setup.e3.1": {
   "src": "media/img/sci.body.immune-system.L3/setup.e3.1.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
  },
  "setup.e3.2": {
   "src": "media/img/sci.body.immune-system.L3/setup.e3.2.webp",
-  "drawn": true,
-  "ar": 1.06,
-  "crop": [
-   0.0462,
-   0.2025,
-   0.7962,
-   0.7512
-  ]
+  "drawn": true
+ },
+ "setup.e3.3": {
+  "src": "media/img/sci.body.immune-system.L3/setup.e3.3.webp",
+  "drawn": true
+ },
+ "setup.e3.4": {
+  "src": "media/img/sci.body.immune-system.L3/setup.e3.4.webp",
+  "drawn": true
  },
  "setup.g1.0": {
   "src": "media/img/sci.body.immune-system.L3/setup.g1.0.webp",
@@ -497,6 +450,10 @@
  },
  "setup.g1.1": {
   "src": "media/img/sci.body.immune-system.L3/setup.g1.1.webp",
+  "drawn": true
+ },
+ "setup.g1.2": {
+  "src": "media/img/sci.body.immune-system.L3/setup.g1.2.webp",
   "drawn": true,
   "ar": 1.575,
   "crop": [
@@ -506,32 +463,33 @@
    0.8453
   ]
  },
- "setup.g1.2": {
-  "src": "media/img/sci.body.immune-system.L3/setup.g1.2.webp",
-  "drawn": true,
-  "ar": 1.331
+ "setup.g1.3": {
+  "src": "media/img/sci.body.immune-system.L3/setup.g1.3.webp",
+  "drawn": true
+ },
+ "setup.g1.4": {
+  "src": "media/img/sci.body.immune-system.L3/setup.g1.4.webp",
+  "drawn": true
  },
  "setup.g2.0": {
   "src": "media/img/sci.body.immune-system.L3/setup.g2.0.webp",
-  "drawn": true,
-  "ar": 1.942,
-  "crop": [
-   0.0,
-   0.3145,
-   1.0,
-   0.6855
-  ]
+  "drawn": true
  },
  "setup.g2.1": {
   "src": "media/img/sci.body.immune-system.L3/setup.g2.1.webp",
-  "drawn": true,
-  "ar": 1.798,
-  "crop": [
-   0.0,
-   0.2596,
-   1.0,
-   0.7404
-  ]
+  "drawn": true
+ },
+ "setup.g2.2": {
+  "src": "media/img/sci.body.immune-system.L3/setup.g2.2.webp",
+  "drawn": true
+ },
+ "setup.g2.3": {
+  "src": "media/img/sci.body.immune-system.L3/setup.g2.3.webp",
+  "drawn": true
+ },
+ "setup.g2.4": {
+  "src": "media/img/sci.body.immune-system.L3/setup.g2.4.webp",
+  "drawn": true
  },
  "setup.p1.0": {
   "src": "media/img/sci.body.immune-system.L3/setup.p1.0.webp",
@@ -545,14 +503,11 @@
  },
  "setup.p1.2": {
   "src": "media/img/sci.body.immune-system.L3/setup.p1.2.webp",
-  "drawn": true,
-  "ar": 1.473,
-  "crop": [
-   0.0388,
-   0.0,
-   0.9225,
-   0.94
-  ]
+  "drawn": true
+ },
+ "setup.p1.3": {
+  "src": "media/img/sci.body.immune-system.L3/setup.p1.3.webp",
+  "drawn": true
  },
  "spot.0": {
   "src": "media/img/sci.body.immune-system.L3/spot.0.webp",
@@ -590,6 +545,10 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "story.2": {
+  "src": "media/img/sci.body.immune-system.L3/story.2.webp",
+  "drawn": true
+ },
  "story.3": {
   "src": "media/img/sci.body.immune-system.L3/story.3.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
@@ -597,18 +556,11 @@
  },
  "story.4": {
   "src": "media/img/sci.body.immune-system.L3/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true
  },
  "story.5": {
   "src": "media/img/sci.body.immune-system.L3/story.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
- },
- "story.6": {
-  "src": "media/img/sci.body.immune-system.L3/story.6.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true
  },
  "summary": {
   "src": "media/img/sci.body.immune-system.L3/summary.webp",

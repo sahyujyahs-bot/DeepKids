@@ -1,696 +1,887 @@
 # One cell, many jobs: how a baby's body gets built
 `sci.body.how-babies-grow.L4`
 
-**Summary.** Every cell in your body holds the same instructions, yet some become skin and some become brain. How do they choose? In this lesson you will use a colour map to see how cells can know where they are, see how a hand is made by taking away, and test how fast practice works.
+**Summary.** You began as one single cell, and now you have skin, bones, a heart and a brain. Nearly every cell in you carries the same instructions, so how did some of them become skin and others become brain? In this lesson you put drops of colour on wet paper strips to see how a cell could find out where in the body they are. You make a hand out of dough, you time yourself writing with the hand you don't usually use, and you find out how a baby gets oxygen before taking a single breath.
 
-**Intro.** *Spread your fingers wide and look at the gaps between them. Before you were born, there were no gaps. Your hand was a flat paddle, like a tiny oar. What made the gaps?* Nothing was cut and nothing was glued. Cells between the fingers received a signal, and they died on purpose. That left five fingers. In this lesson you find out how a body is built from one cell. You test how a signal that fades with distance can tell cells where they are. You time yourself writing with the wrong hand, to see how practice changes a brain. You also learn how a baby breathes and eats before birth, and why growth is fastest at the very start.
+**Intro.** *Pinch the skin on the back of your hand. It's soft, and it moves when you pull. Now press a little harder until you feel the bone under it, which is hard and doesn't bend at all. Both of them, the soft skin and the hard bone, grew from the same one cell that you began as, smaller than a full stop. And nearly every cell in your hand still carries a copy of the same instructions for building a body. So how did some cells become skin and others bone?* In this lesson you find out how a whole body gets built from one cell. You make a model of it with paper and colour, you shape a hand from dough, and you time yourself writing with your other hand to see what practice does. You also find out how a baby gets oxygen and food before birth, and at what age a child grows the fastest.
+
+**The big question, asked again at the end.** Your skin and your bones grew from one cell, and nearly all their cells carry the same instructions. So how did some cells become skin and others bone?
+
+**The idea a true answer holds (only IAm sees this).** Nearly every cell has all the instructions, but each kind of cell uses only some of them. Which ones they use depends on where the cell is. In a growing baby some cells send out chemical signals, and a signal gets weaker the farther it travels. So how much of it reaches a cell tells the cell where they are, and which instructions to use. The cells in one place became skin, the cells in another place became bone, and then they stayed that way.
 
 ## Learning outcomes
-0. I can explain that every cell in a body holds the same instructions, but each kind of cell uses different parts of them.
-1. I can describe how a signal that fades with distance lets cells find out where they are, and so what job to take.
-2. I can use a model, say what it shows and what it does not show, and write my claim, my evidence and my reasoning.
+0. I can explain that nearly every cell in a body has the same instructions, and that each kind of cell uses only some of them.
+1. I can describe how a signal that gets weaker with distance lets a cell find out where they are, and what job to take.
+2. I can use a model, and say what it shows and what it doesn't show.
 3. I can explain how a baby gets oxygen and food through the placenta, and what changes at the first breath.
-4. I can explain that cells die on purpose while a body is built, for example between the fingers.
-5. I can read a line graph of growth and say when a baby grows fastest and how growth slows.
-6. I can explain how practice changes the connections in a brain, and why a young child has more connections than an adult.
-7. I can describe how Hilde Mangold's experiment showed that neighbours tell cells what to become.
+4. I can explain that some cells die on purpose while a body is being built, for example the ones between the fingers.
+5. I can read a line graph of growth, and say when a child grows fastest and when slowly.
+6. I can explain what practice does to the connections in a brain.
+7. I can describe how Hilde Mangold's experiment showed that cells tell their neighbours what to become.
 
 ## Terms
-- **DNA**: A very long molecule inside nearly every cell. It holds the instructions for building and running a body. *e.g.* If you stretched out the DNA from one of your cells, it would be about two metres long.
-- **Gene**: One instruction on the DNA. Most genes tell a cell how to make one kind of protein, which is a building block or a worker in the body. *e.g.* One gene tells red blood cells how to make haemoglobin, which carries oxygen.
-- **Stem cell**: A cell that can divide to make more cells and that has not yet settled on a final job. Some stem cells can become many kinds of cell. *e.g.* Stem cells in your bone marrow make new blood cells every day.
-- **Specialised cell**: A cell that has settled on one job and has a shape that suits that job. People have more than 200 kinds. *e.g.* A nerve cell is long and thin to carry signals. A red blood cell is a round disc to carry oxygen.
-- **Signal**: A chemical message that one cell sends and other cells can sense. Cells use signals to tell neighbours what to do. *e.g.* A signal released in a growing embryo can tell nearby cells to become bone.
-- **Gradient**: A change that goes smoothly from a lot to a little over a distance. The amount of a signal falling away from its source is a gradient. *e.g.* The smell of tadka is strong in the kitchen and weaker in the next room.
-- **Embryo**: A baby in the first eight weeks of growing, while the main parts of the body are being laid down. *e.g.* At week four, an embryo is a small curved shape with a beating heart.
-- **Foetus**: A baby from the ninth week of growing until birth. By then every main part has begun, and the baby mostly grows bigger. *e.g.* A foetus kicks, swallows and hears long before birth.
-- **Programmed cell death**: Cells dying on purpose, when a signal tells them to, as part of building or caring for a body. The scientific name is apoptosis. *e.g.* The cells between your fingers died before you were born, and that left five separate fingers.
-- **Organiser**: A small group of cells in an embryo that sends signals telling nearby cells what to become. Hilde Mangold found the first one, in work published in 1924. *e.g.* A piece of organiser tissue moved to the wrong place made a second body start to grow there.
-- **Placenta**: A flat, soft organ that grows in the womb during pregnancy. It passes oxygen and food from the mother's blood to the baby, and waste back. *e.g.* The placenta is about the size of a dinner plate at birth.
-- **Haemoglobin**: A red protein inside red blood cells. It holds oxygen in the lungs and lets it go in the body. *e.g.* A baby before birth makes a kind of haemoglobin that holds oxygen more tightly than adult haemoglobin does.
-- **Cartilage**: A firm but bendy material that is not as hard as bone. Many of a baby's bones begin as cartilage and slowly harden. *e.g.* You can feel cartilage at the tip of your nose and in your ear.
-- **Growth plate**: A layer of growing cartilage near each end of a long bone. It makes the bone longer, and turns to bone when growing stops. *e.g.* Your thigh bone gets longer at its growth plates, until you are in your late teens.
-- **Fontanelle**: A soft spot in a baby's skull where the bones have not yet joined. It lets the head squeeze through birth and lets the brain grow. *e.g.* The big soft spot on top of a baby's head usually closes before the baby is two.
-- **Synapse**: The tiny gap where one nerve cell passes a signal to the next. A brain has a huge number of them. *e.g.* Each time you practise a skill, the synapses you use get stronger.
-- **Identical twins**: Two babies who began as one ball of cells that split in two early on. They have the same genes. *e.g.* Identical twins look alike, but they have different fingerprints.
+- **DNA**: A very long, thin molecule inside nearly every cell. The instructions for building and running the body are written along it. *e.g.* If you could pull the DNA of one of your cells out straight, it would be about two metres long, taller than most grown-ups.
+- **Gene**: One instruction on the DNA. Most genes tell a cell how to make one kind of protein, and proteins are what cells build with and work with. *e.g.* One gene tells a young red blood cell how to make a part of haemoglobin, the protein that carries oxygen.
+- **Stem cell**: A cell that hasn't settled on a final job. Stem cells can keep dividing, and some of the new cells take up a job. *e.g.* Stem cells in the soft middle of your bones (the marrow) make new blood cells all day and all night.
+- **Specialised cell**: A cell that has settled on one job and has the shape for it. People have more than 200 kinds. *e.g.* A nerve cell is long and thin, for carrying messages. A red blood cell is a small round disc, for carrying oxygen.
+- **Signal**: A chemical that some cells let out and other cells can sense. Cells use signals to tell each other what to do. *e.g.* In a growing baby, a signal from one group of cells can tell the cells near them to become bone.
+- **Gradient**: A smooth change from a lot to a little as you go along. *e.g.* The smell of tadka is strong next to the stove, weaker at the kitchen door and weaker still in the next room.
+- **Embryo**: The name for a baby in the first eight weeks of growing, when all the main parts of the body are being started. *e.g.* Four weeks in, an embryo is about as long as a grain of rice, and has a beating heart.
+- **Foetus**: The name for a baby from the ninth week of growing until birth. (Some people spell it fetus.) The main parts have all been started by then, so most of what is left is growing bigger and getting ready. *e.g.* A foetus kicks, swallows and can hear voices, months before being born.
+- **Programmed cell death**: When cells get a signal and take themselves apart, as a normal part of building or looking after a body. Scientists call it apoptosis. *e.g.* Ducks keep skin between their toes because most of the cells there don't die. In a chick most of them do.
+- **Organiser**: A small group of cells in a very young embryo that sends out signals telling the cells around them what to become. Hilde Mangold did the experiments that showed this. *e.g.* When an organiser was moved to another place on a newt embryo, a second body began to grow there.
+- **Placenta**: A flat, round organ that grows inside the womb. In it, oxygen and food pass from the mother's blood into the baby's blood, and waste passes back. *e.g.* By the time of birth the placenta is about as wide as a dinner plate.
+- **Haemoglobin**: The red protein inside red blood cells. It picks up oxygen in the lungs and lets go of it where the body needs it. *e.g.* Before birth a baby makes a different haemoglobin, one that holds on to oxygen more tightly than a grown-up's does.
+- **Cartilage**: A material in the body that is firm but bends. Most of a baby's bones begin as cartilage and slowly harden into bone. *e.g.* Bend the top of your ear. What you're bending is cartilage.
+- **Growth plate**: A thin layer of cartilage near each end of a long bone. This is where the bone gets longer. *e.g.* Your thigh bone has one near the hip and one near the knee. They turn into bone when you stop growing, in your teens.
+- **Fontanelle**: A soft spot on a baby's head, where the skull bones haven't met yet. The gaps let the head squeeze through at birth, and give the brain room to grow. *e.g.* The biggest one, on top of the head, usually closes between one and two years of age.
+- **Synapse**: The tiny gap where one nerve cell passes a message to the next. We also call it a connection. *e.g.* You have trillions of them in your brain. The ones you use again and again work better and better.
+- **Identical twins**: Two people who began as one ball of cells, which split into two very early. They started with the same genes. *e.g.* Identical twins often look very alike, but their fingerprints are different.
 
 ## Explanations
-### The same instructions in every cell · *defined*
-**Definition:** Nearly every cell in your body holds a full copy of your DNA, and each kind of cell reads only some of the genes.
+### You began as one cell · *defined*
+**Definition:** Your whole body grew from one cell, which divided into two, and those divided again, and again.
 
-You began as one cell. That cell split in two, and each new cell got a full copy of the DNA. They split again, and again, and copied the DNA each time. Today you have about 30 trillion cells, and almost all hold the same set of about 20,000 genes. A gene is one instruction, usually for making one kind of protein. A skin cell uses the genes for skin proteins. A red blood cell uses the genes for haemoglobin. The other genes stay switched off, like pages in a cookbook that a cook does not open today. One surprising proof comes from frogs. In 1962 John Gurdon took the nucleus, which holds the DNA, from a cell in a tadpole's gut. He put it into a frog's egg cell whose own nucleus he had removed. A few of these eggs grew into healthy tadpoles, and in later work some grew into frogs. So the gut cell still held every instruction.
-- e.g. A hair cell and a bone cell in the same person hold the same genes but use different ones.
-- e.g. A cloned animal such as Dolly the sheep (1996) grew from DNA taken from a cell in an adult's udder.
-- e.g. Red blood cells lose their DNA when they mature, so they are one of the few cells without it.
-### How cells become different kinds · *defined*
-**Definition:** Specialising is when a cell settles on one job, and uses only the genes for that job from then on.
+Your body is made of cells. A cell is a tiny living thing, and most are so small that you need a microscope to see them. Your skin is made of cells, and so are your bones, your heart and your brain. You have about 30 trillion of them now (that's 30 million million, and scientists worked it out by counting the cells in small bits of each part of the body). But nine months before you were born there was only one.
 
-In the first days, the cells in the growing ball are not yet different from each other. As the ball gets bigger, cells begin to choose different jobs. Scientists count more than 200 kinds of cell in a person. Each kind has its own shape that fits its work. Nerve cells are long and thin and carry signals. Muscle cells are long and can shorten. Red blood cells are small discs that carry oxygen. Some cells never fully settle. Stem cells stay ready to make new cells, for as long as you live. The stem cells in your bone marrow make about two million new red blood cells every second.
-- e.g. Early cells in the ball can become any part of the body, and later cells can become only some parts.
-- e.g. Stem cells in the lining of your gut replace it every few days.
-- e.g. Skin cells are replaced as the top layer wears off.
-### A signal that fades with distance tells cells where they are · *defined*
-**Definition:** In a growing embryo, some cells send out a chemical signal that spreads and gets weaker with distance, and nearby cells take different jobs depending on how much of it reaches them.
+Where did that one come from? An egg cell from one person joined with a sperm cell from another person, and the two became one new cell. That happens inside a body, or sometimes in a laboratory with the help of doctors. The new cell was about a tenth of a millimetre wide, so four or five of them in a row would fit across a full stop.
 
-A body needs the right cells in the right places. A cell cannot see or measure. But a cell can sense a chemical. In 1969 the British scientist Lewis Wolpert had an idea. Suppose a small group of cells sends out a signal. Cells close by get a lot of it, cells farther away get less, and cells far away get almost none. Cells could read the amount, and each would know their distance from the source. Many scientists have since found signals that work in this way. In the 1950s Rita Levi-Montalcini and Stanley Cohen found a chemical that guides growing nerve cells. It is called nerve growth factor, and they shared the Nobel Prize in 1986. In 1988 Christiane Nüsslein-Volhard and her team found one in a fruit fly egg. It marks which end will be the front of the baby fly and which end will be the back. Signals like this have been found in mice, chicks, fish and people. In humans, a signal called Sonic hedgehog helps to set the order of the nerve cells in the spine. Most of the detailed work was done on flies, frogs, chicks and mice, because their embryos are easy to study.
-- e.g. A paper strip dipped in dye at one end is dark near the dye and pale far from it, so the colour tells you the distance.
-- e.g. In the spinal cord, cells close to the signal become one type of nerve cell and cells far away become another.
-- e.g. Your five fingers get their different shapes partly from how much of a signal reaches each one.
-### Early cells are not yet fixed on a job: identical twins · *defined*
-**Definition:** Early in a baby's growth, cells have not yet settled on their jobs, so a ball of cells can split and each half can make a whole baby.
+Then that cell divided, which means splitting down the middle into two whole cells. Those two divided and made four, the four made eight, and by the fifth day there was a little ball of about 100 cells. They took in food and grew between the splits, and they kept dividing. In the womb (the part of the mother's body where a baby grows) the ball slowly became a baby. For the first eight weeks we call the growing baby an embryo.
 
-In 1891 the German scientist Hans Driesch shook apart the two cells of a sea urchin egg that had just divided. Each cell grew into a whole tiny sea urchin. Cells from the early ball are not fixed on being a left half or a right half. They follow what the cells around them are doing. Identical twins are the same idea in people. Very early on, the ball of cells splits in two, and each half builds a whole baby. Twins from one ball have the same genes. Non-identical twins come from two separate egg cells. They are as alike as any brother and sister. Later, cells do settle on their jobs. Cells from an older embryo that are moved keep the job they had, and do not take on the job of their new neighbours.
-- e.g. Identical twins have the same genes, but different fingerprints and different personalities.
-- e.g. Non-identical twins can be a boy and a girl, because they came from two different cells.
-- e.g. Moved cells from an early embryo follow their new neighbours, and moved cells from a later embryo keep their old job.
-### Building by taking away: cells that die on purpose · *defined*
-**Definition:** Programmed cell death is when cells receive a signal and take themselves apart, safely, as part of building a body.
+But if a cell only ever splits into two more cells, wouldn't you just get a bigger and bigger ball of cells all alike? You didn't. You got eyes, and knees, and a tongue. So something more must be happening than dividing.
+- e.g. A hen's egg, a mango seed and a frog's egg all start with one cell dividing too.
+- e.g. The numbers go 1, 2, 4, 8, 16, 32. Each time every cell divides, there are twice as many.
+### Nearly every cell has the same instructions · *defined*
+**Definition:** Nearly every cell in your body has a full copy of your DNA, and each kind of cell uses only some of the genes on it.
 
-Building a body is not only adding. Sometimes it is carving. Your hand began as a flat paddle. About six weeks after you began as one cell, signals told the cells between the finger lines to die. By week eight your fingers were separate. The cells did not burst. They folded themselves up and were cleared away by neighbouring cells. A chick has separate toes, because the cells between the toes die. A duck has webbed feet, because in a duck most of those cells stay alive. A tadpole's tail also disappears through cell death when the tadpole grows into a frog. Cell death does not stop after birth. Every day, your body removes tens of billions of old or worn cells, and stem cells make new ones to replace them. In 1972 John Kerr, Andrew Wyllie and Alastair Currie gave programmed cell death the name apoptosis. In a few babies, some cells between fingers do not die. Then two fingers stay joined, and a small operation can separate them.
-- e.g. Cells between your fingers and toes died before you were born.
-- e.g. A tadpole's tail disappears as the frog grows.
-- e.g. Every day your body clears away tens of billions of worn cells.
-### The placenta: where two bloodstreams meet · *defined*
-**Definition:** The placenta is an organ that grows in the womb. Blood from the mother and blood from the baby flow close together inside it, separated by a very thin wall.
+Inside nearly every cell there is a very long, very thin molecule called DNA. All the instructions for building and running your body are written along it, a bit like a very long line of writing. It's folded up small in the middle of the cell, in a part called the nucleus.
 
-A baby floating in water cannot breathe air or eat. The placenta does both jobs for them. The mother's blood flows through small pools inside the placenta. Inside the pools stand thousands of finger-like branches, which are full of the baby's blood. The cord carries blood between the baby and the placenta. The wall between the two bloodstreams is thinner than a hair, so oxygen and food pass through, and waste carbon dioxide passes back. Mother's blood and baby's blood do not mix. A baby can have a different blood group from their mother. The branches give the placenta a huge surface, so oxygen and food cross quickly. Measurements differ, but one often-quoted estimate is about 12 square metres, about the floor of a small room. The baby's own cells build the placenta, from the outer layer of the early ball of cells. The placenta also makes hormones and passes antibodies from the mother. Some harmful things can cross too, such as alcohol and some germs. That is why doctors advise pregnant women about medicines and what to avoid.
-- e.g. Oxygen flows from the mother's blood to the baby's blood, because the baby's blood holds oxygen more tightly.
-- e.g. Sugar and other food molecules cross the thin wall into the baby's blood.
-- e.g. After the baby is born, the placenta comes out of the womb a little later.
-### The first breath: how the body switches over · *defined*
-**Definition:** At birth, the lungs fill with air for the first time, blood begins to flow through them, and the small shortcuts in the baby's heart and blood vessels close.
+One instruction on the DNA is called a gene. You have about 20,000 of them. And what does a gene tell a cell to do? Most of them tell the cell how to make one kind of protein. Proteins are what a cell builds with and works with. One protein, keratin, makes skin and hair tough. Another one, haemoglobin, is red and carries oxygen in your blood.
 
-Before birth, a baby's lungs are filled with fluid and do not breathe air. Most of the baby's blood skips the lungs. It takes two small shortcuts, in the heart and in a blood vessel near it. During birth, the baby is squeezed on the way out, and this helps push fluid out of the lungs. The baby cries, and breathes in. Air opens the lungs, and blood starts to pour through them. The change in pressure shuts the shortcuts within days. The cord is no longer needed. The belly button is where the cord was. Over the first six months, the baby also swaps the haemoglobin they made before birth for adult haemoglobin.
-- e.g. A baby's first cry is also the first time their lungs fill with air.
-- e.g. A premature baby may need extra oxygen, because the lungs are not yet ready for air.
-- e.g. The belly button is the small scar left by the cord.
-### Growth is not steady: fast, then slower, then a spurt · *defined*
-**Definition:** A child grows quickly in the first two years, more slowly through middle childhood, and then quickly again in a growth spurt in the early teens.
+Before a cell divides, all of the DNA gets copied, so each of the two new cells gets the full set. That has happened at every split since you were one cell. So a cell in your skin also has the gene for haemoglobin, and a cell in your eye also has the gene for keratin.
 
-A healthy baby grows about 25 centimetres in their first year, from about 50 to about 75 centimetres. In the second year they grow about 12 centimetres more. From age three until the teens, a child grows around five to six centimetres a year. Then comes a spurt, when the body can grow eight to ten centimetres in one year. Girls usually have the spurt earlier than boys. Long bones grow longer at their growth plates, the layers of cartilage near each end. Cartilage cells multiply and the new cartilage turns to bone. When growing ends, in the late teens, the growth plates close. In 2006 the World Health Organization published growth charts made from well-fed, well-cared-for children in six countries, Brazil, Ghana, India, Norway, Oman and the United States. The children grew in almost the same way. That shows that growth depends much more on food, care and health than on where a child lives.
-- e.g. A baby grows about 11 centimetres longer in the first three months, and only about 4 centimetres longer between 9 and 12 months.
-- e.g. A child of seven grows slowly but steadily, a few centimetres a year.
-- e.g. Many teenagers grow faster than at any time since they were babies.
-### Soft bones, soft spots · *defined*
-**Definition:** A newborn has about 300 bone pieces, many of them still partly cartilage. Over the years, pieces join and cartilage hardens until an adult has 206 bones.
+Then why isn't your eye covered in hair? Because having an instruction is not the same as using it. Imagine two cooks who each have the same thick cookbook. One opens it at the dosas and the other at the kheer, and they make different food, though every page is in both books. A cell does something like that. A skin cell uses the genes for keratin and many others for being skin, and the haemoglobin gene stays switched off. (A cell doesn't read or choose the way a cook does. Chemicals in the cell switch genes on and off.)
 
-A baby's skull is made of several plates that are not yet joined. The gaps between them are the fontanelles, or soft spots. During birth the plates can slide over each other, so the head can squeeze through the narrow passage. After birth the soft spots leave room for the fast-growing brain. The big one on top closes between about one and two years of age. The wrist begins as a handful of cartilage pieces that slowly harden into eight small bones. Doctors can read a child's age from an X-ray of the wrist, because the bones appear one by one. The standard picture book for this was made in 1950 by William Greulich and Sarah Idell Pyle. Many bones also join as you grow. The base of the spine, for example, begins as several pieces that fuse into one.
-- e.g. A newborn's wrist is mostly cartilage, and an adult's wrist has eight hard bones.
-- e.g. The soft spot on top of a baby's head is covered by tough skin that protects the brain underneath.
-- e.g. A baby has about 300 bone pieces, and an adult has 206 bones.
-### The brain: born with more connections than we keep · *defined*
-**Definition:** A young child's brain makes many more connections between nerve cells than it keeps. Connections that are used get stronger, and connections that are not used fade.
+Why do we keep saying "nearly every cell"? Because a few don't have it. Your red blood cells throw out their nucleus, with the DNA in it, when they're fully grown, and that leaves more room for haemoglobin.
+- e.g. A bone cell and a skin cell in your hand have the same genes. The bone cell uses the ones for hard bone, and the skin cell doesn't.
+- e.g. A few genes are used by every cell, such as the ones for getting energy from food.
+### How do we know a gut cell still has every instruction? · *defined*
+**Definition:** John Gurdon took the nucleus from a gut cell of a tadpole, put it into an egg, and a whole new tadpole grew.
 
-A newborn already has most of the roughly 86 billion nerve cells they will ever have. A newborn's brain weighs about a quarter to a third of an adult brain. By age three it is about four-fifths of the adult size, and by age five about nine-tenths. In those years, the number of synapses shoots up. In 1979 the neurologist Peter Huttenlocher counted synapses in brains and found that a young child has far more than an adult. Then the brain prunes, which means it cuts back. Synapses that are used often are made stronger. Synapses that are not used are removed. This is how practice works. When you practise a skill, you make particular connections stronger, and the skill gets faster and easier. London taxi drivers must learn the whole city. A study in 2000, led by Eleanor Maguire, found that the back part of their hippocampus, a part of the brain used for finding the way, was larger than in other adults. So what a person does again and again changes how their brain is wired.
-- e.g. A baby who hears two languages keeps the sounds of both.
-- e.g. A skill such as riding a cycle feels hard at first, and then your connections strengthen and it feels easy.
-- e.g. Learning to write with the wrong hand gets quicker with each try.
-### What shapes a person: genes, surroundings, or both? · *debated*
-Genes give the instructions, but a baby's surroundings change how the instructions are used. Scientists agree on this. They argue about how much each one counts, and about how the surroundings make their mark. In the winter of 1944 to 1945 the Netherlands had a famine called the Hunger Winter. Babies whose mothers were hungry in early pregnancy grew up with more health problems as adults, even though they had the same parents as their brothers and sisters. Zena Stein, Mervyn Susser and their team were among the first to study this. Scientists still debate exactly how the hunger left its mark.
-- e.g. Identical twins have the same genes but are not the same.
-- e.g. A well-fed, well-cared-for child grows taller than the same child would with too little food.
-- e.g. A child's language comes from the people around them, not from their genes.
-- **Genes matter most:** Studies of twins find that height and many other features are very similar in identical twins, even when they are raised apart. The genes set the main plan.
-- **Surroundings matter most:** Food, health, care and learning change how a body grows. The Hunger Winter showed that what a mother eats can shape a baby's health for life.
-- **Both together, in ways still being worked out:** Chemical tags on the DNA, which switch genes on and off, may carry the marks of early life. Scientists disagree on how large these marks are, and how long they last.
+Scientists used to wonder about this. When cells become gut cells, do they keep the instructions for eyes and legs, or lose the ones they don't need? You can't tell just by looking.
+
+In England a young scientist called John Gurdon tested it with frogs, and his results came out in 1962. He took the nucleus (the part with the DNA) out of a cell from a tadpole's gut. Then he took a frog's egg, destroyed the egg's own nucleus, and put the gut cell's nucleus in its place. So now the egg had only the instructions from a gut cell.
+
+If a gut cell had lost the instructions for eyes, what would you expect? No eyes. But out of 726 eggs that he tried this on, 10 grew into normal tadpoles, with eyes, a tail and everything else, and later some tadpoles made in this way grew into frogs who had young of their own. Most of the eggs didn't grow, because moving a nucleus is rough and the egg has to switch all the old genes back on. But even one whole tadpole is enough to show that the instructions were all still there.
+
+In 1996 a sheep called Dolly was born in Scotland from the DNA of a cell from a grown-up sheep's udder (the part that makes milk). An animal made like this, with the same DNA as another animal, is called a clone. In India, scientists at the National Dairy Research Institute in Karnal cloned a buffalo calf in 2009.
+- e.g. 10 out of 726 is a little more than 1 in every 100.
+### Cells become different kinds · *defined*
+**Definition:** A specialised cell is a cell that has settled on one job, and uses the genes for that job.
+
+For the first few days, the cells in the little ball are all much alike, and any one of them could still become almost any part of you. Then, as the ball grows, groups of cells start using different genes. One group starts making the proteins for muscle, and another the proteins for nerves. Bit by bit they look different and do different work.
+
+When a cell has settled on one job we say that the cell is specialised. Scientists have counted more than 200 kinds in a person, and the shape of each kind goes with the work they do. Nerve cells have a long thin part, like a wire, because they carry messages from one place to another. The longest ones in you go from your lower back all the way to your toes. Muscle cells are long too, but they can shorten, and that's what pulls your bones when you move. Red blood cells are small round discs, bendy enough to squeeze through the thinnest blood vessels.
+
+Once cells have settled, can they change to another job? In your body, hardly ever. Skin cells make more skin cells, and don't turn into nerve cells. That's why you don't find a tooth growing on your elbow.
+
+So now the question is, who tells them? All these cells have the same instructions. What makes one group use the muscle genes and the next group the nerve genes?
+- e.g. Cells that line the inside of your cheek are flat, like tiles on a floor.
+- e.g. Some cells at the back of your eye can sense light, and no other cells in you can do that the way they do.
+### Stem cells: the ones who haven't settled · *defined*
+**Definition:** Stem cells are cells that keep dividing and haven't taken a final job, so they can keep making new cells for the body.
+
+If you scrape your knee, where does the new skin come from? Most specialised cells don't divide much, and some, like red blood cells, can't divide at all. But your body keeps some cells that haven't settled on a final job. They're called stem cells.
+
+When a stem cell divides, one of the two new cells can stay a stem cell, and the other can go on and become a skin cell or a blood cell. So the stem cells don't run out.
+
+You have them in many places. The ones at the bottom of your skin make new skin, and the ones in the lining of your gut replace the whole lining every few days. The ones in your bone marrow (the soft part inside some bones) make about two million new red blood cells every second. That number is worked out from how many red blood cells a grown-up has, and how long each one lasts, which is about four months.
+
+But they can't all become anything. A stem cell in your marrow makes blood cells, and doesn't make skin. Only the cells of a very young embryo can become every part of a body.
+- e.g. When someone's own marrow is ill, doctors can sometimes give them healthy blood stem cells from another person.
+- e.g. The dust in a room has dead skin cells in it. The stem cells below have already made new ones.
+### A signal that gets weaker tells a cell where they are · *defined*
+**Definition:** Some cells send out a chemical signal. It gets weaker as it spreads, so the amount that reaches a cell depends on how far away they are, and that helps decide the job they take.
+
+Imagine you're in bed, in the dark, and someone in the kitchen is frying onions. You can't see the kitchen. But if the smell is very strong, you know that the kitchen is near, and if you can only just smell it, the kitchen is far. The smell gets weaker as it spreads, so how strong it is tells you something about where you are.
+
+A cell can't see where they are either, and they can't smell the way you do. But on the outside of a cell there are proteins that certain chemicals fit into, and that's how a cell senses them. In an embryo, a small group of cells makes one of these chemicals and lets it out. We call the chemical a signal. It spreads out between the cells, and it gets weaker and weaker as it goes, because it thins out and some of it gets used up on the way. So the cells close by get a lot, the ones in the middle get some, and the ones far away get very little.
+
+A change like that, smoothly from a lot to a little, is called a gradient.
+
+And now each cell does something different, depending on how much has reached them. A lot of signal switches on one set of genes. A medium amount switches on another set, and a little, another. So cells with exactly the same instructions end up with different jobs, just because of where they are.
+
+This happens in your own back. When you were an embryo of about four weeks, a signal spread out from one side of the tube that was going to be your spinal cord (the thick bundle of nerves inside your backbone). Cells quite near it became the nerve cells that move your muscles. Cells farther away became other kinds of nerve cell.
+
+In this lesson you use a strip of paper and some colour in place of cells and a signal. That's called a model: something simpler that stands for the real thing, so that we can see one idea clearly. It shows how a thing can get weaker along the way. But it can't show everything, because paper isn't alive, and it has no genes to switch on.
+- e.g. Scientists named one of these signals Sonic hedgehog, after a video game character. It works in your spinal cord and also helps to make your thumb different from your little finger.
+- e.g. There can be several signals at once, coming from different sides, and then a cell's place is known more exactly.
+### Who found these signals? · *defined*
+**Definition:** The idea that cells find their place from the amount of a signal was worked out by many people over many years, in chicks, flies and mice.
+
+In 1969 a scientist called Lewis Wolpert wrote down the idea that a cell could tell their place from the amount of a signal. He compared it to a flag with three colours, blue, white and red. Cells that get a lot make the blue part, cells that get a medium amount make the white part, and the ones that get little make the red part. But at that time nobody had found a signal that really worked like this in an animal.
+
+In 1988 Wolfgang Driever and Christiane Nüsslein-Volhard found one, in the egg of a fruit fly (the tiny flies that sit on ripe bananas). There's a lot of this signal at one end of the egg and less and less towards the other end, and the end with a lot becomes the head.
+
+Before that, in the 1950s, Rita Levi-Montalcini had found that a chemical from a growth in mice made the nerves of a chick grow towards it. She had started this work during the Second World War in a small laboratory in her own bedroom in Italy, because the laws there didn't allow Jewish people like her to work at a university. Stanley Cohen worked out what the chemical was, and the two shared a Nobel Prize in 1986. It's called nerve growth factor.
+
+Why flies, frogs and chicks so much, and not people? Their embryos grow in eggs where they can be watched, and they grow fast. And it would not be right to do such tests on a human baby. Many people also ask how much of this it's right to do to other animals, and there are rules about it now.
+- e.g. The same families of signals turned up again in fish, mice and people, so they must be very old.
+### Hilde Mangold's test: neighbours tell cells what to become · *defined*
+**Definition:** Hilde Mangold moved a small piece of one newt embryo onto another, and the cells around the piece began to build a second body.
+
+We said that cells get their jobs from signals around them. How could anyone test that? You'd have to change a cell's neighbours, and see if the job changes. In Germany, about a hundred years ago, a student called Hilde Mangold did just that. Her teacher was Hans Spemann.
+
+She worked with newts, small animals with a tail who look a bit like lizards but live partly in water, like frogs. Their embryos are about two millimetres wide, so she worked under a microscope, with very fine tools. She took two embryos, one from a pale kind of newt and one from a dark kind. From the pale one she cut a tiny piece, from the place where the back was going to be. Then she put it into the dark one, on the side that was going to be the belly.
+
+Why one pale and one dark? So that afterwards she could look at any cell and tell if they had come from the moved piece or belonged to the embryo who got it (that one is called the host).
+
+The dark embryo began to grow a second body on the belly side, with a back and the beginnings of a brain, joined to the first. And when she looked at the cells in it, most of them were dark. So the second body was not just the moved piece growing bigger. Those dark cells would have become belly, and instead the little piece had told them to become a back and a brain.
+
+Spemann called such a piece the organiser. Later, scientists found the signals that it sends out. Their paper came out in 1924, after more than 250 tries over three springs. Most of the embryos died after the cutting, because there were no medicines then to stop germs, so only a few grew far enough to show a second body.
+- e.g. If the moved piece came from another part of the embryo, a second body usually didn't grow.
+- e.g. Frogs, chicks and mice have a group of cells like this too.
+### Early cells can still become anything: identical twins · *defined*
+**Definition:** Very early on, the cells haven't settled, so if the ball of cells splits in two, each half can make a whole baby.
+
+What would happen if the little ball of cells broke into two halves, a few days after the start? You might think each half would make half a baby. But each half makes a whole one. That's how identical twins begin.
+
+Why doesn't it make two halves? Because these early cells haven't settled on a job yet. No cell is "the left arm cell". When the ball splits, the cells in each half sense the neighbours they have now, and together they start on a whole body. Both twins came from the same first cell, so they began with the same genes, and that's why they often look so alike.
+
+Other twins begin differently. Two egg cells are there at the same time, and each one joins with a sperm cell of their own. So there are two first cells from the beginning. Such twins are as alike as any brothers and sisters, and one can be a boy and the other a girl. They're called non-identical twins.
+
+After about two weeks the cells have started on different jobs, and a ball can't split into two whole babies any more. If scientists move a piece of an older embryo to a new place, the cells there mostly keep the job they had.
+- e.g. In 1891 Hans Driesch shook apart the first two cells of a sea urchin (a small round animal with spines who lives in the sea). Each cell grew into a whole, smaller sea urchin.
+- e.g. Identical twins have different fingerprints, because the small ridges form in the womb and depend on tiny things like how each one pressed against the sides.
+### Some cells die on purpose, and that makes your fingers · *defined*
+**Definition:** Programmed cell death is when cells get a signal and take themselves apart, as a normal part of building a body.
+
+You may think that a hand grows by pushing out five fingers, one by one. It doesn't. About five weeks after the first cell, your hand was a small flat shape, like a table tennis bat, with no fingers on it at all.
+
+Inside that flat shape, five lines of cells began to turn into finger bones. Between the lines there were cells too, and they filled the gaps. Then, in the seventh and eighth weeks, those cells in between got a signal, and they died. As they went, the gaps opened from the top down, and five separate fingers were left.
+
+How can cells die on purpose? They have genes for it. When the signal comes, they switch those genes on, cut up their own insides and break into small neat packets. The cells next to them take in the packets and use what's in them again. Nothing spills out, so it doesn't hurt the cells around. That's different from a cut on your knee, where cells get torn open, and the place turns red and sore.
+
+It's called programmed cell death, because the instructions for it are already in the cell. So a body isn't built only by making more cells, but also by taking some away.
+
+In a few babies, some of the cells between two fingers stay, and those two fingers are joined by skin. Many people live happily with that, and if it gets in the way, doctors can separate the fingers with an operation.
+- e.g. Your toes were made in the same way, a few days after your fingers.
+- e.g. Your eyelids were closed for months before birth, and then they separated too.
+### Ducks, tadpoles, and you today · *defined*
+**Definition:** Programmed cell death shapes other animals too, and it goes on in your body every day.
+
+Look at a duck's foot if you get the chance. Between the toes there's skin, which pushes the water back when they swim. A hen's toes are separate. But when both are tiny embryos inside the egg, their feet look nearly the same, flat, with skin between the toes. In the chick most of the cells between the toes die. In the duck, other signals tell most of those cells to stay alive, so the skin stays.
+
+A tadpole has a long tail, and a frog has none. Where does the tail go? It doesn't fall off. The cells in it die on a signal, bit by bit, and the young frog takes in what they were made of and uses it as food.
+
+And in you it's happening right now. Tens of billions of your cells die like this every day, most of them because they're old or worn out or not needed any more, and new ones take their place. Cells who have been damaged can also take themselves apart, and that protects the rest of you.
+
+In 1972 three scientists, John Kerr, Andrew Wyllie and Alastair Currie, described how these cells die and gave it the name apoptosis, from a Greek word for leaves or petals falling.
+- e.g. A tree lets go of a leaf in a planned way too. A layer of cells at the bottom of the stalk comes apart, and the leaf drops.
+### The placenta: how a baby gets oxygen and food · *defined*
+**Definition:** The placenta is an organ where the mother's blood and the baby's blood flow very close together. Oxygen and food pass through the thin wall between them, but the two bloods don't mix.
+
+Before birth, a baby floats in a bag of fluid inside the womb. They can't breathe air there, and nobody can hand them any food. But their cells need oxygen and food all the time, just as yours do. So where do these come from? From the blood of the person who is pregnant. (We'll say the mother here.)
+
+She breathes in, and oxygen goes from her lungs into her blood. She eats, and sugar and other food go into her blood too. That blood flows to the placenta, a flat round organ stuck to the inside wall of the womb. And who built it? Mostly the baby's own cells. Some cells of that early ball became the baby, and others became the placenta.
+
+Inside the placenta there are thousands of tiny branches, like the branches of a tree, and the baby's blood flows inside them. All around the branches is the mother's blood. The wall of a branch is much thinner than a hair, and there are no holes in it for blood cells. So the two bloods come very, very close, but they stay apart. That's why a baby can have a different blood group from their mother.
+
+Oxygen is so small that it goes through the thin wall, from where there's more of it (the mother's side) to where there's less (the baby's side). And the baby's haemoglobin, the red protein that carries oxygen, holds on to oxygen more tightly than the mother's does, which helps the baby's blood pick up enough. Food goes across too. Carbon dioxide and other waste go the opposite way, from the baby's blood to the mother's, and she breathes the carbon dioxide out.
+
+Then the baby's blood goes back to the baby through the cord, a soft tube that joins the placenta to the baby's belly. It's the baby's own blood in the cord, all of it, going round and round between the two.
+- e.g. After the baby is born the placenta isn't needed, so it comes out too, usually within half an hour.
+- e.g. The cord has three blood vessels in it: one brings blood to the baby, and two take it back to the placenta.
+### What else the placenta does · *defined*
+**Definition:** The placenta also makes chemical messages and passes on protection against germs, and some harmful things can get through it.
+
+Why does the placenta need so many branches? If it were just one flat wall, only a little oxygen could get across at a time. All those branches together have a surface of about 12 square metres, which is about the floor of a small room, folded into something the size of a dinner plate. (That's an estimate, and different measurements give different numbers.)
+
+The placenta makes hormones too. A hormone is a chemical message that travels in the blood. Some of these tell the mother's body to keep the womb ready for the baby. And in the last months, antibodies go across from her blood. Antibodies are proteins that help fight germs, so the baby is born with some protection against illnesses that the mother has met already.
+
+But the wall can't keep out everything that's bad for a baby. Alcohol gets through, and so do some medicines, things from tobacco smoke, and a few germs. That's why doctors and nurses tell people who are pregnant what to avoid, and check any medicine with them.
+- e.g. Ravens, hens and lizards don't have a placenta like this. Their babies get their food from the yolk in the egg.
+- e.g. Dogs, cows, whales and bats all have a placenta.
+### The first breath · *defined*
+**Definition:** At birth the lungs fill with air for the first time, blood starts to flow through them, and the placenta is not needed any more.
+
+Before birth, a baby's lungs are full of fluid, not air. They don't need them yet, because the oxygen comes from the placenta. So most of the baby's blood doesn't even go through the lungs. There are two small openings, one inside the heart and one in a blood vessel next to it, and the blood takes them like a shortcut, past the lungs.
+
+Then the baby is born, and in the next minute or so a lot happens. Most of the fluid leaves the lungs. Some is pressed out, and the lungs soak up the rest into the blood. The baby takes a breath, and often cries. Air opens up the lungs for the first time.
+
+As soon as the lungs open, blood begins to flow through them in large amounts, picks up oxygen there, and carries it to the rest of the body. Now the shortcuts are no use. The one in the heart is pushed shut within minutes, and the one beside the heart closes in a day or two. In some people a small opening stays, and doctors check babies for that.
+
+And the cord? The baby doesn't need it now. Someone clamps it and cuts it, which doesn't hurt, because there are no nerves in it that feel pain. The small piece that's left dries up and falls off in a week or two. The place where it was joined is your belly button.
+- e.g. Babies who are born too early sometimes need help to breathe, because their lungs aren't ready. Hospitals have machines for that.
+- e.g. A baby can be born through the vagina, or through a cut that doctors make in the belly (a caesarean). Both kinds of babies take their first breath in the same way.
+- e.g. Over the first six months or so, the baby's blood changes from baby haemoglobin to the grown-up kind.
+### When do we grow the fastest? · *defined*
+**Definition:** After birth a child grows fastest in the first months, then more slowly for years, and then fast again for a while in the teens.
+
+Do you grow the same amount each year? You could find out from marks on a door frame, if somebody made them on your birthdays. Doctors have done this for thousands of children, so we know what usually happens.
+
+A newborn baby is about 50 centimetres long, and at one year about 75. That's 25 centimetres in one year. In the second year it's about 12 centimetres more. From then on it slows down, and between about four years old and the start of the teens most children grow around 5 or 6 centimetres a year. So you're probably growing at a slow and steady pace right now.
+
+Even inside the first year it isn't steady. In the first three months a baby gets about 11 centimetres longer, and in the last three months of that year only about 4.
+
+Then comes a growth spurt, when the body grows fast again for two or three years, up to 8 to 10 centimetres in the fastest year. It often starts at around 10 or 11 in girls and around 12 or 13 in boys, but it can be a good deal earlier or later. After it, growing slows down and stops, usually between about 15 and 20.
+
+You can see all this on a line graph. Age goes along the bottom and height goes up the side. Where the line is steep, height is changing a lot in a short time, so the child is growing fast. Where it's nearly flat, the growing is slow. If the line went completely flat, the person would have stopped growing.
+- e.g. Before birth it's even faster. From the eighth week to birth a baby goes from about 3 centimetres to about 50.
+- e.g. A blue whale baby gets about 90 kilograms heavier in a day.
+### Every child has a line of their own · *defined*
+**Definition:** Healthy children are different heights. What doctors look at is whether a child keeps growing steadily along their own line.
+
+In any class there are tall children and short children, and both can be growing just fine. So how does a doctor know that a child is growing well? They don't check if the child is as tall as the next one. They measure the same child again and again and draw a line graph. If the line keeps going up steadily, in the child's own way, the child is probably growing well, whether the line is high or low on the page.
+
+If a line suddenly goes flat, the doctor asks why. Perhaps the child was ill, or isn't getting enough food. If you're ever worried about how you're growing, tell a grown-up, and they can ask a doctor to look.
+
+Your height depends partly on your genes. But it depends on food, clean water, sleep and being well too. The World Health Organization measured about 8,000 young children in Brazil, Ghana, India, Norway, Oman and the United States, all of them well fed and cared for, and in all six countries they grew in almost the same way. So when children in one place are shorter than in another, a big part of the reason is often food and illness, and not the country.
+- e.g. In India many families have a Mother and Child Protection card, with a page where a health worker marks a baby's growth.
+- e.g. Some people are very short or very tall because of one gene. Their bodies are following a line of their own too.
+### How does a bone get longer? · *defined*
+**Definition:** A long bone grows at its growth plates, thin layers of cartilage near each end where cells keep dividing.
+
+Bone is hard, so how can it grow? It can't stretch. And if it just grew thicker all over, you wouldn't get taller.
+
+Near each end of a long bone, like the one in your thigh, there's a thin layer that isn't bone yet. It's cartilage, which is firm but bends, like the top of your ear. That layer is called a growth plate. The cells in it keep dividing, so there's more and more cartilage, and it pushes the end of the bone farther away. On the side towards the middle, the older cartilage turns into bone. So the bone gets longer, and the growth plate moves outwards with the end.
+
+In the teens, the cartilage in the growth plates all turns to bone. We say that the plates have closed, and after that the bones can't get longer. That's when you stop growing taller. Nearly all of your height comes from your leg bones and your backbone growing in this way.
+- e.g. Doctors look at the growth plates on an X-ray if they want to know how much more a child will grow.
+- e.g. If a child breaks a bone near a growth plate, doctors keep a careful eye on it while it heals.
+### Soft bones and soft spots · *defined*
+**Definition:** A newborn has about 300 pieces of bone and cartilage. Many of them join as the child grows, and a grown-up has 206 bones.
+
+A newborn baby has more bones than you do. About 300 pieces are usually counted, and many of them are still partly cartilage. A grown-up has 206. Where did the others go? They didn't disappear. Pieces that sat next to each other grew together and became one. At the bottom of your back, for example, five separate pieces join to make one bone.
+
+On a baby's head you can see why having separate pieces is useful. The skull is made of several curved plates with gaps between them. At birth the plates can slide a little over each other, so that the head gets narrower and can come out. Afterwards the gaps leave room, because the brain grows very fast in the first two years.
+
+The widest gaps are called fontanelles, or soft spots. The largest is on top of the head, towards the front, and it usually closes between one and two years of age. There's tough skin over it, so touching it softly is fine, but never press on it. And if a baby's soft spot ever looks very sunken or is bulging, a grown-up should call a doctor straight away.
+
+Your wrist has eight small bones, and in a newborn they're all still cartilage. They harden one after another, over years. So a doctor can look at an X-ray of a wrist and see how far along the bones are. William Greulich and Sarah Idell Pyle made a book of such X-rays in 1950, and doctors still use it.
+- e.g. Your kneecaps were cartilage when you were born, and began to harden when you were about three to five years old.
+### The brain: what you use gets stronger · *defined*
+**Definition:** A young child's brain makes more connections than it will keep. The ones that are used get stronger, and many that aren't used are removed.
+
+You were born with nearly all the nerve cells that you'll ever have in your brain, about 86 billion. So what changes when you learn to walk, or talk, or ride a cycle? Mostly it's the connections between those cells.
+
+A nerve cell passes messages on to other nerve cells. Where one cell meets the next there's a tiny gap, and the message goes across it as a chemical. That meeting place is called a synapse, or simply a connection. When you write the letter A, a message travels along a path of many nerve cells, from one to the next, down to the muscles of your hand.
+
+In the first few years a child's brain makes an enormous number of connections, more than a grown-up has. Later many of them are taken away again. Which ones stay? Mostly the ones that get used. If you hear Tamil and Hindi every day, the connections for the sounds of both languages are used every day, and they stay and get stronger. Connections that are hardly used get weaker, and many are removed.
+
+This is also what happens when you practise. Each time you do something, messages go along the same path, and the connections on that path get a little stronger. So the message gets through more easily, and the thing that was hard gets quicker and smoother. The brain doesn't grow a new part for it. And it isn't only for children. A grown-up's connections change with practice too, though some things, like the sounds of a new language, are usually easier to learn when you're small.
+
+Peter Huttenlocher counted connections under a microscope, in the brains of people who had died at different ages, and in 1979 he wrote that young children had about half as many again as grown-ups. In 2000 Eleanor Maguire and her team looked at the brains of taxi drivers in London, who have to learn thousands of streets by heart. A part of the brain that helps us find our way was larger at the back in those drivers than in other people.
+- e.g. A baby who can hear learns from voices, and a deaf baby whose family signs learns from hands. Both are building a language in the brain.
+- e.g. You may have heard that we use only a tenth of our brain. It isn't true. In the course of a day we use nearly all of it.
+### Is it our genes, or everything around us? · *debated*
+Why are you as tall as you are, and why do you like the things you like? Some of it comes from your genes. Some comes from everything around you: food, illness, the people who look after you, what you hear and do each day, and chance. All scientists agree that both matter, and that they work together. What they don't agree on is how much each one counts, and that isn't the same for every feature.
+
+Here's something that made people think. In the winter of 1944 to 1945, during the war, there was very little to eat in a part of the Netherlands. It's called the Hunger Winter. Many years later scientists, among them Zena Stein and Mervyn Susser, studied people whose mothers had been pregnant in that winter. As grown-ups, some of them had more health problems than their own brothers and sisters, who were born before or after it. They had the same parents, but not the same start. Scientists are still working out how those few months could leave a mark that lasted so long.
+- e.g. Identical twins began with the same genes, and still each is a different person.
+- e.g. The language you speak comes from the people around you, whatever your genes are.
+- **Scientists who study twins:** They compare identical twins with other twins. For height, identical twins are much more alike, even when they grew up in different homes. So they say that genes count for a lot when it comes to height, as long as there's enough food.
+- **Scientists who study food and health:** They see that when children get more food and fewer illnesses, a whole country can get taller in two or three generations. Genes don't change that fast, so they say that what's around us counts for a great deal.
+- **Scientists who study how genes are switched on:** They look at small chemical tags on the DNA that help to switch genes on and off. Food and stress can change some tags, so they say that we can't neatly separate the two. How long such marks last is still argued about.
 
 ## Mostly agreed
-- Nearly every cell in a body holds the full set of instructions, and each kind of cell uses only some of them. *How we know:* In 1962 John Gurdon put the nucleus from a tadpole's gut cell into an egg cell, and a few of these eggs grew into healthy tadpoles and frogs. In 1996 Dolly the sheep was cloned from a cell in an adult sheep's udder.
-- Cells in an embryo find their jobs from signals sent by their neighbours. *How we know:* In work published in 1924, Hilde Mangold and Hans Spemann moved a small piece of one newt embryo onto another, and the cells around the piece began to build a second body. Since then, signals have been found in many animals.
-- Cells die on purpose during growth, and this shapes the body. *How we know:* In chicks, cells between the toes die and the toes are separate. In ducks, most of those cells live and the feet stay webbed.
-- The mother's blood and the baby's blood run close together in the placenta but do not mix. *How we know:* A baby can have a different blood group from their mother. This could not happen if the blood simply mixed.
-- Healthy children grow in much the same way wherever they live, if they are fed and cared for. *How we know:* The World Health Organization measured about 8,000 children in Brazil, Ghana, India, Norway, Oman and the United States, and published the growth standards in 2006.
-- Practice makes the connections you use in the brain stronger, and the ones you do not use fade. *How we know:* Studies of the brains of young children and other young animals show that connections are most numerous early in life and are then pruned by use.
+- Nearly every cell in a body has the full set of instructions, and each kind of cell uses only some of them. *How we know:* In 1962 John Gurdon reported that he had put nuclei from tadpole gut cells into eggs, and that some grew into normal tadpoles. In 1996 Dolly the sheep was born from the DNA of a cell from a grown-up sheep's udder.
+- Cells in an embryo find their jobs from signals that other cells send. *How we know:* In 1924 Hilde Mangold and Hans Spemann showed that a small piece moved from one newt embryo to another made the cells around it start a second body. Later the signals themselves were found, in many animals.
+- Cells die on purpose while a body grows, and this shapes the body. *How we know:* In a chick, the cells between the toes die and the toes are separate. In a duck, most of those cells stay alive, and the feet stay webbed.
+- In the placenta, the mother's blood and the baby's blood flow close together but don't mix. *How we know:* Under a microscope you can see the wall between them. And a baby can have a different blood group from their mother. (A few cells do slip across now and then.)
+- Young children who are well fed and cared for grow in nearly the same way in very different countries. *How we know:* The World Health Organization measured about 8,000 children in Brazil, Ghana, India, Norway, Oman and the United States, and published the results in 2006.
+- Practice makes the connections you use in the brain stronger, and many that aren't used are removed. *How we know:* Scientists have counted connections in the brains of people who died at different ages, and watched them change in other animals as they learned.
 
 ## How we found out
-**Hilde Mangold and Hans Spemann, building on Wilhelm Roux and Hans Driesch, 1888 (Roux), 1891 (Driesch) and 1924 (the year Mangold and Spemann's paper came out).** In 1888 the German scientist Wilhelm Roux killed one of the two cells of a frog egg with a hot needle. The other cell grew into half an embryo, so he said every cell is fixed from the start. In 1891 Hans Driesch separated sea urchin cells, and each grew into a whole small animal. So who was right? In Freiburg, Hilde Mangold, a young student of Hans Spemann, tried a new test. She chose a pale newt and a dark newt, so she could tell their cells apart. She took a small piece from the back of the pale embryo and placed it on the belly of the dark one. The dark host grew a second body, a twin joined to the first. Most of the new body was made of the host's own cells. The piece had not become the second body. It had told its neighbours what to become. The paper came out in 1924. That same year Hilde Mangold, still in her twenties, died after a fire accident at home. Spemann won the Nobel Prize in 1935 for the discovery. The name 'organiser' came from this work.  
-*What people believed before:* Roux said cells are fixed on their jobs from the start, because half an embryo grew from one live cell. Driesch showed that cells from an early embryo can each make a whole animal. Mangold showed that a small group of cells tells their neighbours what to become.
+**Hilde Mangold and Hans Spemann, building on Wilhelm Roux and Hans Driesch, 1888 (Roux), 1891 (Driesch) and 1924 (the year Mangold and Spemann's paper came out).** A little more than a hundred years ago, scientists argued about the cells of a very young embryo. Does each cell already know which part of the body they will become?
+
+In 1888 Wilhelm Roux in Germany took a frog's egg that had just divided into two cells, and killed one of the two with a hot needle. The other cell grew into half an embryo. So he said that each cell is fixed from the start. Three years later Hans Driesch tried something similar with sea urchins, but he shook the two cells apart. Each of them grew into a whole small sea urchin. So who was right? In Roux's test the dead cell was still stuck to the living one, and later scientists found that this was why only half grew. When the dead half is taken away, a frog's cell can make a whole embryo too.
+
+Then what tells the cells what to become? In Freiburg, Hilde Mangold, a student of Hans Spemann, moved a small piece from the back of a pale newt embryo to the belly side of a dark one. A second body grew there, and most of its cells were dark. They belonged to the dark embryo, and the little piece had told them to become a back and a brain.
+
+The paper came out in 1924. In September of that year Hilde Mangold died after a fire accident at home, when she was only 25. In 1935 Spemann got the Nobel Prize for this discovery. The prize isn't given to people who have died, and for a long time her part in it was hardly talked about.  
+*What people believed before:* Roux thought that every cell is fixed on one job from the very beginning. Driesch's sea urchins didn't fit with that, and Mangold's newts showed that cells can be told by their neighbours to become something else.
 
 ## Challenging perspectives
-- **Cells are born knowing what job they will do.** (Wilhelm Roux, a German scientist, 1888.; *rejected*)  
-  For: Roux killed one of two frog cells with a hot needle. The other cell grew into only half an embryo. He said each cell was already fixed.  
-  Against: In 1891 Hans Driesch separated sea urchin cells and each made a whole small sea urchin. Identical twins also grow from one ball that splits. Hilde Mangold's work, published in 1924, showed that neighbours change what cells become.
-- **Genes decide everything about a person.** (Some people who read about DNA in the news.; *rejected*)  
-  For: Identical twins share all their genes and are often very alike in height and looks.  
-  Against: Identical twins have different fingerprints and sometimes different health. Children who are not fed well do not reach the height their genes allowed. Genes are instructions, and the surroundings change how they are used.
-- **The placenta is only a pipe that passes the mother's food to the baby.** (A common idea that is too simple.; *rejected*)  
-  For: Food and oxygen do pass from the mother to the baby through the placenta.  
-  Against: The placenta is also built by the baby's cells. It makes hormones, passes antibodies, removes the baby's waste, and keeps the two bloodstreams apart. It is an organ with several jobs, and not a pipe.
-- **Cells dying inside a body always means damage or disease.** (A common idea.; *rejected*)  
-  For: Cells do die when we are hurt or ill.  
-  Against: Cells also die on purpose, on a signal, as part of building fingers, toes and many other parts. This is a normal and necessary part of growing.
-- **We only use ten percent of our brain.** (A popular myth, often repeated in films.; *rejected*)  
-  For: Brain scans show that a few parts light up for each task, which can look like only a small part is used.  
-  Against: Scans show that over a day, nearly all parts of the brain are active. Damage to almost any part has a visible effect. Different tasks use different parts at different times.
+- **Every cell in an embryo is fixed on one job from the very beginning.** (Wilhelm Roux, a German scientist, in 1888.; *rejected*)  
+  For: He killed one of the first two cells of a frog with a hot needle, and the other one grew into only half an embryo.  
+  Against: In 1891 Hans Driesch shook apart the first two cells of a sea urchin, and each grew into a whole one. Identical twins also come from one ball of cells that split. And in Roux's test the dead cell was still stuck to the living one, which got in the way.
+- **Our genes decide everything about us.** (Some people, when they read about genes in the news.; *rejected*)  
+  For: Identical twins began with the same genes, and they're often very alike in looks and height.  
+  Against: They still have different fingerprints, and one can be ill when the other isn't. Children who don't get enough food stay shorter than their genes would allow. And nobody is born speaking Tamil.
+- **The placenta is just a pipe that brings the mother's food to the baby.** (Many people think so.; *rejected*)  
+  For: Food and oxygen really do go from the mother to the baby through it.  
+  Against: It does much more. It's an organ, built mostly by the baby's own cells. It makes hormones, lets antibodies through, sends the baby's waste back, and keeps the two bloods apart.
+- **When cells die in a body, it always means that something is wrong.** (Many people think so.; *rejected*)  
+  For: Cells do die when we're hurt or ill.  
+  Against: Tens of billions of your cells die each day in the ordinary way, and new ones take their place. And without dying cells your fingers would have stayed joined.
+- **We use only ten per cent of our brain.** (You can hear this in films and advertisements.; *rejected*)  
+  For: In pictures from brain scans only a few spots are coloured, so it can look as if the rest is doing nothing.  
+  Against: Those spots only show where the brain is working a little harder just then. In the course of a day nearly every part is used, and damage to almost any part is noticed.
 
 ## Roots
-We have followed how one cell becomes a whole body, and how cells find their jobs. Now we ask what this says about who builds a body, and who we are.
+We've followed one cell until there was a whole body, and seen how cells find their place. What does that say about who builds a body, and about who we are?
 
-**Deep truth.** Nearly every cell in your body holds the same instructions. Yet one becomes bone and another becomes skin, depending on where each one sits. A signal fades with distance, so cells can tell their place from how much has reached them. Cells get their jobs from their neighbours, not from a label they carry inside.  
-*Habit it breaks:* We picture a body as built from a blueprint, with every part given out in advance, and we picture cells as carrying their own labels, such as 'I am a nerve cell'. But in an early embryo, the job depends on the place and the neighbours.  
-*Evidence:* In the Colour Map test, the same spot on a paper strip came out dark when the dye went in at one end, and pale when it went in at the other. In work published in 1924, Hilde Mangold moved a small piece of newt embryo and the cells around it started to build a second body. The paper is only a model, but the two results point the same way.
+**Deep truth.** Nearly every cell in you has the same instructions. What a cell became depended on where they were and on the signals from the cells around them. So no cell became what they are alone.  
+*Habit it breaks:* We often think of a body as something built from a plan, where each part is decided beforehand, and we think of a cell as carrying a label that says "I'm a nerve cell". But very early cells have no label like that. What they become depends on where they are.  
+*Evidence:* On your two paper strips, piece 1 came out dark on one and pale on the other, though the paper was the same. And when Hilde Mangold moved a small piece of a newt embryo, the cells around it, which would have become belly, began to make a back and a brain. The paper is only a model, but the newts were real.
 
-- *who am i:* You are a community of about 30 trillion cells that hold the same instructions, and each cell found their job by listening to their neighbours.
-- *what is life:* A living body builds itself. Nobody outside builds it. Cells send signals to cells, and a hand, a heart and a brain form.
-- *what is this world:* A pattern can come from one smooth change, like the dye fading along the paper strip in the Colour Map test. Nobody has to draw each part.
+- *who am i:* You're about 30 trillion cells who all came from one. Each of them became what they are with the help of the cells around them.
+- *what is life:* Nobody stands outside a living body and puts it together. The cells do it themselves, by dividing, by sending signals and by sensing them.
+- *what is this world:* Very different things can come from one beginning. The same instructions, in different places, became your skin, your bones and your brain.
 
-One cell holds all the instructions. It splits, and the new cells hold them too. Then, with the help of signals, one set of instructions becomes more than 200 kinds of cell, in the right places. One cell becomes many cells, and all of them stay part of one body. The cells stay connected by the signals they pass to each other. The fingers, the heart and the brain are all one growing thing, made of one family of cells.
+One cell divides, and the new cells get the same instructions. Then signals spread between them, and the same instructions turn into more than 200 kinds of cell, each in the right place. They look very different from one another, and still they all came from one cell, and they stay one body because they go on sending signals to each other all your life.
 
-- **Chandogya Upanishad 6.12:** “किमत्र पश्यसीति । न किंचन भगव इति / तं होवाच यं वै सोम्यैतमणिमानं न निभालयस एतस्य वै सोम्यैषोऽणिम्न एवं महान्यग्रोधस्तिष्ठति” A father, Uddalaka, asks his son Shvetaketu to break open a fruit of the banyan tree, and then to break open one of its tiny seeds. 'What do you see?' 'Nothing, sir.' The father says that from this unseen essence, a great banyan tree grows. (A fertilised egg is too small to see, and nothing inside it looks like a body. Yet it holds the instructions for a whole person. In the same way, a banyan seed is tiny and shows no sign of a tree, yet it holds everything the tree will grow into.)
-- **Tao Te Ching 42:** “道生一，一生二，二生三，三生萬物。” 'The Tao gives birth to One. One gives birth to Two. Two gives birth to Three. Three gives birth to all things.' (One cell makes two, then four, then trillions. From a single start come hundreds of kinds of cell, and a whole body.)
-- **Fazang's Treatise on the Golden Lion (about 700 CE), using the Hua-yen image of Indra's net:** Fazang, a Chinese Buddhist teacher, described a net of jewels in which every jewel reflects all the other jewels. Each one holds the whole net inside it. (In an embryo, every cell holds the whole set of instructions, and each cell's job depends on every cell around them.)
-- Science (settled): Animals from flies to mice to people use signals that fade with distance to tell cells where they are, and the same families of signals are used again and again.
-- Science (open): How the cells of a growing body know when to stop, so that each organ ends up the right size, is not fully understood.
-- Other view, Many developmental biologists: A cell does not read, decide or know anything. A signal binds to a molecule on the cell's surface, and that sets off a chain of chemical changes that switch certain genes on. 'Reading a signal' is only a way of speaking about chemistry.
-- Practice, Feel the warmth fade (3 min): Hold your palms facing each other, about one finger-width apart. Breathe slowly three times. Feel the warmth between your palms. Now slowly move them apart, about one finger-width at a time. Notice where the warmth gets weaker and where you stop feeling it. Then bring your hands back together, slowly, and notice the warmth return.
-- Ask: A cell takes a job because of signals from their neighbours. Is the cell still the same cell they were before?
-- Ask: What makes you who you are: what is inside each cell, or the signals that pass between the cells?
-- Ask: Two cells hold the same instructions, and become different. What made them different?
+- **Chandogya Upanishad 6.12:** “किमत्र पश्यसीति । न किंचन भगव इति / तं होवाच यं वै सोम्यैतमणिमानं न निभालयस एतस्य वै सोम्यैषोऽणिम्न एवं महान्यग्रोधस्तिष्ठति” A father, Uddalaka, asks his son Shvetaketu to bring a fruit of the banyan tree and break it open. Inside are tiny seeds. "Break one of them," says the father. "What do you see?" The son says, "Nothing, sir." And the father tells him that from this fine part, which he can't see, the great banyan tree stands there. (Your first cell was almost too small to see, and if you'd looked inside you wouldn't have found a tiny person. But a whole person came from that cell. For a banyan and for you, what it all comes from can't be seen just by opening it up.)
+- **Tao Te Ching 42:** “道生一，一生二，二生三，三生萬物。” "The Tao gives birth to One. One gives birth to Two. Two gives birth to Three. Three gives birth to all things." The Tao is the Chinese name for the source that everything comes from. (Lao Tzu wasn't writing about cells. But one cell became two, and two became four, and from that one beginning came all the different parts of you.)
+- **Fazang's Treatise on the Golden Lion (about 700 CE), using the Hua-yen image of Indra's net:** Fazang, a Buddhist teacher in China, used the picture of a net that stretches in every direction, with a jewel at each knot. Every jewel reflects all the other jewels. So if you look into one, you find the whole net in it. (Nearly every cell in your body has the instructions for the whole body, not only for their own job. And what each cell became depended on the others around them.)
+- Science (settled): Flies, mice, people and many other animals use signals that get weaker with distance to tell cells where they are. The same families of signals are found in all of them.
+- Science (open): How a growing organ "knows" when to stop, so that it ends up the right size, is not fully understood.
+- Other view, Many scientists who study how bodies grow: They'd say we should be careful with words like "tell" and "know". A signal fits into a protein on the outside of a cell, that starts a chain of chemical changes, and some genes get switched on. In their view that's all that happens, and nobody needs to know anything.
+- Practice, Where does the warmth stop? (3 min): Rub your palms together for about ten seconds, and then hold them facing each other, close but not touching. Can you feel the warmth of one hand on the other? Now move them apart slowly, about a finger's width at a time, and stop where you can't feel it any more. Then bring them back together slowly, and notice where the warmth begins again. Breathe as you usually do.
+- Ask: If a cell became what they are because of the cells around them, where does that cell end and the others begin?
+- Ask: What made you who you are? What was in you from the start, what came from the people around you, and can you separate the two?
+- Ask: You began as one cell, and that cell isn't there any more, only the ones that came from it. Were you that cell?
 
 ## Deep and big questions
-- *deep:* If every cell holds the same instructions, what makes a nerve cell different from a skin cell? (hint: Think about the instructions, and about which cells each cell sits next to.)
-- *deep:* Are cells what they are because of what is inside them, or because of where they are? (hint: In the Colour Map test, piece 1 of the paper strip was dark when the dye went in at its own end, and pale when the dye went in at the other end.)
-- *big:* If cells die on purpose so that you can have fingers, is dying a part of living? (hint: Think about the tadpole's tail, a leaf falling, and the skin you lose every day.)
-- *big:* Before birth, a baby gets oxygen and food from the mother through the placenta. Are the mother and the baby one body, or two? (hint: Their blood does not mix, but oxygen and food cross between them.)
-- *deep:* Nobody stands outside a body and builds it. Cells send signals to cells, and a body forms. So who or what is making you? (hint: Think about the signals, the instructions, the mother's food, and the cells themselves.)
-- *big:* Is a baby born ready-made, or shaped by what happens to them? (hint: Think about a newborn's brain, which has many more connections than an adult's.)
-- *deep:* Why does growing slow down? What would a person be like if growth never stopped? (hint: Think about the growth plates, and about how a very tall body would manage to stand.)
-- *big:* Early cells take on the job of their new neighbours. Later cells keep their old job. Do people change in a similar way as they grow up? (hint: Think about learning a language at three years old, and at thirty.)
+- *deep:* If nearly every cell has the same instructions, what makes a nerve cell different from a skin cell? (hint: Which instructions does each one use, and how did that get decided?)
+- *deep:* Is a cell what they are because of what's inside them, or because of where they are? (hint: Think of piece 1 on your two paper strips, and of the newt cells that would have become belly.)
+- *big:* Some of your cells had to die so that you could have fingers. Is dying a part of living? (hint: Think of the tadpole's tail, a leaf that falls, and the skin that comes off you every day.)
+- *big:* Before birth, a baby gets oxygen and food from the mother's blood. Are they one body or two? (hint: Their blood doesn't mix. But could the baby live without hers?)
+- *deep:* Nobody stands outside a body and builds it. So who or what is making you? (hint: Think of the signals, the instructions, the food, and the cells themselves.)
+- *big:* Are babies born as the person they'll be, or do they become that person? (hint: Think about the connections in a young child's brain, and which of them stay.)
+- *deep:* Why do we stop growing? What would happen if we didn't? (hint: Think about the bones and the heart of someone who was five metres tall.)
+- *big:* Early cells change their job when they're moved, and later cells mostly don't. Are people like that too? (hint: What is easier to change when you're three than when you're thirty? And what can you change at any age?)
 
 ## Story: The Smell Map
-*A made-up story, set at a real kind of event, a big temple festival in Madurai. The science idea behind it is real. A smell, or any signal, gets weaker with distance from its source. Two such signals together can tell you exactly where you are. Cells in a growing embryo cannot smell, but they sense chemicals, and they use signals that fade with distance to find their place in the body.*
+*This story is made up, and it happens at a temple festival in Madurai. The idea in it is real. A smell gets weaker as you move away from where it comes from, and so does a chemical signal between cells. The cells of an embryo can't smell, but they do sense chemicals, and the amount helps to decide what they become.*
 
-Thenmozhi was nine, and she had never seen so many people in one place. It was the night of the big temple festival in Madurai. The streets around the temple were packed from wall to wall.
+Thenmozhi was nine, and she had never seen so many people in one place. It was the night of the big temple festival in Madurai, and the streets around the temple were packed from wall to wall.
 
-'Hold the end of my sari,' said her aunt, Selvi Athai. 'And listen to this rule. If we lose each other, do not wander. Go to the jasmine sellers at the east gate, and wait there. Say it back to me.'
+"Hold the end of my sari," said her aunt, Selvi Athai. "And if we lose each other, don't go looking for me. Go to the jasmine sellers at the east gate and wait there. Now say it back to me."
 
-'East gate. Jasmine sellers. Wait,' said Thenmozhi.
+"East gate, jasmine sellers, wait," said Thenmozhi.
 
-They walked past stalls of glass bangles and tiny drums, and a woman crushing sugarcane in a steel machine. Thenmozhi stopped to watch a man pulling hot sugar into long golden threads. Then drummers came through, with a crowd of dancers behind them. The crowd swelled and pushed. When she looked down, the end of the sari was gone from her hand.
+They walked past stalls with glass bangles and tiny drums, and a woman pressing sugarcane in a steel machine. Thenmozhi stopped to watch a man pulling hot sugar into long golden threads. Just then the drummers came through with a crowd of dancers behind them, and everybody pushed back to make room. When she looked down, the end of the sari wasn't in her hand any more.
 
-'Athai!' she called. She could not even hear her own voice. The drums were too loud. She jumped up and down, but she saw only shoulders, elbows and bright paper flags. Every lane looked the same under the strings of lights.
+"Athai!" she called, but the drums were so loud that she couldn't even hear herself. She jumped up and down, and all she saw was shoulders and elbows and paper flags. Every lane looked the same under the strings of lights.
 
-Her heart was thumping. She remembered the rule. East gate. But which way was east? The sun had set hours ago. She turned in a slow circle, and every direction looked like every other.
+Her heart was beating fast. She remembered the rule, but which way was east? The sun had gone down hours ago. She turned in a slow circle, and it didn't help at all.
 
-Her teacher, Rani Miss, always said that when you are frightened, you should stop and breathe slowly three times. Thenmozhi stood very still with her back against a pillar, and breathed in, and out, three times. On the third breath, she noticed her nose.
+Her teacher, Rani Miss, always said that when you're frightened you should stop and breathe slowly three times. So Thenmozhi stood with her back against a pillar and breathed in and out, three times, and while she was doing that she noticed what she was smelling.
 
-The air smelled strongly of hot oil and chillies. That was the vadai stall right beside her. Under it there was a very faint sweetness, cool and soft. It was jasmine.
+Mostly it was hot oil and chillies, from the vadai stall right beside her. But under that there was something sweet, so faint that she had to sniff again to be sure. It was jasmine.
 
-She remembered coming in. At the east gate, the jasmine had been so thick that she had closed her eyes. As they had walked deeper into the crowd, the jasmine had faded, and the smell of frying had taken over. 'Strong jasmine means the gate,' she thought. 'Strong frying means the middle. And now there is strong frying and only a tiny bit of jasmine. So I am in the middle, a long way from the gate.'
+She thought about how they had come in. At the east gate the jasmine had been so strong that she had closed her eyes. Then, as they walked in, it had got weaker, and the smell of frying had got stronger. "So if the jasmine is strong, I'm near the gate," she thought. "And here it's only a tiny bit, and the frying is very strong. So I'm far from the gate, somewhere in the middle."
 
-But which way was the gate? She tried a few steps to her left. She sniffed. The frying smell was just as strong, but the jasmine was fainter. That was the wrong way. She turned around and tried the other side. The jasmine was a little stronger there, and the frying smell a little weaker.
+But that didn't tell her which way to go. She took a few steps to the left and sniffed. The frying was as strong as before, and the jasmine was even weaker, so that had to be wrong. She turned around and went the same number of steps past the pillar on the other side. Here the jasmine was a little stronger, and the frying a little weaker.
 
-'Yes,' she whispered. 'This way.'
+"This way," she said to herself.
 
-She began to walk. At every few steps she asked herself the same two questions. Is the jasmine getting stronger? Is the frying getting weaker? When the answer was yes, she kept going. When the answer was no, she stopped and turned. A man tried to hurry her along, but she kept her place at the edge of the lane, close to the shop walls, where it was safe.
+She walked close to the shop walls, where nobody could push her. Every few steps she stopped and asked herself if the jasmine was getting stronger and the frying weaker. When it was, she went on. Once it wasn't, and she went back to the last corner and took the other lane.
 
-The frying smell faded. A cool smell of flowers took its place, and it grew stronger, step after step. Soon it was so strong that the whole air tasted sweet. She looked up. Ropes of white jasmine hung from a great stone arch, and beneath them sat a row of women with baskets of flowers.
+Little by little the frying smell went away and the smell of flowers took its place, until it was so strong that she could almost taste it. She looked up. There were ropes of white jasmine hanging from a big stone arch, and under it sat a row of women with baskets full of flowers.
 
-Under the arch stood Selvi Athai. Her face was pale and her hair had come loose. She saw Thenmozhi and ran, and held her so tightly that Thenmozhi could hardly breathe.
+And there stood Selvi Athai, with her hair come loose, looking in every direction at once. When she saw Thenmozhi she ran and held her so tightly that Thenmozhi could hardly breathe.
 
-'I looked in every lane!' said Athai. 'How did you find the gate? You could not see over the crowd.'
+"I looked in every lane!" said Athai. "How did you find the gate? You can't see over all these people."
 
-'I smelled it,' said Thenmozhi. 'The jasmine was strong at the gate and weak in the middle. The frying was strong in the middle and weak at the gate. So with both smells, I knew where I was.' She stopped. 'I did not know the way. But the smells did.'
+"I smelled it," said Thenmozhi. "The jasmine is strong here and weak in the middle, and the frying is strong in the middle and weak here. So I could tell from the two smells where I was, and if I was going the right way."
 
-The flower seller, Mallika Akka, laughed and gave her a small string of jasmine for her hair. 'Good nose,' she said. 'Our jasmine has led many lost people home.'
+One of the flower sellers, Mallika Akka, laughed and gave her a small string of jasmine for her hair. "That's a good nose you have," she said.
 
-That night, Thenmozhi lay on the roof of her cousin's house, with the jasmine in her hair and the festival lights still glowing in the sky. She thought about the two smells, the strong and the weak. She had no map and no name board. She had only how much of each smell reached her nose. And that had been enough to tell her exactly where she stood.
+That night Thenmozhi lay on the roof of her cousin's house with the jasmine still in her hair, and she could see the festival lights from there. She thought about how she hadn't had a map, and nobody had told her the way. All she had was how much of each smell reached her, and she had found the gate with that.
 
-**For the parent:** A smell gets weaker with distance from its source. Because of that, how strong it is tells you how far away you are, and two smells together tell you where you stand.
+**For the parent:** A smell gets weaker as you go away from where it comes from. So how strong it is tells you how far away you are, and a second smell from another place helps you work out where you are between them.
 
-- Ask: A smell fades as you walk away. How can a fading smell tell you how far away its source is?
-- Ask: Why did Thenmozhi need two smells and not just one?
-- Ask: Cells in an embryo cannot see or hear. What could they use, instead of smell, to find out where they are?
+- Ask: How did Thenmozhi know that she was far from the gate, before she took a single step?
+- Ask: Why did it help her to have two smells and not just one?
+- Ask: Cells in a growing baby can't see or hear. What could tell them where in the body they are?
 
 ## Games
 ### g1 · Timeline Detective: what comes first? (25 min)
-- **rules:** The goal is to place cards in the right order on a timeline. The timeline runs from the earliest event on the left to the latest on the right.; Put the pile on the table with the fronts (the events) facing up. Take the top card and place it in the middle of the table with its back (the time) showing. This is the start of the timeline.; On your turn, take the top card from the pile. Read the front aloud. Do not look at the back.; Place it in the timeline where you think it belongs, with its front still showing. It can go to the left of the line, between two cards, or to the right. The cards already in the line show their backs (the times).; Turn your card over to show its back, and look at the times. Your card is in the right place if the card on its left is earlier or at the same time, and the card on its right is later or at the same time. Then it stays in the line, and you score one point.; If it is in the wrong place, move it to the right place, and score no points. Where times are about equal, either order is fine.; The game ends when the pile is empty. The player with the most points wins. If you play alone, count your points out of 21. Try to beat your own score next time.; Babies differ. The times on the cards are typical times, and a healthy baby can be a few weeks or months earlier or later.
-- **Printable cards: 22 two-sided cards: an event on the front, and when it happens on the back:** One cell begins (back: Day 1. A single new cell holds a full set of instructions.); A ball of about 100 cells (back: Day 5. The cell has split again and again into a small hollow ball.); The ball settles into the womb wall (back: Week 2. The placenta begins to form here.); The heart starts to beat (back: Week 3. A tiny tube of cells begins to pulse.); A flat strip of cells rolls into a tube that will become brain and spine (back: Week 4. The tube closes.); Small buds show where arms and legs will grow (back: Week 5. The buds are smaller than a grain of rice.); The fingers separate as the cells between them die (back: Week 8. A flat paddle becomes a hand.); The baby is now called a foetus (back: Week 9. All the main parts have begun, and the baby mostly grows.); The mother may feel the first small flutters (back: About week 17. The baby's movements are strong enough to feel. Some mothers feel them earlier or later.); The baby is born (back: Week 38 of growing. This is about week 40 of pregnancy.); The cord stump falls off, leaving the belly button (back: About 10 days after birth. It happens a few days earlier or later.); A first real smile at another person (back: About 6 weeks old. Some babies smile a little earlier or later.); Holds the head steady when held upright (back: About 4 months old.); Rolls from front to back (back: About 5 months old.); Sits without help (back: About 6 months old. Babies vary by a month or two.); Walks while holding on to furniture (back: About 9 months old.); Stands alone for a moment (back: About 11 months old.); Takes first steps alone (back: About 12 months old. Many babies walk between 9 and 17 months.); Puts two words together (back: About 2 years old.); All 20 milk teeth have come (back: About 3 years old.); The first milk tooth falls out (back: About 6 years old.); The growth spurt of the early teens begins (back: Girls about 10 to 11 years old, boys about 12 to 13.)
+- **rules:** You're trying to put each card in its right place in a line, with the earliest thing on the left and the latest on the right. Each card you place right is one point.; Every card has an event on the front and the time it happens on the back. Put all the cards in one pile with the events facing up, and don't look at the backs.; To start, take the top card, turn it over so that the time shows, and lay it in the middle of the table. That's the beginning of the line.; On your turn, take the top card and read the event aloud. Put it where you think it belongs: to the left of the line, to the right of it, or between two cards. The cards already in the line show their times, so you can use them.; Now turn your card over and read the time. If the card on its left is earlier (or the same) and the card on its right is later (or the same), your card stays there and you get a point.; If it's in the wrong place, move it to the right one. You get no point for it, but it stays in the line and helps everyone.; The game is over when the pile is empty, and whoever has the most points wins. If you're playing alone, count how many of the 21 cards you got right, and try to beat that next time.; Weeks on the cards are counted from the first cell. Ages are counted from birth. They're the usual times, and plenty of healthy babies do things some weeks or months earlier or later, or in a way of their own.
+- **Printable cards: 22 two-sided cards: an event on the front, and when it happens on the back:** One cell begins (back: Day 1. A single new cell holds a full set of instructions.) [picture]; A ball of about 100 cells (back: Day 5. The cell has split again and again into a small hollow ball.) [picture]; The ball settles into the womb wall (back: Week 2. The placenta begins to form here.) [picture]; The heart starts to beat (back: Week 3. A tiny tube of cells begins to pulse.) [picture]; A flat strip of cells rolls into a tube that will become brain and spine (back: Week 4. The tube closes.); Small buds show where arms and legs will grow (back: Week 5. The buds are smaller than a grain of rice.); The fingers separate as the cells between them die (back: Week 8. A flat paddle becomes a hand.); The baby is now called a foetus (back: Week 9. All the main parts have begun, and the baby mostly grows.) [picture]; The mother may feel the first small flutters (back: About week 17. The baby's movements are strong enough to feel. Some mothers feel them earlier or later.) [picture]; The baby is born (back: Week 38 of growing. This is about week 40 of pregnancy.) [picture]; The cord stump falls off, leaving the belly button (back: About 10 days after birth. It happens a few days earlier or later.); A first real smile at another person (back: About 6 weeks old. Some babies smile a little earlier or later.) [picture]; Holds the head steady when held upright (back: About 4 months old.) [picture]; Rolls from front to back (back: About 5 months old.) [picture]; Sits without help (back: About 6 months old. Babies vary by a month or two.) [picture]; Walks while holding on to furniture (back: About 9 months old.) [picture]; Stands alone for a moment (back: About 11 months old.) [picture]; Takes first steps alone (back: About 12 months old. Many babies walk between 9 and 17 months.) [picture]; Puts two words together (back: About 2 years old.) [picture]; All 20 milk teeth have come (back: About 3 years old.) [picture]; The first milk tooth falls out (back: About 6 years old.) [picture]; The growth spurt of the early teens begins (back: Girls about 10 to 11 years old, boys about 12 to 13.) [picture]
 - **s1 (3 min)**  
-  *Parent does:* Cut out the 22 cards. Shuffle them and make a pile with the fronts facing up. Turn the top card over. Place it in the middle of the table with its back showing. Read the back aloud. Each card you later place in the right spot scores 1 point.  
-  *Parent says:* These cards show things that happen as a person grows. Each card has an event on one side and the time on the other. We will put them in order. Here is the first one.  
-  *Child mode:* Cut out the cards. Shuffle them. Turn the top card over and put it in the middle.
-  - Note: No printer? Write the 22 events on one side of 22 paper slips, and the times on the back. Two to four players share one pile and one timeline. Take turns, and each player keeps their own score on paper.
+  *Parent does:* Cut out the 22 cards, shuffle them and make one pile with the events facing up. Turn the top card over, lay it in the middle of the table and read the time aloud.  
+  *Parent says:* Each card has something that happens while a person grows, and the time is on the back. We're going to make one long line, from the earliest to the latest. Here's the first card.  
+  *Know this first:* For the first eight weeks a growing baby is called an embryo, and after that a foetus. The womb is the part of the mother's body where the baby grows. Weeks on the cards are counted from the first cell, and ages like "6 months old" are counted from birth.  
+  *Child mode:* Cut out the 22 cards and shuffle them. Make a pile with the events facing up, and don't peep at the backs, because the times are there. Turn the top card over and lay it in the middle of the table with its time showing. Everyone will now build a line around this card, with earlier things on the left and later things on the right.
+  - Note: No printer? Write the 22 events on slips of paper, with the times on the back. Two to four players share one pile and one line, and each keeps their own score on paper.
 - **s2 (8 min)**  
-  *Parent does:* Play six turns. After each, read the back aloud. After the third card, ask the question below.  
-  *Parent says:* Take a card. Read it aloud. Where does it go in the line? Place it, then turn it over to check.  
-  *Child mode:* Take a card. Read it. Place it in the line. Turn it over and check.
-  - Ask: Which event surprised you the most, and why? (good: The heart beating so early.; The fingers separating by week eight.; So many things happen before birth.)
-  - Note: The first nine cards happen before birth. Most children are surprised by how early the heart begins to beat, at about three weeks. If you are not sure of a week, check the back of the card.
+  *Parent does:* Play six turns in all. Read the back of each card aloud after it's placed.  
+  *Parent says:* Take the top card and read it out. Where in the line does it go? Put it there, then turn it over and see.  
+  *Child mode:* Take the top card and read the event aloud. Put it in the line where you think it belongs, then turn it over and check the time. Right place: one point. Wrong place: move the card to the right place, no point. Play six turns like this.
+  - Ask: Which event surprised you the most, and why? (good: The heart beats so early.; The fingers were joined at first.; So much happens before birth.)
+  - Note: Nine of the cards happen before birth. Many people, grown-ups too, are surprised at how early the heart begins to beat.
 - **s3 (8 min)**  
-  *Parent does:* Play the next eight turns. Keep the points on paper. If you are playing alone, keep a tally of right placements.  
-  *Parent says:* Keep going. Think about what a baby can do just after they are born, and what comes later. Which comes first, sitting or standing?  
-  *Child mode:* Keep playing. Which comes first, sitting or standing?
-  - Ask: Which events happen before birth, and which after? (good: The first 9 are before birth.; Heart, hands and buds are before birth.; Smiling and sitting are after birth.)
+  *Parent does:* Play the next eight turns and keep the score on paper.  
+  *Parent says:* Keep going. Think of a baby you know. What could they do first, and what came later?  
+  *Child mode:* Play eight more turns, and write down your points. Before you place a card, think: does this happen before the baby is born or after? That tells you which half of the line to look at.
+  - Ask: Which events in your line happen before birth, and which after? (good: The heart, the hands and the buds come before birth.; Smiling and sitting come after.)
 - **s4 (3 min)**  
-  *Parent does:* Play the last seven cards. When the pile is finished, count the points. Look at the timeline from left to right.  
-  *Parent says:* Last cards. Place them carefully. Then count your points.  
-  *Child mode:* Play the last cards. Count your points.
+  *Parent does:* Play the last seven cards and count the points.  
+  *Parent says:* These are the last seven cards. There are many times in the line now, so look closely before you place one.  
+  *Child mode:* Play the last seven cards. The line is long now, so read the times on both sides of the gap before you put your card in. When the pile is empty, count your points.
 - **s5 (3 min)**  
-  *Parent does:* Read the whole timeline aloud, from left to right. Ask your child where growth was fastest and which card they would change.  
-  *Parent says:* Read the timeline from the start to the end. Where do many things happen close together? Where are the long gaps?  
-  *Child mode:* Read the timeline out loud. Point to where many things happen close together.
-  - Note: Many events are crowded in the first eight weeks, when the main parts of the body are laid down. After that, the baby mostly grows and learns. The long gaps later show that learning to move and speak takes much longer than building the body.
-  - Think: Most of the building of the body happens in the first eight weeks. Why do you think it takes years to learn to run?
+  *Parent does:* Read the whole line aloud from left to right, and talk about where the events are close together.  
+  *Parent says:* Let's read the line from the start to the end. Where do many things happen close together, and where are there long gaps?  
+  *Child mode:* Read the whole line aloud, from the first card to the last. Use your finger to show where many things happen within a few weeks, and where years go by between two cards.
+  - Tried it? See why: Most of the parts of the body are started in the first eight weeks, so those cards sit close together. Learning to sit, walk and talk takes months and years, because the brain and the muscles need a lot of practice.
+  - Note: If your child talks about a brother, a cousin or a friend who walked or spoke later, or who moves or talks in another way, that's a good thing to talk about. The cards give usual times, not tests.
+  - Think: A calf can stand on the day they're born, and a human baby needs about a year. What might be good about taking so long?
 
 ## Experiments
 ### e1 · Colour Map: how can cells know where they are? (47 min)
-- **question:** A strip of paper is dipped in dye at one end. Can you tell where you are on the strip just from the colour? Each piece of the strip gets a made-up job from its colour. Does a piece's job change if the dye goes in at the other end?
-- **predict:** Before you start, guess. After the dye has travelled along the strip, will the colour be the same all along, or different? What will happen if the dye goes in at the other end? Why do you think so?
-- **fair test:** Both strips are cut from the same paper towel. They have the same width and length. Each strip dips into the same dye, at the same depth, in the same kind of katori, for the same time. Only the end that touches the dye is different. So any difference between the two strips comes from which end got the dye.
-- **safety:** Food colour stains clothes, hands and table tops. Put the tray on newspaper. Do not drink or taste anything in the katoris, and keep the colour bottle away from small children. Use the scissors with a grown-up nearby. Wash your hands afterwards.
-- **record:** Write the colour of each piece, dark, medium, pale or none, for strip A and for strip B. Then give each piece a made-up job: dark is bone, medium is muscle, pale is skin, and none is waiting.
+- **question:** You put drops of colour on one end of a wet paper strip and let the colour spread. Afterwards, can you tell from the colour alone which part of the strip you're looking at? And what happens to the same part if the colour starts at the other end?
+- **predict:** When the colour has spread for a while, will the whole strip have the same colour? If the drops go on the other end, will the piece you numbered 1 look the same as before? Write down what you think, and why.
+- **fair test:** You want to know what changes when the colour starts at the other end. So that must be the only difference. Both strips are cut from the same paper towel and have the same size, both are wetted all over with plain water, both get 3 drops from the same bottle, and you stop both at the same moment. If the two strips then look different, it's because of the end that got the drops.
+- **safety:** Food colour straight from the bottle is strong, and it stains clothes, hands and tables. Put newspaper under the plate, wear something old, and squeeze the bottle gently, one drop at a time. Don't taste the colour or the strips, and keep the bottle away from small children. Use the scissors with a grown-up nearby. Wash your hands at the end.
+- **record:** For strip A and strip B, write the colour of each piece in the table: dark, medium, pale or none. Next to it write the made-up job: dark is bone, medium is muscle, pale is skin, and none is waiting.
 - **results table:** Piece (counted from the left) | Strip A, dye at the left: colour | Strip A: job | Strip B, dye at the right: colour | Strip B: job
 - **s1 (5 min)**  
-  *Parent does:* Show your child the paper strips and the dye. Explain that they will make a model of cells in an embryo. Each piece of paper is a cell, and the dye is a signal. Ask for a guess and a reason, and write both down.  
-  *Parent says:* Each piece of this strip is like a cell in a growing body. The dye is like a signal. Will the colour be the same along the whole strip? What if the dye goes in at the other end? Why do you think so?  
-  *Child mode:* Each paper piece is like a cell. The dye is like a signal. Will the colour be the same all along the strip?
-  - Ask: Why do you think the colour will look like that? (good: The dye gets weaker as it goes.; It will be dark where it starts.; It will spread evenly.)
-  - Note: Do not correct the guess. Any guess with a reason is a good start. Tell them this is only a model, because real cells use chemical signals and not dye. One child with a parent: the child does everything and the parent times and writes the guess. Two to four children: pairs share one strip A and one strip B, so make one pair of strips and two katoris for each pair. In each pair one child watches the front edge of the dye and says when to lift the strip, and the other child handles the strip. Then they swap roles to fill in the table of colours and jobs. Compare all the pairs' results at the end.
-- **s2 (8 min)**  
-  *Parent does:* Cut two strips, each 3 centimetres wide and 18 centimetres long. Draw five light pencil lines across each strip, 3 centimetres apart, to make six pieces. Number the pieces 1 to 6 from the left, on both strips. Put 3 tablespoons of water in each katori and stir in 5 drops of food colour.  
-  *Parent says:* Cut two strips of paper towel. Draw lines to make six pieces on each. Number the pieces from the left, one to six. Stir the colour into the water.  
-  *Child mode:* Cut two strips. Draw five lines to make six pieces. Number the pieces 1 to 6. Stir colour into the water.
-  - Note: Food colours differ a lot in strength. If the dye is too strong, the whole strip will turn dark. Begin with 5 drops in 3 tablespoons of water. You can add drops or water later. Test one spare strip first, while the child writes the guess, so you know how long your paper takes.
-  - Check: Why do we cut both strips from the same paper towel and make them the same size? → **So the only difference is which end touches the dye**
-- **s3 (17 min)**  
-  *Parent does:* Place a katori at each end of the tray. Fold the left end of strip A over the left katori so that 1 centimetre dips into the dye. Fold the right end of strip B over the right katori in the same way. Keep the two strips apart so they do not touch. Set a timer. Watch the dye climb along each strip. Lift strip A out when the front edge of the dye reaches piece 5. Lift strip B out when the front edge of the dye reaches piece 2, which is the same distance from its dye. Lay both on the tray.  
-  *Parent says:* Strip A dips in at the left. Strip B dips in at the right. Start the timer and watch the dye climb. Lift strip A when the dye reaches piece five. Lift strip B when the dye reaches piece two. Then both have travelled the same distance.  
-  *Child mode:* Dip strip A at its left end. Dip strip B at its right end. Watch the dye climb. Lift A at piece 5. Lift B at piece 2.
-  - Ask: What do you see where the dye has not yet reached? (good: Still white.; The colour is fading.; The front is a pale line.)
-  - Note: The front edge of the dye usually takes about 10 to 30 minutes to climb 12 to 15 centimetres, depending on the paper, and it is slower in cool or damp weather. A coffee filter is usually faster. Decide when to lift by where the front edge is, not by the timer. Every 5 minutes, hold a ruler to the strip and write how far the front edge has climbed. It moves quickly at first and then slows. Write that down, because it is a result too. If the front edge stops short of piece 5, lift both strips when the slower one stops and compare pieces that are the same distance from the dye. If the whole strip is dark and the same, the dye is too strong. Add the same amount of water to the katori and try again with a new strip. That is a result too. If the whole strip is pale, add a few more drops. The colour will fade smoothly along each strip, but exact shades vary, so judge dark, medium and pale by comparing the pieces side by side.
-  - Check: The dye is darkest near the katori and faint at the far end of the strip. What does this show? → **The amount of dye falls as you move away from where it went in**
-- **s4 (10 min)**  
-  *Parent does:* Lay the two strips side by side on the tray, with piece 1 on the left on both. For each piece write its colour. Then give each piece its made-up job. Dark is bone, medium is muscle, pale is skin, and no colour is waiting. Cut each strip into its six pieces and lay them in rows.  
-  *Parent says:* Look at each piece. Is it dark, medium, pale, or white? Write it down. Then give each piece a job. Dark is bone, medium is muscle, pale is skin, and white is waiting.  
-  *Child mode:* Look at each piece. Write its colour. Dark is bone. Medium is muscle. Pale is skin. White is waiting.
-  - Note: The jobs are made up, to show the idea. A real embryo uses chemical signals, and many more jobs. Look for a smooth change from dark to pale along each strip.
-- **s5 (7 min)**  
-  *Parent does:* Pick up piece 1 from strip A and piece 1 from strip B. Ask your child to say what they thought, what they saw, and why. Then ask what would happen with a third strip, dipped in the middle.  
-  *Parent says:* Tell me three things. What did you think would happen? What did you see? Why do you think it happened? Now look at piece 1 from each strip. They are the same paper. Why do they have different jobs?  
-  *Child mode:* Hold piece 1 of each strip. Same paper, but different jobs. Say what you thought, what you saw, and why.
-  - Ask: What would happen to the pieces if the dye went into the middle of a strip? (good: Pieces near the middle are dark and the ends are pale.; Both ends would be pale.; The two halves would match, like a mirror.)
-  - Note: A strong answer says that piece 1 got the job its colour showed. It was dark when it was next to the dye, and pale or white when it was far from the dye. Nothing about the paper changed. Where it sat decided the job. After they have said what they saw, explain: a real embryo uses chemical signals that spread and fade in the same way. A cell reads how much has reached them, and so learns where they are. Cut a third strip and dip it in the middle if there is time. The two halves match, like a mirror. That is how one signal can make parts of a body that match on both sides.
-  - Think: Real cells in an embryo cannot see colour. What could cells use, instead of colour, to find out where they are?
+  *Parent does:* Show your child the paper and the colour, and explain what stands for what. Ask for a guess and a reason, and write both down.  
+  *Parent says:* This strip is going to stand for a row of cells, and the colour stands for a message they can sense. We wet the strip and put a few drops of colour on one end. What will the strip look like afterwards? And what if the drops go on the other end?  
+  *Know this first:* Your body is made of tiny living parts called cells, and it began with one. When a body is being built, some cells let out a chemical that other cells can sense. We call that a signal. A model is something simple that stands for the real thing. Here paper stands for cells, and colour stands for a signal.  
+  *Child mode:* You're going to find out how a group of cells could know where in the body they are. Cells can't see, so we'll use something else. A wet paper strip stands for a long row of cells, and drops of food colour stand for a chemical that comes from one end. Guess now: when the drops have been on one end for about 10 minutes, what will the strip look like from one end to the other? Write down your guess and your reason.
+  - Ask: What do you think the strip will look like, and why? (good: The same colour all along.; Darker where the drops went.; Only the end with the drops gets colour.)
+  - Note: Any guess with a reason is fine, and please don't correct it now. With one child, the child does the work and you keep the time. With two to four children, each pair makes one strip A and one strip B: one child puts on the drops and the other watches how far the colour has come, and then they swap for the table.
+- **s2 (15 min)**  
+  *Parent does:* Cut three strips from the same towel, each 3 centimetres wide and 12 centimetres long. On two of them draw five light pencil lines, 2 centimetres apart, which makes six pieces. Number the pieces 1 to 6 from the left, and write A on one strip and B on the other. The third strip is for trying out: lay it on the plate, wet it all over, pour off the extra water, put 3 drops of colour on one end, and time how long the colour takes to reach the middle.  
+  *Parent says:* Cut three strips of the same size. Two get lines and numbers, and the third is for trying out. Wet that one, put three drops on one end, and let's see how long the colour takes to reach the middle.  
+  *Child mode:* Cut three strips from the same paper towel, each 3 centimetres wide and 12 centimetres long. On two of them, draw a light pencil line every 2 centimetres, so that five lines make six pieces. Each piece stands for a group of cells. Number the pieces 1 to 6, starting at the left, and do the same on both strips, because later you'll compare piece 1 with piece 1. Write a small A on one strip and a small B on the other. The third strip is a spare, to find out how your paper and your colour behave. Put the plate on newspaper and lay the spare strip on it. Spoon plain water over the strip until it's wet all over, then hold it with a finger and tip the extra water off the plate. Put 3 drops of food colour close to one end and start the timer. How many minutes does the colour take to reach the middle, 6 centimetres from the end? Write that down. If it isn't there after 10 minutes, stop and write how far it came. Then put the spare strip away and wipe the plate clean.
+  - Note: Papers and colours differ a lot, so the spare strip tells you what to change. If the colour gets to the middle in less than 3 minutes, or runs out over the plate, the paper was too wet or the drops were too big: dab the wet strip once with a dry piece of towel before the drops, or use 2 drops. If it has hardly left the drops after 10 minutes, leave more water in the paper or use 4 drops, and give it up to 15 minutes. Whatever you change, do the same for A and for B. If the bottle has no dropper, let the drops fall from the tip of a teaspoon.
+  - Check: Why do we cut both strips from the same paper towel, and the same size? → **So that the only difference between them is the end that gets the drops**
+- **s3 (15 min)**  
+  *Parent does:* Lay strips A and B flat on the clean plate, about 4 centimetres apart, with piece 1 on the left on both. Wet both all over with plain water, pour off the extra, and wipe the plate dry between them. Put 3 drops of undiluted colour on piece 1 of strip A, and straight away 3 drops on piece 6 of strip B. Start the timer. Stop both at the same moment: when the colour on one of them reaches the middle line, or after 10 minutes if that comes first. To stop, lift both onto a dry sheet of paper towel.  
+  *Parent says:* Both strips get wet all over first. Then three drops on piece 1 of strip A, and three drops on piece 6 of strip B. Watch the edge of the colour. When it gets to the middle line on one of them, we stop both.  
+  *Child mode:* Lay strips A and B flat on the clean plate, with piece 1 on the left on both. Leave a gap as wide as three fingers between them, so they can't touch. Spoon plain water over both until they're wet all over. Hold them with your fingers, tip the extra water off the plate, and wipe the plate dry between the strips. Now put 3 drops of food colour, straight from the bottle, in the middle of piece 1 on strip A. Straight after that, put 3 drops in the middle of piece 6 on strip B. Start the timer and don't move the plate. Watch the edge of the colour. The stop line is the line in the middle, between piece 3 and piece 4. When the colour on one of the strips reaches it, stop both. If 10 minutes are over before that, stop both then. To stop, hold each strip at both ends, keep it flat, and lay it on a dry sheet of paper towel. The dry towel sucks up the water, and then the colour can hardly move on. Both strips had the same water, the same drops and the same time, so that's fair.
+  - Ask: The colour moves along the paper by itself. Does its edge move at the same speed the whole time? (good: Fast at first, then slower.; It got slower near the end.)
+  - Tried it? See why: When the drops land, they push their way into the wet paper, so the colour moves quickly at first. After that it spreads mostly because the water keeps bumping the tiny bits of colour about, far too small to see. They go in every direction, so getting far takes them much longer than getting a little way.
+  - Note: If you changed something after the spare strip (fewer drops, less water, more minutes), do it the same way on both. Keep the plate level, because on a sloping plate the colour runs downhill. If the colour hasn't come past piece 2 after 10 minutes, give both up to 5 minutes more. If it has gone all the way along, the strips were too wet or you stopped too late: cut two new ones and stop sooner.
+- **s4 (8 min)**  
+  *Parent does:* Lay the two strips one above the other, with piece 1 on the left on both. Do this straight away, while they're fresh. Write the colour of each piece in the table, and then its job. Then cut the strips into their pieces and lay them in two rows.  
+  *Parent says:* Look at each piece and compare it with the ones beside it. Is it dark, medium, pale or white? Write that down, and then give the piece its job.  
+  *Child mode:* Lay strip A above strip B, with piece 1 on the left on both. Do it straight away, because the colour can still creep a little while the paper is wet. Look at each piece and decide: dark, medium, pale, or no colour at all? Write it in the table. Now each piece gets a job from its colour: dark is bone, medium is muscle, pale is skin, and no colour means still waiting. (We made these jobs up for the model.) Write the jobs in the table too. Then cut the strips along the lines and lay the pieces in two rows, in order. Wet paper tears easily, so cut slowly, or wait until the strips are dry.
+  - Note: Shades are hard to judge one at a time, so let your child compare pieces side by side. If two neighbours look the same, give them the same job. If one piece is darker on one side than on the other, go by what most of it looks like. You may not get all four shades, and that's fine.
+- **s5 (4 min)**  
+  *Parent does:* Let your child pick up piece 1 from both strips, and say what they thought, what they saw and why. If there's time, wet another strip and put the drops in the middle.  
+  *Parent says:* Hold piece 1 from strip A and piece 1 from strip B. They're the same paper. What did you think would happen, what did you see, and why do you think it came out this way?  
+  *Child mode:* Pick up piece 1 from strip A and piece 1 from strip B. They come from the same paper towel and have the same number. Do they have the same job? Say three things to somebody: what you thought would happen, what you saw, and why you think it came out like that. Then guess what you'd get if the drops went on the middle of a wet strip, and try it if you like.
+  - Ask: What would the pieces look like if the drops went on the middle of a strip? (good: Dark in the middle and pale at both ends.; Both halves would look alike.)
+  - Tried it? See why: The drops had only so much colour in them. As the colour spreads, it has to cover more and more paper, and some of it sticks to the paper on the way, so less and less is left for the parts farther along. That's why the pieces near the drops are darker. Something like this happens in a growing body. A few cells let out a chemical signal, and it gets weaker as it spreads. Each cell senses how much has reached them, and that helps decide whether they become one kind of cell or another. But the model leaves out a lot. Real cells are alive and use the instructions inside them, and paper can't do that.
+  - Note: A good answer says that piece 1 was dark when the drops were on it, and white when the drops were at the other end, though the paper was the same. A strip with the drops in the middle comes out much the same on both sides.
+  - Check: What decided which job a piece got? → **How far it was from the drops of colour**
+  - Think: Cells can't see colours. What could they sense, to know if they're near the place the signal comes from?
 ### e2 · Wrong-Hand Writing: how fast does practice work? (36 min)
-- **question:** If you write the same short line with the hand you do not usually use, six times in a row, how much faster do you get? Does each try save the same amount of time?
-- **predict:** Before you start, guess. How many seconds will your first try take? Will your sixth try be faster, and by how much? Why do you think so?
-- **fair test:** You write the same line, on the same kind of paper, with the same pen, sitting the same way. You rest for one minute between tries. Write just as neatly each time, so that someone else could read it. If you rush and scribble, you cannot compare the times. Only the try number changes. So if the times get shorter, practice is the most likely reason.
-- **record:** Write the time for each try in the results table. Work out the seconds saved since the last try. Then draw a line graph of time against try number.
+- **question:** If you write the same short line six times with the hand you don't usually write with, do you get faster? And do you save the same number of seconds each time?
+- **predict:** How many seconds will your first try take? And your sixth? Write down both guesses, and why you think so.
+- **fair test:** Only one thing should change from try to try: how much you've practised. So you write the same words each time, with the same pen, on the same kind of paper, sitting in the same way, and you rest for one minute in between. Write neatly enough for somebody else to read it every time. If you scribble on the last try, you can't compare its time with the others.
+- **record:** Write the time of each try in the table, and the seconds you saved since the try before. If a try was slower, write that too. Then draw a line graph, with the number of the try along the bottom and the seconds up the side.
 - **results table:** Try | Time (seconds) | Seconds saved since the last try
 - **s1 (4 min)**  
-  *Parent does:* Show your child the line to write. The line is 'I am growing today'. Ask them to guess the time of the first try, and of the sixth try. Ask for a reason, and write the guesses down.  
-  *Parent says:* We will write the same line six times with your other hand. How long do you think the first try will take? And the sixth? Why do you think so?  
-  *Child mode:* You will write a line six times with your other hand. Guess your first time and your last time. Why?
-  - Ask: Why do you think the sixth try will be faster or slower? (good: I will get used to it.; My hand will learn.; It will be tired.)
-  - Note: Do not correct the guess. Use the same line each time, 'I am growing today', so the amount of writing does not change. One child with a parent: the parent times. Two to four children: all children write at the same time with their own paper, and the children take turns being timer for a partner. Each child then draws their own line graph, and you compare the shapes. Do not compare the seconds, because everyone starts from a different place.
+  *Parent does:* Show your child the line: I am growing today. Ask how many seconds the first try and the sixth try will take, and why. Write the guesses down.  
+  *Parent says:* You'll write this line six times with your other hand. How long will the first time take? And the sixth?  
+  *Child mode:* You're going to find out if six tries are enough to get better at something. The line to write is: I am growing today. You'll write it with the hand you don't usually write with. Guess how many seconds the first try will take, and how many the sixth. Write both guesses down with your reason.
+  - Ask: Why do you think the sixth try will be faster, slower or the same? (good: I'll get used to it.; My hand will be tired.)
+  - Note: Use the same line for every try. With two to four children, they work in pairs and take turns with the timer, and each child draws their own graph. Compare the shapes of the graphs and not the seconds, because everyone starts from a different place. If a child uses one hand only, let them write the line upside down or backwards, or draw a star while looking in a mirror.
 - **s2 (4 min)**  
-  *Parent does:* Ask your child to write the line once with their usual hand. Time it and write down the number. Later you will compare the other hand's times with this one.  
-  *Parent says:* First, write the line with your usual hand. Go. Stop. We will compare your other hand with this time.  
-  *Child mode:* Write the line with your usual hand. Your helper times it.
+  *Parent does:* Let your child write the line once with the usual hand, and time it.  
+  *Parent says:* First write it with the hand you always use. Ready, go.  
+  *Child mode:* First write the line once with your usual hand, while your helper times you. Write that time down. Later you can see how close your other hand gets to it.
 - **s3 (16 min)**  
-  *Parent does:* Now your child writes the line with the other hand, six times, on a new line each time. Time each try. Write each time in the results table. Between tries, rest for one minute with the pen down.  
-  *Parent says:* Now use your other hand. Ready, go. Stop. Write down the time. Now rest for one minute. Then try again.  
-  *Child mode:* Use your other hand. Write the line. Your helper times it. Rest for a minute. Do this six times.
-  - Ask: What feels different in your hand or your head on the sixth try? (good: My hand moves more smoothly.; I do not have to think about each letter.; It feels less odd.)
-  - Note: Stay calm and do not hurry them. Do not let them look at earlier tries. If a time goes up, write it down. That is a result too. Tiredness can slow the later tries, and a child of 6 to 8 may take 40 to 90 seconds on the first try. If the line is too long for your child, shorten it to 'I am growing', and keep the same line for all tries. The sixth try may not be the fastest. If so, say so, and look at the overall trend.
-  - Check: On the fourth try your child takes 3 seconds longer than on the third. What is the best way to treat this result? → **Write it down as it is and keep going**
+  *Parent does:* Now the other hand, six times, each on a new line or sheet. Time each try, write it in the table, and rest for one minute in between.  
+  *Parent says:* Now the other hand. Ready, go. Stop. We write the time down, you rest for a minute, and then you try again.  
+  *Child mode:* Put the pen in your other hand. When your helper says go, write I am growing today, neatly enough to read. Your helper tells you the seconds, and you write them in the table. Put the pen down and rest for one minute. Do this six times, each time on a clean line, and don't look at your earlier tries.
+  - Ask: What feels different on the sixth try? (good: My hand goes more smoothly.; I don't think about each letter now.; It still feels strange.)
+  - Note: A first try may take anything from 20 to 90 seconds. Don't hurry them. Write down every time, also one that goes up. If the line is too long for your child, use I am growing, for all the tries.
+  - Check: The fourth try takes 3 seconds longer than the third. What should you do with that time? → **Write it down as it is, and go on**
 - **s4 (8 min)**  
-  *Parent does:* Work out the seconds saved on each try. Then draw a line graph with the try number along the bottom and the time up the side. Join the points.  
-  *Parent says:* For each try, take its time away from the time of the try before. That gives the seconds saved. Now draw a line graph. Try number goes along the bottom. Time goes up the side.  
-  *Child mode:* Work out the seconds saved on each try. Draw a line graph. Join the points.
+  *Parent does:* Work out how many seconds each try saved. Then draw the line graph.  
+  *Parent says:* How many seconds less was each try than the one before? Then put a dot for each try on the graph, and join the dots.  
+  *Know this first:* A line graph shows how something changes. Here, a dot high up means a slow try and a dot low down means a quick one. Where the line goes down steeply, you saved a lot of seconds.  
+  *Child mode:* For each try, take its seconds away from the seconds of the try before. That's how much you saved. Now draw a graph on squared paper. Write the numbers of the tries, 1 to 6, along the bottom, and seconds up the side, starting from 0. Put a dot above each try at the height of its time, and join the dots with a ruler.
 - **s5 (4 min)**  
-  *Parent does:* Ask your child to say what they thought, what they saw, and why. Ask which try saved the most time.  
-  *Parent says:* Tell me three things. What did you think? What did you see? Why do you think the times changed? Which try saved the most time?  
-  *Child mode:* Say what you thought, what you saw, and why. Which try saved the most?
-  - Note: Most people save the most time in the first two or three tries, and then the line flattens. After they have said what they saw, explain: each time you write, the connections between nerve cells that you use get stronger, so the movement needs less effort. The line flattens because the easy gains come first. If there is time, try again tomorrow. The first try tomorrow is often still faster than today's first try.
-  - Think: If you practised for a week, what would the line look like at the end?
+  *Parent does:* Ask what your child thought, what they saw and why.  
+  *Parent says:* What did you think would happen, what did you see, and why? Which try saved you the most?  
+  *Child mode:* Look at your graph and say three things to your helper: what you thought would happen, what you saw, and why you think it came out like that. Which try saved the most seconds? Where is the line steepest?
+  - Tried it? See why: In most people the line goes down quickly in the first two or three tries, and then more slowly. When you write, messages travel from nerve cell to nerve cell in your brain and down to your hand. Each time they take the same path, the connections along it get a little stronger, so the message gets through more easily. You also find out how to hold the pen and the paper. The easy improvements come first, and the small ones take longer.
+  - Note: If your child got slower at the end, talk about what could have caused it: a tired hand, writing more neatly, or noise. Try once more tomorrow. Many people find that the first try of the next day is quicker than today's first.
+  - Think: If you practised for a whole week, what would the line look like at the end?
 
 ## Activities
 ### a1 · A Hand Made by Taking Away (18 min)
-- **safety:** Do not eat the raw dough. Use a blunt knife with a grown-up nearby. Atta contains wheat, so if anyone in the family is allergic to wheat or gluten, use clay or play dough instead. Wash your hands afterwards.
-- **record:** Take a photo of your two finished hands, or draw them. Then say or write which was easier, and why.
+- **safety:** Don't eat the raw dough, because raw flour can carry germs. Use a blunt knife with a grown-up nearby. Atta is wheat, so if someone at home is allergic to wheat or gluten, use clay instead. Wash your hands at the end.
+- **record:** Take a photo of the two hands or draw them. Write which one held together better when you pulled.
 - **s1 (5 min)**  
-  *Parent does:* Roll the dough flat into an oval paddle, as thick as your finger and as long as your hand. Show your child their own hand with the fingers pressed together. Say that a hand started like this.  
-  *Parent says:* Your hand began as a flat paddle like this one. Look at your own hand with your fingers pressed together. How do you think a paddle becomes five fingers?  
-  *Child mode:* Roll the dough into a flat paddle. Press your own fingers together and look at them.
-  - Ask: How do you think the paddle becomes five fingers? (good: Cells grow into five fingers.; Something cuts the paddle.; Cells grow out from the paddle.)
-  - Note: Do not correct the guess. Any guess is fine. Show them the paddle shape in your own hand with the fingers together.
-- **s2 (8 min)**  
-  *Parent does:* With the tip of the knife, mark four lines in the dough. Start at the top of the paddle and go two-thirds of the way down. Cut away the dough between the lines, with a blunt knife. Pull the cut pieces away. That is the first hand. For the second hand, roll a new paddle and five little fingers. Stick the fingers on with a drop of water. Compare the two hands. Gently tug each finger, and bend it. Count how many fingers stay on each hand.  
-  *Parent says:* Mark four lines from the top. Cut out the dough between the lines. Take the pieces away. Now try a second hand. Roll five little fingers and stick them on. Which hand is better?  
-  *Child mode:* Cut the dough between the lines to make fingers. Make a second hand by sticking five fingers on. Which hand is stronger?
-  - Note: On the cut hand, each finger is one piece with the palm. The stuck-on fingers may come off or bend at the join. If they stay on, say that the join is still weaker than a finger that was never cut off. In a real embryo, the fingers are not stuck on. They appear when the cells between them die on a signal. One child with a parent: the child makes both hands and the parent tugs. Two to four children: each child makes a cut hand and a stuck-on hand, with their own dough, and swaps hands with a partner for the tug test.
-  - Check: In an embryo, what makes the gaps between the fingers? → **Cells between the fingers die when they get a signal**
+  *Parent does:* Roll half the dough into a flat shape, as thick as your finger, as long as your child's hand and a little wider. Let your child hold their fingers pressed together and compare.  
+  *Parent says:* Your hand looked like this when it began, flat, with no fingers. How do you think it got five fingers?  
+  *Child mode:* You're going to find out how a hand gets its fingers. Divide the dough into two halves. Roll one half flat, as thick as your finger, as long as your hand, and a little wider than your hand. Your own hand once had this shape, before you were born, when it was smaller than a grain of rice. Now press your fingers together and look at them. How could five separate fingers come out of a flat shape like this? Guess first.
+  - Ask: How do you think the flat shape gets five fingers? (good: The fingers grow out of it.; Something makes cuts in it.; The parts in between go away.)
+  - Note: Let any guess stand for now. With two to four children, each one makes their own two hands.
+- **s2 (8 min) · grown-up needed**  
+  *Parent does:* Hand one: press the pencil into the dough four times from the top edge, two-thirds of the way down, to make four grooves. Cut out the dough in the grooves with the blunt knife and take it away. Hand two: shape a round palm and five thin rolls from the other half, and press the rolls on with a drop of water. Then hold each palm and pull each finger softly.  
+  *Parent says:* On the first hand we only take dough away. On the second we stick fingers on. Then we pull each finger softly and see what happens.  
+  *Child mode:* Hand one: lay the pencil on the flat dough, from the top edge to two-thirds of the way down, and press it in. That makes a groove as wide as the pencil. Make four grooves, side by side, with space for a finger between them. Cut out the dough in the grooves with the blunt knife, and take those pieces away. You have five fingers now. Hand two: make a flat round palm from the other half of the dough, roll five thin fingers, and stick them on with a drop of water. Then hold the palm of each hand and pull each finger softly. On which hand do the fingers stay on better?
+  - Tried it? See why: On the first hand each finger is still one piece with the palm, so it holds. A stuck-on finger often comes off where it was joined. Your own hand was made more like the first one. It began flat, and then the cells between the fingers got a signal, died, and were cleared away by the cells beside them. It didn't hurt the rest of the hand. But nobody used a knife, of course, and the hand was growing the whole time, which dough doesn't do.
+  - Note: If the stuck-on fingers hold well, look at the join: you can usually still see a line there, and there's none on the first hand.
+  - Check: Before you were born, your fingers were made in one of these ways. Which do you think it was? → **The parts between the fingers went away**
 - **s3 (5 min)**  
-  *Parent does:* Look at the web of skin at the base of your own fingers. Spread your fingers wide. Talk about ducks, who have webbed feet. Ask what might be different in a duck's foot.  
-  *Parent says:* Look at the small web of skin between your fingers at the bottom. A duck has much more web between their toes. What might be different in a duck's foot while it grows?  
-  *Child mode:* Spread your fingers wide. Look at the small web at the bottom. A duck has much more web.
-  - Ask: What might be different in a duck's foot while it grows? (good: Fewer cells die between the toes.; The cells stay alive.; The signal is weaker.)
-  - Note: After your child has shared their idea, tell them this. In a chick, the cells between the toes die and the toes are separate. In a duck, most of those cells stay alive, so the toes stay webbed. In a few babies, two fingers stay joined, and a small operation separates them.
-  - Think: Which is the better shape for swimming, a hand with webbing or a hand without?
+  *Parent does:* Look together at the small folds of skin between your child's fingers, and talk about a duck's foot.  
+  *Parent says:* Spread your fingers and look at the skin at the bottom, between them. A duck has skin all the way between the toes. How could that have happened in the egg?  
+  *Child mode:* Spread your fingers wide and look at the small fold of skin between them, at the bottom. A duck has skin like that all the way to the ends of the toes, and a hen doesn't. But inside the egg, when they're very young, both have flat feet with no gaps. What do you think was different as the duck's foot grew?
+  - Ask: What was different as the duck's foot grew? (good: Fewer cells died between the toes.; The signal didn't reach those cells.; The skin grew back.)
+  - Tried it? See why: In a hen's foot most of the cells between the toes die, and in a duck's foot most of them stay alive, so the skin stays. Ducks use it to push the water when they swim. A few people are born with two fingers or toes joined by skin, for the same reason: some of those cells stayed.
+  - Note: If someone in the family has joined fingers or toes, this is a good time to talk about it in an ordinary way.
+  - Think: What could you do better with skin between your fingers, and what would be harder?
 ### a2 · My Growth Line: how fast does a baby grow? (30 min)
-- **record:** Draw a line graph of a baby's length from birth to 2 years. Mark the steepest part.
+- **record:** Keep your graph. Mark the steepest part, and write under it how many centimetres the baby grew each month there.
 - **s1 (5 min)**  
-  *Parent does:* Show your child the typical lengths for a healthy baby. At birth the baby is 50 centimetres long. Then 61 at 3 months, 67 at 6 months, 71 at 9 months, 75 at 12 months, and 87 at 24 months. Ask in which three months a baby grows the most, and why they think so.  
-  *Parent says:* Here are typical lengths for a healthy baby. At birth, 50 centimetres. At three months, 61. At six months, 67. At nine months, 71. At twelve months, 75. At two years, 87. In which three months does a baby grow the most? Why?  
-  *Child mode:* Look at the baby's lengths. They are 50, 61, 67, 71, 75 and 87 centimetres, at birth and at 3, 6, 9, 12 and 24 months.
-  - Ask: When do you think a baby grows fastest? (good: At the start.; Just after birth.; It is always the same.)
-  - Note: These are typical middle values from the World Health Organization growth standards, rounded. Real babies are a little above or below. Do not correct the guess.
+  *Parent does:* Read the lengths to your child and ask in which part of the two years the baby grows the most in a month.  
+  *Parent says:* Here are the lengths of a typical baby, from birth to two years. Before we draw anything, when do you think the baby grows fastest?  
+  *Child mode:* Here's how long a typical baby is. At birth: 50 centimetres. At 3 months: 61. At 6 months: 67. At 9 months: 71. At 12 months: 75. At 24 months, which is two years: 87. Copy these six lines into your notebook. Does a baby grow the same amount each month, or faster at some time? Write down your guess.
+  - Ask: When do you think a baby grows fastest? (good: At the start.; In the second year.; It's always the same.)
+  - Note: These are middle values from the World Health Organization's growth standards, rounded to whole centimetres. Healthy babies can be several centimetres longer or shorter.
 - **s2 (15 min)**  
-  *Parent does:* Draw the axes. Put months along the bottom, from 0 to 24, and length up the side, from 40 to 90 centimetres. Mark a dot for each age and length. Join the dots with a ruler.  
-  *Parent says:* Draw the axes on the squared paper. Months go along the bottom. Length goes up the side. Mark a dot for each age. Then join the dots with a ruler.  
-  *Child mode:* Draw the axes. Mark a dot for each age. Join the dots.
-  - Note: If you have a baby health card, you can plot your own child's first two years in a second colour. Different babies follow their own line. A baby who is steady on their own line is growing well.
+  *Parent does:* Draw the two axes, mark the six dots and join them with a ruler.  
+  *Parent says:* Age goes along the bottom and length goes up the side. Each dot shows the baby at one age.  
+  *Know this first:* A line graph shows how something changes as time goes on. The two lines with numbers are called axes. The side of this graph starts at 40 and not at 0, so that your dots fit in the space.  
+  *Child mode:* Draw a line along the bottom of your squared paper for age, and write 0, 3, 6, 9 and so on up to 24 months, the same distance apart. Draw a line up the side for length, and number it 40, 50, 60, 70, 80, 90 centimetres. Now put in a dot for each age. For the first, go to 0 months and up to 50. For the next, go to 3 months and up to 61. When you have all six dots, join them with a ruler.
+  - Note: If you have your child's own health card, you can put their lengths in a second colour. Any steady line is a good one, high or low.
 - **s3 (10 min)**  
-  *Parent does:* Work out how many centimetres the baby gained between each dot and the next. Then divide by the number of months between the two dots to find centimetres per month. Mark the steepest part of the line. Ask what the line would look like at age 5, and at age 12.  
-  *Parent says:* How many centimetres did the baby gain between each dot and the next? Which part of the line is the steepest? The line rises steeply at the start and then flattens. Why do you think growth slows?  
-  *Child mode:* Find the steepest part of the line. Work out how much the baby gained between each dot and the next. Why does growth slow?
-  - Ask: What do you think the line will look like at 5 years old? (good: It will keep going up, but slowly.; It will be flatter.; It will go up in steps.)
-  - Note: The baby gained 11 centimetres in the first three months, 6 in the next three, 4 in the next three, 4 in the three after that, and 12 in the whole second year. Because these spans are different lengths, compare centimetres per month. That works out to about 3.7, then 2, then 1.3, then 1.3, and about 1 in the second year. The gain of 12 looks big only because it covers a whole year. The line is steepest at the start. After they have made their own claim, explain: a baby grows fastest in the womb and just after birth, and then more slowly. Growth speeds up again in the early teens. Never compare your child to another child. Compare them to their own line. One child with a parent: they plot together. Two to four children: each child plots the line, and one child reads out the numbers and another works out centimetres per month, then swap.
-  - Think: If a baby kept growing 11 centimetres every three months, how tall would they be at 10 years old?
+  *Parent does:* Work out the centimetres gained between each dot and the next, and divide by the number of months. Mark the steepest part.  
+  *Parent says:* How many centimetres did the baby gain between one dot and the next? How many is that in one month? Where is the line steepest?  
+  *Child mode:* Between each dot and the next, work out how many centimetres the baby gained. Then divide by the number of months between the two dots, because the last step is a whole year and the others are only three months. Now you have the centimetres for one month, and you can compare them fairly. Mark the steepest part of your line. Was your guess right?
+  - Ask: What would the line look like between 2 and 5 years? (good: It keeps going up, but less steeply.; Almost straight.)
+  - Tried it? See why: The gains are 11, 6, 4, 4 and 12 centimetres. In one month that makes about 3.7, then 2, then 1.3, then 1.3, and then 1 in the second year. So the baby grows fastest just after birth, and the 12 looks big only because it took a whole year. A baby grows even faster before birth. In the teens most people have another fast time.
+  - Note: Never compare your child with another child here. What matters is that a child's own line keeps going up. With two to four children, one reads out the numbers, one divides, and then they swap.
+  - Think: If a baby went on growing 11 centimetres every three months, how tall would they be at ten?
 ### a3 · Same Book, Different Pages (20 min)
-- **record:** Keep the two marked instruction sheets. Write which lines were different for each cell.
+- **record:** Keep the two sheets with the circles. Write which lines only one of the cells used.
 - **s1 (5 min)**  
-  *Parent does:* Write these 8 lines on both sheets. Line 1: make keratin, the hair and nail protein. Line 2: make haemoglobin, which carries oxygen. Line 3: make collagen, the tough protein in skin and bone. Line 4: make muscle fibres. Line 5: make lens protein, which is clear. Line 6: make a gut enzyme to break down food. Line 7: make signals for a nerve. Line 8: make energy and repair parts.  
-  *Parent says:* We will write one instruction book with eight lines, and make two copies. Each copy is like the DNA of a cell. DNA is the instruction book inside every cell. Every cell gets the whole book.  
-  *Child mode:* Write eight lines on a sheet. Make a second copy. Every cell gets a whole book.
-  - Note: The lines are simple, made-up examples of real jobs. A real cell reads a code written in four chemical letters, not lines of words.
+  *Parent does:* Write the eight lines on both sheets, exactly the same. Write the four slips: You are in the scalp. You are in the bone marrow. You are in the eye. You are in the gut.  
+  *Parent says:* We're making one list of instructions and a second one just like it. Each cell in this game gets the whole list.  
+  *Know this first:* Nearly every cell in your body has the same instructions, and they're on a long molecule called DNA. One instruction is called a gene. Your scalp is the skin on your head, where hair grows. Bone marrow is the soft part inside bones, where blood cells are made. The gut is where your food is broken down.  
+  *Child mode:* You need two players, and each one will be a cell. Write these eight lines on a sheet. 1: Make keratin, which makes hair tough. 2: Make haemoglobin, which carries oxygen in the blood. 3: Make collagen, which makes skin and bone strong. 4: Make the parts of a muscle. 5: Make a clear protein that lets light through. 6: Make juice that breaks down food. 7: Make the parts for sending messages along a nerve. 8: Get energy from food, and repair yourself. Write the same eight lines on the second sheet. Then write four slips: You are in the scalp. You are in the bone marrow. You are in the eye. You are in the gut.
+  - Note: The eight lines are simple versions of real jobs. Real genes are written in a code of four chemicals and not in words, and a real cell uses thousands of them at once.
 - **s2 (10 min)**  
-  *Parent does:* Your child is cell A and you are cell B. Read a signal slip to each cell. Cell A gets the slip 'You are in the scalp'. Cell B gets 'You are in the bone marrow'. Each cell circles line 8, and the line the signal points to, using the first pencil colour. A scalp cell follows line 1. A bone marrow cell follows line 2. Then swap the slips and circle again with the second colour. Count how many lines both cells circled.  
-  *Parent says:* You are cell A and I am cell B. We both have the whole book. Now I read your signal. You are in the scalp. Circle the lines a hair cell follows. Remember line eight. Every cell follows line eight.  
-  *Child mode:* Each cell gets a signal. Circle line 8, and the lines your signal tells you to follow.
-  - Ask: Which lines did both cells follow? Which lines were different? (good: Both followed line 8.; A hair cell followed line 1.; A red cell followed line 2.)
-  - Note: Line 8 is what every cell needs. The other lines are the special jobs. After the swap, the same book gives a different job, because the signal changed. This is like an early cell moved to a new place. Try a third round with new signals, such as 'You are in the lens of the eye' and 'You are in the gut'. The books never change. Only the circled lines change. Two to four children: one sheet and one slip for each child, with a neighbour reading out each signal. Three or four children can compare the marks on all the sheets at the end.
+  *Parent does:* Your child is cell A and you are cell B. Give A the slip about the scalp and B the one about the bone marrow. Each circles the lines that fit the place. Then swap the slips and circle again in the second colour.  
+  *Parent says:* I'm giving you a signal that tells you where you are. Which lines would a cell in that place use? There's one line that every cell needs.  
+  *Child mode:* Each player takes one sheet. One of you is cell A and gets the slip about the scalp, and the other is cell B and gets the slip about the bone marrow. The slip is your signal. Read where you are, and circle the lines on your sheet that a cell in that place needs. One of the eight lines is needed by every cell, wherever they are. Which one? Circle that too. Then swap your slips, take the other colour, and circle again. Play once more with the eye and the gut.
+  - Ask: Which line did both of you circle, and which were different? (good: Both circled line 8.; The scalp cell needed line 1.; The marrow cell needed line 2.)
+  - Tried it? See why: Every cell needs line 8. In the scalp, line 1 fits, and in the bone marrow line 2. In the eye it's line 5, and in the gut line 6. When you swapped slips your sheet stayed the same, but you circled another line.
+  - Note: Line 3 fits the scalp too, since there's collagen in skin, so accept that. With three or four players, make one sheet for each and give out all four slips.
 - **s3 (5 min)**  
-  *Parent does:* Compare the two sheets. Ask your child whether the books are different, and whether the circled lines are different. Then ask who decided which lines to follow.  
-  *Parent says:* Look at the two books. Are they the same? Look at the circled lines. Are they the same? Who decided which lines to follow?  
-  *Child mode:* Compare the two books. Compare the circles. Who decided which lines to follow?
-  - Note: The books are identical. The circled lines are different, and the signals came from the neighbours. After your child has shared their idea, tell them this: in early embryos, moved cells follow the signals of their new place. Later in development, cells settle and keep their job.
-  - Think: If a cell in your skin were moved to your eye early in life, which lines would they follow?
+  *Parent does:* Lay the sheets side by side and compare them.  
+  *Parent says:* Is anything different in the eight lines? And in the circles? What made the difference?  
+  *Child mode:* Lay the two sheets side by side. First compare the eight lines: is there any difference? Then compare the circles in the first colour. If the lines are the same, what made the two cells do different work? Say it in your own words.
+  - Tried it? See why: Both cells had the same instructions. Where they were, and the signal that told them so, decided which ones they used. In a very young embryo (a baby in the first eight weeks of growing) a cell that is moved to a new place usually follows the signals there. Later the cells have settled, and a moved cell mostly keeps the job they had. In this game you read the slip and chose the line, but a real cell doesn't read or think. A chemical signal switches the genes on and off.
+  - Think: If a cell from your skin were moved to your eye now, when your cells have settled, what do you think they'd do?
 
 ## Projects
 ### p1 · Family Growth Interviews: when did you grow? (60 min, 3 days)
-- **record:** Draw one growth line for each person you interviewed, with at least three dots for their height at different ages. Write one thing that is the same, and one thing that is different.
-- **schedule:** day 1: Write the five questions. Interview your first family member and write their answers. (15 min); day 2: Interview two more family members. Measure everyone's height today. (20 min); day 3: Draw a growth line for each person. Compare them. Write what you found. (25 min)
+- **record:** Draw one line for each person, with at least three dots. Write one thing that's the same in all the lines and one thing that's different.
+- **schedule:** day 1: Write the five questions and ask the first person. (15 min); day 2: Ask two more people, and measure how tall everyone is today. (20 min); day 3: Draw a line for each person and compare them. (25 min)
 - **s1 (15 min)**  
-  *Parent does:* Write these questions in the notebook. When were you born, and how long were you at birth? How tall were you at 10? When did you grow the fastest? When did you stop growing? What are you good at now, that you needed to practise? Ask the first family member and write their answers.  
-  *Parent says:* We will ask family members about their growth. Here are five questions. Write them in your notebook. Then ask the first person. Be kind, and ask only what they want to share.  
-  *Child mode:* Write five questions. Ask your first family member. Write down their answers.
-  - Ask: Whom would you like to interview first, and why? (good: My grandmother.; My father.; My uncle, who is tall.)
-  - Note: Some people may not remember their birth length or height at 10. That is fine. Ask them to guess, or skip the question. Growth is a private topic for some people. Ask only what they are happy to share. Not everyone grew up with their parents, and some children have no family record. Pick anyone who cares for you. One child with a parent: the child interviews each person, in person or by phone or video call. Two to four children: split the family members between you, and each child draws all the lines on a shared sheet. Heights from memory are only a guess, so label them 'remembered'. A health card or an old school record gives better numbers.
+  *Parent does:* Help your child write the five questions, and choose the first person to ask.  
+  *Parent says:* Who would you like to ask first? Let's write the five questions.  
+  *Child mode:* You want to find out if people all grow in the same way. Write five questions in your notebook, with space for the answers. 1: How long were you when you were born? 2: How tall were you when you were 10? 3: When did you grow the fastest? 4: How old were you when you stopped growing? 5: What can you do well now that you had to practise? Ask the first person and write down what they say. If they don't remember or don't want to answer, leave that one out. Write (remembered) next to a height that comes from memory, because it may not be exact.
+  - Ask: Whom would you like to ask first, and why? (good: My grandmother, because she tells good stories.; My uncle, because he's tall.)
+  - Note: Height and growing up are private for some people, so let everyone skip what they like. Not every child has birth records or lives with the people they were born to. Anyone they know well will do, and a neighbour's or a teacher's answers are just as good. A health card or an old school record gives better numbers than memory.
 - **s2 (20 min)**  
-  *Parent does:* Interview two more family members. Measure everyone's height today. Write each person's answers next to their name, or record them on a phone.  
-  *Parent says:* Today we ask two more people the same five questions. Then we measure everyone with the tape. Write it all next to their names.  
-  *Child mode:* Interview two more people. Measure everyone's height. Write it down.
-  - Note: If a family member lives far away, ask them to measure themselves against a wall with a tape, and tell you by phone.
+  *Parent does:* Ask two more people, and measure everyone's height against a wall or a door frame.  
+  *Parent says:* Today we ask two more people, and then we measure how tall everyone is.  
+  *Child mode:* Ask two more people the same five questions. Then measure how tall each of your three people is today. Let them stand straight with their back to a door frame and no shoes on. Put a flat book on their head, make a light pencil mark under it, and measure from the floor to the mark. Write the height and their age next to their name.
+  - Note: Someone who can't stand can be measured lying down, or can just tell you a height. If a person lives far away, ask on the phone.
 - **s3 (25 min)**  
-  *Parent does:* For each person, draw a growth line on squared paper, with age along the bottom and height up the side. Mark at least three dots. Join them. Compare the lines with each other and with the baby's growth line from the My Growth Line activity.  
-  *Parent says:* Draw a growth line for each person, with age along the bottom and height up the side. Join the dots. What is the same in every line? What is different?  
-  *Child mode:* Draw a growth line for each person. Then put the lines side by side and look at them.
-  - Ask: What is the same in all the lines? (good: They all go up and then flatten.; Everyone stopped growing at some age.; Everyone grew fast when they were young.)
-  - Note: Most people say they grew fastest as a young child, and again in the early teens. Girls usually stop growing earlier than boys, in the middle to late teens. After they have shared what they found, explain: the growth plates close, and the bones cannot grow longer.
-  - Think: Why might the lines stop at different heights and different ages?
+  *Parent does:* Draw all the lines on one sheet of squared paper, in three colours, and compare them.  
+  *Parent says:* Age goes along the bottom and height up the side. What's the same in all three lines, and what's different?  
+  *Child mode:* On squared paper, write age along the bottom, from 0 to 80 years, and height up the side, from 0 to 200 centimetres. Take one colour for each person. Put a dot for each height you know: at birth, at 10, when they stopped growing (use today's height for that), and today. If you have no length for birth, use 50 centimetres, which is about usual. Join each person's dots. What's the same in all the lines, and what's different?
+  - Ask: What's the same in all the lines? (good: They all go up and then go flat.; They all rise fastest at the beginning.)
+  - Tried it? See why: Every line goes up steeply at first and goes flat some time in the teens or around 20, because then the long bones can't get any longer. The heights and ages are different from person to person. Older people often lose a few centimetres, because the soft discs in the backbone get thinner, so your line for a grandparent may really go down a little at the end.
+  - Note: With two to four children, divide the people between you and draw all the lines on one sheet.
+  - Think: Why might two people in the same family stop at different heights?
 
 ## Challenges
 ### c1 · Three Stripes From One Dye (40 min)
-- **problem:** You have only one bottle of dye and one kind of paper towel. Make a strip of paper that shows three clear bands, dark, medium and pale, so that a stranger could tell which band is which at a glance. You may not paint or colour the strip with a brush or a pen.
+- **problem:** You have one bottle of food colour and some paper towel. Make a strip that shows three bands, one dark, one medium and one pale, so clear that somebody who hasn't seen it before can point to each of them at once. You can't paint or draw them.
 - **safety:** Food colour stains clothes, hands and table tops. Put the tray on newspaper. Use the scissors with a grown-up nearby. Do not taste anything. Wash your hands afterwards.
-- **your turn:** Try two of the ideas on small strips. Choose the one that gives the clearest three bands. Then ask someone who has not seen your strips to say which band is dark, medium and pale. If they can, your design works.
-- **constraints:** Use only one colour of dye.; Do not paint or draw on the strip.; The three bands must be clearly different from each other.; Test your idea and keep your results.
-- **general:** Dip one end of a strip in dye for a short time, then cut it into three pieces. The three pieces will be dark, medium and pale. Tape them together.; Make three katoris with different amounts of dye, such as 12, 6 and 3 drops in the same amount of water (3 tablespoons each). Dip a short strip in each for the same time, and tape the three strips together in order. If the bands look too alike, halve the drops again, for example 12, 3 and 1.; Dip one end in dye and stop when the front reaches the middle. The strip will fade from dark to pale.
-- **creative:** Fold a strip in three and dip each fold to a different depth.; Dip both ends to make a pale middle and two dark ends, then use the three parts as bands.; Make a staircase: dip a long strip, move it a little each minute, and see what stripes appear.
+- **your turn:** Choose two ideas and try both on short strips. Then show the better one to someone who hasn't seen it, and ask them to point to dark, medium and pale. If they can't, change something and test again.
+- **constraints:** Use only one colour from one bottle. You may add water to it.; No brush, pen or crayon on the strip.; The three bands must be easy to tell apart.; You may cut the paper and tape pieces together.; Test at least two ideas, and keep all your strips, also the ones that didn't work.
+- **general:** Make three katoris with 3 tablespoons of water each, one with 12 drops, one with 6 and one with 3. Push one strip right under the water in each, count to 30, and take it out. When the strips are dry, tape them together in order. If two of them look alike, use 12, 3 and 1 drops.; Use one katori with 3 tablespoons of water and 12 drops. Colour the first strip in it. Add 3 tablespoons of water and colour the second. Add 6 more tablespoons and colour the third. Push each strip right under for the same time.; Put 3 drops on one end of a wet strip, as in Colour Map. When the colour has spread, cut the strip into pieces, choose three that look clearly different, and tape them together when they're dry.
+- **creative:** Take three wet pieces of the same size. Put 4 drops on the first, 2 on the second and 1 on the third, and see how dark each one gets.; Put drops on both ends of a wet strip and see what the middle looks like.; Push one strip under the coloured water once, another twice and a third three times, and let them dry in between. Does the colour build up?
 - **s1 (5 min)**  
-  *Parent does:* Read the problem together. Look back at the strips from the Colour Map test. Ask how to get three clear bands from one dye.  
-  *Parent says:* You have one dye and no brush. Make a strip with three clear bands. What could you change to get a dark band, a medium band and a pale band?  
-  *Child mode:* Make a strip with three clear bands from one dye.
-  - Ask: What could you change to make the dye lighter or darker? (good: Add more water.; Use more drops.; Dip for a shorter time.)
+  *Parent does:* Read the problem together and look at the strips from Colour Map, if you still have them.  
+  *Parent says:* One colour, no brush, three bands. What could you change to make one band darker than another?  
+  *Child mode:* Your job is to make a paper strip with three bands: one dark, one medium and one pale. You have only one bottle of food colour, and you can't paint or draw. Think before you start: what could you change so that one band gets more colour than another? Write down two ideas.
+  - Ask: What could you change to make a band lighter or darker? (good: The amount of water.; The number of drops.; How long it stays in.)
+  - Note: Let your child come up with the ideas first. There's a list of suggestions if they're stuck.
 - **s2 (20 min)**  
-  *Parent does:* Test two ideas on short strips. Keep each strip. Write down what you did and what you got, or take a photo of each.  
-  *Parent says:* Choose two ideas and test them on small strips. Write down what you did and how each strip looked.  
-  *Child mode:* Test two ideas. Write what you did. Look at the bands.
-  - Note: The method with three katoris and 12, 6 and 3 drops is called a dilution series. Scientists use it often. It usually gives clear bands. Strong food colours may make the first two bands look alike, so halve the drops again if they do. A single dipped strip may give a smooth fade, and not three clear bands. One child with a parent: the child tests two ideas, and at the end the parent is the person who has not seen the strips. Two to four children: each child tests a different idea at the same time, then you compare, and each child asks someone else to name their bands.
+  *Parent does:* Let your child test both ideas on strips of about 8 centimetres, and write down what they did.  
+  *Parent says:* Try both ideas on short strips. Write down what you did each time, so you could do it again.  
+  *Child mode:* Cut some strips about 3 centimetres wide and 8 centimetres long. Try your first idea on some and your second idea on others. Each time write down how many tablespoons of water, how many drops, and how long the strip was in, so that you could do it again. If you don't have an idea yet, start with this one: put 3 tablespoons of water in each of three katoris, with 12 drops of colour in the first, 6 in the second and 3 in the third. Push a strip right under the water in each, count to 30, and take it out. Lay the wet strips on a plate. They look paler when they're dry, and tape doesn't stick to wet paper, so wait for that before you choose and tape.
+  - Note: Three katoris with 12, 6 and 3 drops are the surest way, because each strip goes right under and takes up one strength all over. Strong colours can look alike, and then bigger steps help: 12, 3 and 1. With two to four children, each one tests another idea.
 - **s3 (15 min)**  
-  *Parent does:* Pick the best strip. Ask someone who has not seen it to say which band is dark, which is medium and which is pale. Talk about why it worked.  
-  *Parent says:* Show your best strip to someone who has not seen it. Ask them to point to the dark, the medium and the pale band. Did it work?  
-  *Child mode:* Show your best strip to someone. Can they find the dark, medium and pale bands?
-  - Note: After your child has shared their idea, tell them this. Cells can switch on a gene only when the signal is above a certain amount. That turns a smooth change into clear steps.
-  - Think: A real embryo makes sharp bands from a smooth signal. How might cells turn a smooth fade into clear bands?
+  *Parent does:* Show the best strip to someone who hasn't seen it, and ask them to point to the three bands.  
+  *Parent says:* Show it to someone without telling them anything. Can they point to dark, medium and pale?  
+  *Child mode:* Choose your best strip. Show it to someone who hasn't seen it, and ask them to point to the dark band, the medium band and the pale band. Don't help them. If they aren't sure, think about what you could change, and make a better one.
+  - Tried it? See why: One way to get clear bands is to use three separate strengths. A growing body can't do that, because the signal gets weaker smoothly. But in many cells a gene is switched on only when the signal is above a certain amount. So cells on one side of that point use the gene, and the cells just past it don't, and a smooth change turns into a sharp edge.
+  - Think: A signal in a growing body gets weaker smoothly, and still bones and muscles have clear edges. How could that happen?
 
 ## Worksheets
 ### One Cell, Many Jobs (core) (core, 17 questions)
-1. (mcq) Which statement about the cells in your body is true?  
-   Options: Each kind of cell holds different DNA / Only brain cells hold DNA / Nearly all of them hold the same DNA, but each kind uses different genes  
-   **Answer:** Nearly all of them hold the same DNA, but each kind uses different genes. *Why:* You began as one cell, and a full copy of the DNA was passed on to every new cell. A skin cell and a nerve cell hold the same genes but switch on different ones. Picking 'different DNA' means thinking that the cells lost genes as they changed.
-2. (truefalse) A skin cell and a nerve cell in the same person hold different genes.  
-   **Answer:** False. *Why:* False. They hold the same genes. The difference is that cells of each kind use only the genes for their own job.
-3. (fill) A signal that gets ____ as you move away from its source can help cells find where they are.  
-   **Answer:** ['weaker', 'fainter', 'smaller']. *Why:* A signal spreads out from its source, so cells close by receive more and cells far away receive less. The amount tells a cell how far away the source is.
-4. (match) Match each word to its meaning.  
-   **Answer:** Gene → one instruction on the DNA; Stem cell → a cell that can make new cells and has not settled on a final job; Placenta → the organ that passes oxygen and food between the mother's blood and the baby's blood; Programmed cell death → cells dying on purpose when a signal tells them to. *Why:* These four words describe four parts of growing: instructions, cells that can still change, the meeting place for two bloodstreams, and cells that die on purpose.
-5. (mcq) In a model of a growing embryo, a row of paper pieces gets dye from one end. What decides how dark each piece is?  
-   Options: What the piece is called / What is written on the piece / How far the piece is from the dye  
-   **Answer:** How far the piece is from the dye. *Why:* The dye fades with distance, so the closer pieces are darker. A real embryo works in the same way: the amount of signal that reaches a cell depends on how far away the source is.
-6. (sort) Sort each event by whether it happens before birth or after birth.  
-   **Answer:** the heart starts to beat → Before birth; the fingers separate → Before birth; the placenta passes oxygen to the baby → Before birth; the first breath of air → After birth; the cord stump falls off → After birth; the first real smile → After birth. *Why:* The heart and hands are built in the first eight weeks, and the placenta feeds the baby until birth. Breathing air, the belly button and smiling come after birth.
-7. (count) A healthy baby is 50 centimetres long at birth and 75 centimetres long at one year. By how many centimetres did the baby grow?  
-   **Answer:** 25. *Why:* 75 take away 50 is 25. In the first year, a baby grows by about half of their length at birth.
-8. (write) Explain in your own words how cells in an embryo can find out where they are, using a signal that fades with distance.  
-   **Answer:** A signal comes from a small group of cells and spreads out. Cells near the source get a lot of it. Cells farther away get less. Each cell can sense how much has reached them, and that tells them how far away they are, and so what job to take.. *Why:* A strong answer says that the signal gets weaker with distance, and that a cell can sense the amount. It may also say that the amount decides the cell's job.
-9. (odd) Which is the odd one out, and why? The gaps between fingers, a tadpole's tail disappearing, a cut on your knee healing, the gaps between a chick's toes.  
-   **Answer:** A cut healing, because new cells grow to fill the gap. In the other three, cells die on purpose to leave a gap.. *Why:* Fingers, a tadpole's tail and a chick's toes all involve cells that die on a signal. Healing is cells being made.
-10. (mcq) Why can a baby's blood take oxygen from the mother's blood in the placenta?  
-   Options: The two bloods mix together / The mother's blood is pumped into the baby's body / The baby's haemoglobin holds oxygen more tightly than the mother's does  
-   **Answer:** The baby's haemoglobin holds oxygen more tightly than the mother's does. *Why:* The two bloods run close together but do not mix. The baby's blood holds oxygen more tightly, so oxygen passes across the thin wall. Picking 'mix' misses the thin wall that keeps the two bloodstreams apart.
-11. (draw) Draw three stages of a hand forming: a flat paddle, a paddle with finger lines, and five separate fingers. Mark the cells that die.  
-   **Answer:** Three small drawings in order: a flat paddle shape, a paddle with faint lines, five fingers. The gaps between the lines are marked or shaded.. *Why:* A strong drawing shows the gaps between the finger lines as the place where cells die, and not as places where something is cut.
-12. (order) Put these steps in order, for how a baby gets oxygen before birth.  
-   **Answer:** ['The mother breathes in oxygen', 'Oxygen goes from her lungs into her blood', 'Oxygen crosses the thin wall in the placenta', "The baby's blood carries it along the cord to the baby", "The baby's cells use it"]. *Why:* Oxygen travels in a chain. The wall in the placenta is where it moves from the mother's blood to the baby's blood. The cord then carries the baby's blood back to the baby.
-13. (truefalse) The mother's blood flows straight through the cord into the baby's body.  
-   **Answer:** False. *Why:* False. The two bloods run close together in the placenta, but they do not mix. Oxygen and food cross a thin wall, and the cord carries the baby's own blood.
-14. (mcq) You practise writing with your other hand every day for a week. What is happening in your brain?  
+1. (mcq) Which of these is true about the cells in your body?  
+   Options: Each kind of cell has different DNA / Only brain cells have DNA / Nearly all of them have the same DNA, and each kind uses different genes of it  
+   **Answer:** Nearly all of them have the same DNA, and each kind uses different genes of it. *Why:* You began as one cell, and every time a cell divided, the DNA was copied first. So nearly every cell got the full set. They look different because each kind uses different genes, and not because some genes got lost.
+2. (truefalse) A skin cell and a nerve cell in the same person have different genes.  
+   **Answer:** False. *Why:* False. They have the same genes. The skin cell uses the ones for skin, and the nerve cell uses the ones for nerves.
+3. (fill) A signal gets ____ as it spreads away from where it's made, and that can help cells find out where they are.  
+   **Answer:** ['weaker', 'fainter', 'smaller']. *Why:* Close to the place it's made there's a lot of the signal, and far away there's very little. So the amount that reaches a cell depends on how far away they are.
+4. (match) Match each word with what it means.  
+   **Answer:** Gene → one instruction on the DNA; Stem cell → a cell that can keep dividing and hasn't settled on a final job; Placenta → the organ where oxygen and food pass from the mother's blood to the baby's; Programmed cell death → cells taking themselves apart when a signal tells them to. *Why:* If you mixed any of these up, look at the flashcards once more.
+5. (mcq) A paper strip is wet all over, and a few drops of colour are put on one end. The colour spreads along the strip for 10 minutes. What decides how dark each part of the strip gets?  
+   Options: What number is written on it / What colour it was called before / How far it is from the drops of colour  
+   **Answer:** How far it is from the drops of colour. *Why:* The colour thins out as it spreads over more paper, so less and less reaches the parts that are farther along. A signal between cells gets weaker with distance too.
+6. (sort) Does each of these happen before birth or after birth?  
+   **Answer:** the heart starts to beat → Before birth; the fingers separate → Before birth; the placenta passes oxygen to the baby → Before birth; the first breath of air → After birth; the cord stump falls off → After birth; the first real smile → After birth. *Why:* The heart and the hands are made in the first eight weeks, and the placenta works until the baby is born. Breathing air, losing the cord stump and smiling at people all come after.
+7. (count) A baby is 50 centimetres long at birth and 75 centimetres at one year. How many centimetres did the baby grow?  
+   **Answer:** 25. *Why:* 75 take away 50 is 25. That's half of the length at birth, added in a single year.
+8. (write) Explain in your own words how a cell in an embryo can find out where they are from a signal that gets weaker with distance.  
+   **Answer:** A few cells let out a chemical, and it spreads. The cells close by get a lot of it, and the ones farther away get less. Each cell senses how much has arrived. That depends on how far away the cell is, and it switches on the genes for the job that fits that place.. *Why:* The two important things to say are that the signal gets weaker as it spreads, and that the cell senses how much of it arrives.
+9. (odd) Which is the odd one out, and why? The gaps between your fingers, a tadpole's tail going away, a cut on your knee healing, the gaps between a chick's toes.  
+   **Answer:** The cut healing, because there new cells are made. In the other three, cells die on purpose.. *Why:* Fingers, tails and toes are shaped by cells that die on a signal. A cut heals because cells divide and fill the gap.
+10. (mcq) What helps a baby's blood pick up oxygen from the mother's blood in the placenta?  
+   Options: The two bloods mix / The mother's blood is pumped into the baby / The baby's haemoglobin holds on to oxygen more tightly than the mother's does  
+   **Answer:** The baby's haemoglobin holds on to oxygen more tightly than the mother's does. *Why:* The two bloods come very close but stay on their own sides of a thin wall. Oxygen goes through the wall, and the baby's haemoglobin holds on to it tightly.
+11. (draw) Draw three pictures of a hand as it's made before birth: first the flat shape, then the flat shape with five finger lines, then five separate fingers. In the second one, shade the cells that are going to die.  
+   **Answer:** First a flat shape like a bat, then the same shape with five lines and the four spaces between them shaded, then a hand with five separate fingers.. *Why:* The shaded parts should be the spaces between the finger lines. That's where the cells die, and where the gaps come.
+12. (order) Put these steps in order, to show how oxygen gets to a baby before birth.  
+   **Answer:** ['The mother breathes in', 'Oxygen goes from her lungs into her blood', 'Oxygen goes through the thin wall in the placenta', "The baby's blood carries it along the cord", "The baby's cells use it"]. *Why:* Oxygen changes over from the mother's blood to the baby's at the thin wall in the placenta. After that it travels in the baby's own blood.
+13. (truefalse) The mother's blood flows through the cord into the baby's body.  
+   **Answer:** False. *Why:* False. The blood in the cord is the baby's own. The mother's blood stays on the other side of the thin wall in the placenta.
+14. (mcq) You practise writing with your other hand every day for a week. What changes in your brain?  
    Options: Your brain grows a new part / The connections you use get stronger / Your nerve cells are replaced by new ones  
-   **Answer:** The connections you use get stronger. *Why:* Each time you write, the connections between the nerve cells you use get stronger, so the movement gets faster. A brain does not grow a new part for a new skill.
-15. (perspective) A friend says: 'My nose is just like my father's, so my genes decided everything about me.'  
-   **Answer:** Answers vary. A strong answer picks a view and gives a reason. It may mention that identical twins have the same genes but are not the same, or that well-fed children grow taller.. *Why:* This question has no single right answer. Genes and surroundings both shape a person, and scientists still argue about how much each counts. What matters is your reason.
-16. (fill) A baby grows fastest in the womb and in the first ____ years of life.  
-   **Answer:** ['two', '2']. *Why:* A baby grows about 25 centimetres in the first year and about 12 in the second. After that, growth slows to about five or six centimetres a year.
-17. (truefalse) A young child's brain has more connections between nerve cells than an adult's brain.  
-   **Answer:** True. *Why:* True. A young child's brain makes far more connections than it keeps. Those used often are made stronger, and those not used are removed.
+   **Answer:** The connections you use get stronger. *Why:* Messages go along the same path each time you write, and the connections on that path get stronger. So the writing gets easier, without a new part of the brain and without new nerve cells.
+15. (perspective) A friend says: "My nose is just like my father's, so my genes decided everything about me."  
+   **Answer:** There are many good answers. You could say that identical twins begin with the same genes and still become two different people, or that children grow taller when they have enough food.. *Why:* Genes and everything around us both matter. How much each one counts is still argued about, and it's different for a nose, for height and for the language you speak. So what matters here is the reason you give.
+16. (fill) After birth, a child grows fastest in the first ____ years.  
+   **Answer:** ['two', '2']. *Why:* About 25 centimetres in the first year and about 12 in the second. After that it slows down to about 5 or 6 centimetres a year.
+17. (truefalse) A young child's brain has more connections between nerve cells than a grown-up's.  
+   **Answer:** True. *Why:* True. Many connections are made in the first years. The ones that are used get stronger, and many of the others are removed later.
 ### Signals, Bones and Brains (stretch) (stretch, 17 questions)
-1. (mcq) A scientist moves a small piece of an early embryo to the belly of another embryo, and a second body starts to form there. What does this show?  
-   Options: The piece turns into the whole second body by itself / The piece sends signals that tell the neighbouring cells what to become / Every embryo can grow two bodies  
-   **Answer:** The piece sends signals that tell the neighbouring cells what to become. *Why:* In Hilde Mangold's experiment, most of the second body was made from the cells of the embryo that received the piece. The piece did not become the body. It told its neighbours what to become.
-2. (mcq) The nucleus of a cell from a tadpole's gut is put into an egg cell, and a whole frog grows. What does this show about the gut cell?  
-   Options: It was already part of a frog's egg / It still holds every instruction for building a frog / Gut cells are the same as egg cells  
-   **Answer:** It still holds every instruction for building a frog. *Why:* The frog could only grow if the cell held all the instructions. So the gut cell had kept every gene, even though the cell used only a few.
-3. (truefalse) A model has to be exactly like the real thing to be useful.  
-   **Answer:** False. *Why:* False. A model is useful when it shows one idea clearly. The dye strip shows how a fading signal can set jobs, though real cells use chemicals and have many more jobs.
-4. (fill) A change that goes smoothly from a lot to a little over a distance is called a ____.  
-   **Answer:** ['gradient']. *Why:* A gradient is a smooth change over a distance. The amount of a signal falling away from its source is a gradient.
-5. (match) Match each word to what it means.  
-   **Answer:** Fontanelle → a soft spot in a baby's skull; Cartilage → a firm but bendy material that is softer than bone; Growth plate → the layer where a long bone grows longer; Haemoglobin → the red protein that holds oxygen in red blood cells. *Why:* These are four parts of a growing body. The soft spots let the head squeeze through birth, cartilage hardens into bone, growth plates lengthen the bones, and haemoglobin carries the oxygen.
-6. (sort) Sort each event by whether it needs cells to die or cells to multiply.  
-   **Answer:** the gaps between the fingers form → Cells die on purpose; a tadpole's tail disappears → Cells die on purpose; the gaps between a chick's toes form → Cells die on purpose; a thigh bone gets longer → Cells multiply; a graze on your arm heals → Cells multiply; a growing child's skin gets bigger → Cells multiply. *Why:* A body is built both by making cells and by removing them. Fingers, toes and a tadpole's tail are shaped by cell death. Growing bones, healing skin and a growing body need more cells.
-7. (count) A baby gains 6 centimetres between 3 and 6 months, and 4 centimetres between 6 and 9 months. How many more centimetres did the baby gain in the first of these two periods?  
-   **Answer:** 2. *Why:* 6 take away 4 is 2. The baby gained 2 centimetres more in the earlier period, which shows that growth is slowing.
-8. (write) A friend says: 'Practising is pointless. Either you have it or you don't.' What would you say, using what you know about the brain?  
-   **Answer:** Practice makes the connections between nerve cells that you use stronger, so the skill gets faster and easier. A young brain has many connections, and the ones you use are kept. Even skills that feel hard at first get easier with practice.. *Why:* A strong answer says that practice strengthens the connections that are used. It may add that unused connections fade.
-9. (odd) Which one is not a model? A clay placenta, a paper strip with fading dye, a real placenta, a computer drawing of a heart.  
-   **Answer:** A real placenta, because it is the real thing. The other three stand in for something else to show an idea.. *Why:* A model is a stand-in. A real placenta is the actual organ.
-10. (draw) Draw a row of six cells with a signal source at the left end. Shade each cell to show how much signal reaches that cell, and label three different jobs.  
-   **Answer:** Six cells in a row, the leftmost darkest and the rightmost palest, with three labels such as 'job A' near the source, 'job B' in the middle and 'job C' far from it.. *Why:* A strong drawing shows the shading getting steadily paler away from the source, and the jobs changing in steps along the row.
-11. (order) Put these steps in order, for how a skill becomes easier with practice.  
-   **Answer:** ['You try the skill for the first time', 'Signals pass along a path of nerve cells', 'Each time you repeat it, the connections along that path get stronger', 'The path works faster and with less effort', 'Connections you do not use fade away']. *Why:* Practice strengthens the connections you use. This takes many repeats. Unused connections fade after that.
-12. (mcq) At birth the baby's lungs are filled with fluid. What happens at the first breath?  
-   Options: The lungs fill with milk / Air opens the lungs and blood starts to flow through them / The cord starts to carry air  
-   **Answer:** Air opens the lungs and blood starts to flow through them. *Why:* Before birth the lungs hold fluid and the placenta supplies oxygen. At the first breath, air opens the lungs and blood flows through them. The small shortcuts in the heart then close.
-13. (perspective) A friend says: 'Cells dying in a body must mean something has gone wrong.'  
-   **Answer:** Answers vary. A strong answer picks the scientist's view, and may mention fingers, or a tadpole's tail, as evidence that cell death can be a normal part of building.. *Why:* There are two kinds of cell death. Some cells die from damage. Others die on a signal, as part of building a body. Both are real, and the second is normal and needed.
-14. (mcq) A growth graph of a baby's length is steep at the start and flat later on. What does this show?  
-   Options: The baby stops growing at six months / The baby grows fastest when very young, and then more slowly / The baby is growing the same amount each month  
-   **Answer:** The baby grows fastest when very young, and then more slowly. *Why:* A steep line means fast growth, and a flatter line means slower growth. A baby grows fastest in the first months and slows down. The line does not go flat, because growing carries on.
-15. (truefalse) Identical twins have the same genes and exactly the same fingerprints.  
-   **Answer:** False. *Why:* False. Identical twins have the same genes, but their fingerprints are different. The surroundings in the womb and small chances shape the details.
-16. (fill) The scar left by the cord after birth is called the ____.  
-   **Answer:** ['belly button', 'navel']. *Why:* The cord carried blood between the baby and the placenta. After birth it is no longer needed, and the small scar it leaves is the belly button.
-17. (mcq) Early in development, a patch of cells that was going to become skin is moved to the part that becomes the brain. What is it likely to become?  
-   Options: Brain tissue, because early cells follow their new neighbours / Skin, because it was already fixed / Nothing, because it would die  
-   **Answer:** Brain tissue, because early cells follow their new neighbours. *Why:* Early cells have not settled on their jobs, so they follow the signals of their new neighbours. Later cells keep their old job even when moved.
+1. (mcq) A scientist moves a small piece of one very young embryo to the belly side of another, and a second body starts to grow there. Most of its cells belong to the embryo who got the piece. What does this show?  
+   Options: The piece grew into the whole second body by itself / The piece sends signals that tell the cells around it what to become / Every embryo grows two bodies  
+   **Answer:** The piece sends signals that tell the cells around it what to become. *Why:* If the piece had simply grown into a body, the cells would all be its own. But most belonged to the other embryo, so the piece must have told the cells around it what to become.
+2. (mcq) The nucleus of a cell from a tadpole's gut is put into an egg whose own nucleus has been destroyed, and a whole tadpole grows. What does this tell us about the gut cell?  
+   Options: The gut cell was really an egg cell / The gut cell still had every instruction / Gut cells and egg cells are the same  
+   **Answer:** The gut cell still had every instruction. *Why:* The new tadpole had eyes, a tail and everything else. All those instructions could only have come from the gut cell's nucleus, so they were all still in there.
+3. (truefalse) A model has to be exactly like the real thing, or you can't learn anything from it.  
+   **Answer:** False. *Why:* False. A paper strip isn't alive, but it shows one idea clearly: something can get weaker with distance. You just have to remember what it leaves out.
+4. (fill) A smooth change from a lot to a little, as you go along, is called a ____.  
+   **Answer:** ['gradient']. *Why:* The colour along your paper strip was one, and so is the smell of tadka from the stove to the next room.
+5. (match) What are these four parts of the body? Match each one with its meaning.  
+   **Answer:** Fontanelle → a soft spot on a baby's head; Cartilage → a firm material that bends, softer than bone; Growth plate → the layer where a long bone gets longer; Haemoglobin → the red protein that carries oxygen. *Why:* All four are in the flashcards, if you'd like to look again.
+6. (sort) Does this happen because cells die on purpose, or because cells divide and make more cells?  
+   **Answer:** the gaps between the fingers form → Cells die on purpose; a tadpole's tail disappears → Cells die on purpose; the gaps between a chick's toes form → Cells die on purpose; a thigh bone gets longer → Cells multiply; a graze on your arm heals → Cells multiply; a growing child's skin gets bigger → Cells multiply. *Why:* A body needs both. Dying cells make the gaps between fingers and take away a tadpole's tail, and dividing cells make bones longer and close a graze.
+7. (count) A baby grows 6 centimetres between 3 and 6 months, and 4 centimetres between 6 and 9 months. How many more centimetres is that in the earlier three months?  
+   **Answer:** 2. *Why:* 6 take away 4 is 2. Both times were three months long, so you can compare them directly, and you see that the growing is slowing down.
+8. (write) A friend says: "There's no point in practising. Either you can do it or you can't." What would you answer, using what you know about the brain?  
+   **Answer:** When you practise, messages go along the same path in your brain again and again, and the connections on it get stronger. So the thing gets easier and quicker. It's slow at first for nearly everyone. People don't all get equally good at it, but everyone's brain changes with practice.. *Why:* The important part is that the connections that are used get stronger. It's a bonus if you say that the ones that aren't used get weaker.
+9. (odd) Three of these are models. Which one isn't? A clay placenta, a paper strip with colour, a real placenta, a drawing of a heart on a computer.  
+   **Answer:** The real placenta.. *Why:* A model stands for the real thing, and here one of them is the real thing.
+10. (draw) Draw six cells in a row, with the place a signal comes from at the left end. Shade each cell to show how much of the signal reaches them, and write three different jobs under them.  
+   **Answer:** Six cells, the one on the left darkest and the one on the right palest. Under the first two it says job 1, under the next two job 2, and under the last two job 3.. *Why:* The shading should get lighter step by step from left to right. The jobs change at certain points along the row, so neighbours can have the same job.
+11. (order) Put these steps in order, to show how something gets easier with practice.  
+   **Answer:** ["You try something new, and it's hard", 'Messages travel along a path of nerve cells', 'You do it again and again, and the connections on that path get stronger', 'The messages get through more easily', 'It feels easy, and you do it quickly']. *Why:* The connections get a little stronger with every repeat, so the change comes slowly.
+12. (mcq) Before birth, a baby's lungs are full of fluid. What happens when the baby takes the first breath?  
+   Options: The lungs fill with milk / Air opens the lungs, and blood starts to flow through them / Air starts to come through the cord  
+   **Answer:** Air opens the lungs, and blood starts to flow through them. *Why:* Air opens the lungs, and then blood flows through them and picks up oxygen. The small shortcuts that led the blood past the lungs aren't needed any more, and they close.
+13. (perspective) A friend says: "If cells are dying in a body, something must have gone wrong."  
+   **Answer:** You could agree with the scientist, and tell the friend about the gaps between fingers or the tadpole's tail. You could also say that the friend is partly right, because cells do die when we're hurt.. *Why:* Cells can die because they're hurt, and that is damage. They can also take themselves apart on a signal, and that's a normal part of building a body and looking after it.
+14. (mcq) A graph of a baby's length is steep at the start and less steep later. What does that tell you?  
+   Options: The baby stopped growing at six months / The baby grew fastest at the start, and then more slowly / The baby grew the same amount every month  
+   **Answer:** The baby grew fastest at the start, and then more slowly. *Why:* Steep means that the length changes a lot in a short time. Later the line still goes up, so the baby is still growing, only more slowly.
+15. (truefalse) Identical twins have exactly the same fingerprints.  
+   **Answer:** False. *Why:* False. They began with the same genes, but the ridges on the fingers form in the womb, and small things there make them come out differently.
+16. (fill) The place on your belly where the cord was joined is called the ____.  
+   **Answer:** ['belly button', 'navel']. *Why:* The cord carried your blood to the placenta and back. After birth a small piece of it dried up and fell off, and this is the mark it left.
+17. (mcq) In a very young embryo, some cells that would have become skin are moved to the place where the brain is being made. What will they most likely become?  
+   Options: Brain, because early cells follow the signals around them / Skin, because that was fixed from the start / Nothing, because moved cells always die  
+   **Answer:** Brain, because early cells follow the signals around them. *Why:* Very early cells haven't settled yet, so they follow the signals in their new place. In an older embryo they'd mostly stay skin.
 ### Test It and Explain It (challenge) (challenge, 17 questions)
-1. (write) A friend says: 'Piece 1 of a paper strip is dark because it is a dark piece. It was born dark.' How could you test whether the position, and not the piece, decides the colour?  
-   **Answer:** Cut two strips from the same paper. Dip one at the left end and one at the right end. If piece 1 is dark on one strip and pale on the other, it is the position that matters.. *Why:* A strong answer changes only the end that gets the dye, uses the same paper, and compares the same piece on the two strips. Then the piece itself cannot be the cause.
-2. (count) A baby grows from 50 centimetres at birth to 75 centimetres at one year, and to 87 centimetres at two years. How many more centimetres did the baby grow in the first year than in the second?  
-   **Answer:** 13. *Why:* The first year gained 25 centimetres. The second year gained 12. 25 take away 12 is 13. The baby grew 13 centimetres more in the first year.
-3. (mcq) Dye goes into a paper strip at both ends at the same time. Where on the strip is the colour palest?  
+1. (write) A friend looks at your paper strip and says: "Piece 1 is dark because it's a dark piece." How could you test if that's right, or if it's dark because of where it was?  
+   **Answer:** Cut two strips of the same size from the same paper, number both from the left, and wet both all over. Put the same number of drops of the same colour on the left end of one and the right end of the other, and stop both at the same time. If piece 1 comes out dark on one and pale or white on the other, then it isn't the piece, it's the distance from the drops.. *Why:* Only the end that gets the drops may be different. If the paper, the drops or the time were different too, you couldn't tell what caused the change.
+2. (count) A baby is 50 centimetres long at birth, 75 at one year and 87 at two years. How many more centimetres did the baby grow in the first year than in the second?  
+   **Answer:** 13. *Why:* In the first year it was 75 take away 50, which is 25. In the second it was 87 take away 75, which is 12. And 25 take away 12 is 13.
+3. (mcq) You put 3 drops of colour on each end of a wet paper strip at the same time, and stop before the two colours meet. Where is the strip palest?  
    Options: At both ends / In the middle / Next to the left end  
-   **Answer:** In the middle. *Why:* The dye fades with distance from each end. The middle is the farthest point from both sources, so it is the palest. Real bodies make parts that match on both sides in the same way.
-4. (perspective) Two identical twins have the same genes. One is 4 centimetres taller than the other at age ten. Why?  
-   **Answer:** Answers vary. A strong answer picks a reason, and says what to check, such as the birth weights, the food, or illnesses.. *Why:* Genes give the same plan to both twins, but food, health and chance change how the plan is used. Scientists still study how much each counts.
-5. (mcq) A skin cell and a heart muscle cell are looked at closely. What would you expect to find about their DNA?  
-   Options: Different genes in each / The same genes in both / DNA only in the heart cell  
-   **Answer:** The same genes in both. *Why:* Both cells came from the same first cell, and they hold the same set of genes. They differ in which genes they use.
+   **Answer:** In the middle. *Why:* The middle is farthest from both ends, so the least colour gets there. Both halves look alike, because the same thing happened from each side.
+4. (perspective) Two identical twins are ten years old, and one is 4 centimetres taller. They began with the same genes. Why could that be?  
+   **Answer:** You could choose any of them if you give a reason. To know more, you could ask how much each one weighed at birth, how they ate and if one of them was ill for long.. *Why:* The genes were the same, so something else must have made the difference: food, illness, the time in the womb, or chance. From one pair of twins nobody can tell which.
+5. (mcq) You look at the DNA of a skin cell and of a heart muscle cell from the same person. What do you expect to find?  
+   Options: Different genes in each / The same genes in both / DNA only in the heart muscle cell  
+   **Answer:** The same genes in both. *Why:* Both came from the same first cell, and the DNA was copied at each split. They use different genes, but they have the same ones.
 6. (truefalse) A baby can have a different blood group from their mother.  
-   **Answer:** True. *Why:* True. The two bloodstreams run close together but do not mix. If they simply mixed, a baby's blood group would have to be the same as the mother's.
-7. (fill) A model shows an idea clearly, but it is not exactly the ____ thing.  
-   **Answer:** ['real', 'same']. *Why:* A model leaves out many details, so it can show one idea. It is a stand-in for the real thing, which is always more complicated.
-8. (match) Match each situation to the idea it shows.  
-   **Answer:** A tadpole's tail slowly disappears → cells can die on purpose; A frog grows from a gut cell's DNA → every cell holds all the instructions; A paper strip is dark near the dye and pale far from it → a signal fades with distance; A child writes faster after each try → practice strengthens connections. *Why:* Each situation is a small piece of evidence for one idea in this lesson.
-9. (sort) Sort each fact by whether it is true of a newborn, an adult, or both.  
-   **Answer:** about 300 bone pieces → Newborn; 206 bones → Adult; soft spots in the skull → Newborn; the same DNA in nearly every cell → Both; cartilage in the nose and ear → Both; a wrist made mostly of cartilage → Newborn. *Why:* A newborn has more, softer pieces, and some join and harden as the child grows. Nearly every cell holds the same DNA at any age, and the nose and ear keep their cartilage for life.
-10. (mcq) A friend says: 'The paper strip proves exactly how cells in an embryo work.' What is the best reply?  
-   Options: You are right. Real cells work exactly like paper / Models cannot teach us anything / It is a model. It shows a fading signal, but real cells use chemicals and have many more jobs  
-   **Answer:** It is a model. It shows a fading signal, but real cells use chemicals and have many more jobs. *Why:* A model can show an idea without being exactly like the real thing. Scientists use models, and then check them against real embryos.
-11. (odd) Which one does not get weaker as you move away from its source? The smell of tadka, the warmth of a lamp, the length of a ruler, the sound of a drum.  
-   **Answer:** The length of a ruler. It stays the same wherever you stand.. *Why:* Smell, warmth and sound all spread out and fade with distance. A ruler's length is not a signal at all.
-12. (write) Explain why a body needs some cells to die, using fingers as your example.  
-   **Answer:** A hand starts as a flat paddle. Without the cells between the finger lines dying, the fingers would stay joined. Cells dying on a signal leaves five separate fingers.. *Why:* A strong answer says that the cells between the finger lines die on a signal, and that this makes the fingers separate. It may say that building a body is both adding and taking away.
-13. (draw) Draw the placenta as a model: two bloodstreams close together with a thin wall between them. Use arrows to show oxygen and waste.  
-   **Answer:** Two channels side by side, one labelled mother's blood and one labelled baby's blood, with a thin line between. An arrow for oxygen goes from the mother's side to the baby's. An arrow for waste goes the other way.. *Why:* A strong drawing keeps the two bloodstreams apart, with a wall between them, and shows oxygen going to the baby and carbon dioxide going back.
-14. (order) Put these steps in order, for how a flat paddle becomes five fingers.  
-   **Answer:** ['The hand is a flat paddle', 'A signal reaches the cells between the finger lines', 'The cells between the finger lines die', 'The fingers become separate', 'The fingers grow longer']. *Why:* The cells must get the signal before they die, and the fingers can only separate after the gaps open.
-15. (mcq) Why might learning a new language be easier at age three than at age thirty?  
-   Options: Young children are cleverer than adults / A young brain has many more connections, and keeps the ones that are used / Adults have no connections left  
-   **Answer:** A young brain has many more connections, and keeps the ones that are used. *Why:* A young brain has far more connections than it will keep. The ones used often get stronger, and the others fade. Picking 'cleverer' is a common mistake. It is about the number of connections, and not about being smarter.
-16. (truefalse) A well-fed child in Norway and a well-fed child in India grow in very similar ways.  
-   **Answer:** True. *Why:* True. The World Health Organization measured healthy, well-fed children in six countries and found that they grew in almost the same way. Food, health and care matter much more than where a child lives.
-17. (count) One cell splits in two. Each of those splits in two, and so on. After 5 rounds of splitting, how many cells are there?  
-   **Answer:** 32. *Why:* The numbers go 1, 2, 4, 8, 16, 32. Each round doubles the number of cells.
+   **Answer:** True. *Why:* True. A baby's blood is their own. In the placenta the two bloods flow close together, with a wall between them.
+7. (fill) A model is useful because it shows one idea clearly, but it isn't the ____ thing.  
+   **Answer:** ['real', 'same']. *Why:* A paper strip has no genes and isn't alive. So it can show how something gets weaker with distance, and not much more than that.
+8. (match) Which idea does each of these show?  
+   **Answer:** A tadpole's tail goes away → cells can die on purpose; A tadpole grows from the DNA of a gut cell → a gut cell still has all the instructions; A paper strip is dark near the colour and pale far from it → something can get weaker with distance; A child writes faster after each try → practice makes connections stronger. *Why:* Each of these is something you can see or test, and each one tells you something about how a body is built.
+9. (sort) Is this true of a newborn, of a grown-up, or of both?  
+   **Answer:** about 300 pieces of bone and cartilage → Newborn; 206 bones → Adult; soft spots in the skull → Newborn; the same DNA in nearly every cell → Both; cartilage in the nose and ears → Both; a wrist made only of cartilage → Newborn. *Why:* Many pieces join and harden as a child grows, so a grown-up has fewer bones, and no soft spots. But everyone has cartilage in the nose and ears all their life.
+10. (mcq) A friend says: "This paper strip proves exactly how cells in an embryo work." What's the best answer?  
+   Options: Yes, cells work just like paper / No, you can't learn anything from paper / It shows one idea, a signal that gets weaker, but real cells are alive and do much more  
+   **Answer:** It shows one idea, a signal that gets weaker, but real cells are alive and do much more. *Why:* The strip shows that a thing can get weaker with distance. To know that cells really use this, scientists had to look at real embryos.
+11. (odd) Three of these get weaker as you move away. Which one doesn't? The smell of tadka, the warmth of a lamp, the length of a ruler, the sound of a drum.  
+   **Answer:** The length of a ruler.. *Why:* Smell, warmth and sound spread out from where they start, so less reaches you far away. A ruler has the same length wherever you stand.
+12. (write) Why does a body need some cells to die while it's being built? Use fingers to explain.  
+   **Answer:** A hand begins as a flat shape with no gaps. Five lines of cells in it become fingers. The cells between those lines get a signal and take themselves apart, and that leaves the gaps. If they stayed, the fingers would be joined by skin.. *Why:* The important thing is to say which cells die (the ones between the finger lines) and what would happen if they didn't.
+13. (draw) Draw how the mother's blood and the baby's blood come close together in the placenta. Show the thin wall, and use arrows for oxygen and for waste.  
+   **Answer:** Two spaces side by side with a thin line between them, one marked mother's blood and one marked baby's blood. An arrow for oxygen goes from the mother's side to the baby's, and an arrow for carbon dioxide goes from the baby's side to the mother's.. *Why:* The wall has to go all the way between the two, because the bloods don't mix. Oxygen goes towards the baby, and carbon dioxide goes the opposite way.
+14. (order) Put these steps in order, to show how a flat hand gets five fingers.  
+   **Answer:** ['The hand is a flat shape', 'A signal reaches the cells between the finger lines', 'Those cells take themselves apart', 'Gaps open, and the fingers are separate', 'The fingers grow longer']. *Why:* The signal has to come first, because without it the cells in between would stay alive.
+15. (mcq) Why is it usually easier to learn the sounds of a new language at three years old than at thirty?  
+   Options: Young children are cleverer than grown-ups / A young brain is still making very many connections, and keeps the ones that are used / Grown-ups have no connections left  
+   **Answer:** A young brain is still making very many connections, and keeps the ones that are used. *Why:* Young children aren't cleverer. Their brains are still making a great many connections, and the ones for the sounds they hear every day stay. Grown-ups can learn a language too, but it usually takes them more work.
+16. (truefalse) Well-fed, healthy young children in Norway and in India grow in nearly the same way.  
+   **Answer:** True. *Why:* True. The World Health Organization measured children in six countries, Norway and India among them. When children had enough food and good care, they grew almost alike.
+17. (count) One cell divides into two, each of those divides into two, and so on. How many cells are there after 5 rounds?  
+   **Answer:** 32. *Why:* It goes 1, 2, 4, 8, 16, 32. Each round doubles the number.
 
 ## Videos
-- **Human Embryo Growing from Fertilization to Day 6 Blastocyst** (Texas Fertility Center, 4 min) id `RcjJ8LUvdkc`: To see cells split and form a ball in the first six days. The video stops at day 6, before the heart and spine begin to form. *Check:* Id confirmed with YouTube (title and channel match). A parent should preview it first.
-- **Apoptosis In Fetal Limb Development | 3D Animation** (Musawwir Ashraf, 4 min) id `a0uibWBYmZY`: To see the paddle of a hand turn into separate fingers. *Check:* Id confirmed with YouTube (title and channel match). A parent should preview it first.
-- **How a Baby Gets Nutrients in the Womb | Placenta & Umbilical Cord Explained** (Smart Anatomy, 4 min) id `Wo44LCrnfqI`: To see the thin wall and the two bloodstreams in the placenta. *Check:* Id confirmed with YouTube (title and channel match). A parent should preview it first.
+- **Human Embryo Growing from Fertilization to Day 6 Blastocyst** (Texas Fertility Center, 4 min) id `RcjJ8LUvdkc`: You can see one cell become two, four and then a ball, in the first six days. The heart and the spine come later, so they aren't in this video. *Check:* Id confirmed with YouTube (title and channel match). A parent should preview it first.
+- **Apoptosis In Fetal Limb Development | 3D Animation** (Musawwir Ashraf, 4 min) id `a0uibWBYmZY`: You can see the flat shape of a hand turn into separate fingers. *Check:* Id confirmed with YouTube (title and channel match). A parent should preview it first.
+- **How a Baby Gets Nutrients in the Womb | Placenta & Umbilical Cord Explained** (Smart Anatomy, 4 min) id `Wo44LCrnfqI`: You can see the two bloods and the thin wall between them in the placenta. *Check:* Id confirmed with YouTube (title and channel match). A parent should preview it first.
 
 ## Quiz
-1. (mcq) A skin cell and a nerve cell look and work differently, though they hold the same DNA. Why?  
-   Options: Each kind of cell uses a different set of the genes / They hold different DNA / Nerve cells have no DNA  
-   **Answer:** Each kind of cell uses a different set of the genes. *Why:* Both cells came from one first cell and kept all the genes. A skin cell uses the genes for skin, and a nerve cell uses the genes for nerves.
-2. (mcq) In an early embryo, what mostly tells a cell which job to take?  
-   Options: A label stuck on the cell at birth / Signals from nearby cells, and how strong they are at that spot / The size of the cell  
-   **Answer:** Signals from nearby cells, and how strong they are at that spot. *Why:* Signals spread out from some cells and fade with distance. A cell reads how much has reached them, and that gives them a job that fits their place.
-3. (mcq) A scientist changes the dye strength and also the paper in the same test. What is the problem?  
-   Options: She cannot tell which change caused the result / The test will take longer / There is no problem  
-   **Answer:** She cannot tell which change caused the result. *Why:* A fair test changes one thing at a time. If two things change, any difference could come from either.
+1. (mcq) A skin cell and a nerve cell have the same DNA, but they look different and do different work. Why?  
+   Options: Each kind of cell uses different genes / They have different DNA after all / Nerve cells have no DNA  
+   **Answer:** Each kind of cell uses different genes. *Why:* All the genes are in both. A skin cell uses the genes for skin, and a nerve cell uses the genes for nerves.
+2. (mcq) In a very young embryo, what mostly tells a cell which job to take?  
+   Options: A label that the cell was born with / Signals from other cells, and how much of them arrives / The size of the cell  
+   **Answer:** Signals from other cells, and how much of them arrives. *Why:* Some cells let out a signal, and it gets weaker as it spreads. How much of it reaches a cell switches on one set of genes or another.
+3. (mcq) A wet paper strip with drops of colour on one end is used as a model of a row of cells. What does it show, and what doesn't it show?  
+   Options: It shows that something can get weaker with distance, but paper isn't alive and has no genes / It shows exactly how real cells work / It shows that cells are made of paper  
+   **Answer:** It shows that something can get weaker with distance, but paper isn't alive and has no genes. *Why:* A model shows one idea clearly. Here it's the colour getting weaker along the strip. It can't show genes being switched on.
 4. (mcq) How does oxygen get from the mother to the baby before birth?  
-   Options: It crosses a thin wall in the placenta from the mother's blood to the baby's blood / The baby breathes it in from the water / It travels through the baby's mouth  
-   **Answer:** It crosses a thin wall in the placenta from the mother's blood to the baby's blood. *Why:* The baby's lungs are full of fluid before birth. Oxygen crosses the thin wall in the placenta, and the cord carries the baby's blood back to the baby.
+   Options: It goes through a thin wall in the placenta, from her blood into the baby's blood / The baby breathes it in from the fluid / It comes in through the baby's mouth  
+   **Answer:** It goes through a thin wall in the placenta, from her blood into the baby's blood. *Why:* The two bloods flow close together in the placenta, and oxygen goes through the thin wall. Then the baby's own blood carries it along the cord.
 5. (mcq) What happens to a baby's blood at the first breath?  
-   Options: It stops flowing / It begins to flow through the lungs / It mixes with the mother's blood  
-   **Answer:** It begins to flow through the lungs. *Why:* Before birth most blood skips the lungs. At the first breath the lungs open and blood starts to pour through them. The shortcuts in the heart close within days.
-6. (mcq) Which of these is made by cells dying on purpose?  
-   Options: The gaps between the fingers / The nails on the fingers / The bones of the fingers  
-   **Answer:** The gaps between the fingers. *Why:* A hand begins as a flat paddle. Cells between the finger lines die on a signal, and that leaves separate fingers. Nails and bones are made by growing cells.
-7. (mcq) A line graph of a baby's length is steepest where?  
-   Options: In the first months after birth / At two years old / It has the same slope everywhere  
-   **Answer:** In the first months after birth. *Why:* A baby gains about 11 centimetres in the first three months and only about 4 centimetres between 9 and 12 months. The line is steepest early and flatter later.
-8. (mcq) A child's growth line is below another child's, but they follow their own line steadily. What does this mean?  
-   Options: They are growing badly / They have stopped growing / They are probably growing well  
-   **Answer:** They are probably growing well. *Why:* Healthy children follow their own lines, and the lines are often different. What matters is a steady path, and not how close it is to someone else's.
-9. (mcq) Which helps a skill become easier?  
-   Options: Waiting for a new brain part to grow / Doing it once, very hard / Repeating it, so the connections you use get stronger  
-   **Answer:** Repeating it, so the connections you use get stronger. *Why:* Repeating a skill strengthens the connections you use. This is why practice works. You improve a lot in the first few tries and less after that, because the easy gains come first.
-10. (mcq) A scientist moves a small piece of one embryo onto another embryo, called the host. Why might the scientist mark the cells of the piece with a different colour from the host's cells?  
-   Options: To make the picture prettier / To stop the cells dividing / To tell which cells came from the piece and which belonged to the host  
-   **Answer:** To tell which cells came from the piece and which belonged to the host. *Why:* Marking lets the scientist see what the moved piece became and what the neighbours built. That shows whether the piece made the new body, or told its neighbours to build it.
-11. (mcq) Identical twins begin as...  
-   Options: One ball of cells that splits in two / Two separate egg cells / One baby that is cut in half  
-   **Answer:** One ball of cells that splits in two. *Why:* Early cells are not yet fixed on their jobs, so each half can build a whole baby. Non-identical twins begin as two separate egg cells.
-12. (mcq) A row of cells gets a signal from one end. Which cell gets the most signal?  
-   Options: The one farthest from the source / They all get the same / The one closest to the source  
-   **Answer:** The one closest to the source. *Why:* A signal fades with distance. The closest cell gets the most, and the farthest cell gets the least.
+   Options: It stops flowing / Much more of it begins to flow through the lungs / It mixes with the mother's blood  
+   **Answer:** Much more of it begins to flow through the lungs. *Why:* Before birth, most of the blood goes past the lungs by two shortcuts. When air opens the lungs, blood flows through them and picks up oxygen, and the shortcuts close.
+6. (mcq) Which of these is made because cells die on purpose?  
+   Options: The gaps between your fingers / The nails on your fingers / The bones in your fingers  
+   **Answer:** The gaps between your fingers. *Why:* Your hand began flat. The cells between the finger lines got a signal and took themselves apart, and that left the gaps. Nails and bones are made by cells that grow and divide.
+7. (mcq) You draw a line graph of a baby's length for the first two years. Where is the line steepest?  
+   Options: In the first months after birth / Around two years old / It's equally steep everywhere  
+   **Answer:** In the first months after birth. *Why:* A baby grows about 11 centimetres in the first three months, and only about 4 in the last three months of that year. Steep means fast.
+8. (mcq) Kabir's height line is lower than Meher's, and it has been going up steadily for years. What does that tell you?  
+   Options: Kabir isn't growing well / Kabir has stopped growing / Kabir is probably growing well  
+   **Answer:** Kabir is probably growing well. *Why:* Healthy children have different heights. Doctors look at whether a child's own line keeps going up steadily, and not at who is taller.
+9. (mcq) What makes something easier when you practise it?  
+   Options: A new part of the brain grows / Doing it once, as hard as you can / Doing it again and again, so the connections you use get stronger  
+   **Answer:** Doing it again and again, so the connections you use get stronger. *Why:* Each time, messages go along the same path of nerve cells, and the connections on that path get a little stronger.
+10. (mcq) Hilde Mangold moved a piece of a pale newt embryo onto a dark one. Why did she choose one pale and one dark?  
+   Options: Because it looked nicer / To stop the cells from dividing / So that she could tell which cells came from the moved piece  
+   **Answer:** So that she could tell which cells came from the moved piece. *Why:* Most of the cells in the second body were dark, so they belonged to the dark embryo. That's how she knew that the piece had told its neighbours what to become.
+11. (mcq) How do identical twins begin?  
+   Options: One ball of cells splits into two / Two egg cells each join with a sperm cell / One baby is cut in half  
+   **Answer:** One ball of cells splits into two. *Why:* Very early cells haven't settled on a job, so each half of the ball can make a whole baby. Twins who begin from two egg cells are non-identical.
+12. (mcq) A signal comes from the left end of a row of cells. Which cell gets the most of it?  
+   Options: The one farthest away / They all get the same / The one closest to where it comes from  
+   **Answer:** The one closest to where it comes from. *Why:* The signal gets weaker as it spreads, so the closest cell gets the most and the farthest gets the least.
 
 ## Applications
-- Doctors use growth charts to see whether a baby or child is growing steadily along their own line.
-- Ultrasound scans let doctors watch a baby's heart and body parts form before birth.
-- Doctors treat babies born with joined fingers, because they understand how fingers form.
-- Stem cell treatments, such as bone marrow transplants, replace blood cells in people with some illnesses.
-- Advice to pregnant women about food, medicines and alcohol is based on what can cross the placenta.
-- Doctors use the X-ray of a wrist to estimate how old a child's bones are.
-- Teachers use practice in short, regular bursts, because brains strengthen the connections they use.
-- Developmental biologists study how signals set cell jobs, to learn how to prevent birth defects.
-- Scientists grow small clumps of cells in a dish, called organoids, to study how organs form.
-- Hospitals keep premature babies warm and give them extra oxygen while their lungs finish growing.
+- Doctors and health workers measure babies and mark the numbers on a growth chart, so they notice early if a child isn't growing as before.
+- An ultrasound scan makes a picture with sound that we can't hear, and shows the baby's heart beating weeks before the mother feels any kick.
+- When a child is born with two fingers joined, doctors know which tissue lies between them, and can separate them if the family wants.
+- For some illnesses of the blood, a person gets healthy blood stem cells from somebody else, and these make new blood cells for them.
+- Doctors know which medicines go through the placenta, so they can choose safer ones for someone who is pregnant.
+- From an X-ray of a hand and wrist, a doctor can see how far a child's bones have developed.
+- After a brain injury, people practise moving or speaking again and again with a therapist, because connections can still get stronger.
+- Scientists study the signals in embryos to understand why some babies are born with a part of the body that formed differently.
+- From stem cells, scientists grow tiny clumps of tissue, called organoids, and test medicines on them.
+- Babies who are born too early are kept warm and get help with breathing until their lungs are ready.
 
 ## Spotted around us
-- The tip of your nose and the edge of your ear, which are bendy because they are cartilage.
-- A duck paddling in a pond, with their webbed feet spread wide.
-- A tadpole in a pond or pot, with a tail that gets shorter each week.
-- The soft spot on top of a baby's head. Look at a baby cousin, a neighbour's baby or a photograph.
-- A growth chart or height marks on a door frame, with dates beside them.
-- A belly button, on you and on everyone you know.
-- A pair of twins, at school or in your family, and the ways they are alike and different.
-- A pencil mark or a dye stain that is dark near its source and fades away from it, such as turmeric on a cloth.
+- The tip of your nose and the top of your ear. They bend because they're cartilage and not bone.
+- A duck swimming in a pond or a lake. Watch the feet: the skin between the toes opens wide when they push the water back.
+- Tadpoles in a pond after the rains. If you look every week, you can see legs coming and tails getting shorter. Look with a grown-up, and leave the tadpoles in the water.
+- The soft spot on top of a baby's head. You may see it move a little with the heartbeat. Ask the parents first, and only look, or touch very softly if they say yes.
+- Height marks on a door frame, with dates next to them.
+- Your belly button, and everybody else's. Dogs and cats have one too, but it's hard to find under the fur.
+- Twins at school or in your family. Do you know if they're identical or not?
+- A drop of ink or haldi water spreading on tissue paper or cloth. See which parts come out dark and which pale.
 
 ## Open questions
-- **How does a growing body know when to stop, so that each organ ends up the right size?** Cells divide in response to signals, but scientists do not yet understand how the whole organ knows its final size.
-- **Does a signal alone decide a cell's job, or does chance play a part too?** Signals set the main pattern, but individual cells also show random differences. Scientists are still working out how much chance matters.
-- **Why do human babies grow so fast in the womb and the first two years, and then slow down?** Scientists have several ideas, such as the cost of energy and the risks of birth. They have not agreed on a single reason.
-- **How does the early experience of a baby leave marks on the body that last for life?** The Dutch Hunger Winter showed that early hunger affects health later. How the marks are stored is still being studied.
-- **Could we one day grow new organs from a person's own stem cells?** Scientists have grown small clumps of organ-like tissue. Growing a whole working organ is much harder, and nobody knows if it will work.
-- **Why do some cells keep their ability to become many kinds, while most settle for life?** We know many of the switches involved, but we do not yet know the full story of why most cells never go back.
+- **How does a growing organ know when to stop, so that it ends up the right size?** Scientists know some of the signals that make cells divide, and some that make them stop. But how all the cells of a liver together notice that the liver is big enough, nobody can fully say.
+- **Do signals alone decide what a cell becomes, or does chance have a part in it too?** When scientists watch single cells, two cells in the same place sometimes do different things. How much of that is chance is still being worked out.
+- **Why do babies grow so fast at the beginning and then slow down for so many years?** There are several ideas. One is that the growing brain needs so much energy that the body has to wait. Scientists haven't agreed on an answer.
+- **How can something that happens before birth still matter when you're sixty?** The people born around the Hunger Winter show that it can. What exactly stays in the body for so long is still being studied.
+- **Could doctors one day grow a new heart or kidney from someone's own cells?** Small pieces of tissue have been grown in laboratories. A whole organ, with blood vessels all through it, is much harder, and nobody knows yet if it will work.
+- **Why do most cells settle for good, while a few stay stem cells?** In a laboratory, settled cells can be turned back into something like early cells. Shinya Yamanaka and Kazutoshi Takahashi showed this in mice in 2006. So why it doesn't usually happen in a body is a question people are still working on.
 
 ## Questions to ask kids
-- Look at your hand. What do you think it looked like before you were born?
-- If a cell moved to a new place early in growing, which job do you think they would take? Why?
-- Where else do you notice something getting weaker as you move away from it, such as a smell, a sound or warmth?
-- What is something you can do now that was hard for you at first? What helped you get better?
-- Babies grow in many ways and families form in many ways. What do all babies need?
-- Who helped feed, carry and keep you warm when you were a baby?
-- Which of your features do you think came from your genes, and which came from what you do?
-- If cells die so that we can have fingers, is there anything in the kitchen or garden that is shaped by taking something away?
+- Look at your hand. What do you think it looked like when it was smaller than a grain of rice?
+- If a very early cell were moved to another place, what do you think they would become? Why?
+- What else gets weaker as you move away from it?
+- What can you do now that was hard for you a year ago? What helped?
+- Families are made in many ways. What does every baby need, in any family?
+- Who fed you, carried you and kept you warm when you were a baby?
+- What about you do you think came from your genes, and what came from the people around you?
+- What in your kitchen is shaped by taking something away?
 - What would you ask a doctor who looks at X-rays of children's hands?
-- If you could ask yourself as a newborn one question, what would you ask?
+- If you could watch one week of your own growing before you were born, which week would you choose?
 
 ## Jokes
-- What music do cells like best? *Cello music.*
-- Why was the skin cell so calm? *Nothing could get under their skin.*
-- Why was the growth chart so proud? *Everyone looked up to it.*
-- What did the fingers say after the cells between them left? *Finally, some space!*
-- Why do stem cells make good friends? *They can become anything you need.*
-- How does a cell send a message? *By cell phone.*
-- What did the tadpole say to the frog? *Wait for me, I am only a tail behind.*
-- Why did the stem cell not choose a job yet? *They were keeping their options open.*
-- Why did the skeleton not go to the party? *It had no body to go with.*
+- What musical instrument do cells like best? *The cello.*
+- Why are cells so bad at maths? *They think that dividing and multiplying are the same thing.*
+- Why did everyone look up to the growth chart? *Because it was stuck high up on the wall.*
+- What did the fingers say when the cells between them had gone? *Finally, some space!*
+- What did one stem cell ask the other? *What do you want to be when you grow up?*
+- How did the cell call their neighbour? *On a cell phone.*
+- Why couldn't the tadpole finish the story? *Somebody had taken away the tail end.*
+- Why did the stem cell never answer when asked about a job? *They hadn't made up their nucleus.*
+- Why didn't the skeleton go to the party? *There was no body to go with.*
 
 ## Connected maths
-- A baby's length is 50 cm at birth, 61 cm at 3 months and 67 cm at 6 months. How many more centimetres did the baby gain in the first three months than in the next three months? **5 cm.**. In the first three months the baby gained 61 minus 50, which is 11 cm. In the next three months the baby gained 67 minus 61, which is 6 cm. 11 minus 6 is 5. The baby gained 5 cm more in the first three months. (queues `math.addition-subtraction.mental-strategies.L4`)
-- A ball of cells doubles in number each round: 1, 2, 4, 8, and so on. How many cells are there after 10 rounds? Ten rounds multiply the number by about 1,000. So roughly how many rounds does it take to reach a million million? **1,024 cells after 10 rounds. About 40 rounds make a million million.**. The numbers go 1, 2, 4, 8, 16, 32, 64, 128, 256, 512, and then 1,024 after 10 rounds. So every 10 rounds multiplies the number by about 1,000. Four lots of 10 rounds make 1,000 times 1,000 times 1,000 times 1,000, which is a million million. As a rough estimate, a body of about 30 trillion cells needs around 45 rounds of doubling. In real bodies, not all cells divide, and many die. (queues `math.number-sense.powers-and-roots.L4`)
-- A paper strip is cut into 6 equal pieces. The 2 pieces next to the dye are dark, the next 2 are medium, and the last 2 are pale. What fraction of the strip is pale? Write it in its simplest form. **One third.**. 2 out of 6 pieces are pale. That is 2 over 6. Divide the top and the bottom by 2, to get 1 over 3. (queues `math.fractions.fractions-of-a-whole.L4`)
-- A newborn's brain weighs about 350 grams. An adult's brain weighs about 1,400 grams. How many times heavier is an adult's brain? **4 times.**. 1,400 divided by 350 is 4. An adult's brain is about 4 times as heavy, so a newborn's brain is about a quarter of the weight of an adult's. By age five, a child's brain is about nine-tenths of the adult weight. (queues `math.division.division-facts.L4`)
-- The heart starts to beat in week 3 of growing, and the baby is born in week 38. For how many weeks does the heart beat before birth? How many days is that? **35 weeks, which is 245 days.**. 38 minus 3 is 35 weeks. There are 7 days in a week, and 35 times 7 is 245. The heart beats for about 245 days before the baby is born. (queues `math.time.calendar.L4`)
-- Your bone marrow makes about 2 million new red blood cells every second. How many is that in one minute? How many in ten minutes? **120 million in a minute, and 1,200 million in ten minutes.**. There are 60 seconds in a minute. 2 million times 60 is 120 million. For ten minutes, 120 million times 10 is 1,200 million, which is also called 1.2 billion. (queues `math.number-sense.big-numbers.L4`)
-- You time yourself writing a line six times with the hand you do not usually use. Your times are 38, 31, 27, 25, 24 and 24 seconds. How many seconds did you save between the first and the sixth try? Which try saved the most time? **14 seconds. The second try saved the most, with 7 seconds.**. 38 minus 24 is 14 seconds. From try 1 to try 2 you saved 38 minus 31, which is 7 seconds. The later tries saved 4, 2, 1 and 0 seconds. The savings get smaller each time. (queues `math.data.line-graphs.L4`)
-- In one often-quoted estimate, a placenta has a folded surface of about 12 square metres. A room is 4 metres long and 3 metres wide. What is the area of the room? Is it more or less than the placenta's surface? **12 square metres. It is about the same.**. The area of a room is length times width. 4 times 3 is 12 square metres. The folded surface of the placenta has about the same area as the floor of this room, though it fits into a flat organ the size of a dinner plate. (queues `math.area-perimeter.area.L4`)
+- A baby is 50 cm long at birth, 61 cm at 3 months and 67 cm at 6 months. How many more centimetres did the baby grow in the first three months than in the next three? **5 cm.**. In the first three months it was 61 minus 50, which is 11 cm. In the next three it was 67 minus 61, which is 6 cm. And 11 minus 6 is 5. (queues `math.addition-subtraction.mental-strategies.L4`)
+- Cells in a ball double each round: 1, 2, 4, 8 and so on. How many are there after 10 rounds? And since 10 rounds make about a thousand times as many, about how many rounds does it take to get to a million million? **1,024 cells after 10 rounds, and about 40 rounds for a million million.**. Keep doubling: 1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1,024. So 10 rounds make about 1,000 times as many. After 20 rounds it's about a million, after 30 about a thousand million, and after 40 about a million million. For your 30 trillion cells it would take about 45 rounds. In a real body it isn't so neat, because some cells stop dividing and many die. (queues `math.number-sense.powers-and-roots.L4`)
+- A paper strip has 6 equal pieces. 2 of them are dark, 2 are medium and 2 are pale. What fraction of the strip is pale? Write it as simply as you can. **One third.**. 2 of the 6 pieces are pale, so that's 2 over 6. Divide the top and the bottom by 2, and you get 1 over 3. (queues `math.fractions.fractions-of-a-whole.L4`)
+- A newborn's brain weighs about 350 grams, and a grown-up's about 1,400 grams. How many times as heavy is the grown-up's? **4 times.**. 1,400 divided by 350 is 4. So a newborn's brain already has about a quarter of the weight it will have one day. By five years old it's about nine tenths. (queues `math.division.division-facts.L4`)
+- A baby's heart starts to beat 3 weeks after the first cell, and the baby is born after about 38 weeks. For how many weeks does the heart beat before birth? How many days is that? **35 weeks, which is 245 days.**. 38 minus 3 is 35 weeks. Each week has 7 days, and 35 times 7 is 245. (queues `math.time.calendar.L4`)
+- Your bone marrow makes about 2 million new red blood cells every second. How many is that in one minute, and in ten minutes? **120 million in one minute, and 1,200 million in ten.**. A minute has 60 seconds, and 2 million times 60 is 120 million. Ten times that is 1,200 million. (queues `math.number-sense.big-numbers.L4`)
+- Somebody writes a line six times with the other hand. The times are 38, 31, 27, 25, 24 and 24 seconds. How many seconds were saved from the first try to the sixth? Which try saved the most? **14 seconds. The second try saved the most, 7 seconds.**. 38 minus 24 is 14. From the first try to the second it was 38 minus 31, which is 7. After that it was 4, then 2, then 1, then 0. (queues `math.data.line-graphs.L4`)
+- All the tiny branches in a placenta together have a surface of about 12 square metres, by one estimate. A room is 4 metres long and 3 metres wide. What's the area of its floor? Is that more or less than the placenta's surface? **12 square metres, about the same.**. Length times width is 4 times 3, which is 12 square metres. So the surface of a whole room's floor is folded up in something the size of a dinner plate. (queues `math.area-perimeter.area.L4`)
 
 ## Song
 This Body Is a Universe (sci.body.L4): Topic-level song
 
 ## Links
-- [Hilde Mangold (Wikipedia)](https://en.wikipedia.org/wiki/Hilde_Mangold) · interactive: For the parent: the life of Hilde Mangold and the experiment that found the organiser.
-- [Placenta (Wikipedia)](https://en.wikipedia.org/wiki/Placenta) · interactive: For the parent: how the placenta is built, with clear diagrams.
-- [Apoptosis (Wikipedia)](https://en.wikipedia.org/wiki/Apoptosis) · interactive: For the parent: how cells die on purpose, with the example of the fingers.
-- [NIMHANS Brain Museum](https://nimhans.ac.in/) · place · Bengaluru: A museum of human brains and how they are studied, at India's national institute for mental health and neuroscience. Visits are arranged in advance, so check before you go.
+- [Hilde Mangold (Wikipedia)](https://en.wikipedia.org/wiki/Hilde_Mangold) · interactive: For the parent: her life, and the experiment with the newts.
+- [Placenta (Wikipedia)](https://en.wikipedia.org/wiki/Placenta) · interactive: For the parent: how the placenta is built, with pictures.
+- [Apoptosis (Wikipedia)](https://en.wikipedia.org/wiki/Apoptosis) · interactive: For the parent: how cells take themselves apart, with the fingers as an example.
+- [NIMHANS Brain Museum](https://nimhans.ac.in/) · place · Bengaluru: You can see real human brains here, and learn how they're studied. Visits have to be arranged beforehand, so check the website first.
 
 ## Things to buy
-- [A roll of white kitchen paper towel, or a pack of coffee filter papers](https://www.amazon.in/s?k=white+kitchen+paper+towel+roll) (material): To cut into strips for the Colour Map test and the three-stripe challenge. Plain white towels without a pattern work best. Used in e1, c1. 
-- [A small bottle of red or blue food colour](https://www.amazon.in/s?k=food+colour+liquid+red) (material): To make the dye for the Colour Map test and the three-stripe challenge. One small bottle lasts for many tests. Choose red or blue; green and brown colours split into several colours on paper. Used in e1, c1. 
-- [A measuring tape of 3 metres](https://www.amazon.in/s?k=measuring+tape+3+metre) (tool): Used in Family Growth Interviews: when did you grow?. About ₹30 to ₹100. A string marked every 10 centimetres against a ruler works. Used in p1. Get it before Family Growth Interviews: when did you grow?.
-- [A 30 centimetre ruler with millimetres](https://www.amazon.in/s?k=30+cm+ruler) (tool): Used in Colour Map: how can cells know where they are?, My Growth Line: how fast does a baby grow?, Family Growth Interviews: when did you grow?. About ₹10 to ₹30. Any school ruler is fine. Used in e1, a2, p1, c1. Get it before Colour Map: how can cells know where they are?.
-- [Modelling clay or plasticine](https://www.amazon.in/s?k=modelling+clay+plasticine) (material): Used in A Hand Made by Taking Away. About ₹40 to ₹120. Atta dough mixed with a little salt works. Used in a1. Get it before A Hand Made by Taking Away.
-- [Graph paper](https://www.amazon.in/s?k=graph+paper+notebook) (material): Used in Wrong-Hand Writing: how fast does practice work?, My Growth Line: how fast does a baby grow?. About ₹10 to ₹30. Draw squares on plain paper. Used in e2, a2. Get it before Wrong-Hand Writing: how fast does practice work?.
-- [Printed pages for the game cards and the worksheets]() (material): The game pieces and the worksheets are meant to be printed. A copy shop charges about ₹1 to ₹2 a page. Plain paper is fine. Used in g1, ws-core, ws-stretch, ws-challenge. Print the game and the core worksheet before the first session.
+- [A roll of white kitchen paper towel, or a pack of coffee filter papers](https://www.amazon.in/s?k=white+kitchen+paper+towel+roll) (material): To cut into strips for Colour Map and for Three Stripes From One Dye. Plain white ones without a pattern work best. Used in e1, c1. 
+- [A small bottle of liquid food colour, red or blue](https://www.amazon.in/s?k=food+colour+liquid+red) (material): To drop on the wet strips in Colour Map, and to colour the water for Three Stripes From One Dye. One small bottle is enough for both. Take red or blue, because green and brown are mixtures and split into different colours on paper. Used in e1, c1. 
+- [A measuring tape of 3 metres](https://www.amazon.in/s?k=measuring+tape+3+metre) (tool): To measure people in Family Growth Interviews. About ₹30 to ₹100. A string and a ruler will do too. Used in p1. Get it before Family Growth Interviews: when did you grow?.
+- [A 30 centimetre ruler with millimetres](https://www.amazon.in/s?k=30+cm+ruler) (tool): For Colour Map, My Growth Line, the interviews and Three Stripes. About ₹10 to ₹30, and any school ruler is fine. Used in e1, a2, p1, c1. Get it before Colour Map: how can cells know where they are?.
+- [Modelling clay or plasticine](https://www.amazon.in/s?k=modelling+clay+plasticine) (material): For A Hand Made by Taking Away, if you can't use atta dough. About ₹40 to ₹120. Used in a1. Get it before A Hand Made by Taking Away.
+- [Graph paper](https://www.amazon.in/s?k=graph+paper+notebook) (material): For the graphs in Wrong-Hand Writing and My Growth Line. About ₹10 to ₹30. You can also draw the squares yourself. Used in e2, a2. Get it before Wrong-Hand Writing: how fast does practice work?.
+- [Printed pages for the game cards and the worksheets]() (material): For the game cards and the worksheets. A copy shop takes about ₹1 to ₹2 a page. Used in g1, ws-core, ws-stretch, ws-challenge. Print the game and the core worksheet before the first session.
 
 ## Warm-up
-- What is a gene? → One instruction on the DNA.
-- Do a skin cell and a nerve cell in the same person hold the same genes? → Yes. They hold the same genes, but each kind of cell uses different ones.
-- What does a signal do as it spreads out from its source? → It gets weaker.
-- What is the organ that passes oxygen and food to the baby before birth? → The placenta.
-- What do the cells between your fingers do before you are born? → They die on purpose, and that leaves separate fingers.
-- Does a baby's blood mix with the mother's blood in the placenta? → No. They run close together but do not mix.
-- When does a baby grow fastest? → In the womb and the first two years.
+- What's a gene? → One instruction on the DNA.
+- Do your skin cells and your nerve cells have the same genes? → Yes, but each kind uses different ones.
+- What happens to a signal as it spreads away from where it's made? → It gets weaker.
+- Which organ lets oxygen and food pass to a baby before birth? → The placenta.
+- What happened to the cells between your fingers before you were born? → They got a signal and died, and that left the gaps.
+- Does a baby's blood mix with the mother's in the placenta? → No. There's a thin wall between them.
+- When does a child grow fastest after birth? → In the first months.
 - What happens to the connections in your brain that you use a lot? → They get stronger.
-- What was joined to you where your belly button is now? → The cord that joined you to the placenta.
+- What was joined to your belly where your belly button is now? → The cord that went to the placenta.
 
 ## Plan
 - Start options: intro, e1, story, g1, a1, big_questions, cards

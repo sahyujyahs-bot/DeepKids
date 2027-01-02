@@ -1,17 +1,78 @@
 {
- "expl.0": {
-  "src": "media/img/sci.plants.what-plants-need.L4/expl.0.webp",
+ "expl.0.0": {
+  "src": "media/img/sci.plants.what-plants-need.L4/expl.0.0.webp",
+  "drawn": true
+ },
+ "expl.0.1": {
+  "src": "media/img/sci.plants.what-plants-need.L4/expl.0.1.webp",
+  "drawn": true
+ },
+ "expl.1.0": {
+  "src": "media/img/sci.plants.what-plants-need.L4/expl.1.0.webp",
+  "drawn": true
+ },
+ "expl.10.0": {
+  "src": "media/img/sci.plants.what-plants-need.L4/expl.10.0.webp",
+  "drawn": true
+ },
+ "expl.11.0": {
+  "src": "media/img/sci.plants.what-plants-need.L4/expl.11.0.webp",
+  "drawn": true
+ },
+ "expl.11.1": {
+  "src": "media/img/sci.plants.what-plants-need.L4/expl.11.1.webp",
+  "drawn": true
+ },
+ "expl.12.0": {
+  "src": "media/img/sci.plants.what-plants-need.L4/expl.12.0.webp",
+  "drawn": true
+ },
+ "expl.13.0": {
+  "src": "media/img/sci.plants.what-plants-need.L4/expl.13.0.webp",
+  "drawn": true
+ },
+ "expl.13.1": {
+  "src": "media/img/sci.plants.what-plants-need.L4/expl.13.1.webp",
+  "drawn": true
+ },
+ "expl.14": {
+  "src": "media/img/sci.plants.what-plants-need.L4/expl.14.webp",
   "drawn": true,
-  "ar": 1.399,
+  "ar": 1.333
+ },
+ "expl.15.0": {
+  "src": "media/img/sci.plants.what-plants-need.L4/expl.15.0.webp",
+  "drawn": true
+ },
+ "expl.15.1": {
+  "src": "media/img/sci.plants.what-plants-need.L4/expl.15.1.webp",
+  "drawn": true
+ },
+ "expl.16": {
+  "src": "media/img/sci.plants.what-plants-need.L4/expl.16.webp",
+  "drawn": true,
+  "ar": 1.45,
   "crop": [
-   0.04,
-   0.0633,
-   0.96,
-   0.915
+   0.02,
+   0.035,
+   0.9712,
+   0.8933
   ]
  },
- "expl.1": {
-  "src": "media/img/sci.plants.what-plants-need.L4/expl.1.webp",
+ "expl.17": {
+  "src": "media/img/sci.plants.what-plants-need.L4/expl.17.webp",
+  "drawn": true
+ },
+ "expl.18": {
+  "src": "media/img/sci.plants.what-plants-need.L4/expl.18.webp",
+  "drawn": true
+ },
+ "expl.19": {
+  "src": "media/img/sci.plants.what-plants-need.L4/expl.19.webp",
+  "drawn": true
+ },
+ "expl.2": {
+  "src": "media/img/sci.plants.what-plants-need.L4/expl.2.webp",
   "drawn": true,
   "ar": 1.624,
   "crop": [
@@ -21,54 +82,44 @@
    0.7883
   ]
  },
- "expl.10": {
-  "src": "media/img/sci.plants.what-plants-need.L4/expl.10.webp",
-  "drawn": true,
-  "ar": 1.333
+ "expl.2.0": {
+  "src": "media/img/sci.plants.what-plants-need.L4/expl.2.0.webp",
+  "drawn": true
  },
- "expl.11": {
-  "src": "media/img/sci.plants.what-plants-need.L4/expl.11.webp",
-  "drawn": true,
-  "ar": 1.333
+ "expl.3.0": {
+  "src": "media/img/sci.plants.what-plants-need.L4/expl.3.0.webp",
+  "drawn": true
  },
- "expl.12": {
-  "src": "media/img/sci.plants.what-plants-need.L4/expl.12.webp",
-  "drawn": true,
-  "ar": 1.333
+ "expl.3.1": {
+  "src": "media/img/sci.plants.what-plants-need.L4/expl.3.1.webp",
+  "drawn": true
  },
- "expl.13": {
-  "src": "media/img/sci.plants.what-plants-need.L4/expl.13.webp",
-  "drawn": true,
-  "ar": 1.333
+ "expl.4.0": {
+  "src": "media/img/sci.plants.what-plants-need.L4/expl.4.0.webp",
+  "drawn": true
  },
- "expl.14": {
-  "src": "media/img/sci.plants.what-plants-need.L4/expl.14.webp",
-  "drawn": true,
-  "ar": 1.333
+ "expl.4.1": {
+  "src": "media/img/sci.plants.what-plants-need.L4/expl.4.1.webp",
+  "drawn": true
  },
- "expl.2": {
-  "src": "media/img/sci.plants.what-plants-need.L4/expl.2.webp",
-  "drawn": true,
-  "ar": 1.333
+ "expl.5.0": {
+  "src": "media/img/sci.plants.what-plants-need.L4/expl.5.0.webp",
+  "drawn": true
  },
- "expl.3": {
-  "src": "media/img/sci.plants.what-plants-need.L4/expl.3.webp",
-  "drawn": true,
-  "ar": 1.333
+ "expl.6.0": {
+  "src": "media/img/sci.plants.what-plants-need.L4/expl.6.0.webp",
+  "drawn": true
  },
- "expl.4": {
-  "src": "media/img/sci.plants.what-plants-need.L4/expl.4.webp",
-  "drawn": true,
-  "ar": 1.259,
-  "crop": [
-   0.1075,
-   0.065,
-   0.7837,
-   0.83
-  ]
+ "expl.7.0": {
+  "src": "media/img/sci.plants.what-plants-need.L4/expl.7.0.webp",
+  "drawn": true
  },
- "expl.5": {
-  "src": "media/img/sci.plants.what-plants-need.L4/expl.5.webp",
+ "expl.7.1": {
+  "src": "media/img/sci.plants.what-plants-need.L4/expl.7.1.webp",
+  "drawn": true
+ },
+ "expl.8": {
+  "src": "media/img/sci.plants.what-plants-need.L4/expl.8.webp",
   "drawn": true,
   "ar": 0.972,
   "crop": [
@@ -78,37 +129,21 @@
    0.9367
   ]
  },
- "expl.6": {
-  "src": "media/img/sci.plants.what-plants-need.L4/expl.6.webp",
-  "drawn": true,
-  "ar": 1.362,
-  "crop": [
-   0.0575,
-   0.0133,
-   0.935,
-   0.915
-  ]
+ "expl.8.0": {
+  "src": "media/img/sci.plants.what-plants-need.L4/expl.8.0.webp",
+  "drawn": true
  },
- "expl.7": {
-  "src": "media/img/sci.plants.what-plants-need.L4/expl.7.webp",
-  "drawn": true,
-  "ar": 1.333
+ "expl.9.0": {
+  "src": "media/img/sci.plants.what-plants-need.L4/expl.9.0.webp",
+  "drawn": true
  },
- "expl.8": {
-  "src": "media/img/sci.plants.what-plants-need.L4/expl.8.webp",
-  "drawn": true,
-  "ar": 1.333
+ "expl.9.1": {
+  "src": "media/img/sci.plants.what-plants-need.L4/expl.9.1.webp",
+  "drawn": true
  },
- "expl.9": {
-  "src": "media/img/sci.plants.what-plants-need.L4/expl.9.webp",
-  "drawn": true,
-  "ar": 1.45,
-  "crop": [
-   0.02,
-   0.035,
-   0.9712,
-   0.8933
-  ]
+ "expl.9.2": {
+  "src": "media/img/sci.plants.what-plants-need.L4/expl.9.2.webp",
+  "drawn": true
  },
  "flow.a1": {
   "src": "media/img/sci.plants.what-plants-need.L4/flow.a1.webp",
@@ -123,14 +158,7 @@
  },
  "flow.a2": {
   "src": "media/img/sci.plants.what-plants-need.L4/flow.a2.webp",
-  "drawn": true,
-  "ar": 1.39,
-  "crop": [
-   0.0325,
-   0.06,
-   0.935,
-   0.8967
-  ]
+  "drawn": true
  },
  "flow.a3": {
   "src": "media/img/sci.plants.what-plants-need.L4/flow.a3.webp",
@@ -161,14 +189,7 @@
  },
  "flow.a6": {
   "src": "media/img/sci.plants.what-plants-need.L4/flow.a6.webp",
-  "drawn": true,
-  "ar": 1.39,
-  "crop": [
-   0.0325,
-   0.06,
-   0.935,
-   0.8967
-  ]
+  "drawn": true
  },
  "flow.c1": {
   "src": "media/img/sci.plants.what-plants-need.L4/flow.c1.webp",
@@ -236,6 +257,10 @@
    0.8967
   ]
  },
+ "hook": {
+  "src": "media/img/sci.plants.what-plants-need.L4/hook.webp",
+  "drawn": true
+ },
  "intro": {
   "src": "media/img/sci.plants.what-plants-need.L4/intro.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
@@ -243,8 +268,7 @@
  },
  "roots.0": {
   "src": "media/img/sci.plants.what-plants-need.L4/roots.0.webp",
-  "drawn": true,
-  "ar": 1.333
+  "drawn": true
  },
  "setup.a1.0": {
   "src": "media/img/sci.plants.what-plants-need.L4/setup.a1.0.webp",
@@ -261,6 +285,10 @@
    1.0,
    0.89
   ]
+ },
+ "setup.a1.2": {
+  "src": "media/img/sci.plants.what-plants-need.L4/setup.a1.2.webp",
+  "drawn": true
  },
  "setup.a2.0": {
   "src": "media/img/sci.plants.what-plants-need.L4/setup.a2.0.webp",
@@ -315,18 +343,15 @@
  },
  "setup.a5.0": {
   "src": "media/img/sci.plants.what-plants-need.L4/setup.a5.0.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
  },
  "setup.a5.1": {
   "src": "media/img/sci.plants.what-plants-need.L4/setup.a5.1.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
  },
  "setup.a5.2": {
   "src": "media/img/sci.plants.what-plants-need.L4/setup.a5.2.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
  },
  "setup.a6.0": {
   "src": "media/img/sci.plants.what-plants-need.L4/setup.a6.0.webp",
@@ -340,14 +365,7 @@
  },
  "setup.a6.2": {
   "src": "media/img/sci.plants.what-plants-need.L4/setup.a6.2.webp",
-  "drawn": true,
-  "ar": 1.518,
-  "crop": [
-   0.0,
-   0.1217,
-   1.0,
-   0.8783
-  ]
+  "drawn": true
  },
  "setup.c1.0": {
   "src": "media/img/sci.plants.what-plants-need.L4/setup.c1.0.webp",
@@ -417,8 +435,7 @@
  },
  "setup.e1.0": {
   "src": "media/img/sci.plants.what-plants-need.L4/setup.e1.0.webp",
-  "drawn": true,
-  "ar": 1.401
+  "drawn": true
  },
  "setup.e1.1": {
   "src": "media/img/sci.plants.what-plants-need.L4/setup.e1.1.webp",
@@ -432,13 +449,15 @@
  },
  "setup.e1.3": {
   "src": "media/img/sci.plants.what-plants-need.L4/setup.e1.3.webp",
-  "drawn": true,
-  "ar": 1.401
+  "drawn": true
+ },
+ "setup.e1.4": {
+  "src": "media/img/sci.plants.what-plants-need.L4/setup.e1.4.webp",
+  "drawn": true
  },
  "setup.e2.0": {
   "src": "media/img/sci.plants.what-plants-need.L4/setup.e2.0.webp",
-  "drawn": true,
-  "ar": 1.401
+  "drawn": true
  },
  "setup.e2.1": {
   "src": "media/img/sci.plants.what-plants-need.L4/setup.e2.1.webp",
@@ -447,23 +466,23 @@
  },
  "setup.e2.2": {
   "src": "media/img/sci.plants.what-plants-need.L4/setup.e2.2.webp",
-  "drawn": true,
-  "ar": 1.401
+  "drawn": true
  },
  "setup.e2.3": {
   "src": "media/img/sci.plants.what-plants-need.L4/setup.e2.3.webp",
-  "drawn": true,
-  "ar": 1.401
+  "drawn": true
+ },
+ "setup.e2.4": {
+  "src": "media/img/sci.plants.what-plants-need.L4/setup.e2.4.webp",
+  "drawn": true
  },
  "setup.e3.0": {
   "src": "media/img/sci.plants.what-plants-need.L4/setup.e3.0.webp",
-  "drawn": true,
-  "ar": 1.401
+  "drawn": true
  },
  "setup.e3.1": {
   "src": "media/img/sci.plants.what-plants-need.L4/setup.e3.1.webp",
-  "drawn": true,
-  "ar": 1.401
+  "drawn": true
  },
  "setup.e3.2": {
   "src": "media/img/sci.plants.what-plants-need.L4/setup.e3.2.webp",
@@ -475,6 +494,11 @@
   "drawn": true,
   "ar": 1.401
  },
+ "setup.e3.4": {
+  "src": "media/img/sci.plants.what-plants-need.L4/setup.e3.4.webp",
+  "drawn": true,
+  "ar": 1.401
+ },
  "setup.g1.0": {
   "src": "media/img/sci.plants.what-plants-need.L4/setup.g1.0.webp",
   "drawn": true,
@@ -482,13 +506,20 @@
  },
  "setup.g1.1": {
   "src": "media/img/sci.plants.what-plants-need.L4/setup.g1.1.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
  },
  "setup.g1.2": {
   "src": "media/img/sci.plants.what-plants-need.L4/setup.g1.2.webp",
   "drawn": true,
   "ar": 1.0
+ },
+ "setup.g1.3": {
+  "src": "media/img/sci.plants.what-plants-need.L4/setup.g1.3.webp",
+  "drawn": true
+ },
+ "setup.g1.4": {
+  "src": "media/img/sci.plants.what-plants-need.L4/setup.g1.4.webp",
+  "drawn": true
  },
  "setup.g2.0": {
   "src": "media/img/sci.plants.what-plants-need.L4/setup.g2.0.webp",
@@ -523,6 +554,10 @@
    0.89
   ]
  },
+ "setup.g2.3": {
+  "src": "media/img/sci.plants.what-plants-need.L4/setup.g2.3.webp",
+  "drawn": true
+ },
  "setup.p1.0": {
   "src": "media/img/sci.plants.what-plants-need.L4/setup.p1.0.webp",
   "drawn": true,
@@ -550,6 +585,10 @@
    0.7937
   ]
  },
+ "setup.p1.3": {
+  "src": "media/img/sci.plants.what-plants-need.L4/setup.p1.3.webp",
+  "drawn": true
+ },
  "spot.0": {
   "src": "media/img/sci.plants.what-plants-need.L4/spot.0.webp",
   "drawn": true,
@@ -575,6 +614,18 @@
   "src": "media/img/sci.plants.what-plants-need.L4/spot.3.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
+ },
+ "spot.4": {
+  "src": "media/img/sci.plants.what-plants-need.L4/spot.4.webp",
+  "drawn": true
+ },
+ "spot.5": {
+  "src": "media/img/sci.plants.what-plants-need.L4/spot.5.webp",
+  "drawn": true
+ },
+ "spot.6": {
+  "src": "media/img/sci.plants.what-plants-need.L4/spot.6.webp",
+  "credit": "SUBHASHGHULE, CC0, via iNaturalist"
  },
  "spot.7": {
   "src": "media/img/sci.plants.what-plants-need.L4/spot.7.webp",
@@ -619,14 +670,7 @@
  },
  "term.0": {
   "src": "media/img/sci.plants.what-plants-need.L4/term.0.webp",
-  "drawn": true,
-  "ar": 1.34,
-  "crop": [
-   0.045,
-   0.0633,
-   0.9412,
-   0.9367
-  ]
+  "drawn": true
  },
  "term.1": {
   "src": "media/img/sci.plants.what-plants-need.L4/term.1.webp",
@@ -646,14 +690,7 @@
  },
  "term.11": {
   "src": "media/img/sci.plants.what-plants-need.L4/term.11.webp",
-  "drawn": true,
-  "ar": 1.264,
-  "crop": [
-   0.0988,
-   0.065,
-   0.8025,
-   0.8467
-  ]
+  "drawn": true
  },
  "term.12": {
   "src": "media/img/sci.plants.what-plants-need.L4/term.12.webp",
@@ -668,14 +705,7 @@
  },
  "term.13": {
   "src": "media/img/sci.plants.what-plants-need.L4/term.13.webp",
-  "drawn": true,
-  "ar": 1.781,
-  "crop": [
-   0.02,
-   0.1133,
-   0.935,
-   0.7
-  ]
+  "drawn": true
  },
  "term.14": {
   "src": "media/img/sci.plants.what-plants-need.L4/term.14.webp",
@@ -684,24 +714,15 @@
  },
  "term.15": {
   "src": "media/img/sci.plants.what-plants-need.L4/term.15.webp",
-  "drawn": true,
-  "ar": 1.333
+  "drawn": true
  },
  "term.16": {
   "src": "media/img/sci.plants.what-plants-need.L4/term.16.webp",
-  "drawn": true,
-  "ar": 1.333
+  "drawn": true
  },
  "term.17": {
   "src": "media/img/sci.plants.what-plants-need.L4/term.17.webp",
-  "drawn": true,
-  "ar": 1.177,
-  "crop": [
-   0.1325,
-   0.065,
-   0.7325,
-   0.83
-  ]
+  "drawn": true
  },
  "term.18": {
   "src": "media/img/sci.plants.what-plants-need.L4/term.18.webp",
@@ -716,14 +737,7 @@
  },
  "term.19": {
   "src": "media/img/sci.plants.what-plants-need.L4/term.19.webp",
-  "drawn": true,
-  "ar": 1.385,
-  "crop": [
-   0.0575,
-   0.16,
-   0.8725,
-   0.84
-  ]
+  "drawn": true
  },
  "term.2": {
   "src": "media/img/sci.plants.what-plants-need.L4/term.2.webp",
@@ -759,14 +773,7 @@
  },
  "term.4": {
   "src": "media/img/sci.plants.what-plants-need.L4/term.4.webp",
-  "drawn": true,
-  "ar": 1.354,
-  "crop": [
-   0.1138,
-   0.065,
-   0.7412,
-   0.73
-  ]
+  "drawn": true
  },
  "term.5": {
   "src": "media/img/sci.plants.what-plants-need.L4/term.5.webp",
@@ -797,14 +804,7 @@
  },
  "term.8": {
   "src": "media/img/sci.plants.what-plants-need.L4/term.8.webp",
-  "drawn": true,
-  "ar": 1.456,
-  "crop": [
-   0.0375,
-   0.0983,
-   0.9625,
-   0.8817
-  ]
+  "drawn": true
  },
  "term.9": {
   "src": "media/img/sci.plants.what-plants-need.L4/term.9.webp",

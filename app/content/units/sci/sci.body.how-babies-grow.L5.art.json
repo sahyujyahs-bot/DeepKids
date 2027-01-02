@@ -21,62 +21,12 @@
    0.8987
   ]
  },
+ "expl.1.0": {
+  "src": "media/img/sci.body.how-babies-grow.L5/expl.1.0.webp",
+  "drawn": true
+ },
  "expl.10": {
   "src": "media/img/sci.body.how-babies-grow.L5/expl.10.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
- },
- "expl.11": {
-  "src": "media/img/sci.body.how-babies-grow.L5/expl.11.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
- },
- "expl.2": {
-  "src": "media/img/sci.body.how-babies-grow.L5/expl.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.117,
-  "crop": [
-   0.0993,
-   0.0,
-   0.8129,
-   0.9712
-  ]
- },
- "expl.3": {
-  "src": "media/img/sci.body.how-babies-grow.L5/expl.3.webp",
-  "drawn": true,
-  "ar": 1.189,
-  "crop": [
-   0.0612,
-   0.0333,
-   0.8275,
-   0.9283
-  ]
- },
- "expl.4": {
-  "src": "media/img/sci.body.how-babies-grow.L5/expl.4.webp",
-  "drawn": true,
-  "ar": 1.259,
-  "crop": [
-   0.0275,
-   0.0333,
-   0.8762,
-   0.9283
-  ]
- },
- "expl.5": {
-  "src": "media/img/sci.body.how-babies-grow.L5/expl.5.webp",
-  "drawn": true,
-  "ar": 1.33,
-  "crop": [
-   0.0575,
-   0.0783,
-   0.8725,
-   0.875
-  ]
- },
- "expl.6": {
-  "src": "media/img/sci.body.how-babies-grow.L5/expl.6.webp",
   "drawn": true,
   "ar": 1.681,
   "crop": [
@@ -86,68 +36,128 @@
    0.8931
   ]
  },
- "expl.7": {
-  "src": "media/img/sci.body.how-babies-grow.L5/expl.7.webp",
+ "expl.10.0": {
+  "src": "media/img/sci.body.how-babies-grow.L5/expl.10.0.webp",
+  "drawn": true
+ },
+ "expl.11": {
+  "src": "media/img/sci.body.how-babies-grow.L5/expl.11.webp",
+  "drawn": true
+ },
+ "expl.11.0": {
+  "src": "media/img/sci.body.how-babies-grow.L5/expl.11.0.webp",
+  "drawn": true
+ },
+ "expl.12": {
+  "src": "media/img/sci.body.how-babies-grow.L5/expl.12.webp",
+  "drawn": true
+ },
+ "expl.13": {
+  "src": "media/img/sci.body.how-babies-grow.L5/expl.13.webp",
   "drawn": true,
   "ar": 1.501
  },
+ "expl.14": {
+  "src": "media/img/sci.body.how-babies-grow.L5/expl.14.webp",
+  "drawn": true
+ },
+ "expl.15": {
+  "src": "media/img/sci.body.how-babies-grow.L5/expl.15.webp",
+  "drawn": true
+ },
+ "expl.16": {
+  "src": "media/img/sci.body.how-babies-grow.L5/expl.16.webp",
+  "drawn": true
+ },
+ "expl.16.0": {
+  "src": "media/img/sci.body.how-babies-grow.L5/expl.16.0.webp",
+  "drawn": true
+ },
+ "expl.17": {
+  "src": "media/img/sci.body.how-babies-grow.L5/expl.17.webp",
+  "drawn": true
+ },
+ "expl.18": {
+  "src": "media/img/sci.body.how-babies-grow.L5/expl.18.webp",
+  "drawn": true
+ },
+ "expl.19": {
+  "src": "media/img/sci.body.how-babies-grow.L5/expl.19.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
+ },
+ "expl.2": {
+  "src": "media/img/sci.body.how-babies-grow.L5/expl.2.webp",
+  "drawn": true
+ },
+ "expl.20": {
+  "src": "media/img/sci.body.how-babies-grow.L5/expl.20.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
+ },
+ "expl.3": {
+  "src": "media/img/sci.body.how-babies-grow.L5/expl.3.webp",
+  "drawn": true
+ },
+ "expl.3.0": {
+  "src": "media/img/sci.body.how-babies-grow.L5/expl.3.0.webp",
+  "drawn": true
+ },
+ "expl.4": {
+  "src": "media/img/sci.body.how-babies-grow.L5/expl.4.webp",
+  "drawn": true
+ },
+ "expl.5": {
+  "src": "media/img/sci.body.how-babies-grow.L5/expl.5.webp",
+  "drawn": true
+ },
+ "expl.6": {
+  "src": "media/img/sci.body.how-babies-grow.L5/expl.6.webp",
+  "drawn": true
+ },
+ "expl.7": {
+  "src": "media/img/sci.body.how-babies-grow.L5/expl.7.webp",
+  "drawn": true
+ },
+ "expl.7.0": {
+  "src": "media/img/sci.body.how-babies-grow.L5/expl.7.0.webp",
+  "drawn": true
+ },
  "expl.8": {
   "src": "media/img/sci.body.how-babies-grow.L5/expl.8.webp",
-  "drawn": true,
-  "ar": 1.209,
-  "crop": [
-   0.0862,
-   0.105,
-   0.8112,
-   0.895
-  ]
+  "drawn": true
+ },
+ "expl.8.0": {
+  "src": "media/img/sci.body.how-babies-grow.L5/expl.8.0.webp",
+  "drawn": true
  },
  "expl.9": {
   "src": "media/img/sci.body.how-babies-grow.L5/expl.9.webp",
-  "drawn": true,
-  "ar": 1.136,
-  "crop": [
-   0.17,
-   0.0333,
-   0.7725,
-   0.9067
-  ]
+  "drawn": true
  },
  "flow.a1": {
   "src": "media/img/sci.body.how-babies-grow.L5/flow.a1.webp",
-  "drawn": true,
-  "ar": 1.333
+  "drawn": true
  },
  "flow.a2": {
   "src": "media/img/sci.body.how-babies-grow.L5/flow.a2.webp",
-  "drawn": true,
-  "ar": 1.333
+  "drawn": true
  },
  "flow.a3": {
   "src": "media/img/sci.body.how-babies-grow.L5/flow.a3.webp",
-  "drawn": true,
-  "ar": 1.333
+  "drawn": true
  },
  "flow.a4": {
   "src": "media/img/sci.body.how-babies-grow.L5/flow.a4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true
  },
  "flow.a5": {
   "src": "media/img/sci.body.how-babies-grow.L5/flow.a5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true
  },
  "flow.a6": {
   "src": "media/img/sci.body.how-babies-grow.L5/flow.a6.webp",
-  "drawn": true,
-  "ar": 1.415,
-  "crop": [
-   0.07,
-   0.03,
-   0.8525,
-   0.8033
-  ]
+  "drawn": true
  },
  "flow.c1": {
   "src": "media/img/sci.body.how-babies-grow.L5/flow.c1.webp",
@@ -173,19 +183,19 @@
  },
  "flow.e1": {
   "src": "media/img/sci.body.how-babies-grow.L5/flow.e1.webp",
-  "drawn": true,
-  "ar": 1.333
+  "drawn": true
+ },
+ "flow.e2": {
+  "src": "media/img/sci.body.how-babies-grow.L5/flow.e2.webp",
+  "drawn": true
  },
  "flow.p1": {
   "src": "media/img/sci.body.how-babies-grow.L5/flow.p1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.443,
-  "crop": [
-   0.0,
-   0.0,
-   0.9559,
-   0.8824
-  ]
+  "drawn": true
+ },
+ "hook": {
+  "src": "media/img/sci.body.how-babies-grow.L5/hook.webp",
+  "drawn": true
  },
  "intro": {
   "src": "media/img/sci.body.how-babies-grow.L5/intro.webp",
@@ -197,43 +207,125 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a1.0": {
+  "src": "media/img/sci.body.how-babies-grow.L5/setup.a1.0.webp",
+  "drawn": true
+ },
+ "setup.a1.1": {
+  "src": "media/img/sci.body.how-babies-grow.L5/setup.a1.1.webp",
+  "drawn": true
+ },
+ "setup.a1.2": {
+  "src": "media/img/sci.body.how-babies-grow.L5/setup.a1.2.webp",
+  "drawn": true
+ },
+ "setup.a2.0": {
+  "src": "media/img/sci.body.how-babies-grow.L5/setup.a2.0.webp",
+  "drawn": true
+ },
+ "setup.a2.1": {
+  "src": "media/img/sci.body.how-babies-grow.L5/setup.a2.1.webp",
+  "drawn": true
+ },
+ "setup.a2.2": {
+  "src": "media/img/sci.body.how-babies-grow.L5/setup.a2.2.webp",
+  "drawn": true
+ },
+ "setup.a3.0": {
+  "src": "media/img/sci.body.how-babies-grow.L5/setup.a3.0.webp",
+  "drawn": true
+ },
+ "setup.a3.1": {
+  "src": "media/img/sci.body.how-babies-grow.L5/setup.a3.1.webp",
+  "drawn": true
+ },
+ "setup.a3.2": {
+  "src": "media/img/sci.body.how-babies-grow.L5/setup.a3.2.webp",
+  "drawn": true
+ },
+ "setup.a4.0": {
+  "src": "media/img/sci.body.how-babies-grow.L5/setup.a4.0.webp",
+  "drawn": true
+ },
+ "setup.a4.1": {
+  "src": "media/img/sci.body.how-babies-grow.L5/setup.a4.1.webp",
+  "drawn": true
+ },
+ "setup.a4.2": {
+  "src": "media/img/sci.body.how-babies-grow.L5/setup.a4.2.webp",
+  "drawn": true
+ },
+ "setup.a5.0": {
+  "src": "media/img/sci.body.how-babies-grow.L5/setup.a5.0.webp",
+  "drawn": true
+ },
+ "setup.a5.1": {
+  "src": "media/img/sci.body.how-babies-grow.L5/setup.a5.1.webp",
+  "drawn": true
+ },
+ "setup.a5.2": {
+  "src": "media/img/sci.body.how-babies-grow.L5/setup.a5.2.webp",
+  "drawn": true
+ },
+ "setup.a6.0": {
+  "src": "media/img/sci.body.how-babies-grow.L5/setup.a6.0.webp",
+  "drawn": true
+ },
+ "setup.a6.1": {
+  "src": "media/img/sci.body.how-babies-grow.L5/setup.a6.1.webp",
+  "drawn": true
+ },
+ "setup.a6.2": {
+  "src": "media/img/sci.body.how-babies-grow.L5/setup.a6.2.webp",
+  "drawn": true
+ },
+ "setup.c1.0": {
+  "src": "media/img/sci.body.how-babies-grow.L5/setup.c1.0.webp",
+  "drawn": true
+ },
+ "setup.c1.1": {
+  "src": "media/img/sci.body.how-babies-grow.L5/setup.c1.1.webp",
+  "drawn": true
+ },
+ "setup.c1.2": {
+  "src": "media/img/sci.body.how-babies-grow.L5/setup.c1.2.webp",
+  "drawn": true
+ },
+ "setup.c2.0": {
+  "src": "media/img/sci.body.how-babies-grow.L5/setup.c2.0.webp",
+  "drawn": true
+ },
+ "setup.c2.1": {
+  "src": "media/img/sci.body.how-babies-grow.L5/setup.c2.1.webp",
+  "drawn": true
+ },
+ "setup.c2.2": {
+  "src": "media/img/sci.body.how-babies-grow.L5/setup.c2.2.webp",
+  "drawn": true
+ },
  "setup.e1.0": {
   "src": "media/img/sci.body.how-babies-grow.L5/setup.e1.0.webp",
-  "drawn": true,
-  "ar": 1.659,
-  "crop": [
-   0.0325,
-   0.175,
-   0.935,
-   0.7517
-  ]
+  "drawn": true
  },
  "setup.e1.1": {
   "src": "media/img/sci.body.how-babies-grow.L5/setup.e1.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true
  },
  "setup.e1.2": {
   "src": "media/img/sci.body.how-babies-grow.L5/setup.e1.2.webp",
-  "drawn": true,
-  "ar": 1.472,
-  "crop": [
-   0.0325,
-   0.14,
-   0.935,
-   0.8467
-  ]
+  "drawn": true
+ },
+ "setup.e1.3": {
+  "src": "media/img/sci.body.how-babies-grow.L5/setup.e1.3.webp",
+  "drawn": true
+ },
+ "setup.e1.4": {
+  "src": "media/img/sci.body.how-babies-grow.L5/setup.e1.4.webp",
+  "drawn": true
  },
  "setup.e2.0": {
   "src": "media/img/sci.body.how-babies-grow.L5/setup.e2.0.webp",
-  "drawn": true,
-  "ar": 1.265,
-  "crop": [
-   0.1325,
-   0.06,
-   0.86,
-   0.9067
-  ]
+  "drawn": true
  },
  "setup.e2.1": {
   "src": "media/img/sci.body.how-babies-grow.L5/setup.e2.1.webp",
@@ -242,19 +334,47 @@
  },
  "setup.e2.2": {
   "src": "media/img/sci.body.how-babies-grow.L5/setup.e2.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true
+ },
+ "setup.g1.0": {
+  "src": "media/img/sci.body.how-babies-grow.L5/setup.g1.0.webp",
+  "drawn": true
+ },
+ "setup.g1.1": {
+  "src": "media/img/sci.body.how-babies-grow.L5/setup.g1.1.webp",
+  "drawn": true
+ },
+ "setup.g1.2": {
+  "src": "media/img/sci.body.how-babies-grow.L5/setup.g1.2.webp",
+  "drawn": true
+ },
+ "setup.g2.0": {
+  "src": "media/img/sci.body.how-babies-grow.L5/setup.g2.0.webp",
+  "drawn": true
+ },
+ "setup.g2.1": {
+  "src": "media/img/sci.body.how-babies-grow.L5/setup.g2.1.webp",
+  "drawn": true
+ },
+ "setup.g2.2": {
+  "src": "media/img/sci.body.how-babies-grow.L5/setup.g2.2.webp",
+  "drawn": true
+ },
+ "setup.p1.0": {
+  "src": "media/img/sci.body.how-babies-grow.L5/setup.p1.0.webp",
+  "drawn": true
  },
  "setup.p1.1": {
   "src": "media/img/sci.body.how-babies-grow.L5/setup.p1.1.webp",
-  "drawn": true,
-  "ar": 1.426,
-  "crop": [
-   0.0312,
-   0.015,
-   0.9375,
-   0.8767
-  ]
+  "drawn": true
+ },
+ "setup.p1.2": {
+  "src": "media/img/sci.body.how-babies-grow.L5/setup.p1.2.webp",
+  "drawn": true
+ },
+ "spot.1": {
+  "src": "media/img/sci.body.how-babies-grow.L5/spot.1.webp",
+  "credit": "Jhonatan Matheus, CC BY, via iNaturalist"
  },
  "spot.2": {
   "src": "media/img/sci.body.how-babies-grow.L5/spot.2.webp",
@@ -279,14 +399,7 @@
  },
  "story.0": {
   "src": "media/img/sci.body.how-babies-grow.L5/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.393,
-  "crop": [
-   0.0672,
-   0.1074,
-   0.9328,
-   0.8926
-  ]
+  "drawn": true
  },
  "story.2": {
   "src": "media/img/sci.body.how-babies-grow.L5/story.2.webp",
@@ -301,8 +414,7 @@
  },
  "story.3": {
   "src": "media/img/sci.body.how-babies-grow.L5/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true
  },
  "story.4": {
   "src": "media/img/sci.body.how-babies-grow.L5/story.4.webp",
@@ -328,30 +440,15 @@
  },
  "story.6": {
   "src": "media/img/sci.body.how-babies-grow.L5/story.6.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.375,
-  "crop": [
-   0.0,
-   0.1125,
-   0.9155,
-   0.8875
-  ]
+  "drawn": true
  },
  "summary": {
   "src": "media/img/sci.body.how-babies-grow.L5/summary.webp",
-  "drawn": true,
-  "ar": 1.667
+  "drawn": true
  },
  "term.0": {
   "src": "media/img/sci.body.how-babies-grow.L5/term.0.webp",
-  "drawn": true,
-  "ar": 1.242,
-  "crop": [
-   0.1425,
-   0.0333,
-   0.75,
-   0.805
-  ]
+  "drawn": true
  },
  "term.1": {
   "src": "media/img/sci.body.how-babies-grow.L5/term.1.webp",
@@ -366,14 +463,7 @@
  },
  "term.10": {
   "src": "media/img/sci.body.how-babies-grow.L5/term.10.webp",
-  "drawn": true,
-  "ar": 1.082,
-  "crop": [
-   0.1725,
-   0.0533,
-   0.71,
-   0.875
-  ]
+  "drawn": true
  },
  "term.11": {
   "src": "media/img/sci.body.how-babies-grow.L5/term.11.webp",
@@ -430,35 +520,19 @@
  },
  "term.2": {
   "src": "media/img/sci.body.how-babies-grow.L5/term.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true
  },
  "term.3": {
   "src": "media/img/sci.body.how-babies-grow.L5/term.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true
  },
  "term.4": {
   "src": "media/img/sci.body.how-babies-grow.L5/term.4.webp",
-  "drawn": true,
-  "ar": 1.044,
-  "crop": [
-   0.2188,
-   0.0333,
-   0.7412,
-   0.9467
-  ]
+  "drawn": true
  },
  "term.5": {
   "src": "media/img/sci.body.how-babies-grow.L5/term.5.webp",
-  "drawn": true,
-  "ar": 1.662,
-  "crop": [
-   0.0575,
-   0.27,
-   0.885,
-   0.71
-  ]
+  "drawn": true
  },
  "term.6": {
   "src": "media/img/sci.body.how-babies-grow.L5/term.6.webp",

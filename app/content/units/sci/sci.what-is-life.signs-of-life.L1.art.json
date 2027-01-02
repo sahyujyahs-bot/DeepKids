@@ -722,5 +722,13 @@
   "src": "media/img/sci.what-is-life.signs-of-life.L1/term.4.webp",
   "credit": "Анна Митрошенкова, CC BY, via iNaturalist",
   "ar": 1.695
+ },
+ "ws.ws-core.13": {
+  "src": "media/img/sci.what-is-life.signs-of-life.L1/ws.ws-core.13.webp",
+  "drawn": true
+ },
+ "ws.ws-stretch.13": {
+  "src": "media/img/sci.what-is-life.signs-of-life.L1/ws.ws-stretch.13.webp",
+  "drawn": true
  }
 }
