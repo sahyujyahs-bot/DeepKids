@@ -216,6 +216,16 @@ for _f in sorted(glob.glob(os.path.join(APP, 'content', 'sims', 'map*.json'))):
     for _t, _l in json.load(open(_f)).items(): SIMS.setdefault(_t, []).extend(_l)
 TICTAC = {}
 for _f in sorted(glob.glob(os.path.join(APP, 'content', 'tictaclearn', '*.json'))): TICTAC.update(json.load(open(_f))['units'])
+# A learning point is written "I can say why I …" for the writers. Families read it as said to the child: "say why you …"
+SAID = [(r"\bI am\b", "you are"), (r"\bam I\b", "are you"), (r"\bI was\b", "you were"), (r"\bI'm\b", "you're"), (r"\bI(?=\b)", "you"), (r"\bmyself\b", "yourself"),
+        (r"\bmine\b", "yours"), (r"\bme\b", "you"), (r"\bmy\b", "your"), (r"\bMy\b", "Your")]
+def said_to_child(x):
+    x = re.sub(r"^(?:By the end,? )?(?:I can|I(?= know)|(?:You will|You'll)(?: be able to)?) ", "", x)
+    parts = re.split(r"((?:(?<=\s)|(?<=^))'[^']+'(?!\w))", x)   # what somebody says, in quotes, stays as it is
+    for i in range(0, len(parts), 2):
+        for a, b in SAID: parts[i] = re.sub(a, b, parts[i])
+        parts[i] = re.sub(r"(?<=[.!?] )you", "You", parts[i])
+    return "".join(parts)
 for f in sorted(glob.glob(os.path.join(APP, 'content', 'units', '*', '*.json'))):
     if f.endswith(('.art.json', '.photos.json', '.models.json')): continue
     u = json.load(open(f)); t = TL.get(u['id']); CUR = CURS.get(u['id'].split('.')[0], {})
@@ -248,6 +258,7 @@ for f in sorted(glob.glob(os.path.join(APP, 'content', 'units', '*', '*.json')))
     # our own working records never go to families
     u.pop('playtest', None)
     for x in u.get('explanations', []): x.pop('one_view', None)
+    u['outcomes'] = [said_to_child(x) for x in u.get('outcomes', [])]
     os.makedirs(os.path.join(APP, 'units'), exist_ok=True)
     json.dump(u, open(os.path.join(APP, 'units', u['id'] + '.json'), 'w'), ensure_ascii=False, separators=(",", ":"))
     TRIVIA_Q[u['id']] = trivia_questions(u)
