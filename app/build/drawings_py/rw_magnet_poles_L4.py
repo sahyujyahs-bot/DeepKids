@@ -235,3 +235,6 @@ needs('flow.a3', ['iron filings', 'clear bag', 'tape', 'magnet', 'paper', 'your 
 needs('flow.a4', ['up to 5 magnets', 'two clips', 'ruler', 'pencil', 'table for results'])
 needs('flow.p1', ['shoebox lid', 'strips of card', 'tape', 'clip', 'two magnets', 'two piles of books', 'cardboard pieces', 'ruler', 'pencil'])
 needs('flow.c1', ['two magnets', 'compass', 'paper', 'protractor', 'ruler', 'tape', 'steel strip'])
+def askbox(x, y, x1, y1, x2, y2, w=180, h=52): return line([(x1, y1), (x2, y2)], 3) + dot(x2, y2, 6) + rect(x, y, w, h, '#ffffff', 8)  # an empty box for a name, with a line to the part
+save('ws.ws-core.0', 'One bar magnet, one field line', line(trace(poles(400, 400, 380), -112), 5, f'stroke="{FLD}"') + plainbar(400, 400, 380, 84) + askbox(100, 500, 190, 505, 235, 405) + askbox(520, 500, 610, 505, 565, 405))
+save('ws.ws-challenge.14', 'Two magnets put away as a pair', G(plainbar(0, 0, 320, 84), 330, 290, 1, 90) + G(plainbar(0, 0, 320, 84), 470, 290, 1, 90) + rect(270, 452, 260, 44, '#6f7888', 4) + ''.join(askbox(x, y, x + 50, y + 26, p, y + 26, 100) for x, p in ((90, 325), (610, 475)) for y in (140, 385)) + askbox(310, 535, 400, 540, 400, 476))

@@ -1128,5 +1128,17 @@
    0.6262,
    0.8667
   ]
+ },
+ "ws.ws-challenge.11": {
+  "src": "media/img/sci.electricity.simple-circuits.L4/ws.ws-challenge.11.webp",
+  "drawn": true
+ },
+ "ws.ws-core.13": {
+  "src": "media/img/sci.electricity.simple-circuits.L4/ws.ws-core.13.webp",
+  "drawn": true
+ },
+ "ws.ws-stretch.11": {
+  "src": "media/img/sci.electricity.simple-circuits.L4/ws.ws-stretch.11.webp",
+  "drawn": true
  }
 }

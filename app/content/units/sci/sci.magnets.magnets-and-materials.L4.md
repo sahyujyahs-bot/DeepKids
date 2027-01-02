@@ -937,7 +937,7 @@ Why are the places worth 16, 8, 4, 2 and 1? Each one is twice as much as the nex
    **Answer:** False. *Why:* False. Old steel magnets needed one, because their own poles slowly turned some of their domains round. The magnets we have today are made of such hard materials that they stay strong without it.
 11. (perspective) Two sisters see a magnet jump to the fridge, and they don't agree about who is pulling.  
    **Answer:** The younger sister is right, because the two pull each other equally. To test it, hold a nail still and let a magnet float. The magnet goes to the nail, so the nail pulls. But the older sister has seen correctly that only the magnet moves.. *Why:* A good answer gives a test, and also says what is right in the other view.
-12. (label) Look again at the picture on the card about the hard disk. Write the right name to each part: plate, tiny magnetised spots, arm.  
+12. (label) This is the hard disk from the card. Write the right name to each part: plate, tiny magnetised spots, arm.  
    **Answer:** ['The round part that spins: plate', 'The small arrows up and down: tiny magnetised spots', 'The long thin part that reaches over the plate: arm']. *Why:* The spots on the plate hold the information. The tip of the arm writes them and reads them while the plate spins under it.
 13. (fill) The stripe on a hotel key card must hold its information, so it's made of a ____ magnetic material.  
    **Answer:** ['hard']. *Why:* In a magnetically hard material the tiny magnets stay as they are. In a soft one they'd turn back, and the key wouldn't open the door.
@@ -980,7 +980,7 @@ Why are the places worth 16, 8, 4, 2 and 1? Each one is twice as much as the nex
    **Answer:** ['keeper']. *Why:* The magnet's poles are busy with the keeper, and so they turn fewer of the magnet's own domains round.
 12. (write) A needle can stay a magnet for weeks, and a nail stops at once. People say that the needle remembers. Explain what really happens in the needle, without the word remember.  
    **Answer:** The magnet has turned the tiny patches in the needle so that they point the same way. In hard steel their edges are caught on bits of carbon, so they stay like this. In the nail nothing holds them, and they turn back.. *Why:* A good answer says what is different inside: in the needle the domains stay lined up.
-13. (label) Look again at the picture of a bendy magnet from its edge, on the fridge magnet card. Write the right name to each part: dark side, picture side, two stripes.  
+13. (label) This is the bendy magnet from the fridge magnet card, seen from its edge. Write the right name to each part: dark side, picture side, two stripes.  
    **Answer:** ['The side where strong curved lines come out: dark side', 'The side with almost no lines: picture side', 'An N and an S next to each other: two stripes']. *Why:* The lines show where the magnet pulls. On the dark side the pulls help each other, and on the picture side they cancel.
 14. (mcq) When one nail hangs alone from a magnet, it hangs nearly straight. When a second one hangs beside it, both lean away. What made the first nail lean?  
    Options: The tip of the second nail pushes it away / It has become heavier / It has stopped being a magnet / The table pulls it  
@@ -993,9 +993,9 @@ Why are the places worth 16, 8, 4, 2 and 1? Each one is twice as much as the nex
    **Answer:** Each half is still a magnet, because the thin stripes of N and S go all the way through. But each half can carry only about half as much, because it's half as big.. *Why:* A good answer says that every piece of a magnet is a magnet itself.
 
 ## Videos
-- **Newton's third law with magnets on floating boats** (to be found, 4 min) id `PhfX51FpjwI`: To see two boats with magnets move, and to hear about pulls that come in pairs. *Check:* Found by YouTube search: "How to Use Magnets to Show Newtons Third Law of Motion : Chemistry & Physics", eHowEducation Title checked automatically; a parent may still preview it.
-- **Why does a magnet pick up a plain nail? Induced magnetism** (to be found, 5 min) id `Tudgy7J5GlI`: To see what happens inside a nail when a magnet comes near. *Check:* Found by YouTube search: "Induced Magnetism by Science Made Easy". Title checked automatically; a parent may still preview it.
-- **How a hard disk stores information with magnets** (to be found, 5 min) id `wteUW2sL7bc`: To see the spinning plate inside a hard disk, and how the arm writes and reads the tiny spots. *Check:* Found by YouTube search: How do hard drives work? - Kanawat Senanan, TED-Ed Title checked automatically; a parent may still preview it.
+- **Newton's third law with magnets on floating boats** (eHowEducation, 4 min) id `PhfX51FpjwI`: To see two boats with magnets move, and to hear about pulls that come in pairs. *Check:* Found by YouTube search: "How to Use Magnets to Show Newtons Third Law of Motion : Chemistry & Physics", eHowEducation Title checked automatically; a parent may still preview it.
+- **Why does a magnet pick up a plain nail? Induced magnetism** (Science Made Easy, 5 min) id `Tudgy7J5GlI`: To see what happens inside a nail when a magnet comes near. *Check:* Found by YouTube search: "Induced Magnetism by Science Made Easy". Title checked automatically; a parent may still preview it.
+- **How a hard disk stores information with magnets** (TED-Ed, 5 min) id `wteUW2sL7bc`: To see the spinning plate inside a hard disk, and how the arm writes and reads the tiny spots. *Check:* Found by YouTube search: How do hard drives work? - Kanawat Senanan, TED-Ed Title checked automatically; a parent may still preview it.
 
 ## Quiz
 1. (mcq) A magnet pulls a nail. What does the nail do to the magnet?  

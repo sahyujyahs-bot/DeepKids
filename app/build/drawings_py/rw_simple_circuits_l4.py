@@ -6,7 +6,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from insects_l3 import wrap, circ, poly, INK
 from l45_h4 import rect, path, thin
 from l5_two_strands import TEAL
-from l4_battery_loops import g, lab, head, foot, tri, arrow, point, eline, electron, dots, wire, cross, heat, bulb, row, rowlen, led, BLUE, RED, GREY, COPPER, GREEN
+from l4_battery_loops import bigbulb, g, lab, head, foot, tri, arrow, point, eline, electron, dots, wire, cross, heat, bulb, row, rowlen, led, BLUE, RED, GREY, COPPER, GREEN
 def dashed(x1, y1, x2, y2): return f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="{INK}" stroke-width="4" stroke-dasharray="10 9"/>'
 BG, PAPER, WOOD, YEL, ORANGE, SKIN = '#fff6e0', '#fffef8', '#9a6a43', '#ffe14a', '#e8731c', '#b97a4f'
 BLACKW, REDW = '#4b5162', '#d2493a'
@@ -257,6 +257,12 @@ O['term.9'], O['term.10'], O['term.11'] = O['expl.8.0'], O['expl.9.0'], O['expl.
 d('term.12', rect(40, 130, 720, 300, '#f0c49a', 30), atoms(120, 200, 5, 2, 140, 160, False), ''.join(electron(x, y, 12) + arrow(x - 16, y, x - 50, y, BLUE, 5, 13) for x, y in ((190, 170), (330, 285), (200, 385), (470, 180), (610, 290), (480, 390), (690, 165), (700, 395))), lab(400, 90, 'inside a copper wire', 34), lab(400, 500, 'grey: atoms, they stay in place', 30), lab(400, 545, 'blue: electrons, they can move', 30, BLUE))
 O['term.13'] = O['expl.10.0']
 d('roots.0', g(series(0, 0, ['bright'], 120, 210, arrows=False), 135, 200, .85), g(series(0, 0, ['dull', 'dull'], 250, 210, arrows=False), 400, 200, .75), g(series(0, 0, ['dark'], 120, 210, arrows=False) + f'<rect x="88" y="110" width="44" height="55" fill="{BG}"/>', 660, 200, .85), lab(400, 480, 'the same bulb in three loops', 34, TEAL))
+
+# ---------- worksheets: empty boxes for the names ----------
+def askbox(x, y, x1, y1, x2, y2, w=170, h=50): return thin(x1, y1, x2, y2, INK, 3) + f'<circle cx="{x2}" cy="{y2}" r="6" fill="{INK}"/>' + rect(x, y, w, h, '#ffffff', 8)
+d('ws.ws-core.13', W5([(230, 170), (570, 170), (570, 450), (230, 450), (230, 170)]), ss(400, 170, bg=BG), sb(570, 310, r=38), sc(400, 450, BG, False), askbox(315, 50, 400, 75, 400, 128), askbox(620, 285, 620, 310, 612, 310, 160), askbox(315, 525, 400, 550, 400, 490))
+d('ws.ws-stretch.11', W5([(170, 170), (170, 480), (630, 480), (630, 170)]), W5([(170, 170), (630, 170)], '#d9760b'), W5([(170, 330), (630, 330)], '#2f8f5b'), ''.join(f'<circle cx="{x}" cy="330" r="10" fill="{INK}"/>' for x in (170, 630)), sb(510, 170), sb(510, 330), sc(400, 480, BG, False), *[askbox(x, y - 125, x + 80, y - 100, x + 80, y - (32 if x > 400 else 8), 160) for y in (170, 330) for x in (220, 430)], askbox(315, 535, 400, 540, 400, 516))
+d('ws.ws-challenge.11', bigbulb(), askbox(30, 70, 200, 95, 290, 130), askbox(600, 110, 600, 135, 422, 176), askbox(30, 270, 200, 295, 346, 260), thin(200, 295, 449, 300, INK, 3), f'<circle cx="449" cy="300" r="6" fill="{INK}"/>', askbox(600, 370, 600, 395, 440, 395))
 
 if __name__ == '__main__':
     os.makedirs(sys.argv[1], exist_ok=True)

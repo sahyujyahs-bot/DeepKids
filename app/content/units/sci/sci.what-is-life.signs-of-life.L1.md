@@ -531,7 +531,7 @@ A mark is just a short line, one for each living thing. After four marks, draw t
    **Answer:** Any living thing: a crow, a pigeon, a tree, a plant, a dog or a person.. *Why:* Anything living is right, and a plant counts as much as a dog. A car or a house doesn't.
 9. (truefalse) The ceiling fan moves, so the fan is alive.  
    **Answer:** False. *Why:* The fan moves, but it doesn't eat, grow, breathe or have young. One sign alone isn't enough.
-10. (count) Count the living things in this picture: two crows, one tree, a car, a dog and a house.  
+10. (count) Count the living things in this street: two crows, one tree, a car, a dog and a house.  
    **Answer:** 4. *Why:* Two crows, one tree and one dog make 4. The car and the house aren't living.
 11. (sort) Put each thing on the right plate: once alive or never alive?  
    **Answer:** a coconut shell → Once alive; a stone → Never alive; a newspaper → Once alive; a glass marble → Never alive. *Why:* The coconut shell grew on a coconut tree, and newspaper is made from wood. Stone comes out of the ground, and glass is made from sand.

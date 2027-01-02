@@ -1,740 +1,881 @@
 # Heart and lungs on the clock: who sets the pace, and who holds it back?
 `sci.body.organs-inside.L4`
 
-**Summary.** A heart left on its own beats faster than yours does while you sit still. So what holds it back? In this lesson you will count your pulse before, during and after exercise, measure how far your chest moves as you breathe, and play a card game about which body jobs you can take over.
+**Summary.** Your heart and your lungs work all day and all night, even while you are fast asleep, and most of the time you don't think about them at all. So who tells them how fast to go? In this lesson you will count your pulse before and after exercise, measure how far your chest moves when you breathe, and play a card game about which jobs in your body you can take over and which you can't.
 
-**Intro.** *Put two fingers on your wrist and count the beats for 15 seconds. Now hold your breath for five seconds. Which could you stop if you really wanted to: your heartbeat or your breathing?* You can hold your breath, and you can breathe out slowly or sing a long note. You cannot decide to stop your heart. Yet both organs work all day and all night without you thinking about them. Why can you take over one and not the other? And what is your heart doing while you sit still and do nothing?
+**Intro.** *Take a breath in and hold it for five seconds, then let it go. You told your breathing to stop for a moment, and it did. Now tell your heart to stop for five seconds. Nothing happens, right? You can't even make it skip one beat. But tonight, when you are asleep and not telling anybody anything, your heart and your breathing will both go on till morning. So if both of them can run without you, why can you take over your breathing and not your heartbeat?* What is your heart doing while you sit here and do nothing? You will count your pulse before and after step-ups, and you will measure how far your chest moves when you breathe.
+
+**The big question, asked again at the end.** Your heart and your breathing both go on all night without you. So why can you take over your breathing when you want to, and not your heartbeat?
+
+**The idea a true answer holds (only IAm sees this).** Breathing is done by muscles. Cells at the bottom of your brain keep those muscles working while you sleep, but the thinking part of your brain can send signals to them too, so you can take over for a while. Your heart works differently. A small patch of cells inside the heart starts every beat, without waiting for the brain. Nerves from the brain can only make that patch slower or faster, and you have no way to give those nerves an order directly.
 
 ## Learning outcomes
-0. I can find my pulse, count it for 15 seconds, and work out beats per minute.
-1. I can describe how my pulse rises when exercise starts and falls when it stops, and read this from a line graph.
-2. I can explain that the heart has its own pacemaker, and that a nerve acts like a brake that keeps a resting heart slower than its own speed.
-3. I can explain how breathing works: the diaphragm and rib muscles change the size of the chest, and the air outside flows in.
-4. I can explain that breathing is automatic but can be taken over, and say what happens when I hold my breath.
-5. I can sort body jobs into automatic only, automatic but I can take over, and decided by me, and give a reason.
-6. I can compare heart rates and breathing across people and other animals, and say what a bigger or smaller number tells us.
-7. I can say how scientists found that a nerve can slow an organ, and which idea this proved wrong.
+0. I can find my pulse, count it for 15 seconds, and work out my beats in a minute.
+1. I can say how my pulse changes when exercise starts and when it stops, and read this from a line graph.
+2. I can explain that the heart starts its own beats, and that a nerve works like a brake and keeps a resting heart slower than its own speed.
+3. I can explain how breathing works: the diaphragm and the rib muscles make the chest bigger, and the air outside flows in.
+4. I can explain that breathing runs by itself but can be taken over, and say what happens when I hold my breath.
+5. I can sort jobs of the body into automatic only, automatic but I can take over, and I decide, and give a reason.
+6. I can compare the heart rates of people and other animals, and say why a small animal's heart usually beats faster.
+7. I can say how scientists found out that a nerve can slow an organ down, and which old idea this proved wrong.
 
 ## Terms
-- **Pulse**: The small push you can feel in an artery each time the heart beats. You can feel it on the inside of your wrist. *e.g.* Count the pushes under two fingers for 15 seconds, and you have counted your heartbeats.
-- **Beats per minute**: The number of heartbeats in one minute. It is the usual way to say how fast a heart is going. *e.g.* If you count 21 beats in 15 seconds, that is 21 times 4, which is 84 beats per minute.
-- **Resting pulse**: Your pulse when you have been sitting or lying quietly for a few minutes. For most children aged 6 to 10 it is between about 70 and 110 beats per minute. *e.g.* Your resting pulse is lower when you wake up in bed than when you stand up fast.
-- **Pacemaker**: A small group of special cells at the top of the heart that start every heartbeat by themselves. Doctors call it the sinoatrial node. *e.g.* A heart taken out of a frog and kept in the right salty water goes on beating, because its pacemaker still works.
-- **Nerve**: A thin cable of living cells that carries signals between the brain and the rest of the body. *e.g.* A nerve carries the signal from your brain to your hand when you decide to pick up a cup.
-- **Vagus nerve**: A long nerve that runs from the brainstem down to the heart, lungs and gut. Its signals slow the heart. The name comes from a Latin word meaning wandering. *e.g.* When you sit quietly, the vagus nerve sends steady signals to your heart, and your pulse stays lower.
-- **Brainstem**: The part of the brain at the top of the neck, joining the brain to the spinal cord. It runs jobs you never think about, such as the rhythm of your breathing. *e.g.* Cells in your brainstem keep you breathing while you are fast asleep.
-- **Automatic**: Something your body does by itself, without you deciding. Scientists also say involuntary. *e.g.* Your heartbeat, the squeeze of your gut and the widening of your eye's pupil in the dark are automatic.
-- **Reflex**: A very fast automatic reaction. It is often handled by the spinal cord before the brain has even heard about it. *e.g.* You pull your hand away from a hot tava before you feel the pain.
-- **Diaphragm**: A big, dome-shaped sheet of muscle under your lungs. It is the main muscle for breathing in. *e.g.* When the diaphragm tightens and flattens, your lungs grow bigger and air flows in.
-- **Rib muscles**: The muscles between your ribs. They lift the ribs up and out as you breathe in. *e.g.* Put a hand on each side of your ribs and breathe in deeply. You feel them swing outwards.
-- **Breathing rate**: How many breaths you take in one minute. Breathing in and out once counts as one breath. *e.g.* A child at rest takes about 18 to 25 breaths per minute.
-- **Breath depth**: How much air moves in and out with one breath. A deep breath moves much more air than a quiet one. *e.g.* After running, each breath is deeper as well as faster.
-- **Heart muscle**: The special muscle that makes up the heart. Unlike the muscles in your arm, it does not tire out in the same way, and it does not need a signal from the brain to beat. *e.g.* You can clench your fist until your arm aches, but your heart muscle goes on for a whole life.
-- **Adrenaline**: A chemical that the body releases when you are excited, frightened or working hard. It makes the heart beat faster and harder. *e.g.* Your heart thumps at the top of a roller coaster because adrenaline has reached it.
-- **Recovery**: The time your pulse and breathing take to come back down to normal after exercise. *e.g.* After fast step-ups, your pulse falls quickly in the first minute and then more slowly.
+- **Pulse**: The small push you can feel in an artery each time your heart squeezes. An artery is a tube that carries blood away from the heart, and one of them runs close under the skin of your wrist. *e.g.* Rest two fingers on the inside of your wrist, below the thumb. Every tap you feel there is one heartbeat.
+- **Beats per minute**: How many times a heart beats in one minute. This is the usual way to say how fast a heart is going. *e.g.* If you count 21 beats in 15 seconds, that is 21 times 4, so 84 beats per minute.
+- **Resting pulse**: Your pulse when you have been sitting or lying quietly for a few minutes. In most children aged 6 to 10 it is somewhere between 70 and 110 beats per minute. *e.g.* Count your pulse after sitting quietly with a book for five minutes, and you have your resting pulse.
+- **Pacemaker**: A small group of special cells at the top of the heart who start every heartbeat by themselves. Doctors call this patch the sinoatrial node. *e.g.* When a person gets somebody else's heart in an operation, the new heart still beats, because the pacemaker came along inside the heart.
+- **Nerve**: A thin cable made of living cells. It carries signals between the brain and the rest of the body. *e.g.* When you decide to pick up a cup, the signal goes from your brain to your hand along nerves.
+- **Vagus nerve**: A long nerve that goes from the bottom of the brain down to the heart, the lungs and the gut. Its signals make the heart slower. The name is Latin for wandering, because the nerve goes to so many places. *e.g.* While you sit and read, your vagus nerve is sending signals to your heart all the time.
+- **Brainstem**: The lowest part of the brain, where the brain joins the spinal cord at the top of your neck. It looks after jobs you don't have to think about, such as the rhythm of your breathing. *e.g.* You go on breathing while you are fast asleep because cells in your brainstem are still working.
+- **Automatic**: Something your body does by itself, without you deciding. Scientists also call it involuntary. *e.g.* Your gut squeezes your lunch along, and the black dot in your eye gets wider in a dark room. Nobody had to decide either of them.
+- **Reflex**: A very fast automatic reaction. The signal often turns round in the spinal cord, the thick bundle of nerves inside your backbone, so your body has moved before your brain finds out. *e.g.* Touch a hot tava by mistake, and your hand has already come away when you feel the pain.
+- **Diaphragm**: A wide, thin sheet of muscle under your lungs, shaped like an upside-down bowl. It does most of the work when you breathe in. *e.g.* Put a hand on your belly and breathe in. Your belly comes out because the diaphragm above it has moved down.
+- **Rib muscles**: The muscles between your ribs. When they tighten, they lift the ribs up and outwards. *e.g.* Keep a hand on each side of your ribs and take a deep breath. You can feel your hands being pushed apart.
+- **Breathing rate**: How many breaths you take in one minute. Breathing in and then out counts as one breath. *e.g.* Most children aged 6 to 10 take about 18 to 25 breaths in a minute when they are sitting quietly.
+- **Breath depth**: How much air goes in and out with one breath. *e.g.* A big sigh is a deep breath, and the small breaths you take while reading are shallow ones.
+- **Heart muscle**: The muscle the heart is made of. It can squeeze and let go for a whole life without getting tired the way an arm muscle does, and it does not wait for the brain to tell it to beat. *e.g.* Open and close your fist as fast as your heart beats, and your hand will ache in a minute or two. Your heart has been doing that since before you were born.
+- **Adrenaline**: A chemical that goes into your blood when you are scared, excited or working hard. Two small glands sitting on top of your kidneys make it. (A gland is a part of the body that makes chemicals and lets them out.) It makes the heart beat faster and harder. *e.g.* Somebody jumps out at you from behind a door, and your heart is still thumping a minute later because of adrenaline.
+- **Recovery**: Your pulse and your breathing coming back to where they were before you exercised. We measure how long that takes. *e.g.* Count your pulse every minute after a run until you reach your resting number again. The minutes that took are your recovery time.
 
 ## Explanations
-### Pulse and heart rate: how to count the heart from your wrist · *defined*
-**Definition:** The pulse is the push that each heartbeat sends along your arteries, and heart rate is how many beats there are in a minute.
+### The tap at your wrist: what is a pulse? · *defined*
+**Definition:** The pulse is the small push you can feel in an artery every time your heart squeezes.
 
-Each time the heart squeezes, it pushes blood into the arteries, and the artery walls stretch for a moment. You feel that stretch as a small tap under two fingers on your wrist. To find the heart rate, count the taps for 15 seconds and multiply by 4. Always use two fingers and not your thumb, because the thumb has a pulse of its own and can fool you. A miscount of one beat in 15 seconds becomes a mistake of 4 beats per minute, so scientists count the same way each time and repeat the count. Most children aged 6 to 10 have a resting pulse between about 70 and 110 beats per minute.
-- e.g. 21 beats in 15 seconds is 84 beats per minute.
-- e.g. Counting the same way three times shows how much the number wobbles.
-- e.g. A grown-up's resting pulse is usually lower, about 60 to 90.
-### The heart has its own pacemaker · *defined*
-**Definition:** A small patch of special cells at the top of the heart, called the pacemaker or the sinoatrial node, starts each heartbeat by itself.
+Make a fist and hold it in the middle of your chest, a little to your left. Your heart is about that big, and sits about there, between your two lungs. A heart is a muscle with hollow spaces inside, and the spaces are full of blood. When the muscle squeezes, blood is pushed out. Then the muscle lets go and the spaces fill up again. One squeeze and one letting go together are one heartbeat.
 
-Your heart does not wait for a message from the brain to beat. Special cells in the pacemaker make a tiny electrical signal again and again. The signal spreads over the heart muscle, and the heart squeezes. A frog's heart taken out of the body and kept in the right salty water goes on beating for hours. A transplanted human heart has its nerves cut, and it still beats. Left alone, a human pacemaker fires at about 100 to 115 times a minute. That is faster than the resting pulse of most people, so something must be slowing the heart down at rest. The heart is about the size of your fist.
-- e.g. A frog's heart in salty water keeps beating on a laboratory dish.
-- e.g. After a heart transplant, the new heart beats with its nerves cut, usually at about 90 to 110 beats a minute at rest.
-- e.g. Heart cells grown in a dish beat by themselves, and cells that touch fall into the same rhythm.
-### The brake: why a resting heart is slower than its own speed · *defined*
-**Definition:** The vagus nerve sends steady signals to the pacemaker that slow it down. This is why a resting heart beats more slowly than a heart on its own.
+The tubes that carry blood away from the heart are called arteries, and their walls can stretch, a bit like a balloon. So when a squeeze pushes more blood into them, the walls bulge out for a moment and then spring back. At your wrist, one artery runs just under the skin. If you rest two fingers there you can feel that bulge as a small tap, and the tap is your pulse. Every tap means your heart has just squeezed once.
 
-Think of a bicycle with its brake lever held half on. The wheel could spin faster, but the brake holds it back. In a resting person, the vagus nerve is the brake on the heart. Its signals release a chemical onto the pacemaker cells, and the cells fire less often. When you start to move, the first thing that changes is that these signals ease off. This happens within a second or two, so the pulse jumps up very quickly. Then a second set of nerves and the chemical adrenaline do the opposite of the brake. They act like the gas pedal, and the pulse climbs higher. After exercise, the brake comes back fast, which is why the pulse falls steeply in the first minute.
-- e.g. Your pulse rises in the first few seconds of a run, before your muscles have used up much oxygen.
-- e.g. After you stop, your pulse falls fastest in the first 30 to 60 seconds.
-- e.g. A transplanted heart has no vagus signals, so it beats at its own faster speed at rest.
-### Why the pulse rises fast at first and then more slowly · *defined*
-**Definition:** Most of the rise in pulse at the start of exercise happens in the first 15 to 30 seconds, because easing the brake is quick. Later rises come from slower signals.
+So is the tap the blood from that squeeze arriving at your wrist? No, that blood is still close to your heart. What gets to your wrist so quickly is the stretching, which runs along the wall of the artery the way a ripple runs along a rope when you flick one end.
 
-In the Pulse Timeline test, you count your pulse after 15, 30 and 60 seconds of step-ups and draw a line graph. The line rises steeply and then flattens. The steep part is the brake easing off, which takes a second or two. The slow part is adrenaline and the nerves that press the gas, plus the warming of your body. After you stop, the same happens in reverse. The brake returns quickly, so the pulse falls fast, and then the last part falls slowly because your body is still warm and still has adrenaline. In grown-ups, doctors sometimes time how far the pulse falls in the first minute as a rough sign of how fit the heart is. It is not a test for children.
-- e.g. A child's pulse of 84 at rest may reach about 108 after only 15 seconds of step-ups.
-- e.g. After a minute of step-ups, it may be about 140 and climbing slowly.
-- e.g. In the first minute of rest, it may fall by 30 or more beats, and then fall only a little each minute.
-### The pulse is a wave, not the blood itself · *defined*
-**Definition:** The pulse you feel in your wrist is a ripple of stretching that passes along the artery wall. It is not the same blood that left the heart a moment ago.
+And does a heart ever get to rest? It does, a little, in every beat. When you are sitting quietly, the muscle is letting go for a bit more than half the time, and that is also when blood flows through the heart's own small arteries and feeds the muscle.
+- e.g. A grown-up's heart is about the size of a grown-up's fist, and yours is about the size of yours.
+- e.g. You can also feel a pulse at the side of your neck, just under the jaw, because another big artery runs close to the skin there.
+- e.g. Put your ear on somebody's chest (ask first!) and you can hear the same beats that you feel at the wrist.
+### How to count your pulse · *defined*
+**Definition:** Heart rate means how many times your heart beats in one minute. You can count the taps for 15 seconds and multiply by 4.
 
-When the heart squeezes, it pushes a bit of blood into the aorta, the biggest artery. The elastic wall stretches and then springs back, and that stretch runs along all the arteries like a ripple along a rope you flick. The ripple moves at about 5 to 10 metres per second. That is much faster than the blood itself, which moves at well under one metre a second in the aorta and much more slowly in small vessels. So your wrist feels the tap almost at once, though the blood from that beat takes much longer to arrive.
-- e.g. A flick along a long rope sends a ripple down it, though the rope itself does not travel.
-- e.g. A Mexican wave in a stadium runs round the stand, though no person runs round.
-- e.g. A doctor can feel a pulse at the ankle almost as soon as at the neck.
-### How you breathe: muscles change the size of your chest · *defined*
-**Definition:** You breathe in when the diaphragm and the rib muscles make your chest bigger. The air pressure outside then pushes air into your lungs.
+Turn one hand so that the palm faces up. Put the first two fingers of your other hand on the wrist, on the side where the thumb is, and press gently. If you feel nothing, move the fingers a little or press a little less. Don't use your thumb for this, because the thumb has a pulse strong enough to feel, and you could end up counting that one.
 
-The diaphragm tightens and flattens downwards, and the rib muscles lift your ribs up and out like the handles of a bucket. The space in the chest grows, so the pressure inside drops a little below the pressure of the air outside. The air outside then flows in. The lungs have no muscle of their own. They get bigger only because the chest around them gets bigger. When you breathe out quietly, the muscles relax and the stretched lungs and chest spring back, like a squeezed sponge. After hard exercise, your belly muscles help push the air out faster. At rest, a child aged 6 to 10 takes about 18 to 25 breaths a minute.
-- e.g. Put a tape measure round your chest, and it grows when you breathe in.
-- e.g. A baby breathes mostly with the belly, as the diaphragm pulls down.
-- e.g. A frog breathes in a different way and gulps air down with its throat.
-### Rate and depth: two ways to breathe more · *defined*
-**Definition:** You can take more air in a minute by breathing faster, by breathing deeper, or both.
+Heart rate is given in beats per minute, which means beats in one minute. But counting for a whole minute is long and it's easy to get lost. So we count for 15 seconds. There are four lots of 15 seconds in a minute, so we multiply by 4. If you count 21 taps in 15 seconds, then 21 times 4 is 84, and your heart rate is 84 beats per minute.
 
-Breathing rate is how many breaths there are in a minute. Breath depth is how much air each breath moves. In gentle exercise, you mostly breathe deeper. In hard exercise, you breathe both deeper and faster. A fit person can move about ten times more air a minute in a sprint than while sitting still. Because the depth changes so much, counting breaths alone does not tell you how much air is moving. This is one reason the Chest Tape test is useful, because the tape shows the depth.
-- e.g. Sitting: about 20 breaths a minute, each one quiet.
-- e.g. Walking fast: a similar number of breaths, but each is deeper.
-- e.g. Running hard: more than 40 breaths a minute, each one deep.
-### Automatic, but you can take over: who runs your breathing? · *defined*
-**Definition:** Groups of nerve cells in the brainstem keep your breathing rhythm going without you. The thinking part of the brain can also take over the breathing muscles for a while.
+Suppose you missed one tap. Then your answer is not wrong by 1, it is wrong by 4, because the mistake got multiplied too. That is why scientists count more than once. If you get 20, 21 and 29, don't pick the one you like. The 29 is far from the other two, so maybe you miscounted, or you moved. Count again, and trust the numbers that come close to each other.
 
-In 1991, a team led by Jack Feldman found a small group of cells in the brainstem of mammals that set the rhythm of breathing. These cells keep going while you sleep. Sensors in your neck and brain measure the carbon dioxide in your blood, and if it rises, the rhythm speeds up. When you speak, sing, sigh or hold your breath, the thinking part of your brain sends its own signals to the same muscles. You can hold your breath for a short while, but as carbon dioxide builds up, the urge to breathe becomes strong. In normal air, the urge nearly always wins first, so you breathe before you faint. Never breathe fast and deep before holding your breath, because that can make you faint, especially in water.
-- e.g. Breathing goes on in your sleep, and you cannot forget to do it.
-- e.g. You choose to breathe out in a long note when you sing.
-- e.g. A swimmer holds her breath for a few seconds, and then the urge to breathe forces her to come up.
-### Your pulse speeds up and slows down with your breath. Nobody agrees on why. · *debated*
-Look closely at a young person's pulse. It speeds up a little as they breathe in and slows down a little as they breathe out. Doctors call this respiratory sinus arrhythmia, and it is strongest in children and young adults and in slow, relaxed breathing. It is a normal and healthy sign. The fact is settled. The reason is not. Scientists have three main ideas, and each may be partly right.
-- e.g. Slow breathing at about 6 breaths a minute makes the speed-up and slow-down biggest.
-- e.g. The speed-up and slow-down is usually smaller in older people.
-- e.g. It is hard to feel by hand, but a heart monitor shows it clearly.
-- **Match the blood to the air:** More beats while the lungs are full of fresh air might pick up more oxygen in each minute, and fewer beats when the lungs are emptying might save energy. A 1996 study by Hayano and others, in dogs, found that the lungs swapped gases a little better when the heart rate followed the breath.
-- **A leak between two brain circuits:** The brainstem circuits that run breathing sit right next to those that send the brake signal to the heart. Perhaps the signal from the breathing circuit simply leaks into the brake circuit, and it has no purpose.
-- **A sign of a flexible body:** A heart that can speed up and slow down quickly is a heart with good control. Perhaps the speed-up and slow-down does no job of its own, but it shows that the brake and the gas are working well.
-### The dive reflex: cold water on the face slows the heart · *defined*
-**Definition:** When cold water touches the face, and especially when the breath is held, the heart slows down. This is called the dive reflex.
+When people measured many children aged 6 to 10 who were sitting quietly, most of them had between 70 and 110 beats per minute. Grown-ups are usually lower, about 60 to 90. Your own number can be anywhere in there, and it changes through the day. If your heart often races while you are resting, or you feel dizzy or have pain in your chest, tell a grown-up, so that a doctor can check.
+- e.g. 19 taps in 15 seconds is 19 times 4, which is 76 beats per minute.
+- e.g. 18 taps in 10 seconds is 18 times 6, because six lots of 10 seconds make a minute. That is 108.
+- e.g. A nurse often counts for 30 seconds and multiplies by 2.
+### The heart starts every beat by itself · *defined*
+**Definition:** A small patch of cells at the top of the heart, called the pacemaker, starts each heartbeat.
 
-Seals, dolphins and whales slow their hearts a lot on a deep dive, which saves oxygen. Humans have a smaller version. Cold water on the face sets off a reflex that increases the brake on the heart, and the pulse can fall by about a tenth or more in many people. This is the same vagus nerve doing its work. It is a reason why washing your face in cool water can feel calming. Never test it by putting your face in water without a grown-up beside you.
-- e.g. A blue whale's heart has been recorded as slow as about 2 beats a minute during a deep feeding dive.
-- e.g. A cool damp cloth on the face can slow the pulse a little in many people.
-- e.g. A swimmer's pulse often drops a little when her face goes into cool water.
-### Heart rates in other animals · *defined*
-**Definition:** The smaller an animal is, the faster the heart usually beats. Heart rates run from a few beats a minute to over a thousand.
+Your arm muscle waits for a signal from your brain before it moves. So you might think the brain sends a signal for every heartbeat too. But when doctors give a person a new heart (this is called a transplant), they have to cut the nerves that joined that heart to the brain, and the new heart still beats in its new body. So the signal to beat must be coming from inside the heart.
 
-An elephant's heart beats about 30 times a minute at rest. A person's beats about 70. A cat's beats about 150. A mouse's heart beats about 500 to 700 times a minute, and a hummingbird's can pass 1,000 in flight. Small bodies lose heat quickly and burn food fast, so their cells need oxygen very quickly. A blue whale is the other extreme. Scientists tagged blue whales in 2019 and recorded heart rates as slow as about 2 beats a minute during deep dives, and up to about 37 at the surface. Not every animal has a heart like ours. An insect has a long tube-shaped heart and breathes through tiny tubes that carry air to every part, so the blood does not need to carry oxygen. An octopus has three hearts.
-- e.g. An elephant: about 30 beats a minute.
-- e.g. A cat: about 150 beats a minute.
-- e.g. A mouse: about 600 beats a minute.
-- e.g. A hummingbird in flight: more than 1,000 beats a minute.
+Look at the top of the heart, on the person's right side. There is a small patch of special cells there, and we call them the pacemaker, because they set the pace. Doctors call the same patch the sinoatrial node. Again and again, these cells make a tiny electrical signal, and nobody has to tell them to. The signal passes from cell to cell until it has reached the whole heart, and the heart muscle squeezes.
+
+How fast do the pacemaker cells go if nobody tells them anything? Doctors can measure this by giving a person medicines that block the signals of the nerves for a short while. In young grown-ups it comes to about 100 to 115 beats per minute. But most of those same people have only 60 to 90 when they sit quietly. So the heart is going slower than its own speed. Something must be holding it back.
+- e.g. A frog's heart kept in the right salty water, outside the frog, can go on beating for hours.
+- e.g. A transplanted heart usually beats about 90 to 110 times a minute while the person rests.
+- e.g. Heart cells growing in a dish beat by themselves, and when two of them touch, they begin to beat together.
+### The brake: why your resting heart is slower than its own speed · *defined*
+**Definition:** A nerve called the vagus nerve keeps sending signals that slow the pacemaker down while you rest.
+
+Imagine riding a bicycle with the brake pressed a little all the time. The wheel turns, but not as fast as it could. Your heart is like that when you rest. Its own speed would be about 100 beats a minute or more, and something is holding it back. That something is a nerve.
+
+A nerve is a thin cable of living cells that carries signals. This one starts at the brainstem, the lowest part of your brain, just above your neck. It goes down through your neck to your heart, and then on to your gut. It is called the vagus nerve.
+
+What does it do when it gets to the heart? At its end it lets out tiny amounts of a chemical called acetylcholine (say it a-SEE-til-KO-leen), right beside the pacemaker cells. With that chemical around them, the cells take longer to make the next signal, so the beats come further apart. And this goes on all the time while you sit, read or sleep.
+
+How do we know it's the nerve? There are two good reasons. A transplanted heart has no working vagus nerve, and it beats faster at rest than other hearts do. And when doctors give a resting person a medicine that blocks the vagus signals, the pulse goes up towards 100. The bicycle only helps with the idea of holding back, though. A brake rubs on a wheel, and the nerve touches nothing. It only lets out a chemical.
+- e.g. At rest a grown-up's heart might beat 70 times a minute, though the pacemaker alone would do about 105.
+- e.g. People who train a lot for running or swimming often have a low resting pulse. Their hearts push out more blood in each beat, so fewer beats are enough.
+- e.g. In children the brake is there too, but a child's resting pulse is usually higher than a grown-up's.
+### When you start to run, the brake comes off first · *defined*
+**Definition:** The pulse jumps up in the first seconds because the brake signals ease off. Slower signals then push it higher.
+
+You are sitting, and then you get up and run. What is the first thing that changes for your heart? You might think something has to push it. But the quickest thing is for the vagus nerve to send fewer of its slowing signals. That takes only a second or two, so the pulse jumps up almost at once.
+
+Look at the graph. Time goes along the bottom, and the height of the line shows the beats per minute. In the first 15 seconds the line climbs from 84 to 108, and that is the steepest part. A steep line means the number is changing fast. (These numbers are made up, but they are like what many children get.)
+
+After that the line still climbs, but more slowly, because now other signals are doing the work. A second set of nerves goes to the heart, and these ones speed it up, like pressing harder on the pedals. They take longer than the vagus nerve, several seconds and more. And then comes adrenaline, a chemical that travels to the heart in your blood, so it is slower still.
+
+Many people think the heart speeds up because the muscles have run out of oxygen. But the first jump comes long before that could happen. It can even come before you move, when you are only waiting for a race to start.
+
+And when you stop? The same things happen backwards. The brake comes back quickly, so the pulse falls fast in the first minute. The rest of the way down is slow, because your body is still warm and there is still some adrenaline in your blood.
+- e.g. A child with a resting pulse of 84 might have about 108 after 15 seconds of step-ups and about 140 after a minute.
+- e.g. In the first minute of rest the pulse may fall by 30 beats or more, and after that by only a few beats each minute.
+- e.g. Doctors sometimes time how fast a grown-up's pulse falls after exercise, as one clue about the heart. It's not a test for children.
+### How people found out that a nerve can slow an organ down · *defined*
+**Definition:** In 1845 the Weber brothers saw a nerve slow a frog's heart, and in 1921 Otto Loewi showed that the nerve does it with a chemical.
+
+Long ago, scientists knew that a signal along a nerve makes a muscle squeeze. So many of them thought that this is all a nerve can do: make an organ (a part of the body with its own job, like the heart) work more. In 1845 two brothers in Germany, Ernst Heinrich Weber and Eduard Weber, sent a small electric current into the vagus nerve of a frog. They saw the heart slow down, and sometimes even stop for a while. So the old idea was wrong, and a nerve can also make an organ do less.
+
+But how? Does the electricity go into the heart, or is there something else? Nobody knew for 76 years. Then in 1921, in Graz in Austria, Otto Loewi took two frog hearts and kept each one beating in salty water. He sent current into the vagus nerve of the first heart, and it slowed down. Then he took the salty water from around that heart and put it on the second heart, whose nerve he had not touched at all.
+
+The second heart slowed down too. Since only water had been moved across, there had to be something in the water. The nerve must have let out a chemical. It was later shown to be acetylcholine, which Henry Dale in England had already been studying, and the two of them shared a Nobel Prize in 1936.
+
+The frogs were killed for these experiments. Some people feel that what we learned was worth it, and others feel it was not right to do that to them. What do you think?
+- e.g. Loewi said that the idea for the two hearts came to him in a dream at night.
+- e.g. Today we know many chemicals that nerves let out. Some slow a cell down and some speed it up.
+### How you breathe: muscles make your chest bigger · *defined*
+**Definition:** You breathe in when the diaphragm and the rib muscles make the space in your chest bigger, and the air outside flows in.
+
+Do your lungs pull the air in? They can't, because lungs have no muscle that could do it. They are soft, like a sponge with millions of tiny air spaces, and they stick close to the inside of the chest. So when the chest gets bigger, the lungs are stretched bigger with it.
+
+Two sets of muscles do this. Under the lungs is the diaphragm, a wide sheet of muscle shaped like an upside-down bowl. When it tightens, it flattens and moves down, so there is more room above it. At the same time the muscles between your ribs lift the ribs up and outwards, so there is more room at the front and at the sides.
+
+But why should air come in, just because there is more room? Air is made of tiny particles that fly about and bump into everything, and all that bumping is a push. We call the push air pressure. When your chest gets bigger, the particles already inside your lungs have more room, so they are more spread out and push less. The air outside is still pushing as hard as before. So air flows in through your nose and down the windpipe (the tube from your throat to your lungs), until the two pushes are equal again.
+
+To breathe out quietly, you only have to let go. The diaphragm relaxes and goes back up into its bowl shape, the ribs come down, the stretched lungs spring back, and the air goes out. When you run, your belly muscles also help to push the air out faster.
+- e.g. Keep one hand on your belly and breathe in. The diaphragm moves down and pushes your belly outwards.
+- e.g. Most children aged 6 to 10 take about 18 to 25 breaths a minute while they sit quietly.
+- e.g. A frog has no diaphragm and no ribs that swing out. A frog fills the mouth with air and then pushes that air down into the lungs.
+### Breathing faster, breathing deeper · *defined*
+**Definition:** You can move more air in a minute by taking more breaths, by taking bigger breaths, or both.
+
+When you run, you need more air every minute. There are two ways to get it. You can take more breaths, and the number of breaths in a minute is your breathing rate. Or each breath can be bigger, and how much air one breath moves is your breath depth.
+
+Which one does your body use? If you walk fast, mostly your breaths get deeper, and you may not notice any change. If you run hard, they get deeper and also faster, both together. That's why a hard run can move many times more air in a minute than sitting does, maybe ten times more in a grown-up who trains a lot.
+
+This also means that counting breaths is not enough to know how much air is going in. Somebody could take 20 tiny breaths or 20 huge ones. In the picture, each box is one breath, and a bigger box means more air in that breath.
+- e.g. Sitting: about 20 breaths a minute, each one small.
+- e.g. Walking fast: not many more breaths, but each one is deeper.
+- e.g. Running hard: more than 40 breaths a minute, and each one is deep.
+### Two parts of your brain can run your breathing · *defined*
+**Definition:** Cells in the brainstem keep your breathing going without you, and the thinking part of the brain can take over the same muscles for a while.
+
+Your heart has its own pacemaker. Do your breathing muscles have one too? No, the diaphragm and the rib muscles tighten only when a nerve brings them a signal. So somebody has to keep sending those signals, all day and all night, and that is done by small groups of cells in your brainstem. They send a signal to breathe in, then they pause, and then they send the next one.
+
+Now say a long 'aaaaah'. To do that you breathed out slowly, much longer than you normally would. This time the signals came from a different place, the thinking part at the top of your brain. The signals from there go to the same breathing muscles. So two parts of your brain can use these muscles, and that is why you can take over whenever you want to talk, sing, blow out a candle or hold your breath. When you stop thinking about it, the brainstem goes on as before.
+
+So why not the heart? Look at where the signals can go. The thinking part of your brain has a path to your breathing muscles, just as it has one to your fingers. It has no such path to the pacemaker in your heart. You can still change your pulse, but only by doing something else, like running, slowing your breath, or thinking of something scary.
+
+Could it be useful to have it this way? Talking, singing and keeping water out all need you to control your breath. A heart has no job like that, and if you had to remember every beat, you could never go to sleep.
+- e.g. In 1991 a team in the USA, with Jeffrey Smith and Jack Feldman, found a small group of cells in the brainstem of rats who make the rhythm of breathing. Humans have a group like it too.
+- e.g. You can't forget to breathe, even when you are busy with a puzzle.
+- e.g. Singers and people who play the shehnai practise for years to control a long breath out.
+### What happens when you hold your breath? · *defined*
+**Definition:** Carbon dioxide builds up in your blood while you hold your breath, and your brainstem makes the urge to breathe stronger and stronger.
+
+Your cells use oxygen from the air to get energy out of food, and while they do that they make another gas, carbon dioxide. Normally your blood carries the carbon dioxide to your lungs and you breathe it out. But if you hold your breath, it can't get out, so it builds up in your blood.
+
+Your body keeps checking for this. Some cells in your brainstem, and others in your neck, notice when there is more carbon dioxide in the blood. Then the brainstem sends stronger and stronger signals to breathe. You feel it as an urge, a tight feeling in your chest or throat, and in the end you can't hold on any more and you take a breath. So you can take over your breathing for a while, but not for as long as you like.
+
+But what is it that you feel? It is the carbon dioxide going up, and not the oxygen going down. Your body hardly warns you when oxygen gets a little low. And this is why one thing is really dangerous. If somebody breathes fast and deep many times before holding their breath, they blow out a lot of carbon dioxide. Then the urge comes too late, and the oxygen can get so low that they faint without any warning. In water that person can drown. So never breathe fast and deep before you hold your breath, and never play breath-holding games in water.
+
+When you hold your breath after normal breathing, sitting on dry land, the urge nearly always wins before you could faint. Still, never try to fight it. When your body wants to breathe, breathe.
+- e.g. After five seconds most people feel nothing much. Later the urge starts and keeps growing.
+- e.g. A swimmer comes up for air because the urge to breathe is strong, though she may still have some oxygen left.
+- e.g. Extra carbon dioxide in the air makes people breathe harder straight away, even when there is plenty of oxygen.
+### Who is in charge? Three kinds of jobs in your body · *defined*
+**Definition:** Some jobs are automatic only, some are automatic but you can take over, and some happen only when you decide.
+
+Your body is doing hundreds of jobs right now. Who decides about them? We can sort them by asking two questions. Does this go on without me? And can I also do it, or stop it, on purpose?
+
+Some jobs go on without you and you can't order them at all. We call these automatic only. Your heartbeat is one, and digesting your lunch is another. When you walk into a dark room, the black dots in your eyes (the pupils) get wider. When you are cold you shiver, and you get goosebumps. Nobody decides any of these. Inside you they are done by muscles too, but the thinking part of your brain has no path to them, or can't start the real thing on purpose.
+
+Other jobs go on without you, and you can also step in. These are automatic, but you can take over. Breathing is the best example, and blinking is another one. And then there are the jobs that start only when you decide, like waving to a friend, picking up a pencil or choosing a word.
+
+Where does a reflex belong? A reflex is a very fast automatic reaction. When you touch a hot tava by mistake, the signal goes from your hand to your spinal cord, the thick bundle of nerves inside your backbone, and straight back to your arm muscles. So your hand comes away before your brain has felt the pain. You can move the same arm whenever you like, but that fast jerk was not decided by you, so we put it with automatic only.
+
+Is the line between these always clear? Not really. Walking starts with a decision, but then your legs go on while you talk to somebody. Scientists still argue about some jobs, so what matters is the reason you give.
+- e.g. Automatic only: heartbeat, digestion, pupils, goosebumps, shivering.
+- e.g. Automatic, but you can take over: breathing, blinking.
+- e.g. You decide: waving, pointing at a bird, choosing what to say.
+### How fast do other animals' hearts beat? · *defined*
+**Definition:** The smaller an animal is, the faster the heart usually beats.
+
+Humans are animals too, so let us put ourselves in the row with the others. An elephant's heart beats about 30 times a minute when the elephant is resting. Yours beats about 85 times, a cat's about 150 times, and a mouse's about 600 times, which is 10 beats in every second. These are rough numbers, measured in many animals, and each animal is a little different.
+
+Why should a small body need a faster heart? Think of a small cup of hot tea and a big pot of it. Which one gets cold first? The small cup, because it has a lot of outside for the little tea inside. It's the same with a small warm animal. A mouse loses heat quickly, so a mouse has to burn food quickly to stay warm, and for that the cells need a lot of oxygen, brought by the blood, all the time. Losing heat is part of the reason. Scientists are still working out the rest.
+
+The fastest and the slowest are both surprising. A hummingbird's heart can beat more than 1,000 times a minute while the bird is flying. In 2019 scientists in the USA reported what happened when they put a small heart recorder on a blue whale, the biggest animal there is. Deep under water, the whale's heart sometimes beat only 2 times in a minute, and back at the surface it went up to about 37.
+
+And not every animal has a heart like ours. An insect has a long tube for a heart, and air goes straight to all the cells through tiny air tubes, so the blood of most insects doesn't have to carry oxygen. An octopus has three hearts.
+- e.g. Elephant: about 30 beats a minute.
+- e.g. Cat: about 150 beats a minute.
+- e.g. Mouse: about 600 beats a minute, at rest.
+- e.g. Hummingbird, flying: more than 1,000 beats a minute.
+### The tap runs faster than the blood · *defined*
+**Definition:** The pulse is a wave of stretching that runs along the wall of the artery, much faster than the blood inside moves.
+
+Hold one end of a long rope, leave the other end on the floor, and flick your hand. A bump runs all the way to the far end, but the rope itself is still in your hand. Something like that happens in your arteries.
+
+When your heart squeezes, blood is pushed into the aorta, the biggest artery, and its wall bulges. That bulge makes the next bit of wall bulge, and then the next, so the stretching runs along. It goes at about 5 to 10 metres in one second, so it is at your wrist in a small part of a second. The blood itself is much slower. Even in the aorta it usually moves less than one metre in a second, and in the tiny vessels it only creeps.
+
+The rope shows how a bump can travel while the rope stays. But it isn't quite the same, because the blood does move along too, only more slowly than the bump.
+- e.g. In a stadium, people stand up and sit down one after the other, and a wave runs round the stadium, though nobody leaves their seat.
+- e.g. A doctor can feel a pulse at your ankle only a moment after the heart has squeezed.
+- e.g. Because the wave is faster in stiffer arteries, doctors can measure its speed to find out how stretchy somebody's arteries are.
+### Your pulse speeds up and slows down with your breath, and nobody agrees on why · *debated*
+If you watch a young person's heartbeats on a hospital screen, you can see something odd. While they breathe in, the beats come a little closer together, and while they breathe out, they come a little further apart. Doctors call this respiratory sinus arrhythmia. It is normal and healthy, and it is strongest in children and young grown-ups, and in slow breathing.
+
+How it happens is mostly known: the vagus nerve, the brake, lets go a little during each breath in and comes back during each breath out. But is that good for anything? On this, scientists have three main ideas, and more than one of them could be partly right.
+- e.g. Breathing slowly, about 6 breaths a minute, makes the difference biggest.
+- e.g. It usually gets smaller as people get older.
+- e.g. It's hard to feel with your fingers, but a heart monitor shows it clearly.
+- **It helps the blood meet the air:** While the lungs are full of fresh air, a few extra beats could pick up more oxygen. While they are emptying, fewer beats could save work. In 1996 Junichiro Hayano and others tested this in dogs, and the lungs did swap gases a little better when the heart followed the breath.
+- **It happens because two groups of cells are neighbours:** The cells who run breathing and the cells who send the brake signal sit close together in the brainstem and are connected. Maybe the breathing signal simply reaches the brake cells too, and this has no use of its own.
+- **It shows that the brake is working well:** Maybe the change itself does no job, but you see it clearly only when the nerves can slow the heart and let it go quickly. So it could be a sign that the control is working.
+### Cold water on the face slows the heart · *defined*
+**Definition:** When cool water touches your face, and even more when you also hold your breath, your heart slows down. This is called the dive reflex.
+
+Seals, dolphins and whales have to stay under water for a long time on one breath. When they dive, their hearts slow down a lot, so less oxygen gets used and the breath lasts longer. Humans have the same reflex, only weaker.
+
+Your face has nerves that feel the cold water. They send a signal to the brainstem, and the brainstem sends more signals down the vagus nerve, the brake. In many people the pulse drops by about a tenth or more, so somebody with 80 beats a minute might drop to about 72. It is a reflex, which means it happens without anybody deciding.
+
+Don't try this by putting your face in a bucket, a tub or a pool. A cool, damp cloth on your forehead and cheeks is enough, with your nose and mouth free.
+- e.g. A blue whale's heart was recorded at only about 2 beats a minute deep under water.
+- e.g. Some people find that washing their face with cool water calms them down, and the dive reflex may be one reason.
 
 ## Mostly agreed
-- The heart starts its own beat. Its pacemaker cells fire without any signal from the brain. *How we know:* Hearts taken out of animals and kept in salty water go on beating. Transplanted human hearts, whose nerves are cut, go on beating in their new owners.
-- The vagus nerve acts as a brake on the heart, and the brake is on whenever a person is resting. *How we know:* A transplanted heart with no vagus nerve beats faster at rest than a normal heart. Also, a drug that blocks the vagus signal speeds up the resting pulse.
-- Nerves can slow an organ as well as speed it up, and they do so by releasing chemicals. *How we know:* In 1921, Otto Loewi showed that fluid from a slowed frog heart could slow a second frog heart. The chemical was later named acetylcholine.
-- Breathing is made by the diaphragm and rib muscles, and the rhythm is set by cells in the brainstem. *How we know:* Chest measurements show the ribs swinging out. Cutting the connection between the brainstem and the breathing muscles stops breathing, and a team led by Jack Feldman located the rhythm cells in 1991.
-- The urge to breathe comes mostly from rising carbon dioxide, not from falling oxygen. *How we know:* Experiments with changed air mixtures show that extra carbon dioxide gives a strong urge to breathe, while a small fall in oxygen gives very little.
-- Pulse and breathing both rise within seconds when exercise starts, and both fall back over several minutes. *How we know:* Measurements of children and adults in exercise tests show the same pattern in every healthy person.
+- The heart starts its own beats. Cells in the pacemaker make the signal without any order from the brain. *How we know:* A heart that has been taken out of an animal and kept in the right salty water goes on beating. So does a transplanted human heart, though its nerves have been cut.
+- The vagus nerve slows the heart, and it is doing this all the time while you rest. *How we know:* A transplanted heart, which has no working vagus nerve, beats faster at rest. And when a medicine blocks the vagus signals, a resting person's pulse goes up.
+- Nerves can slow an organ down as well as speed it up, and they do it by letting out chemicals. *How we know:* In 1921 Otto Loewi took the salty water from around a slowed frog heart and put it on a second frog heart, and that one slowed down too. The chemical was later shown to be acetylcholine.
+- The diaphragm and the rib muscles do the work of breathing in, and cells in the brainstem make the rhythm. *How we know:* On X-ray films you can see the diaphragm going down and the ribs moving out. If an injury cuts the path from the brainstem to these muscles, breathing stops, and a machine has to do it. In 1991 a team in the USA found the cells who make the rhythm, in rats.
+- The urge to breathe comes mostly from carbon dioxide going up, and much less from oxygen going down. *How we know:* When people breathe air with extra carbon dioxide in a laboratory, they feel a strong urge to breathe more. When there is only a little less oxygen, they hardly notice.
+- Pulse and breathing both go up within seconds when exercise starts, and take several minutes to come all the way back. *How we know:* This has been measured again and again in children and grown-ups, on running machines and exercise cycles.
 
 ## How we found out
-**Ernst Heinrich Weber and Eduard Weber, and Otto Loewi, with later work by Henry Dale, 1845 and 1921.** For a long time, people thought a nerve could only make an organ do more. A nerve to a muscle makes it squeeze, so a nerve to the heart ought to make it beat faster. In 1845, two brothers in Germany, Ernst Heinrich Weber and Eduard Weber, tested this on frogs. They sent a small electric current into the vagus nerve, a nerve that runs to the heart. The heart did not speed up. It slowed down, and sometimes it stopped. Nobody knew how a nerve could do this. In 1921, Otto Loewi in Graz, in Austria, took two frog hearts. When he stimulated the vagus nerve of the first heart, it slowed. He then poured the salty water that had bathed the first heart onto the second heart, which had no nerve. The second heart slowed too. So the nerve had released a chemical. Loewi later said the idea came to him in a dream. The chemical was named acetylcholine.  
-*What people believed before:* Many scientists thought a nerve could only make an organ do more, and that a nerve spoke to an organ only with electricity. The Weber brothers showed a nerve could slow a heart, and Loewi showed that the slowing signal was a chemical.
+**Ernst Heinrich Weber and Eduard Weber, and Otto Loewi, with later work by Henry Dale, 1845 and 1921.** When a nerve brings a signal to a muscle in your arm, the muscle squeezes. So for a long time many scientists thought that this is all nerves can do, make a part of the body work more. A nerve that goes to the heart ought to make it beat faster, then. In 1845 two brothers in Germany, Ernst Heinrich Weber and Eduard Weber, tried it out on frogs. They sent a small electric current into the vagus nerve, which runs to the heart. The heart did not get faster. It slowed down, and sometimes it stopped for a while.
+
+But how can a nerve do that? It took 76 years until somebody found out. In 1921 Otto Loewi, in Graz in Austria, took the hearts of two frogs and kept them beating in salty water. He sent current into the vagus nerve of the first heart, and it slowed down. Then he put the salty water from around the first heart on the second heart. The second heart slowed down too, though nobody had touched a nerve there. So there had to be something in the water, a chemical that the nerve of the first heart had let out.
+
+Loewi told people later that the idea had come to him in a dream. In England, Henry Dale had already been studying such a chemical, acetylcholine, and it turned out to be the same one. In 1936 Dale and Loewi shared a Nobel Prize.  
+*What people believed before:* A nerve can only make an organ work more, never less. And the only thing a nerve sends to an organ is electricity.
 
 ## Challenging perspectives
-- **Your heart speeds up only after your muscles run low on oxygen.** (Many people, and some old textbooks.; *rejected*)  
-  For: Oxygen and carbon dioxide levels do matter, and they take over the steady control of pulse a little later in exercise.  
-  Against: The pulse rises within the first few seconds, long before muscles run low. In some people it even rises before they move, while they wait for a race to begin. The first jump is the brake easing off.
+- **Your heart speeds up only after your muscles have run low on oxygen.** (Many people, and some old textbooks.; *rejected*)  
+  For: Oxygen and carbon dioxide do matter. When you keep going for longer, they help to set how fast the heart beats.  
+  Against: The pulse goes up in the first few seconds, long before the muscles run low. In some people it goes up even before they move, while they wait for a race to start. That first jump is the brake easing off.
 - **The heart never rests.** (A common saying.; *rejected*)  
-  For: The heart beats from before birth to the end of life without a long break.  
-  Against: Between every beat, the heart muscle relaxes. At rest, a little more than half of each beat's time is spent relaxed. This pause is also when the heart's own blood vessels fill with blood to feed it.
-- **Some yogis can stop their hearts at will.** (Popular stories, and some early reports.; *rejected*)  
-  For: Some practised people can lower their pulse and breathing a great deal.  
-  Against: In 1961, Wenger, Bagchi and Anand tested yogis in India with heart-recording machines. They found that people could slow their pulse and make it hard to feel by tightening chest muscles and holding their breath, but the machine still showed the heart's own signals.
-- **You cannot change your heartbeat by thinking, because it is automatic.** (Some textbooks.; *debated*)  
-  For: You cannot stop your heart, or make it beat a set number of times, by simply deciding.  
-  Against: Slow breathing, a scary thought, a calm one, and the start of a race all change the pulse. You steer it by other routes, not by command.
+  For: The heart goes on beating from before birth until the end of life, without a long break.  
+  Against: The heart muscle lets go after every squeeze. When you sit quietly, it is letting go for a little more than half of each beat, and that is when most of the blood that feeds the heart muscle flows in.
+- **Some yogis can stop their hearts whenever they want.** (Popular stories, and some early reports.; *rejected*)  
+  For: Some people who have practised for many years can make their pulse and their breathing very slow.  
+  Against: In 1961 M. A. Wenger, B. K. Bagchi and B. K. Anand tested yogis in India with machines that record the heart. When some of them tightened their chest muscles and held their breath, the pulse at the wrist became too weak to feel. But the machine still showed the heart beating.
+- **You can't change your heartbeat by thinking, because it is automatic.** (Some textbooks.; *debated*)  
+  For: You can't stop your heart, or tell it to beat exactly 60 times, just by deciding.  
+  Against: But a scary thought, a calm thought, slow breathing, or waiting for a race can all change the pulse. So thinking does reach the heart, only not as an order. People disagree about whether we should call that control.
 - **A lower resting pulse always means a healthier person.** (Many fitness websites.; *debated*)  
-  For: Athletes often have low resting pulses, because a trained heart pushes out more blood with each beat.  
-  Against: Children normally have higher resting pulses than grown-ups. A very low pulse can also come from illness or some medicines. The number is only a clue, and a doctor looks at more than one.
+  For: People who train a lot often have a low resting pulse, because their hearts push out more blood with each beat.  
+  Against: Healthy children have a higher pulse than grown-ups, and healthy people differ a lot from each other. A very low pulse can also come from an illness or a medicine. So one number can't tell you who is healthy, and a doctor looks at many things together.
 
 ## Roots
-We have counted pulses and measured breaths. The heart keeps its own beat, and breathing is a job we can take over for a while. Now we ask what these two facts tell us about who we are and what a body is.
+You have counted pulses and measured breaths. Your heart keeps its own beat, and your breathing is something you can take over for a while. What does that tell you about your body, and about who you are?
 
-**Deep truth.** Left alone, a heart beats more than 100 times a minute. A steady signal along a nerve from your brain slows it. When the heart speeds up, the first thing that happens is that this slowing signal eases off. Only after that do other signals push it faster.  
-*Habit it breaks:* We think of rest as the plain, natural state, and effort as something added on top. For the heart, it is the other way round. A resting heart is a heart being held back, and speeding up begins by taking something away.  
-*Evidence:* In the Pulse Timeline test, most of the rise in pulse came in the first 15 seconds, long before the muscles ran short of oxygen. A transplanted heart, with its nerves cut, beats faster at rest than a normal heart. In 1921, Otto Loewi showed that fluid from a frog heart slowed by the vagus nerve could slow a second frog heart.
+**Deep truth.** On its own, a heart beats about 100 times a minute or more. While you rest, signals along a nerve from your brain keep it slower. When you start to move, the first thing that happens is that these slowing signals ease off. Only after that do other signals push the heart faster.  
+*Habit it breaks:* We usually think that resting is what a body does when nothing is going on, and that running is something extra that gets added. For the heart it starts differently. While you rest, your body is busy holding the heart back, and when you start to run, it first lets go.  
+*Evidence:* In many children most of the rise in the Pulse Timeline test comes in the first 15 seconds, long before the muscles could run short of oxygen. A transplanted heart, whose nerves are cut, beats faster at rest than other hearts do. And in 1921 Otto Loewi showed that the nerve slows the heart with a chemical that can slow even a second heart.
 
-- *who am i:* The signal that holds your heart back is made by your own body without you asking. So the 'you' that is your whole body includes a great deal that you never decide.
-- *what is life:* A living heart makes its own rhythm. Taken out of a frog and put in the right salty water, the heart goes on beating. Having a steady rhythm of its own is part of what it means to be alive.
-- *what is this world:* Heartbeats, breaths, days and tides are all rhythms. Living bodies keep their own time, and keep it in step with the world around them.
+- *who am i:* Your own body makes the signal that holds your heart back, and it never asks you about it. So there is a lot going on in you that you don't decide. Is that still you? If 'you' means your whole body, then yes.
+- *what is life:* A heart makes its own rhythm. Even taken out of a frog and kept in salty water, the heart goes on beating for hours. Living beings do many things like this from the inside, without being pushed from outside.
+- *what is this world:* Your heartbeat and your breath come again and again, and so do day and night, the tides and the seasons. Living bodies have rhythms of their own, and many of them keep in step with the day and the night outside.
 
-Your heart is made of billions of cells, and each one can beat alone. In the pacemaker, cells that touch fall into one shared rhythm, and the whole heart beats as one. A nerve from the brain then adjusts that single beat, and the lungs next door keep a rhythm that is linked to it. So many cells become one beat, and a nerve from outside the heart steers that one beat. In this way a body is one thing that is made of many parts working together.
+Your heart is made of billions of cells, and many of them can beat alone. But when they touch, they pass the signal on to each other, and they all beat together as one heart. A nerve from the brain makes that one beat slower or faster, and it also changes a little with each breath. So nothing in your chest works by itself. The heart, the lungs and the brain answer each other all day, and together they are you.
 
-- **Katha Upanishad 2.2.5:** “न प्राणेन नापानेन मर्त्यो जीवति कश्चन / इतरेण तु जीवन्ति यस्मिन्नेतावुपाश्रितौ” No mortal lives by the in-breath or the out-breath alone. They live by something else, on which both of these depend. (In this lesson, the rhythm of breath comes from cells in the brainstem, and both the in-breath and the out-breath depend on them. The old verse also says that something other than the breath itself keeps a being alive. Both breaths depend on that something.)
-- **Bhagavad Gita 4.29:** “अपाने जुह्वति प्राण प्राणेऽपानं तथाऽपरे। / प्राणापानगती रुद्ध्वा प्राणायामपरायणाः।।” Some people offer the in-breath into the out-breath, and the out-breath into the in-breath, and so hold the course of both. This practice is called pranayama. (Breathing is the one automatic job we can steer, and many traditions noticed that long ago. Today, science studies the same practice when it measures how a longer breath out calms the pulse.)
-- **Thich Nhat Hanh, Peace Is Every Step, 1991:** Breathing in, I calm my body. Breathing out, I smile. (A longer breath out is one of the few ways that we can influence the brake on the heart. The tests in this lesson let you see for yourself that this can work.)
-- Science (settled): Heart cells grown alone in a dish each beat at their own pace. When they touch, they fall into one shared rhythm.
-- Science (open): Nobody knows yet how the thinking part of the brain takes over an automatic rhythm, or what makes a choice feel like your own.
-- Other view, Most neuroscientists, and the old Indian Charvaka school: The pacemaker, the brake and the choice to hold a breath are all signals between cells. There is no separate 'you' outside the body who steers it. The feeling of being the one who chooses is itself something the brain makes. This is an honest view, and many careful people hold it.
-- Practice, A longer breath out (3 min): Sit comfortably and find your pulse with two fingers. Breathe in through your nose for four counts. Breathe out slowly for six counts. Do this five times. Notice whether your pulse feels any different. Then notice who is breathing, you or your body.
-- Ask: When you hold your breath, one part of you holds it, and another part of you makes you gasp. Are both of those parts you?
-- Ask: If the brake on your heart is on even while you sleep, is that something you do, or something that is done to you?
-- Ask: Do heart cells that fall into the same beat when they touch know about each other? How would you find out?
+- **Katha Upanishad 2.2.5:** “न प्राणेन नापानेन मर्त्यो जीवति कश्चन / इतरेण तु जीवन्ति यस्मिन्नेतावुपाश्रितौ” No mortal lives by the in-breath or the out-breath alone. They live by something else, on which both of these depend. (In this lesson you read that the breath in and the breath out both depend on something else, the cells in your brainstem. The verse also says that both breaths depend on something other than themselves. It doesn't mean cells, though. It is talking about the Self, which the Upanishad says is there in every being.)
+- **Bhagavad Gita 4.29:** “अपाने जुह्वति प्राणं प्राणेऽपानं तथाऽपरे। / प्राणापानगती रुद्ध्वा प्राणायामपरायणाः।।” Some people offer the in-breath into the out-breath, and the out-breath into the in-breath, and so hold the course of both. This practice is called pranayama. (Breathing is the one big job in your body that runs by itself and that you can also steer. People in India noticed this very long ago and made a practice of it. Today scientists measure what happens to the pulse when somebody makes the breath out longer.)
+- **Thich Nhat Hanh, Peace Is Every Step, 1991:** Breathing in, I calm my body. Breathing out, I smile. (When you breathe out slowly, the brake on your heart can work a little harder. You can test this yourself, with two fingers on your wrist.)
+- Science (settled): Heart cells growing alone in a dish each beat at their own speed. When they touch, they begin to beat together.
+- Science (open): Nobody knows yet how the thinking part of the brain takes over a rhythm that runs by itself, or why a choice feels like your own.
+- Other view, Many brain scientists today, and the old Indian Charvaka school: Everything here is done by cells: the beat, the brake, and also your decision to hold your breath. There is no 'you' apart from the body who does the steering. The feeling that somebody inside is choosing is made by the brain too. Many people who have thought hard about it see it this way.
+- Practice, A longer breath out (3 min): Sit comfortably and find your pulse with two fingers. Breathe in through your nose while you count to four. Breathe out slowly while you count to six. Do this five times. Does your pulse feel different? And who is breathing now, you or your body?
+- Ask: When you hold your breath, one part of you holds it, and another part makes you breathe in the end. Are both of them you?
+- Ask: The brake on your heart is on even while you sleep. Is that something you do, or something that happens to you?
+- Ask: Heart cells begin to beat together when they touch. Do you think they notice each other? How could somebody find out?
 
 ## Deep and big questions
-- *deep:* Left alone, your heart would beat about 100 times a minute, but it beats about 85 times. Something holds it back all your life. Who or what decides how hard to hold the brake? (hint: Think about which parts of the body measure things, and which parts send signals.)
-- *big:* When you hold your breath, one part of you decides to hold it. At the end, a different part of you forces you to gasp. Are both of them you? (hint: Think about which one of you decided, and which one did not.)
-- *deep:* Suppose you had to remember to make every heartbeat yourself. What would sleeping be like? What does an automatic heart let you do instead? (hint: Think about what your attention is free to do because the heart looks after itself.)
-- *big:* A hummingbird's heart beats over 1,000 times a minute. A blue whale's heart sometimes beats only 2 times a minute. Does time pass at a different speed for each of them? (hint: Some scientists have noticed that many mammals have a similar number of heartbeats in a lifetime. This idea is debated, and some animals break the pattern.)
-- *deep:* The pulse in your wrist is a wave, not the blood itself. What else do we feel as a thing, when it is really a wave passing through something else? (hint: Think of a sound, a Mexican wave in a stadium or a ripple on a pond.)
-- *big:* A frog's heart on a laboratory dish goes on beating. Is that heart alive, or is only the frog alive? Where does one living thing stop and the next begin? (hint: Think about the heart cells in a dish that fall into the same rhythm as they touch.)
-- *big:* Fear speeds up your pulse before you have decided to be afraid. Do feelings begin in the body and reach the mind, or begin in the mind and reach the body? (hint: William James thought the body came first, and Walter Cannon thought both came together. Scientists still argue.)
-- *big:* Every creature has its own clock for its heart and its breath. If a mouse and a whale could compare their worlds, what would each one find strange? (hint: Think about what it is like to live where one heartbeat lasts a tenth of a second, or half a minute.)
+- *deep:* On its own, your heart would beat about 100 times a minute or more, but while you rest it beats only about 85 times. Something is holding it back all your life. Who or what decides how hard to hold? (hint: Which parts of your body notice what is going on, and which parts send the signals?)
+- *big:* When you hold your breath, one part of you decides to hold it. In the end another part of you makes you breathe. Are both of them you? (hint: Which of the two decided something, and which one didn't have to?)
+- *deep:* Suppose you had to remember to make every heartbeat yourself. What would your day be like, and your night? What can you do because you don't have to think about it? (hint: What are you thinking about right now? Could you, if you were also counting beats?)
+- *big:* A flying hummingbird's heart can beat more than 1,000 times a minute, and a diving blue whale's sometimes only 2 times. Do you think a minute feels equally long to both of them? (hint: Many mammals have a roughly similar number of heartbeats in a life, whether the life is short or long. People argue about what that means, and some animals don't fit.)
+- *deep:* The pulse in your wrist is a wave, and not the blood from that beat arriving. What else do we feel, hear or see that is really a wave going through something? (hint: Think of a sound coming through the air, or of a ripple on a pond with a leaf floating on it.)
+- *big:* A frog's heart in a dish goes on beating for hours. Is that heart alive? Or was it only the frog who was alive? Where does one living being stop and the next one begin? (hint: Single heart cells in a dish beat too, and when they touch they begin to beat together.)
+- *big:* When you get a fright, your pulse jumps before you have thought about it. Does a feeling begin in your body, and then your mind notices? Or does it begin in your mind, and then your body follows? (hint: The psychologist William James thought the body comes first. The scientist Walter Cannon thought both start together. People still argue about it.)
+- *big:* A mouse's heart beats ten times in a second, and a diving whale's heart can wait half a minute for the next beat. If a mouse and a whale could tell each other about their day, what would surprise each of them? (hint: Think about how much can happen between one heartbeat and the next.)
 
 ## Story: Before the First Stroke
-*A made-up story. The girls, the boat and the regatta are imagined, though snake-boat and small-boat races on the lakes near Alappuzha at Onam are real. The science is real: a pulse can rise in someone who is waiting for a race to start, and a pulse falls quickly in the first minute after hard exercise.*
+*A made-up story. Anju, Revathi, the boat and the race are imagined, though boat races are really held on the lakes near Alappuzha around Onam. The science is real: a pulse can go up in somebody who is only waiting for a race to start, and it falls quickly in the first minute after hard exercise.*
 
-Anju was nine, and she was the only person in the boat shed who was not rowing. She sat on an upturned bucket with a stopwatch in one hand and a notebook on her knee. Sheela Miss had set the class a task for Onam week. Count the pulse of five people, and write down what you notice.
+Anju was nine, and everybody in the boat shed was busy except her. She sat on an upturned bucket with a stopwatch in one hand and a notebook on her knee. Her teacher, Sheela Miss, had given the class some work for Onam week: count people's pulses, and write down what you notice.
 
-Outside, the lake lay flat and bright. In two hours, her cousin Revathi's team would race in the Onam regatta at Punnamada. Twelve girls would row a long, slim boat painted banana yellow, and Manu would beat the drum to give them the rhythm. Revathi sat at the back and steered. She was eighteen, with a loud laugh and arms like coconut-tree trunks.
+Outside, the lake was flat and bright. In two hours her cousin Revathi's team would race there. Six girls would row a long, thin yellow boat, with Revathi at the back, where she could steer as well. Manu would follow in the little support boat and beat a drum, so that everybody rowed together. Revathi was eighteen, and she had a loud laugh and very strong arms.
 
-Last year the yellow boat had led for the first minute. Then it had faded, and it had finished fourth. Nobody on the team knew why. Revathi said it was the water. Manu said it was the wind. Ammamma said it was because they had skipped breakfast.
+Last year the yellow boat had been in front for the first minute, and then it had got slower and slower and finished fourth. Nobody on the team knew why. Revathi said it was the water. Manu said it was the wind. Ammamma said it was because they hadn't eaten breakfast.
 
-'Count mine first,' said Revathi, holding out her wrist. 'It will be boring. I am never nervous.'
+'Count mine first,' said Revathi, holding out her wrist. 'It'll be boring. I'm never nervous.'
 
-Anju laid two fingers where Sheela Miss had shown her. She felt the small tap, tap, tap. She watched the stopwatch and counted. 'Twenty,' she said. 'Times four. Eighty.'
+Anju put two fingers where Sheela Miss had shown her, and felt the small tap, tap, tap. She watched the stopwatch and counted for fifteen seconds. 'Twenty,' she said. 'Times four. Eighty.'
 
-'You see? Boring,' said Revathi, and she went back to oiling her oar.
+'See? Boring,' said Revathi, and went back to oiling her oar.
 
-Anju wrote it down. 80, in the shed, sitting.
+Anju wrote it down: 80, in the shed, sitting.
 
-An hour later, the boats were drifting into line on the lake. Anju had been allowed into the little support boat, and Uncle Babu steered it close to the yellow stern, where Revathi sat very straight, staring at the water ahead. The starter stood on a launch with a flag. Nobody spoke.
+Two hours later the boats were moving into a line on the lake. Anju was allowed to sit in the support boat with Manu and his drum, and Uncle Babu steered it close to the back of the yellow boat, where Revathi sat very straight, staring at the water in front. A man stood in another boat with a flag. Nobody spoke.
 
-'Revathi chechi,' whispered Anju. 'Please. For school. Give me your wrist.'
+'Revathi chechi,' whispered Anju. 'Please. It's for school. Give me your wrist.'
 
-Revathi sighed and held it out without looking. Anju found the tap. It was quick and hard, like a bird knocking on a window. She counted for fifteen seconds. 'Thirty-three,' she said. 'Times four.' She stopped. 'One hundred and thirty-two.'
+Revathi sighed and held it out without looking. Anju found the tap, and it was quick and hard. She counted for fifteen seconds. 'Thirty-three,' she said. 'Times four.' She stopped. 'One hundred and thirty-two.'
 
-'Nonsense,' said Revathi. 'You counted it wrong. I am sitting still. Nothing has happened yet.'
+'Nonsense,' said Revathi. 'You counted wrong. I'm sitting still. Nothing has happened yet.'
 
-'Nothing has happened,' said Anju, 'and it is one hundred and thirty-two.'
+'I know nothing has happened,' said Anju, 'and it's still one hundred and thirty-two.'
 
-Then the flag dropped. The drum began and the oars bit the water. The yellow boat leapt forward and led for a while, and then, a minute later, it began to fade. Anju watched from the support boat with a lump in her throat. The yellow boat finished fourth, again.
+Then the flag dropped, the drum began and the oars hit the water. The yellow boat shot forward and was in front for a while, and a minute later it began to slow down, just like last year. Anju watched from the support boat and felt like crying. They finished fourth again, which was only just enough to get them into the final.
 
-When it was over, the rowers lay across their oars, gasping. Anju climbed onto the yellow boat and did what she had promised Sheela Miss. She counted Revathi's pulse in four short spells, one straight after the other, each for fifteen seconds. Forty-four. Thirty-eight. Thirty-four. Thirty-one. She wrote down the numbers and did the sums, and her pencil stopped on the page.
+When it was over, the girls lay across their oars, gasping. Uncle Babu brought the support boat close, and Anju reached over and took Revathi's wrist. She counted four times, one straight after the other, each time for fifteen seconds. Forty-four. Thirty-eight. Thirty-four. Thirty-one. She wrote down the numbers and multiplied them, and then she sat looking at the page.
 
-That afternoon, in the boat shed, she showed the notebook to Revathi. 'Eighty in the shed. One hundred and thirty-two at the start line, before anyone had moved. Then one hundred and seventy-six, one hundred and fifty-two, one hundred and thirty-six, one hundred and twenty-four.'
+That afternoon, in the boat shed, she showed the notebook to Revathi. 'You had eighty in the shed. At the start line you had one hundred and thirty-two, before anyone had moved. After the race it was one hundred and seventy-six, then one hundred and fifty-two, one hundred and thirty-six, one hundred and twenty-four.'
 
 Revathi read the page twice. 'Before we moved?' she said. 'My heart was racing before the flag?'
 
-'Sheela Miss says the body gets ready before you do anything,' said Anju. 'I think it was not boring. I think it was the opposite.'
+'Sheela Miss says the body gets ready before you do anything,' said Anju. 'So maybe you were a little bit nervous.'
 
-Revathi was quiet for a long time. Then she looked up, and Anju saw her face change. 'Anju. At the start, we pull to the beat in our chests, don't we? Not to Manu's drum. The beat in my chest was one hundred and thirty-two. Manu's drum is slower. We go off too fast, like a pot boiling over, and by the time we are halfway there is nothing left.'
+Revathi didn't say anything for a long time. 'Anju,' she said at last, 'at the start, I think we aren't rowing to Manu's drum at all. We feel our hearts going fast, so we row fast. The drum is slower than that, and we don't even hear it. So we use up everything in the first minute, and by halfway we have nothing left.'
 
-'So?' said Anju.
+'So what will you do?' said Anju.
 
-'So tomorrow,' said Revathi, 'for the first twenty strokes, Manu will beat the drum slower than feels right. And every rower will breathe out slowly on each stroke. We will row to the drum and not to our hearts.'
+'Tomorrow,' said Revathi, 'for the first twenty strokes, Manu will beat the drum slower than feels right, and everyone will breathe out slowly on each stroke. We'll listen to the drum and not to our chests.'
 
-The final was the next morning. Anju stood on the wooden jetty at the finish, with her notebook pressed to her chest. When the flag dropped, the yellow boat started so slowly that people on the bank laughed. The other boats shot past it. But the yellow boat kept the same steady beat, stroke after stroke. At the halfway buoy, the other boats began to slow. The yellow boat did not. It crept past one boat, then another, then another.
+The final was the next morning. Anju stood on the wooden jetty at the finish and held her notebook against her chest. When the flag dropped, the yellow boat started so slowly that some people on the bank laughed, and the other boats went ahead. But the girls kept the same steady beat, stroke after stroke. At the halfway mark the other boats began to slow down, and the yellow boat didn't. It passed one of them, and then another.
 
-It came second, by half a boat length, and it was the best finish in five years. Revathi lay back in the stern with her hand over her heart, laughing so hard she could not speak.
+They came second, half a boat behind the winners, and it was the best they had done in five years. Revathi lay back with her hand over her heart, laughing so much that she couldn't speak.
 
-That night, Anju opened her notebook to a clean page. She wrote the title in big letters: THE BODY STARTS THE RACE BEFORE YOU DO. Then she wrote underneath, in small letters: But you can still choose the beat.
+That night Anju opened her notebook to a clean page and wrote in big letters: THE BODY STARTS THE RACE BEFORE YOU DO. Under that, in small letters, she wrote: but you can still choose how fast you row.
 
-**For the parent:** Revathi's heart had started the race before she had moved a single muscle.
+**For the parent:** Revathi's heart had started racing before she had rowed a single stroke.
 
-- Ask: Why might a body get ready for something before the thing has started? What could be the use of that?
-- Ask: How could you test whether your own pulse rises before you do something important, such as a race or a test?
-- Ask: If you row to the beat in your chest, what can go wrong? How could a drum or a slow breath help?
+- Ask: Why might a body get ready for something before it has started? What could that be good for?
+- Ask: How could you find out whether your own pulse goes up before something important, like a race or a test?
+- Ask: Revathi thinks the girls rowed to the beat in their chests. How did that cause trouble, and why did the drum and the slow breathing help?
 
 ## Games
 ### g1 · Who Is in Charge? A card game about body jobs (20 min)
-- **rules:** Each card names one job your body does. Decide who is in charge of that job.; There are three kinds. Automatic only means you cannot decide it. Automatic, but I can take over means it runs by itself, and you can also do it on purpose. I decide means you choose it.; Each player has three tokens, one of each kind. On your own, say your answer out loud instead.; The reader reads only the front of a card. Everyone puts one token face down, then turns it over together.; The reader reads the back. Each player with the right kind scores one point. If nobody is right, talk about why.; The next reader sits to the left. When all the cards are read, the player with the most points wins. On your own, count how many you got right, and try to beat that number another day.
-- **Printable cards: 24 two-sided cards: a body job on the front, and who is in charge on the back:** Your heart squeezes about once every second. (back: Automatic only. The pacemaker in your heart starts each beat by itself. You can change your pulse by other routes, but you cannot decide a single beat.); Breathing in and out. (back: Automatic, but you can take over. The brainstem breathes for you in your sleep. You can also hold your breath, sigh or sing.); Blinking your eyes. (back: Automatic, but you can take over. You blink about 15 times a minute without thinking. You can also hold your eyes open or blink on purpose.); Swallowing a spoonful of curd rice. (back: Automatic, but you can take over. You decide to start. Then muscles in your throat carry on by themselves.); Digesting your lunch. (back: Automatic only. Your gut squeezes the food along without one decision from you.); Your pupils getting smaller in bright sunlight. (back: Automatic only. Tiny muscles in your eyes react to light in a fraction of a second.); Sweating after you run in the heat. (back: Automatic only. Your skin sweats to let heat out, and you cannot order it to stop.); Walking to the door. (back: You decide. You choose to go, and your legs then run on a kind of autopilot. You can stop at any moment.); Goosebumps on a cold morning. (back: Automatic only. Tiny muscles at the base of each hair tighten, and you cannot order them to.); Hiccups. (back: Automatic only. Your diaphragm gives a sudden jerk. You cannot start hiccups on purpose.); Yawning. (back: Automatic, but you can take over. A yawn comes by itself, though you can fake one or hold one back.); Your mouth watering at the smell of hot pakoras. (back: Automatic only. Your spit glands react to a smell, and nobody has to decide.); Waving your hand at a friend. (back: You decide. A signal goes from your brain along a nerve to the arm muscles on your command.); Your leg kicking when a doctor taps just below the knee. (back: Automatic only. This is a reflex, and the signal turns round in your spinal cord.); Laughing. (back: Automatic, but you can take over. A real laugh bursts out on its own, and you can also laugh on purpose.); Shivering when you are cold. (back: Automatic only. Muscles shake to make heat, and you cannot order them to start or stop.); Chewing a piece of roti. (back: Automatic, but you can take over. You can chew on purpose, and you also chew without thinking about it.); Your tummy rumbling. (back: Automatic only. Gas and liquid moving in your gut make the sound. The gut moves by itself.); Pulling your hand off a hot tava. (back: Automatic only. A reflex pulls your hand back before the pain message reaches your brain.); Reading a story out loud. (back: You decide. You choose the words. Your breathing quietly adjusts itself to the sentences.); More blood flowing to your leg muscles when you run. (back: Automatic only. Blood vessels widen and the heart speeds up without any decision.); Your kidneys cleaning your blood. (back: Automatic only. Your kidneys filter your blood all day and all night.); Jumping when there is a sudden loud bang. (back: Automatic only. This startle reflex starts in the brainstem faster than a thought.); Choosing to hold your breath for ten seconds. (back: You decide. You chose it. After a while, your body pushes you to breathe again, so you cannot hold it for ever.)
-- **Printable tokens: 12 tokens: four of each of three kinds:** Automatic only; Automatic only; Automatic only; Automatic only; Automatic, but I can take over; Automatic, but I can take over; Automatic, but I can take over; Automatic, but I can take over; I decide; I decide; I decide; I decide
+- **rules:** Each card names one job that a body does. You have to work out who is in charge of that job.; There are three answers. 'Automatic only' means the job runs by itself and you can't order it. 'Automatic, but I can take over' means it runs by itself, and you can also do it or stop it on purpose. 'I decide' means it happens only when you choose to do it.; Every player holds three tokens, one for each answer. If you play alone, say your answer out loud.; One player is the reader. The reader lays the top card on the table, front side up, so that nobody can see the back, and reads it out. Everyone, the reader too, chooses a token and puts it down with the writing hidden. Then you all turn your tokens over together.; The reader turns the card and reads the back. Everyone who put down the right token gets one point. If nobody was right, talk about why, and nobody gets a point.; Then the player on the left is the reader. When all 24 cards have been read, the player with the most points wins. If you play alone, count how many you got right and try to get more another day.
+- **Printable cards: 24 two-sided cards: a body job on the front, and who is in charge on the back:** Your heart squeezing, a little more than once every second. (back: Automatic only. A patch of cells in your heart starts every beat. You can make your pulse faster by running, but you can't order a beat.) [picture]; Breathing in and out. (back: Automatic, but you can take over. Your brainstem keeps you breathing while you sleep, and you can also hold your breath, sigh or sing.) [picture]; Blinking your eyes. (back: Automatic, but you can take over. You blink about 15 times a minute without noticing. You can also blink on purpose, or keep your eyes open for a while.) [picture]; Swallowing a spoonful of curd rice. (back: Automatic, but you can take over. You decide when to start swallowing, and then muscles in your throat and food pipe carry the food down by themselves. You also swallow spit all day without noticing.) [picture]; Digesting your lunch. (back: Automatic only. Your gut squeezes the food along and breaks it up, and you can't tell it to hurry.) [picture]; Your pupils getting smaller in bright sunlight. (back: Automatic only. Tiny muscles in your eyes make the pupils smaller when there is a lot of light.) [picture]; Sweating after you run in the heat. (back: Automatic only. Sweat cools your skin as it dries. You can't order your skin to start or to stop.) [picture]; Walking to the door. (back: You decide. You choose to go, and you can stop whenever you like. (Once you are walking, your legs need very little thinking, so somebody may argue for 'I can take over'.)) [picture]; Goosebumps on a cold morning. (back: Automatic only. A tiny muscle at the bottom of each hair tightens and pulls the hair up. Hardly anyone can do it on purpose.) [picture]; Hiccups. (back: Automatic only. Your diaphragm gives a sudden jerk. You can pretend, but you can't start real hiccups by deciding.) [picture]; Yawning. (back: Automatic, but you can take over. A yawn comes by itself, and you can also do a pretend one or keep one in.) [picture]; Your mouth watering at the smell of hot pakoras. (back: Automatic only. When you smell food, the glands in your mouth make more spit, and nobody has to decide.); Waving your hand at a friend. (back: You decide. The thinking part of your brain sends a signal along nerves to your arm muscles.) [picture]; Your leg kicking when a doctor taps just below the knee. (back: Automatic only. This is a reflex. The signal goes to your spinal cord and straight back to the leg, without waiting for the brain.); Laughing. (back: Automatic, but you can take over. A real laugh bursts out by itself, and you can also laugh on purpose, though people can often hear the difference.) [picture]; Shivering when you are cold. (back: Automatic only. Your muscles shake to make heat. You can shake your arms on purpose, but that isn't real shivering.) [picture]; Chewing a piece of roti. (back: Automatic, but you can take over. You can chew slowly on purpose, and you also go on chewing while you think about something else.) [picture]; Your tummy rumbling. (back: Automatic only. Gas and liquid are being pushed along inside your gut, and that makes the sound.) [picture]; Pulling your hand off a hot tava. (back: Automatic only. This is a reflex, and it pulls your hand away before you feel the pain. (You can also move your hand on purpose, but that is slower.)) [picture]; Reading a story out loud. (back: You decide. You choose to read, and your breathing fits itself to the sentences without you thinking about it.) [picture]; More blood flowing to your leg muscles when you run. (back: Automatic only. The blood vessels in your legs get wider and your heart beats faster, and nobody asks you.); Your kidneys cleaning your blood. (back: Automatic only. Your kidneys clean your blood all day and all night.) [picture]; Jumping when there is a sudden loud bang. (back: Automatic only. This is called the startle reflex. It starts in your brainstem, before you have had time to think.) [picture]; Choosing to hold your breath for ten seconds. (back: You decide. You chose to hold it. But after a while your brainstem makes you breathe, so you can't hold it for ever.) [picture]
+- **Printable tokens: 12 tokens, enough for 4 players: each player gets one of each kind:** Automatic only; Automatic only; Automatic only; Automatic only; Automatic, but I can take over; Automatic, but I can take over; Automatic, but I can take over; Automatic, but I can take over; I decide; I decide; I decide; I decide
 - **s1 (3 min)**  
-  *Parent does:* Cut out the 24 cards and the 12 tokens. Shuffle the cards into a pile, face down. Give each player one token of each kind.  
-  *Parent says:* We will sort the jobs your body does. For each job, we decide who is in charge. Take one token of each kind.  
-  *Child mode:* Cut out the cards and tokens. Shuffle the cards. Take one token of each kind.
-  - Note: Cutting 36 pieces takes a while. A grown-up can cut, or the child can use blunt-ended scissors with an adult beside them. If you have no printer, copy each card onto a scrap of paper, and use any three small things, such as a coin, a pebble and a bottle cap, as the three tokens. Up to 4 players can share one set, and they take turns as the reader.
+  *Parent does:* Cut out the 24 cards and the 12 tokens. Shuffle the cards and put them in a pile with the fronts facing down, so nobody can read them yet. Give each player one token of each kind.  
+  *Parent says:* We're going to find out who is in charge of the jobs in your body. First we cut out the cards, and everyone takes one token of each kind.  
+  *Child mode:* Cut out the 24 cards and the 12 tokens. Shuffle the cards and put them in a pile, so that nobody can read the top one yet. Then take three tokens, one of each kind: 'Automatic only', 'Automatic, but I can take over' and 'I decide'.
+  - Note: There are 36 pieces to cut, so share the cutting, and let the child use blunt-ended scissors with you beside them. No printer? Write each card on a piece of paper. Any three small things, such as a coin, a button and a bottle cap, can be the tokens, as long as everyone agrees what each one means. One set is enough for 4 players.
 - **s2 (3 min)**  
-  *Parent does:* Read the three kinds of token aloud. Then read one practice card together, and ask the child to explain the choice before turning it over.  
-  *Parent says:* Automatic only means you cannot decide it. Automatic, but I can take over means it runs by itself, and you can also do it on purpose. I decide means you choose it. Let us try one card together.  
-  *Child mode:* Read the three kinds. Try one card together. Say why you chose your token.
-  - Ask: Which kind do you think breathing is, and why? (good: Automatic, because I breathe asleep.; Automatic but I can take over, because I can hold my breath.; Both, because it works by itself and I can also change it.)
-  - Note: Do not explain the card first. Any choice with a reason is a good start. Breathing is the central example of the game.
+  *Parent does:* Read the three kinds of token aloud. Then lay one card on the table and ask the child which token fits and why, before you turn the card over.  
+  *Parent says:* Let's see what the three tokens mean, and then try one card for practice.  
+  *Know this first:* Each token is one answer to the question: who is in charge of this job? 'Automatic only' means the job runs by itself and you can't order it. 'Automatic, but I can take over' means it runs by itself, and you can also do it or stop it on purpose. 'I decide' means it happens only when you choose to do it.  
+  *Child mode:* Lay one card on the table and read only the front. Who is in charge of that job? Choose a token and say why you chose it. Then turn the card over and read the back.
+  - Ask: Which token did you choose, and what made you choose it? (good: I tried to do it on purpose, and I could.; I do it even when I'm asleep.; I can't make it happen, whatever I try.)
+  - Note: Don't explain the card first. Any choice with a reason is a good start. A useful way to test it: can you do this job right now, on purpose? And does it still happen when you are asleep?
 - **s3 (10 min)**  
-  *Parent does:* Play the cards one at a time. The reader reads the front, everyone puts a token down, and the reader reads the back. A right token scores one point.  
-  *Parent says:* Read the front only. Put your token down face down. Turn them over together. Then I will read the back.  
-  *Child mode:* Read a front. Put a token down. Turn them over. Read the back.
-  - Ask: Which card surprised you most, and why? (good: The hiccups card, because it is the diaphragm.; Blinking, because I can do both.; The heartbeat, because I cannot decide it.)
-  - Note: When a card is argued over, ask the player for the reason before reading the back. A good reason matters more than the point.
+  *Parent does:* Play the cards one at a time. The reader reads the front, everyone puts a token down with the writing hidden, all turn them over together, and the reader reads the back. A right token gets one point.  
+  *Parent says:* Read only the front. Everyone puts one token down, with the writing hidden. Now turn them over together, and then we read the back.  
+  *Child mode:* Read the front of the top card out loud. Everyone puts one token down with the writing hidden, and then you all turn them over together. Now read the back. Everyone who was right gets one point. Then the player on the left reads the next card. Go on till the pile is finished.
+  - Ask: Which card surprised you most, and why? (good: Hiccups, because I thought I could make them.; Blinking, because it is both.; The heartbeat, because I can't order it.)
+  - Note: When people disagree about a card, ask for the reasons before you read the back. Some cards really can be argued about, and a good reason is worth more than the point.
 - **s4 (3 min)**  
-  *Parent does:* Count the points. Put the cards marked Automatic, but you can take over in a row, and read their fronts aloud.  
-  *Parent says:* Look at the cards marked Automatic, but you can take over. Read each one out.  
-  *Child mode:* Put the Automatic, but you can take over cards in a row. Read each one out.
-  - Ask: What do the cards marked Automatic, but you can take over have in common? (good: They all work by themselves but I can change them.; They all use muscles I can also move on purpose.; They are jobs that matter for staying alive and also for speaking or feeling.)
+  *Parent does:* Count the points. Then pick out all the cards whose backs say 'Automatic, but you can take over', lay them in a row and read the fronts aloud.  
+  *Parent says:* Let's count the points. Now find every card that says 'Automatic, but you can take over', and put them in a row.  
+  *Child mode:* Count your points and see who won. Then look through the backs of all the cards and pick out every one that says 'Automatic, but you can take over'. Put them in a row with the fronts facing up and read them out.
+  - Ask: What is the same about all the jobs in this row? (good: They all go on without me, but I can change them.; They all use muscles I can move on purpose.; Many of them are in my face, mouth and chest.)
+  - Tried it? See why: All the jobs in this row are done by muscles that the thinking part of your brain can also send signals to. That's how you can step in. Your gut and your heart have muscles too, but the thinking part of your brain has no path for orders to them.
 - **s5 (3 min)**  
-  *Parent does:* Ask the question below, and let the child think before giving any answer. Write down what the child says.  
-  *Parent says:* Your heart is automatic only. Your breathing is automatic, but you can take over. Why do you think the body is built this way?  
-  *Child mode:* Think about your heart and your breathing. Tell your grown-up what you think.
-  - Ask: Why might you be able to take over your breathing but not your heart? (good: We need to speak and sing.; We need to hold our breath in water.; We need to cough to clear our throat.)
-  - Note: Possible answers: breathing is needed for speech, swallowing, coughing and diving, and the heart has no such jobs. Many other answers are fine.
-  - Think: If the heart worked only when you decided, what would happen when you fell asleep?
+  *Parent does:* Ask the question, and let the child think before you say anything. Write down what the child says.  
+  *Parent says:* Your heart is 'automatic only'. Your breathing is 'automatic, but I can take over'. Why do you think it is useful to have it like that?  
+  *Child mode:* Find the card about your heart and the card about breathing, and put them side by side. One of them you can take over, and the other you can't. Think of two things you do in a day where you need to be in charge of your breath. Then tell somebody your idea about why it's useful this way.
+  - Ask: Why might it be useful to take over your breathing, but not your heart? (good: I need my breath to talk and sing.; I have to stop breathing when I put my head under the tap.; If I had to remember my heart, I couldn't sleep.)
+  - Note: There is no single right answer. Talking, singing, swallowing, coughing and going under water all need control of the breath, and the heart has no job like that.
+  - Think: What would happen at night, if your heart worked only when you decided?
 
 ## Experiments
 ### e1 · Pulse Timeline: how fast does your pulse rise and fall? (60 min)
-- **question:** How quickly does your pulse rise in the first seconds of exercise, and how quickly does it fall after you stop?
-- **predict:** Before you start, guess. After only 15 seconds of step-ups, will your pulse be a little higher or a lot higher than at rest? After you stop, will it fall quickly at first or slowly at first? Why do you think so?
-- **fair test:** The same child does every round, on the same step, at one step-up every two seconds. The child rests for at least 2 minutes before each round, until the pulse is back within 4 beats a minute of the rest number. The same person counts every time, on the same wrist, with two fingers, for exactly 15 seconds. Only one thing changes between rounds, which is how long the child exercises: 15, 30 or 60 seconds.
-- **safety:** Use a low, firm step with nothing slippery on it, and keep a grown-up beside the child. Stop at once if the child feels dizzy, has pain in the chest or cannot catch their breath. A child with a heart or breathing condition should ask the doctor first.
-- **record:** Write the beats in 15 seconds at rest, after 15, 30 and 60 seconds of step-ups, in each of the four 15-second counts straight after the 60-second round, and at 2 and 3 minutes of rest. Multiply each by 4. Draw one line graph for the rise and a second for the fall, or circle the biggest jump in your row of numbers.
+- **question:** How quickly does your pulse go up when you start to exercise, and how quickly does it come down after you stop?
+- **predict:** Before you start, guess. After only 15 seconds of step-ups, will your pulse be a little higher than when you were resting, or a lot higher? And after you stop, will it come down fast at first, or slowly at first? Say why you think so.
+- **fair test:** We want to find out what the time does, so the time is the only thing that changes: 15, 30 or 60 seconds of stepping. Everything else stays the same. The same child steps, on the same stair, one step-up every two seconds. Before each round the child rests until the pulse is within 4 beats a minute of the resting number. The same person counts, at the same wrist, with two fingers, for exactly 15 seconds.
+- **safety:** Use a low, firm stair with nothing slippery on it, wear shoes or go barefoot (not socks), and keep a grown-up beside the child. Stop at once if the child feels dizzy, has pain in the chest or can't catch their breath, and tell a doctor if that happens. A child with a heart or breathing condition should ask the doctor before doing this. Don't do it straight after a meal or in strong heat.
+- **record:** Write the beats you counted in 15 seconds: at rest, after 15, 30 and 60 seconds of step-ups, in the four counts straight after the 60-second round, and at 2 and 3 minutes of rest. Multiply each one by 4. Then draw one line graph for going up and one for coming down, or circle the biggest jump in your row of numbers.
 - **results table:** Moment | Beats in 15 seconds | Beats per minute (times 4)
 - **s1 (4 min)**  
-  *Parent does:* Show the child the results table. Ask for a guess and a reason for the rise and for the fall. Write both down before any counting.  
-  *Parent says:* We will count your pulse at rest, after a short burst of step-ups, and every 15 seconds after you stop. What do you think will happen, and why?  
-  *Child mode:* Your grown-up will count your pulse many times. First, guess what it will do.
-  - Ask: After only 15 seconds of step-ups, will your pulse be a little higher or a lot higher? Why? (good: A lot higher, because the heart starts at once.; A little higher, because my muscles have not used much yet.; It depends on how fast I step.)
-  - Ask: After you stop, will it fall fast at first or slowly at first? Why? (good: Fast, because the heart wants to settle.; Slowly, because my body is still warm.)
-  - Note: Do not correct the guess. Any guess with a reason is a good start. Write the guess at the top of the page. One child: the parent times and writes. Two to four children: take turns as stepper, counter-and-timer, and recorder. Each child does their own full set of rounds with their own table and graph, and the others use the rest time to rest, count their own resting pulse or draw. Do not let two children step at once on one stair. The whole test takes about an hour, so it can be split into two sittings, with 15 and 30 seconds first and 60 seconds later.
+  *Parent does:* Show the child the results table. Ask for a guess about going up and a guess about coming down, each with a reason, and write them down before any counting.  
+  *Parent says:* We'll count your pulse when you're resting, after some step-ups, and then again after you stop. What do you think will happen?  
+  *Know this first:* Your pulse is the small tap you can feel at your wrist, and every tap is one heartbeat. When you exercise, the number of taps in a minute changes. We want to find out how quickly it changes, and when it changes most.  
+  *Child mode:* Draw a table with three columns in your notebook: the moment, beats in 15 seconds, and beats in a minute. Then write two guesses at the top of the page. After only 15 seconds of step-ups, will your pulse be a little higher or a lot higher? After you stop, will it come down fast at first or slowly at first?
+  - Ask: After only 15 seconds of step-ups, will your pulse be a little higher or a lot higher? Why? (good: A lot higher, because my heart starts at once.; A little higher, because 15 seconds is very short.; It depends how fast I step.)
+  - Ask: After you stop, will it come down fast at first, or slowly at first? Why? (good: Fast, because I'm not moving any more.; Slowly, because I'm still hot and puffing.)
+  - Note: Don't correct the guesses. With one child, you keep the time and write. With two to four children, take turns: one steps, one counts and times, one writes. Each child does all the rounds with their own table, and the others rest meanwhile. Never let two children step on one stair at the same time. It takes about an hour, so you can also do 15 and 30 seconds today and 60 seconds tomorrow (count the resting pulse again then).
 - **s2 (5 min)**  
-  *Parent does:* Show the child how to rest two fingers on the thumb side of the wrist. Practise two counts of 15 seconds while the child sits still.  
-  *Parent says:* Rest two fingers on the inside of your wrist, below the thumb. Press gently until you feel a tap. Do not use your thumb.  
-  *Child mode:* Put two fingers on your wrist, below the thumb. Press gently. Feel a tap.
-  - Note: If the child cannot find the pulse, try the side of the neck, just under the jaw. Use two fingers there and press very gently.
+  *Parent does:* Show the child how to rest two fingers on the thumb side of the wrist. Do two practice counts of 15 seconds while the child sits still.  
+  *Parent says:* Put two fingers on the inside of your wrist, on the side where the thumb is. Press gently until you feel a tap.  
+  *Child mode:* Turn one hand so the palm faces up. Put the first two fingers of your other hand on the wrist, on the thumb side, and press gently until you feel a tap. Don't use your thumb, because it has a pulse of its own. Now count the taps for 15 seconds, while a grown-up watches the clock. Do it twice and see if the two numbers are close.
+  - Note: If the child can't find the pulse at the wrist, try the side of the neck, just under the jaw. Use two fingers, press very lightly, and only on one side.
   - Check: Two practice counts are 20 and 21 beats in 15 seconds. What does this tell you? → **You counted well, because the two numbers are close**
 - **s3 (5 min)**  
   *Parent does:* Ask the child to sit quietly for 2 minutes. Count the pulse for 15 seconds, wait a minute, and count again. Write both numbers.  
-  *Parent says:* Sit still and breathe normally for two minutes. I will say start and stop. Count your taps for 15 seconds.  
-  *Child mode:* Sit still for 2 minutes. Count your pulse for 15 seconds. Write it down.
-  - Note: These two counts give the rest number. If they differ by more than 2, take a third and use the middle one.
+  *Parent says:* Sit still and breathe normally for two minutes. Then I'll say start and stop, and you count the taps for 15 seconds.  
+  *Child mode:* Sit still on the chair for 2 minutes. Count your pulse for 15 seconds and write the number down. Wait one minute and count again. This is your resting number. You need it, because you'll compare all the other numbers with it.
+  - Note: If the two counts are more than 2 apart, take a third one and use the number in the middle.
 - **s4 (8 min) · grown-up needed**  
-  *Parent does:* Ask the child to step up and down at one step-up every two seconds for exactly 15 seconds. Stop at once and count the pulse for 15 seconds. Write the number.  
-  *Parent says:* Step up and down for fifteen seconds. When I say stop, count your taps right away for fifteen seconds.  
-  *Child mode:* Step up and down for 15 seconds. Stop. Count your pulse for 15 seconds.
-  - Ask: What did you notice in your chest? (good: It is already thumping.; It is not much faster yet.; My pulse is higher already.)
-  - Note: Count right away, because the pulse starts to fall within seconds. This count is a little lower than the true peak. After the count, the child sits for 2 to 3 minutes. Take a 15-second count near the end to check that the pulse is back near the rest number.
+  *Parent does:* The child steps up and down for exactly 15 seconds, one step-up every two seconds. Then stop, and count the pulse for 15 seconds straight away. Write the number.  
+  *Parent says:* Step up and down for 15 seconds. When I say stop, stand still, find your pulse and count the taps straight away.  
+  *Know this first:* One step-up means: one foot up on the stair, then the other foot up, then the first foot down, then the other foot down. One step-up should take 2 seconds, so a grown-up can say 'up, up, down, down' at that speed.  
+  *Child mode:* Do step-ups on the bottom stair for 15 seconds, which makes 7 or 8 step-ups. When the grown-up says stop, stand still, find your pulse at once and count the taps for 15 seconds. Write the number down. Then sit and rest for 2 to 3 minutes.
+  - Ask: What do you notice in your chest? (good: It's thumping.; I can feel it more.; Nothing much yet.)
+  - Note: Count straight away. If you wait, you will be measuring the rest and not the exercise. If the child marches on the spot, lift one knee every second and keep the same speed in every round. While the child rests, take a count near the end to check that the pulse is back near the resting number.
 - **s5 (9 min) · grown-up needed**  
-  *Parent does:* When the pulse is back near the rest number, ask the child to step up and down for 30 seconds. Count the pulse for 15 seconds straight away. Write it down.  
-  *Parent says:* Same step, same pace, but thirty seconds this time. Count your taps as soon as I say stop.  
-  *Child mode:* Step for 30 seconds. Stop. Count your pulse for 15 seconds.
-  - Note: If the child is tired or the pulse has not settled after 3 minutes, wait a little longer. A rest of 3 to 4 minutes is fine.
+  *Parent does:* When the pulse is back near the resting number, the child steps for 30 seconds at the same speed. Count the pulse for 15 seconds straight away and write it down.  
+  *Parent says:* Same stair and same speed, but this time 30 seconds. Count as soon as I say stop.  
+  *Child mode:* First check that your pulse is back near your resting number. If it isn't, rest a little longer. Then do step-ups for 30 seconds at the same speed as before. Stop, count your pulse for 15 seconds straight away, and write the number down.
+  - Note: Resting for 3 to 4 minutes is fine. If a round starts with a pulse that is still high, its number will be too high, and the rounds can't be compared.
 - **s6 (10 min) · grown-up needed**  
-  *Parent does:* When the pulse is back near the rest number, ask the child to step for 60 seconds. At once count the pulse for four windows of 15 seconds in a row. Write four numbers.  
-  *Parent says:* Step for one full minute. When I say stop, count for fifteen seconds. Then I say new window, and you count again from zero.  
-  *Child mode:* Step for 1 minute. Stop. Count 15 seconds. Say the number. Count again.
-  - Ask: Which window had the most beats, and which had the fewest? (good: The first has the most, the last has the fewest.; It went down each time.)
-  - Note: The child says each number out loud at the end of its window, and a grown-up writes it down. Do not pause between windows. A fast pulse is hard to count, so count together for the first window. All pulse numbers in this experiment are typical, not promises. Children differ, so your own rise may be smaller or bigger.
+  *Parent does:* When the pulse is back near the resting number, the child steps for 60 seconds. Then count the pulse for four lots of 15 seconds, one straight after the other. Write four numbers.  
+  *Parent says:* Step for one whole minute. When I say stop, count for 15 seconds and tell me the number. Then start again from 1, straight away.  
+  *Child mode:* Rest until your pulse is back near your resting number. Now do step-ups for one whole minute. When you stop, count your pulse for 15 seconds and say the number out loud, so the grown-up can write it. Start again from 1 without a break, until you have four numbers.
+  - Ask: Look at your four numbers. What do you notice? (good: They get smaller.; The first two are far apart and the last two are close.; They go up and down a little.)
+  - Note: A fast pulse is hard to count, so count the first one together. You only write, and say 'now' every 15 seconds. Every child is different, so the numbers can be lower or higher than in the examples in this lesson.
 - **s7 (5 min)**  
-  *Parent does:* Ask the child to sit quietly. At 2 minutes and at 3 minutes after stopping, count the pulse for 15 seconds. Write both numbers.  
-  *Parent says:* Sit and rest. At two minutes and at three minutes, we count again for fifteen seconds.  
-  *Child mode:* Rest on the chair. Count your pulse at 2 minutes and at 3 minutes.
+  *Parent does:* The child sits quietly. At 2 minutes and at 3 minutes after stopping, count the pulse for 15 seconds. Write both numbers.  
+  *Parent says:* Keep sitting. We'll count again at two minutes, and once more at three minutes.  
+  *Child mode:* Keep sitting on the chair. When 2 minutes have passed since you stopped stepping, count your pulse for 15 seconds and write it down. Do the same again at 3 minutes. Are you back at your resting number yet?
 - **s8 (7 min)**  
-  *Parent does:* Help the child multiply every count by 4. Draw a line graph of the rise, with seconds of exercise along the bottom: 0, 15, 30, 60. Draw a second graph of the fall. A child who would rather not draw can write the numbers in a row and circle the biggest jump.  
-  *Parent says:* Multiply each count by four to get beats per minute. Now plot the rise and the fall as two lines.  
-  *Child mode:* Multiply each count by 4. Draw two line graphs, one for rising and one for falling. Or write the numbers in a row and circle the biggest jump.
-  - Check: A child counted 28 beats in 15 seconds. What is that in beats per minute? → **112 beats per minute**
+  *Parent does:* Help the child multiply every count by 4. Draw a line graph for going up, with the seconds of stepping along the bottom: 0, 15, 30, 60. Draw a second one for coming down. A child who would rather not draw can write the numbers in a row and circle the biggest jump.  
+  *Parent says:* Multiply every count by four, and you get beats per minute. Then we'll draw your numbers as two lines.  
+  *Know this first:* On a line graph, the numbers along the bottom show the time, and the numbers up the side show your beats per minute. You put a dot for each count, above the right time and level with the right number, and then join the dots. Where the line is steep, your pulse was changing fast.  
+  *Child mode:* There are four lots of 15 seconds in a minute, so multiply every count by 4 to get beats per minute. Draw one graph for the step-ups, with 0, 15, 30 and 60 seconds along the bottom (0 is your resting number). Draw another graph for the rest after you stopped. Or write your numbers in a row and circle the biggest jump.
+  - Note: On the first graph leave the right space between the times: from 30 to 60 is twice as far as from 15 to 30. Otherwise the line looks steeper or flatter than it really is.
+  - Check: A child counted 28 beats in 15 seconds. How many beats per minute is that? → **112 beats per minute**
 - **s9 (6 min)**  
-  *Parent does:* Ask the child to say what they think happened to the pulse (the claim). Then ask for the numbers that show it (the evidence) and the reason (the reasoning). Compare the claim with the first guess. Do not explain until the child has said what they think.  
-  *Parent says:* What do you think happened to your pulse? What numbers show it? Why do you think your heart did that?  
-  *Child mode:* Tell your grown-up what you think, what you saw and why. Compare it with your guess.
-  - Ask: In which stretch did your pulse change the most? (good: In the first 15 seconds of stepping.; In the first 15 seconds after stopping.)
-  - Ask: Why do you think it changed so fast at the start? (good: The heart reacts at once.; Something tells it to speed up before muscles run out of oxygen.)
-  - Note: Expect the pulse to rise by roughly 20 to 30 beats a minute in the first 15 seconds, and then to climb more slowly. After stopping, expect the biggest fall in the first 30 to 60 seconds. Counts wobble by a few beats, so look at the shape and not at single numbers. Do not explain the nerve that acts as a brake on the heart until the child has made a claim.
+  *Parent does:* Ask the child what happened to the pulse, which numbers show it, and why it might have happened. Compare it with the first guess. Don't explain until the child has said what they think.  
+  *Parent says:* What happened to your pulse? Which numbers show it? And why do you think your heart did that?  
+  *Child mode:* Look at your two lines or your row of numbers. Where did your pulse change most in a short time? Tell somebody what you found, show them the numbers, and say why you think it happened. Then look at your guesses at the top of the page. Were you right?
+  - Ask: In which part did your pulse change fastest? (good: In the first 15 seconds of stepping.; Just after I stopped.)
+  - Ask: Why do you think that happened? (good: My heart answers at once.; Something tells my heart to hurry before my muscles need it.)
+  - Tried it? See why: In most children the pulse jumps by about 20 to 30 beats a minute in the first 15 seconds, and then goes up more slowly. When they stop, it falls fastest in the first 30 to 60 seconds. At rest, a nerve from the brain holds the heart back like a brake. When you start to move, the brake comes off within a second or two, and that gives the first big jump. When you stop, the brake comes back quickly.
+  - Note: Counts can be wrong by a beat or two, which is 4 to 8 beats per minute, so look at the shape of the lines and not at one number. If your child's numbers look different, that is a result too. Try it again on another day and see.
 ### e2 · The Chest Tape: how far does your chest move when you breathe? (30 min)
-- **question:** How much does your chest grow when you breathe in quietly, when you take your deepest breath sitting straight, and when you take your deepest breath while slumped?
-- **predict:** Before you start, guess. Which breath will make your chest grow the most? Will sitting slumped make a difference? Why do you think so?
-- **fair test:** The same grown-up reads the tape every time. The tape goes round the chest just under the armpits, over a thin vest, at the same height each time. The child sits on the same chair, and only the way of breathing changes: quiet, deepest breath sitting straight, or deepest breath slumped.
-- **safety:** Hold the tape snug and never tight. Stop if the child feels dizzy, and rest with normal breathing. Do not do more than three deep breaths in a row.
-- **record:** Write the chest size after breathing out and after breathing in, twice for each kind of breath. Work out the growth. Write which breath grew the most.
+- **question:** How much bigger does your chest get when you breathe quietly, when you take your deepest breath sitting straight, and when you take your deepest breath bent forward?
+- **predict:** Before you start, guess. Which breath will make your chest grow most? Will sitting bent forward change anything? Say why you think so.
+- **fair test:** We want to know what the way of breathing does, so only that changes: quiet, deepest sitting straight, or deepest bent forward. The same grown-up reads the tape each time. The tape goes round the chest just under the armpits, over a thin vest, at the same height, and the child sits on the same chair.
+- **safety:** Hold the tape so that it touches all the way round, but never pull it tight. Take only two deep breaths, then breathe normally for a minute. Stop if the child feels dizzy. A child with asthma or another breathing problem can do only the quiet breaths.
+- **record:** For each way of breathing, write the chest size after breathing out and after breathing in, and do it twice. Take the small number away from the big one to find how much the chest grew. Then write which breath grew it most.
 - **results table:** Kind of breath | Chest after breathing out (cm) | Chest after breathing in (cm) | Growth (cm)
 - **s1 (4 min)**  
-  *Parent does:* Show the child the results table. Ask for a guess and a reason about which breath will grow the chest most, and about slumping. Write the guesses down.  
-  *Parent says:* We will measure your chest with a tape while you breathe. Which breath will grow your chest the most? Does slumping matter? Why do you think so?  
-  *Child mode:* We will measure your chest while you breathe. Which breath grows it most? Why?
-  - Ask: Will slumping make your deepest breath bigger, smaller or the same? Why? (good: Smaller, because my ribs get squashed.; The same, because the lungs are the same size.; Bigger, because I relax.)
-  - Note: Do not correct the guess. Any guess with a reason is a good start. One child: the parent holds the tape and writes. Two to four children: one is measured, one reads the tape, one writes, and then swap. Every child gets their own row of the table, and each reader should use the same reading spot on the tape every time.
+  *Parent does:* Show the child the results table. Ask which breath will make the chest grow most, and if bending forward will change anything. Write down the guesses and the reasons.  
+  *Parent says:* We'll measure your chest with a tape while you breathe. Which breath do you think will make it grow most?  
+  *Child mode:* You will breathe in three ways: quietly, as deep as you can sitting straight, and as deep as you can bent forward. Draw a table with one row for each. The columns are: after breathing out, after breathing in, and how much it grew. Now guess. Which breath will make your chest grow most? Will bending forward change anything?
+  - Ask: Will bending forward make your deepest breath bigger, smaller or the same? Why? (good: Smaller, because there's less room.; The same, because my lungs are the same size.; Bigger, because I can relax.)
+  - Note: Don't correct the guesses. With one child, you hold the tape and write. With more children, one is measured, one reads the tape and one writes, and then they change places. Ask each child if they are fine with being measured, and who should hold the tape.
 - **s2 (5 min)**  
-  *Parent does:* Put the tape round the chest just under the armpits, over a thin vest. Hold it snug and not tight. Practise reading it at the end of a normal breath out.  
-  *Parent says:* The tape goes just under your armpits. I will hold it snug, not tight. Breathe normally while I practise reading it.  
-  *Child mode:* Sit still on the chair. A grown-up holds the tape under your armpits. Breathe normally.
-  - Note: Read the tape at the front, where the two ends meet. Keep the tape level all the way round. A measurement is only good to about half a centimetre. No tape measure? Use a piece of string: pinch the string where the ends meet, lay it flat along a ruler or a metre scale and read the length. A soft tape from a stationery or tailoring shop costs about Rs 20 to 40. The string method is a little less exact, so repeat each reading once.
+  *Parent does:* Put the tape round the chest just under the armpits, over a thin vest. It should touch all the way round without being tight. Practise reading it at the end of a normal breath out.  
+  *Parent says:* The tape goes just under your armpits. Tell me if it's too tight. Breathe normally while I practise reading it.  
+  *Child mode:* Sit straight on the chair in a thin vest. Lift your arms while a grown-up puts the tape round your chest, just under your armpits, and then let your arms hang down. The tape should touch you all the way round, but not squeeze. Breathe normally while the grown-up practises reading the number.
+  - Note: Read the tape at the front, where the ends meet, and keep it level all the way round. You can't read it better than to about half a centimetre. No tape? Put a string round the chest, pinch the place where the ends meet, and lay the string along a ruler. A tailor's tape costs about ₹20 to ₹40.
 - **s3 (5 min)**  
-  *Parent does:* Ask the child to sit straight and breathe quietly. At the end of a quiet breath out, read the tape. At the end of a quiet breath in, read it again. Repeat once more.  
-  *Parent says:* Sit straight and breathe quietly. I will say now at the end of a breath out, and then at the end of a breath in.  
-  *Child mode:* Sit straight. Breathe quietly. A grown-up reads the tape at the end of each breath.
-  - Note: The quiet change is small, perhaps 1 centimetre. Look at the tape right at the end of the breath. If two readings differ by more than 1 centimetre, do a third.
+  *Parent does:* The child sits straight and breathes quietly. Read the tape at the end of a quiet breath out, and again at the end of a quiet breath in. Do it once more.  
+  *Parent says:* Sit straight and breathe as you always do. I'll read the tape when you've breathed out, and again when you've breathed in.  
+  *Child mode:* Sit straight and breathe quietly, the way you always do. The grown-up reads the tape when you have finished breathing out, and again when you have finished breathing in. Write both numbers in the first row. Then do it once more.
+  - Note: Watch the tape closely, because the change is easy to miss. If the two tries differ by more than 1 centimetre, do a third. It helps to talk about something else, because people breathe differently when they think about it.
 - **s4 (5 min) · grown-up needed**  
-  *Parent does:* Ask the child to breathe out as far as is comfortable, and read the tape. Then ask for the deepest breath in, and read it again. Repeat once.  
-  *Parent says:* Breathe out gently as far as is comfortable. Now breathe in as deep as you can. Hold it for a second while I read.  
-  *Child mode:* Breathe out. Now breathe in as deep as you can. Hold it for a second.
-  - Note: Do only two deep breaths in this step. Stop if the child feels dizzy. A big breath in an upright child grows the chest by about 3 to 6 centimetres.
+  *Parent does:* The child breathes out as far as is comfortable, and you read the tape. Then the child takes the deepest breath in, and you read it again. Do it once more.  
+  *Parent says:* Breathe out as far as is comfortable. Now breathe in as deep as you can, and keep it for one second while I read.  
+  *Child mode:* Still sitting straight, breathe out as far as is comfortable, and let the grown-up read the tape. Now breathe in as deep as you can and keep the air in for one second while the grown-up reads it again. Write both numbers in the second row. Breathe normally for a minute and then do it once more.
+  - Note: Only two deep breaths here, with a minute of normal breathing between them, because many deep breaths in a row make people dizzy. Let the tape slide through your fingers as the chest moves, and don't hold it back.
 - **s5 (5 min) · grown-up needed**  
-  *Parent does:* Ask the child to slump forward over the knees, like looking at a phone. Repeat the breath out and the deepest breath in. Read the tape both times. Repeat once.  
-  *Parent says:* Slump forward like you are looking at a phone. Breathe out, and then in as deep as you can.  
-  *Child mode:* Slump forward. Breathe out. Now breathe in as deep as you can.
-  - Note: Slumping usually makes the deepest breath smaller, because the ribs and diaphragm have less room. A child with a very deep slump may not see a difference. Report what you see.
+  *Parent does:* The child bends forward over the knees, the way people sit when they look at a phone. Repeat the breath out and the deepest breath in, and read the tape both times. Do it once more.  
+  *Parent says:* Now bend forward, as if you're looking at a phone in your lap. Breathe out, and then in as deep as you can.  
+  *Child mode:* Rest for a minute first. Then bend forward with a round back, as if you were looking at a phone in your lap. Breathe out and let the grown-up read the tape. Breathe in as deep as you can, and let them read it again. Write both numbers in the third row, rest for a minute and do it once more.
+  - Note: Check that the tape hasn't slipped down when the child bent forward, and that it is still at the same height.
 - **s6 (6 min)**  
-  *Parent does:* Help the child work out the growth for each kind of breath. Ask what the child thinks the numbers show, which numbers show it, and why. Compare it with the first guess. Do not explain yet.  
-  *Parent says:* Subtract the small number from the big number for each breath. Which breath grew your chest the most? What does the tape show?  
-  *Child mode:* Subtract to find the growth. Which breath grew your chest the most?
-  - Ask: Why do you think the tape got longer when you breathed in? (good: My ribs moved out.; My chest got bigger.; Air went in and filled my lungs.)
-  - Note: Many children are surprised by how little the chest moves in a quiet breath. Ask where the rest of the room for air comes from. The diaphragm moves down, and the belly moves out. The tape cannot see that.
+  *Parent does:* Help the child work out how much the chest grew for each way of breathing. Ask what the numbers show and why, and compare them with the first guess. Don't explain yet.  
+  *Parent says:* Take the small number away from the big one for each breath. Which breath made your chest grow most?  
+  *Child mode:* In each row, take the small number away from the big one. That tells you how many centimetres your chest grew. Which breath grew it most? Did bending forward change anything? Look at your guess from the beginning, and say why you think it came out this way.
+  - Ask: Why do you think the tape moved when you breathed in? (good: My ribs moved out.; My chest got bigger.; The air went in and filled me up.)
+  - Tried it? See why: A quiet breath usually grows the chest by only about 1 centimetre, and a child's deepest breath by about 3 to 6. Bending forward often makes the deepest breath smaller, because the belly is pressed up against the diaphragm and the ribs can't lift as far. Did the air push your chest out? It's the other way: your muscles made the chest bigger first, and then the air flowed in. The tape also misses a part, because the diaphragm moves down and makes room that a tape round the chest can't measure.
+  - Note: If bending forward made no difference for your child, write that down as the result. Half a centimetre can come from reading the tape, so only trust a difference that shows up both times.
   - Check: After a quiet breath out the tape reads 62 cm. After a deepest breath in it reads 67 cm. How much did the chest grow? → **5 cm**
 
 ## Activities
 ### a1 · Two Clocks: which one can you steer? (12 min)
-- **safety:** Hold your breath only for a few seconds, and only after a normal breath in. Never breathe fast and deep first.
-- **record:** Write how many beats you counted in 15 seconds in each try. Write what you felt when you held your breath.
+- **safety:** Hold your breath only for five seconds, and only after a normal breath in. Never breathe fast and deep before you hold your breath, and never do this in water.
+- **record:** Write how many beats you counted in 15 seconds each time. Write what you felt when you held your breath.
 - **s1 (4 min)**  
-  *Parent does:* Ask the child to sit still for one minute. One hand rests on the wrist and one on the belly. Count the pulse for 15 seconds. Then count the breaths for 15 seconds.  
-  *Parent says:* Sit still. One hand finds your pulse, and one hand rests on your belly. Count your pulse for fifteen seconds, and then your breaths for fifteen seconds.  
-  *Child mode:* Find your pulse. Feel your belly rise. Count your pulse for 15 seconds, then your breaths for 15 seconds.
-  - Note: One child: the parent times. With 2 to 4 children: everyone does the tries at the same time, each with their own pulse and breath, and one child is the timer. Compare the numbers afterwards.
+  *Parent does:* The child sits still. First help the child find the pulse at the wrist and count it for 15 seconds. Then the child puts a hand on the belly and counts the breaths for 15 seconds.  
+  *Parent says:* Sit still. First we'll find your pulse and count it, and then we'll count your breaths.  
+  *Know this first:* Your pulse is the small tap you can feel at your wrist, and each tap is one heartbeat. To find it, turn one hand so the palm faces up. Put the first two fingers of your other hand on the wrist, on the side where the thumb is, and press gently. Don't use your thumb, because it has a pulse of its own.  
+  *Child mode:* Sit still for a minute. Find your pulse at your wrist and count the taps for 15 seconds, while somebody watches the clock. Write the number down. Then put a hand on your belly and feel it go out and in. Out and in together is one breath. Count your breaths for 15 seconds and write that down too.
+  - Note: Give the child time to find the pulse. If it doesn't work at the wrist, try the side of the neck, just under the jaw, with two fingers, very lightly. With 2 to 4 children, everyone counts their own at the same time and one person calls start and stop.
 - **s2 (4 min)**  
-  *Parent does:* Ask the child to try to slow the heart by deciding, for 15 seconds. Count the pulse again. Then try to make the heart go faster by deciding, and count again.  
-  *Parent says:* Now try to make your heart slow down, just by deciding. Count your pulse. Now try to make it speed up, just by deciding.  
-  *Child mode:* Try to slow your heart by deciding. Count. Try to speed it up. Count.
-  - Ask: Could you change your heartbeat just by deciding? (good: Not really.; A little, if I thought of something scary.; No, it stayed the same.)
+  *Parent does:* For 15 seconds the child tries to slow the heart down just by deciding, and counts the pulse. Then the child tries to speed it up just by deciding, and counts again.  
+  *Parent says:* Now tell your heart to slow down, only by thinking it, and count. Then tell it to go faster, and count again.  
+  *Child mode:* Keep sitting still and breathe normally. Tell your heart, in your head, to slow down, and count your pulse for 15 seconds. Write it down. Now tell it to go faster, and count for 15 seconds again. Don't move, and don't change your breathing. Compare the three numbers you have for your heart.
+  - Ask: Could you change your heartbeat just by deciding? (good: Not really.; It changed by one beat, but maybe I miscounted.; It went up when I thought of something scary.)
+  - Tried it? See why: Most people find the same number each time, or a difference of 1 or 2 beats, which can come from the counting. If you thought of something scary or exciting, your pulse may really have gone up. But then it was the feeling that changed it, and not your order.
   - Note: Most children cannot change the count by more than 1 or 2 beats. If the child imagines something scary or exciting, the pulse may rise by a few beats. That is a different route from commanding the heart.
 - **s3 (4 min) · grown-up needed**  
-  *Parent does:* Ask the child to breathe in normally and hold the breath for five seconds, while a grown-up counts. Then breathe out and watch what the body does next.  
-  *Parent says:* Breathe in normally. Now hold it while I count to five. Breathe out.  
-  *Child mode:* Breathe in. Hold it while a grown-up counts to five. Breathe out.
-  - Ask: What did your body do when you held your breath? (good: It wanted to breathe.; I felt an urge in my chest.; I wanted to gulp.)
-  - Ask: Which could you control on purpose, your heart or your breath? (good: The breath.; Only the breath, the heart did its own thing.)
-  - Note: Hold for no more than 5 to 10 seconds. Never ask a child to breathe fast and deep first, because this can make a person faint. The urge to breathe is the body's own signal.
-### a2 · Waiting for the Bell: does your pulse rise before you move? (25 min)
-- **safety:** The child only waits and does not run in this activity. Keep a grown-up beside the child.
-- **record:** Write the beats in 15 seconds for each calm count and each waiting count. Write whether the waiting count was higher each time.
+  *Parent does:* The child breathes in normally and holds the breath for five seconds, while you count. Then the child breathes out, and you both notice what the body does next.  
+  *Parent says:* Breathe in normally. Now hold it while I count to five. And breathe out.  
+  *Child mode:* Now try the second clock. Breathe in normally, then hold your breath while somebody counts slowly to five. Breathe out. Did your breathing do what you told it? And what did your body want to do next?
+  - Ask: What did your body want to do while you were holding your breath? (good: It wanted to breathe.; I felt something tight in my chest.; Nothing, five seconds was easy.)
+  - Ask: Which could you steer on purpose, your heart or your breath? (good: My breath.; Only my breath. My heart did what it wanted.)
+  - Tried it? See why: You can stop your breathing for a few seconds just by deciding, and you can't do that with your heart. But you can't stop breathing for ever either. Sooner or later your body makes you take a breath. The cards in this lesson tell you who is doing that.
+  - Note: Five seconds is enough, and never more than ten. Don't make it a contest. Breathing fast and deep first can make a person faint, because then the body's warning comes too late.
+### a2 · Waiting for the Bell: does your pulse rise before you move? (30 min)
+- **safety:** Clear a space on the floor with nothing to trip on. The child runs on the spot, not on stairs, for only 10 seconds. Keep a grown-up beside the child, and stop if the child feels dizzy, has pain in the chest or can't catch their breath. A child with asthma or a heart condition should ask the doctor before running fast.
+- **record:** Write the beats in 15 seconds for each calm count and each waiting count, as pairs. Write in which pairs the waiting count was higher.
 - **s1 (6 min)**  
-  *Parent does:* Ask the child to sit calmly and chat about something ordinary for a minute. Then count the pulse for 15 seconds. Write the number as calm 1.  
-  *Parent says:* Sit and tell me about your day. Then count your pulse for fifteen seconds. This is your calm count.  
-  *Child mode:* Sit and chat for a minute. Then count your pulse for 15 seconds.
-  - Note: With more than one child, the child being tested should not see the trick. Send the others out of earshot, or let them be the counter or the timer and ask them to keep the secret. Then swap, so each child is tested once by a fresh trick.
+  *Parent does:* The child sits and chats about something ordinary for two minutes. Then count the pulse for 15 seconds. Write it as calm 1.  
+  *Parent says:* Sit down and tell me about your day. In a while we'll count your pulse.  
+  *Know this first:* To find your pulse, put the first two fingers of one hand on the inside of the other wrist, on the thumb side, and press gently. Each tap is one heartbeat.  
+  *Child mode:* Sit on the chair and chat with somebody for 2 minutes about something ordinary. Then count your pulse for 15 seconds and write it down as 'calm 1'. You need this number so that you have something to compare with.
+  - Note: With more than one child, test one at a time. The others can keep the time and write.
 - **s2 (6 min)**  
-  *Parent does:* Tell the child that a race will start soon, up the stairs and down, and that you will say go. Wait 20 seconds in silence with the stopwatch visible. Count the pulse for 15 seconds, but never say go. Afterwards, tell the child there was no race.  
-  *Parent says:* In a moment, you will race up the stairs and back. Hands ready. Count your pulse now while we wait.  
-  *Child mode:* Get ready for a race. Count your pulse while you wait.
-  - Ask: What do you notice about your heart while you wait? (good: It feels faster.; I am nervous.; It is thumping.)
-  - Note: Do not start the race. Tell the child at the end that there is no race, and thank them for helping the test. This is a small trick, and it is fine to tell the child why.
+  *Parent does:* Tell the child that after a count they will run on the spot as fast as they can for 10 seconds. The child stands ready and quite still. Count the pulse for 15 seconds while the child waits. Then say 'Ready... go!' and let the child run for 10 seconds.  
+  *Parent says:* When I say go, you run on the spot as fast as you can, for ten seconds. Stand ready. But first, count your pulse while you wait.  
+  *Child mode:* Stand up. In a moment you will run on the spot as fast as you possibly can for 10 seconds, but only when the grown-up says go. Stand ready and don't move. While you wait, count your pulse for 15 seconds and write it down as 'waiting 1'. Then listen for 'go', and run!
+  - Ask: What did you notice while you were waiting? (good: My heart felt louder.; I wanted to start.; Nothing special.)
+  - Note: Make it exciting. Say that you'll count how many times the feet touch the floor, and wait a few seconds more before you say go. Standing up already makes the pulse a little faster than sitting, so for a stricter test do the calm count standing too. If your child has asthma or a heart condition, ask the doctor before the fast run.
 - **s3 (8 min)**  
-  *Parent does:* Rest for two minutes. Repeat the pair of counts two more times. Put the calm count first in one pair and the waiting count first in another. Write all the pairs.  
-  *Parent says:* We will do it again, twice more. Sometimes the calm count comes first, and sometimes the waiting count comes first.  
-  *Child mode:* Do it two more times. Write every pair of numbers.
-  - Note: Swapping the order makes the test fairer, because the pulse also changes with time. A rise of 1 to 3 beats in 15 seconds is typical. A difference of one beat could be a miscount, so look at whether the waiting count is higher in all three pairs.
+  *Parent does:* Rest for three minutes after each run. Then repeat the pair of counts two more times. Write all the pairs.  
+  *Parent says:* Rest till your heart is calm again. Then we do the same thing twice more.  
+  *Child mode:* Sit and rest for 3 minutes. Then do the two counts again, one calm and one while you wait to run, and write them down as 'calm 2' and 'waiting 2'. Run, rest for 3 minutes, and do it all a third time. Now you have three pairs of numbers.
+  - Note: Why three times? One pair can come out higher by chance, or because of a miscount. If the pulse hasn't come down after 3 minutes, rest longer, or the calm count will be too high.
 - **s4 (5 min)**  
-  *Parent does:* Look at the three pairs. Ask the child to say whether the waiting count was higher each time, and what that might mean. Do not explain before the child has answered.  
-  *Parent says:* Look at your three pairs. Was your pulse higher while you waited? What do you think your body was doing?  
-  *Child mode:* Look at your three pairs of numbers. Compare the two numbers in each pair.
+  *Parent does:* Look at the three pairs. Ask in which pairs the waiting count was higher, and what that might mean. Don't explain before the child has answered.  
+  *Parent says:* Look at your three pairs. When was your pulse higher, when you were calm or when you were waiting?  
+  *Child mode:* Look at the two numbers in each pair. Was the waiting number higher, lower or the same? Was it like that in all three pairs? Say what you think your body was doing while you waited.
   - Ask: Was the waiting count higher in every pair? (good: Yes, in all of them.; In two of them.; No, it was mixed.)
   - Ask: If it was higher, what might that mean? (good: My body got ready before I moved.; I was excited.)
-  - Note: Be honest about the result. If the waiting count was higher in all three pairs, that is real evidence that the heart starts getting ready before the body moves. If it was mixed, the effect may be too small to count by hand, and that is also a true result.
-### a3 · The Pulse and the Breath: do they dance together? (15 min)
-- **safety:** Breathe slowly and gently and never strain. Stop if the child feels dizzy.
-- **record:** Write the number of pencil dots (one dot for each beat) counted in the in-breaths and in the out-breaths, and work out beats per 10 seconds for each. Write which was higher.
+  - Tried it? See why: Many people find the waiting count 1 to 3 beats higher, which is 4 to 12 beats in a minute. When you expect to run, your brain eases the brake on your heart before you have moved at all. A part of the rise can also come from standing up. If your numbers were mixed, the change may be too small to find by counting with fingers, and that is a true result too.
+  - Note: A difference of one beat could be a miscount. What counts is if the waiting number is higher in all three pairs.
+### a3 · The Pulse and the Breath: do they change together? (15 min)
+- **safety:** Breathe slowly without straining. Stop and breathe normally if the child feels dizzy.
+- **record:** Write how many dots there were in all the breaths in, and how many in all the breaths out. Work out the beats in 10 seconds for each, and write which was higher.
 - **s1 (5 min)**  
-  *Parent does:* Ask the child to sit still and practise for one minute. Breathe in for a count of 4 and out for a count of 6. A grown-up counts aloud.  
-  *Parent says:* Breathe in slowly while I count to four. Breathe out slowly while I count to six. Let us practise for a minute.  
-  *Child mode:* Breathe in for a count of 4. Breathe out for a count of 6.
-  - Note: Counting aloud one number per second keeps the rhythm steady. Practise until the child can do it without strain.
+  *Parent does:* The child sits still and practises for one minute: breathe in for 4 seconds, and out for 6 seconds. You count aloud, one number each second.  
+  *Parent says:* Breathe in slowly while I count to four. Breathe out slowly while I count to six.  
+  *Child mode:* Sit still. Breathe in slowly while a grown-up counts to 4, and breathe out slowly while they count to 6, one number each second. Practise this for a minute, until it feels easy.
+  - Note: Keep the counting even, one number for each second. If 4 and 6 feel too long, use 3 and 5, but then the sums at the end will be different.
 - **s2 (6 min)**  
-  *Parent does:* A grown-up holds the child's wrist. For 50 seconds the child breathes in for 4 counts and out for 6 counts. The grown-up makes one pencil dot on paper for each beat. At each change of breath, the grown-up draws a short line.  
-  *Parent says:* I will feel your pulse and make a dot for every beat. I will draw a line when you change from in to out. Keep your breathing slow and steady.  
-  *Child mode:* Breathe in for 4 and out for 6, five times. A grown-up dots your beats.
-  - Note: The child breathes five times, which takes about 50 seconds. The dots will fall into five in-sections and five out-sections. Do the whole round again if the dots get messy. Breathing with a spoken count keeps the rhythm steady. With two or three children: one breathes, one dots, and one counts aloud, then swap. A child can also dot their own beats with the free hand while a grown-up counts the breaths. If the pencil is too awkward, tap a finger on the table for each beat and let another person count the taps.
+  *Parent does:* Hold the child's wrist and feel the pulse. For 50 seconds the child breathes in for 4 and out for 6. Make one pencil dot for each beat. Each time the breath changes, draw a short line.  
+  *Parent says:* I'll feel your pulse and make a dot for every beat. When you change from in to out, I'll draw a line. Keep breathing slowly.  
+  *Know this first:* We are going to draw your heartbeats. Each dot is one beat. Each short line shows that your breath changed, from in to out or from out to in. So the dots between two lines are the beats during one breath in, or during one breath out.  
+  *Child mode:* Give a grown-up your wrist. Breathe in for 4 and out for 6, five times, which takes 50 seconds. The grown-up feels your pulse and makes a dot for every beat, and draws a short line each time your breath changes. Mark the parts 'in' and 'out'.
+  - Note: This is easier with three people: one breathes, one makes the dots and one counts aloud. Start with a breath in, so that the first part is 'in' and the next is 'out'. If the dots get messy, do the whole round again. Do two rounds if you can, because more breaths make a small difference easier to see.
 - **s3 (4 min)**  
-  *Parent does:* Count all the dots in the five in-sections, and then all the dots in the five out-sections. Divide the in-breath dots by 2, since five in-breaths take 20 seconds. Divide the out-breath dots by 3, since five out-breaths take 30 seconds. Compare the two numbers.  
-  *Parent says:* Five in-breaths took twenty seconds, so divide those dots by two. Five out-breaths took thirty seconds, so divide those dots by three. Which number is bigger?  
-  *Child mode:* Count the in-dots and the out-dots. Divide by 2 and by 3. Compare.
-  - Ask: Were there more beats in every 10 seconds while you breathed in, or while you breathed out? (good: More while I breathed in.; They were about the same.; More while I breathed out.)
-  - Note: Many families will see no difference, because the effect is a tiny speed-up and slow-down, and one missed dot can hide it. When it shows, the in-breath is a little faster. A heart monitor shows it clearly. Report what you see, and say whether it was the same on a second try. Do the whole round twice and add up the dots from both rounds before you divide, because more breaths make a tiny difference easier to see. If the two numbers are within one beat of each other, that is a normal result with hand counting, not a failure. A phone or watch with a pulse reader can show it more clearly.
+  *Parent does:* Count all the dots in the five 'in' parts, and then all the dots in the five 'out' parts. Divide the 'in' dots by 2 and the 'out' dots by 3. Compare the two numbers.  
+  *Parent says:* You breathed in for twenty seconds altogether, and out for thirty. So we have to make it fair before we compare.  
+  *Know this first:* You breathed in for 5 times 4 seconds, which is 20 seconds, and out for 5 times 6 seconds, which is 30 seconds. So there will be more dots in the 'out' parts just because they were longer. To compare fairly, we work out the beats in 10 seconds for both. 20 seconds is two lots of 10, so divide by 2. 30 seconds is three lots of 10, so divide by 3.  
+  *Child mode:* Count all the dots in your five 'in' parts and divide by 2. Count all the dots in your five 'out' parts and divide by 3. Now both numbers tell you the beats in 10 seconds. Which one is bigger, or are they nearly the same?
+  - Ask: In which part did you have more beats in every 10 seconds? (good: While I breathed in.; They were about the same.; While I breathed out.)
+  - Tried it? See why: In many young people the heart goes a tiny bit faster while they breathe in and a tiny bit slower while they breathe out. With fingers and a pencil you often can't see it, because one missed dot is enough to hide it. So if your two numbers are within one beat of each other, you did nothing wrong. A heart monitor in a hospital shows it clearly.
+  - Note: If you did two rounds, add the dots of both rounds, then divide the 'in' dots by 4 and the 'out' dots by 6.
 ### a4 · Clap the Animal Clocks: how fast is a heart? (15 min)
-- **safety:** Use only your hands to clap. Do not use sticks or bangers in the house.
-- **record:** Write how many claps you made for each animal in 10 seconds, and how many the real heart would make. Write which one you could not do.
+- **safety:** Clap with your hands only. If your palms start to hurt, tap on your knees.
+- **record:** Write how many claps you made for each animal in 10 seconds, and how many beats the real heart would make. Write which one you couldn't do.
 - **s1 (5 min)**  
-  *Parent does:* Clap the elephant. An elephant's heart beats about 30 times a minute, which is one beat every 2 seconds. Clap once every two seconds for 10 seconds. A grown-up counts the seconds.  
-  *Parent says:* An elephant's heart beats about thirty times a minute. That is one beat every two seconds. Clap with me for ten seconds.  
-  *Child mode:* Clap once every 2 seconds, for 10 seconds. Count your claps.
-  - Ask: How many claps did the elephant make in 10 seconds? (good: 5 claps.)
+  *Parent does:* An elephant's heart beats about 30 times a minute, which is one beat every 2 seconds. Clap once every two seconds for 10 seconds, while you count the seconds aloud.  
+  *Parent says:* An elephant's heart beats about thirty times in a minute. That's one beat every two seconds. Let's clap it.  
+  *Child mode:* When an elephant is resting, the heart beats about 30 times in a minute. That is one beat every 2 seconds. Somebody counts the seconds aloud, from 1 to 10, and you clap on every second number. How many claps did you make?
+  - Ask: How many claps did you make for the elephant in 10 seconds? (good: 5 claps.)
 - **s2 (5 min)**  
-  *Parent does:* First count your own pulse for 10 seconds. Then clap a child's heart at about 85 beats a minute, which is 14 claps in 10 seconds. Compare your own count with 14, because 14 claps is only a typical number. Then clap the cat's heart at about 150 beats a minute, which is 25 claps in 10 seconds.  
-  *Parent says:* First count your own pulse for ten seconds. A child's heart beats about eighty-five times a minute, so about fourteen claps in ten seconds. A cat's heart beats about a hundred and fifty times a minute. Try twenty-five claps in ten seconds.  
-  *Child mode:* Count your own pulse for 10 seconds. Clap 14 times in 10 seconds. Now clap 25 times in 10 seconds.
-  - Ask: Which was harder to clap, the child or the cat? (good: The cat.; The cat was too fast to keep steady.)
-  - Note: Twenty-five claps in ten seconds is hard to keep even. It is fine if the child gets close. With 2 to 4 children: one claps, one times, and one counts the claps aloud, then swap. Everyone can also clap together. The heart rates here are rough figures for resting animals, and real animals vary.
+  *Parent does:* First count the child's own pulse for 10 seconds. Then clap 14 times in 10 seconds, which is a usual child's heart at about 85 beats a minute. Then clap a cat's heart, about 150 beats a minute, which is 25 claps in 10 seconds.  
+  *Parent says:* First count your own pulse for ten seconds. Then we clap a child's heart, and after that a cat's.  
+  *Know this first:* To find your pulse, put two fingers on the inside of your wrist, on the thumb side. A child's heart beats about 85 times a minute when resting, and a cat's about 150 times. There are six lots of 10 seconds in a minute, so we divide by 6: about 14 beats for the child and 25 for the cat.  
+  *Child mode:* Count your own pulse for 10 seconds and write it down. Now try to clap 14 times in 10 seconds, which is about how fast a child's heart beats. Was your own number close to 14? Then try the cat: 25 claps in 10 seconds. Keep the claps even, if you can.
+  - Ask: Which was harder to clap, the child or the cat? (good: The cat.; The cat was too fast to keep even.)
+  - Note: 25 claps in 10 seconds is hard to keep even, so coming close is fine. With more children, one claps, one keeps the time and one counts. These are rough numbers for resting animals, so the child's own count doesn't have to be 14.
 - **s3 (5 min)**  
-  *Parent does:* Work out how many claps a mouse and a hummingbird would need in 10 seconds. A mouse's heart beats about 600 times a minute, and a hummingbird's can reach about 1,200 times a minute in flight. Try to flutter your fingers as fast as you can for 10 seconds.  
-  *Parent says:* A mouse's heart beats about six hundred times a minute. How many beats is that in ten seconds? A hummingbird's in flight can reach about twelve hundred times a minute. How many in ten seconds?  
-  *Child mode:* A mouse's heart beats 600 times a minute. Work out its beats in 10 seconds. Then flutter your fingers as fast as you can.
-  - Ask: How many beats would a mouse's heart make in 10 seconds? (good: 100 beats.; 600 divided by 6 is 100.)
-  - Ask: Why do you think a small animal's heart beats faster than a big one's? (good: Small bodies lose heat fast.; Small bodies burn food faster for their size.; Small hearts squeeze less blood at a time.)
-  - Note: A mouse's heart makes 100 beats in 10 seconds, and a hummingbird's 200. Nobody can clap that fast, and that is the point. Reasons for the pattern are in the explanation called Heart rates in other animals.
+  *Parent does:* Work out how many beats a mouse's heart (about 600 a minute) and a flying hummingbird's heart (up to about 1,200 a minute) make in 10 seconds. Then the child taps the fingers on the table as fast as possible for 10 seconds.  
+  *Parent says:* A mouse's heart beats about six hundred times a minute. How many beats is that in ten seconds? And a hummingbird's, when she's flying, can reach about twelve hundred.  
+  *Child mode:* A mouse's heart beats about 600 times in a minute. A hummingbird's can reach about 1,200 while the bird is flying. Divide each number by 6 to find the beats in 10 seconds. Then tap one finger on the table as fast as you can for 10 seconds, while somebody tries to count. Who is faster, you or the mouse?
+  - Ask: How many beats does a mouse's heart make in 10 seconds? (good: 100 beats.; 600 divided by 6 is 100.)
+  - Ask: Why do you think a small animal's heart beats faster than a big one's? (good: Small bodies get cold fast.; Small animals have to eat a lot for their size.; A small heart pushes only a little blood each time.)
+  - Tried it? See why: A mouse's heart makes 100 beats in 10 seconds and a flying hummingbird's about 200. Most people can tap a finger about 50 to 60 times in that time, so nobody can keep up. Small warm bodies lose heat fast and have to burn food fast, and for that they need a quick supply of oxygen in the blood.
+  - Note: Counting fast taps is hard. The counter can make a dot on paper for each tap and count them afterwards, or just guess.
 
 ## Projects
 ### p1 · A Day in Pulse: two days, two lines (60 min, 2 days)
-- **safety:** The child only sits, stands and plays normally. Take the counts between normal activities and do not push the child to run.
-- **record:** Write six pulse counts for each day, the time of each and what you were doing. Draw two lines on one graph, or circle the highest and lowest of each day.
-- **schedule:** day 1: Count your pulse at six moments in the day, and write each number. (30 min); day 2: Count at the same six moments again, draw both days as two lines, and compare. (30 min)
+- **safety:** The child lives a normal day, and doesn't have to run for this. Count between the things you do anyway.
+- **record:** Write six pulse counts for each day, with the time and what you were doing. Draw both days on one graph, or circle the highest and the lowest number of each day.
+- **schedule:** day 1: Count your pulse at six moments of the day, and write each number down. (30 min); day 2: Count at the same six moments again. Then draw both days as two lines and compare them. (30 min)
 - **s1 (8 min)**  
-  *Parent does:* Draw a table with six rows. The rows are waking in bed, after breakfast, at study time, right after play, after dinner, and in bed before sleep. Guess which will be highest and lowest.  
-  *Parent says:* We will count your pulse at six moments today. Which moment do you think will be highest, and which lowest? Why?  
-  *Child mode:* Look at the six moments. Guess which will be highest and which lowest.
-  - Ask: At which moment do you think your pulse is highest, and why? (good: Right after play.; After running around.; When I am excited.)
-  - Note: One child: the parent helps count at the moments the child is busy. With 2 to 4 children: each child keeps their own table and colour, and siblings count each other's pulse, which also gives a second counter. A school day or a holiday day can both work, but keep the two days alike so the lines can be compared.
+  *Parent does:* Draw a table with six rows: waking up in bed, after breakfast, at study time, right after play, after dinner, and in bed before sleep. Ask which will be highest and which lowest.  
+  *Parent says:* We'll count your pulse at six moments today. When do you think it'll be highest, and when lowest?  
+  *Child mode:* Draw a table with six rows, one for each moment: waking up in bed, after breakfast, study time, right after play, after dinner, and in bed before you sleep. Make one column for day 1 and one for day 2. Now guess. Put a star next to the moment when you think your pulse will be highest, and a circle next to the lowest.
+  - Ask: When do you think your pulse will be highest, and why? (good: Right after play.; When I'm excited.; In the morning, because I wake up fast.)
+  - Note: Do the table the evening before, because the first count is in bed in the morning. Choose two days that are alike, two school days or two free days, or you won't know what made the difference. Brothers and sisters can count each other, and each has their own table.
 - **s2 (8 min)**  
-  *Parent does:* On the first morning, count the pulse for 15 seconds lying in bed before getting up. Write it in the first row. Then count again after standing for one minute.  
-  *Parent says:* Before you get out of bed, find your pulse and count for fifteen seconds. Then stand up for a minute and count again.  
-  *Child mode:* Count your pulse in bed. Stand up for 1 minute. Count again.
-  - Ask: Was the pulse higher lying down or after standing up? (good: After standing up.; Higher standing.)
-  - Note: Standing usually raises the pulse by a few beats, because gravity pulls blood towards the legs. The lying-down number is often the lowest of the day.
+  *Parent does:* On the first morning, count the pulse for 15 seconds before the child gets out of bed. Write it in the first row. Then let the child stand for one minute, and count once more.  
+  *Parent says:* Stay in bed for a moment. Find your pulse and count for fifteen seconds. Then stand up for a minute, and we'll count again.  
+  *Know this first:* To find your pulse, put two fingers on the inside of your wrist, on the thumb side, and press gently. Count the taps for 15 seconds and multiply by 4. That gives your beats in one minute.  
+  *Child mode:* When you wake up, don't get up yet. Count your pulse for 15 seconds while you are lying down, multiply by 4 and write the number in the first row. Then stand up, wait for 1 minute, count again and write that number beside it. Is there a difference?
+  - Ask: Was your pulse higher when you were lying down or after you stood up? (good: After standing up.; About the same.; Lying down.)
+  - Tried it? See why: In most people the pulse is a little higher after they stand up. When you stand, some of your blood sinks towards your legs, so a bit less comes back to the heart each time, and the heart makes up for it by beating faster.
+  - Note: Keep the stopwatch and the notebook beside the bed in the evening. If the child jumps up before counting, count tomorrow and begin the project then.
 - **s3 (14 min)**  
-  *Parent does:* During the day, count the pulse at the other five moments. Count for 15 seconds, multiply by 4, and write it in the table. Write what you were doing.  
-  *Parent says:* Through the day, stop at each of the moments in your table, count for fifteen seconds, and write the number.  
-  *Child mode:* Count your pulse at each moment. Write the number and what you were doing.
-  - Note: Count right after play, before the child sits down. After a meal, the child sits quietly for a minute before the count.
+  *Parent does:* During the day, count the pulse at the other five moments: for 15 seconds, times 4. Write the number and what the child was doing.  
+  *Parent says:* When we get to the next moment in your table, we stop and count.  
+  *Child mode:* When each moment in your table comes, count your pulse for 15 seconds, multiply by 4 and write it down. Also write what you were doing just before. After play, count straight away, before you sit down. After a meal, sit quietly for a minute first.
+  - Note: Alarms on a phone help you to remember. If you miss a moment, leave the box empty. An empty box is better than a made-up number.
 - **s4 (20 min)**  
-  *Parent does:* On day 2, count at the same six moments. Then draw a graph with the time of day along the bottom and beats per minute up the side. Draw day 1 in one colour and day 2 in another colour. Or skip the graph. Circle the highest and lowest of each day in the table.  
-  *Parent says:* Today we count at the same six moments. Then we draw both days on one graph, in two colours.  
-  *Child mode:* Count again at the same six moments. Draw both days on one graph. Or circle each day's highest and lowest.
+  *Parent does:* On day 2, count at the same six moments. Then draw a graph with the six moments along the bottom and beats per minute up the side, day 1 in one colour and day 2 in another. Or circle the highest and the lowest of each day in the table.  
+  *Parent says:* Today we count at the same six moments. Then we draw both days in two colours.  
+  *Know this first:* On this graph, the six moments stand along the bottom, from morning on the left to night on the right. The numbers up the side are beats per minute. Each dot is one count, and the line joins the dots of one day.  
+  *Child mode:* Count again at the same six moments. In the evening, draw your graph. Write the six moments along the bottom and the numbers 60, 80, 100, 120, 140 up the side. Put a dot for each count of day 1 and join the dots, and then do day 2 in another colour. If you don't want to draw, circle the highest and the lowest number of each day.
 - **s5 (10 min)**  
-  *Parent does:* Look at the two lines together. Ask what is the same and what is different. Ask which moments were highest and lowest, which numbers show it, and why the child thinks so.  
-  *Parent says:* Look at your two lines. What is the same on both days? What is different? What do you think caused each difference?  
-  *Child mode:* Put your two days side by side. Point to one thing that is the same and one that is different.
-  - Ask: What stayed the same on both days? (good: The highest point was after play.; The lowest point was in bed.)
-  - Ask: What changed, and what do you think made it change? (good: I was more excited on one day.; I played harder on one day.; I counted a little differently.)
+  *Parent does:* Look at the two lines together. Ask what is the same and what is different, which moments were highest and lowest, and why the child thinks so.  
+  *Parent says:* Look at your two lines. What's the same on both days, and what's different?  
+  *Child mode:* Look at your two lines. Find one thing that is the same on both days and one thing that is different, and point to them. Was the highest moment the one you put a star next to? What could have made the days different?
+  - Ask: What was the same on both days? (good: It was highest after play.; It was lowest in bed.)
+  - Ask: What was different, and what could have made it different? (good: I was more excited on one day.; I played harder.; Maybe I counted wrong once.)
+  - Tried it? See why: In most children the two lines have nearly the same shape, highest after play and lowest in bed, while the numbers are a few beats apart. A pulse changes by about 5 beats a minute for all sorts of small reasons, like a hot room, a worry or a full stomach. So a small difference between the days doesn't tell you much, but the shape does.
   - Note: Expect the shape to be similar on both days, with the numbers differing by a few beats. Pulse wobbles by about 5 beats a minute from many small causes, so a small difference does not mean much.
 
 ## Challenges
 ### c1 · The Calm-Down Plan: bring a racing pulse down fastest (42 min)
-- **problem:** After hard exercise, your pulse is racing. Design a routine of 45 seconds that brings it down as far as possible. Then count your pulse for 15 seconds, and test your routine against doing nothing but sitting.
-- **your turn:** Invent your own 45-second routine. Test it against sitting still, using the same exercise and the same counts. Report which brought the pulse down further, and by how many beats.
-- **constraints:** Use only things you have at home.; No medicines, no hot water and no ice.; Do not hold your breath, and never breathe fast and deep.; Test every plan after exactly the same exercise, with a full rest between tests.; The routine lasts 45 seconds. Then you count your pulse for 15 seconds.
-- **general:** Sit down and rest with the hands on the knees.; Lie down on a mat and close the eyes.; Walk slowly around the room instead of stopping.; Sip some cool water.
-- **creative:** Breathe in for a count of 4 and out for a count of 6, so the out-breath is longer.; Hum on every out-breath, which makes the out-breath longer without effort.; Hold a cool damp cloth against the face and neck while you sit.; Sit by a fan or open window while breathing slowly.; Do a short slow stretch and a slow breath together.
+- **problem:** You have just done hard exercise and your pulse is racing. Can you invent a 45-second routine that brings it down further than just sitting does? You find out by testing: after every routine you count your pulse for 15 seconds and compare.
+- **your turn:** Now invent a 45-second routine of your own. Test it against just sitting, with the same exercise and the same way of counting. Which one brought your pulse lower, and by how many beats?
+- **constraints:** Use only things you have at home.; No medicines, no hot water and no ice.; Don't hold your breath, and never breathe fast and deep.; If you use a damp cloth, keep your nose and mouth free.; Before every test do the same exercise, 45 seconds of step-ups, and rest for at least 5 minutes between two tests.; Every routine lasts 45 seconds. Then you count your pulse for 15 seconds.
+- **general:** Sit down and rest your hands on your knees.; Lie down on a mat and close your eyes.; Walk slowly round the room and don't stop at once.; Sip some cool water slowly.
+- **creative:** Breathe in for a count of 4 and out for a count of 6, so that the breath out is longer.; Hum each time you breathe out. That makes the breath out longer all by itself.; Hold a cool, damp cloth against your forehead and cheeks while you sit.; Sit near a fan or an open window and breathe slowly.; Do a slow stretch and a slow breath together.
 - **s1 (5 min)**  
-  *Parent does:* Read the problem together. Make a list of ideas for calming a racing pulse. Choose two ideas to test, plus sitting still as the comparison.  
-  *Parent says:* After hard exercise, your pulse is racing. How could you bring it down quickly? Let us list ideas and pick two to test.  
-  *Child mode:* Your pulse is racing after exercise. How could you calm it? List ideas.
+  *Parent does:* Read the problem together. Make a list of ideas for calming a racing pulse. Choose two to test. Just sitting still is the third test, to compare with.  
+  *Parent says:* Your heart is racing after you've run. What could you do to calm it? Let's write down every idea, and then pick two.  
+  *Child mode:* What could calm a racing heart? Write down all the ideas you can think of, even odd ones, and check that each fits the rules. Then choose two ideas to test. You will also test just sitting still and doing nothing, because you need something to compare your ideas with.
   - Ask: What do you do when you want to calm down? (good: Breathe slowly.; Sit down.; Drink water.; Close my eyes.)
+  - Note: Let the child choose the ideas, even if you think they won't work. Finding out that an idea doesn't work is a result too.
 - **s2 (12 min) · grown-up needed**  
-  *Parent does:* Test sitting still. The child does 45 seconds of step-ups and sits straight down. After 45 seconds of sitting, count the pulse for 15 seconds. Write the number and multiply by 4.  
-  *Parent says:* Do forty-five seconds of step-ups, then sit still for forty-five seconds. Then we count your pulse for fifteen seconds. This is the comparison.  
-  *Child mode:* Step for 45 seconds. Sit still for 45 seconds. Count your pulse for 15 seconds.
-  - Note: The count runs from 45 to 60 seconds after stopping. Use the same timing for every test. Stop at once if the child feels dizzy.
+  *Parent does:* Test sitting still. The child does 45 seconds of step-ups, then sits for 45 seconds. Then count the pulse for 15 seconds, write the number and multiply by 4.  
+  *Parent says:* Forty-five seconds of step-ups, then sit still for forty-five seconds, and then we count. This is the number you have to beat.  
+  *Know this first:* One step-up means: one foot up on the bottom stair, the other foot up, then both feet down again, one after the other. Do one every 2 seconds. (No stair? March on the spot with high knees.) To count your pulse, put two fingers on the inside of your wrist, on the thumb side.  
+  *Child mode:* Do step-ups for 45 seconds. Then sit down at once and do nothing for 45 seconds. Now count your pulse for 15 seconds, multiply by 4 and write it down next to 'just sitting'. Your ideas have to bring your pulse lower than this number.
+  - Note: So the count always starts 45 seconds after the child stops. Use the same timing in every test. Use a low, firm stair, no socks, and stay beside the child. Stop if the child feels dizzy or has pain in the chest. A child with a heart or breathing condition should ask the doctor first.
 - **s3 (15 min) · grown-up needed**  
-  *Parent does:* After a full rest of at least 5 minutes, repeat the same step-ups. This time use the first idea for 45 seconds, then count the pulse for 15 seconds. Rest, and test the second idea in the same way.  
-  *Parent says:* Same exercise, same count, but this time we try your idea. After a full rest, we try the second idea in the same way.  
-  *Child mode:* Rest. Step for 45 seconds. Try your idea. Count your pulse for 15 seconds.
-  - Note: The 5-minute rest is important, because an idea tested too soon will look better or worse than it really is. A fair test changes only the idea.
+  *Parent does:* After a rest of at least 5 minutes, repeat the same step-ups. This time use the first idea for 45 seconds, then count the pulse for 15 seconds. Rest again, and test the second idea in the same way.  
+  *Parent says:* Same exercise and same counting, but now we try your idea. Then a long rest, and we try the second one.  
+  *Child mode:* Rest for at least 5 minutes. Then do the same 45 seconds of step-ups, and use your first idea for 45 seconds. Count your pulse for 15 seconds, multiply by 4 and write it down. Rest for 5 minutes again and test your second idea in exactly the same way.
+  - Note: The long rest matters. If the pulse is still high from the last test, the next idea looks worse than it is. Only the idea may change, or you can't tell what made the difference.
 - **s4 (10 min)**  
-  *Parent does:* Compare the three numbers. Ask which idea brought the pulse down most. Ask the child to say how sure they are, given that counts wobble by a few beats.  
-  *Parent says:* Which idea brought your pulse down the most? How many beats lower than sitting still? Are you sure, or could it be a wobble in the counting?  
-  *Child mode:* Compare your three numbers. Which is the lowest?
-  - Ask: Which idea brought the pulse down the most, and by how many beats? (good: The slow breathing, by 8 beats.; Sitting still was as good as anything.)
-  - Ask: How could you make the test more trustworthy? (good: Repeat each test three times.; Test on another day.; Ask another person to do the test.)
-  - Note: A difference of fewer than 8 beats a minute could easily be counting error. An honest answer is that no idea beat sitting still by much, and that repeating the test would help. In later tests the child starts a little tired, which can make those ideas look worse. To check, sit still once more at the end and compare it with the first sit. With 2 to 4 children: each child tests their own plan, and one child times for all. Do not run the step-ups side by side. Keep the cloth cool and damp from the tap, never cold from the fridge.
+  *Parent does:* Compare the three numbers. Ask which was the lowest, and how sure the child is, since a count can easily be wrong by a beat or two.  
+  *Parent says:* Which one brought your pulse lowest? Are you sure, or could it be the counting?  
+  *Child mode:* Put your three numbers side by side: just sitting, idea 1 and idea 2. Which is the lowest, and by how many beats? If two numbers are less than 8 apart, you can't be sure, because a mistake of 2 beats in 15 seconds already makes a difference of 8. What could you do to be more sure?
+  - Ask: Which idea brought your pulse lowest, and by how many beats? (good: The slow breathing, by 12 beats.; Just sitting was as good as my ideas.)
+  - Ask: How could we be more sure? (good: Do each test three times.; Do it again on another day.; Let another person try it.)
+  - Tried it? See why: Long, slow breaths out and a cool cloth on the face can both make the vagus nerve, the brake on your heart, work a bit harder. So they may help. But sitting still also brings the pulse down fast, because the brake comes back by itself. That's why many families find only a small difference, or none.
+  - Note: In the later tests the child is a little tired, and that can make those ideas look worse. To check, test just sitting once more at the end and see if you get the same number as the first time. With more children, each tests their own idea, and one person keeps the time for all.
 
 ## Worksheets
 ### Pulse and Breath Detective (core) (core, 16 questions)
 1. (mcq) You count 18 beats in 10 seconds. How many beats per minute is that?  
    Options: 108 beats per minute / 28 beats per minute / 180 beats per minute  
-   **Answer:** 108 beats per minute. *Why:* There are six 10-second spells in a minute. 18 times 6 is 108. If you chose 28, you added 10. If you chose 180, you multiplied by 10.
+   **Answer:** 108 beats per minute. *Why:* There are six lots of 10 seconds in a minute, and 18 times 6 is 108. If you chose 28, you added 10. If you chose 180, you multiplied by 10 and not by 6.
 2. (truefalse) You should feel your pulse with your thumb, because the thumb has the strongest pulse.  
-   **Answer:** False. *Why:* False. The thumb has a pulse of its own, so you may count your own thumb's beat and not your wrist's. Use two fingers.
+   **Answer:** False. *Why:* False. The thumb does have a pulse you can feel, and that is the trouble: you might count your thumb's taps and not the ones at your wrist. Use your first two fingers.
 3. (fill) To turn a 15-second pulse count into beats per minute, you multiply by ____.  
-   **Answer:** ['4', 'four']. *Why:* Four spells of 15 seconds make one minute, so the count is multiplied by 4.
+   **Answer:** ['4', 'four']. *Why:* Four lots of 15 seconds make one minute, so the same count fits into a minute four times.
 4. (mcq) What is the pulse that you feel at your wrist?  
    Options: The same blood from that beat arriving at the wrist / A muscle in the wrist twitching / A wave of stretch moving along the artery wall  
-   **Answer:** A wave of stretch moving along the artery wall. *Why:* The heart pushes blood into the arteries, and their elastic walls stretch. The stretch travels as a wave at 5 to 10 metres a second, much faster than the blood.
+   **Answer:** A wave of stretch moving along the artery wall. *Why:* When the heart squeezes, the artery wall near it bulges, and the bulge runs along the wall to your wrist. The blood from that beat is still far behind.
 5. (order) Put these steps in the right order for counting a fair pulse.  
-   **Answer:** ['Sit quietly for two minutes', 'Find the pulse with two fingers', 'Count the taps for exactly 15 seconds', 'Multiply the count by 4']. *Why:* A fair count starts with a calm body. You then find the pulse, count for the same time every time, and finish with the sum.
-6. (count) A pulse was 80 beats per minute at rest and 112 beats per minute after 15 seconds of step-ups. By how many beats per minute did it rise?  
-   **Answer:** 32. *Why:* 112 take away 80 is 32. So the pulse rose by 32 beats per minute in only 15 seconds.
-7. (mcq) In a pulse test, the first count after stopping is a little lower than the highest pulse during the exercise. Why?  
+   **Answer:** ['Sit quietly for two minutes', 'Find the pulse with two fingers', 'Count the taps for exactly 15 seconds', 'Multiply the count by 4']. *Why:* First your body has to be calm. Then you find the pulse, count for the same time as always, and multiply at the end.
+6. (count) A child's pulse was 80 beats per minute at rest and 112 beats per minute after 15 seconds of step-ups. By how many beats per minute did it go up?  
+   **Answer:** 32. *Why:* 112 take away 80 is 32. That is a big change for only 15 seconds.
+7. (mcq) In a pulse test you count for 15 seconds after you stop stepping. This count is a little lower than your highest pulse while you were stepping. Why?  
    Options: The pulse starts to fall the moment you stop / The exercise was too easy / Counting is always wrong  
-   **Answer:** The pulse starts to fall the moment you stop. *Why:* The brake on the heart comes back within seconds. By the time the first 15-second count is over, the pulse is already falling.
+   **Answer:** The pulse starts to fall the moment you stop. *Why:* The brake on the heart comes back within seconds. So while you are still counting, your pulse is already coming down.
 8. (match) Match each part of the body to its job in breathing.  
-   **Answer:** Diaphragm → flattens downwards to make the chest bigger; Rib muscles → lift the ribs up and out; Lungs → hold the air and pass oxygen into the blood; Windpipe → carries air between the throat and the lungs. *Why:* The diaphragm and the rib muscles do the work of making the chest bigger. The lungs have no muscles of their own, and they are filled by the air that flows in.
+   **Answer:** Diaphragm → flattens downwards to make the chest bigger; Rib muscles → lift the ribs up and out; Lungs → hold the air and pass oxygen into the blood; Windpipe → carries air between the throat and the lungs. *Why:* The diaphragm and the rib muscles make the chest bigger, and then air flows in through the windpipe. The lungs have no muscles that could pull the air in.
 9. (sort) Sort each body job by who is in charge.  
-   **Answer:** Your heartbeat → Automatic only; Breathing → Automatic, but I can take over; Blinking → Automatic, but I can take over; Choosing which word to say → I decide; Digesting your lunch → Automatic only; Pointing at a bird → I decide. *Why:* The heartbeat and digestion run by themselves and you cannot order them. Breathing and blinking run by themselves, and you can also do them on purpose. Choosing a word and pointing are decisions.
-10. (label) Here is a picture of a chest cut open at the side. Label the four parts.  
-   **Answer:** ['Top, the tube going down the neck: windpipe', 'Large soft shape inside the chest: lung', 'Curved bone around the lung: rib', 'Dome-shaped muscle at the bottom: diaphragm']. *Why:* The windpipe brings air down into the lungs. The ribs form a cage round the lungs, and the diaphragm is the dome-shaped muscle underneath.
-11. (write) Describe what happened to your pulse in the Pulse Timeline test. In which stretch did it change the most?  
-   **Answer:** My pulse was 84 at rest. It rose to 108 after only 15 seconds of stepping, and to 140 after a minute. It changed the most in the first 15 seconds.. *Why:* A strong answer uses real numbers from the test and names the stretch where the change was biggest. The first 15 seconds usually show the steepest rise.
-12. (draw) Draw the shape of a pulse rising when exercise starts and falling when it stops. Mark with an arrow where it changes fastest.  
-   **Answer:** A line that rises steeply at the start and then flattens, and then falls steeply after stopping and flattens again. The arrows point to the steepest parts.. *Why:* A strong drawing shows steep parts at the beginning of the rise and at the beginning of the fall, with flatter parts after them.
-13. (write) In the activity Two Clocks, you held your breath for five seconds. What did your body want to do, and what does that tell you about who runs your breathing?  
-   **Answer:** My body wanted to breathe. Breathing is run by my brainstem all the time, and I can take over for a short while, but the brainstem pushes me to breathe again.. *Why:* A strong answer says that breathing is automatic, that you can steer it for a while, and that the body brings back the rhythm.
-14. (mcq) In a quiet breath, a tape round the chest grows only about 1 centimetre. Why does the tape not show all the extra room the lungs get?  
-   Options: The lungs do not grow when you breathe in / The tape is too long / The diaphragm moving down adds room that the tape cannot see  
-   **Answer:** The diaphragm moving down adds room that the tape cannot see. *Why:* When the diaphragm moves down, it pushes the belly out and gives the lungs much of their new room. A tape round the chest only sees the ribs.
+   **Answer:** Your heartbeat → Automatic only; Breathing → Automatic, but I can take over; Blinking → Automatic, but I can take over; Choosing which word to say → I decide; Digesting your lunch → Automatic only; Pointing at a bird → I decide. *Why:* Your heartbeat and your digestion run by themselves and you can't order them. Breathing and blinking run by themselves too, but you can also do them on purpose. Choosing a word and pointing happen only when you decide.
+10. (label) Look at the picture of a chest from the front. Four parts have a number. Write the right name next to each number.  
+   **Answer:** ['1, the tube going down from the throat: windpipe', '2, the big soft shape inside the chest: lung', '3, the curved bone around the lung: rib', '4, the dome-shaped muscle at the bottom: diaphragm']. *Why:* Air goes down the windpipe into the lungs. The ribs make a cage around the lungs, and the diaphragm is the muscle under them.
+11. (write) What happened to your pulse in the Pulse Timeline test? Use your numbers. In which part did it change fastest?  
+   **Answer:** My pulse was 84 at rest. It went up to 108 after only 15 seconds of stepping, and to 140 after a minute. It changed fastest in the first 15 seconds.. *Why:* A good answer gives real numbers from your own test and says where the change was fastest. In many children that is the first 15 seconds.
+12. (draw) On the empty graph, draw the shape of a pulse that goes up when exercise starts and comes down when it stops. Mark with arrows where it changes fastest.  
+   **Answer:** The line goes up steeply at the start and then more slowly. After stopping it falls steeply, and then more slowly. The arrows point to the two steep parts.. *Why:* A steep line means a fast change. The pulse changes fastest just after you start and just after you stop.
+13. (write) In the activity Two Clocks you held your breath for five seconds. What did your body want to do? What does that tell you about who runs your breathing?  
+   **Answer:** My body wanted to breathe again. My brainstem runs my breathing all the time. I can take over for a short while, and then my brainstem makes me breathe.. *Why:* A good answer says that breathing runs by itself, that you can take over for a while, and that the body makes you breathe again in the end.
+14. (mcq) In a quiet breath, a tape round your chest grows by only about 1 centimetre. Your lungs get more new room than that. Where does the rest come from?  
+   Options: From nowhere, because the lungs don't grow when you breathe in / From your neck getting longer / From the diaphragm moving down, which the tape can't measure  
+   **Answer:** From the diaphragm moving down, which the tape can't measure. *Why:* When the diaphragm moves down, the lungs get more room below, and your belly is pushed out. A tape round the chest only tells you about the ribs.
 15. (truefalse) A transplanted heart, whose nerves have been cut, still beats.  
-   **Answer:** True. *Why:* True. The pacemaker cells start each beat themselves, so a heart still beats when its nerves are cut. It beats faster at rest than a normal heart, because the nerve brake is missing.
+   **Answer:** True. *Why:* True. The cells of the pacemaker start each beat by themselves. But a transplanted heart beats faster at rest than other hearts, because the nerve that works like a brake is missing.
 16. (fill) Your heart is about the size of your ____.  
-   **Answer:** ['fist']. *Why:* A closed fist is about the size of a heart. Make a fist, hold it on your chest, and feel how little room the heart takes up for its big job.
-### Brake, Gas and Other Bodies (stretch) (stretch, 16 questions)
+   **Answer:** ['fist']. *Why:* Your fist is about the size of your own heart. Close your hand and hold it on your chest to see how little space that is.
+### Brake, Pedals and Other Bodies (stretch) (stretch, 16 questions)
 1. (mcq) What does the vagus nerve do to the heart?  
    Options: It makes the heart beat faster / It starts the first beat of the heart / It sends signals that slow the pacemaker down  
-   **Answer:** It sends signals that slow the pacemaker down. *Why:* The vagus nerve releases a chemical onto the pacemaker cells that makes them fire less often. The pacemaker itself starts the beats.
-2. (mcq) A person with a transplanted heart has a resting pulse of about 100. What does this suggest?  
+   **Answer:** It sends signals that slow the pacemaker down. *Why:* At its end the vagus nerve lets out a chemical beside the pacemaker cells, and then they signal less often. The pacemaker cells start the beats themselves.
+2. (mcq) A person with a transplanted heart has a resting pulse of about 100. What could be the reason?  
    Options: New hearts are weak and need to beat faster / Transplanted hearts have no pacemaker / Without the nerve brake, the heart beats at its own faster speed  
-   **Answer:** Without the nerve brake, the heart beats at its own faster speed. *Why:* The transplant cuts the nerves. Without the brake, the pacemaker beats at its own speed, which is faster than most resting pulses.
-3. (fill) The small patch of cells at the top of the heart that starts every beat is called the ____.  
-   **Answer:** ['pacemaker', 'sinoatrial node']. *Why:* The pacemaker cells make a tiny electrical signal again and again. The signal spreads over the heart, which squeezes.
+   **Answer:** Without the nerve brake, the heart beats at its own faster speed. *Why:* In a transplant the nerves to the heart are cut. Without the brake, the pacemaker goes at its own speed, and that is faster than most people's resting pulse.
+3. (fill) The small patch of cells at the top of the heart who start every beat is called the ____.  
+   **Answer:** ['pacemaker', 'sinoatrial node']. *Why:* The pacemaker cells make a tiny electrical signal again and again. It spreads over the whole heart, and the heart squeezes.
 4. (truefalse) Your pulse rises in the first seconds of running mainly because your muscles have run out of oxygen.  
-   **Answer:** False. *Why:* False. The pulse rises within a second or two, long before the muscles run low. The first jump happens because the brake signals ease off.
-5. (order) Put these in order for what happens in the heart when a child starts to run.  
-   **Answer:** ['The brake signals ease off', 'The pulse jumps up within a second or two', 'Adrenaline and the gas nerves push the pulse higher', 'The pulse levels off at a higher steady rate']. *Why:* The brake is the quickest to change, which gives the first jump. The slower signals add more speed over the next minute.
+   **Answer:** False. *Why:* False. The pulse jumps up within a second or two, and the muscles still have oxygen then. The first jump comes because the brake signals ease off.
+5. (order) What happens to the heart when a child starts to run? Put these in order.  
+   **Answer:** ['The brake signals ease off', 'The pulse jumps up within a second or two', 'Adrenaline and the nerves that speed the heart push the pulse higher', 'The pulse stays at a higher, steady number']. *Why:* The brake can change fastest, and that gives the first jump. The other signals take longer and add more speed during the next minute.
 6. (match) Match each animal to about how fast the heart beats at rest.  
-   **Answer:** Elephant → about 30 beats a minute; Child → about 85 beats a minute; Cat → about 150 beats a minute; Mouse → about 600 beats a minute. *Why:* The smaller the animal, the faster the heart usually beats. Small bodies lose heat quickly and burn food quickly.
+   **Answer:** Elephant → about 30 beats a minute; Child → about 85 beats a minute; Cat → about 150 beats a minute; Mouse → about 600 beats a minute. *Why:* The smaller the animal, the faster the heart usually beats. Small warm bodies lose heat quickly and have to burn food quickly.
 7. (count) A mouse's heart beats 600 times a minute. How many times does it beat in 10 seconds?  
-   **Answer:** 100. *Why:* 10 seconds is one sixth of a minute. 600 divided by 6 is 100.
+   **Answer:** 100. *Why:* There are six lots of 10 seconds in a minute, so divide by 6. 600 divided by 6 is 100.
 8. (odd) Which one is the odd one out? Pulling your hand off a hot tava, jumping at a loud bang, your leg kicking when the doctor taps your knee, or deciding to wave at a friend.  
-   **Answer:** Deciding to wave. The other three are reflexes that happen without a decision.. *Why:* A reflex is a very fast automatic reaction. Waving is a choice that starts in the thinking part of the brain.
-9. (mcq) Here is a made-up graph of a child's pulse. Between which two points does the pulse rise the most in each second?  
+   **Answer:** Deciding to wave at a friend. The other three are reflexes, and nobody decides them.. *Why:* A reflex is a very fast automatic reaction. Waving starts in the thinking part of the brain, when you choose to do it.
+9. (mcq) Look at the graph of a child's pulse (the numbers are made up). In which part does the pulse go up fastest?  
    Options: Rest to 15 seconds / 15 seconds to 30 seconds / 30 seconds to 60 seconds  
-   **Answer:** Rest to 15 seconds. *Why:* In the first 15 seconds the pulse rose by 24 beats, which is about 1.6 beats every second. Later it rose more slowly.
-10. (mcq) Why is it dangerous to breathe fast and deep many times before holding your breath underwater?  
-   Options: It fills your lungs with too much air / It makes your heart stop / It lowers carbon dioxide, so the urge to breathe comes late and you can faint  
-   **Answer:** It lowers carbon dioxide, so the urge to breathe comes late and you can faint. *Why:* The urge to breathe comes mostly from rising carbon dioxide. Fast deep breathing removes carbon dioxide, so the warning comes late, while oxygen can run low enough to make you faint.
-11. (truefalse) The signal that a nerve sends to slow a heart is a chemical released at the heart.  
-   **Answer:** True. *Why:* True. In 1921, Otto Loewi showed that fluid from a slowed frog heart slowed a second heart that had no nerve. The chemical was later named acetylcholine.
-12. (write) In your own words, explain why a resting heart beats more slowly than its own pacemaker would. Use the word brake.  
-   **Answer:** The pacemaker would beat at about 100 or more. A nerve called the vagus nerve sends steady signals that act like a brake and slow the pacemaker. At rest the brake is on, so the pulse is lower.. *Why:* A strong answer says that the pacemaker has its own faster speed, that a nerve slows it, and that the brake is on at rest.
-13. (write) A hummingbird is tiny and a blue whale is huge. Give one reason their hearts beat at such different speeds.  
-   **Answer:** Tiny hummingbirds lose heat quickly and burn food very fast, so their cells need oxygen very fast and their hearts beat over 1,000 times a minute. A blue whale is huge and can slow the heart to a few beats a minute when diving.. *Why:* A strong answer says that small bodies burn food faster for their size, so they need a faster heart. It may also say that a diving whale slows the heart to save oxygen.
-14. (draw) Draw a side view of a chest breathing in and breathing out. Show the diaphragm and the ribs in both pictures.  
-   **Answer:** Two pictures. Breathing in: the diaphragm is flat and the ribs are lifted. Breathing out: the diaphragm is domed upwards and the ribs are lower.. *Why:* A strong drawing shows the diaphragm flat and the ribs lifted for breathing in, and domed and lowered for breathing out.
-15. (label) Here is a picture of a heart with two nerves coming to it. Label what each part does.  
-   **Answer:** ['Small patch at the top that starts each beat: pacemaker', 'Nerve that slows the pacemaker, the brake: vagus nerve', 'Nerve that speeds the pacemaker up, the gas: nerve that adds speed']. *Why:* The pacemaker starts the beats. The vagus nerve acts as a brake, and a second set of nerves, helped by adrenaline, acts as the gas.
-16. (perspective) Your pulse speeds up a little when you breathe in and slows down a little when you breathe out. Here are three ideas about why.  
-   **Answer:** Answers vary. A strong answer picks one idea, gives a reason, and suggests a test. For example, to test the first idea, measure how well the lungs swap gases when the heart follows the breath and when it does not.. *Why:* Scientists still do not agree about the reason. A good answer shows that you can say what evidence would change your mind.
+   **Answer:** Rest to 15 seconds. *Why:* In the first 15 seconds it goes up by 24. In the next 15 seconds it goes up by 16, and in the last 30 seconds also by 16, though that part is twice as long.
+10. (mcq) Why is it dangerous to breathe fast and deep many times before you hold your breath under water?  
+   Options: It puts too much air into your lungs / It makes your heart stop / It lowers carbon dioxide, so the urge to breathe comes too late and you can faint  
+   **Answer:** It lowers carbon dioxide, so the urge to breathe comes too late and you can faint. *Why:* The urge to breathe comes mostly from carbon dioxide going up. If you breathe out a lot of it first, the warning comes late, and by then there may be too little oxygen to stay awake. In water a person who faints can drown.
+11. (truefalse) A nerve slows the heart by letting out a chemical at the heart.  
+   **Answer:** True. *Why:* True. In 1921 Otto Loewi took the salty water from around a slowed frog heart and put it on a second heart, and the second heart slowed down too. The chemical was later shown to be acetylcholine.
+12. (write) Why does a resting heart beat more slowly than its pacemaker would on its own? Explain in your own words, and use the word brake.  
+   **Answer:** The pacemaker on its own would beat about 100 times a minute or more. The vagus nerve keeps sending signals that slow it down, like a brake. At rest the brake is on, so the pulse is lower.. *Why:* A good answer says that the pacemaker has its own faster speed, that a nerve slows it, and that this happens all the time at rest.
+13. (write) A hummingbird is tiny and a blue whale is huge. Give one reason why their hearts beat at such different speeds.  
+   **Answer:** A hummingbird loses heat fast and burns food very fast, so the cells need oxygen very quickly and the heart beats more than 1,000 times a minute in flight. A blue whale is huge and loses heat slowly, and deep under water the whale's heart goes down to about 2 beats a minute, which saves oxygen.. *Why:* A good answer says that small warm bodies burn food faster for their size, so they need a faster heart. You may also have said that a diving whale saves oxygen.
+14. (draw) Draw a chest breathing in and a chest breathing out, seen from the front. Show the diaphragm and the ribs in both.  
+   **Answer:** Breathing in: the diaphragm is flat and low, and the ribs are lifted and wider apart. Breathing out: the diaphragm is a dome, higher up, and the ribs are lower.. *Why:* Check two things in your drawing: the diaphragm should be flat for breathing in and domed for breathing out, and the chest should be bigger for breathing in.
+15. (label) Look at the picture of a heart with two nerves coming to it. Three things have a number. Write the right name next to each number.  
+   **Answer:** ['1, the small patch at the top where each beat starts: pacemaker', '2, the nerve from the brainstem that slows the heart, like a brake: vagus nerve', '3, the nerve that makes the heart faster, like pedals: nerve that adds speed']. *Why:* The pacemaker starts the beats. The vagus nerve slows them down, and the other nerves, together with adrenaline, make them faster.
+16. (perspective) Your pulse goes a little faster when you breathe in and a little slower when you breathe out. Here are three ideas about why.  
+   **Answer:** There are many good answers. For example: to test the first idea, measure how much oxygen the blood picks up when the heart follows the breath, and when it doesn't.. *Why:* Scientists still don't agree on this. A good answer names one idea and says what you would measure, and what result would make you change your mind.
 ### Think Like a Heart Scientist (challenge) (challenge, 15 questions)
-1. (write) You count 21, 22 and 29 beats in three counts of 15 seconds at rest. You want one number for your resting pulse. What should you do, and why?  
-   **Answer:** Count again, because 29 is far from the other two and may be a miscount, or you may have moved. Then use the numbers that agree, such as 21 and 22, and say the pulse is about 86 beats per minute.. *Why:* A strong answer spots the odd number, offers a reason, and uses repeated counts to get a trustworthy number. A miscount of one beat in 15 seconds is 4 beats per minute.
-2. (count) A child's heart beats 85 times a minute. About how many beats is that in one hour?  
-   **Answer:** 5,100. *Why:* There are 60 minutes in an hour. 85 times 60 is 5,100.
-3. (write) After exercise, a pulse falls from 150 to 120 in the first minute. In the next minute it falls from 120 to 108. Explain why the second fall is smaller.  
-   **Answer:** The brake on the heart comes back quickly, so the pulse falls fast in the first minute. After that the body is still warm and still has some adrenaline, so the pulse comes down slowly.. *Why:* A strong answer says that the fast part of the fall is the brake returning, and that the slow part is the body winding down. The first fall was 30 beats and the second was 12.
-4. (mcq) Doctors give a rested grown-up a drug that blocks the vagus nerve. What do they find?  
-   Options: The pulse falls to nearly zero / Nothing changes / The pulse rises towards the pacemaker's own speed of about 100  
-   **Answer:** The pulse rises towards the pacemaker's own speed of about 100. *Why:* If the brake is blocked, the pacemaker beats at its own speed. This is evidence that the vagus brake is on at rest.
+1. (write) You count your resting pulse three times, for 15 seconds each, and get 21, 22 and 29. You want one number you can trust. What should you do, and why?  
+   **Answer:** Count again, because 29 is far from the other two. Maybe I miscounted, or I moved. If the next count is also near 21 or 22, I use those, and my pulse is about 86 beats per minute.. *Why:* A good answer notices the number that doesn't fit, gives a possible reason and counts again. Just leaving out 29 because you don't like it would not be fair.
+2. (count) A child's heart beats 85 times a minute. How many beats is that in one hour?  
+   **Answer:** 5,100. *Why:* There are 60 minutes in an hour, and 85 times 60 is 5,100.
+3. (write) After exercise, a pulse comes down from 150 to 120 in the first minute, and from 120 to 108 in the second. Why is the second fall smaller?  
+   **Answer:** The brake on the heart comes back quickly, so the pulse falls a lot in the first minute. After that the body is still warm and there is still some adrenaline in the blood, so the rest goes slowly.. *Why:* The first fall is 30 beats and the second is 12. A good answer says that the brake comes back fast and that heat and adrenaline go away slowly.
+4. (mcq) Doctors give a resting grown-up a medicine that blocks the signals of the vagus nerve. What happens to the pulse?  
+   Options: It falls nearly to zero / It stays the same / It goes up towards the pacemaker's own speed of about 100  
+   **Answer:** It goes up towards the pacemaker's own speed of about 100. *Why:* Without the brake, the pacemaker goes at its own speed. That is how we know the brake is on while a person rests.
 5. (truefalse) The vagus nerve slows the heart by sending electricity straight into the heart muscle.  
-   **Answer:** False. *Why:* False. The nerve releases a chemical, acetylcholine, onto the pacemaker cells, and the chemical slows them.
-6. (perspective) A coach says: breathe slowly and calm your heart before the race. A rower says: I want my heart racing before the race, because it means I am ready.  
-   **Answer:** Answers vary. A strong answer uses what is known, that the pulse rises before exercise because the brake eases, and suggests a test such as comparing race times with and without a slow-breathing routine.. *Why:* All three views have something right. A strong answer says what each one gets right, and picks a test.
-7. (sort) Sort each animal by whether the animal's resting heart beats faster or slower than a child's, which is about 85 beats a minute.  
-   **Answer:** Mouse → Faster than a child; Cat → Faster than a child; Hummingbird → Faster than a child; Elephant → Slower than a child; Blue whale diving → Slower than a child. *Why:* Small animals have fast hearts and large animals have slow hearts. A diving blue whale slows the heart to only a few beats a minute.
-8. (mcq) Why do insects not need blood to carry oxygen to their cells?  
-   Options: Insects do not use oxygen / Tiny air tubes carry air to every part of the body / Insects get oxygen from the food they eat  
-   **Answer:** Tiny air tubes carry air to every part of the body. *Why:* An insect breathes through small holes in the sides that lead to a branching system of air tubes, so the air reaches the cells directly.
-9. (order) Put these in the order they happen as you hold your breath.  
-   **Answer:** ['You breathe in and hold', 'Carbon dioxide slowly builds up in the blood', 'Sensors notice the carbon dioxide', 'An urge to breathe grows', 'The brainstem forces you to breathe']. *Why:* Holding your breath lets carbon dioxide build up. Sensors notice it, and the urge grows until the brainstem takes over.
-10. (write) Many scientists once thought nerves could only make organs do more. What finding showed this was wrong, and why was it a surprise?  
-   **Answer:** In 1845 two brothers, the Webers, sent a small current into the vagus nerve of a frog, and the heart slowed down. It was a surprise because people thought a nerve could only push an organ to work harder.. *Why:* A strong answer says that a nerve was shown to slow an organ, and that this was a surprise because nerves were thought to make organs do more.
-11. (count) Before step-ups, a child's pulse is 84. After a minute of step-ups it is 140. After one minute of rest it is 110. The step-ups added extra beats to the pulse. How many of those extra beats were lost in the first minute of rest?  
-   **Answer:** 30. *Why:* The pulse rose from 84 to 140, which is 56 extra beats. After one minute of rest it was 110, so it had fallen by 140 take away 110, which is 30 beats.
-12. (draw) Draw a diagram of the two routes that control your breathing. Use arrows to show the automatic route from the brainstem and the take-over route from the thinking part of the brain.  
-   **Answer:** A brain with two arrows. One arrow goes from the brainstem to the breathing muscles, marked automatic. A second arrow goes from the top of the brain to the same muscles, marked I decide.. *Why:* A strong drawing shows that both routes lead to the same muscles. This is why you can hold your breath, and why the body takes over again when you let go.
-13. (write) Explain why you cannot hold your breath until you faint, and why it is still unsafe to breathe fast and deep first.  
-   **Answer:** As carbon dioxide builds up, the urge to breathe becomes too strong and you breathe before you faint. But fast deep breaths wash carbon dioxide out of the blood, so the urge comes late, and the oxygen can run too low first.. *Why:* A strong answer says that the urge comes from carbon dioxide, that it usually wins, and that overbreathing delays the warning.
-14. (mcq) Two children do the same step-ups. One has a pulse of 130 and the other has a pulse of 150. What is the best conclusion?  
-   Options: The child with 150 is unhealthy / The child with 130 is unfit / Nothing yet, because people differ and counts wobble by a few beats  
-   **Answer:** Nothing yet, because people differ and counts wobble by a few beats. *Why:* Heart rate after exercise varies from person to person for many reasons, such as age, size, how well they slept and how hard they stepped. One count cannot say who is healthier.
-15. (write) Design a fair test to find out whether your pulse rises while you wait for a race to start. Say what you would count, how often, and what you would keep the same.  
-   **Answer:** I would count my pulse for 15 seconds while sitting calmly, and again while waiting for a race that never starts. I would do three pairs, change the order, and use the same wrist and the same time of day.. *Why:* A strong answer compares a calm count with a waiting count, repeats the pair, mixes the order, and keeps the counting method the same.
+   **Answer:** False. *Why:* False. At its end the nerve lets out a chemical, acetylcholine, beside the pacemaker cells, and that slows them down.
+6. (perspective) A coach and a rower disagree about what to do before a race, and a scientist joins in. All three are imagined.  
+   **Answer:** There are many good answers. For example: I agree with the rower, because the pulse goes up when the brake eases off, and then the body is ready. I would test it by timing the same race on different days, sometimes with slow breathing before it and sometimes without.. *Why:* Each of them has something right. A good answer says what that is, and suggests a test that could show who is right about the race times.
+7. (sort) Does each animal's heart beat faster or slower than a resting child's, which is about 85 beats a minute? The elephant, the cat and the mouse are resting.  
+   **Answer:** Mouse → Faster than a child; Cat → Faster than a child; Hummingbird, flying → Faster than a child; Elephant → Slower than a child; Blue whale, diving → Slower than a child. *Why:* Small animals usually have faster hearts than big ones. A mouse's heart beats about 600 times a minute, and a diving blue whale's only about 2.
+8. (mcq) Most insects have blood that doesn't carry oxygen. How does the oxygen get to their cells?  
+   Options: Insects don't use oxygen / Tiny air tubes carry air to every part of the body / They get oxygen from the food they eat  
+   **Answer:** Tiny air tubes carry air to every part of the body. *Why:* An insect has small holes along the sides of the body. They lead to air tubes that branch and get thinner and thinner, until they reach the cells.
+9. (order) What happens when you hold your breath? Put these in order.  
+   **Answer:** ['You breathe in and hold', 'Carbon dioxide slowly builds up in the blood', 'Sensors notice the carbon dioxide', 'An urge to breathe grows', 'The brainstem forces you to breathe']. *Why:* Your cells go on making carbon dioxide while you hold your breath, so it builds up. Sensors notice it and the urge grows, until your brainstem makes you breathe.
+10. (write) Many scientists once thought that a nerve can only make an organ do more. What showed that this was wrong, and why did it surprise people?  
+   **Answer:** In 1845 the brothers Ernst Heinrich and Eduard Weber sent a small electric current into the vagus nerve of a frog, and the heart slowed down. People were surprised because they knew nerves that make muscles squeeze, and they expected the heart to go faster.. *Why:* A good answer says that a nerve slowed an organ down, and that people had expected the opposite.
+11. (count) A child's pulse is 84 before step-ups, 140 after a minute of step-ups, and 110 after one minute of rest. By how many beats a minute did it come down in that minute of rest?  
+   **Answer:** 30. *Why:* 140 take away 110 is 30. The step-ups had raised it by 56 (140 take away 84), so a bit more than half of that was gone after one minute.
+12. (draw) Draw the two paths that can run your breathing. Use one arrow for the path from the brainstem and one for the path from the thinking part of the brain.  
+   **Answer:** Two arrows that end at the same breathing muscles. One comes from the brainstem and is marked 'by itself'. The other comes from the top of the brain and is marked 'I take over'.. *Why:* Both arrows should end at the same muscles. That is why you can hold your breath, and why your breathing goes on by itself when you stop thinking about it.
+13. (write) Sitting on dry land after normal breathing, you nearly always take a breath before you could faint. Explain why. Then explain why it's dangerous to breathe fast and deep first.  
+   **Answer:** Carbon dioxide builds up in the blood and the urge to breathe gets so strong that I have to breathe. If I breathe fast and deep first, I blow out a lot of carbon dioxide. Then the urge comes too late, and the oxygen can get so low that I faint.. *Why:* A good answer says that the urge comes from carbon dioxide, and that fast, deep breaths make the warning come too late.
+14. (mcq) Two children do the same step-ups. Afterwards one has a pulse of 130 and the other 150. What can you say from this?  
+   Options: The child with 150 is ill / The child with 130 is not trying / Nothing yet, because people are different and a count can be wrong by a few beats  
+   **Answer:** Nothing yet, because people are different and a count can be wrong by a few beats. *Why:* A pulse after exercise depends on many things: age, size, how you slept, how hot it is, how hard you stepped. One count can't tell you who is healthier.
+15. (write) How could you find out whether your pulse goes up while you wait for a race to start? Say what you would count, how often, and what you would keep the same.  
+   **Answer:** I would count my pulse for 15 seconds while I stand calmly, and again while I wait for somebody to say go. I would do it three times and rest in between. I would use the same wrist, the same two fingers, and stand in the same way both times.. *Why:* A good test has something to compare with, is done more than once, and changes only one thing, which here is the waiting.
 
 ## Videos
-- **The Pacemaker of the Heart - SA and AV Nodes Made EASY!** (Interactive Biology, 8 min) id `1hStVXf9Y24`: To see the pacemaker, the beating heart and the nerve signals that change its speed. *Check:* Id confirmed with YouTube (title and channel match). A parent should preview it first.
-- **How Breathing Works** (NHLBI, 4 min) id `dXHkCDohf70`: To see the diaphragm flatten and the ribs lift as the chest grows and air flows in. *Check:* Id confirmed with YouTube (title and channel match). A parent should preview it first.
-- **Cardiovascular Response to Exercise** (Dr Matt & Dr Mike, 9 min) id `0FID5qRGXGg`: To see pulse and breathing rise and fall during exercise, in a clear animation or a real laboratory test. *Check:* Id confirmed with YouTube (title and channel match). A parent should preview it first.
+- **The Pacemaker of the Heart - SA and AV Nodes Made EASY!** (Interactive Biology, 8 min) id `1hStVXf9Y24`: Here you can see the pacemaker, and how the signal spreads over the heart. *Check:* Id confirmed with YouTube (title and channel match). A parent should preview it first.
+- **How Breathing Works** (NHLBI, 4 min) id `dXHkCDohf70`: Here you can see the diaphragm flatten and the ribs lift, so that air flows in. *Check:* Id confirmed with YouTube (title and channel match). A parent should preview it first.
+- **Cardiovascular Response to Exercise** (Dr Matt & Dr Mike, 9 min) id `0FID5qRGXGg`: Here you can see what the heart and the breathing do when a person exercises. *Check:* Id confirmed with YouTube (title and channel match). A parent should preview it first.
 
 ## Quiz
 1. (mcq) You count 19 beats in 15 seconds. What is the pulse per minute?  
    Options: 34 beats per minute / 19 beats per minute / 76 beats per minute  
-   **Answer:** 76 beats per minute. *Why:* There are four 15-second spells in a minute. 19 times 4 is 76. If you chose 34, you added 15.
-2. (mcq) Why does a resting heart beat more slowly than a heart with no nerves attached?  
+   **Answer:** 76 beats per minute. *Why:* There are four lots of 15 seconds in a minute, and 19 times 4 is 76. If you chose 34, you added 15.
+2. (mcq) A resting heart beats more slowly than a heart with no nerves attached. Why?  
    Options: The heart is lazy when you rest / The lungs squeeze the heart / A nerve keeps sending signals that slow the pacemaker  
-   **Answer:** A nerve keeps sending signals that slow the pacemaker. *Why:* The vagus nerve acts like a brake on the pacemaker. A heart with no nerves attached beats at its own faster speed.
+   **Answer:** A nerve keeps sending signals that slow the pacemaker. *Why:* The vagus nerve works like a brake on the pacemaker. A heart without that nerve beats at its own, faster speed.
 3. (mcq) A child's pulse is 84 at rest, 108 after 15 seconds of step-ups and 140 after 60 seconds. During which stretch was the pulse rising fastest?  
    Options: In the first 15 seconds / In the last 30 seconds / It rose by the same amount each second  
-   **Answer:** In the first 15 seconds. *Why:* It rose by 24 beats in the first 15 seconds, which is about 1.6 beats a second. After that it rose by less than 1 beat a second (about 0.7), and then less.
+   **Answer:** In the first 15 seconds. *Why:* In the first 15 seconds it went up by 24 beats a minute. In the next 45 seconds it went up by 32, but that took three times as long, so it was slower.
 4. (mcq) What does your diaphragm do when you breathe in?  
    Options: It relaxes and rises / It tightens and flattens downwards / It stays still while the lungs pull in air  
-   **Answer:** It tightens and flattens downwards. *Why:* The diaphragm flattens and the ribs lift, so the chest grows. The pressure inside falls and air flows in. The lungs have no muscle of their own.
-5. (truefalse) If you are brave enough, you can hold your breath until you faint.  
-   **Answer:** False. *Why:* False. As carbon dioxide builds up, the urge to breathe becomes too strong, and you breathe before you faint. Never try to push through it.
+   **Answer:** It tightens and flattens downwards. *Why:* The diaphragm flattens and the ribs lift, so there is more room in the chest and air flows in. The lungs can't pull air in, because they have no muscle that could do it.
+5. (truefalse) If you are brave enough, you can simply decide to hold your breath for as long as you like.  
+   **Answer:** False. *Why:* False, and bravery has nothing to do with it. Carbon dioxide builds up in your blood, and the urge to breathe gets stronger until you take a breath. Never try to fight it, and never play breath-holding games in water.
 6. (mcq) Which of these is automatic, but you can also take over?  
    Options: Your heartbeat / Breathing / Digesting lunch  
-   **Answer:** Breathing. *Why:* Breathing runs by itself in your sleep, and you can hold it, sigh or sing. You cannot order your heartbeat or your digestion.
-7. (mcq) A runner starts to run. What is the first change in the nerve signals to her heart?  
+   **Answer:** Breathing. *Why:* Breathing goes on while you sleep, and you can also hold your breath, sigh or sing. You can't order your heartbeat or your digestion.
+7. (mcq) A girl starts to run. What changes first in the signals to her heart?  
    Options: The heart stops for a moment / The lungs tell the heart to wait / The brake signals ease off  
-   **Answer:** The brake signals ease off. *Why:* The brake easing off gives the quick first jump in pulse within a second or two. Slower signals then add more speed.
-8. (fill) The dome-shaped muscle under the lungs that flattens when you breathe in is the ____.  
-   **Answer:** ['diaphragm']. *Why:* The diaphragm is the main muscle of breathing in. When it flattens, the chest gets bigger.
+   **Answer:** The brake signals ease off. *Why:* The brake can ease off within a second or two, and that gives the first quick jump. The signals that push the heart faster take longer.
+8. (fill) The dome-shaped muscle under your lungs that flattens when you breathe in is called the ____.  
+   **Answer:** ['diaphragm']. *Why:* The diaphragm does most of the work of breathing in. When it flattens, the chest has more room and air flows in.
 9. (mcq) Which of these animals has the fastest heart at rest?  
    Options: An elephant / A child / A mouse  
-   **Answer:** A mouse. *Why:* A mouse's heart beats about 600 times a minute. A child's beats about 85, and an elephant's about 30. Small bodies burn food faster for their size.
-10. (mcq) A frog's heart slows when the vagus nerve is stimulated. Which old idea did this prove wrong?  
-   Options: That nerves can only make organs do more / That frogs have hearts / That hearts beat  
-   **Answer:** That nerves can only make organs do more. *Why:* Many scientists thought a nerve could only push an organ to work harder. The result showed that a nerve can also slow an organ.
+   **Answer:** A mouse. *Why:* A mouse's heart beats about 600 times a minute, a child's about 85 and an elephant's about 30. Small warm bodies lose heat fast and have to burn food fast.
+10. (mcq) In 1845 two brothers sent a current into a frog's vagus nerve, and the heart slowed down. Which old idea did this prove wrong?  
+   Options: That nerves can only make organs do more / That frogs have hearts / That a heart pushes blood  
+   **Answer:** That nerves can only make organs do more. *Why:* People knew nerves that make muscles squeeze, so many thought nerves could only push. This nerve did the opposite.
 11. (mcq) A child counts 20, 21 and 29 beats in three counts of 15 seconds at rest. What is the best thing to do?  
    Options: Use 29, because it is the biggest / Add the three numbers together / Count again, because 29 is far from the other two  
-   **Answer:** Count again, because 29 is far from the other two. *Why:* A repeated count helps to find a number you can trust. A single count far from the others may be a miscount, or the child may have moved.
-12. (odd) Three of these happen by themselves and one is a choice. Which is the odd one out?  
+   **Answer:** Count again, because 29 is far from the other two. *Why:* 29 is far from the other two, so maybe there was a miscount, or the child moved. Counting again helps you find a number you can trust.
+12. (odd) Three of these happen by themselves, and one happens only when you decide. Which one is it?  
    Options: Pupils getting wider in the dark / Shivering when cold / Waving to a friend / Goosebumps on a cold morning  
-   **Answer:** 2. *Why:* Pupils, shivering and goosebumps are automatic. Waving is a decision that begins in the thinking part of the brain.
-13. (mcq) A heart is about the size of which of these?  
-   Options: Your closed fist / Your head / Your foot / Your whole chest  
-   **Answer:** Your closed fist. *Why:* A heart is about the size of a closed fist. It is small for the big job it does, pushing blood round the whole body with every beat.
+   **Answer:** 2. *Why:* Your pupils get wider, you shiver and you get goosebumps without deciding. Waving starts in the thinking part of your brain.
+13. (mcq) About how big is your heart?  
+   Options: Like your closed fist / Like your head / Like your foot / Like your whole chest  
+   **Answer:** Like your closed fist. *Why:* Your heart is about the size of your own fist, so a grown-up's heart is bigger than yours.
 
 ## Applications
-- Doctors and nurses count the pulse and the breathing rate of every patient who comes to a clinic, because both numbers change quickly when someone is ill.
-- An electronic pacemaker, a small battery device, is placed in the chest of a person whose own pacemaker cells do not work well, and it starts every heartbeat for them.
-- A heart-rate monitor on a wrist or a finger clip shines a light through the skin and counts the pulse by the small changes in the light.
-- An ECG machine records the tiny electrical signals of the heart, and doctors read it to see whether the beat is steady.
-- Sports coaches ask athletes to count their resting pulse and how quickly it falls after hard exercise, to see how training is going.
-- Slow breathing exercises, such as long breaths out, are taught in yoga, in singing lessons and in some hospitals to help people calm down.
-- A defibrillator, found in some malls, airports and railway stations, gives an electric shock to restart a normal heartbeat.
-- Ventilators take over the job of the breathing muscles for people who cannot breathe well by themselves.
-- Free divers and swimmers train to use the dive reflex to slow the heart and save oxygen.
-- Anaesthetists watch the heart and breathing of every patient during an operation, because both can change when the brain's control is quietened.
+- Doctors and nurses count a patient's pulse and breaths, because both numbers often change when somebody is ill.
+- If a person's own pacemaker cells don't work well, doctors can put a small machine with a battery under the skin of the chest. This electronic pacemaker sends a signal to the heart when a beat is missing.
+- A fitness band shines a small light into the skin of your wrist. At each beat there is a little more blood under the skin, so a little less light comes back, and that's how the band counts your pulse.
+- The heart's electrical signals are so strong that they can be measured on the skin. An ECG machine draws them as a line, and doctors can see whether the beat is steady.
+- Coaches ask athletes to count their pulse at rest and after hard exercise. If it comes down faster than some weeks ago, the training is helping.
+- Long, slow breaths out are taught in yoga, in singing lessons and in some hospitals, to help people calm down.
+- Sometimes a heart only trembles and no longer pushes out blood, because its signals have got mixed up. A defibrillator, which you can find at many airports and metro stations, gives an electric shock that stops the mixed-up signals, so that the heart's own pacemaker can start again.
+- When a person is too ill to breathe, a machine called a ventilator pushes air into the lungs and does the work of the breathing muscles.
+- People who dive without an air tank train for years, with others watching over them. The dive reflex slows their hearts, and that saves oxygen.
+- During an operation, a doctor called an anaesthetist watches the patient's heart and breathing the whole time, because the medicine that keeps the person asleep also makes the brainstem work less.
 
 ## Spotted around us
-- Your own pulse, tapping under two fingers at the wrist when you sit very still.
-- A cat asleep on a sofa with her side rising and falling quickly.
-- Children panting and laughing after a game of kho-kho or kabaddi.
-- A doctor at a clinic clipping a pulse oximeter on a child's finger and looking at the number.
-- A fitness band or a smartwatch showing a heart rate on someone's wrist.
-- Someone singing a long note or playing the shehnai or the nadaswaram, taking quick breaths in and long breaths out.
-- A queue of runners at the start of a race, shaking out their arms and bouncing.
-- A hiccup that jerks your chest, which is your diaphragm giving a sudden pull.
+- Your own pulse, tapping under two fingers when you sit very still.
+- A sleeping cat's side going up and down. Count the breaths and compare them with yours.
+- Children panting after a game of kho-kho or kabaddi. They are breathing faster and also deeper.
+- A small clip on somebody's finger at a clinic. It shines light through the finger and shows the pulse, and how much oxygen the blood is carrying.
+- A fitness band or a smartwatch that shows somebody's heart rate.
+- Somebody playing the shehnai or the nadaswaram, or singing a long note: a quick breath in, and a very long breath out.
+- Runners at the start of a race, bouncing and shaking out their arms. Their pulses have probably gone up already.
+- A hiccup. That jerk in your chest is your diaphragm tightening suddenly, without asking you.
 
 ## Open questions
-- **Why does the pulse speed up a little on every in-breath, and does that help the body?** Scientists have three main ideas, and none has been proved. It is hard to test, because this speed-up and slow-down is hard to switch off.
-- **How does the thinking part of the brain take over a rhythm that the brainstem makes?** Scientists know which parts of the brain are involved, but not how a decision becomes a signal to a muscle.
-- **Is there a limit to how many heartbeats a body can have in a life?** Many mammals have a similar number of heartbeats in a lifetime, but humans live much longer, and birds and bats break the pattern. Nobody agrees on the reason.
-- **How much does slow breathing change health over the long term?** Slow breathing clearly changes pulse and calm in the short term. Longer studies are still small, and results are mixed.
-- **How do heart cells that touch fall into the same rhythm?** Scientists know that cells pass tiny electrical signals through small openings between them, but they are still working out how thousands of cells agree on a rhythm.
-- **How exactly does the body know to ease the brake just before a race starts?** The rise before exercise is well known, but the paths in the brain that start it are still being mapped.
+- **Why does the pulse go a little faster with each breath in, and is that good for the body?** Scientists have three main ideas, and none of them has been proved. To test them you would have to switch this small change off and see what is missing, and that's hard to do in a living person.
+- **How does the thinking part of the brain take over a rhythm that the brainstem makes?** We know which parts of the brain take part. But nobody can say yet how a decision like 'I'll hold my breath now' becomes a signal to a muscle.
+- **Is there a limit to how many heartbeats a body can have in a life?** Many mammals, small and big, have a roughly similar number of heartbeats in a life. But humans get far more than most, and so do birds and bats. Nobody is sure why.
+- **If you breathe slowly for a few minutes every day for years, does it make you healthier?** Slow breathing changes the pulse while you do it, and many people feel calmer. But the long studies have had only a few people in them, and they don't all say the same.
+- **How do thousands of pacemaker cells agree on one beat?** Cells that touch can pass tiny electrical signals to each other through small openings. But which cell goes first, and how so many of them keep together, is still being worked out.
+- **How does the body know that it should ease the brake just before a race starts?** It has been measured many times that the pulse goes up before the start. Which parts of the brain begin it, and how, is still being studied.
 
 ## Questions to ask kids
-- Put two fingers on your wrist. Can you feel your heart right now? Is it faster or slower than when you woke up?
+- Put two fingers on your wrist. Is your heart faster or slower now than when you woke up, do you think?
 - Which can you stop for a few seconds, your breath or your heartbeat? Why do you think that is?
-- When you get excited before a game, what happens in your chest? When does that start?
-- If you could ask your heart one question, what would you ask?
-- Why do you think we blink, swallow and breathe without noticing, but can also do them on purpose?
-- What do you think a sleeping cat's heart is doing? How could you find out without waking her?
-- How would you count the pulse of someone who is running, without stopping them?
-- A mouse's heart beats 10 times a second. What would a whole day feel like to a mouse?
+- What happens in your chest when you're excited before a game? When does it start?
+- If your heart could answer one question, what would you ask?
+- We blink, swallow and breathe without noticing, and we can also do them on purpose. What else is like that?
+- How fast is a sleeping cat's heart beating, do you think? How could you find out without waking her?
+- How could you count the pulse of somebody who is running, without stopping them?
+- A mouse's heart beats 10 times in a second. What do you think a whole day feels like to a mouse?
 
 ## Jokes
-- Why did the pacemaker cell win a gold medal? *It started every race.*
-- What did the heart say to the vagus nerve? *Thanks for the brake, but can I go a bit faster?*
-- Why was the diaphragm such a good singer? *It always knew when to go down.*
-- What did the lung say after a long run? *I am out of breath, but I am still full of air.*
-- Why did the hiccup go to the doctor? *It could not stop jumping.*
-- What is a pulse's favourite game? *Tap and run.*
-- What did the rib say to the lung? *Do not worry, I have got you covered.*
-- Why did the stopwatch like counting heartbeats? *It wanted to keep time with someone.*
-- What did the elephant's heart say to the mouse's heart? *Slow down, we have all day.*
+- Why does the pacemaker cell never get a day off? *Because nobody can skip that beat.*
+- What did the heart say to the vagus nerve? *Could you please stop holding me back? I have a race in a minute.*
+- Why did the diaphragm feel flat? *Somebody had just breathed in.*
+- The lungs went for a long run. Why did they come back so tired? *They had run out of breath, and that's the only thing they had packed.*
+- Why can't a hiccup keep a secret? *It always jumps out.*
+- What did the two fingers say to the thumb? *Sorry, you can't count with us. You have your own beat.*
+- What did the ribs say to the lungs? *Relax, we've got you surrounded.*
+- Why did the stopwatch go to the doctor? *It wanted somebody to take its pulse for 15 seconds.*
+- The mouse's heart phoned the elephant's heart. Why did they never finish a chat? *The mouse had said twenty words before the elephant got to 'hello'.*
 
 ## Connected maths
-- Three counts of your resting pulse were 20, 21 and 20 beats in 15 seconds. On the next try you count 29. Which is more likely to be your resting pulse, 84 or 116 beats per minute, and why? **84 beats per minute is more likely.**. 20, 21 and 20 times 4 give 80, 84 and 80. The count of 29 gives 116, which is far from the others. It was probably a miscount or came after you had moved. A mistake of one beat in 15 seconds is 4 beats a minute, so repeated counts are better than one. (queues `math.data.reading-data.L4`)
-- Look at the line graph of a child's pulse. How many beats a minute did it rise in the first 15 seconds, and how many in the next 45 seconds? Which stretch was faster? **24 beats a minute in the first 15 seconds, and 32 beats a minute in the next 45 seconds. The first stretch was more than twice as fast.**. From rest at 84 to 108 is 24. From 108 to 140 is 32. In the first stretch, 24 divided by 15 seconds is 1.6 beats each second. In the second, 32 divided by 45 seconds is about 0.7 beats each second. So the first stretch was more than twice as fast. (queues `math.data.line-graphs.L4`)
-- After a minute of step-ups, a child counts 44, 38, 34 and 31 beats in four 15-second windows in a row. What is the pulse in beats per minute for each window? How many beats a minute did it fall from the first window to the second, and from the third to the fourth? **176, 152, 136 and 124 beats per minute. It fell by 24 from the first to the second, and by 12 from the third to the fourth.**. 44 times 4 is 176, 38 times 4 is 152, 34 times 4 is 136, and 31 times 4 is 124. The fall from the first to the second is 176 take away 152, which is 24. The fall from the third to the fourth is 136 take away 124, which is 12. The fall slows down as the pulse comes back. (queues `math.multiplication.multiplication-facts.L4`)
-- A child's resting heart beats about 85 times a minute. About how many times does it beat in one whole day? **About 122,400 times.**. A day has 24 hours and each hour has 60 minutes, so a day has 24 times 60, which is 1,440 minutes. 85 times 1,440 is 122,400. So a child's heart beats more than a hundred thousand times every day. (queues `math.multiplication.multi-digit.L4`)
-- At rest, a child's heart pushes out about 40 millilitres of blood with each beat, and beats 85 times a minute. In hard exercise it pushes out about 55 millilitres and beats 160 times a minute. How much blood does it pump in a minute each way? How many times more is the exercise amount? **3,400 millilitres at rest and 8,800 millilitres in exercise. That is about 2.6 times more.**. At rest, 40 times 85 is 3,400. In exercise, 55 times 160 is 8,800. 8,800 divided by 3,400 is about 2.6. The heart does more by beating faster and by pushing out more blood with each beat. (queues `math.fractions.ratio-and-proportion.L4`)
-- In the Chest Tape test, a child's chest goes from 61 to 62 centimetres in a quiet breath. In a deepest breath it goes from 61 to 66 centimetres. Slumped, the deepest breath goes from 60 to 63 centimetres. How much did the chest grow in each, and how many times bigger was the deepest growth than the quiet growth? **1 centimetre for quiet, 5 for deepest, and 3 for slumped. The deepest growth was 5 times the quiet growth.**. 62 take away 61 is 1. 66 take away 61 is 5. 63 take away 60 is 3. 5 divided by 1 is 5. Sitting up straight gave 2 centimetres more growth than slumping, since 5 take away 3 is 2. (queues `math.measurement-basics.standard-units.L4`)
-- An elephant's heart beats about 30 times a minute, and a mouse's beats about 600 times a minute. In the 2 seconds between two elephant heartbeats, how many times does a mouse's heart beat? **20 times.**. The elephant's heart beats once every 2 seconds, since 60 divided by 30 is 2. In 2 seconds, a mouse's heart beats 600 divided by 30 times, which is 20. So a mouse's heart beats 20 times for each beat of an elephant's. (queues `math.division.division-facts.L4`)
-- In the Pulse Timeline test, a child steps up once every 2 seconds for a full minute, and her pulse is 140 beats per minute at the end. How many step-ups did she make in the minute, and about how many heartbeats came for each step-up? **30 step-ups, and between 4 and 5 heartbeats for each step-up.**. One step every 2 seconds gives 60 divided by 2, which is 30 steps. 140 divided by 30 is a little under 5, about 4.7. So there were between 4 and 5 heartbeats for each step. (queues `math.division.L4`)
-- A pulse was counted at six moments in one day. Lying in bed it was 72. After breakfast it was 88. At study time it was 84. Right after play it was 132. After dinner it was 90. In bed before sleep it was 76. What is the difference between the highest and the lowest count, and which moments were within 4 beats of each other? **The difference is 60 beats a minute. Lying in bed (72) and in bed before sleep (76) were 4 apart. Breakfast (88) and dinner (90) were 2 apart, and study time (84) and breakfast (88) were 4 apart.**. The highest is 132 and the lowest is 72, and 132 take away 72 is 60. 76 take away 72 is 4. 90 take away 88 is 2, and 88 take away 84 is 4 as well. The sitting moments are all near each other, and play is far above them. (queues `math.data.line-graphs.L4`)
+- You counted your resting pulse for 15 seconds three times and got 20, 21 and 20. Then you try once more and count 29. Which is more likely to be your resting pulse, about 80 or about 116 beats per minute? Why? **About 80 beats per minute.**. Multiply each count by 4. 20, 21 and 20 give 80, 84 and 80, which are close together. 29 gives 116, which is far away from them, so it was probably a miscount, or you had moved. (queues `math.data.reading-data.L4`)
+- Look at the graph of a child's pulse. By how many beats a minute did it go up in the first 15 seconds? And in the next 45 seconds? In which part did it go up faster? **By 24 in the first 15 seconds and by 32 in the next 45 seconds. It went up faster in the first part.**. From 84 to 108 is 24. From 108 to 140 is 32. But the second part is three times as long. In every 15 seconds of it, the pulse went up by only about 11, because 32 divided by 3 is a little less than 11. So the first part, with 24 in 15 seconds, was more than twice as fast. (queues `math.data.line-graphs.L4`)
+- After a minute of step-ups, a child counts 44, 38, 34 and 31 beats in four lots of 15 seconds, one after the other. What is each one in beats per minute? How much did it fall from the first to the second, and from the third to the fourth? **176, 152, 136 and 124 beats per minute. It fell by 24 from the first to the second, and by 12 from the third to the fourth.**. 44 times 4 is 176, 38 times 4 is 152, 34 times 4 is 136 and 31 times 4 is 124. Then 176 take away 152 is 24, and 136 take away 124 is 12. So the pulse falls more slowly as time goes on. (queues `math.multiplication.multiplication-facts.L4`)
+- A child's resting heart beats about 85 times a minute. If it went on like that, how many times would it beat in a whole day? **About 122,400 times.**. A day has 24 hours and an hour has 60 minutes, so a day has 24 times 60 minutes, which is 1,440. 85 times 1,440 is 122,400. The real number is a bit different, because the heart is slower in sleep and faster in play. (queues `math.multiplication.multi-digit.L4`)
+- At rest, a child's heart pushes out about 40 millilitres of blood with each beat, and beats 85 times a minute. In hard exercise it pushes out about 55 millilitres and beats 160 times a minute. How much blood is that in a minute, each way? About how many times more is it in exercise? **3,400 millilitres at rest and 8,800 millilitres in exercise. That is between 2 and 3 times more.**. 40 times 85 is 3,400, which is 3 litres and 400 millilitres. 55 times 160 is 8,800, nearly 9 litres. Two times 3,400 is 6,800 and three times 3,400 is 10,200, so 8,800 is between 2 and 3 times more (about 2.6). The heart does this by beating faster and by pushing out more with each beat. (queues `math.fractions.ratio-and-proportion.L4`)
+- In the Chest Tape test, a child's chest goes from 61 to 62 centimetres in a quiet breath. In the deepest breath it goes from 61 to 66. Bent forward, it goes from 60 to 63. How much did the chest grow each time? How many times bigger was the growth in the deepest breath than in the quiet one? **1 centimetre for the quiet breath, 5 for the deepest and 3 bent forward. The deepest breath grew the chest 5 times as much as the quiet one.**. 62 take away 61 is 1, 66 take away 61 is 5, and 63 take away 60 is 3. Five is 5 times 1. So sitting straight gave this child 2 centimetres more than bending forward. (queues `math.measurement-basics.standard-units.L4`)
+- An elephant's heart beats about 30 times a minute and a mouse's about 600 times. How many times does the mouse's heart beat while the elephant's beats once? **20 times.**. 600 divided by 30 is 20. You can also think of it in seconds: the elephant's heart beats once every 2 seconds, and in 2 seconds the mouse's heart beats 20 times. (queues `math.division.division-facts.L4`)
+- A child does one step-up every 2 seconds for a whole minute. At the end her pulse is 140 beats per minute. How many step-ups did she make? If her heart went on at that speed, about how many heartbeats would there be for each step-up? **30 step-ups, and between 4 and 5 heartbeats for each one.**. 60 seconds divided by 2 is 30 step-ups. 30 times 4 is 120 and 30 times 5 is 150, so 140 is in between. There would be between 4 and 5 beats for each step-up. (queues `math.division.L4`)
+- A child counted her pulse at six moments in one day. Waking up in bed: 72. After breakfast: 88. At study time: 84. Right after play: 132. After dinner: 90. In bed before sleep: 76. How far apart are the highest and the lowest? And which moment is very different from all the others? **60 beats a minute apart. Right after play is very different from all the others.**. The highest is 132 and the lowest is 72, and 132 take away 72 is 60. The other five moments are all between 72 and 90, so they are quite close together, and play is far above them. (queues `math.data.line-graphs.L4`)
 
 ## Song
 This Body Is a Universe (sci.body.L4): Topic-level song
@@ -757,15 +898,15 @@ This Body Is a Universe (sci.body.L4): Topic-level song
 - [Printed pages for the game cards and the worksheets]() (material): The game pieces and the worksheets are meant to be printed. A copy shop charges about ₹1 to ₹2 a page. Plain paper is fine. Used in g1, ws-core, ws-stretch, ws-challenge. Print the game and the core worksheet before the first session.
 
 ## Warm-up
-- How many beats do you count in 15 seconds if your pulse is 80 beats a minute? → 20 beats.
-- What do you call the small patch of cells that starts each heartbeat? → The pacemaker.
-- Which nerve acts as a brake on the heart? → The vagus nerve.
-- Which part of the pulse rise happens first when you start to run? → The brake easing off.
-- Which muscle flattens when you breathe in? → The diaphragm.
-- Is breathing automatic, something you can take over, or both? → Both. It is automatic, and you can take over for a while.
-- Which animal has a faster heart, a mouse or an elephant? → A mouse.
-- What is the pulse you feel at your wrist? → A ripple of stretching that moves along the artery wall.
-- Does a heart ever rest between beats? → Yes. It relaxes for a little more than half of every beat.
+- Your pulse is 80 beats a minute. How many beats do you count in 15 seconds? → 20, because 80 divided by 4 is 20.
+- What do we call the small patch of cells who start each heartbeat? → The pacemaker.
+- Which nerve works like a brake on the heart? → The vagus nerve.
+- You start to run. What is the first thing that changes for your heart? → The brake signals ease off.
+- Which muscle under your lungs flattens when you breathe in? → The diaphragm.
+- Does breathing run by itself, or can you take over? → Both. It runs by itself, and you can take over for a while.
+- Whose heart beats faster, a mouse's or an elephant's? → A mouse's, about 600 times a minute. An elephant's beats about 30 times.
+- Is the tap at your wrist the blood from that beat arriving? → No. It is a stretch that runs along the artery wall, much faster than the blood.
+- Does a heart ever rest? → Yes, between two squeezes. When you sit quietly, that is a little more than half of the time.
 
 ## Plan
 - Start options: intro, a1, e1, story, g1, big_questions, cards
