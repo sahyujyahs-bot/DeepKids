@@ -6,6 +6,7 @@
 <<<<<<< origin/claude/peaceful-newton-t24buk
 <<<<<<< origin/claude/peaceful-newton-t24buk
 <<<<<<< origin/claude/peaceful-newton-t24buk
+<<<<<<< origin/claude/peaceful-newton-t24buk
 const SHELL="dk-shell-839086b280cb35c94c";
 const PICS="dk-pics-839086b280cb35c94c";
 =======
@@ -27,6 +28,10 @@ const PICS="dk-pics-b09b3c1656483ec94c";
 =======
 const SHELL="dk-shell-b09b3c1656e4e6c94c";
 const PICS="dk-pics-b09b3c1656e4e6c94c";
+>>>>>>> HEAD
+=======
+const SHELL="dk-shell-b09b3c1656cf38c94c";
+const PICS="dk-pics-b09b3c1656cf38c94c";
 >>>>>>> HEAD
 const FILES="dk-files"; // kept from one version of the app to the next: each file in it is replaced only when it changes
 const PIDX={};
