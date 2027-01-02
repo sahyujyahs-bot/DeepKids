@@ -10,107 +10,131 @@
    0.8785
   ]
  },
+ "expl.0.0": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/expl.0.0.webp",
+  "drawn": true
+ },
  "expl.1": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/expl.1.webp",
-  "drawn": true,
-  "ar": 1.229,
-  "crop": [
-   0.17,
-   0.0333,
-   0.7975,
-   0.865
-  ]
+  "drawn": true
+ },
+ "expl.1.0": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/expl.1.0.webp",
+  "drawn": true
  },
  "expl.10": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/expl.10.webp",
-  "drawn": true,
-  "ar": 1.109,
-  "crop": [
-   0.0925,
-   0.0333,
-   0.8,
-   0.9617
-  ]
+  "drawn": true
+ },
+ "expl.10.0": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/expl.10.0.webp",
+  "drawn": true
  },
  "expl.11": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/expl.11.webp",
+  "drawn": true
+ },
+ "expl.11.0": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/expl.11.0.webp",
   "drawn": true,
-  "ar": 1.627,
+  "ar": 1.193,
   "crop": [
-   0.0375,
-   0.0333,
-   0.95,
-   0.7783
+   0.145,
+   0.0932,
+   0.8125,
+   0.9068
   ]
  },
  "expl.12": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/expl.12.webp",
-  "drawn": true,
-  "ar": 1.515,
-  "crop": [
-   0.0075,
-   0.0333,
-   0.985,
-   0.8667
-  ]
+  "drawn": true
  },
  "expl.13": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/expl.13.webp",
-  "drawn": true,
-  "ar": 1.172,
-  "crop": [
-   0.0412,
-   0.0333,
-   0.85,
-   0.9667
-  ]
+  "drawn": true
+ },
+ "expl.13.0": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/expl.13.0.webp",
+  "drawn": true
  },
  "expl.14": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/expl.14.webp",
-  "drawn": true,
-  "ar": 1.504,
-  "crop": [
-   0.0075,
-   0.0333,
-   0.985,
-   0.8733
-  ]
+  "drawn": true
+ },
+ "expl.15": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/expl.15.webp",
+  "drawn": true
+ },
+ "expl.16": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/expl.16.webp",
+  "drawn": true
+ },
+ "expl.16.0": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/expl.16.0.webp",
+  "drawn": true
+ },
+ "expl.17": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/expl.17.webp",
+  "drawn": true
+ },
+ "expl.18": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/expl.18.webp",
+  "drawn": true
+ },
+ "expl.19": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/expl.19.webp",
+  "drawn": true
  },
  "expl.2": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/expl.2.webp",
-  "drawn": true,
-  "ar": 1.325,
-  "crop": [
-   0.18,
-   0.0333,
-   0.8,
-   0.805
-  ]
+  "drawn": true
+ },
+ "expl.2.0": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/expl.2.0.webp",
+  "drawn": true
+ },
+ "expl.20": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/expl.20.webp",
+  "drawn": true
+ },
+ "expl.21": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/expl.21.webp",
+  "drawn": true
+ },
+ "expl.22": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/expl.22.webp",
+  "drawn": true
  },
  "expl.3": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/expl.3.webp",
-  "drawn": true,
-  "ar": 1.524,
-  "crop": [
-   0.0075,
-   0.0333,
-   0.985,
-   0.8617
-  ]
+  "drawn": true
+ },
+ "expl.3.0": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/expl.3.0.webp",
+  "drawn": true
  },
  "expl.4": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/expl.4.webp",
-  "drawn": true,
-  "ar": 1.563,
-  "crop": [
-   0.0075,
-   0.0333,
-   0.985,
-   0.84
-  ]
+  "drawn": true
  },
  "expl.5": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/expl.5.webp",
+  "drawn": true
+ },
+ "expl.5.0": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/expl.5.0.webp",
+  "drawn": true
+ },
+ "expl.6": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/expl.6.webp",
+  "drawn": true
+ },
+ "expl.7": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/expl.7.webp",
+  "drawn": true
+ },
+ "expl.8": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/expl.8.webp",
   "drawn": true,
   "ar": 1.201,
   "crop": [
@@ -120,49 +144,17 @@
    0.9085
   ]
  },
- "expl.6": {
-  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/expl.6.webp",
-  "drawn": true,
-  "ar": 1.63,
-  "crop": [
-   0.0075,
-   0.0333,
-   0.9925,
-   0.8117
-  ]
- },
- "expl.7": {
-  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/expl.7.webp",
-  "drawn": true,
-  "ar": 1.06,
-  "crop": [
-   0.16,
-   0.0333,
-   0.7512,
-   0.945
-  ]
- },
- "expl.8": {
-  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/expl.8.webp",
-  "drawn": true,
-  "ar": 1.634,
-  "crop": [
-   0.0075,
-   0.035,
-   0.9925,
-   0.81
-  ]
+ "expl.8.0": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/expl.8.0.webp",
+  "drawn": true
  },
  "expl.9": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/expl.9.webp",
-  "drawn": true,
-  "ar": 1.767,
-  "crop": [
-   0.0762,
-   0.0333,
-   0.8325,
-   0.6283
-  ]
+  "drawn": true
+ },
+ "expl.9.0": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/expl.9.0.webp",
+  "drawn": true
  },
  "flow.a1": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/flow.a1.webp",
@@ -220,14 +212,7 @@
  },
  "flow.c1": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/flow.c1.webp",
-  "drawn": true,
-  "ar": 1.376,
-  "crop": [
-   0.02,
-   0.0433,
-   0.96,
-   0.93
-  ]
+  "drawn": true
  },
  "flow.c2": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/flow.c2.webp",
@@ -247,28 +232,14 @@
  },
  "flow.e2": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/flow.e2.webp",
-  "drawn": true,
-  "ar": 1.376,
-  "crop": [
-   0.02,
-   0.0433,
-   0.96,
-   0.93
-  ]
+  "drawn": true
  },
  "flow.p1": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/flow.p1.webp",
-  "drawn": true,
-  "ar": 1.376,
-  "crop": [
-   0.02,
-   0.0433,
-   0.96,
-   0.93
-  ]
+  "drawn": true
  },
- "intro": {
-  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/intro.webp",
+ "hook": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/hook.webp",
   "drawn": true,
   "ar": 1.018,
   "crop": [
@@ -277,6 +248,10 @@
    0.76,
    0.9933
   ]
+ },
+ "intro.0": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/intro.0.webp",
+  "drawn": true
  },
  "roots.0": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/roots.0.webp",
@@ -295,19 +270,15 @@
  },
  "setup.a1.2": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/setup.a1.2.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
  },
  "setup.a1.3": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/setup.a1.3.webp",
-  "drawn": true,
-  "ar": 1.349,
-  "crop": [
-   0.0,
-   0.2588,
-   1.0,
-   0.7412
-  ]
+  "drawn": true
+ },
+ "setup.a1.4": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/setup.a1.4.webp",
+  "drawn": true
  },
  "setup.a2.0": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/setup.a2.0.webp",
@@ -348,8 +319,7 @@
  },
  "setup.a3.2": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/setup.a3.2.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
  },
  "setup.a4.0": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/setup.a4.0.webp",
@@ -384,8 +354,7 @@
  },
  "setup.a5.2": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/setup.a5.2.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
  },
  "setup.a6.0": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/setup.a6.0.webp",
@@ -411,14 +380,7 @@
  },
  "setup.a6.2": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/setup.a6.2.webp",
-  "drawn": true,
-  "ar": 1.114,
-  "crop": [
-   0.0,
-   0.1025,
-   1.0,
-   0.8975
-  ]
+  "drawn": true
  },
  "setup.c1.0": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/setup.c1.0.webp",
@@ -452,8 +414,8 @@
    0.92
   ]
  },
- "setup.c2.2": {
-  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/setup.c2.2.webp",
+ "setup.c2.1": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/setup.c2.1.webp",
   "drawn": true,
   "ar": 1.073,
   "crop": [
@@ -462,6 +424,10 @@
    0.9588,
    0.8938
   ]
+ },
+ "setup.c2.2": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/setup.c2.2.webp",
+  "drawn": true
  },
  "setup.e1.0": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/setup.e1.0.webp",
@@ -488,17 +454,6 @@
  "setup.e1.2": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/setup.e1.2.webp",
   "drawn": true,
-  "ar": 1.193,
-  "crop": [
-   0.145,
-   0.0932,
-   0.8125,
-   0.9068
-  ]
- },
- "setup.e1.3": {
-  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/setup.e1.3.webp",
-  "drawn": true,
   "ar": 1.265,
   "crop": [
    0.065,
@@ -507,6 +462,14 @@
    0.9151
   ]
  },
+ "setup.e1.3": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/setup.e1.3.webp",
+  "drawn": true
+ },
+ "setup.e1.4": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/setup.e1.4.webp",
+  "drawn": true
+ },
  "setup.e2.0": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/setup.e2.0.webp",
   "drawn": true,
@@ -514,13 +477,15 @@
  },
  "setup.e2.1": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/setup.e2.1.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
  },
  "setup.e2.2": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/setup.e2.2.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
+ },
+ "setup.e2.3": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/setup.e2.3.webp",
+  "drawn": true
  },
  "setup.g1.0": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/setup.g1.0.webp",
@@ -559,13 +524,20 @@
  },
  "setup.p1.1": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/setup.p1.1.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
  },
  "setup.p1.2": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/setup.p1.2.webp",
   "drawn": true,
   "ar": 1.0
+ },
+ "setup.p1.3": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/setup.p1.3.webp",
+  "drawn": true
+ },
+ "setup.p1.4": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/setup.p1.4.webp",
+  "drawn": true
  },
  "spot.0": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/spot.0.webp",
@@ -664,32 +636,33 @@
  },
  "term.11": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/term.11.webp",
-  "drawn": true,
-  "ar": 1.18,
-  "crop": [
-   0.1325,
-   0.035,
-   0.7612,
-   0.86
-  ]
+  "drawn": true
  },
  "term.12": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/term.12.webp",
-  "credit": "Ram Dayal Vaishnav, CC BY, via iNaturalist",
-  "ar": 1.331
+  "drawn": true
  },
  "term.13": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/term.13.webp",
-  "credit": "Subhadra Devi, CC BY, via iNaturalist",
-  "ar": 1.333
+  "drawn": true
  },
  "term.14": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/term.14.webp",
-  "drawn": true,
-  "ar": 1.0
+  "credit": "Ram Dayal Vaishnav, CC BY, via iNaturalist",
+  "ar": 1.331
  },
  "term.15": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/term.15.webp",
+  "credit": "Subhadra Devi, CC BY, via iNaturalist",
+  "ar": 1.333
+ },
+ "term.16": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/term.16.webp",
+  "drawn": true,
+  "ar": 1.0
+ },
+ "term.17": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/term.17.webp",
   "drawn": true,
   "ar": 1.04,
   "crop": [
@@ -699,13 +672,13 @@
    0.9075
   ]
  },
- "term.16": {
-  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/term.16.webp",
+ "term.18": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/term.18.webp",
   "credit": "Sunny Joseph, CC BY, via iNaturalist",
   "ar": 1.521
  },
- "term.17": {
-  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/term.17.webp",
+ "term.19": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/term.19.webp",
   "drawn": true,
   "ar": 1.205,
   "crop": [
@@ -715,54 +688,17 @@
    0.7862
   ]
  },
- "term.18": {
-  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/term.18.webp",
-  "drawn": true,
-  "ar": 1.333
- },
- "term.19": {
-  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/term.19.webp",
-  "drawn": true,
-  "ar": 0.789,
-  "crop": [
-   0.3225,
-   0.07,
-   0.5375,
-   0.9083
-  ]
- },
  "term.2": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/term.2.webp",
-  "drawn": true,
-  "ar": 0.823,
-  "crop": [
-   0.2125,
-   0.0317,
-   0.5738,
-   0.93
-  ]
+  "drawn": true
  },
  "term.20": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/term.20.webp",
-  "drawn": true,
-  "ar": 0.787,
-  "crop": [
-   0.26,
-   0.0383,
-   0.565,
-   0.9567
-  ]
+  "drawn": true
  },
  "term.21": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/term.21.webp",
-  "drawn": true,
-  "ar": 0.812,
-  "crop": [
-   0.2325,
-   0.0333,
-   0.545,
-   0.895
-  ]
+  "drawn": true
  },
  "term.22": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/term.22.webp",
@@ -844,5 +780,9 @@
    0.4662,
    0.9467
   ]
+ },
+ "ws.ws-core.5": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/ws.ws-core.5.webp",
+  "drawn": true
  }
 }

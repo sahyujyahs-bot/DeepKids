@@ -1,216 +1,419 @@
 # Perception: why your brain picks one reading of the world, and what it leaves out
 `sci.senses.perception.L4`
 
-**Summary.** Look at a cube drawn in plain lines and it suddenly flips, though the paper has not changed. Why can you only see one cube at a time? In this lesson you will count the flips in a minute, count the F's in a sentence, and cut your own two-way picture.
+**Summary.** A cube drawn with plain lines can suddenly point another way while you're looking at it, and nobody has touched the paper. Why do you see only one cube at a time? You'll count the flips in a minute, find out what people miss when they read, and cut a picture out of black paper that can be two different things.
 
-**Intro.** *Read this and count the letter F. FINISHED FILES ARE THE RESULT OF YEARS OF SCIENTIFIC STUDY COMBINED WITH THE EXPERIENCE OF YEARS. Many people find three. There are six. Where did the others go?* Your eyes took in every letter. But your brain was busy reading for meaning, and it slid over the little word 'of' as if it were not there. The word 'of' appears three times, so three F's went uncounted. You did not choose to miss them. In this lesson you meet other cases where the brain makes one reading and drops the rest. A cube drawing flips by itself. A big change in a tray goes unseen. You see faces in plug sockets and clouds. A paper beetle vanishes against a cloth. You test each one on yourself and on your family. Then you ask what it means that each of us gets only one reading of the world.
+**Intro.** *Read this sentence once, at your normal speed, and count the letter F in it.
+
+FINISHED FILES ARE THE RESULT OF YEARS OF SCIENTIFIC STUDY COMBINED WITH THE EXPERIENCE OF YEARS.
+
+How many did you get? Many people say three. There are six, and none of them is hidden or smaller than the others. Go back and see if you can find them all. Why would a person look straight at a letter and not see it?* You'll meet more things like this. A drawing of a cube flips while you look at it, something on a tray changes and nobody notices, a scooter seems to have a face, and a paper beetle sits in front of five people who can't find the beetle. You'll test each one on yourself and on the people at home. And then there's a bigger question: if each of us sees only what our own brain picks, what are we all missing?
+
+**The big question, asked again at the end.** Many people count three F's in a sentence that has six, and all six are printed in plain view. Why would a person look straight at a letter and not see it?
+
+**The idea a true answer holds (only IAm sees this).** Your eyes take in far more than your brain can deal with in detail. So the brain pays attention to a few things, guesses the rest from what it expects, and shows you only the result. When you read, short words like 'of' are so easy to guess that your eyes skip over them or your brain doesn't check them, and three of the six F's are in the word 'of'. Nothing tells you that you've missed something.
 
 ## Learning outcomes
 0. I can explain, using a cube drawing, that a picture can have two readings and that my brain shows me only one at a time.
-1. I can explain what attention does, and why I can look straight at a big change and not see it.
-2. I can explain how what I expect changes what I read and what I find, using the letter F test and a hidden object.
-3. I can explain how the brain groups bits into wholes, and how it can show me shapes that are not drawn.
-4. I can explain why a face is harder to read upside down, and why I see faces in clouds, walls and fronts of scooters.
-5. I can explain that two people can see the same thing differently, and that animals live in different sensory worlds from mine.
-6. I can explain how camouflage works by fooling the way the brain groups things and what it expects.
+1. I can explain what attention does, and why I can look straight at a big thing or a big change and not see it.
+2. I can explain how what I expect changes what I read and what I find, using the letter F and a lost key.
+3. I can explain how the brain groups bits into wholes, and how it can show me a shape that nobody has drawn.
+4. I can explain why a face is harder to recognise upside down, and why I see faces in clouds, walls and the fronts of scooters.
+5. I can explain why two people can see the same thing differently, and how the world of a bee, a dog or a snake differs from mine.
+6. I can explain how camouflage works by fooling the way a brain groups things and what it expects.
 7. I can plan a fair test with several people, collect the results, and say what they show without claiming too much.
 
 ## Terms
-- **Perception**: The way the brain turns the signals from your senses into what you see, hear, feel, taste and smell. It is made by the brain, not just recorded. *e.g.* You perceive a friend's face at once, though the signals from your eyes are only patterns of light.
-- **Reading**: One way of making sense of something that could be understood in more than one way. A drawing, a word or a sound can have more than one reading. *e.g.* The same drawing can be read as a vase or as two faces.
-- **Ambiguous**: Able to mean two or more things equally well. An ambiguous drawing or sentence has more than one reading. *e.g.* 'I saw her duck' is ambiguous. It could mean a bird or a quick bend.
-- **Necker cube**: A drawing of a cube made only with lines, so that it can be read as pointing in two ways. It flips by itself as you look. It is named after the Swiss scientist Louis Albert Necker. *e.g.* Look at the cube for half a minute, and it will flip from one reading to the other.
-- **Attention**: The brain's way of choosing a few things to deal with in detail. What you do not attend to gets very little detail. *e.g.* In a noisy market, you hear your own name because you attend to it.
-- **Inattentional blindness**: Missing something clear and large because your attention is on something else. It happens to people with good eyesight too. *e.g.* People counting passes of a ball in a video often miss a person in a gorilla suit who walks through.
-- **Change blindness**: Not noticing a big change in a scene because something hid the moment of change, such as a blink or a flash. *e.g.* A cloth passes in front of your face. While it hides your view, the person in front of you swaps places with someone else, and you do not notice.
-- **Expectation**: What the brain thinks is likely before it looks. Expectation speeds up seeing, and also makes you miss things that do not fit. *e.g.* You read 'Paris in the the spring' and often miss the doubled word.
-- **Search image**: A picture in the mind of what you are looking for. It helps you find that thing quickly, and hides other things. *e.g.* A bird that has been eating green caterpillars goes on looking for green ones, and passes brown ones.
-- **Grouping**: The brain's habit of joining nearby, similar or connected bits into one thing. The German scientist Max Wertheimer described it in the 1920s. It is also called a Gestalt rule. *e.g.* Dots in a tight cluster look like one shape, though each dot is separate.
-- **Figure and ground**: The brain's choice of what is the thing (the figure) and what is the background behind it (the ground). Which is which can swap. *e.g.* In the vase drawing, the vase is the figure, until the faces become the figure.
-- **Illusory contour**: An edge that you see although nothing is drawn there. The brain makes the edge to complete a shape. *e.g.* In the ghost triangle, you see white edges that are not on the paper.
-- **Pareidolia**: Seeing a face, or another familiar shape, in something that is not one, such as a cloud, a wall stain or a pair of sockets and a switch. *e.g.* A plug socket often looks like a surprised face.
-- **Inverted face effect**: The fact that faces are harder to recognise upside down than other objects are. It shows that the brain has a special way of reading upright faces. *e.g.* You know your friend's photo at once, but not as quickly when it is upside down.
-- **Camouflage**: Colours or patterns that make a living being hard to find. It works by matching the background, or by breaking up the outline. *e.g.* A tiger's stripes break up her outline in tall grass.
-- **Colour constancy**: The brain's habit of seeing the colour of a thing as steady, though the colour of the light changes. It allows a banana to look yellow indoors and outdoors. *e.g.* A white shirt looks white both in sunshine and under a yellow bulb.
-- **Umwelt**: The part of the world that an animal can sense and act on. Different animals have different umwelten. The word is German for surroundings, and the idea comes from the biologist Jakob von Uexküll. *e.g.* A tick waits on a leaf for the smell of sweat and the warmth of a body. That is most of her world.
-- **Top-down and bottom-up**: Two directions of seeing. Bottom-up starts with the signals from the eyes. Top-down starts with what the brain already knows and expects. Seeing uses both together. *e.g.* You find a friend in a crowd faster because you expect to see them wearing a blue shirt.
+- **Perception**: Turning the signals from your eyes, ears, nose, tongue and skin into something you know. The brain does this, and it has to work out a lot that the signals don't say. *e.g.* Your eyes send only a pattern of light, and you see your friend's face.
+- **Reading**: One way of understanding something that could be understood in more than one way. We use the word for pictures and sounds too, not just for books. *e.g.* The same drawing can be read as a vase or as two faces.
+- **Ambiguous**: Able to mean two or more things. An ambiguous drawing or sentence has more than one reading that fits. *e.g.* 'I saw her duck' is ambiguous: she may have a pet duck, or she may have bent down quickly.
+- **Necker cube**: A cube drawn with all its twelve lines showing, so that the lines fit two different boxes. It is named after Louis Albert Necker, from Geneva in Switzerland, who wrote about a drawing like this in 1832. *e.g.* Look at the cube for half a minute, and the corner at the front may suddenly be at the back.
+- **Attention**: The brain's way of choosing a few things to deal with in detail. Everything else gets very little. *e.g.* In a noisy market you can follow what your friend is saying and hardly hear the other voices.
+- **Inattentional blindness**: Missing something big and clear because your attention is on something else. It happens to people with very good eyesight too. *e.g.* You're counting passes in a ball game, and a person in a gorilla suit walks through without your noticing.
+- **Change blindness**: Not noticing a change, even a big one, because something hid the moment when it happened. *e.g.* You blink, or something passes in front of you, and you don't notice that the auto parked outside has gone.
+- **Expectation**: What the brain thinks is coming, before it has checked. It makes you quick, and it makes you miss things that don't fit. *e.g.* You read 'Paris in the the spring' and don't notice that one word is there twice.
+- **Search image**: The picture in your mind of what you're looking for. You quickly find things that match it, and you pass things that don't. *e.g.* You look for a key on a red ring, and you don't notice the same key lying there without the ring.
+- **Grouping**: The brain's habit of joining bits that are close together, or look alike, or move together, into one thing. *e.g.* Dots printed close together look like one shape, though each dot is separate.
+- **Figure and ground**: The figure is the thing that your brain puts in front. The ground is what it turns into background. In some pictures the two can swap. *e.g.* When you see the two faces in the vase drawing, the vase turns into the gap between them.
+- **Illusory contour**: An edge that you see although nobody has drawn it. 'Contour' means outline, and 'illusory' means that it only seems to be there. *e.g.* You see the sides of a white triangle between three black circles, and there is only plain paper there.
+- **Pareidolia**: Seeing a face, or another shape you know, in something that isn't one. Say it pa-rai-DOH-lee-a. *e.g.* A scooter's two lights look like eyes, or a cloud looks like an elephant.
+- **Inverted face effect**: Faces get much harder to recognise when they're upside down, more than houses or aeroplanes do. 'Inverted' means turned upside down. *e.g.* You know your cousin's photo at once, but it takes you longer when somebody holds it upside down.
+- **Camouflage**: Colours, patterns or shapes that make a living being hard to find, by matching what is behind them or by breaking up their outline. *e.g.* A tiger's stripes break up her outline in tall dry grass.
+- **Colour constancy**: The brain's habit of keeping the colour of a thing the same for you, even when the light on it changes. *e.g.* A white shirt looks white in the shade, where the light is a little blue, and under a yellow bulb.
+- **Umwelt**: The part of the world that an animal can sense and act in. Say it OOM-velt. It is a German word for surroundings, and Jakob von Uexküll used it in this way. *e.g.* Smells that you will never notice are a big part of a dog's umwelt.
+- **Top-down and bottom-up**: Two directions in which seeing works. Bottom-up starts with the signals from the eyes. Top-down starts with what the brain already knows and expects. You use both together, all the time. *e.g.* You find your friend in a crowd faster when you know that they're wearing a blue shirt.
 
 ## Explanations
-### Perception is a best guess, and the brain shows you only one · *defined*
-**Definition:** Perception is the brain's reading of the signals from the senses. The signals alone usually fit more than one reading, so the brain chooses the most likely one and shows you only that.
+### Your brain makes a best guess about what is there · *defined*
+**Definition:** Perception is the brain's reading of the signals from the senses. The signals usually fit more than one thing, so the brain picks the most likely one and shows you only that.
 
-Light that enters the eye is a pattern of brightness and colour. The same pattern could come from many different scenes. A small thing close by and a big thing far away can look the same size to the eye. A flat drawing of a cube can be read as a cube pointing two ways. The brain has to pick, because a body must act on one reading at a time. You cannot reach for a cube that is both near and far. So the brain uses clues, and what it expects, to pick the likeliest reading, and it shows you that. You never see 'maybe'. About a thousand years ago, the scientist Ibn al-Haytham wrote that seeing is not only the light that enters the eye. He said that recognising what we see also needs memory and judgment, though we do not notice ourselves doing it. In the 1860s, Hermann von Helmholtz called this unconscious inference, which means that the brain draws conclusions without our noticing.
-- e.g. A distant bus looks tiny but you read it as a normal bus far away, not as a toy bus close by.
-- e.g. A face drawn with a few lines still reads as a face.
-- e.g. A dark shape on a night road reads as a rock, a dog or a bag, depending on what you expect.
-### Pictures with two readings: the cube, the vase and the duck-rabbit · *defined*
-**Definition:** An ambiguous picture is a drawing that fits two readings about equally well. You see one reading at a time, and your brain flips between them without your choosing.
+Look at a bus far down the road. In your eye the picture of that bus is tiny, about as small as the picture of a toy bus in your hand. But you don't think that a toy is rolling along the road. You just see a big bus that is far away.
 
-In 1832, the Swiss crystal expert Louis Albert Necker described a drawing of a crystal that seemed to turn inside out as he watched. We now call it the Necker cube. In 1915, the Danish psychologist Edgar Rubin published the vase and faces drawing. In it, the vase and the faces share the same edge, and you see either a vase or two faces. In 1899, the American psychologist Joseph Jastrow made famous a drawing that looks like a duck facing left or a rabbit facing right. In every case the lines never change. The flip happens in the brain. Most people can slow the flips by trying to hold one reading, but few can stop them. The flips seem to come when one reading has been seen for a while and the other reading takes over. You cannot see both readings at the same moment. One reading is always the figure, the thing in front. The other becomes the background behind it. Scientists have found brain activity that changes at each flip, but they do not yet fully know why the brain flips.
-- e.g. A cube drawn with all twelve edges visible flips in and out.
-- e.g. The vase and faces drawing flips between a vase and two faces looking at each other.
-- e.g. The duck-rabbit flips between a duck looking left and a rabbit looking right.
-### Attention: you see in detail only what you attend to · *defined*
-**Definition:** The eye takes in a wide view, but the brain deals with only a few things in detail. Attention is how it chooses. Things that are not attended to can go unseen, even when they are large and in front of you.
+So how do you know? Your eye sends your brain only a pattern of light: where it's bright, where it's dark, and what colours there are. A small ball close to you and a big ball far away can make exactly the same pattern in your eye, because light comes from both at the same angle. Nothing in the pattern itself says which one it is.
 
-In 1975, Ulric Neisser and Robert Becklen played two videos on top of each other, a hand-slapping game and a ball game. People who followed one game often missed odd things in the other. In 1999, Daniel Simons and Christopher Chabris asked people to count the passes made by players in white shirts in a video. About half of the viewers did not see a person in a gorilla suit who walked right through the middle and beat her chest. In 1998, Simons and Daniel Levin had a person stop strangers to ask for directions. While the stranger was giving directions, workers carrying a door passed between them, and the person asking was swapped for a different person. About half of the strangers did not notice that they were talking to someone new. In 1997, Ronald Rensink and others showed that if a blank flash covers the moment of a big change in a photograph, people take many flashes to find it. Without the flash, the change pops out at once, because the brain notices movement. These results are not signs of poor eyesight or carelessness. They show that detailed seeing needs attention.
-- e.g. You do not notice your own nose until you are told to think about it.
-- e.g. A driver on the phone can look at a red light and still not see it.
-- e.g. You miss your mother's new haircut for a whole day.
-### Expectation and search images: you find what you look for · *defined*
-**Definition:** The brain uses what it expects to read and to search quickly. This helps when the world is as expected, and causes misses when something does not fit.
+Your brain has to work that out, and it uses clues. The bus is on a road, there are people next to it, and you've seen hundreds of buses and none of them was the size of your hand. From all this your brain picks what is most likely to be there, and that is what you see. Turning signals from the eyes, ears, nose, tongue and skin into something you know is called perception.
 
-When you read, your eyes jump from word to word. They often skip short, common words, because the brain can guess them. That is why many people miss the extra 'the' in 'Paris in the the spring', and the letters F in the word 'of'. A related idea is the search image. In 1960, the Dutch scientist Luuk Tinbergen noticed that small birds in pine woods ate a kind of insect mostly when that insect was common, and he suggested that a bird learns a picture of what to look for. In 1971, Marian Dawkins reported tests on young chicks. Chicks that had found one type of grain over and over were slower to find a second type, even when the second was easy to see. Searching for one kind of thing seems to make the brain pay less attention to others. The same happens to people looking for a lost key, for a friend in a crowd, or for a leaf insect on a bush. If you look for a bug sitting on a leaf, you may pass a bug who looks like a leaf.
-- e.g. You find your own slippers in a pile of chappals quickly, because you know what they look like.
-- e.g. A mother looking for her child's blue school uniform in a crowd does not notice the people in red shirts.
-- e.g. A birdwatcher who looks for a big bird misses the small one.
-### Grouping and ghost shapes: the brain joins bits into wholes · *defined*
-**Definition:** The brain joins nearby, similar and connected bits into whole things. It can even draw edges that are not there, to complete a shape. These edges are called illusory contours.
+Does the brain ever tell you 'I'm not sure, it could be a toy'? Hardly ever, and there's probably a good reason for it. Your body has to act, and it can't do two different things at once. If a ball is flying at you, you can't put your hands up for a near ball and also stand and wait for a far one. So the brain settles on one answer and shows you just that. Each answer that fits is called a reading, in the same way that one sentence can sometimes be read in two ways. Most of the time your brain picks well, so you never notice that it was picking.
 
-In the 1920s, Max Wertheimer and other German scientists described how we group what we see. We join things that are close together, things that look alike, things that move together, and things that make a closed shape. In 1955, the Italian scientist Gaetano Kanizsa drew three black circles, each with a wedge cut out, set so that the wedges point to the middle. Most people see a white triangle lying on top, with clear edges. The edges are not drawn. In 1984, Rüdiger von der Heydt and his team found nerve cells in the visual part of a monkey's brain that responded to these edges that do not exist, as if they were real lines. Grouping is useful. In the real world, an animal in leaves is often seen only in pieces. The brain joins the pieces into a whole animal. It does not always have enough information to be right.
-- e.g. Dots arranged in rows look like rows, though each is separate.
-- e.g. The stars of a constellation look like one shape, such as a hunter, though the stars are far apart.
-- e.g. A half-hidden cat behind a fence still looks like one cat.
-### Faces: a special skill, and faces everywhere · *defined*
-**Definition:** Humans are very good at recognising upright faces. The skill depends on the whole face being seen the right way up, and it fails when the face is turned upside down. The brain also finds faces in things that are not faces.
+About a thousand years ago Ibn al-Haytham, who was born in Basra in Iraq and worked in Cairo in Egypt, wrote that seeing is more than light coming into the eye. To know what a thing is, he said, we also use memory and judgement, and we do it so fast that we don't notice. In the 1860s Hermann von Helmholtz in Germany had much the same idea and called it unconscious inference, which means working something out without knowing that you're doing it.
+- e.g. A dark shape beside the road at night could be a rock, a dog or a bag, and you may see first one and then another as you come closer.
+- e.g. You hear 'dinner' through a closed door when the sound was too muffled to be sure, because it's dinner time.
+### The cube that flips while you look at it · *defined*
+**Definition:** An ambiguous picture fits two readings about equally well. You see one reading at a time, and your brain goes from one to the other without asking you.
 
-In 1969, Robert Yin showed that faces are harder to recognise upside down than other objects are. In 1980, the British scientist Peter Thompson turned the eyes and mouth of a photo of a famous face upside down inside the face. Held upright, the face looked horrible. Turned upside down, it looked almost normal. This is called the Thatcher effect, after the photo he used. It shows that the brain reads an upright face as a whole, and that the strangeness of the changed parts becomes clear only in the upright face. In 1997, Nancy Kanwisher and her team found a part on the underside of the brain that responds strongly to faces. This skill starts early. Tests reported in the 1970s and 1990s found that newborn babies look longer at face-like patterns than at the same patterns jumbled. The skill is so sensitive that it responds even to two dots and a line. That is why we see faces in sockets, scooters, clouds and a burnt chapati.
-- e.g. A plug socket with two holes and a switch looks like a surprised face.
-- e.g. The front of a scooter looks like a face with two eyes and a nose.
-- e.g. A photo of someone you know is harder to recognise upside down.
-### Camouflage works by fooling how the brain reads · *defined*
-**Definition:** Camouflage is a pattern or shape that helps an animal avoid being found. It works either by matching the background, or by breaking up the animal's outline so that the brain does not read it as one animal.
+Look at this cube for half a minute, and keep looking even if nothing happens. It's made only of lines, with no colour and no shading. For most people it changes at some point: the square that was at the front is suddenly at the back, and the cube points another way.
 
-In 1940, the British zoologist Hugh Cott described many kinds of camouflage in animals. In background matching, an animal is coloured like the place where they live, like a moth on tree bark. In disruptive colouring, dark and light patches run across the body edge and cut it into pieces that the brain joins to the background instead. A tiger's stripes in tall dry grass do this. In 2005, a team led by Innes Cuthill put paper moths on tree trunks. Birds found the moths whose patterns cut across the edge less often than the moths whose patterns did not. Some animals go further. The leaf butterfly Kallima, found in India, folds her wings to look like a dead leaf with veins and spots. Leaf insects look like green leaves, with veins and sometimes marks like bites. In all these cases the hunter has a search image, a picture in mind of what to look for. The camouflage makes the animal look like something else that the hunter expects to see there, such as a leaf. It is a trick played on the brain, and not on the eyes.
-- e.g. A nightjar sitting on the ground looks like a dead leaf or a stone, and she is hard to see.
+Did the lines move? Put your finger on one of them and watch again. The line stays under your finger, and the cube still flips. So the change can't be on the page. It must be happening in your brain.
+
+Look at how the cube is drawn: two squares of the same size, with four slanting lines joining their corners. If the lower square is at the front, you're looking at a box from above, and you could put a book on top of it. If the upper square is at the front, you're looking at a box from below, as if it were fixed high up on a wall. Both boxes give exactly the same twelve lines when you draw all their edges. A real box would hide some of its own edges from you, and that would tell your brain which side is at the front. Here nothing is hidden, so there is no clue.
+
+Now try to see both boxes in the same moment. People find that they can't. The brain shows you one reading, and then the other, but never the two together. A drawing like this, which fits more than one reading, is called ambiguous (say: am-BIG-yoo-us). Can you hold on to one of the boxes if you try hard? That's what you find out in Count the Flips.
+
+This one is called the Necker cube, after Louis Albert Necker, who studied crystals in Geneva in Switzerland. In 1832 he wrote to a science magazine about a drawing of a crystal that kept turning inside out while he looked at it.
+- e.g. A staircase drawn with plain lines can flip too: you look at the steps from above, and then from below.
+- e.g. 'I saw her duck' is a sentence with two readings.
+### A vase or two faces: what is in front, and what is behind · *defined*
+**Definition:** The brain decides which part of a picture is the figure, the thing in front, and turns the rest into the ground, the background behind it.
+
+What do you see in this picture? Some people see a white vase first, and some see two black faces looking at each other. Keep looking, and the other one will probably come too.
+
+Now run your finger down the line where black meets white. On one side this line is the edge of the vase. On the other side the very same line is a forehead, a nose, two lips and a chin. But your brain doesn't let an edge belong to both sides at once. It gives the edge to one of them.
+
+The side that gets the edge seems to stand in front, and it's called the figure. The other side loses its shape and seems to carry on behind, and that's called the ground, which here means background. So when you see two faces, the vase is still there on the paper, but for you it has become the empty gap between two people. A moment later your brain may give the edge to the vase, and then the faces turn into plain black behind it.
+
+Your brain is doing this all day, with everything you look at. Right now the letters are the figure and the page is the ground, and you probably haven't noticed what shape the white gap between two letters has. With most things one side is clearly the better choice. This picture is special because both sides are about equally good.
+
+Edgar Rubin, a psychologist in Denmark, published pictures like this one in 1915. A psychologist is someone who studies how people and other animals think, feel and notice things.
+- e.g. In a kolam you can look at the white lines, or at the shapes of floor between them.
+- e.g. When you look at birds in the sky, the birds are the figure and the sky is the ground.
+### Duck or rabbit, and why do pictures flip at all? · *defined*
+**Definition:** Nobody yet knows for certain why the brain goes from one reading to the other, or what decides when.
+
+Here is a duck looking to the left, with a long flat beak. Now think of the beak as two long ears, and there's a rabbit looking to the right.
+
+Not one line is different, but for you the eye now looks the other way, and the back of the duck's head has become the rabbit's mouth. So the brain doesn't read a drawing piece by piece. It reads the whole animal, and then every piece gets a meaning that fits.
+
+But why doesn't the brain pick one animal and stay with that? We don't fully know. One idea is that the nerve cells busy with one reading (nerve cells are the cells that carry messages in the brain) get tired after a while, and then the other reading takes over. Another idea is that the brain keeps checking whether something else would fit better. Scientists can see the activity in the brain change when a picture flips, but that doesn't tell them yet which idea is right, and both could be.
+
+A drawing like this was printed as a joke in a German magazine in 1892. The American psychologist Joseph Jastrow used it in 1899 to show that we see with the brain as well as with the eyes, and that made it famous.
+- e.g. Some people see the duck first and some the rabbit, and most can find the other when they're told what to look for.
+### You can look straight at something and not see it · *defined*
+**Definition:** The eye takes in a wide view, but the brain deals with only a few things in detail. Attention is how it chooses them, and things that get no attention can go unseen even when they're big.
+
+Imagine you're watching a video. Six people are passing two balls around, three of them in white shirts and three in black, and you have to count how many times the white team passes the ball. They all keep moving, so you need to concentrate.
+
+While you count, a person in a gorilla suit walks in, stops in the middle, thumps their chest and walks out on the other side. You'd see that, wouldn't you? Daniel Simons and Christopher Chabris tried it with people in the USA in 1999, and about half of those who were counting said that they had seen no gorilla at all.
+
+There was nothing wrong with their eyes, and they weren't being careless either, because they were doing exactly the job they had been given. Light from the gorilla went into their eyes like light from everything else. But there is always more in front of you than the brain can deal with in detail, so it picks a few things and lets the rest go by. This picking is called attention. Their attention was on the white shirts and the ball, and there was hardly any left for a gorilla.
+
+Missing something big because your attention is somewhere else is called inattentional blindness. 'Inattentional' only means 'without attention'. It can be dangerous: a driver who is talking on the phone can look straight at a red light and not notice it. So when you want to cross a road, don't trust that a driver has seen you just because their face is turned your way. Cross with a grown-up, when the vehicles have stopped.
+
+Couldn't you see everything if you only tried harder? When you try harder with one thing, there's even less left for the others. You can choose where your attention goes, but you can't give it to everything at once.
+- e.g. You don't notice how your socks feel on your feet until somebody mentions them.
+- e.g. Somebody calls you for dinner three times while you're reading, and you really didn't hear.
+### A change that you didn't see happening · *defined*
+**Definition:** Movement catches attention at once. If something hides the moment when a change happens, there is no movement to catch, and even a big change can go unseen.
+
+If somebody takes a cup off the table while you're sitting there, you know it at once. But if they take it while you're looking out of the window, you may sit down again and never notice that the cup has gone.
+
+Why is the first one so easy? Because you saw something move. Movement pulls your attention to itself, even when you were busy with something else. That's how you notice a cat running past the door while you're doing your homework.
+
+Now think what's left if the moment of the change is hidden, by a blink, or by a card held in front, or by a flash on a screen. Nothing seems to move. The only way to find the change is to compare how things were with how they are now. And your brain has kept details of only the few things you were attending to. For the rest it has almost nothing to compare with, so even a big change can slip past you. This is called change blindness.
+
+Ronald Rensink and two other scientists tested this in 1997. They showed people two photographs, one after the other, again and again. The two were the same except for one big thing, and between them the screen went grey for a moment. People often needed many turns before they found the difference. When the grey was left out, the thing that was different seemed to jump, and they saw it almost at once.
+- e.g. Your mother has had her hair cut, and you notice it only in the evening.
+- e.g. In films a glass can be full, then half empty, then full again, and most people never see it.
+### The man who changed behind a door · *defined*
+**Definition:** In a real test on a street, about half of the people didn't notice that the person they were talking to had been swapped for another.
+
+Imagine you're walking across a college in the USA, and a man with a map asks you the way. While you're telling him, two people carry a big wooden door right between you and him. It's a bit rude, but then they're gone, and you finish explaining.
+
+The man you're now talking to is a different man. He was one of the two who carried the door, and while it hid them he changed places with the first one. He's wearing different clothes, he isn't the same height, and his voice is different. Daniel Simons and Daniel Levin did this in 1998, and about half of the people went on explaining and didn't notice.
+
+Were they silly? They were thinking about the way and the map. What they had kept in mind was something like 'a man who is lost', and the second man fitted that just as well. Most people who hear about this test are sure that they would have noticed. Would you?
+- e.g. A waiter brings your food, and a minute later you aren't sure which of the waiters it was.
+### You find what you expect to find · *defined*
+**Definition:** The brain reads and searches with a guess ready. That makes it quick, and it makes you miss things that don't fit the guess.
+
+Read this aloud once, at your normal speed: PARIS IN THE THE SPRING. Did you say 'the' twice? Many people say it once, and they don't notice that anything was odd.
+
+When you read, your eyes don't slide smoothly along the line. They jump, rest for a moment and jump again, and meanwhile your brain is already guessing the next words from the ones before. Short words that turn up all the time, like 'the' and 'of', are so easy to guess that your eyes often jump right over them. What the brain thinks is coming is called expectation.
+
+That's also why people miss F's in the sentence from the beginning of this lesson. Three of the six are in the word OF, and those are the ones that usually get missed. (There may be another reason too. In 'of' the F sounds like a V, so if you say the words in your head, you don't hear an F.)
+
+The same thing happens when you look for something. Say you've lost a key, and in your mind you see it on its red ring. So you look for something red, and you go past a plain steel key on the shelf three times, because the ring has come off. The picture in your mind of what you're looking for is called a search image. It makes you very quick when the thing looks the way you expect, and it makes you miss the same thing when it doesn't.
+
+Should we stop expecting things, then? That would make us terribly slow, because we'd have to check every letter of every word. But when you can't find something, you can ask yourself what you were looking for, and then ask how else it could look.
+- e.g. You can't find the oil in the kitchen, because it's in a new bottle.
+- e.g. You don't notice your teacher in the market at first, because you expect to see them at school.
+### Do birds have search images too? · *debated*
+**Definition:** Birds who get used to finding one kind of food seem to miss other kinds. Scientists still discuss whether they have a picture in mind.
+
+Luuk Tinbergen in the Netherlands watched small birds who catch insects in pine woods. As long as one kind of insect was rare, the birds ate hardly any of them. When there were more, the birds suddenly ate far more of them than before, as if they had now learnt what to look for. His work was published in 1960, and he was the one who suggested that birds use a search image.
+
+In 1971 Marian Dawkins in Britain wrote about tests with young chicks, who were given grains of different kinds. Chicks who had been finding one kind again and again were slower to find another kind, even when the second kind was easy to see.
+
+But we can't ask a chick what picture she has in mind, if there is one. Some scientists (Marian Dawkins later became one of them) pointed out that a bird might simply slow down and look more carefully when food is hard to see, and that this could explain many of the results. So 'search image' is a good idea that fits people well, and for birds it's still being tested.
+- e.g. A bird who has eaten green caterpillars all week may walk past a brown one.
+- **People who think that birds have search images:** A bird learns what one kind of food looks like and then looks for just that. So she finds it quickly and passes the others.
+- **People who think that birds simply look longer:** When food is hard to see, a bird slows down and looks more carefully. Then she finds more, without any picture in mind.
+### The brain joins bits together, and even draws edges · *defined*
+**Definition:** The brain groups bits that are close, alike or joined into whole things. To complete a shape it can show you edges that nobody has drawn.
+
+Look at the dots in the two boxes. They're all separate, and there isn't a line between any of them. But in the first box you probably see rows going across, and in the second you see columns going down.
+
+Your brain is joining the dots for you. It puts things together when they're close to each other, as in the first box, or when they look alike, as in the second, or when they move together, like a flock of birds. This is called grouping, and we need it all the time, because we often see only pieces of things. A cat behind the bars of a gate reaches your eyes as strips of cat, and you still see one cat and not seven thin ones.
+
+Sometimes the brain goes further and adds something. Look at the three black circles, each with a slice missing. Do you see a white triangle lying on top of them? Now look for its sides. Between the circles there is nothing but plain paper.
+
+So who made the sides? Your brain did. Three circles that all happen to have a slice missing, each pointing at the other two, would be a strange accident. Three whole circles with a white triangle lying on them is a simpler way to read the drawing, so that's what your brain shows you, and it fills in the sides that such a triangle would need. An edge like this is called an illusory contour. 'Contour' means outline, and 'illusory' means that it only seems to be there.
+
+Max Wertheimer and others in Germany worked out the rules of grouping in the 1920s, and Gaetano Kanizsa in Italy published this triangle in 1955. In 1984 Rüdiger von der Heydt and his team found nerve cells in the seeing part of monkeys' brains that became active at edges like these, much as they do when there's a real line.
+- e.g. Stars that are very far from each other look like one hunter in the night sky.
+- e.g. You hear separate notes, and your brain joins them into a tune.
+### Your brain is always looking for faces · *defined*
+**Definition:** The brain reads a face as a whole, and it does this well only when the face is the right way up. It also finds faces in things that have none.
+
+Ask somebody to hold a photo of a person you know upside down. You can tell that it's a face, but it may take you a while to say whose. Turn the photo the right way up and you know at once.
+
+Houses and aeroplanes are a little harder to recognise upside down too. But with faces the difference is much bigger, as Robert Yin found in the USA in 1969. So the brain seems to treat faces in a special way. It doesn't go through them part by part, first the eyes, then the nose, then the mouth. It takes in the whole face at once, with all the distances between the parts, and that works well only when the face is the right way up, which is how you nearly always see one.
+
+On the underside of the brain there's even a part that gets very active when a person looks at faces. Nancy Kanwisher and her team described it in 1997.
+
+This skill is switched on very easily. Two round things side by side with something below them will do: the front of a scooter, a tap with two handles, a burnt patch on a chapati. Seeing a face, or another shape you know, in something that isn't one is called pareidolia (say: pa-rai-DOH-lee-a).
+
+Is that a mistake? There is no face in a scooter, so in a way it is. But think about what each kind of mistake would cost you. If you see a face in a cloud, nothing bad happens. If you miss a real person standing in the shadow, that could matter a lot. So it's probably safer to have a brain that says 'face!' a bit too often than one that says it too seldom.
+
+Some people find it hard to recognise faces even though they see everything else well, and this is called face blindness. They may know their friends by their voice, their hair or the way they walk.
+- e.g. A cupboard with two knobs and a drawer below can look surprised.
+- e.g. Newborn babies look longer at a face-like pattern than at the same bits mixed up.
+### Two upside-down faces: is one of them odd? · *defined*
+**Definition:** When the eyes and mouth in a photo are turned upside down, people see it at once in an upright face and hardly notice it in an upside-down one.
+
+Look at these two faces. They're both upside down. Is one of them a bit odd, or are they both all right? Now turn your phone upside down, or your head, and look again.
+
+If you'd like to try this on your family, do the experiment Upside-Down Faces first and open the rest of this card afterwards.
+
+In one of the faces the eyes and the mouth have been cut out, turned upside down and put back. When the whole face is upside down, your brain looks at the parts one by one, and each part looks like an ordinary eye or an ordinary mouth. When the face is the right way up, your brain reads it as a whole, and then it's suddenly clear how wrong it is.
+
+Peter Thompson in Britain made the first picture like this in 1980. He used a poster of Margaret Thatcher, who was the head of the British government then, so it's called the Thatcher effect.
+- e.g. Passport and school photos work well for this, because the face looks straight at you.
+### How to hide with nothing in front of you · *defined*
+**Definition:** Camouflage makes a living being hard to find, either by matching the background or by breaking up the outline, so that a brain doesn't read the shape as one animal.
+
+A tiger is orange with black stripes, which sounds like a bad way to hide. But when she lies still in tall dry grass, you can look straight at her and not find her.
+
+Colours, patterns or shapes that make a living being hard to find are called camouflage. The simplest kind is to match what's behind you. A grey-brown moth resting on grey-brown bark gives a brain very little to notice, because there's hardly any difference between moth and tree.
+
+The other kind is to break up your outline. A brain finds an animal by joining up the pieces that seem to belong together, and the outline is one of the best clues it has. Now think of dark and light stripes that run right across that outline. The dark ones look like part of the shadows and the light ones look like part of the grass, so the brain joins them to the background and not to each other. Every stripe can be seen, but they don't add up to a tiger.
+
+Does this really work on birds and other hunters? In 2005 Innes Cuthill and his team in Britain pinned paper moths to tree trunks in a wood, each with a bit of food for the birds. Birds took fewer of the moths whose patterns ran over the edge than of the moths whose patterns stayed inside the edge.
+
+There was nothing wrong with those birds' eyes. Light from the moth reached them just as it reaches you. It was their brain's reading that was fooled. And that's why an animal who hides like this has to keep still: as soon as she moves, all her pieces move together, and the brain groups them into one animal.
+
+How can an orange animal hide from a deer, though? Deer have two kinds of colour cells in their eyes, and most people have three. To a deer, orange and green probably look much alike.
+- e.g. A gecko on a wall of the same colour is easy to miss until she runs.
+- e.g. Sand-coloured crabs on a beach seem to come from nowhere when they start to move.
+### Animals who look like leaves, twigs and stones · *defined*
+**Definition:** Some animals hide by looking like something that a hunter isn't interested in.
+
+The orange oakleaf is a butterfly who lives in many forests of India. When she opens her wings they are blue and orange, and you can't miss her. When she folds them, you see only the underside, which looks like a dry leaf, with a line down the middle like the main vein of a leaf.
+
+Leaf insects are flat and green, with lines like the veins of a leaf and often brown edges, as if somebody had nibbled at them. When a little wind blows, they sway.
+
+The jungle nightjar is a bird who sleeps in the daytime, on a branch or on the ground among dry leaves. Her feathers are mottled brown and grey, so she looks like a piece of bark or a stone, and you could nearly step on her.
+
+This is a third way to hide. A bird can see that something is there, but she reads it as a leaf, and she isn't looking for a leaf. So the trick works on what the hunter expects.
 - e.g. A stick insect holds still and looks like a twig.
-- e.g. A leaf butterfly with wings folded looks like a dry leaf.
-### Every animal lives in a world of their own: the umwelt · *defined*
-**Definition:** Each kind of animal senses only part of the world, and acts in that part. That part is called the umwelt. Different animals have different umwelten.
+### Every kind of animal has a world of their own · *defined*
+**Definition:** Each kind of animal senses only a part of the world, and acts in that part. That part is called the umwelt.
 
-In the 1930s, the Estonian-German biologist Jakob von Uexküll described the umwelt with the example of a tick. A tick can wait on a leaf for a very long time, and drops onto an animal when she smells a chemical in sweat and feels warmth. Her world is very small. Honeybees see ultraviolet light, which we cannot see. Many flowers have patterns in ultraviolet that guide bees to the nectar, and a flower that looks plain to us can look striped to a bee. Dogs have two kinds of colour sensor, and we have three, so a dog sees fewer colours than we do. But a dog has a far larger share of the brain for smell, and a world of smells that we can hardly imagine. Bats find insects in the dark by sound echoes. Pit vipers sense heat. None of these animals senses the whole world. Neither do we. Each of us gets one reading, from one body.
-- e.g. A bee sees ultraviolet stripes on a flower that looks plain to us.
-- e.g. A dog follows a smell trail across a road that we cannot smell at all.
-- e.g. A bat's world is made of echoes.
-### The dress: the same photo, different colours · *debated*
-In February 2015, a photo of a dress spread across the world. Some people saw it as blue and black. Others saw it as white and gold. In 2015, Rosa Lafer-Sousa, Katherine Hermann and Bevil Conway tested over a thousand people with it, and showed that the split was real. The photo itself had one set of colours, so the different answers had to come from the people. Scientists think that the brain tries to remove the colour of the light to find the true colour of the cloth, and that it is not sure what light the dress is in. If the brain assumes the dress is in bluish shade, it removes blue and sees white and gold. If it assumes the dress is in yellowish lamp light, it removes yellow and sees blue and black. Scientists disagree about why people assume different light. One study found that people who are awake early and spend more time in daylight saw it differently from people who stay up late. Others have not found the same, so the idea is not settled.
-- e.g. A white cloth looks white in the shade, though the shade is bluish.
-- e.g. A friend says a shirt is green, and you say it is blue.
-- e.g. A photo of a shoe looks different in sunlight and under a tube light.
-- **The assumed-light idea:** The brain takes away the colour of the light it expects. People who expect different light see different colours in the same photo.
-- **The daily-light idea:** A person's own life, such as time spent in daylight or in lamp light, may set what light they expect. Some tests found support for this, and others did not.
-### Seeing differently, or seeing different things? · *debated*
-Two people look at the same red apple. Are they having the same experience? Nobody has a way to check. Everyone has learned to call that colour red, so everyone says red. In 1689, the English thinker John Locke asked whether one person's blue might be another's yellow without anyone ever knowing. Today we can measure colour sensors and compare the nerve signals of different people. Most people have the same three kinds of colour sensor, so the signals are likely to be similar. But what the signals feel like from the inside cannot be measured from the outside. Thinkers call this the problem of other minds. Their word for what an experience feels like from the inside is qualia.
-- e.g. A person with red-green colour blindness sees some colours differently from most people, and they learn this only by testing.
-- e.g. A bee and a child look at a flower and see different patterns.
-- e.g. Two friends taste the same mango, and one says it is very sweet and one says it is only a little sweet.
-- **The similar-wiring view:** People have the same body parts, and the same brain layout. Their experiences are probably very much alike, even if we cannot prove it.
-- **The cannot-check view:** An experience is private. We can compare what people say, and what their nerves do, but not what the experience is like. We cannot rule out differences.
-### Time in your head: a minute is not always a minute · *idea*
-**Definition:** How long a stretch of time feels depends on how much attention you give to time itself. When you attend to the clock, it feels longer. When you are busy, it feels shorter.
+A yellow flower looks plain yellow to you. For a honeybee who comes to the same flower, the middle is dark and the tips are bright, like a target. How can one flower look like two?
 
-A waiting minute can feel very long, and a minute of a good game can feel short. Scientists who study this think that the brain has an inner clock that gives out beats, and that the brain counts the beats. Attention decides how many beats get counted. When you are watching the clock, many beats are counted and the time feels long. When your attention is on a task, fewer beats are counted and the time feels short. Tests in which people tell when a minute has passed show this pattern on average, but it is a small effect and varies between people. Scientists still argue about how the brain tells time, and there may be more than one inner clock.
-- e.g. The last five minutes before the school bell feel very long.
-- e.g. An hour of your favourite game feels very short.
-- e.g. The wait in the dentist's waiting room feels longer than the time with the dentist.
+Your eyes have cells that catch three kinds of light, which are roughly red, green and blue, and your brain mixes their signals into all the colours you know. Bees have three kinds too, but theirs are for green, for blue and for ultraviolet, a kind of light that is in sunshine and that our eyes can't catch. In many flowers the tips of the petals send ultraviolet back and the middle soaks it up. So a bee gets a pattern that leads her to the nectar, the sweet liquid she has come for, and we don't get that pattern at all. (Red, on the other hand, looks very dark to a bee.)
+
+It isn't only about eyes. A dog sees fewer colours than most people do, but can follow the smell of somebody who walked past long ago. Many bats call and listen for the echo, and so they find a moth in the dark. A pit viper (one of them, the Malabar pit viper, lives in the Western Ghats) has a small pit on each side of her face that feels the warmth of a mouse, even at night.
+
+The part of the world that an animal can sense and act in is called an umwelt (say: OOM-velt), a German word for surroundings. You have one too. Around you right now there is ultraviolet light, and there are smells and very high sounds, that you know nothing about. So is that flower plain, or does it have a pattern? You and the bee are both getting something real from the flower, and neither of you is getting all of it.
+- e.g. Elephants call to each other with sounds so low that we can't hear them.
+- e.g. Your dog seems to sniff at nothing on the road, and there's a lot of news there for a dog.
+### A very small world: the tick · *defined*
+**Definition:** Jakob von Uexküll explained the umwelt with a tick, whose world has only a few things in it.
+
+A tick is a tiny relative of the spiders, with eight legs, who drinks the blood of bigger animals. The kind of tick that the biologist Jakob von Uexküll wrote about in 1934 has no eyes. She climbs up a grass stem and waits, and she may wait for weeks or months.
+
+All that time the sun shines, birds sing and flowers open, and none of it means anything to her. Then an animal comes by, and there's a smell that comes off the skin of animals with fur. She lets go and drops. If she lands on something warm, she has arrived, and she looks for a place to drink. A smell, warmth and the feel of skin: that's nearly everything there is in her world, as Uexküll described it.
+
+Uexküll was born in Estonia and worked in Germany. He didn't think that the tick was missing something. Her world is complete for her, just as ours seems complete to us.
+
+If you find a tick on your skin after a walk in grass or forest, don't pull or squash her yourself. Tell a grown-up at once, because ticks can pass on illnesses and need to be taken out carefully with tweezers.
+- e.g. A dog's legs brush past the grass, and the tick lets go.
+### Two people, one blot, two answers · *defined*
+**Definition:** Two people can read the same thing in different ways, because each brain uses its own memories, expectations and body. That doesn't mean that every reading is right.
+
+Put some drops of paint on a sheet of paper, fold it, press and open it again. You get a blot that's the same on both sides. Now ask four people what it is. You may hear a butterfly, a crab, two people bowing and a pumpkin, all for the same blot.
+
+Nobody is wrong here. The blot wasn't made to be anything, so it fits many things a little and nothing perfectly. Each brain looks for something it knows that matches, and what it knows comes from that person's own life. Somebody who was at the beach yesterday will find a crab more easily.
+
+The body makes a difference too. In some people's eyes one of the three kinds of colour cells is missing or works differently, so red and green look much alike to them. This is called red-green colour blindness. Many people have it, and some find out only when they're tested, because they've never seen colours any other way.
+
+So can everybody just see what they like, and is it always true? No. There's an old example in Indian books of philosophy (philosophy is thinking carefully about questions like what is real and how we know it). Someone walks along a path in the evening, sees a snake and gets a terrible fright. Then a lamp is brought, and it's a piece of rope. The fright was real, but the snake wasn't. A blot fits many readings, but here one reading was better than the other, and more light showed which. That's how you check a reading: you get more light, look from another side, measure, or ask somebody else what they see. (With a real snake-shaped thing, stay well away and let a grown-up look with a torch.)
+- e.g. Your friend writes 'fine', and you can't tell if they're happy or upset.
+- e.g. One person calls a shirt green, and another calls it blue.
+### The dress: one photo, different colours · *debated*
+**Definition:** People saw the colours of one photo in different ways, probably because their brains made different guesses about the light in it.
+
+In February 2015 a photo of a dress went round the world, because people looking at the same screen couldn't agree about it. Some saw blue cloth with black lace, and others saw white cloth with gold lace. (Lace is thin cloth with a pattern of holes.) How can that be?
+
+Start with a white shirt. In the shade the light is a little blue, so the light that comes from the shirt is a little blue as well. Under a yellow bulb it's a little yellow. But you go on seeing a white shirt, because your brain works out what colour the light has and takes that away. This is called colour constancy, and it's why things keep their colour for you all day.
+
+Now the photo. The parts that people argued about are really a pale blue and a muddy brown on the screen, the same for everybody. But the photo doesn't show clearly what light the dress is in. If your brain decides that it's in bluish shade, it takes blue away, and white and gold are left. If your brain decides that it's in yellowish light, it takes yellow away, and you get blue and black.
+
+The dress in the shop was blue and black. But why do people decide differently about the light? Rosa Lafer-Sousa, Katherine Hermann and Bevil Conway tested more than a thousand people in 2015 and showed that the split is real. One later study found that people who get up early were a little more likely to see white and gold, perhaps because they're used to daylight, but other studies haven't found that. So we don't know yet.
+- e.g. A white cup on a blue cloth in the evening still looks white.
+- **People who think it's about the light:** The brain takes away the colour of the light it expects. If two people expect different light, they see different colours in the same photo.
+- **People who think it's about your day:** Somebody who spends much time in daylight may expect daylight, and somebody who is up late may expect lamps. Some tests fit this, and others don't.
+### Is your red the same as mine? · *debated*
+**Definition:** We can compare what people say and what their nerves do, but not what a colour is like for them.
+
+You and your friend look at an apple, and you both say that it's red. But does red look the same inside your friend's head as it does in yours? Perhaps what your friend sees is what you would call green, and nobody has ever noticed, because your friend learnt to call it 'red' just as you did.
+
+John Locke wrote about this in England in 1689: one person's blue could be another person's yellow, and the two would never find out. Since then we've learnt a lot. We can test which kinds of colour cells a person has, and we can measure the signals that go to the brain. In most people these are much alike, so their reds may well be alike too.
+
+But a signal in a nerve isn't the same thing as what red is like for you. That can't be measured from outside, and nobody has found a way to look in. Philosophers call this the problem of other minds, and they have a word for what an experience is like from the inside: qualia (say: KWAH-lee-a).
+- e.g. Two friends eat pieces of the same mango. One says that it's very sweet, and the other says it's only a little sweet.
+- **People who think that it's probably the same:** We have the same kind of eyes and the same kind of brain, so what we see is probably very much alike, even if nobody can prove it.
+- **People who think that we can't know:** An experience is private. We can compare words and nerve signals, but not what it is like to be the other person.
+### Does a minute always feel like a minute? · *idea*
+**Definition:** How long a stretch of time feels seems to depend on how much attention you give to time itself.
+
+A minute on the clock is always sixty seconds. But does it always feel the same? Think of waiting for the school bell, and then think of a good game.
+
+If you want to test this on yourself and your family, do Is a Minute a Minute? first and read the rest of this card afterwards.
+
+Many people find that time goes slowly while they wait and fast while they're busy. One idea is that the brain has something like an inner clock that gives out beats, and that it counts them. When you're only waiting, you attend to the time and hardly a beat gets lost, so it feels long. When you're busy, many beats go by uncounted, so it feels short.
+
+Tests show this on average, but the difference is often small, and some people show the opposite. Scientists haven't agreed on how the brain tells time. There may be several inner clocks, or nothing like a clock at all.
+- e.g. The last five minutes before the bell feel long.
+- e.g. You look up from a game and find that an hour has gone.
+### How to test other people fairly · *defined*
+**Definition:** In a fair test only one thing changes. With several people, and careful words at the end, you can find out something you can trust.
+
+Say you want to know whether trying hard changes how often the cube flips. Your mother just looks at the cube. Your brother tries hard, but he does it in the evening, with a bigger drawing. The two numbers are different. Was it the trying, or the person, or the drawing, or the time of day? You can't tell, because all of them changed.
+
+So in a fair test you change one thing and keep everything else the same: the same drawing, the same distance from the eyes, the same light, the same sixty seconds, and the same words from you. And let each person do both parts, just looking and trying hard, so that you compare people with themselves.
+
+There's one more thing to think of. Somebody's second turn may be different just because they've practised, or because their eyes are tired. So let half of the people begin with just looking and the other half begin with trying. Then practice helps both parts equally.
+
+Why not ask only one person? Because that person might be unusual. If three people see 4, 7 and 10 flips, you can work out the average: add them up, which makes 21, and share that equally among the three, which makes 7 each. Write down all the numbers as well, so that one can see how different people were.
+
+At the end, be careful what you say. If five of your eight people saw an animal in a blot, you can say 'five of our eight people saw an animal'. You can't say that everybody sees animals in blots, because you asked only eight, and maybe they were all from your own family. And if a result is zero, or not what you hoped for, it goes into the table like all the others.
+- e.g. To compare two kinds of bulb, put both in the same lamp in the same room.
+- e.g. A cook who changes only the salt knows what the salt did.
 
 ## Mostly agreed
-- A drawing that fits two readings is seen as one reading at a time, and the brain flips between them without the viewer choosing. *How we know:* The Necker cube has been tested since 1832 on people of every age. Brain scans show activity changing at each flip, while the drawing on the page stays exactly the same.
-- Detailed seeing needs attention, so people often miss large things that they are not attending to. *How we know:* In the gorilla video, about half of the viewers counting passes did not see the gorilla. In the stranger and the door test, about half did not notice that the person asking directions had been swapped for another.
-- A change is hard to see when something hides the moment it happens. Without the hiding flash or blink, the same change is noticed at once. *How we know:* Rensink and others showed pairs of photos that differ in one big way. People needed many flashes to find the change, but saw it at once when the flash was removed.
-- What the brain expects changes what it reads and what it finds, and searching for one kind of thing can hide another. *How we know:* Many readers miss the doubled 'the' in a familiar phrase. Chicks that had been finding one type of grain were slower to find a second type.
-- The brain groups bits into wholes and can show edges that are not there. *How we know:* Most people see a white triangle in the ghost triangle drawing. Nerve cells in the visual part of a monkey's brain responded to those missing edges as if they were drawn.
-- Upright faces are read in a special way, and are harder to recognise upside down. *How we know:* In 1969 Robert Yin found that turning a face upside down makes it much harder to recognise, more than it does for other objects. The Thatcher effect shows it clearly: a face with its eyes and mouth turned upside down looks horrible upright and almost normal upside down.
-- Camouflage works by fooling the way a hunter's brain reads a scene, by matching the background or by breaking up the outline. *How we know:* In field tests with paper moths on tree trunks, birds found moths with outline-breaking patterns less often than moths without them.
+- When a drawing fits two readings, you see one at a time, and the brain goes from one to the other without your choosing. *How we know:* People have looked at cubes like Necker's since 1832. The drawing stays the same, and scanners show the activity in the brain changing when a person reports a flip.
+- You see in detail only what gets your attention, so people often miss big things. *How we know:* In the gorilla video about half of the people who were counting saw no gorilla. In the test with the door about half didn't notice that they were talking to somebody else.
+- A change is hard to find when something hides the moment it happens. *How we know:* Ronald Rensink and others showed pairs of photographs that differed in one big thing. With a grey flash in between, people took many turns to find it, and without the flash they saw it almost at once.
+- What the brain expects changes what we read and what we find. *How we know:* Many readers miss the second 'the' in a phrase they know. Chicks who had been finding one kind of grain were slower to find another kind.
+- The brain groups bits into wholes and can show edges that nobody has drawn. *How we know:* Most people see a white triangle between three circles with slices missing. Nerve cells in the seeing part of monkeys' brains become active at such edges, much as they do at real lines.
+- Faces the right way up are read in a special way, and they get much harder to recognise upside down. *How we know:* Robert Yin compared faces with houses, aeroplanes and other things in 1969. Turning them upside down made faces harder to recognise by far the most.
+- Camouflage fools the way a hunter's brain reads a scene, by matching the background or by breaking up the outline. *How we know:* Paper moths were pinned to tree trunks in a wood. Birds took fewer of those whose patterns ran over the edge.
 
 ## How we found out
-**Louis Albert Necker, a Swiss crystal expert (1786 to 1861), and Hermann von Helmholtz, a German scientist (1821 to 1894), 1832 and the 1860s.** For a long time, many people thought the eye worked like a camera, so that anything drawn the same way would always look the same. In 1832, a Swiss crystal expert named Louis Albert Necker was studying drawings of crystals. He noticed something odd. A drawing of a simple crystal sometimes seemed to turn inside out by itself, with the front corner suddenly becoming the back. He wrote to a science magazine to say that the drawing had not changed and he had not moved. Only what he saw had changed. Later in the same century, the German scientist Hermann von Helmholtz suggested that the brain draws conclusions from the light it receives, without our noticing. He called this unconscious inference. Over the next 150 years, tests showed this again and again, from drawings that flip, to people who miss a gorilla walking across a screen. The cube drawing is still called the Necker cube.  
-*What people believed before:* The idea that the eye works like a camera, so that a drawing always looks the same. Necker showed that one unchanging drawing can look different from moment to moment.
+**Louis Albert Necker (1786 to 1861) in Switzerland, Hermann von Helmholtz (1821 to 1894) in Germany, and long before them Ibn al-Haytham (about 965 to 1040 CE) in Cairo, 1832 and the 1860s.** Louis Albert Necker lived in Geneva in Switzerland and studied crystals. To show other people what a crystal looked like he had to draw it, with all its edges, also those at the back. One day he was looking at such a drawing when the crystal suddenly pointed another way. The front corner was now at the back. He hadn't moved, and the ink hadn't either.
+
+He wrote about this in a letter that was printed in a science magazine in 1832. If the drawing stays the same and what you see changes, then seeing can't be only a matter of what is on the paper. But what was it that changed? Necker thought that it had to do with where the eye was looking.
+
+About thirty years later Hermann von Helmholtz in Germany wrote a big book about seeing. He said that the brain works out what is there from the light it gets, so fast that we don't notice, and he called this unconscious inference. Ibn al-Haytham had written something very similar in Cairo, more than 800 years before him, and his book had been read in Europe in Latin, but he is often left out when this story is told.
+
+Today scientists can watch the activity in a brain while a cube flips. They still can't say for certain what makes it flip.  
+*What people believed before:* People thought that the eye makes a picture of the world and that this is all there is to seeing. So as long as a drawing stays the same, it should always look the same.
 
 ## Challenging perspectives
-- **The eye works like a camera and records the world exactly as it is.** (Many people before the 1800s. It is still a common idea in school.; *rejected*)  
-  For: The eye has a lens and a screen, the retina, like a camera.  
-  Against: A camera records whatever it is pointed at. The brain picks. The same lines can be read two ways, big changes can go unseen, and what you expect changes what you see.
-- **If something is right in front of you, you will see it.** (Almost everyone, until they are tested.; *rejected*)  
-  For: The light from the thing reaches your eye, so it feels as if it must be seen.  
-  Against: About half of the people counting passes missed a gorilla that walked across the screen. Without attention, large things can be missed.
-- **People who miss the gorilla, or a change, are careless or have poor eyesight.** (Many people, when they miss something they are told is obvious.; *rejected*)  
-  For: Once someone points it out, it looks very obvious.  
-  Against: People with good eyesight and a lot of experience miss such things too. Missing them is how the brain normally deals with a limited amount of attention.
-- **Everyone sees colours in the same way.** (A common assumption.; *debated*)  
-  For: Most people have the same three kinds of colour sensor and agree on names such as red.  
-  Against: A photo of a dress was seen by some as blue and black and by others as white and gold. People with colour blindness see some colours differently. Nobody can compare what the colour feels like inside.
-- **If you try hard enough, you can see everything in a scene.** (Many people, and some teachers.; *rejected*)  
-  For: Trying hard to look can make you notice more.  
-  Against: Attention is limited. Looking harder at one thing makes you notice less about other things. You can train what you look for, but not see everything at once.
-- **Seeing faces in clouds and walls is a mistake the brain should not make.** (Some people, who think it is silly.; *debated*)  
-  For: There is no face in a socket or a cloud.  
-  Against: The brain's face detector is set to respond even to a rough match, because missing a real face matters much more than being fooled now and then. The skill that finds faces in clouds is the same one that finds friends in a crowd.
+- **The eye works like a camera and shows us the world exactly as it is.** (Many people think of seeing in this way, and schoolbooks often compare the eye with a camera.; *rejected*)  
+  For: The eye has a lens at the front, and at the back a picture falls on a layer called the retina, a bit like the picture inside a camera.  
+  Against: That's only where seeing starts. The same lines on the retina can be seen as two different cubes, and a gorilla can fall on the retina and not be noticed. The brain picks, and a camera doesn't.
+- **If something is right in front of you, you will see it.** (Nearly everyone believes this, until they try a test like the gorilla video.; *rejected*)  
+  For: Light from the thing does reach your eye, so it feels as if you must have seen it.  
+  Against: About half of the people who were counting passes missed the gorilla. Without attention even big things go unseen.
+- **People who miss the gorilla are careless, or they have bad eyes.** (People often say this about others, and about themselves when they've missed something.; *rejected*)  
+  For: Once somebody points to the gorilla, it's so easy to see that it's hard to believe anybody missed it.  
+  Against: People with good eyesight miss it too, while they're doing their counting well. Everybody's attention is limited.
+- **Everyone sees colours in the same way.** (Most of us take this for granted.; *debated*)  
+  For: Most people have the same three kinds of colour cells, and they agree on which things are red.  
+  Against: People with colour blindness see some colours differently. One photo of a dress was blue and black for some and white and gold for others. And nobody can compare what red is like from the inside.
+- **If you try hard enough, you can see everything in front of you.** (Many people think so, and some teachers say 'just concentrate'.; *rejected*)  
+  For: Trying does help: you notice more about the thing that you're concentrating on.  
+  Against: But then you notice less about everything else. You can choose what to attend to, and you can't attend to everything at once.
+- **Seeing faces in clouds and walls is a mistake that the brain shouldn't make.** (Some people find it silly, or are embarrassed about it.; *debated*)  
+  For: There is no face in a cloud, so the brain is wrong about that.  
+  Against: A brain that never saw a face in a cloud might also miss a real face in the dark, and that would matter much more. The skill that finds faces in clouds also finds your friend in a crowd.
 
 ## Roots
-In Count the Flips, a cube drawing flipped while the paper stayed the same. In the Blink Tray, watchers missed a big change on a tray. In Upside-Down Faces, a changed face looked almost normal upside down. In Hide the Beetle, a paper beetle was hard to find in plain view. Now we ask what these tests tell us about ourselves and the world.
+A cube flipped, and the paper stayed the same. Something big came and went on a tray, and people looked straight at it without noticing. A tiger can lie in front of you, and you don't find her. What does all this say about you, and about the world that you see?
 
-**Deep truth.** Your brain never shows you 'maybe'. When a drawing could mean two things, you see only one of them at a time. The other one disappears, and you cannot see both at once.  
-*Habit it breaks:* We talk as if seeing were like a camera, which could record a scene that has two readings and keep both. But a body has to act on one reading at a time, so the brain must pick, and it does not tell you that it picked.  
-*Evidence:* In Count the Flips, the lines on the paper never changed, yet the cube flipped several times a minute, and you saw only one version each time. Trying to hold one version slowed the flips for many people, but usually did not stop them.
+**Deep truth.** Your brain hardly ever tells you that it isn't sure. When a drawing could be two things, you see one of them, as clearly as if there had never been another.  
+*Habit it breaks:* We talk as if seeing were like taking a photo, where everything in front of the camera goes into the picture. But a body can do only one thing at a time, so the brain settles on one reading, and it doesn't tell you that it has chosen.  
+*Evidence:* In Count the Flips the lines on the paper never changed, and you still saw first one cube and then the other, never both. Before the first flip you probably didn't know that there was a second cube.
 
-- *who am i:* Each of us sees the world in one way. That way is a reading, which our brain has chosen from many that could fit the same light and sound. The reading depends on what we expect, what we attend to and the body we have.
-- *what is life:* Every living being has to pick one reading and act. A tick waits for the smell of sweat, a bee heads for patterns in ultraviolet, and a chick looks for the grain she expects. Each lives in the reading their body can make.
-- *what is this world:* The world gives the same light to every eye. What anyone sees depends on that light and also on their own body and brain. Nobody sees the world without a body and a brain doing the seeing.
+- *who am i:* You see the world in one way, and it feels like the only way. But it's a reading that your brain has chosen, out of several that would fit the same light and the same sounds. It depends on what you expect, on what you attend to, and on the eyes and ears you have.
+- *what is life:* Every living being has to settle on something and act. A tick waits for one smell, a bee flies to a pattern that you can't see, and a chick looks for the kind of grain she found yesterday. Each of them lives by what their own body can read.
+- *what is this world:* The light that comes from a flower is the same, whoever is looking. But nobody has ever seen a flower without eyes and a brain, so what anybody sees comes from the flower and from the one who looks, both together.
 
-Light, sound and smell come from the same world to every creature. A body turns them into one reading so that it can act: reach, run, hide or hunt. Because a particular body makes the reading, the same cube can flip, the same tray can change unseen, and the same flower can be a bright target for a bee and a plain one for you. The world is not made up by the brain. But the way it appears to anyone always depends on both the world and a body that has to choose one reading.
+The same light, the same sounds and the same smells are there for everyone. Each body catches some of them, and the brain turns them into one thing that it can act on: something to eat, to run from, or to go and look at. That's why one drawing can be two cubes, and one flower can be plain for you and have a target in the middle for a bee. It doesn't mean that the world is made up. The rope on the path stays a rope, whatever anybody took it for. But whenever somebody says what the world looks like, there's a world in it and also somebody who is looking.
 
-- **Zhuangzi, chapter 2:** “昔者莊周夢爲胡蝶，栩栩然胡蝶也，自喻適志與，不知周也。 / 俄然覺，則蘧蘧然周也。 / 不知周之夢爲胡蝶與？ / 胡蝶之夢爲周與？” Zhuang Zhou dreamed that he was a butterfly, happily flying about. He did not know that he was Zhou. When he woke, he was Zhou again. He did not know whether he was Zhou who had dreamed of being a butterfly, or a butterfly now dreaming that he was Zhou. (Two readings of one life both fit, as the two cubes fit one drawing. Zhuangzi leaves the question open and does not pick a reading, which is a hard thing for a brain to do.)
-- **Rig Veda 10.129, the Nasadiya Sukta:** “इयं विसृष्टिर्यत आबभूव यदि वा दधे यदि वा न। / यो अस्याध्यक्षः परमे व्योमन्त्सो अङ्ग वेद यदि वा न वेद” The hymn asks where everything came from, and ends by saying that the one who watches over it from the highest heaven surely knows, or perhaps even he does not know. (The hymn ends with a maybe, which the brain never shows us in what we see. It lets a question stay open instead of closing it with one reading.)
-- **Plato, Republic, Book 7, 514a to 517a:** “ἰδὲ γὰρ ἀνθρώπους οἷον ἐν καταγείῳ οἰκήσει σπηλαιώδει / εἰ οὖν διαλέγεσθαι οἷοί τ’ εἶεν πρὸς ἀλλήλους, οὐ ταῦτα ἡγῇ ἂν τὰ ὄντα αὐτοὺς νομίζειν ἅπερ ὁρῷεν; / οἱ τοιοῦτοι οὐκ ἂν ἄλλο τι νομίζοιεν τὸ ἀληθὲς ἢ τὰς τῶν σκευαστῶν σκιάς. / ὁπότε τις λυθείη καὶ ἀναγκάζοιτο ἐξαίφνης ἀνίστασθαί τε καὶ περιάγειν τὸν αὐχένα καὶ βαδίζειν καὶ πρὸς τὸ φῶς ἀναβλέπειν” Prisoners in a cave, who have only ever seen shadows on a wall, take the shadows for the real things. One prisoner is freed and sees the brighter world outside. He comes back to tell the others, and they do not believe him. (A reading can feel like the whole truth because it is the only one we have. Tests, such as the tray and the cube, are ways to step out of one reading and see how it was made.)
-- Science (settled): A picture that fits two readings is seen as one reading at a time, and the brain switches between them without the viewer choosing. This has been known since Necker, in 1832.
-- Science (idea): The brain may settle on a reading by combining what its senses report with what it expects, in the way a scientist weighs an idea against the evidence. This is a main idea in brain science today, called predictive processing.
-- Science (open): Why the brain flips, and what a reading feels like from the inside, are not known.
-- Other view, Many brain scientists: The two readings are two states of a network of nerve cells that compete and then tire. Words such as 'choice' or 'reading' only describe the competition. The science needs only the nerve cells and their activity.
-- Practice, Hold two readings (3 min): Look at the cube drawing. Notice the reading you see now. Breathe slowly. Wait until it flips. When it does, whisper the word 'now'. Then try to see both readings at once. You will find that you cannot, because your brain shows you only one reading at a time. Now quietly say the word 'maybe' to yourself. It reminds you that the drawing could be read either way. You can still only see one.
-- Ask: When you see a face in a cloud, who is making the face: the cloud or you?
-- Ask: What is the first thing you see in a new person or a new place? What other reading might you be missing?
-- Ask: If a bee sees a flower differently, which of you sees the true flower?
+- **Zhuangzi, chapter 2:** “昔者莊周夢爲胡蝶，栩栩然胡蝶也，自喻適志與，不知周也。 / 俄然覺，則蘧蘧然周也。 / 不知周之夢爲胡蝶與？ / 胡蝶之夢爲周與？” Zhuang Zhou dreamed that he was a butterfly, happily flying about. He did not know that he was Zhou. When he woke, he was Zhou again. He did not know whether he was Zhou who had dreamed of being a butterfly, or a butterfly now dreaming that he was Zhou. (He can read his life in two ways, as you can read the cube, and both of them fit. Zhuangzi doesn't tell us which one is right. Could you leave a question open like that?)
+- **Rig Veda 10.129, the Nasadiya Sukta:** “इयं विसृष्टिर्यत आबभूव यदि वा दधे यदि वा न। / यो अस्याध्यक्षः परमे व्योमन्त्सो अङ्ग वेद यदि वा न वेद” The hymn asks where everything came from, and ends by saying that the one who watches over it from the highest heaven surely knows, or perhaps even he does not know. (This very old hymn ends with 'perhaps not even he knows'. Your eyes never say 'perhaps' to you. But you can say it, in words, when you aren't sure.)
+- **Plato, Republic, Book 7, 514a to 517a:** “ἰδὲ γὰρ ἀνθρώπους οἷον ἐν καταγείῳ οἰκήσει σπηλαιώδει / εἰ οὖν διαλέγεσθαι οἷοί τ’ εἶεν πρὸς ἀλλήλους, οὐ ταῦτα ἡγῇ ἂν τὰ ὄντα αὐτοὺς νομίζειν ἅπερ ὁρῷεν; / οἱ τοιοῦτοι οὐκ ἂν ἄλλο τι νομίζοιεν τὸ ἀληθὲς ἢ τὰς τῶν σκευαστῶν σκιάς. / ὁπότε τις λυθείη καὶ ἀναγκάζοιτο ἐξαίφνης ἀνίστασθαί τε καὶ περιάγειν τὸν αὐχένα καὶ βαδίζειν καὶ πρὸς τὸ φῶς ἀναβλέπειν” Prisoners in a cave, who have only ever seen shadows on a wall, take the shadows for the real things. One prisoner is freed and sees the brighter world outside. He comes back to tell the others, and they do not believe him. (The people in the cave aren't silly. They've never seen anything but shadows, so the shadows are the whole world for them. How would you find out that there was more?)
+- Science (settled): A picture that fits two readings is seen as one of them at a time, and the brain goes from one to the other without being asked. Necker described this in 1832.
+- Science (idea): The brain may be guessing all the time what will come next, and then checking the guess against what the senses report. Many brain scientists work with this idea today, and it's called predictive processing.
+- Science (open): Nobody knows yet why exactly the brain flips, or how the activity of nerve cells becomes something that you see.
+- Other view, Many brain scientists: They say that words like 'reading' or 'choosing' are only a way of talking. In the brain there are two groups of nerve cells. One of them is more active for a while, then it gets tired and the other one takes over. Nobody in there reads or chooses anything.
+- Practice, Hold two readings (3 min): Look at the cube and notice which one you see now. Breathe slowly and wait until it flips. When it does, whisper 'now'. Try to see both cubes together. It won't work, so say quietly to yourself: 'It could also be the other one.'
+- Ask: When you see a face in a cloud, who makes the face, you or the cloud?
+- Ask: Think of somebody you met for the first time. What did you think about them at once? What else could have been true?
+- Ask: A bee sees the flower in one way and you in another. Does one of you see the real flower?
 
 ## Deep and big questions
-- *deep:* A cube drawing flips by itself, and you cannot see both readings at once. The paper never changes. So where does the flip happen? (hint: Think about what is on the paper, and what your brain does with it.)
-- *deep:* In the Blink Tray, watchers looked straight at a tray while a big red cup came and went, and they did not see it. If you can look at something and miss it, what does it mean to see? (hint: Think about the difference between light entering the eye and the brain noticing.)
-- *big:* You and your friend look at the same photo of a dress. You see blue and black, and she sees white and gold. Are you seeing differently, or seeing different things? (hint: Think about the same photo, the same light, and two brains making different guesses about the light.)
-- *big:* A bee sees stripes on a flower that looks plain to you. Is the flower striped or plain? (hint: Think about what is on the flower, and what is in the eyes of whoever looks at it.)
-- *deep:* A face appears in a wall socket. Is the face in the wall, in your brain, or somewhere between them? (hint: Think about what the wall provides and what your brain adds.)
-- *big:* Your brain never shows you 'maybe'. When do people decide too early what a person or a situation is like? How could you keep a second reading in mind for longer? (hint: Think about the cube: it was easy to see one reading, and hard to hold two.)
-- *deep:* Attention is limited. So what might be happening in this room right now that you are not seeing? (hint: Think about the gorilla that viewers missed, the change on the tray, and the doubled word in 'Paris in the the spring'.)
-- *big:* A minute of waiting feels long, and a minute of playing feels short. Which one is the real minute? (hint: Think about the clock on the wall, and the clock in the head.)
-- *big:* Nobody can step inside another person to compare their red with yours. How could you ever find out whether it is the same? (hint: Think about what you can compare, such as what people say and what their nerves do, and what you cannot.)
+- *deep:* A cube drawing flips while you look at it, and the paper never changes. So where does the flip happen? (hint: What is on the paper, and what does your brain add to it?)
+- *deep:* In the Blink Tray people look straight at a tray where something big comes and goes, and it can take them a while to notice. If you can look at something and miss it, what does it mean to see? (hint: Light goes into the eye, and then the brain has to notice. Which of the two would you call seeing?)
+- *big:* You and your friend look at the same photo of a dress. You see blue and black, and your friend sees white and gold. Are you seeing one thing in two ways, or are you seeing two different things? (hint: It's the same photo and the same screen. What is different?)
+- *big:* A bee sees a dark middle on a flower that looks plain yellow to you. Is the flower plain, or does it have a pattern? (hint: What does the flower send out, and what can each of you catch?)
+- *deep:* There's a face in the front of a scooter. Is the face in the scooter, in your brain, or somewhere between the two? (hint: Would the face still be there if nobody was looking? And would you see one if the lights were somewhere else?)
+- *big:* Your brain hardly ever tells you that it isn't sure. When do people decide too quickly what somebody else is like? How could you keep a second reading in mind? (hint: With the cube it was easy to see one box and hard to remember that there was another.)
+- *deep:* Your attention can't be on everything. What might be happening in this room right now that you haven't noticed? (hint: Listen first, then look at the corners, then notice what your skin feels.)
+- *big:* A minute of waiting can feel long, and a minute of playing can feel short. Which one is the real minute? (hint: There's the clock on the wall, and there's what it feels like. Do we need the word 'minute' for both?)
+- *big:* You can't get inside another person's head to compare their red with yours. How could you ever find out whether they're the same? (hint: What can you compare, and what will always be missing?)
 
 ## Story: The Leaf That Was Not a Leaf
-*The story is made up, and the people in it are not real. The science is real. Leaf insects live in forests in India, among them the Western Ghats and the North-East, and eat leaves such as guava. Luuk Tinbergen suggested search images in 1960, and Marian Dawkins reported tests with young chicks in 1971. In real life, a leaf insect would be handled only by trained people and put back where she was found.*
+*The people in this story are made up, and the science is real. Leaf insects live in Indian forests, in the Western Ghats and the North-East among other places, and they eat leaves, such as guava leaves. In real life only people who know how should pick up a leaf insect, and they put her back where she lives.*
 
 Sowmya's grandfather had been a forest guard for forty years, and he had one boast. "In all my years," Thatha liked to say, "no creature has ever hidden from me."
 
-He said it at breakfast. He said it to the postman. He said it once to a cow. So when Leela Chithi, Sowmya's aunt, came home from the insect research station in the hills and heard the boast, she smiled in a way that Sowmya knew meant trouble.
+He said it at breakfast, he said it to the postman, and once he even said it to a cow. So when Leela Chithi, Sowmya's aunt, came home from the insect research station in the hills and heard it, she smiled, and Sowmya knew that smile. It meant trouble.
 
-"Thatha," said Chithi, "tomorrow morning there will be a creature on the guava bush by your veranda. If you can find her in one minute, I will carry your umbrella for a month. If you cannot, you will carry mine."
+"Thatha," said Chithi, "tomorrow morning there will be a creature on the guava bush by your veranda. If you can find her in one minute, I will carry your umbrella for a month. If you can't, you will carry mine."
 
 "Done," said Thatha, and he shook her hand so hard that her bangles rang.
 
-In the morning the rain had stopped, and every leaf on the guava bush was dripping and shining. Thatha stood in front of the bush in his old khaki cap. He took off his glasses, wiped them, and put them on again.
+In the morning the rain had stopped, and every leaf on the guava bush was dripping and shining. Thatha stood in front of the bush in his old cap. He took off his glasses, wiped them, and put them on again.
 
 "One minute," said Chithi, pressing a button on her phone.
 
-Thatha was very good at looking. He looked low, and then high. He looked for movement. He looked for the glint of an eye. He found a snail. He found two ants, a tiny spider, and a caterpillar the size of a grain of rice. Each time he cried, "Is that her?" and each time Chithi said, "No."
+Thatha was very good at looking. He looked low and then high, and he watched for anything that moved and for the shine of an eye. He found a snail, two ants and a small green caterpillar. Each time he cried, "Is that her?" and each time Chithi said, "No."
 
 "Time," said Chithi at last.
 
-Thatha's moustache drooped. "There is nothing on that bush," he said. "You are cheating."
+Thatha's moustache drooped. "There's nothing on that bush," he said. "You're cheating."
 
-Sowmya had been sitting on the step with a plate of idli. She was nine, and her eyes were not as sharp as Thatha's. But she had a habit that he did not have. When she could not find something, she asked herself what she was looking for.
+Sowmya had been sitting on the step with a plate of idli. She was nine, and her eyes were not as sharp as Thatha's. But when she couldn't find something, she always asked herself what it was that she was looking for, and Thatha never did that.
 
 "Thatha," she said, "what exactly were you looking for?"
 
 "A creature," he said. "A bug. Something with legs, sitting on a leaf."
 
-"That is it," said Sowmya. "You were looking for something sitting on a leaf. What if she is not sitting on a leaf?"
+"But what if she isn't sitting on a leaf?" said Sowmya.
 
 "Then where?"
 
@@ -218,634 +421,648 @@ Sowmya had been sitting on the step with a plate of idli. She was nine, and her 
 
 Thatha opened his mouth, and closed it. He looked at the bush again. There were hundreds of leaves, all green, all veined, all shining with rain. "How do I find one leaf among hundreds?"
 
-"Do not look for a creature," said Sowmya. "Look for a leaf that is wrong."
+"Don't look for a creature," said Sowmya. "Look for a leaf that is wrong."
 
 "Wrong how?"
 
-"Too flat. Too neat. Or with a bite mark that is not like the other bite marks."
+"Too flat. Too neat. Or with a bite mark that isn't like the others."
 
-So Thatha looked in a way he had not looked in forty years. He did not look for a bug. He looked at every leaf as if it were a suspect. And at last, near his own shoulder, his eyes stopped on one leaf that was just like the others, except for a small brown patch at one edge, like a bite. A breeze came, and every leaf trembled. This leaf swayed to and fro, softly, a little longer than the rest, as if she were not quite sure that she was a leaf.
+So Thatha stopped looking for a bug, and looked at one leaf after another instead, the way a policeman looks at suspects. And at last, near his own shoulder, he came to a leaf that was just like the others, except for a narrow brown edge, as if somebody had nibbled at it. A breeze came and all the leaves shook. When they had stopped, this one was still swaying a little from side to side.
 
 "Her?" he whispered.
 
 "Her," said Leela Chithi.
 
-Close up, the leaf had a stalk, and veins, and a ragged brown edge. It also had six thin legs, flattened and folded into the shape of leaf pieces, and a small head tucked under one edge. She was a leaf insect, one of the animals who spend their whole lives pretending to be leaves.
+Close up, she had lines like the veins of a leaf and a brown edge. She also had a small head with two feelers, and six legs, some of them flat and wide like little pieces of leaf. She was a leaf insect, and she looks like this all her life.
 
-Thatha stared for a long time. "Forty years in the forest," he said at last, "and I looked at her a dozen times."
+Thatha stared for a long time. "Forty years in the forest," he said at last, "and I must have looked at her a dozen times."
 
-"You did," said Chithi. "You looked straight at her, again and again. You just did not see her, because you were looking for a bug, and she is not one. Birds have the same trouble. A bird that has eaten ten green caterpillars goes on looking for green caterpillars, and a brown one can walk right under her beak."
+"You did," said Chithi. "You looked straight at her, again and again. But you were looking for a bug, and she doesn't look like one. I think birds have the same trouble. A bird who has eaten ten green caterpillars goes on looking for green ones, and a brown one can walk right past her beak."
 
-"And you, Thatha," said Sowmya, "were looking for what you expected."
+"And you, Thatha," said Sowmya, "only saw what you expected to see."
 
 "My granddaughter," said Thatha, "has been listening to too many scientists." But he was smiling.
 
-That evening, Thatha carried Leela Chithi's umbrella, though it was not raining. He carried it the next day too, and the next. He carried it to the temple, the market and the post office. And whenever anyone asked him why, he said, "I am proud to carry it. My granddaughter found the creature that I was too clever to find."
+That evening, Thatha carried Leela Chithi's umbrella, though it was not raining. He carried it the next day too, and for the rest of the month, to the temple and the market and the post office. And whenever anyone asked him why, he said, "I am proud to carry it. My granddaughter found the creature that I was too clever to find."
 
-As for the leaf insect, Chithi carried her back to the station in her box, and put her on her own guava bush. For the rest of that month, whenever Sowmya looked at a bush, she did not look for a bug. She looked for a leaf that was wrong.
+As for the leaf insect, Chithi carried her back to the station in her box, and put her on her own guava bush. And whenever Sowmya walked past a bush after that, she stopped and looked for a leaf that was wrong.
 
-**For the parent:** For the parent: the brain finds things faster when it knows what to look for, and it misses things that do not match. A guard who looks for a bug on a leaf can pass a leaf insect many times, because the insect is shaped like the leaf. A mental picture of what to look for is called a search image. Luuk Tinbergen suggested it in 1960, and Marian Dawkins reported in 1971 that chicks used to one type of grain were slower to find another. Camouflage works because it fits what a hunter expects.
+**For the parent:** For the parent: we find things faster when we know what to look for, and we miss things that don't match. Thatha had a picture in his mind of a bug sitting on a leaf, so he passed the leaf insect again and again. Such a picture is called a search image. Luuk Tinbergen suggested the idea for birds in work published in 1960, and Marian Dawkins reported tests with chicks in 1971. Ask your child for a time when they couldn't find something that was right there, and what they had been looking for.
 
-- Ask: Why did a forest guard with sharp eyes fail to find the leaf insect for a whole minute?
-- Ask: What is the difference between looking for a bug on a leaf and looking for a leaf that is wrong?
-- Ask: What is a search image, and how could you use one to find a lost key faster?
-- Ask: Why might a hunter that has been eating one kind of prey walk past a different kind?
+- Ask: Thatha had sharp eyes and forty years of practice. Why didn't he find the leaf insect in a whole minute?
+- Ask: What did he do differently the second time?
+- Ask: You've lost your blue water bottle. What could look different about it now, and how would you look for it?
+- Ask: A bird has been eating green caterpillars all week. Which caterpillar is safer near her, a green one or a brown one, and why?
 
 ## Games
 ### g1 · What Does the Word Mean to Me? (20 min)
-- **rules:** Cut out the 24 word cards. Shuffle them and stack them face down. Every player has a small piece of paper and a pencil.; One player turns up the top card and reads the word aloud. Nobody talks after that.; Everyone draws the very first thing that comes into their head when they hear the word. You have 20 seconds. A quick sketch is enough.; Hold the drawings up together. As a team, sort the drawings into piles of the same kind of thing.; The team scores 1 point for each different pile. The aim is to find as many different kinds as you can, so a surprise is a good thing.; Each player says in one sentence why that drawing came to mind. Then the player whose drawing is the only one of its kind gets a star.; Play 12 cards. The team wins if it scores at least 9 points for each player (18 points for 2 players, 36 for 4). If you score less, play again with new cards and try to beat your score.; Playing alone, draw each word now. Draw it again tomorrow without looking at the first drawing. Then compare the two.
+- **rules:** You win together, as one team, by finding many different drawings for the same words.; Cut out the 24 word cards, shuffle them and put them face down in a pile. Every player needs a pencil and 12 small pieces of paper, one for each round.; One player turns up the top card and reads the word aloud. From now on nobody talks.; Everyone draws the very first thing that comes into their head. You have 20 seconds, so a quick sketch is enough.; Hold up all the drawings at the same moment. Then sort them into piles: drawings of the same kind of thing go into one pile. If two players drew a house, that's one pile.; Write down 1 point for the team for every pile. So for four different drawings you get 4 points, and for four houses you get 1.; Each player says in one sentence why that drawing came to mind. If your drawing is alone in its pile, draw yourself a star, just for fun.; Play 12 cards. The team wins with at least 9 points for each player: 18 points if there are 2 of you, 27 for 3, and 36 for 4. If you get fewer, play the other 12 cards and try to beat your score.; Playing alone: draw each of 12 words today and put the drawings away. Draw the same words again tomorrow, and then compare. How many changed?
 - **Printable cards: 24 word cards:** HOME; BIRD; SWEET; BIG; SCHOOL; RAIN; FRUIT; ROUND; ANIMAL; FRIEND; FOOD; TREE; MUSIC; FESTIVAL; COLD; FAST; SOFT; GAME; WATER; LIGHT; SHOP; HELP; TRAVEL; SAFE
 - **Printable score sheet: Team score sheet:** Word; Number of different kinds of drawing; The most surprising drawing
 - **s1 (3 min)**  
-  *Parent does:* Cut out the word cards. Shuffle them and stack them face down. Give every player a piece of paper and a pencil.  
-  *Parent says:* I will read a word. You draw the first thing you think of, in 20 seconds. Do not talk and do not peek at anyone's paper.  
-  *Child mode:* Cut out the word cards. Get a pencil and paper. Do not peek.
+  *Parent does:* You win together if you find many different drawings for the same words. Cut out the 24 word cards, shuffle them and put them face down in a pile. Give every player a pencil and 12 small pieces of paper, one for each round.  
+  *Parent says:* I'll read a word, and we all draw the first thing we think of. No talking, and no looking at other people's paper.  
+  *Child mode:* You win together if you find many different drawings for the same words. Cut out the 24 word cards, shuffle them and put them face down in a pile. Give every player a pencil and 12 small pieces of paper, one for each round.
 - **s2 (7 min)**  
-  *Parent does:* Play the first six cards. After each card, sort the drawings into piles and count the piles. Ask each player why they drew what they did.  
-  *Parent says:* Hold up your drawings together. Which drawings show the same kind of thing? How many different piles do we have? Why did you draw that?  
-  *Child mode:* Hold up your drawing. Which drawings are alike? Say why you drew yours.
-  - Ask: Why do you think everyone drew something different for the same word? (good: We each have different memories of that word.; The word can mean many things.; The first thing you think of depends on where you live and what you do.)
-  - Note: A word like HOME may give a house, a family, a kitchen or a village. A word like ROUND may give a ball, a roti, a moon or a bangle. Do not say any drawing is wrong.
+  *Parent does:* Turn up a card, read the word aloud and start a 20-second timer. Everyone draws the first thing that comes into their head, without talking. Then hold up all the drawings together and sort them into piles of the same kind of thing. Write 1 point for every pile. Play six cards like this, and each time everyone says why they drew what they drew.  
+  *Parent says:* Hold them up! Which ones show the same kind of thing? Why did you draw that?  
+  *Child mode:* Turn up a card, read the word aloud and start a 20-second timer. Everyone draws the first thing that comes into their head, without talking. Then hold up all the drawings together and sort them into piles of the same kind of thing. Write 1 point for every pile. Play six cards like this, and each time everyone says why they drew what they drew.
+  - Ask: Why did people draw different things for the same word? (good: Everybody has other memories of that word.; The word can mean many things.; It depends on where you live and what you did today.)
+  - Note: HOME may give a house, a family, a kitchen or a village, and ROUND may give a ball, a roti, the moon or a bangle. No drawing is wrong. If two players can't agree whether two drawings belong in one pile, let the two who drew them decide.
 - **s3 (7 min)**  
-  *Parent does:* Play the next six cards in the same way. Notice which words gave the most different drawings and which gave the fewest.  
-  *Parent says:* Which words gave us the most different drawings? Which gave the fewest? What do you notice about the two kinds of word?  
-  *Child mode:* Play six more cards. Which word gave the most different drawings?
-  - Note: Often, words for one clear thing, such as ROUND, give fewer kinds of drawing than words with wide meanings, such as HOME or SAFE. If your results differ, write them down as they are.
+  *Parent does:* Play six more cards in the same way, and keep adding up the points. While you play, watch for two things: which word gave the most piles, and which gave the fewest?  
+  *Parent says:* Which word gave us the most different drawings so far?  
+  *Child mode:* Play six more cards in the same way, and keep adding up the points. While you play, watch for two things: which word gave the most piles, and which gave the fewest?
+  - Tried it? See why: Words for something you can point at, like BIRD, often give fewer piles than words like HOME or SAFE, which everybody fills with their own life. Was it like that for you? If not, which word surprised you?
+  - Note: Don't worry if the words behave differently in your family. There's no right result.
 - **s4 (3 min)**  
-  *Parent does:* Add up the score. Ask the closing question and the check.  
-  *Parent says:* We all heard the same word. Did we all think of the same thing? What does that tell you about what the word 'means'?  
-  *Child mode:* Add up your points. Did you all think of the same thing?
-  - Check: Four friends hear the word 'HOME'. They draw four different things. What is the best explanation? → **Each friend's brain reads the word using their own memories and expectations**
+  *Parent does:* Add up your points. You need 9 for each player: 18 for 2 players, 27 for 3, 36 for 4. Did the team win? Then think about this: everybody heard the same word, so why didn't everybody draw the same thing?  
+  *Parent says:* Did we all think of the same thing? So what does a word 'mean'?  
+  *Child mode:* Add up your points. You need 9 for each player: 18 for 2 players, 27 for 3, 36 for 4. Did the team win? Then think about this: everybody heard the same word, so why didn't everybody draw the same thing?
+  - Check: Four friends hear the word HOME and draw four different things. What is the best explanation? → **Each brain fills the word with its own memories**
 ### g2 · Two Readings: the sentence that fools your brain (20 min)
-- **rules:** Cut out the 12 sentence cards. Stack them with the sentence side up. The back stays hidden.; One player is the reader. The reader reads the top sentence aloud, slowly, and keeps the back hidden.; Everyone says aloud, at the same moment, the first meaning that came into their head.; Now everyone hunts for a second meaning. The first player to say a second meaning that makes sense scores 2 points.; The reader turns the card over and reads the back. A player who found a different good meaning that is not on the back also scores 2 points.; The reader job passes to the next player after every card. After all 12 cards, the player with the most points wins. A tie is a shared win.; Playing alone, say the first meaning aloud, then write it down. Hunt for a second meaning. Then turn the card over and check. Score 1 point for each second meaning you find.
-- **Printable cards: 12 sentence cards: the sentence on the front, the readings on the back:** I saw her duck. (back: Reading 1: I saw her pet duck. Reading 2: I saw her bend down quickly.); She hit the boy with the umbrella. (back: Reading 1: She used an umbrella to hit him. Reading 2: She hit the boy who was holding the umbrella.); Meena saw the girl with the binoculars. (back: Reading 1: Meena used binoculars to see the girl. Reading 2: The girl was the one holding the binoculars.); Let's eat Paati! (back: Without a comma, it sounds as if Paati is the food. With a comma, 'Let's eat, Paati!' means let us eat together. One comma changes the reading.); The chicken is ready to eat. (back: Reading 1: The cooked chicken is ready to be eaten. Reading 2: The live chicken is hungry and ready to have her own food.); Visiting relatives can be tiring. (back: Reading 1: Going to visit relatives is tiring. Reading 2: Relatives who come to visit us are tiring.); Flying planes can be dangerous. (back: Reading 1: Flying a plane can be dangerous. Reading 2: Planes that are flying can be dangerous.); The old man the boat. (back: Read 'the old' as 'old people' and 'man' as an action: to be the crew of a boat. Old people are the crew of the boat. Most readers first take 'the old man' as one person, and then the sentence stops making sense.); Time flies like an arrow. Fruit flies like a banana. (back: In the first sentence, 'flies' is something time does. In the second, 'fruit flies' are insects and 'like' means 'enjoy'. The same words change their jobs.); Tara told Anitha that she was brilliant. (back: 'She' could be Tara or Anitha. The sentence does not say, so readers guess from what they expect.); We walked to the bank. (back: Reading 1: the edge of a river. Reading 2: a place that keeps money.); I cannot find the glasses. (back: Reading 1: spectacles. Reading 2: drinking glasses.)
+- **rules:** The player who finds the most second meanings wins.; Cut out the 12 sentence cards and put them in a pile with the sentence side up. The meanings are on the back, so don't peek.; The reader reads the top sentence aloud, slowly.; Everyone says the first meaning that came into their head, all at the same moment.; Now everyone hunts for another meaning. The first player to say one that makes sense gets 2 points.; The reader turns the card over and reads out the back. If you found a good meaning that isn't on the back, you get 2 points too.; Pass the pile to the next player, who is the reader for the next card. After all 12 cards, the player with the most points wins. If two have the same number, they both win.; Playing alone: say the first meaning aloud and write it down. Hunt for a second one, and only then turn the card over. You get 1 point for every second meaning you found.
+- **Printable cards: 12 sentence cards: the sentence on the front, the readings on the back:** I saw her duck. (back: She has a pet duck, and I saw the duck. Or: I saw her bend down quickly.) [picture]; She hit the boy with the umbrella. (back: She used an umbrella to hit him. Or: she hit the boy who was holding an umbrella.) [picture]; Meena saw the girl with the binoculars. (back: Meena looked through binoculars and saw the girl. Or: the girl was the one who had the binoculars.) [picture]; Let's eat Paati! (back: Without a comma it sounds as if Paati is going to be the food. With a comma, 'Let's eat, Paati!' means 'Paati, come and eat with us.') [picture]; The chicken is ready to eat. (back: The chicken has been cooked, and we can eat now. Or: the live chicken is hungry and ready for her food.) [picture]; Visiting relatives can be tiring. (back: It's tiring to go and visit relatives. Or: relatives who come to visit us are tiring.) [picture]; Flying planes can be dangerous. (back: It can be dangerous to fly a plane. Or: planes that are flying can be dangerous.) [picture]; The old man the boat. (back: 'The old' means old people, and 'man' is something they do: to man a boat is to work on it. So: old people work on the boat. Most readers take 'the old man' as one person first, and then the sentence makes no sense.) [picture]; Time flies like an arrow. Fruit flies like a banana. (back: Time goes by as fast as an arrow. But fruit flies are insects, and they like a banana. In the first sentence 'flies' is what time does, and in the second it's part of a name.); Tara told Anitha that she was brilliant. (back: 'She' could be Tara or Anitha. The sentence doesn't say which, so you picked one.) [picture]; We walked to the bank. (back: We walked to the side of a river. Or: we walked to the place that looks after money.) [picture]; I cannot find the glasses. (back: I can't find my spectacles. Or: I can't find the glasses that we drink from.) [picture]
 - **Printable score sheet: Score sheet:** Player name; Second readings found; Points
 - **s1 (3 min)**  
-  *Parent does:* Cut out the sentence cards and stack them with the sentence side up. Choose the first reader.  
-  *Parent says:* Each sentence has more than one meaning. First, say the meaning that came to you. Then hunt for another.  
-  *Child mode:* Cut out the cards. Choose who reads first.
+  *Parent does:* You win by finding the most second meanings. Cut out the 12 sentence cards and put them in a pile with the sentence side up. The meanings are printed on the back, so nobody looks there yet. Choose who reads first.  
+  *Parent says:* Each of these sentences can mean more than one thing. First say what came to your mind, and then we'll hunt for another meaning.  
+  *Child mode:* You win by finding the most second meanings. Cut out the 12 sentence cards and put them in a pile with the sentence side up. The meanings are printed on the back, so nobody looks there yet. Choose who reads first.
 - **s2 (5 min)**  
-  *Parent does:* Play the first four cards. After each, ask the players which meaning came first, and how long it took to find the second.  
-  *Parent says:* Say your first meaning now. Now hunt for another one. How long did it take to find it?  
-  *Child mode:* Say your first meaning. Then hunt for another one.
-  - Ask: Why did the second meaning take longer than the first? (good: My brain chose the first one and stopped looking.; The first one popped into my head at once.; I could only think of one meaning at a time.)
-  - Note: Many people find that the second meaning needs a pause. That pause is the point: the brain picks one reading at once, and the other takes effort to find.
+  *Parent does:* The reader reads the top sentence aloud. Everyone says the first meaning that came to them, all together. Then hunt for a second meaning, and the first player to find one gets 2 points. Turn the card over and check. Play four cards like this, with a new reader for each card.  
+  *Parent says:* Say your first meaning, now! And now find another one.  
+  *Child mode:* The reader reads the top sentence aloud. Everyone says the first meaning that came to them, all together. Then hunt for a second meaning, and the first player to find one gets 2 points. Turn the card over and check. Play four cards like this, with a new reader for each card.
+  - Ask: Did the two meanings come equally fast? (good: The first one was just there.; I had to think for the second one.; I couldn't find the second one while I was still thinking of the first.)
+  - Note: For most people the first meaning is simply there, and the second needs a pause. Let your child notice that by themselves.
 - **s3 (8 min)**  
-  *Parent does:* Play the other eight cards. Keep a tally of points. Notice which sentences were the hardest to read in a second way.  
-  *Parent says:* Keep going. Which sentence was the hardest to read in a second way? Why do you think so?  
-  *Child mode:* Play the other cards. Which sentence was the hardest?
-  - Note: 'The old man the boat' is the hardest for most people. The sentence stops making sense halfway, and the reader has to go back and start again.
+  *Parent does:* Play the other eight cards, with a new reader each time, and write down the points. Which sentence was the hardest to understand in a second way?  
+  *Parent says:* Which one was the hardest so far?  
+  *Child mode:* Play the other eight cards, with a new reader each time, and write down the points. Which sentence was the hardest to understand in a second way?
+  - Note: 'The old man the boat' stops making sense halfway for most people, and they have to go back to the beginning. If everybody is stuck, give a hint: 'man' is something they do.
 - **s4 (4 min)**  
-  *Parent does:* Add up the scores. Ask the closing question and the check.  
-  *Parent says:* Add up your points. In the cube drawing, the brain flipped between two readings. What did your brain do with the sentences?  
-  *Child mode:* Add up your points. Which sentence was hardest?
-  - Check: Why do most people find 'The old man the boat' hard to read? → **The brain picks a likely reading, 'the old man', and has to go back when it does not fit**
+  *Parent does:* Add up the points. The player with the most wins. Then talk about it: when you heard a sentence, did you notice at once that it had two meanings, or did it seem to have only one?  
+  *Parent says:* What did your brain do with a sentence that could mean two things?  
+  *Child mode:* Add up the points. The player with the most wins. Then talk about it: when you heard a sentence, did you notice at once that it had two meanings, or did it seem to have only one?
+  - Tried it? See why: Most people hear only one meaning at first, and nothing tells them that there's another. It's the same as with the cube and the vase: your brain picks the most likely reading and shows you that one.
+  - Check: Why do most people find 'The old man the boat' hard to read? → **The brain picks a likely reading, 'the old man', and has to go back when the rest doesn't fit**
 
 ## Experiments
 ### e1 · Count the Flips: one cube drawing, two readings (35 min)
-- **question:** How many times does a cube drawing flip in one minute? Can you hold it to one reading by trying? Does it flip at different rates for different people?
-- **predict:** Before you start, guess. How many times will the cube flip in one minute? Will trying to hold it still make it flip less, the same or more? Why do you think so?
-- **fair test:** Every person looks at the same drawing, at arm's length, in the same light, for exactly 60 seconds. You say the same words to every person. Half of the people start with just watching and half start with trying to hold one reading, so that practice does not help one test more than the other. Nobody taps or counts in their head. Only what the person tries to do changes.
-- **record:** Fill in the table. For each person, add the two just-watching counts and divide by two. Draw a bar for each person's average, and a mark for their trying-to-hold count. Or just write the numbers and circle the biggest.
-- **results table:** Person | Flips in 60 seconds, just watching (try 1) | Flips in 60 seconds, just watching (try 2) | Flips in 60 seconds, trying to hold one reading | What it felt like, in their own words
+- **question:** How many times does a drawing of a cube flip in one minute? Does it flip less if you try to stop it? And is it the same for everybody?
+- **predict:** How many times will the cube flip in a minute? If you try hard to keep it from flipping, will it flip less often, just as often, or more often? Say why you think so, and write your guess down.
+- **fair test:** Only one thing changes: whether the person just looks, or tries to hold on to one cube. Everything else stays the same: the drawing, the distance (an arm's length), the light, the 60 seconds, and the words you say. Half of the people start with just looking and the other half with trying, so that practice helps both equally.
+- **record:** There's one row for each person. For each one, work out the average of the two tries of just looking: add them and divide by 2. Then draw a bar for that average and another bar beside it for 'trying'.
+- **results table:** Person | Flips in 60 seconds, just looking (first try) | Flips in 60 seconds, just looking (second try) | Flips in 60 seconds, trying to hold on to one cube | What it felt like, in their own words
 - **s1 (4 min)**  
-  *Parent does:* Show your child a cube drawing in a book, or draw a quick one. Ask for a guess and a reason. Write the guess down.  
-  *Parent says:* I will draw a cube with lines. You will look at it for one minute. Will the cube stay the same? Will it change? Why do you think so?  
-  *Child mode:* You will look at a cube made of lines for one minute. First, make a guess.
-  - Ask: Why might a drawing that never changes look different? (good: My eyes might get tired.; It could look like a cube from the front or from the back.; My brain might change its mind.)
-  - Note: Do not correct the guess. Any guess with a reason is a good start. Many children guess that it will not change.
+  *Parent does:* You'll look at a cube drawn with plain lines for one minute. While you look, the cube may flip: a corner that was at the back suddenly seems to be at the front. How often will that happen in a minute? And if you try hard to keep it from flipping, will that change anything? Write down your guesses, with a reason.  
+  *Parent says:* What do you think, and why?  
+  *Child mode:* You'll look at a cube drawn with plain lines for one minute. While you look, the cube may flip: a corner that was at the back suddenly seems to be at the front. How often will that happen in a minute? And if you try hard to keep it from flipping, will that change anything? Write down your guesses, with a reason.
+  - Ask: How could a drawing that never changes look different a moment later? (good: My eyes might get tired.; It could be a box from above or a box from below.; My brain might change its mind.)
+  - Note: Any guess with a reason is good. Don't say what usually happens.
 - **s2 (6 min)**  
-  *Parent does:* 1. Draw a square 5 centimetres wide with the ruler. 2. Draw a second square of the same size, starting 2 centimetres to the right and 2 centimetres up. The squares overlap. 3. Join each corner of the first square to the matching corner of the second with a straight line. 4. Go over the lines with the black pen.  
-  *Parent says:* Draw one square. Draw a second square of the same size, a little up and to the right. Now join the four matching corners with straight lines.  
-  *Child mode:* Draw a square. Draw a second, up and to the right. Join the corners.
-  - Note: The twelve lines must all show, with no hidden lines. If you prefer, copy the cube from a book. Place the drawing flat on the table at arm's length from your child.
+  *Parent does:* Draw the cube with a ruler and a pencil. First draw a square that is 5 centimetres wide. Then draw a second square of the same size, moved 2 centimetres to the right and 2 centimetres up, so that the two overlap. Join each corner of the first square to the same corner of the second with a straight line: top left to top left, top right to top right, and so on. Now go over all twelve lines with the black pen, and make sure that every line shows, also where two lines cross.  
+  *Parent says:* Which corner goes with which?  
+  *Child mode:* Draw the cube with a ruler and a pencil. First draw a square that is 5 centimetres wide. Then draw a second square of the same size, moved 2 centimetres to the right and 2 centimetres up, so that the two overlap. Join each corner of the first square to the same corner of the second with a straight line: top left to top left, top right to top right, and so on. Now go over all twelve lines with the black pen, and make sure that every line shows, also where two lines cross.
+  - Note: All twelve lines have to be equally dark. If one is fainter, that gives the brain a clue and the cube flips less.
 - **s3 (7 min)**  
-  *Parent does:* Test your child, just watching. Say: look at the cube for one minute. Every time it seems to flip so that a different corner comes forward, say flip. Start the stopwatch, and make a mark each time. Do it twice, with a short rest between.  
-  *Parent says:* Look at the cube. Keep your eyes on it. Every time it flips, say flip. I will count. Ready, go.  
-  *Child mode:* Look at the cube for one minute. Say flip each time it changes.
-  - Note: If there is no flip after 30 seconds, say: let your eyes drift to another corner. Or blink slowly. Some people take a while to see the first flip. Write down the number even if it is 0.
+  *Parent does:* Put the drawing at arm's length from your eyes. Look at it for 60 seconds, and say 'flip' every time the cube changes. Your helper runs the stopwatch and makes a mark for every 'flip', so you don't count yourself. Rest for a minute, and do it once more.  
+  *Parent says:* Just look. Don't try to do anything. Say 'flip' each time it changes. Go!  
+  *Child mode:* Put the drawing at arm's length from your eyes. Look at it for 60 seconds, and say 'flip' every time the cube changes. Your helper runs the stopwatch and makes a mark for every 'flip', so you don't count yourself. Rest for a minute, and do it once more.
+  - Note: If nothing has happened after 30 seconds, say: let your eyes wander to another corner, and blink slowly. Some people need a while for the first flip. If there is none, write 0. That's a result too.
 - **s4 (6 min)**  
-  *Parent does:* Now test your child while they try to hold one reading. Say: pick one reading and keep it for the whole minute. If it flips, say flip, and try to bring it back. Start the stopwatch and make a mark for each flip.  
-  *Parent says:* Now choose one way to see the cube. Try hard to keep it that way for one minute. If it flips anyway, say flip, and bring it back.  
-  *Child mode:* Pick one way to see the cube. Try to keep it for a minute.
-  - Note: Most people find that trying slows the flips down, but few can stop them. Write down what your child says it feels like. Do not tell them what you expect.
+  *Parent does:* Now choose one of the two cubes, and try as hard as you can to keep that one for the whole 60 seconds. If it flips, say 'flip' and try to get your cube back. Your helper makes a mark for every 'flip' again.  
+  *Parent says:* Which cube are you going to keep? Ready, go!  
+  *Child mode:* Now choose one of the two cubes, and try as hard as you can to keep that one for the whole 60 seconds. If it flips, say 'flip' and try to get your cube back. Your helper makes a mark for every 'flip' again.
+  - Tried it? See why: Many people get fewer flips when they try, but only a few can stop them completely. So you have some say in which reading you see, but your brain doesn't leave it all to you.
+  - Note: Ask afterwards what it felt like, and write it down in your child's own words. Don't say what you expected.
 - **s5 (8 min)**  
-  *Parent does:* Test the three other people in the same way: one minute just watching, and one minute trying to hold one reading. Half of the people do the trying test first. Write every number in the table.  
-  *Parent says:* Now let us test other people. Same drawing, same words, same one minute. Let us see if the cube flips the same number of times for everyone.  
-  *Child mode:* Test three more people. Same words, same minute. Write down how many flips each one saw.
-  - Note: Use the same words every time. Do not show anyone how it flips. Some people will say it never flips. Ask them once to let their eyes drift to another corner, or to blink slowly. If they still see no flip in two minutes, write 0: that is a result too. You can also make the cube bigger with thicker lines. With two to four children, pair up: one child looks while another tallies and holds the stopwatch, then they swap, so every child is tested. About 3 to 20 flips a minute is typical, and it varies a lot between people.
+  *Parent does:* Now you're the helper. Test one to three other people with the same drawing, at arm's length, for 60 seconds. Each person does it twice just looking and once trying. If you have two or more people, let one begin with just looking and the next begin with trying. Use the same words for everyone, and don't tell them how many flips you had.  
+  *Parent says:* Use the same words for everyone, or you won't know what made the difference.  
+  *Child mode:* Now you're the helper. Test one to three other people with the same drawing, at arm's length, for 60 seconds. Each person does it twice just looking and once trying. If you have two or more people, let one begin with just looking and the next begin with trying. Use the same words for everyone, and don't tell them how many flips you had.
+  - Note: People differ a lot. About 3 to 20 flips in a minute is common, and some see none in the beginning. If somebody sees none, let them look at another corner and blink. If there's still none, write 0.
 - **s6 (4 min)**  
-  *Parent does:* Compare the numbers. Ask your child what they think is true, which numbers show it, and why it happens. Then ask the check question.  
-  *Parent says:* Did the cube flip the same number of times for everyone? Did trying to hold it change the number? What do you think is happening, if the lines never change?  
-  *Child mode:* Look at your table. Tell your grown-up what you notice about the numbers.
-  - Note: Common results are that most people see several flips a minute, that trying slows the flips for many people, and that people differ a lot. Your results may differ. If one reading was seen far more than the other, write it down.
-  - Check: Why does a cube drawing flip, though the lines on the paper never change? → **The lines fit two cubes equally well, and the brain switches between them**
-### e2 · The Blink Tray: how long does a big change stay unseen? (30 min)
-- **question:** A card covers a tray for a moment, and one thing on the tray changes while it is covered. Each cover is called a blink. How many blinks does it take a watcher to notice the change? Is a big thing in the middle found sooner than a small thing at the edge?
-- **predict:** Before you start, guess. Each time the card covers the tray is one blink. How many blinks will it take a watcher to find a big red cup that appears and disappears? Will a small button at the edge take more or fewer? Why do you think so?
-- **fair test:** Every watcher sees the same tray with the same ten things. The card covers the tray for about one second each time, and the tray is in view for about three seconds. The same person holds the card and the same person changes the thing each time. The only difference between the two tests is which thing changes: the big red cup in the middle, or the small button at the edge. You move the other things between tests so that a watcher will not recall where they were.
-- **safety:** Keep small things such as buttons and bangles away from children under five, who might put them in their mouths.
-- **record:** For each watcher, write how many blinks it took to find each change, up to 15. Add the numbers for the big change and for the small change. Write the two totals side by side, or draw two bars.
-- **results table:** Watcher | Blinks to find the big red cup in the middle | Blinks to find the small button at the edge | Did the watcher see it at once when the cup was taken away in plain sight? (yes or no)
+  *Parent does:* Look at your table. For each person, work out the average of the two tries of just looking. Then draw two bars for each person: one for just looking, one for trying. Who had the most flips? Did trying change the number? Was your guess close?  
+  *Parent says:* What do your numbers show? And what is going on, if the lines never change?  
+  *Know this first:* An average tells you what each number would be if they were all made equal. Add the numbers up, and divide by how many numbers there are. For 4 and 8 that's 12 divided by 2, which is 6.  
+  *Child mode:* Look at your table. For each person, work out the average of the two tries of just looking. Then draw two bars for each person: one for just looking, one for trying. Who had the most flips? Did trying change the number? Was your guess close?
+  - Note: With so few people the numbers may go in any direction. Help your child to say what these people did, and not what everybody does.
+  - Check: Why does the cube flip, although the lines on the paper never change? → **The lines fit two cubes equally well, and the brain goes from one to the other**
+### e2 · The Blink Tray: how long does a change stay unseen? (30 min)
+- **question:** A card hides a tray for one second, and meanwhile one thing on the tray comes or goes. How many times does this have to happen before somebody notices what is changing? Is a big thing in the middle found sooner than a small thing at the edge?
+- **predict:** We call it one 'blink' each time the card hides the tray, because it's like a long blink for the person who is watching. How many blinks will it take until somebody notices that a big red cup comes and goes? And a small button at the edge? Write down your guesses, with a reason.
+- **fair test:** Only one thing is different between the two tests: what comes and goes, the big cup in the middle or the small button at the edge. Everything else stays the same: the ten things, one second with the card down, three seconds with the card up, the same person holding the card, and the same person changing the tray. Before the second test, put the other things in new places, so that nobody can remember them.
+- **safety:** Keep buttons, bottle caps and other small things away from children under five, who may put them in their mouths and choke.
+- **record:** There's one row for each watcher, the person who is being tested. Write how many blinks each change took. If somebody hasn't found it after 15 blinks, stop and write 'more than 15'. Then draw one bar for the cup and one for the button for each watcher.
+- **results table:** Watcher | Saw the cup go when there was no card? (yes or no) | Blinks until they noticed the big red cup | Blinks until they noticed the small button
 - **s1 (4 min)**  
-  *Parent does:* Show your child the tray and the ten things. Explain that a card will cover the tray for a moment, and a thing will change. Ask for a guess and a reason. Write it down.  
-  *Parent says:* A card will cover the tray for a second. Under the card, one thing will come or go. Do you think the watcher will see it at once? Why?  
-  *Child mode:* A card hides the tray for a second. One thing changes. Will you see it at once?
-  - Ask: Why do you think people might miss a big change when a card hides it for a second? (good: I would be looking at something else.; My eyes would not see the change happen.; My brain would not compare the before and after.)
-  - Note: Do not correct the guess. Many people say that they would see it at once, and that is a good guess to test.
+  *Parent does:* Put ten things on the tray: the big red cup in the middle, the small button near the edge, and the other eight around them. Soon you'll hide the tray with a card for one second and take one thing away while nobody can see it. Will the person watching notice at once? Write down a guess for the cup and a guess for the button.  
+  *Parent says:* What do you think will happen, and why?  
+  *Child mode:* Put ten things on the tray: the big red cup in the middle, the small button near the edge, and the other eight around them. Soon you'll hide the tray with a card for one second and take one thing away while nobody can see it. Will the person watching notice at once? Write down a guess for the cup and a guess for the button.
+  - Ask: What could make it hard to notice? (good: I might be looking at something else.; I wouldn't see anything move.; I'd have to remember what was there before.)
+  - Note: Most people are sure that they'd see it at once. Leave it at that for now.
 - **s2 (6 min) · grown-up needed**  
-  *Parent does:* Practise with no watcher. One person holds the card flat over the tray for about one second and lifts it away for about three seconds. The other person puts the red cup on the tray or takes it away while the card is down. Practise until it is smooth and silent.  
-  *Parent says:* Cover the tray, count one, and lift the card. While the card is down, I will take the cup away or put it back. Then we count one, two, three, and cover again.  
-  *Child mode:* Cover the tray for one second. Lift the card. Count to three. Cover again.
-  - Note: The change must happen only while the card is down, and silently. Keep the other things still. A smooth rhythm is the key. If the card moves slowly, the watcher can see the cup move. One person can do both jobs with one hand holding the card over the tray and the other hand reaching underneath, so a child and a parent can work alone. With 2 to 4 children, one holds the card, one changes the tray, one is the watcher and one counts and writes; rotate the jobs.
+  *Parent does:* Practise before anybody watches. One of you holds the card over the tray, says 'one' in their head, and lifts it. With the card up, count 'one, two, three', and then bring the card down again. The other one takes the cup away while the card is down, and puts it back the next time the card is down. Go on until you can do it quietly and without hurry.  
+  *Parent says:* The cup moves only while the card is down.  
+  *Child mode:* Practise before anybody watches. One of you holds the card over the tray, says 'one' in their head, and lifts it. With the card up, count 'one, two, three', and then bring the card down again. The other one takes the cup away while the card is down, and puts it back the next time the card is down. Go on until you can do it quietly and without hurry.
+  - Note: The hand must be away again before the card goes up, or the watcher sees the movement. If you're alone with your child, one of you holds the card in one hand and moves the cup with the other.
 - **s3 (4 min)**  
-  *Parent does:* Bring in one watcher and sit them at the table. First, show a change in plain sight: with no card, take the red cup away slowly while the watcher watches the tray. Ask what changed. Write yes or no for noticing at once.  
-  *Parent says:* Watch the tray, please. I will take something away now. What changed? That was easy. Now, with the card, we will see if it is still easy.  
-  *Child mode:* Watch the tray. Something will change in plain sight. Can you see it?
-  - Note: Do this with each watcher before their blink tests. In plain sight, almost everyone sees the change at once, because they see it move. This is the control, the test you compare the others with. It shows that the change is easy to see when the card is not hiding it.
+  *Parent does:* Call your first watcher and leave the card aside. Say: 'Watch the tray, please.' Take the red cup away while they look. Did they notice at once? Write yes or no, and put the cup back.  
+  *Parent says:* What did I just do?  
+  *Child mode:* Call your first watcher and leave the card aside. Say: 'Watch the tray, please.' Take the red cup away while they look. Did they notice at once? Write yes or no, and put the cup back.
+  - Note: This part shows that the cup is easy to see when nothing hides the tray. Without it, you couldn't be sure that it was the card that made the difference.
 - **s4 (12 min) · grown-up needed**  
-  *Parent does:* Test the watcher with the blink. Test 1: the red cup comes and goes at each blink. Count the blinks until the watcher says what changed. Stop at 15. Move the other things to new places. Test 2: the button at the edge comes and goes at each blink. Count the blinks. Test two more watchers, and swap which test goes first.  
-  *Parent says:* Now we will use the card. After each blink, tell me if you see a change and what it is. I will count the blinks. Ready?  
-  *Child mode:* Watch the tray. After each blink, say what changed. Count the blinks.
-  - Note: Write down the number of blinks. If the watcher guesses wrongly, say no and carry on. Give each watcher the tests in a different order. People who find the cup quickly may take more blinks for the button, and some people find both at once. If every watcher sees the change on the very first blink, the scene is too easy: add four or five more things to the tray, or shorten the time the tray is in view to about two seconds. If nobody sees it by blink 15, stop and say so. That is a real result, and it shows how hard this is. Typical results are a few blinks for the big red cup and more for the small button, but yours may differ.
+  *Parent does:* Now use the card. Card down for one second, and the cup goes. Card up for three seconds, and the watcher looks. Card down, and the cup comes back, and so on. Count one blink every time the card comes down, until the watcher says what is changing. Stop after 15. Then put the other things in new places and do it all again with the button. With the next watcher, start with the button.  
+  *Parent says:* Something is changing each time. Tell me as soon as you know what it is.  
+  *Child mode:* Now use the card. Card down for one second, and the cup goes. Card up for three seconds, and the watcher looks. Card down, and the cup comes back, and so on. Count one blink every time the card comes down, until the watcher says what is changing. Stop after 15. Then put the other things in new places and do it all again with the button. With the next watcher, start with the button.
+  - Note: If a guess is wrong, just say 'no' and go on. If watchers find everything in the first blink, the tray is too easy: add four or five more things. If nobody finds it, that's a result as well.
 - **s5 (4 min)**  
-  *Parent does:* Add up the blinks for the big change and the small change. Write the two totals side by side. Ask your child what they think is true, which numbers show it, and why it happens. Then ask the check question.  
-  *Parent says:* Which change took more blinks? Was the plain-sight change easy? What was different when the card was down?  
-  *Child mode:* Add up the blinks. Which change took more? Why?
-  - Check: A big change in a tray goes unseen when a card covers the moment of change. What is the best explanation? → **The brain does not see the change happen, and it compares before and after only in the place it is attending to**
+  *Parent does:* Draw two bars for each watcher, one for the cup and one for the button. Which took more blinks? Was it the same for every watcher? And how was it without the card?  
+  *Parent says:* What was different when the card came down?  
+  *Child mode:* Draw two bars for each watcher, one for the cup and one for the button. Which took more blinks? Was it the same for every watcher? And how was it without the card?
+  - Tried it? See why: Without the card people see the cup move, and movement catches attention at once. With the card there's nothing moving, so the brain has to compare the tray with how it was before, and it has kept details of only the few things that got attention. A big thing in the middle often gets attention sooner than a small one at the edge, but not for everybody.
+  - Check: Why is it harder to notice the change when a card hides the tray for a second? → **Nothing is seen to move, so the brain has to compare before and after, and it kept details of only a few things**
 ### e3 · Upside-Down Faces: which looks stranger? (30 min)
-- **question:** If the eyes and mouth in a face are turned upside down, does the face look strange? Does it look equally strange when the whole face is upside down?
-- **predict:** Before you start, guess. A face has its eyes and mouth turned upside down. How strange will it look when the whole face is upright? How strange will it look when the whole face is upside down? Why do you think so?
-- **fair test:** Every rater sees the same four cards for exactly three seconds each, in the same light, and answers the same question: how strange does the face look, from 0 for normal to 5 for very strange. The two upside-down cards are always shown first, so that no rater has seen the changed face upright before rating the upside-down cards. This order is not perfect, but it keeps the changed face from being given away. Only the card changes.
-- **safety:** A grown-up does the cutting with the scissors. Ask the person in the photo before you use it, and do not post the cards or the photos online.
-- **record:** Fill in the table. Work out the average score of the raters for each of the four cards. Write each average on its card, or draw four bars.
-- **results table:** Rater | Normal face, upside down (0 to 5) | Changed face, upside down (0 to 5) | Normal face, upright (0 to 5) | Changed face, upright (0 to 5)
+- **question:** If you turn the eyes and the mouth in a photo of a face upside down, how strange does the face look? Is it just as strange when you hold the whole photo upside down?
+- **predict:** Somebody cuts the eyes and the mouth out of a photo, turns them upside down and puts them back. How strange will that face look when you hold it the right way up? And when you hold it upside down? Will there be a difference? Write down your guesses, with a reason.
+- **fair test:** Everyone sees the same four cards, for three seconds each, in the same light, and gets the same question: how strange does this face look, from 0 (quite normal) to 5 (very strange)? The two upside-down cards always come first. If people had already seen the changed face the right way up, they would know what to look for.
+- **safety:** A grown-up does the cutting, because the pieces are small and the scissors are sharp. Ask the person in the photo before you cut it, and don't put the cards on the internet.
+- **record:** There's one row for each person and one column for each way of showing a card. Work out the average of each column: add up the scores and divide by the number of people. Draw one bar for each column.
+- **results table:** Person | Normal face, upside down (0 to 5) | Changed face, upside down (0 to 5) | Normal face, right way up (0 to 5) | Changed face, right way up (0 to 5)
 - **s1 (3 min)**  
-  *Parent does:* Show your child a photo of a face. Explain that you will turn the eyes and the mouth upside down inside the face. Ask for a guess and a reason. Write it down.  
-  *Parent says:* We will turn the eyes and the mouth of a face upside down. Will the face look strange? Will it look equally strange upside down? Why?  
-  *Child mode:* We will flip a face's eyes and mouth. Will it look strange? Why?
-  - Ask: Why do you think a face might look strange upright but not upside down? (good: Because I am used to seeing faces upright.; Because upside down I look at the parts, not the whole face.; It will look strange both ways, because the eyes are wrong.)
-  - Note: Do not correct the guess. Most children guess that the changed face will look strange in both positions, and that is a good guess to test.
+  *Parent does:* You need two copies of the same photo of a face. One stays as it is. In the other one, the eyes and the mouth will be cut out, turned upside down and put back. How strange will that face look the right way up, and how strange when you hold the whole card upside down? Write down a guess for each, from 0 (quite normal) to 5 (very strange).  
+  *Parent says:* Will it look just as strange both ways? Why?  
+  *Child mode:* You need two copies of the same photo of a face. One stays as it is. In the other one, the eyes and the mouth will be cut out, turned upside down and put back. How strange will that face look the right way up, and how strange when you hold the whole card upside down? Write down a guess for each, from 0 (quite normal) to 5 (very strange).
+  - Ask: Could it make a difference how you hold the card? (good: No, the eyes are wrong both ways.; Maybe, because I hardly ever see faces upside down.; Upside down I'd look at the parts one by one.)
+  - Note: Most children guess that the face will look equally strange both ways. That's a good guess to test.
 - **s2 (10 min) · grown-up needed**  
-  *Parent does:* 1. Stick the normal photo on a card. This is the normal face. 2. On the second photo, a grown-up cuts out a strip across both eyes and eyebrows, and a patch across the mouth. Keep the two cut pieces. 3. Stick the second photo, with its two holes, on the second card. 4. Turn both pieces upside down and glue them into their holes on the card.  
-  *Parent says:* Stick one photo on a card. This is the normal one. On the other photo, a grown-up cuts out the eyes and the mouth. Turn each piece upside down and stick it back.  
-  *Child mode:* A grown-up cuts out the eyes and mouth. Turn them upside down. Stick them back.
-  - Note: A clear photo of a face looking straight ahead works best. A drawing gives a weaker effect. Cut slightly outside the eyebrows and the lips so the pieces fit back well, and keep the pieces large, as small ones are hard to turn and glue. With 2 to 4 children, each child can make a card pair from a different photo, and the raters compare them.
+  *Parent does:* Stick the first photo on a piece of card. This is the normal face. In the second photo, a grown-up cuts out one strip with both eyes and eyebrows, and one piece with the mouth. Stick the rest of this photo on the other card. Now turn the strip with the eyes upside down and glue it into its hole, and do the same with the mouth. This is the changed face. Don't show it to anybody yet.  
+  *Parent says:* Only the eyes and the mouth are turned. The rest of the face stays.  
+  *Child mode:* Stick the first photo on a piece of card. This is the normal face. In the second photo, a grown-up cuts out one strip with both eyes and eyebrows, and one piece with the mouth. Stick the rest of this photo on the other card. Now turn the strip with the eyes upside down and glue it into its hole, and do the same with the mouth. This is the changed face. Don't show it to anybody yet.
+  - Note: Cut a little outside the eyebrows and the lips, so that the pieces are big enough to handle and fit back in. A photo works much better than a drawing.
 - **s3 (10 min)**  
-  *Parent does:* Show each rater four cards, one at a time, for three seconds each, timed with the phone. The order is: normal upside down, changed upside down, normal upright, changed upright. After each card, ask how strange the face looks, from 0 to 5. Write the numbers.  
-  *Parent says:* I will show you a face for three seconds. Then tell me how strange it looks. Zero is normal and five is very strange. Do not look for long.  
-  *Child mode:* Show a face for three seconds. Ask how strange it looks, from 0 to 5.
-  - Note: Show the upside-down cards first, with the card held upside down. Do not say what you changed. Some raters will say the changed upright face looks horrible, and that is the main result. With fewer than five people, three raters are enough; the pattern shows with a few. The children can take turns to hold the card, time three seconds and write the score.
+  *Parent does:* Ask three to five people, one at a time. Show each person the cards for three seconds each, in this order: the normal face upside down, the changed face upside down, the normal face the right way up, the changed face the right way up. After each one ask: 'How strange does this face look, from 0, quite normal, to 5, very strange?' Write down the number.  
+  *Parent says:* Just say the first number that you think of.  
+  *Child mode:* Ask three to five people, one at a time. Show each person the cards for three seconds each, in this order: the normal face upside down, the changed face upside down, the normal face the right way up, the changed face the right way up. After each one ask: 'How strange does this face look, from 0, quite normal, to 5, very strange?' Write down the number.
+  - Note: Don't say that anything has been changed. Time the three seconds on the phone. The cards must stay hidden between turns.
 - **s4 (4 min)**  
-  *Parent does:* Work out the average score for each card. Write each average on its card. Ask your child what they think is true, which numbers show it, and why it happens. Then ask the check question.  
-  *Parent says:* Which card has the highest average? Is the changed face much stranger upright or upside down? What does that tell you about how we read faces?  
-  *Child mode:* Find the average for each card. Which is highest?
-  - Note: A common result is that the changed face looks much stranger upright than upside down, even though it is the same photo. Your results may differ. If the changed face looks equally odd in both, write that down.
-  - Check: A face with its eyes and mouth turned upside down looks horrible upright, but almost normal upside down. What does this show? → **The brain reads an upright face as a whole, and the oddness of its parts shows up only when it is upright**
+  *Parent does:* Work out the average for each of the four columns in your table, and draw a bar for each. Which bar is the tallest? Look at the two bars for the changed face: it's the same card, held in two ways. Did it get the same score both times?  
+  *Parent says:* Is the changed face just as strange upside down?  
+  *Know this first:* An average tells you what each number would be if they were all made equal. Add the numbers up, and divide by how many numbers there are. For 4 and 8 that's 12 divided by 2, which is 6.  
+  *Child mode:* Work out the average for each of the four columns in your table, and draw a bar for each. Which bar is the tallest? Look at the two bars for the changed face: it's the same card, held in two ways. Did it get the same score both times?
+  - Tried it? See why: Most people find the changed face much stranger when it's the right way up. Then the brain reads the face as a whole and notices that the parts don't belong together. When the face is upside down, the brain looks at the parts one by one, and an eye by itself looks like an ordinary eye. Peter Thompson in Britain found this in 1980.
+  - Note: If your numbers are different, write down what you got. With few people that can easily happen.
+  - Check: What does it tell us if the changed face looks strange the right way up, but nearly normal upside down? → **The brain reads a face as a whole only when it's the right way up**
 
 ## Activities
 ### a1 · Count the F's, and Spot the Extra Word (15 min)
-- **record:** A table with a row for each person. Write how many F's they found, and whether they noticed the doubled word in each of the three lines.
+- **record:** There's one row for each person: how many F's they counted in 15 seconds, how many they found when they went slowly, and for each of the three lines whether they noticed the extra word.
 - **s1 (4 min)**  
-  *Parent does:* Write this sentence in big capital letters. FINISHED FILES ARE THE RESULT OF YEARS OF SCIENTIFIC STUDY COMBINED WITH THE EXPERIENCE OF YEARS. Ask your child to count the letter F in 15 seconds, silently, without pointing. Ask for a guess about how many.  
-  *Parent says:* Count the letter F in this sentence. Do not point with your finger. You have fifteen seconds. How many do you think there are, and why?  
-  *Child mode:* Count every F in the sentence. Do not point. You have 15 seconds.
-  - Note: Write the sentence out in full. Let your child write down the number. Then try the other people. Do not tell anyone the answer yet. Many people find three, and some find four or five.
+  *Parent does:* Write this sentence in big capital letters on a sheet of paper, and don't let the others see it yet: FINISHED FILES ARE THE RESULT OF YEARS OF SCIENTIFIC STUDY COMBINED WITH THE EXPERIENCE OF YEARS. There are six F's in it. Before you test anybody, guess: how many will most people find?  
+  *Parent says:* What's your guess, and why?  
+  *Child mode:* Write this sentence in big capital letters on a sheet of paper, and don't let the others see it yet: FINISHED FILES ARE THE RESULT OF YEARS OF SCIENTIFIC STUDY COMBINED WITH THE EXPERIENCE OF YEARS. There are six F's in it. Before you test anybody, guess: how many will most people find?
+  - Note: Help your child to check the sentence against the one here, letter by letter. One missing OF changes the answer.
 - **s2 (5 min)**  
-  *Parent does:* Ask your child to point to each word with a pencil and count the F in each word slowly. There are six in all: in FINISHED, FILES, OF, SCIENTIFIC, OF and OF. Then test two other people with the 15-second count and write what they say.  
-  *Parent says:* Now point at each word and count the F's slowly. How many now? Where did you miss them? Which little word did you miss most?  
-  *Child mode:* Point at each word. Count the F's slowly. How many now?
-  - Note: Most people find they missed the F in the word OF. The brain skips small, common words when it reads for meaning. The F's were there. The eyes saw them, but they were not noticed.
+  *Parent does:* Show the sentence to one person and say: 'Count the letter F. Don't point with your finger. You have 15 seconds.' Write down their number. Then let them go through the sentence again, pointing at each word, with as much time as they want. Write down the new number. Which F's did they miss the first time? Do the same with the next person, who mustn't hear the answer before.  
+  *Parent says:* Which words did the missing F's hide in?  
+  *Child mode:* Show the sentence to one person and say: 'Count the letter F. Don't point with your finger. You have 15 seconds.' Write down their number. Then let them go through the sentence again, pointing at each word, with as much time as they want. Write down the new number. Which F's did they miss the first time? Do the same with the next person, who mustn't hear the answer before.
+  - Tried it? See why: The F's that people miss are usually in the word OF, which is there three times. OF is short and easy to guess, so the eyes jump over it or the brain doesn't check it. It may also matter that the F in OF sounds like a V.
+  - Note: Anything from three to six is common. Nobody is a better or worse reader because of it. People who read fast and well often miss the most.
 - **s3 (6 min)**  
-  *Parent does:* Write three lines on a sheet: A BIRD IN THE THE HAND. PARIS IN THE THE SPRING. LEARN FROM FROM YOUR MISTAKES. Ask each person to read each line aloud once, at normal speed. Write whether each person noticed the doubled word. Then ask the check question.  
-  *Parent says:* Read each line aloud, once, at your normal speed. Do not stop and look again. I am listening for what you say.  
-  *Child mode:* Read each line out loud once. Does anything look odd?
-  - Check: Why do many people miss the doubled word in 'Paris in the the spring'? → **The brain expects the familiar phrase and skips over the repeat**
+  *Parent does:* Write these three lines on the second sheet, just like this: A BIRD IN THE THE HAND. PARIS IN THE THE SPRING. LEARN FROM FROM YOUR MISTAKES. Ask each person to read each line aloud once, at their normal speed. Listen closely: do they say the extra word, and do they stop because something is odd? Write yes or no for each line.  
+  *Parent says:* Read them aloud, once. Don't go back.  
+  *Child mode:* Write these three lines on the second sheet, just like this: A BIRD IN THE THE HAND. PARIS IN THE THE SPRING. LEARN FROM FROM YOUR MISTAKES. Ask each person to read each line aloud once, at their normal speed. Listen closely: do they say the extra word, and do they stop because something is odd? Write yes or no for each line.
+  - Note: Don't smile or look at the extra word while they read, or they'll know that something is up.
+  - Check: Why do many people miss the extra word in 'Paris in the the spring'? → **The brain expects the phrase that it knows and passes over the repeat**
 ### a2 · Vase or Faces? Cut your own two-way picture (25 min)
-- **safety:** A grown-up does the cutting with the scissors. Keep the cut-off paper strips away from small children.
-- **record:** A table with a row for each person: what they saw first (vase or faces), whether they could see both at once, and how long it took to swap.
+- **safety:** A grown-up does the cutting.
+- **record:** There's one row for each person: what they saw first (vase or faces), whether they found the other one, and whether they could see both in the same moment.
 - **s1 (4 min)**  
-  *Parent does:* Show your child the idea: a drawing in which a vase and two faces share the same edge. Ask for a guess and a reason about whether they can see both at once. Write it down.  
-  *Parent says:* We will make a drawing in which you might see a vase, or two faces. Do you think you can see both at the same moment? Why?  
-  *Child mode:* Make a guess: will you see the vase, the faces, or both?
-  - Note: Do not correct the guess. If you have a book with a vase-and-faces drawing, show it first.
+  *Parent does:* You're going to cut black paper so that two faces look at each other, with a white gap between them. The gap will have the shape of a vase. Make a guess first: will people see the faces first, or the vase? And will anybody see both in the very same moment?  
+  *Parent says:* What do you think people will see?  
+  *Child mode:* You're going to cut black paper so that two faces look at each other, with a white gap between them. The gap will have the shape of a vase. Make a guess first: will people see the faces first, or the vase? And will anybody see both in the very same moment?
+  - Note: Any guess is fine. Write it down for later.
 - **s2 (11 min) · grown-up needed**  
-  *Parent does:* 1. Fold the black paper in half, short side to short side, with the fold on the left. 2. To the right of the fold, draw the side view of a face looking left, about 2 to 4 centimetres from the fold. 3. Give it a forehead, a nose, lips and a chin. 4. A grown-up cuts along the line and removes the strip next to the fold. 5. Open the paper over the white sheet.  
-  *Parent says:* Fold the black paper in half. Draw the side of a face near the fold, with a forehead, a nose, lips and a chin. A grown-up will cut it out. Then open it on a white sheet.  
-  *Child mode:* Fold the paper. Draw a face side near the fold, or ask a grown-up to. A grown-up cuts it out.
-  - Note: To draw the outline, mark points about 1 centimetre apart down the page, each measured from the fold in centimetres: the top 3.5, forehead 3, brow 2.2, nose tip 1, under the nose 2, upper lip 1.7, mouth 2.2, lower lip 1.8, chin 2, under the chin 3.2. If your outline does not look like faces, copy a vase-and-faces drawing from a book. Draw on the black paper with a white pencil, chalk or pale crayon, as a normal pencil does not show. When the strip is removed, the paper falls into two halves: lay them on the white sheet with the cut edges facing each other and a small gap, and tape them down. With 2 to 4 children, each child can draw their own face outline and the grown-up cuts them one by one. A wobbly outline is fine. If it does not look like a face, try again with a bigger nose.
+  *Parent does:* Fold the black paper in half, short side to short side, and lay it down with the fold on your left. Now mark 12 dots with the white pencil. The picture tells you for each dot how far down from the top edge it is, and how far to the right of the fold. Join the dots from top to bottom with a curved line, and you get the side of a face looking left: forehead, nose, two lips and a chin. A grown-up cuts along the line through both layers of paper. You now have two black faces, and a strip from beside the fold. Put the faces on the white sheet so that they look at each other, with the tips of the noses 2 centimetres apart, and glue them down.  
+  *Parent says:* Which dot is the tip of the nose?  
+  *Child mode:* Fold the black paper in half, short side to short side, and lay it down with the fold on your left. Now mark 12 dots with the white pencil. The picture tells you for each dot how far down from the top edge it is, and how far to the right of the fold. Join the dots from top to bottom with a curved line, and you get the side of a face looking left: forehead, nose, two lips and a chin. A grown-up cuts along the line through both layers of paper. You now have two black faces, and a strip from beside the fold. Put the faces on the white sheet so that they look at each other, with the tips of the noses 2 centimetres apart, and glue them down.
+  - Note: Here are the dots again, in centimetres from the top edge and from the fold: 0 and 4½, 4 and 3, 6 and 3, 8 and 1 (nose), 9 and 2½, 10 and 2 (upper lip), 11 and 2½, 12 and 2 (lower lip), 13 and 2½, 15 and 2 (chin), 17 and 4, 21 and 4½. A wobbly line is fine. Open the strip that is left over: it's a black vase.
 - **s3 (10 min)**  
-  *Parent does:* Show the picture to five people one at a time. Ask: what do you see first? Then ask: can you see something else? Can you see both at once? Write each answer. Then ask the check question.  
-  *Parent says:* Look at this. What do you see first? Now, can you see something else? Can you see both at the same time?  
-  *Child mode:* Show the drawing to five people. Ask what they see first.
-  - Note: Most people see one reading first, and some need a hint to find the other. Almost nobody sees both at the same moment. People may differ in what they see first, and that is a result.
-  - Check: In the vase and faces picture, what happens to the vase when you see the faces? → **The vase becomes the background behind the faces**
+  *Parent does:* Show your picture to two to five people, one at a time, and ask three questions. 'What do you see first?' Then: 'Can you find something else in it?' And then: 'Can you see both in the very same moment?' Write down all the answers.  
+  *Parent says:* What do you see first?  
+  *Child mode:* Show your picture to two to five people, one at a time, and ask three questions. 'What do you see first?' Then: 'Can you find something else in it?' And then: 'Can you see both in the very same moment?' Write down all the answers.
+  - Tried it? See why: Hardly anybody can see both in the same moment. The line between black and white can be the edge of the vase or the edge of the faces, and your brain gives it to one of them at a time.
+  - Note: Some people need a hint to find the second reading. You can say: look at the white part, or look at the black part.
+  - Check: In the vase and faces picture, what happens to the vase when you see the faces? → **The vase turns into the background between the faces**
 ### a3 · The Triangle That Isn't There (20 min)
-- **record:** A table with a row for each person: did they see a triangle, did it look brighter than the paper, and what happened when one circle was covered.
+- **record:** There's one row for each person: what they saw in the middle, whether it looked brighter than the rest of the paper, and what happened when you covered one circle.
 - **s1 (5 min)**  
-  *Parent does:* Ask your child to guess whether people will see a shape between the circles. Trace around the katori or glass three times, so that the three circles sit at the corners of a triangle. Keep the centres of the circles about 11 centimetres apart. Colour each circle black, but leave a wedge, like a slice of pizza, white in each. Turn each wedge to point to the middle of the triangle.  
-  *Parent says:* We will draw three circles with slices missing. Do you think people will see a shape in the middle? What shape? Why?  
-  *Child mode:* Draw three black circles with a slice missing. Point the slices to the middle.
-  - Note: Each white wedge should be narrow, about one sixth of the circle (60 degrees, narrower than a quarter), so that its two edges run along the sides of the triangle. The edges of the white wedges must line up so that they point to the same middle. Do not tell people what to expect. Colour the circles in fully, with a thick black marker or crayon, so the black is dark. The effect is strongest in good light. A few people do not see the triangle, and that is a result. With several children, each can make one drawing with a different wedge size and compare which works best.
+  *Parent does:* First make three pencil dots on the paper: two of them 11 centimetres apart, one beside the other, and the third 9½ centimetres above the middle between them. They are the corners of a triangle. Put the katori over each dot, so that the dot is in the middle, and draw round it with a pencil. (To get the dot in the middle, make four small marks around it, each 3 centimetres away, and put the katori inside the marks.) Now lay the ruler from dot to dot, and draw thin pencil lines, but only inside the circles. In each circle you get a slice, like a slice of pizza. Colour everything in the circle black except the slice. At the end rub out every pencil line that you can still see.  
+  *Parent says:* Which part stays white?  
+  *Child mode:* First make three pencil dots on the paper: two of them 11 centimetres apart, one beside the other, and the third 9½ centimetres above the middle between them. They are the corners of a triangle. Put the katori over each dot, so that the dot is in the middle, and draw round it with a pencil. (To get the dot in the middle, make four small marks around it, each 3 centimetres away, and put the katori inside the marks.) Now lay the ruler from dot to dot, and draw thin pencil lines, but only inside the circles. In each circle you get a slice, like a slice of pizza. Colour everything in the circle black except the slice. At the end rub out every pencil line that you can still see.
+  - Note: Each slice is one sixth of its circle. The effect is strongest when the black is really dark, the cut edges are straight, and no pencil line is left around the white slice. The marks fit a katori 6 centimetres across. For another size, use half its width.
 - **s2 (10 min)**  
-  *Parent does:* Show the drawing to five people, one at a time, from about an arm's length. Ask what they see in the middle. Ask if the shape looks brighter than the paper around it. Write each answer. Then ask each person to cover one circle with a finger, and say what happens.  
-  *Parent says:* What do you see in the middle? Does it look brighter or the same as the paper? Now cover one circle with your finger. What happens to the shape?  
-  *Child mode:* Show the drawing. Ask what people see in the middle.
-  - Note: Most people see a white triangle with clear edges, which often looks brighter than the paper. When one circle is covered, the triangle disappears. The edges of the triangle are not drawn anywhere on the paper.
+  *Parent does:* Hold the drawing at arm's length from one person and ask: 'What do you see in the middle?' Then ask: 'Is the middle as bright as the rest of the paper, or brighter?' Now cover one of the circles with your hand and ask: 'And what do you see now?' Write down the answers, and go on to the next person.  
+  *Parent says:* What do you see in the middle?  
+  *Child mode:* Hold the drawing at arm's length from one person and ask: 'What do you see in the middle?' Then ask: 'Is the middle as bright as the rest of the paper, or brighter?' Now cover one of the circles with your hand and ask: 'And what do you see now?' Write down the answers, and go on to the next person.
+  - Note: Don't say the word 'triangle' yourself. A few people see only three black shapes, and that goes into the table too.
 - **s3 (5 min)**  
-  *Parent does:* Count how many people saw a triangle. Ask your child to show where the triangle's edge is on the paper. Ask the check question.  
-  *Parent says:* How many people saw the triangle? Where is its edge on the paper? Is the edge drawn anywhere?  
-  *Child mode:* Count how many people saw a triangle. Is the edge drawn?
-  - Check: In the drawing of three circles with slices missing, people see a triangle. Where do the triangle's edges come from? → **The brain draws them, to join the circles into one shape**
+  *Parent does:* How many people saw a shape in the middle? Look at the drawing once more, and try to put your finger on the side of that shape, halfway between two circles. What is there on the paper? So where does the side come from?  
+  *Parent says:* Who drew that side?  
+  *Child mode:* How many people saw a shape in the middle? Look at the drawing once more, and try to put your finger on the side of that shape, halfway between two circles. What is there on the paper? So where does the side come from?
+  - Tried it? See why: There's only plain paper between the circles. Your brain finds it more likely that a white triangle is lying on three whole circles, so it shows you the triangle and fills in the sides. When one circle is covered, a triangle no longer explains what's there, and most people lose it.
+  - Check: You see a triangle between three circles with slices missing. Where do its sides come from? → **The brain adds them, to make one whole shape**
 ### a4 · Faces in Things: a hunt around the house (20 min)
-- **safety:** Walk outside only with a grown-up, and stay away from roads and traffic.
-- **record:** A list for each person of the things in which they found a face. Count how many each person found, and how many were found by more than one person.
+- **safety:** Only look at plug sockets. Never put a finger, a pencil or anything else into the holes, because the current can kill. Go outside only with a grown-up, and stay away from traffic.
+- **record:** Everyone makes a list of the things in which they found a face. Put a tick beside those that somebody else found too.
 - **s1 (10 min)**  
-  *Parent does:* Set a timer for 5 minutes. Everyone walks around the house, and outside, if it is safe, looking for faces in things. Each person writes down each face, takes a photo, or sketches it. Stop when the timer ends. Count the faces found by each person.  
-  *Parent says:* In five minutes, how many faces can you find in things that are not faces? Write each one. A face can be two circles and a line.  
-  *Child mode:* Find faces in things. Plug sockets, taps and scooters may have them.
-  - Note: Common finds are plug sockets, the front of a scooter or an auto, a tap and a steel tumbler, a window with a lamp and a door, and a burnt chapati. Do not say that any find is wrong. Walk outside only if it is safe.
+  *Parent does:* Set a timer for 5 minutes. Everyone goes round the house alone and looks for things that seem to have a face. Look at taps, cupboards, switches, bags, shoes and the fronts of scooters. Write down each one, or make a quick sketch. Turn your head sideways now and then, because some faces are lying down.  
+  *Parent says:* How many can you find in five minutes?  
+  *Child mode:* Set a timer for 5 minutes. Everyone goes round the house alone and looks for things that seem to have a face. Look at taps, cupboards, switches, bags, shoes and the fronts of scooters. Write down each one, or make a quick sketch. Turn your head sideways now and then, because some faces are lying down.
+  - Note: No find is wrong. Plug sockets are fine to look at, but remind everybody that nothing goes into the holes.
 - **s2 (5 min)**  
-  *Parent does:* Compare the lists. Which things did more than one person find? Which faces did only one person find? Draw three dots, two above one, on a piece of paper. Turn the paper upside down. Which looks more like a face?  
-  *Parent says:* Which things did two people find? Which did only one find? Now draw three dots, two above one. Turn the paper upside down. Which way looks like a face?  
-  *Child mode:* Compare your lists. Then try the three dots.
-  - Note: Two dots above one usually looks like a face, and it looks much less like one when turned upside down. Brain scientists think that our brain looks for a pattern of two eyes above a mouth. Newborn babies have been found to look longer at such patterns.
+  *Parent does:* Compare your lists. Which things did more than one of you find? What do those things have in common? Now draw three dots on a piece of paper: two beside each other, and one below them in the middle. Hold the paper one way, and then turn it upside down. Which way looks more like a face?  
+  *Parent says:* What does a thing need, to look like a face?  
+  *Child mode:* Compare your lists. Which things did more than one of you find? What do those things have in common? Now draw three dots on a piece of paper: two beside each other, and one below them in the middle. Hold the paper one way, and then turn it upside down. Which way looks more like a face?
+  - Note: Let your child find out what the faces have in common. Newborn babies have been found to look longer at face-like patterns than at the same bits mixed up.
 - **s3 (5 min)**  
-  *Parent does:* Ask the check question. Then talk about why the brain might find faces in things that are not faces.  
-  *Parent says:* Why do you think the brain finds faces in sockets and clouds? What would happen if it missed a real face?  
-  *Child mode:* Think about it with your family, then pick an answer.
-  - Check: Why does a plug socket sometimes look like a face? → **The brain's face finder responds to any rough pattern of two eyes above a mouth**
+  *Parent does:* Two round things with something below them are enough to make you see a face. Why would a brain be so quick to say 'face'? Think of what could happen if it missed a real face, and what happens if it sees one that isn't there. Talk about it, and then answer the question.  
+  *Parent says:* Which mistake would be worse?  
+  *Child mode:* Two round things with something below them are enough to make you see a face. Why would a brain be so quick to say 'face'? Think of what could happen if it missed a real face, and what happens if it sees one that isn't there. Talk about it, and then answer the question.
+  - Check: Why can the front of a scooter look like a face? → **The brain's face finder answers to any rough pattern of two eyes above a mouth**
 ### a5 · One Room, Four Worlds (25 min)
-- **safety:** Hot tea can scald. Use warm tea in a cup that a grown-up carries and places, away from small children, or just talk about a hot cup instead. Leave the fan and the lamp as they are, on or off, and do not touch the lamp.
-- **record:** A table with five things down the side and four animals across the top (you, a dog, a bee, a pit viper). Fill in what each would notice most about each thing.
+- **safety:** A grown-up carries the cup, and the tea in it is only warm. Don't touch the lamp, because the bulb can be hot, and keep your fingers away from the fan.
+- **record:** A table with five things down the side, and four columns: you, a dog, a honeybee and a pit viper (a snake). In each box goes what this one would notice most about the thing.
 - **s1 (8 min)**  
-  *Parent does:* Choose five things in the room. For each one, ask your child to guess what a dog, a bee and a pit viper would notice most. Write the guesses in the table. Add what you notice yourself.  
-  *Parent says:* A dog, a bee and a pit viper are in this room. For each thing, what would each animal notice most? Smell? Colour? Heat? What do you think?  
-  *Child mode:* Pick five things in the room. Guess what a dog, a bee and a pit viper, who is a snake, would notice.
-  - Note: Do not correct the guesses yet. Let your child fill in all four columns first.
+  *Parent does:* Choose five things in the room and write them down the side of a table. Write four names across the top: me, dog, honeybee, pit viper. A pit viper is a snake, and she hunts mostly at night. Now go through the boxes. What would each one notice most about each thing: a smell, a colour, warmth, a movement, or nothing at all? You can't know it yet, so guess.  
+  *Parent says:* What would a dog notice about the cup of tea?  
+  *Child mode:* Choose five things in the room and write them down the side of a table. Write four names across the top: me, dog, honeybee, pit viper. A pit viper is a snake, and she hunts mostly at night. Now go through the boxes. What would each one notice most about each thing: a smell, a colour, warmth, a movement, or nothing at all? You can't know it yet, so guess.
+  - Note: Let your child fill in all the boxes before you read on.
 - **s2 (8 min)**  
-  *Parent does:* Read the facts aloud. A dog has a far larger part of the brain for smell than we have, and sees fewer colours than we do. A honeybee sees ultraviolet light, which we cannot see, and sees red as very dark. A pit viper senses the heat of warm things with pits on her face. Change any guesses that the facts show were wrong. Mark them with a star.  
-  *Parent says:* Here are the facts. The dog smells much more than we do. The bee sees ultraviolet. The pit viper senses heat. Which of your guesses did the facts change?  
-  *Child mode:* Listen to the facts. Which of your guesses changed?
-  - Note: For example, a cup of hot tea shows up for a pit viper as a bright warm spot. A flower may have a pattern in ultraviolet that a bee follows to the middle. A plate of food is a strong cloud of smell to a dog. For things such as a fan, a lamp or a window, the facts are less clear, so discuss them.
+  *Parent does:* Now check your guesses. A dog smells far more than we do and sees fewer colours. A honeybee sees ultraviolet, a kind of light that we can't see, and many flowers have patterns in it. Red looks very dark to her, and she smells with her feelers. A pit viper has a small pit on each side of her face that feels warmth, even in the dark, and she smells with her tongue. Put a star on every guess that you want to change, and write the new one beside it.  
+  *Parent says:* Which of your guesses would you change now?  
+  *Child mode:* Now check your guesses. A dog smells far more than we do and sees fewer colours. A honeybee sees ultraviolet, a kind of light that we can't see, and many flowers have patterns in it. Red looks very dark to her, and she smells with her feelers. A pit viper has a small pit on each side of her face that feels warmth, even in the dark, and she smells with her tongue. Put a star on every guess that you want to change, and write the new one beside it.
+  - Note: For a pit viper the warm cup would stand out like a lamp. For a dog the plate of food would be a strong smell in the whole room. What a fan would mean to a bee is less clear, so talk about it and leave it open.
 - **s3 (9 min)**  
-  *Parent does:* Choose one thing and one animal. Tell your grown-up how that animal would sense the thing, or act like the animal. Smell is a strong whiff, heat is a glow, and ultraviolet is a hidden pattern. Then ask the check question.  
-  *Parent says:* Pick one thing and one animal. Tell me how that animal would sense the thing, or act like the animal.  
-  *Child mode:* Pick one thing and one animal. Show or tell what that animal would notice.
-  - Check: A flower looks plain yellow to you. A bee sees a dark pattern on the flower, in ultraviolet. What does this suggest? → **The flower has more than one appearance, depending on who looks**
+  *Parent does:* Choose one thing and one of the animals, and don't tell the others. Show without words how that animal would find the thing and what she'd do. The others guess who you are and what you've found. Then swap.  
+  *Parent says:* Who are you, and what have you found?  
+  *Child mode:* Choose one thing and one of the animals, and don't tell the others. Show without words how that animal would find the thing and what she'd do. The others guess who you are and what you've found. Then swap.
+  - Check: A flower looks plain yellow to you, and a bee sees a dark pattern on it. What does this tell us? → **The same flower can look different to different eyes**
 ### a6 · Say It Thirty Times: when a word loses its meaning (10 min)
-- **record:** A table with a row for each person: how the word felt after thirty times (the same, odd, or it lost its meaning), and the word used. Also ask each person to rate how strange the word sounds from 0 to 5 after 10 times and after 30 times.
+- **record:** There's one row for each person: the word, how strange it sounded after 10 times and after 30 times (0 means quite normal, 5 means very strange), and what it felt like.
 - **s1 (5 min)**  
-  *Parent does:* Write a common word on a card. Ask your child to guess what will happen to the word if they say it thirty times, and why. Then ask your child to say it aloud thirty times, as fast as they can, while looking at the card. Count with tally marks. Ask what happened to the word.  
-  *Parent says:* Say this word thirty times, as fast as you can. Before you start, what do you think will happen to the word? Why?  
-  *Child mode:* Say the word 30 times, fast. What happens to it?
-  - Note: Many people say the word starts to sound strange, like a collection of sounds, and that the meaning slips away. Some feel nothing. Both are results. The effect is called semantic satiation. Elizabeth Severance and Margaret Floy Washburn wrote the first study of it in 1907. Scientists still discuss how strong it is.
+  *Parent does:* Write an everyday word on a card, for example TUMBLER. What will happen if you say it thirty times? Guess first. Now look at the card and say the word aloud, again and again, as fast as you can while still saying it clearly. Somebody else makes a mark each time. Stop after 10, and say how strange the word sounds, from 0 (quite normal) to 5 (very strange). Then go on to 30, and give it a number again.  
+  *Parent says:* What's the word like now?  
+  *Child mode:* Write an everyday word on a card, for example TUMBLER. What will happen if you say it thirty times? Guess first. Now look at the card and say the word aloud, again and again, as fast as you can while still saying it clearly. Somebody else makes a mark each time. Stop after 10, and say how strange the word sounds, from 0 (quite normal) to 5 (very strange). Then go on to 30, and give it a number again.
+  - Note: Some people notice a lot and some nothing at all, and both are fine.
 - **s2 (5 min)**  
-  *Parent does:* Try with two other people and a different word each. Write down what each person says. Ask the check question.  
-  *Parent says:* Now ask two other people to try. Use a different word. What do they say happens?  
-  *Child mode:* Ask two other people to try. What do they notice?
-  - Check: A word said thirty times often starts to sound strange. What does this suggest about meaning? → **The brain builds the meaning of a word each time, and the meaning can fade for a while when the word is repeated**
+  *Parent does:* Ask two other people to do the same, each with a word of their own. Write down their numbers after 10 and after 30 times, and ask what it felt like. Then look at the table. Did the word get stranger for everyone?  
+  *Parent says:* What did it feel like for you?  
+  *Child mode:* Ask two other people to do the same, each with a word of their own. Write down their numbers after 10 and after 30 times, and ask what it felt like. Then look at the table. Did the word get stranger for everyone?
+  - Tried it? See why: For many people the word starts to sound like empty noise for a little while. Normally your brain turns the sound into its meaning at once, and after many repeats that seems to work less well for a moment. It's called semantic satiation: 'semantic' has to do with meaning, and 'satiation' means having had enough. Elizabeth Severance and Margaret Floy Washburn in the USA published a study of it in 1907.
+  - Check: After thirty times a word can sound strange. What does this tell us about its meaning? → **The brain has to turn the sound into a meaning each time, and for a moment that can work less well**
 ### a7 · Is a Minute a Minute? Waiting and playing (15 min)
-- **record:** A table with a row for each person: the true seconds when they said stop while waiting, and the true seconds when they said stop while busy. Mark with a C if the person admits that they counted.
+- **record:** There's one row for each person: how many seconds had really passed when they said 'stop' while waiting, and how many when they said 'stop' while busy. Write a C beside a number if the person counted in their head.
 - **s1 (5 min)**  
-  *Parent does:* Ask each person to guess whether a minute will feel longer when waiting or when busy, and why. Then test one person while waiting. Start the hidden stopwatch. They look at a blank wall and say stop when they think a minute has passed. Do not let them count or tap. Write the true time.  
-  *Parent says:* Look at the wall. Do not count and do not tap. When you think one minute has passed, say stop. Before we start, do you think a minute will feel long or short?  
-  *Child mode:* Look at the wall. Say stop when you think a minute has passed. Do not count.
-  - Note: Children find it hard not to count. If a person says they counted, write C beside the number. A counted result tells you less. Do not tell anyone what you expect to happen. To keep people from counting, ask them to hum a song quietly or say the days of the week in a loop while they wait; keep the same rule for the busy test.
+  *Parent does:* Can you feel when a minute has passed? Look at an empty wall. A helper starts the stopwatch and doesn't show it to you. When you think that one minute has gone, say 'stop'. Don't count and don't tap, just wait. Your helper writes down how many seconds it really was, but doesn't tell you yet.  
+  *Parent says:* Say 'stop' when you think that a minute has passed.  
+  *Child mode:* Can you feel when a minute has passed? Look at an empty wall. A helper starts the stopwatch and doesn't show it to you. When you think that one minute has gone, say 'stop'. Don't count and don't tap, just wait. Your helper writes down how many seconds it really was, but doesn't tell you yet.
+  - Note: It's hard not to count. If somebody did, write a C beside the number. To make counting harder, they can hum a tune quietly, and then they hum in the second test too.
 - **s2 (6 min)**  
-  *Parent does:* Test the same person while they do a task that takes all their attention, such as threading beads. Start the hidden stopwatch. They say stop when they think a minute has passed. Write the true time. Repeat for two more people, and swap which test goes first.  
-  *Parent says:* Now thread the beads. Do not count. When you think a minute has passed, say stop.  
-  *Child mode:* Do the task. Say stop when you think a minute has passed.
-  - Note: People often say stop too early when they wait and too late when they are busy, but the effect is small and it varies. Some people show the opposite. This is a result too, and one trial per person is not enough to be sure.
-  - Check: A person who is busy says stop at 75 seconds, when they think a minute has passed. What does this suggest? → **The minute felt shorter than it was, because their attention was on the task**
+  *Parent does:* Now do it again, but this time keep busy: thread beads, draw your way through a maze or colour a picture, as well as you can. Say 'stop' when you think that one minute has gone. Your helper writes down the real time. Then swap, and test the others in the same way. Let the next person begin with the busy minute.  
+  *Parent says:* Keep working, and say 'stop' when a minute has passed.  
+  *Child mode:* Now do it again, but this time keep busy: thread beads, draw your way through a maze or colour a picture, as well as you can. Say 'stop' when you think that one minute has gone. Your helper writes down the real time. Then swap, and test the others in the same way. Let the next person begin with the busy minute.
+  - Note: Keep all the numbers to yourself until everybody has done both.
 - **s3 (4 min)**  
-  *Parent does:* Compare the waiting and the busy numbers. Ask whether the result is the same for every person.  
-  *Parent says:* Which was longer, the minute while waiting or while busy? Was it the same for everybody? What might change a minute?  
-  *Child mode:* Compare the two numbers. Is it the same for everyone?
-  - Note: A pattern that is the same for all three people is more convincing than a pattern for one. If the results are mixed, say so. That is honest science.
+  *Parent does:* Put the numbers side by side. If somebody said 'stop' before 60 seconds, the minute felt longer to them than it was. If they said 'stop' after 60 seconds, it felt shorter. What happened while waiting, and what while busy? Was it the same for everyone?  
+  *Parent says:* When did the minute feel longer?  
+  *Child mode:* Put the numbers side by side. If somebody said 'stop' before 60 seconds, the minute felt longer to them than it was. If they said 'stop' after 60 seconds, it felt shorter. What happened while waiting, and what while busy? Was it the same for everyone?
+  - Tried it? See why: Many people stop early when they wait and late when they're busy. When you attend to the time, it seems to go slowly, and when your attention is on something else, you hardly notice it passing. But the difference is often small, and one try for each person isn't enough to be sure.
+  - Note: If the numbers are mixed, say so. With a few people and one try each, that's quite normal.
+  - Check: While threading beads, somebody says 'stop' after 75 seconds and thinks that it was one minute. What does this tell us? → **The time felt shorter than it was**
 
 ## Projects
 ### p1 · Blot Gallery: what do people see in a folded blot? (50 min, 3 days)
-- **safety:** Use washable paint and cover the table. Keep paint away from mouths and eyes, and wash hands afterwards.
-- **record:** A table with a row for each blot and a column for each person. Write the first thing each person saw. Then count how many answers fell into each kind: animal, person, plant, thing, or nothing.
-- **schedule:** day 1: Make six blots by folding paper over drops of paint. Leave them to dry. (20 min); day 2: Show every blot to people, one at a time, and write down what each person sees first and what else they see. (15 min); day 3: Sort the answers into kinds, count them, and set up a gallery with the most surprising answers. (15 min)
+- **safety:** Use washable paint and cover the table. Keep the paint away from your mouth and eyes, and wash your hands afterwards.
+- **record:** There's one row for each blot and one column for each person. Write the first thing that each person saw. On day 3, count how many answers were an animal, a person, a plant, a thing, or nothing.
+- **schedule:** day 1: Make six blots and let them dry. (20 min); day 2: Show the blots to four to eight people, one at a time, and write down what they see. (15 min); day 3: Sort and count the answers, and hang up your gallery. (15 min)
 - **s1 (20 min)**  
-  *Parent does:* Cover the table with newspaper. Fold a sheet of paper in half and open it. Put three or four drops of paint on one half. Fold the paper again and press it flat with your hand, then open it. Make six blots and lay them out to dry.  
-  *Parent says:* Fold the paper in half. Put a few drops of paint on one side. Press it shut, and open it. What do you see in the shape? Make six, with different colours.  
-  *Child mode:* Fold the paper. Drop paint on one half. Press and open it. Make six.
-  - Ask: Do you think everyone will see the same thing in the same blot? Why? (good: No, because everyone has seen different things in their life.; Some people will, because the shape is clear.; It depends on how the person is feeling.)
-  - Note: Use small drops, and press gently. If the paper gets wet and soggy, use less paint. Leave the blots to dry. The blots are for fun and for finding out how people see. They do not show anything about a person. Paint that is too thick does not spread, and paint that is too watery soaks through, so test one blot first. In damp weather the blots take a day or more to dry. Leave them in a breezy place and begin day 2 only when they are dry. With 2 to 4 children, each child makes three blots and then shows them to the others, but not to the people who will be asked what they see.
+  *Parent does:* Cover the table with newspaper. Fold a sheet of paper in half and open it again. Put three or four small drops of paint on one half, close to the fold. Close the paper, press it flat with your hand, and open it. You get a shape that's the same on both sides. Make six blots, give each one a number on the back, and leave them open to dry until tomorrow.  
+  *Parent says:* What do you see in this one?  
+  *Child mode:* Cover the table with newspaper. Fold a sheet of paper in half and open it again. Put three or four small drops of paint on one half, close to the fold. Close the paper, press it flat with your hand, and open it. You get a shape that's the same on both sides. Make six blots, give each one a number on the back, and leave them open to dry until tomorrow.
+  - Ask: Will everybody see the same thing in the same blot? (good: No, because everybody has seen other things in their life.; Maybe, if the shape is very clear.; It could depend on what they did today.)
+  - Note: Try one blot first. If the paint hardly spreads, add a little water, and if the paper gets soaked, use less. In damp weather drying may take more than a day, so wait until they're really dry. The blots don't show what kind of person somebody is. They're only shapes.
 - **s2 (15 min) · grown-up needed**  
-  *Parent does:* Show each blot to eight people, one at a time. Ask: what is the first thing you see? Write the answer. Then ask: what else could it be? Write that too. Do not say what you see yourself.  
-  *Parent says:* Look at this shape. What is the first thing you see? What else could it be? Take your time.  
-  *Child mode:* Show each blot to eight people. Ask what they see first.
-  - Note: Ask for the first thing, and then what else. Do not suggest answers or react. Some people will see an animal at once, and some will say nothing. If a person is not sure, they may pass. Show the blots to at least four people, such as the family, grandparents or neighbours. Each blot should be shown to the same people in the same order.
-  - Wait: Ask all eight people during day 2.
+  *Parent does:* Show the blots to four to eight people, one person at a time, and always in the same order. Ask: 'What's the first thing you see?' Write it down. Then ask: 'What else could it be?' Write that too. Don't say what you see yourself, and don't laugh at an answer.  
+  *Parent says:* What's the first thing you see? And what else could it be?  
+  *Child mode:* Show the blots to four to eight people, one person at a time, and always in the same order. Ask: 'What's the first thing you see?' Write it down. Then ask: 'What else could it be?' Write that too. Don't say what you see yourself, and don't laugh at an answer.
+  - Note: Family, grandparents and neighbours are fine. People who live far away can look at photos of the blots on a grown-up's phone. Anybody may also say 'nothing'.
+  - Wait: Ask everybody before you go on to day 3.
 - **s3 (15 min)**  
-  *Parent does:* Sort all the answers into five kinds: animal, person, plant, thing and nothing. Count each kind. Pick the five most surprising answers. Set up the blots with the best answers beside them. Ask the check question.  
-  *Parent says:* Let us sort all the answers into kinds, such as animals and people. How many of each kind are there? Did two people ever see the same thing in the same blot? Which blot gave the most different answers?  
-  *Child mode:* Sort the answers into kinds. Count each kind. Pick the most surprising.
-  - Check: Two people see different things in the same blot. What is the best explanation? → **The blot fits many readings, and each brain picks one using its own memories**
+  *Parent does:* Sort all the first answers into five groups: animals, people, plants, things, and nothing. Count how many there are in each. Which blot got the most different answers? Did two people ever see the same thing? Then hang up the blots, each with a card beside it that lists what people saw.  
+  *Parent says:* Which answer surprised you the most?  
+  *Child mode:* Sort all the first answers into five groups: animals, people, plants, things, and nothing. Count how many there are in each. Which blot got the most different answers? Did two people ever see the same thing? Then hang up the blots, each with a card beside it that lists what people saw.
+  - Check: Two people see different things in the same blot. What is the best explanation? → **The blot fits many readings, and each brain finds one that matches what it knows**
 
 ## Challenges
 ### c1 · Hide the Beetle: the best camouflage in plain view (40 min)
-- **problem:** Make a small paper beetle and hide it in plain view in a room, so that people take the longest time to find it. The beetle must not be covered or hidden behind anything. Anyone with good eyes must be able to see it if they look in the right place.
-- **safety:** A grown-up cuts the paper with the scissors. Do not put anything where a person could trip over it.
-- **your turn:** Show your beetle and its hiding place, with a drawing or a photo. Say which trick you are using: matching the background, or breaking the outline. Test with five watchers and write the time each takes. Change one thing and test again with five new watchers.
-- **constraints:** The beetle must be no longer than 4 centimetres.; The watcher must be able to see the beetle from where they sit. It must not be covered or hidden behind anything.; You may colour and shape the beetle, and you may choose where to put it, but you may not change the background.; You have five watchers, and each looks for up to 60 seconds.
-- **general:** Colour the beetle the same colour as the background where it sits.; Put the beetle on a pattern that has a similar colour and shape, such as a cloth with many small spots.; Make the beetle a shape that is common in the background, such as a leaf-like shape on a leafy cloth.
-- **creative:** Paint stripes across the beetle that carry on the lines of the background, so that the outline of the beetle is broken up.; Put the beetle among a group of other small things of similar size and colour, such as a few black seeds or buttons.; Make the beetle flat and grey and put it on a patch of the wall that has a shadow.
+- **problem:** Make a small paper beetle and put the beetle somewhere in a room, in full view, so that people need as long as possible to find the beetle. Nothing may cover any part of it, so the only thing that can hide the beetle is the way people's brains read what they see.
+- **safety:** A grown-up does the cutting. Don't put the beetle near a switch, a stove, or up where somebody would have to climb.
+- **your turn:** Show your beetle and the hiding place, or a photo of it. Say which trick you used: matching the background, breaking up the outline, or looking like something else. What was the average time in the first test and in the second?
+- **constraints:** The beetle is between 3 and 4 centimetres long and has a body, a head and six legs.; Nothing may be in front of the beetle, and a watcher must be able to see the whole beetle from the chair where they sit.; You choose the colours, the shape and the place, but you don't change anything else in the room.; Each watcher looks for up to 60 seconds. Test with two to five watchers, who must not see you put the beetle in place.
+- **general:** Give the beetle the same colour as the thing behind.; Choose a place with a pattern of spots or leaves, and give the beetle the same kind of spots or leaves.; Put the beetle among other small things of the same size.
+- **creative:** Let the lines of the cloth run on across the beetle, so that the outline is broken up.; Give the beetle a shape that belongs there, such as a leaf on a cloth full of leaves.; Use a place that people look at every day and expect to know.
 - **s1 (8 min)**  
-  *Parent does:* Read the problem together. Talk about what makes a thing easy to find: its colour, its outline and its place. Ask your child to plan three beetle designs, by telling them or sketching, and pick the best hiding place.  
-  *Parent says:* A hunter finds a beetle by colour, outline and place. How can you make a beetle hard to find on a cloth or a wall? Tell me three ideas, or sketch them.  
-  *Child mode:* What makes a beetle hard to find? Plan three ideas.
-  - Ask: What are two tricks that an animal can use to be hard to find? (good: Look like the background.; Break up her outline with stripes.; Stay among things that look the same.)
+  *Parent does:* Your watchers will sit on a chair and look for the beetle. What helps a person find a small thing? Think of colour, outline, size, movement and place. Then go round the room and choose a cloth, a mat or another patterned thing for your beetle to sit on. Look at it closely: which colours are there, and do the lines go up and down or across? Sketch three beetles that could hide there, and choose one.  
+  *Parent says:* What could your beetle do about the outline?  
+  *Child mode:* Your watchers will sit on a chair and look for the beetle. What helps a person find a small thing? Think of colour, outline, size, movement and place. Then go round the room and choose a cloth, a mat or another patterned thing for your beetle to sit on. Look at it closely: which colours are there, and do the lines go up and down or across? Sketch three beetles that could hide there, and choose one.
+  - Ask: Which two tricks do animals use, to be hard to find? (good: They have the same colours as the place where they sit.; Their stripes or patches break up the outline.)
 - **s2 (17 min) · grown-up needed**  
-  *Parent does:* Make the beetle from paper. A grown-up cuts it out. Colour it. Put it in its place in the room, in plain view. Watchers sit at a fixed spot and look for it, up to 60 seconds each. Write the time each takes. Do the test with five watchers.  
-  *Parent says:* Make your beetle and put it in place. The watchers sit here and look. Press the stopwatch when they start. Stop it when they point to the beetle.  
-  *Child mode:* Make the beetle. Put it in place. Time each watcher.
-  - Note: Watchers must not see the hiding place being prepared. Use five new watchers for the second test, because the first five will remember where the beetle was.
+  *Parent does:* Draw your beetle on paper, 3 to 4 centimetres long, and colour the whole beetle. A grown-up cuts along the edge. Put the beetle in place while no watcher is in the room, and check from the chair that nothing covers any part. Now call the first watcher and start the stopwatch. Stop when they point at the beetle, or after 60 seconds. Write down the time, and test the others one by one. Then work out the average time.  
+  *Parent says:* There's a paper beetle in this room, and nothing is covering the beetle. Where?  
+  *Know this first:* An average tells you what each number would be if they were all made equal. Add up the numbers, and divide by how many there are. For 20, 30 and 40 seconds that's 90 divided by 3, which is 30 seconds.  
+  *Child mode:* Draw your beetle on paper, 3 to 4 centimetres long, and colour the whole beetle. A grown-up cuts along the edge. Put the beetle in place while no watcher is in the room, and check from the chair that nothing covers any part. Now call the first watcher and start the stopwatch. Stop when they point at the beetle, or after 60 seconds. Write down the time, and test the others one by one. Then work out the average time.
+  - Note: If somebody doesn't find the beetle within 60 seconds, write 60. Watchers who are finished shouldn't look at the beetle while the next one is searching, because that gives the place away.
 - **s3 (15 min) · grown-up needed**  
-  *Parent does:* Add up the times. Change one thing about the beetle or its place. Test again with five new watchers. Compare the two averages.  
-  *Parent says:* What was the average time? Change one thing. Then test again with new watchers. Did it get harder to find?  
-  *Child mode:* Change one thing. Test again with five new watchers.
-  - Note: Change only one thing at a time. If the second beetle is found faster, that is a result too, and tells you what does not work.
-### c2 · Draw a Two-Way Picture: half see a vase, half see faces (40 min)
-- **problem:** Draw a picture in black lines on white paper that people read in two ways. Ten people look at it. The best picture is the one where the readings split as close to five and five as possible.
-- **safety:** A grown-up cuts any paper with the scissors, if you want to make a frame.
-- **your turn:** Draw your picture and name the two readings you meant. Test it with ten people and write what each saw first. Count the split. If it is not close to five and five, change one thing and test with ten new people.
-- **constraints:** The picture must be drawn in black lines only, with no words and no colour.; The picture must fit inside a square 10 centimetres wide.; The picture must be able to be read as two different things.; You must test the picture with ten people who have not seen it before, and write what each person saw first.
-- **general:** Draw a duck that is also a rabbit, with a shape that can be a beak or two ears.; Draw a vase that is also two faces looking at each other.; Draw a cube made of lines that can point two ways.
-- **creative:** Draw a banana that is also a boat, with a curve that can be the fruit or the hull.; Draw a cloud that is also a sheep, with a curly outline that can be either.; Draw an eye that is also a leaf, with a pointed shape that suits both.
+  *Parent does:* What gave your beetle away? Ask the watchers how they found the beetle. Change one thing, for example the colour of the legs or the direction of the stripes, and test again. If you have the same watchers, move the beetle to another spot on the same cloth, because they remember the old one. Compare the two averages. Did it take longer this time?  
+  *Parent says:* What was the first thing that you noticed?  
+  *Child mode:* What gave your beetle away? Ask the watchers how they found the beetle. Change one thing, for example the colour of the legs or the direction of the stripes, and test again. If you have the same watchers, move the beetle to another spot on the same cloth, because they remember the old one. Compare the two averages. Did it take longer this time?
+  - Note: One change at a time is enough, or you won't know which one helped. If the new beetle is found faster, that's worth knowing too.
+### c2 · Draw a Two-Way Picture that splits people in half (40 min)
+- **problem:** Draw a picture in black lines that can be read as two different things. Ten people look at the picture and say what they see first. The best picture is one where about five people say one thing and about five say the other.
+- **safety:** There's nothing dangerous in this one. Ask a grown-up before a photo of your picture is sent to anybody.
+- **your turn:** Show your picture and name the two things it can be. How did people split? What did you change, and what happened to the split?
+- **constraints:** Use only black lines on white paper, with no words and no colours.; The picture fits into a square that is 10 centimetres wide.; You know which two things it can be before you test it.; Ask ten people who haven't seen it before, or as many as you can, and write down what each one sees first.
+- **general:** An animal whose beak could also be a pair of ears.; Two faces with something between them.; A box or a staircase drawn only with lines.
+- **creative:** A curve that could be a fruit or a boat.; A curly outline that could be a cloud or a sheep.; A pointed oval that could be an eye or a leaf or a fish.
 - **s1 (10 min)**  
-  *Parent does:* Read the problem together. Look at two-way pictures in a book, or at the cube drawing, the vase and faces drawing and the duck-rabbit drawing. Ask your child to sketch five ideas, each a shape that might be read two ways.  
-  *Parent says:* What can a curved line be? What can a pointed shape be? Sketch five shapes that could be two different things.  
-  *Child mode:* Look at two-way pictures. Then sketch five ideas.
-  - Ask: What makes a picture easy to read in only one way? (good: Too many clues for one reading.; A lot of detail that fits only one thing.; A very clear outline.)
+  *Parent does:* Start with single shapes. What could a long curve be? A banana, a smile, a boat? What could a circle be, or a pointed oval, or a wavy line? Draw each of these shapes and write down everything that it could be. Then look for two things on a list that could share one drawing, and sketch five ideas.  
+  *Parent says:* What else could this shape be?  
+  *Child mode:* Start with single shapes. What could a long curve be? A banana, a smile, a boat? What could a circle be, or a pointed oval, or a wavy line? Draw each of these shapes and write down everything that it could be. Then look for two things on a list that could share one drawing, and sketch five ideas.
+  - Ask: What makes a picture easy to read in only one way? (good: Too many details that fit only one of the two things.; Something like an eye or a wheel that gives it away.)
 - **s2 (20 min)**  
-  *Parent does:* Redraw the best sketch in black pen inside a 10 centimetre square. Write on the back the two readings you meant. Show it to ten people, one at a time, and ask what they see first. Make a tally of the readings.  
-  *Parent says:* Draw your best idea neatly in black. Show it to ten people. Ask each one: what is the first thing you see? Keep a tally.  
-  *Child mode:* Draw it neatly in black. Ask ten people what they see first.
-  - Note: Do not tell people what to look for. If people suggest a third reading, write it as other.
+  *Parent does:* Choose your best sketch. Draw a square 10 centimetres wide, and draw the picture neatly inside it with a black pen. On the back write the two things it can be. Now show it to ten people, one at a time, and ask: 'What's the first thing you see?' Make a mark for each answer. If somebody sees a third thing, write that down as well.  
+  *Parent says:* What's the first thing you see?  
+  *Child mode:* Choose your best sketch. Draw a square 10 centimetres wide, and draw the picture neatly inside it with a black pen. On the back write the two things it can be. Now show it to ten people, one at a time, and ask: 'What's the first thing you see?' Make a mark for each answer. If somebody sees a third thing, write that down as well.
+  - Note: Don't tell people that there are two things to find. Ask for the second only after they've given their first answer.
 - **s3 (10 min)**  
-  *Parent does:* Count the split. Is it close to five and five? Change one thing about the picture and test with ten new people. Compare the two splits.  
-  *Parent says:* How did the ten people split? Was it close to five and five? Change one thing, and ask ten new people. Is it closer?  
-  *Child mode:* Count the split. Change one thing. Test with ten new people.
-  - Note: A picture that splits nine and one has one strong reading. A split near five and five means both readings are about equally good. Change one thing at a time so you know what made the difference.
+  *Parent does:* How did people split? If nine saw the same thing, that reading is much stronger than the other. So take away a detail that fits only the strong one, or add something that helps the weak one. Change one thing, and ask people who haven't seen the picture yet. Is the split closer to half and half now?  
+  *Parent says:* Which detail gave it away?  
+  *Child mode:* How did people split? If nine saw the same thing, that reading is much stronger than the other. So take away a detail that fits only the strong one, or add something that helps the weak one. Change one thing, and ask people who haven't seen the picture yet. Is the split closer to half and half now?
+  - Note: If you can't find ten new people, ask five. A split of 3 and 2 is as close to half as five people can get.
 
 ## Worksheets
-### One Reading at a Time (core) (core, 16 questions)
-1. (mcq) A cube drawn with lines flips by itself, though the paper does not change. What is the best explanation?  
-   Options: The lines fit two readings, and the brain switches between them / The paper is moving a little / The eyes are tired of the lines  
-   **Answer:** The lines fit two readings, and the brain switches between them. *Why:* The same lines could be a cube pointing either way. The brain can show only one reading at a time, so it switches. The paper stays still, and tired eyes are not the main cause.
-2. (truefalse) A person can see both the vase and the two faces in the vase and faces drawing at the very same moment.  
-   **Answer:** False. *Why:* False. The brain shows one reading at a time. When the faces are the figure, the vase becomes the background, and when the vase is the figure, the faces are the background.
-3. (fill) Missing something large because your attention is on something else is called ____ blindness.  
-   **Answer:** ['inattentional']. *Why:* People who count passes in a video often miss a gorilla that walks across. Their eyes saw the gorilla, but their attention was on the passes.
-4. (match) Match each word to what it means.  
-   **Answer:** Figure → the thing the brain picks as being in front; Ground → the background the brain puts behind the figure; Expectation → what the brain thinks is likely before it looks; Camouflage → colours or shapes that make an animal hard to find. *Why:* These are four words for how the brain reads a scene. The first two describe how it splits a scene into a thing and a background.
-5. (sort) Sort these moments by what the brain is doing.  
-   **Answer:** not seeing the doubled 'the' in a familiar phrase → Using expectation; not noticing a gorilla while counting passes → Missing because of attention; seeing a triangle between three circles with slices missing → Grouping bits into a whole; seeing a constellation as a hunter → Grouping bits into a whole; being slow to find a second type of grain after finding the first → Using expectation; not seeing a swapped person while giving directions → Missing because of attention. *Why:* Expectation helps you read and search quickly, and hides what does not fit. Attention picks a few things to see in detail. Grouping joins separate bits into one whole.
-6. (write) Many people count only three F's in the sentence FINISHED FILES ARE THE RESULT OF YEARS OF SCIENTIFIC STUDY COMBINED WITH THE EXPERIENCE OF YEARS. There are six. Explain why, using the word 'expect'.  
-   **Answer:** When we read for meaning, the brain skips small common words such as 'of'. We expect those words, so we do not check them. The F's in 'of' were seen by the eyes, but not noticed.. *Why:* A strong answer says that the brain reads by guessing and skips short, familiar words, so some F's are not noticed.
-7. (mcq) In the Blink Tray, what made a big change hard to see?  
-   Options: A card hid the moment of change, so there was no movement to catch the eye / The things on the tray were too small / The watchers had their eyes shut  
-   **Answer:** A card hid the moment of change, so there was no movement to catch the eye. *Why:* When the change happens in plain sight, the movement catches the eye at once. When a card hides the moment, the brain has to compare two scenes, and it does that only for a few things at a time.
-8. (odd) Which one is the odd one out, and why? A cube drawing, a vase and faces drawing, a duck-rabbit drawing, a line measured with a ruler.  
-   **Answer:** a line measured with a ruler. *Why:* The first three can be read in two ways. A line measured with a ruler gives one answer, which is the point of using a ruler.
-9. (draw) Draw three black circles with a slice missing from each. Arrange them so that a triangle appears between them. Draw a dotted line where the brain adds the edge.  
-   **Answer:** Three circles at the corners of a triangle with the missing slices pointing to the middle, and dotted lines joining the slices where the triangle's edges are seen.. *Why:* The brain joins the circles into one shape and makes the edges that are not drawn.
-10. (label) Label the vase and faces drawing: the vase, a face, and the shared edge.  
-   **Answer:** ['the vase', 'a face', 'the shared edge']. *Why:* The vase and the faces share the same edge. Whichever the brain picks as the figure, the other becomes the background.
-11. (mcq) A photo of a face looks strange when its eyes and mouth are turned upside down, but only when the photo is upright. What does this suggest?  
-   Options: The brain reads an upright face as a whole and notices what is wrong / The brain cannot see upside-down photos / The eyes do not work upside down  
-   **Answer:** The brain reads an upright face as a whole and notices what is wrong. *Why:* An upright face is read all at once, so a wrong part stands out. An upside-down face is read part by part, and the wrong parts hide. The brain can see upside-down faces, but less well.
-12. (order) Put these in order: what happens when you read 'Paris in the the spring' aloud and do not notice the extra word.  
-   **Answer:** ["your eyes see 'the the'", 'your brain guesses what comes next', 'the repeat is not noticed', 'you read the phrase aloud as if it were normal']. *Why:* The eyes take in both words. The brain, expecting a familiar phrase, passes over the repeat, so you read it as normal.
-13. (truefalse) Seeing a face in a plug socket shows that a person's eyes are faulty.  
-   **Answer:** False. *Why:* False. The brain's face finder responds to any rough pattern of two eyes above a mouth. It is a useful habit, because missing a real face matters more than being fooled by a socket.
-14. (perspective) Two friends, the first person and the second person, talk about a video in which a person in a gorilla suit walks through a ball game while viewers count the passes.  
-   **Answer:** A strong answer agrees with the second person, because missing the gorilla comes from attention being used on the passes, not from carelessness. It can say that the first person is right that attention matters, and that if you were told to look for a gorilla, you would not miss the gorilla.. *Why:* Missing a large thing is normal when attention is elsewhere. People miss the gorilla because they are paying attention to the passes.
-15. (mcq) A tiger's stripes in tall dry grass help her hide. What is the best name for this trick?  
-   Options: Making a loud noise / Looking bigger / Breaking up her outline  
-   **Answer:** Breaking up her outline. *Why:* Dark and light stripes cut across the edge of the tiger's body, so the brain does not read the outline as one animal. The stripes do not make her bigger or noisier.
-16. (fill) A mental picture of what you are looking for is called a search ____.  
-   **Answer:** ['image']. *Why:* A search image helps you find the thing you are looking for, and it hides things that do not match.
-### Worlds, Faces and Hiding (stretch) (stretch, 16 questions)
-1. (mcq) Why does the brain show only one reading of an ambiguous picture?  
-   Options: The eyes can only see half of a picture / A body must act on one reading at a time / The paper only has one meaning  
-   **Answer:** A body must act on one reading at a time. *Why:* You cannot reach for a cube that is both near and far. The brain picks the likeliest reading so the body can act. The eyes can see the whole picture, and the picture has two readings.
-2. (mcq) A bird has eaten green caterpillars for a week. What is she most likely to do next?  
-   Options: Find every kind of caterpillar equally well / Miss a brown caterpillar right next to her beak / Stop looking for food  
-   **Answer:** Miss a brown caterpillar right next to her beak. *Why:* A search image for green caterpillars helps the bird find them fast, and makes brown ones easier to miss. Searching for one kind of thing tends to hide others.
-3. (match) Match each idea to the example that shows it.  
-   **Answer:** Colour constancy → a white shirt looks white in sunlight and under a lamp; Inverted face effect → a friend's photo is harder to recognise upside down; Change blindness → a big change goes unseen when a flash hides it; Umwelt → a tick's world is the smell of sweat and the warmth of a body. *Why:* Each idea describes a way in which seeing is built by the brain, or by the body of the animal doing the seeing.
-4. (sort) Sort these by which animal's world they belong to.  
-   **Answer:** a strong cloud of smell from a plate of food → Dog; ultraviolet stripes on a flower → Honeybee; the heat of a warm mouse in the dark → Pit viper; fewer colours than a person sees → Dog; red looks very dark → Honeybee; pits on the face that sense warmth → Pit viper. *Why:* Each kind of animal senses part of the world. A dog's world is rich in smell, a bee's in ultraviolet, and a pit viper's in heat.
-5. (truefalse) If a photo looks blue and black to one person and white and gold to another, the photo must have two different sets of colours.  
-   **Answer:** False. *Why:* False. The photo has one set of colours. The brain removes the colour of the light it expects, and people who expect different light see different colours.
-6. (write) Two people look at the same photo of a dress. One sees blue and black, the other sees white and gold. Give the best idea of why, using the word 'light'.  
-   **Answer:** The photo does not make it clear what light the dress is in. The brain takes away the colour of the light it expects. If one person expects shade and another expects lamp light, they take away different colours and see different dresses.. *Why:* A strong answer says that the brain guesses the colour of the light and removes it, and that people may guess differently. It also says that scientists still argue about why people guess differently.
-7. (draw) Draw a tick on a leaf. Show with clouds, arrows or colour what is in the tick's world, and leave the rest of the page blank.  
-   **Answer:** A tick on a leaf with small clouds of sweat smell and heat lines coming from an animal, and little else.. *Why:* A tick's world is mostly the smell of sweat and the warmth of a body. The rest of the world that we see is not part of it.
-8. (order) Put these in order: how the Thatcher effect shows itself.  
-   **Answer:** ['you look at the changed face upright', 'the changed face looks horrible upright', 'you turn the changed face upside down', 'the face looks almost normal']. *Why:* Upright, the brain reads the face as a whole and notices the wrong parts. Upside down, it reads part by part and the wrong parts do not stand out.
-9. (odd) Which one is the odd one out, and why? A tiger in tall grass, a nightjar on the ground, a leaf insect on a bush, a bright red poison frog.  
-   **Answer:** a bright red poison frog. *Why:* The tiger, the nightjar and the leaf insect all hide from the brain of a hunter. A bright poison frog stands out on purpose, to warn hunters away.
-10. (perspective) Two friends, the first person and the second person, talk about seeing faces in clouds and sockets.  
-   **Answer:** A strong answer may agree with the second person, because the face finder responds to a rough pattern so as not to miss real faces. It can say that the first person is right that the face in a cloud is not really there, and that this is a false alarm.. *Why:* The same habit finds friends in a crowd and faces in sockets. Scientists treat it as a useful rule that sometimes gives false alarms.
-11. (mcq) Ten people look at a drawing. Seven see a vase first and three see faces first. Another drawing splits five and five. Which drawing is the better two-way picture?  
-   Options: The one that splits five and five / The one that splits seven and three / They are the same  
-   **Answer:** The one that splits five and five. *Why:* A two-way picture is best when both readings are about equally strong. A five and five split shows that both readings are equally easy to find.
-12. (mcq) If the card that hides the moment of change is taken away, watchers see the change at once. What does this show?  
-   Options: The watchers were not paying attention before / The card made the change bigger / The brain notices movement without needing to compare two scenes  
-   **Answer:** The brain notices movement without needing to compare two scenes. *Why:* A change that happens in plain sight comes with movement, which draws attention at once. The card removes that movement, so the brain has to compare two scenes.
-13. (label) Label the ghost triangle drawing: a circle with a slice missing, the edge that is not drawn, and the triangle you see.  
-   **Answer:** ['a circle with a slice missing', 'the edge that is not drawn', 'the triangle you see']. *Why:* The brain joins the three circles into one shape and makes edges that are not on the paper.
-14. (truefalse) If a person tries hard enough, they can notice everything in a scene.  
-   **Answer:** False. *Why:* False. Attention is limited. Looking hard at one thing means noticing less about others. You can choose what to look for, but you cannot see it all in detail at once.
-15. (write) A forest guard with sharp eyes looked at a bush for a minute and did not find a leaf insect. Explain why, using the words 'search image'.  
-   **Answer:** He was looking for a bug sitting on a leaf, and that was his search image. The leaf insect looks like a leaf, so she did not match the search image. His eyes saw her, but his brain did not notice her.. *Why:* A strong answer says that the search image helped him find bugs on leaves but made him pass an insect shaped like a leaf.
-16. (mcq) Why do stripes across the edge of a body help an animal hide?  
-   Options: They break the outline, so the brain does not read the shape as one animal / They make the animal invisible to the eye / They make the animal look bigger  
-   **Answer:** They break the outline, so the brain does not read the shape as one animal. *Why:* The eye still receives the light from the animal. But stripes that run across the edge cut the outline into pieces, which the brain joins to the background instead of to each other.
-### Test It and Argue It (challenge) (challenge, 15 questions)
-1. (write) Plan a fair test of whether a small change in a scene is noticed more slowly than a big one when a card hides the moment of change. Say what you will change, what you will keep the same, and what you will measure.  
-   **Answer:** Change which thing changes: a big red cup or a small button. Keep the tray, the card, the timing, the watchers and the number of items the same. Measure how many blinks it takes a watcher to say what changed. Use more than one watcher.. *Why:* A strong answer changes one thing, keeps the rest the same, and counts something. It uses several watchers because one watcher can be lucky.
-2. (mcq) Three watchers took 4, 9 and 5 blinks to find a change. What is the best way to report this?  
-   Options: Say only the smallest number, 4 / Say only the largest number, 9 / Say all three numbers and the average of 6  
-   **Answer:** Say all three numbers and the average of 6. *Why:* Reporting all the numbers and the average shows the whole result and how much it varies. Choosing only the smallest or largest number gives a false picture.
-3. (perspective) Two students, the first person and the second person, talk about what seeing is.  
-   **Answer:** A strong answer agrees with the second person, because the cube flipped though the lines did not change, a big change went unseen, and F's were missed because of expectation. It can say that the first person is right that the eye does catch light like a camera does, and that most guesses are good.. *Why:* The eye does catch light, but the brain builds the seeing from it. Seeing is usually right because the brain's guesses are good, and wrong in the cases we tested.
-4. (mcq) When you cover one circle of the ghost triangle, the triangle disappears. What does this show?  
-   Options: The triangle was drawn in invisible ink / The covered circle was the triangle / The brain needs all three circles to complete the shape  
-   **Answer:** The brain needs all three circles to complete the shape. *Why:* The triangle is made by the brain from the three circles. Remove one circle, and there is nothing to complete. The triangle was never drawn on the paper.
-5. (fill) The brain's choice of what is the thing in front, and what is the background behind it, is called figure and ____.  
-   **Answer:** ['ground']. *Why:* In the vase and faces drawing, the vase can be the figure and the faces the ground, or the other way round.
-6. (sort) Sort each result into the idea it supports.  
-   **Answer:** the cube drawing flipped though the lines never changed → Seeing is a best guess; a gorilla in a video was missed by half the viewers → Attention is limited; a bee sees stripes on a flower that looks plain to us → Different bodies sense different worlds; a leaf insect was passed by a sharp-eyed guard → Seeing is a best guess; a change was seen only after many blinks → Attention is limited; a pit viper senses the heat of a warm mouse → Different bodies sense different worlds. *Why:* Each result shows one idea. The brain guesses and picks one reading. Attention picks a few things to see in detail. And each kind of body senses only part of the world.
-7. (write) Why must a body pick one reading of what it sees, instead of keeping both? Give one example from an animal.  
-   **Answer:** A body must act, and it can only do one thing at once. An animal cannot jump towards a branch that is both near and far. So the brain picks the likeliest reading and acts on it. A bird reads a shape in the grass as a worm, and pecks.. *Why:* A strong answer says that action needs one reading, and gives an example in which keeping two would not work.
-8. (draw) Draw a shape that can be read as two different things. Label the two readings.  
-   **Answer:** A shape such as a curved line that can be a banana or a boat, with both readings labelled.. *Why:* A shape that fits two readings equally well is read as one at a time, which is what makes a two-way picture.
-9. (mcq) In the Blot Gallery, six of eight people saw an animal in one blot. Can you say that all people see animals in blots?  
-   Options: No, because eight people are too few and two saw something else / Yes, because most people saw an animal / Yes, because blots are always animals  
-   **Answer:** No, because eight people are too few and two saw something else. *Why:* Eight people is a small group, and the answers vary. We can say that animals were the most common answer in our group. We cannot say what all people see.
-10. (truefalse) If everyone calls a colour red, then everyone must have the same experience of red.  
-   **Answer:** False. *Why:* False. Everyone learns to call that colour red, so they all say red. But nobody can step inside another person to compare what red is like. We can compare what people say and what their nerves do, but not the experience itself.
-11. (perspective) Two children, Devi and the first person, talk about the minute they waited.  
-   **Answer:** A strong answer says that both are right in different ways. The clock minute is the same for everyone, as Devi says. The felt minute changes with attention, as the first person says. The word minute is used for two different things.. *Why:* A clock measures time. The brain's sense of time is built from attention and an inner clock, and can stretch or shrink.
-12. (mcq) Why is it better to ask many watchers than one?  
-   Options: Many watchers make the change bigger / One watcher cannot see the tray / One watcher can be lucky or unlucky, and many show the usual result  
-   **Answer:** One watcher can be lucky or unlucky, and many show the usual result. *Why:* One try can be a fluke. Results from many people show the pattern that most people share, and how much it varies.
-13. (match) Match each hiding trick to the animal that uses the trick.  
-   **Answer:** Looking like a leaf, with veins and bite marks → a leaf insect; Looking like a dead leaf when the wings are folded → a leaf butterfly; Stripes that break up the outline in tall grass → a tiger; Looking like a twig, and holding still → a stick insect. *Why:* Each animal hides by matching what a hunter expects to see, or by breaking up the outline so the brain does not read it as an animal.
-14. (write) Describe a time when two people read the same thing in two different ways. What clues did each one use?  
-   **Answer:** For example, two friends read a message that says 'fine' and one thinks the writer is happy while the other thinks the writer is upset. One used the word alone, and one used how the writer usually writes. Both read the same words with different clues.. *Why:* A strong answer names a real situation and says what clue each person used, showing that a reading depends on clues and expectation.
-15. (mcq) A student wants to know whether upside-down faces are harder to read. Which plan is best?  
-   Options: Ask one friend which she prefers / Show faces upside down only / Show the same faces upright and upside down to several people and score each  
-   **Answer:** Show the same faces upright and upside down to several people and score each. *Why:* A fair plan changes only the direction of the faces, uses the same faces and gives the same task to several people. To compare, you need both upright and upside-down faces.
+### One reading at a time (core) (core, 16 questions)
+1. (mcq) A cube drawn with lines flips while you look at it, and the paper doesn't change. What is the best explanation?  
+   Options: The lines fit two cubes, and the brain goes from one to the other / The paper moves a little / The lines get longer and shorter  
+   **Answer:** The lines fit two cubes, and the brain goes from one to the other. *Why:* The same lines fit a box seen from above and a box seen from below. Your brain shows you one of them at a time.
+2. (truefalse) You can see the vase and the two faces at the very same moment.  
+   **Answer:** False. *Why:* False. Your brain gives the edge either to the vase or to the faces. Whichever gets it is the figure in front, and the other becomes the background.
+3. (fill) Missing something big because your attention is on something else is called ____ blindness.  
+   **Answer:** ['inattentional']. *Why:* 'Inattentional' means 'without attention'. People who count passes in a video often miss the gorilla in this way.
+4. (match) Match each word with what it means.  
+   **Answer:** Figure → the thing that your brain puts in front; Ground → what your brain turns into background; Expectation → what the brain thinks is coming, before it has checked; Camouflage → colours, patterns or shapes that make an animal hard to find. *Why:* Figure and ground are the two parts that your brain makes out of a picture. Expectation is what it brings along itself, and camouflage is how an animal fools it.
+5. (sort) What is the brain doing in each of these? Sort them.  
+   **Answer:** You don't notice the second 'the' in 'Paris in the the spring' → Using expectation; You count passes and don't notice a gorilla → Missing something without attention; You see a triangle between three circles with slices missing → Joining bits into a whole; You see a figure in a group of stars → Joining bits into a whole; You pass your key because it has lost its red ring → Using expectation; You're on the phone and don't notice a red light → Missing something without attention. *Why:* Expectation makes you quick and hides what doesn't fit. Attention is for a few things only. And the brain joins separate bits into one whole.
+6. (write) There are six F's in this sentence: FINISHED FILES ARE THE RESULT OF YEARS OF SCIENTIFIC STUDY COMBINED WITH THE EXPERIENCE OF YEARS. Many people find only three. Explain why, and use the word 'expect'.  
+   **Answer:** Three of the F's are in the word OF. We expect short words like OF, so our eyes jump over them or the brain doesn't check them, and we don't notice those F's.. *Why:* A good answer says which F's are missed and that the brain guesses short, common words instead of checking them.
+7. (mcq) In the Blink Tray, why was it hard to notice that something came and went?  
+   Options: The card hid the movement, so there was nothing to catch the attention / The things on the tray were too small / The watchers had their eyes closed  
+   **Answer:** The card hid the movement, so there was nothing to catch the attention. *Why:* When you see something move, your attention goes there. When the card hides the moment, you have to compare the tray with how it was before.
+8. (odd) Which one is the odd one out, and why? The cube drawn with lines, the vase and faces, the duck and rabbit, a photo of a red ball.  
+   **Answer:** a photo of a red ball. *Why:* The first three can each be read in two ways. Nearly everybody sees a ball in a photo of a ball.
+9. (draw) Draw three black circles with a slice missing from each, so that a white triangle seems to lie on them. Then draw dotted lines where your brain adds the sides.  
+   **Answer:** Three circles at the corners of a triangle, with the slices pointing to the middle. The dotted lines run from slice to slice.. *Why:* The circles are on the paper. The sides of the triangle are not, until you draw the dotted lines.
+10. (label) Look at the picture of the vase and the faces. Write the right words beside 1, 2 and 3: a face, the vase, the edge they share.  
+   **Answer:** ['1: the vase', '2: a face', '3: the edge they share']. *Why:* One line is the edge of the vase and also the side of a face. Whichever your brain picks as the figure, the other one becomes the background.
+11. (mcq) Somebody turns the eyes and the mouth in a photo of a face upside down. Most people find the face very strange the right way up, and much less strange when the photo is upside down. What does this tell us?  
+   Options: The brain reads a face as a whole when it's the right way up / The brain can't see upside-down photos / Eyes don't work when a photo is upside down  
+   **Answer:** The brain reads a face as a whole when it's the right way up. *Why:* The right way up, all the parts are read together, and a wrong part stands out. Upside down, the brain looks at the parts one by one.
+12. (order) Somebody reads 'Paris in the the spring' aloud and doesn't notice the extra word. Put the steps in order.  
+   **Answer:** ["Their eyes come to 'Paris in the'", "The brain is already waiting for 'spring'", "The second 'the' isn't checked", "They say 'Paris in the spring'"]. *Why:* The guess comes before the eyes have reached the end of the line. That's why the extra word can get lost.
+13. (truefalse) If you see a face in the front of a scooter, there's something wrong with your eyes.  
+   **Answer:** False. *Why:* False. Nearly everybody sees such faces. The brain says 'face' for any rough pattern of two eyes above a mouth, so that it won't miss a real one.
+14. (perspective) Kabir and Meera talk about the video in which a person in a gorilla suit walks through a ball game while people count the passes.  
+   **Answer:** Most of it fits with Meera: the people counted well, and their attention was on the white shirts, so hardly any was left for the gorilla. Kabir is right that it has to do with attention, and somebody who was told to look for a gorilla would see one.. *Why:* About half of the people who counted missed the gorilla. They weren't careless.
+15. (mcq) A tiger's stripes help her to hide in tall dry grass. What do they do?  
+   Options: They make her look bigger / They keep her cool / They break up her outline  
+   **Answer:** They break up her outline. *Why:* The dark stripes look like shadows and the light ones like grass, so a brain doesn't join them into one tiger.
+16. (fill) The picture in your mind of what you're looking for is called a search ____.  
+   **Answer:** ['image']. *Why:* A search image helps you find things that match it, and you pass things that don't.
+### Worlds, faces and hiding (stretch) (stretch, 16 questions)
+1. (mcq) Your brain shows you one reading of a picture and not both. What could be the reason?  
+   Options: Each eye can see only half of a picture / Your body can act on only one reading at a time / A picture can have only one meaning  
+   **Answer:** Your body can act on only one reading at a time. *Why:* You can't reach for a near ball and a far ball at once. So it makes sense that the brain settles on one reading.
+2. (mcq) A bird has been eating green caterpillars all week. What may happen now?  
+   Options: She finds all kinds of caterpillars equally well / She passes a brown caterpillar who is close to her / She stops eating  
+   **Answer:** She passes a brown caterpillar who is close to her. *Why:* If she has a search image, it's for a green caterpillar. Then a brown one doesn't match, even close by.
+3. (match) Match each name with the example.  
+   **Answer:** Colour constancy → a white shirt looks white in the shade and under a yellow bulb; Inverted face effect → it takes longer to know your cousin in an upside-down photo; Change blindness → a clock disappears while the screen is grey, and nobody notices; Umwelt → nearly all there is for a tick is a smell, warmth and skin. *Why:* The flashcards explain each of these names, if you'd like to look at them again.
+4. (sort) Who notices this? Sort each one under the right animal.  
+   **Answer:** the smell of somebody who walked past long ago → Dog; a pattern in ultraviolet light on a flower → Honeybee; the warmth of a mouse in the dark → Pit viper; red and green look much alike → Dog; red looks very dark → Honeybee; pits on the face feel the warmth → Pit viper. *Why:* Each of them senses only a part of the world. A bee doesn't know about the mouse, and the pit viper doesn't know about the pattern on the flower.
+5. (truefalse) One person sees a photo of a dress as blue and black, and another sees the same photo as white and gold. So the photo must have been changed in between.  
+   **Answer:** False. *Why:* False. It's the same photo with the same colours. The two brains probably make different guesses about the light in it.
+6. (write) Two people look at the same photo of a dress. One sees blue and black, and the other sees white and gold. Explain how that can happen, and use the word 'light'.  
+   **Answer:** The photo doesn't show clearly what light the dress is in. Each brain guesses the colour of the light and takes it away. If one person's brain guesses bluish shade and the other's guesses yellowish light, they take away different colours, and different ones are left.. *Why:* A good answer says that the brain takes the colour of the light away, and that two brains can guess differently. Why they do isn't known for certain.
+7. (draw) Draw a tick on a leaf, and then draw only what is in the tick's world. Leave the rest of the page empty.  
+   **Answer:** A tick on a leaf, a smell coming from an animal with fur, and the animal's warmth. Not much else.. *Why:* The sky, the flowers and the birdsong are there, but not for the tick that Uexküll wrote about.
+8. (order) Put the steps in order: how a white shirt stays white for you under a yellow bulb.  
+   **Answer:** ['Yellowish light comes from the shirt into your eye', 'The brain works out that the light in the room is yellowish', 'The brain takes the yellow away', 'You see a white shirt']. *Why:* This is called colour constancy. You never notice the steps, only the white shirt at the end.
+9. (odd) Which one is the odd one out, and why? A tiger in tall dry grass, a nightjar among dry leaves, a leaf insect on a bush, a bright red poison frog.  
+   **Answer:** a bright red poison frog. *Why:* The first three are hard to find. A poison frog's bright colour is easy to notice, and it warns others not to eat the frog.
+10. (perspective) Ayaan and Nila talk about seeing faces in clouds and scooters.  
+   **Answer:** You can agree with Nila, because a brain that says 'face' very easily hardly ever misses a real one. Ayaan is right too: there really is no face in the cloud.. *Why:* Both are right about something. It's a false alarm, and it's the price for a face finder that misses very little.
+11. (mcq) Ten people look at a picture. Seven see a vase first, and three see faces. Another picture splits five and five. Which is the better two-way picture?  
+   Options: The one that splits five and five / The one that splits seven and three / They're equally good  
+   **Answer:** The one that splits five and five. *Why:* In a good two-way picture both readings are about equally easy to see, so people split in half.
+12. (mcq) In the Blink Tray, people see at once that the cup goes when there's no card. What does this part of the test show?  
+   Options: The people were bored with the card / The card makes the cup smaller / The cup is easy to notice when people can see it move  
+   **Answer:** The cup is easy to notice when people can see it move. *Why:* So it isn't the cup that makes the test hard. It's the card, which hides the movement.
+13. (label) Look at the picture of the three circles. Write the right words beside 1, 2 and 3: the triangle that you see, a circle with a slice missing, a side that nobody has drawn.  
+   **Answer:** ['1: a circle with a slice missing', '2: a side that nobody has drawn', '3: the triangle that you see']. *Why:* Only the black shapes are on the paper. Your brain adds the sides and the triangle.
+14. (truefalse) If you try hard enough, you can notice everything that's in front of you.  
+   **Answer:** False. *Why:* False. When you give more attention to one thing, less is left for the others.
+15. (write) In the story, Thatha has sharp eyes and looks at the guava bush for a whole minute. Why doesn't he find the leaf insect? Use the words 'search image'.  
+   **Answer:** His search image was a bug with legs, sitting on a leaf. The leaf insect looks like a leaf, so she didn't match it. His eyes came to her again and again, and he took her for a leaf each time.. *Why:* A good answer says what he had in mind, and why the leaf insect didn't match.
+16. (mcq) Why does it help an animal to hide if stripes run right over the edge of the body?  
+   Options: The brain joins the stripes to the background and doesn't find the outline / The eye can't see stripes / The animal looks bigger  
+   **Answer:** The brain joins the stripes to the background and doesn't find the outline. *Why:* The light from the stripes does reach the eye. But the pieces don't add up to an animal any more.
+### Test it and talk about it (challenge) (challenge, 15 questions)
+1. (write) You want to find out whether people notice a small change later than a big one when a card hides the moment. Plan a fair test. What do you change, what do you keep the same, and what do you count?  
+   **Answer:** Change: which thing comes and goes, a big one or a small one. Keep the same: the tray, the number of things, the card, the seconds and the words you say. Count: the blinks until the person notices. Test several people, and let half of them start with the small thing.. *Why:* A good plan changes one thing, keeps the rest the same, counts something, and uses more than one person.
+2. (mcq) Three watchers needed 4, 9 and 5 blinks. What is the best way to tell others about it?  
+   Options: Say only 4, the smallest number / Say only 9, the biggest number / Say all three numbers, and that the average is 6  
+   **Answer:** Say all three numbers, and that the average is 6. *Why:* 4 + 9 + 5 = 18, and 18 divided by 3 is 6. With all three numbers, others can also see how different the people were.
+3. (perspective) Ishaan and Tenzin talk about what seeing is.  
+   **Answer:** Most of it fits with Tenzin: the cube flips though the drawing stays the same, people look at a tray and miss a change, and they miss F's that are printed in front of them. Ishaan is right that it starts with light making a picture in the eye, and that we usually see what's really there.. *Why:* Light in the eye is the beginning, and the brain does the rest. Its guesses are good most of the time, and that's why it feels like a photo.
+4. (mcq) When you cover one of the three circles with your hand, most people stop seeing the triangle. Why?  
+   Options: The triangle was drawn on the circle / The hand makes the paper darker / The brain needs all three corners to read it as a triangle  
+   **Answer:** The brain needs all three corners to read it as a triangle. *Why:* With only two corners left, a triangle no longer explains what's there.
+5. (fill) The thing that your brain puts in front is called the figure, and the background is called the ____.  
+   **Answer:** ['ground']. *Why:* In the vase picture the vase can be the figure and the faces the ground. Then it changes, and the faces are the figure.
+6. (sort) What does each result show? Sort them.  
+   **Answer:** a cube flips though nobody has changed the drawing → The brain makes a best guess; half of the people miss a gorilla in a video → Attention is limited; a bee sees a pattern on a flower that is plain for us → Other bodies sense other worlds; a rope on a dark path is taken for a snake → The brain makes a best guess; you don't hear your name while you read → Attention is limited; a pit viper feels the warmth of a mouse in the dark → Other bodies sense other worlds. *Why:* There's some guessing in all of them, but each one shows one of the three ideas best.
+7. (write) Why might it be a bad idea for an animal to see two readings at the same time? Give an example.  
+   **Answer:** An animal has to act, and can do only one thing at a time. A monkey who jumps to a branch has to settle on how far away the branch is. If the monkey saw a near branch and a far branch at once, there'd be no right way to jump.. *Why:* A good answer says that a body has to do one thing, and gives an example in which two readings would get in the way.
+8. (draw) Draw one shape that can be two different things, and write down both.  
+   **Answer:** For example a curve that can be a banana or a boat, with both words beside it.. *Why:* If both fit about equally well, people will split when you ask them what they see first.
+9. (mcq) In the Blot Gallery six of eight people saw an animal in one blot. Can you say that everybody sees animals in blots?  
+   Options: No, you can only say what these eight people saw in this blot / Yes, because most of them saw an animal / Yes, because blots always look like animals  
+   **Answer:** No, you can only say what these eight people saw in this blot. *Why:* Two of the eight already saw something else. And eight people are too few to speak for everybody.
+10. (truefalse) Everybody calls a ripe tomato red. So red must look the same to everybody.  
+   **Answer:** False. *Why:* False. Everybody has learnt to call that colour red, whatever it looks like to them. It may well be the same for most of us, but nobody can look into another person's head to check.
+11. (perspective) Devi and Farhan talk about a minute that they had to wait.  
+   **Answer:** Both are right, because they use the word 'minute' for two things. Devi means the minute on the clock, which is the same for everybody. Farhan means how long it feels, and that seems to depend on how much attention you give to the time.. *Why:* A clock counts seconds. What a minute feels like comes from the brain.
+12. (mcq) Why is it better to test several people than only one?  
+   Options: Then the change gets bigger / One person can't see the tray / One person might be unusual, and with several you see what often happens  
+   **Answer:** One person might be unusual, and with several you see what often happens. *Why:* One person may be very quick or very slow, or just lucky. With several people you also find out how different they are.
+13. (match) Who hides like this? Match them.  
+   **Answer:** looks like a green leaf, with lines like veins → a leaf insect; looks like a dry leaf when the wings are folded → an orange oakleaf butterfly; has stripes that break up the outline in tall grass → a tiger; holds still and looks like a twig → a stick insect. *Why:* The tiger breaks up her outline. The other three look like something that a hunter isn't looking for.
+14. (write) Tell about a time when two people understood the same thing in two different ways. What clue did each of them go by?  
+   **Answer:** For example: a friend wrote 'fine'. One of us thought that she was happy, because that's what the word means. The other one thought that she was upset, because she usually writes much more.. *Why:* A good answer tells what really happened and names a clue for each person.
+15. (mcq) You want to know whether faces are harder to recognise upside down. Which plan is best?  
+   Options: Ask one friend what they think / Show people only upside-down faces / Show several people faces both ways, and measure how long they need each time  
+   **Answer:** Show several people faces both ways, and measure how long they need each time. *Why:* To compare, you need both ways. And with several people you don't depend on one who may be unusual.
 
 ## Videos
-- **selective attention test** (Daniel Simons, 2 min) id `vJG698U2Mvo`: To try the counting test yourself, and see how easy it is to miss something large when your attention is elsewhere. *Check:* Id confirmed with YouTube (title and channel match). A parent should preview it first.
-- **How the brain turns lines into a cube: ambiguous pictures** (to be found, 5 min) id `RGCTLvGPs-Y`: To see the Necker cube, the vase and faces, and the duck-rabbit explained, with the brain choosing one reading at a time. *Check:* Found by YouTube search: "What is the Necker Cube, Who Discovered it, and Why is it Important? by Contact Lens King". Title checked automatically; a parent may still preview it.
-- **Camouflage: Animal Hide & Seek** (SciShow Kids, 4 min) id `YOIRci0CKzg`: To see leaf insects, nightjars and other animals that disappear against their backgrounds, and how they do it. *Check:* Id confirmed with YouTube (title and channel match). A parent should preview it first.
+- **selective attention test** (Daniel Simons, 2 min) id `vJG698U2Mvo`: Try the counting test yourself, before anybody tells you what happens in it. *Check:* Id confirmed with YouTube (title and channel match). A parent should preview it first.
+- **How the brain turns lines into a cube: ambiguous pictures** (Contact Lens King, 5 min) id `RGCTLvGPs-Y`: The cube, the vase and the duck-rabbit once more, this time moving. *Check:* Found by YouTube search: "What is the Necker Cube, Who Discovered it, and Why is it Important? by Contact Lens King". Title checked automatically; a parent may still preview it.
+- **Camouflage: Animal Hide & Seek** (SciShow Kids, 4 min) id `YOIRci0CKzg`: Animals who are hard to find, and how they do it. *Check:* Id confirmed with YouTube (title and channel match). A parent should preview it first.
 
 ## Quiz
-1. (mcq) A drawing that can be read as a vase or as two faces is called what?  
+1. (mcq) What do we call a drawing that can be read as a vase or as two faces?  
    Options: A mirror image / A shadow / An ambiguous picture  
-   **Answer:** An ambiguous picture. *Why:* Ambiguous means able to mean two things equally well. The brain shows one reading at a time and switches between them.
-2. (mcq) When you see the two faces in the vase and faces drawing, what does the vase become?  
-   Options: The background behind the faces / A bigger vase / Part of the faces  
-   **Answer:** The background behind the faces. *Why:* The brain picks one part as the figure in front. The other part becomes the ground behind it. The paper has not changed.
-3. (mcq) A driver on a phone looks straight at a red light and does not see it. What is the best explanation?  
-   Options: The light is too dim for any eye / The driver's attention is on the call, so the light is not noticed / The driver's eyes were closed  
-   **Answer:** The driver's attention is on the call, so the light is not noticed. *Why:* Looking at something does not mean noticing it. Detailed seeing needs attention, and attention was on the call.
-4. (mcq) A card is held over a tray for a second, and a big thing on the tray changes. Why might a watcher miss it?  
-   Options: The change was too small to see / There is no movement to catch the eye, and the brain does not compare the two scenes / The watcher was not looking at the tray  
-   **Answer:** There is no movement to catch the eye, and the brain does not compare the two scenes. *Why:* In plain sight, a change brings movement, which draws attention at once. When something hides the moment, the brain has to compare before and after, and often does not.
+   **Answer:** An ambiguous picture. *Why:* Ambiguous means that something fits more than one reading. Your brain shows you one of them at a time.
+2. (mcq) When you see the two faces in the vase and faces picture, what has the vase become for you?  
+   Options: The background between the faces / A bigger vase / A part of the faces  
+   **Answer:** The background between the faces. *Why:* Your brain puts one part in front, as the figure, and the rest becomes the ground behind it. The paper hasn't changed.
+3. (mcq) A driver who is talking on the phone looks straight at a red light and doesn't notice it. What is the best explanation?  
+   Options: The light isn't bright enough / The driver's attention is on the call / The driver's eyes are closed  
+   **Answer:** The driver's attention is on the call. *Why:* Light from the lamp goes into the driver's eyes. But without attention, even something bright and important can go unseen.
+4. (mcq) You look away for a moment, and somebody takes a big cup off the table. Why might you not notice?  
+   Options: The cup was too small to see / You didn't see anything move, and your brain kept few details to compare / Cups are hard to see  
+   **Answer:** You didn't see anything move, and your brain kept few details to compare. *Why:* Movement would have pulled your attention to the cup. Without it you'd have to compare the table with how it was before.
 5. (mcq) Why do many people miss the extra word in 'Paris in the the spring'?  
-   Options: The extra word is written in light ink / The eyes cannot read two words that are the same / The brain expects the familiar phrase and passes over the repeat  
-   **Answer:** The brain expects the familiar phrase and passes over the repeat. *Why:* The brain reads familiar phrases by guessing what is next. It saw 'the' and expected 'spring', so the repeat was not noticed.
-6. (mcq) A person looks for a missing key and keeps passing it. What may be happening?  
-   Options: The key is invisible / Their search image does not match how the key looks now / Keys cannot be found by looking  
-   **Answer:** Their search image does not match how the key looks now. *Why:* A search image helps you find what you picture, and hides what does not match. If the key looks different from the picture in your mind, you may pass it.
-7. (mcq) Three circles with a slice missing each are placed so that a triangle appears. Where are the triangle's edges?  
-   Options: Drawn in very thin lines / In the white paper / The brain makes them, and they are not drawn  
-   **Answer:** The brain makes them, and they are not drawn. *Why:* The brain joins the three circles into one shape and supplies the missing edges. Nerve cells have been found that respond to such edges as if they were real.
-8. (mcq) A photo of a person is harder to recognise when it is upside down. What does this suggest?  
-   Options: The person's face changes when it is upside down / The brain has a special way of reading upright faces / Photos cannot be turned  
-   **Answer:** The brain has a special way of reading upright faces. *Why:* Faces are harder to recognise upside down than other objects are. This suggests that the brain reads upright faces all at once, in a special way.
-9. (mcq) A bee sees dark stripes on a flower that looks plain to you. What is the best explanation?  
-   Options: The bee is imagining the stripes / The stripes are in ultraviolet light, which bees can see and we cannot / The flower changes when a bee comes  
-   **Answer:** The stripes are in ultraviolet light, which bees can see and we cannot. *Why:* Many flowers have ultraviolet patterns that guide bees to the nectar. Our eyes cannot sense ultraviolet light, so the flower looks plain to us.
-10. (mcq) A moth with a pattern that runs across the edge of her wings is found less often by birds. Why?  
-   Options: The pattern breaks up the outline, so the brain does not read the shape as a moth / The moth is smaller / Birds cannot see patterns  
-   **Answer:** The pattern breaks up the outline, so the brain does not read the shape as a moth. *Why:* Patterns that cut across the edge break up the outline. The hunter's brain joins the pieces to the background instead of to each other.
-11. (mcq) You want to find out whether trying to hold a cube drawing in one reading changes the number of flips. What must you keep the same?  
-   Options: The drawing, the distance, the light and the time / The person's name / The colour of the pen  
-   **Answer:** The drawing, the distance, the light and the time. *Why:* In a fair test only one thing changes. If the drawing, the distance or the time changed too, you could not tell what made the difference.
-12. (mcq) Four people see different things in the same paint blot. What can you say?  
-   Options: The blot fits many readings, and each brain picks one using its own experience / Three of them are wrong / The blot changed four times  
-   **Answer:** The blot fits many readings, and each brain picks one using its own experience. *Why:* A blot has no single meaning. Each brain looks for a familiar shape and finds one that fits what it has seen and expects.
+   Options: The extra word is printed in a lighter colour / Eyes can't read the same word twice / The brain expects the phrase it knows and passes over the repeat  
+   **Answer:** The brain expects the phrase it knows and passes over the repeat. *Why:* After 'Paris in the' your brain is waiting for 'spring', so the second 'the' doesn't get checked.
+6. (mcq) You're looking for a key and go past it three times. What may be happening?  
+   Options: The key can't be seen / The key doesn't look like the one you have in mind / Keys are too small for a brain  
+   **Answer:** The key doesn't look like the one you have in mind. *Why:* The picture in your mind is called a search image. It helps you find what matches, and you pass what doesn't, for example a key that has lost its red ring.
+7. (mcq) You see a white triangle between three circles with slices missing. Where are its sides?  
+   Options: Drawn in very thin lines / Folded into the paper / Only in what your brain adds  
+   **Answer:** Only in what your brain adds. *Why:* There's plain paper between the circles. The brain adds the sides, because that makes the simplest whole shape.
+8. (mcq) It takes longer to say whose photo it is when the photo is upside down. With a house the difference is much smaller. What does this tell us?  
+   Options: A face changes when you turn it / The brain reads faces in a special way that needs them the right way up / Photos of houses are bigger  
+   **Answer:** The brain reads faces in a special way that needs them the right way up. *Why:* The brain takes in the whole face at once, and that works well only when the face is the right way up.
+9. (mcq) A bee sees a dark middle on a flower that looks plain yellow to you. Why?  
+   Options: The bee is imagining it / The pattern is in ultraviolet light, which bees can see and we can't / The flower changes its colour for the bee  
+   **Answer:** The pattern is in ultraviolet light, which bees can see and we can't. *Why:* The middle soaks up ultraviolet and the tips send it back. A bee's eyes catch that light, and ours don't.
+10. (mcq) Birds find a moth less often when the moth's dark patches run over the edge of the wings. Why?  
+   Options: The patches break up the outline, so the shape doesn't look like a moth / The moth is smaller / Birds can't see patterns  
+   **Answer:** The patches break up the outline, so the shape doesn't look like a moth. *Why:* The outline is one of the best clues a brain has. When it's broken up, the brain joins the patches to the bark.
+11. (mcq) You want to know whether trying changes how often a cube flips. What has to stay the same?  
+   Options: The drawing, the distance, the light and the time / The person's clothes / Nothing, as long as you count  
+   **Answer:** The drawing, the distance, the light and the time. *Why:* If you changed the drawing or the time as well, you couldn't tell what had made the difference.
+12. (mcq) Four people see four different things in the same paint blot. What can you say?  
+   Options: The blot fits many readings, and each brain finds one from what it knows / Three of them are wrong / The blot changed each time  
+   **Answer:** The blot fits many readings, and each brain finds one from what it knows. *Why:* A blot wasn't made to look like anything. What you find depends on what you've seen and what you expect.
 
 ## Applications
-- Soldiers' uniforms and vehicle paint use patterns of dark and light patches that break up the outline, as a tiger's stripes do.
-- Road safety teachers explain that a driver on a phone can look at a red light and not see it, because attention is on the call.
-- Magicians use misdirection. They draw your attention to one hand while the other does the trick.
-- Airport baggage screeners are trained to look for many kinds of dangerous object, since a search image for one kind makes another easy to miss.
-- Doctors who read scans use checklists, and a second doctor checks the scan, because even experts miss things they are not looking for.
-- Proofreaders catch spelling mistakes by reading aloud or backwards, because the brain reading for meaning skips over mistakes.
-- Designers of signs and logos use figure and ground, for example by hiding an arrow in the space between two letters.
-- Courts take care with the memories of witnesses, since people can miss large things and read the same scene in different ways.
-- Teachers of reading ask children to check their first reading of a sentence, since the brain takes the likeliest reading first.
-- Safety signs are placed where people are already looking, since people do not see warnings that are outside their attention.
-- People with face blindness, who find it hard to recognise faces, are helped by understanding that face reading is a special skill that can be weaker in some people.
+- Army uniforms and vehicles have dark and light patches that break up the outline, just as a tiger's stripes do.
+- In many countries, India among them, it's against the law to hold a phone while you drive. A driver whose attention is on a call can look at a red light and not notice it.
+- Magicians make you attend to one hand while the other hand does the trick.
+- People who check bags at an airport have to look for many kinds of things at once, because looking hard for one kind makes it easy to miss another.
+- Doctors who look at X-ray pictures often use a list of things to check, and sometimes a second doctor looks too, because experts also miss what they aren't looking for.
+- People who correct books before they're printed read slowly, or aloud, or even backwards, so that they see every word and not what they expect.
+- People who design signs use the gaps too. In some logos there's an arrow in the white space between two letters.
+- Judges know that an honest person who saw an accident may have missed something big, so they ask more than one.
+- Road signs are put where drivers are already looking, since a sign outside your attention is hardly a sign at all.
+- Cars and toys are often designed so that the front looks a bit like a face, because people notice faces first.
+- People with face blindness can tell their friends how to help, for example by saying their name when they meet.
 
 ## Spotted around us
-- A face in a plug socket and switch on the wall, with two round holes for eyes and a slot for a mouth.
-- The front of an auto or a scooter, with its two lights, looking like a face.
-- Clouds that look like animals or faces as they drift over the city.
-- A shadow on a bedroom wall at night that looks like a person, until the light is switched on.
-- A gecko on a patterned wall that is hard to see until she moves.
-- A moth resting on tree bark, almost invisible until you look for the shape of her wings.
-- A kolam made of dots, which you see as rows, as a flower, or as a net, depending on how you look.
-- A constellation in the night sky, which is a group of stars that are far apart but look like one shape.
-- A change on a street that people walk along every day, such as a new shop or a tall signboard, which they pass for days without seeing.
+- A switchboard or a plug socket that seems to look at you. Only look, and never put anything into the holes.
+- The front of an auto or a scooter, where the two lights look like eyes.
+- Clouds that look like an animal or a face, and then like something else a minute later.
+- A coat on a hook that looks like a person in the dark, until you switch on the light.
+- A gecko on the wall whom you don't notice until she runs.
+- A moth on the bark of a tree, whom you find only when you look for the shape of her wings.
+- A kolam. You can look at the dots in rows, at the lines, or at the shapes of floor between the lines.
+- Orion in the night sky. In some old stories he's a hunter, and in old Indian books part of this group of stars is a deer, Mriga. The stars are very far from each other, and your brain joins them into one figure.
+- Something new on a street where you walk every day, a shop or a sign, which has been there for weeks before you notice it.
 
 ## Open questions
-- **Why does the brain flip between two readings of a drawing, and what decides when it flips?** Scientists see the activity of the brain change at each flip. Some think that the nerve cells for one reading tire, and others think that the brain keeps testing the other reading. Nobody has a full account.
-- **How does the brain decide what to attend to, and what to leave out?** Scientists know that attention is limited and can be steered by what is bright, moving or important to you. They do not know how the brain weighs all of these in a moment.
-- **Do all people see colours in the same way?** Most people have the same colour sensors, so their signals are likely to be alike. Nobody can compare what the colours feel like from the inside.
-- **Why do some people find it very hard to recognise faces, though their eyesight is good?** Face blindness runs in some families and can follow an injury. Scientists are still finding out which parts of the face skill are affected.
-- **How does the brain make one steady scene from eyes that jump several times a second?** Our eyes make small jumps all the time, yet the world does not seem to jump. Scientists have clues but not a full account.
-- **What is it like to be a bee, a bat or a pit viper?** Scientists can measure what each animal senses. Nobody knows how to find out what the experience is like from the inside.
-- **Can we ever know the world as it is, apart from any one reading of it?** Every reading is made by a body and a brain. We can compare readings, and test them with instruments, but we cannot step outside all readings. People disagree about what follows.
+- **Why does the brain go from one reading of a drawing to the other, and what decides when?** The activity in the brain changes at each flip, and scientists can see that. Some think that the nerve cells for one reading get tired, and others think that the brain keeps checking the other reading. Nobody can explain it completely.
+- **How does the brain decide what gets attention and what doesn't?** Bright things, moving things, your own name and things you care about get attention easily. How the brain weighs all that against each other within a moment isn't known.
+- **Do colours look the same to everybody?** Most people have the same kinds of colour cells, so the signals are probably alike. What a colour is like from the inside can't be compared.
+- **Why do some people find it very hard to recognise faces, although they see everything else well?** Face blindness runs in some families, and it can also come after an injury to the brain. Scientists are still finding out what exactly is different.
+- **Your eyes jump several times every second. Why doesn't the world seem to jump?** The brain knows when it's about to move the eyes and seems to allow for it. But how it makes one steady picture out of all those jumps isn't fully understood.
+- **What is it like to be a bee, a bat or a pit viper?** We can find out what they sense, by testing what they answer to. Nobody knows how to find out what it's like for them.
+- **Can anybody know the world as it is, and not only as it looks to some body and some brain?** We can compare what different people and instruments find, and that corrects many mistakes. But people are the ones who read the instruments. Philosophers have argued about this for thousands of years, in India and elsewhere.
 
 ## Questions to ask kids
-- When you read a sign, do you read every letter, or do you guess some of the words?
-- Have you ever looked for something and found it right in front of you? What were you looking for?
-- What is the first thing you see in a cloud today? What else could it be?
-- Can you find a face in something at home, such as a tap, a window or a plate?
-- What is on your desk that you have not noticed for a long time?
-- If a bee could tell you what she sees in a flower, what do you think she would say?
-- When you wait for the bus, does the minute feel longer than when you are playing? Why?
+- When you read a sign on the road, do you read every letter, or do you guess some of it?
+- When did you last look for something that was right in front of you? What did you have in mind while you were looking?
+- What's the first thing you see in a cloud today, and what else could it be?
+- Is there something at home that seems to have a face?
+- Close your eyes. What is lying on the table? Now look and check.
+- What would a bee tell you about the flowers on your balcony, if she could?
+- When does a minute feel long to you?
 - How do you find your friend in a crowd? What do you look for first?
-- If two people look at the same dress and see different colours, who is right?
-- What would you hide in this room, and where, so that it is hard to find?
-- Can you think of a time when you changed your mind about what something was?
+- Two people look at the same photo of a dress and see different colours. Is one of them wrong?
+- Where in this room would you hide something without covering it?
+- When did you change your mind about what something was, or about what somebody was like?
 
 ## Jokes
-- Why did the cube go to the doctor? *It kept flipping out.*
-- What did the vase say to the two faces? *Stop looking at each other and look at me!*
-- Why did the gorilla walk through the video? *Nobody was looking, so she took a stroll.*
-- Why did nobody find the leaf insect? *She was the best at turning over a new leaf.*
-- What do you call a face in a plug socket? *A shocked expression.*
-- How many readings does a brain show at once? *Just one, but it keeps changing its mind.*
-- Why did the tiger love the tall grass? *It made her stripes feel at home.*
-- What did the letter F say about the sentence? *Six of us were there, and nobody noticed.*
-- Why did the minute go so slowly in the waiting room? *It kept checking the clock.*
+- Why did the cube have to see a doctor? *It kept flipping out.*
+- What did the vase say to the two faces? *'Stop staring at each other. I'm standing right here!'*
+- Why did the gorilla walk through the ball game? *Nobody was looking.*
+- Why is a leaf insect never late for school? *She is, but the teacher never notices.*
+- What does a plug socket say when it sees you? *'I'm shocked!'*
+- What do you call a brain that can see both cubes at once? *Nobody knows, because we've never met one.*
+- Why are leopards so bad at hide-and-seek? *They're always spotted.*
+- Why does the F in 'of' feel lonely? *Everybody skips over her.*
+- Why did the girl take a clock to the waiting room? *She wanted to see what was holding up the time.*
 
 ## Connected maths
-- In Count the Flips, four people saw a cube flip 6, 9, 12 and 5 times in a minute. What is the average? Which person is closest to the average? **The average is 8 flips. The person with 9 flips is closest.**. 6 plus 9 plus 12 plus 5 is 32. 32 divided by 4 is 8. The person with 9 is 1 away, the person with 6 is 2 away, and the others are further. (queues `math.data.reading-data.L4`)
-- A cube flips 8 times in 60 seconds. On average, how many seconds does each reading last? If each reading lasts longer than that, are there more flips in a minute or fewer? **7.5 seconds on average. A reading that lasts longer than that means fewer flips in that minute.**. 60 divided by 8 is 7.5. If one reading lasts 12 seconds, there is less time left for others, so there are fewer flips overall. (queues `math.fractions.decimals-and-percentages.L4`)
-- In the Blink Tray, one blink takes 4 seconds: 1 second under the card and 3 seconds in view. A watcher needed 4 blinks to find the big cup and 9 blinks to find the small button. How many seconds is that for each? How many times as long did the button take? **16 seconds for the cup and 36 seconds for the button. The button took 2.25 times as long.**. 4 blinks times 4 seconds is 16 seconds. 9 blinks times 4 seconds is 36 seconds. 36 divided by 16 is 2.25. (queues `math.multiplication.multiplication-facts.L4`)
-- Five raters scored the changed face when it was upright: 5, 4, 5, 4 and 5. They scored it when it was upside down: 1, 2, 1, 1 and 2. What is the average for each, and how much higher is the upright average? **The upright average is 4.6 and the upside-down average is 1.4. The upright face scored 3.2 higher.**. 5 plus 4 plus 5 plus 4 plus 5 is 23, and 23 divided by 5 is 4.6. 1 plus 2 plus 1 plus 1 plus 2 is 7, and 7 divided by 5 is 1.4. 4.6 minus 1.4 is 3.2. (queues `math.fractions.decimals-and-percentages.L4`)
-- A sentence has 6 F's. Four people count them and find 3, 3, 4 and 6. What fraction of the F's did the first person find? What fraction of the people found all six? **3 out of 6, which is one half. One out of 4 people, which is one quarter.**. The first person found 3 of the 6 F's, which is 3 over 6, or 1 over 2. One of the four people found all of them, which is 1 over 4. (queues `math.fractions.fractions-of-a-whole.L4`)
-- Ten people look at two two-way pictures. In picture A, 6 see a vase first and 4 see faces. In picture B, 9 see a vase first and 1 sees faces. What percentage saw a vase first in each? Which picture is the better two-way picture, and why? **Picture A: 60 out of 100. Picture B: 90 out of 100. Picture A is better, because its readings are nearer to equal.**. 6 out of 10 is 60 out of 100, and 9 out of 10 is 90 out of 100. A good two-way picture splits close to 50 and 50. Picture A is 10 away from 50, and picture B is 40 away. (queues `math.fractions.decimals-and-percentages.L4`)
-- In Is a Minute a Minute?, a person said stop at 48 seconds while waiting, and at 75 seconds while busy. How many seconds off a true minute was each? What fraction of a minute is each? **12 seconds too early, which is one fifth of a minute. 15 seconds too late, which is one quarter of a minute.**. 60 minus 48 is 12, and 12 out of 60 is 1 out of 5. 75 minus 60 is 15, and 15 out of 60 is 1 out of 4. (queues `math.time.duration.L4`)
-- In the Blot Gallery, eight people looked at six blots, so there were 48 answers. 20 were animals, 12 were people, 6 were plants, 8 were things and 2 were nothing. Check that the kinds add to 48. What fraction of the answers were animals? **20 plus 12 plus 6 plus 8 plus 2 is 48. Animals were 20 out of 48, which is 5 out of 12.**. 20 plus 12 is 32, plus 6 is 38, plus 8 is 46, plus 2 is 48. 20 over 48 simplifies to 5 over 12, by dividing both numbers by 4. (queues `math.data.bar-charts.L4`)
-- In Hide the Beetle, the first beetle took five watchers 10, 15, 22, 28 and 30 seconds to find. The improved beetle took 25, 38, 40, 45 and 47 seconds. Find the average for each, and say about how many times longer the second took. **The first averaged 21 seconds and the second 39 seconds. The second took a little under twice as long.**. 10 plus 15 plus 22 plus 28 plus 30 is 105, and 105 divided by 5 is 21. 25 plus 38 plus 40 plus 45 plus 47 is 195, and 195 divided by 5 is 39. 39 is a little less than 42, which is twice 21. (queues `math.number-sense.estimation.L4`)
+- Four people looked at a cube for a minute. They saw 6, 9, 12 and 5 flips. What is the average? Who is closest to it? **The average is 8 flips, and the person with 9 is closest.**. Add them up: 6 + 9 + 12 + 5 = 32. Share 32 equally among 4 people, and you get 8. The person with 9 is only 1 away, the one with 6 is 2 away, 5 is 3 away and 12 is 4 away. (queues `math.data.reading-data.L4`)
+- A cube flips 8 times in 60 seconds. How many seconds go by from one flip to the next, on average? If each cube stayed longer than that, would there be more flips in a minute, or fewer? **7.5 seconds on average. If each one stayed longer, there would be fewer flips.**. 60 divided by 8 is 7.5. If each cube stayed for 12 seconds, only 5 would fit into a minute, because 60 divided by 12 is 5. (queues `math.fractions.decimals-and-percentages.L4`)
+- In the Blink Tray one blink takes 4 seconds: 1 second with the card down and 3 seconds with the card up. Somebody needed 6 blinks to notice a spoon and 9 blinks to notice a comb. How many seconds is that for each? How many times as long did the comb take? **24 seconds for the spoon and 36 seconds for the comb. The comb took one and a half times as long.**. 6 × 4 = 24 and 9 × 4 = 36. Half of 24 is 12, and 24 + 12 = 36, so 36 is one and a half times 24. (queues `math.multiplication.multiplication-facts.L4`)
+- Five people gave one picture the scores 5, 4, 5, 4 and 5 for how strange it looked. Another picture got 1, 2, 1, 1 and 2. What is the average for each, and how far apart are the two? **4.6 and 1.4. They are 3.2 apart.**. 5 + 4 + 5 + 4 + 5 = 23, and 23 divided by 5 is 4.6. 1 + 2 + 1 + 1 + 2 = 7, and 7 divided by 5 is 1.4. Then 4.6 − 1.4 = 3.2. (queues `math.fractions.decimals-and-percentages.L4`)
+- There are 6 F's in the sentence. Four people find 3, 3, 4 and 6 of them. What fraction of the F's did the first person find? What fraction of the people found all six? **The first person found one half of the F's. One quarter of the people found all six.**. 3 out of 6 is the same as 1 out of 2. And 1 person out of 4 found them all. (queues `math.fractions.fractions-of-a-whole.L4`)
+- Ten people look at two pictures. With picture A, 6 see a vase first and 4 see faces. With picture B, 9 see a vase and 1 sees faces. What percentage saw a vase first in each? Which is the better two-way picture? **60 percent for picture A and 90 percent for picture B. Picture A is better.**. Percent means 'out of 100'. 6 out of 10 is as much as 60 out of 100, and 9 out of 10 is as much as 90 out of 100. A perfect two-way picture would get 50 percent, and 60 is nearer to 50 than 90 is. (queues `math.fractions.decimals-and-percentages.L4`)
+- In Is a Minute a Minute? one person said 'stop' after 48 seconds and another after 75 seconds. How many seconds was each of them away from a real minute? What fraction of a minute is that? **The first was 12 seconds early, one fifth of a minute. The second was 15 seconds late, one quarter of a minute.**. 60 − 48 = 12, and 12 fits into 60 five times. 75 − 60 = 15, and 15 fits into 60 four times. (queues `math.time.duration.L4`)
+- Eight people looked at six blots, which makes 48 answers. 20 were animals, 12 were people, 6 were plants, 8 were things and 2 were 'nothing'. Do these add up to 48? What fraction of the answers were animals? **Yes, they add up to 48. Animals were 20 out of 48, which is 5 out of 12.**. 20 + 12 = 32, + 6 = 38, + 8 = 46, + 2 = 48. Divide 20 and 48 both by 4, and you get 5 and 12. (queues `math.data.bar-charts.L4`)
+- The first paper beetle was found after 10, 15, 22, 28 and 30 seconds. The improved one was found after 25, 38, 40, 45 and 47 seconds. What is the average for each? About how many times as long did the second one take? **21 seconds and 39 seconds. The second one took nearly twice as long.**. 10 + 15 + 22 + 28 + 30 = 105, and 105 divided by 5 is 21. 25 + 38 + 40 + 45 + 47 = 195, and 195 divided by 5 is 39. Twice 21 would be 42, and 39 is a little less. (queues `math.number-sense.estimation.L4`)
 
 ## Song
 The World Comes In (sci.senses.L4): Topic-level song
 
 ## Links
-- [Michael Bach: Optical Illusions and Visual Phenomena](https://michaelbach.de/ot/) · interactive: For the parent and child: a large collection of illusions that can be tried on a screen, by a vision scientist.
-- [The Invisible Gorilla](https://www.theinvisiblegorilla.com) · interactive: For the parent: the website of the two scientists who made the gorilla video, with their other tests of attention.
-- [Exploratorium Science Snacks](https://www.exploratorium.edu/snacks) · interactive: For the parent: many short hands-on activities about seeing, illusions and attention, from a science museum.
-- [Akiyoshi's Illusion Pages](https://www.ritsumei.ac.jp/~akitaoka/index-e.html) · interactive: A collection of illusions made by a Japanese vision scientist, Akiyoshi Kitaoka, for older children and adults.
-- [Visvesvaraya Industrial and Technological Museum](https://www.vismuseum.gov.in) · place · Bengaluru: A science museum with hands-on exhibits about the senses and illusions.
-- [Nehru Science Centre](https://www.nehrusciencecentre.gov.in) · place · Mumbai: A science centre with hands-on exhibits about seeing, light and the senses.
+- [Michael Bach: Optical Illusions and Visual Phenomena](https://michaelbach.de/ot/) · interactive: A very large collection of pictures that fool the eye, which you can change and try out on the screen. Made by a scientist who studies seeing.
+- [The Invisible Gorilla](https://www.theinvisiblegorilla.com) · interactive: For parents: the page of the two scientists who made the gorilla video, with more of their tests.
+- [Exploratorium Science Snacks](https://www.exploratorium.edu/snacks) · interactive: Short things to try out at home, many of them about seeing and attention, from a science museum in the USA.
+- [Akiyoshi's Illusion Pages](https://www.ritsumei.ac.jp/~akitaoka/index-e.html) · interactive: Pictures that seem to move or change, made by the Japanese scientist Akiyoshi Kitaoka. Some of them can make you feel a bit dizzy, so look away if that happens.
+- [Visvesvaraya Industrial and Technological Museum](https://www.vismuseum.gov.in) · place · Bengaluru: A science museum with many things to try out, some of them about the senses.
+- [Nehru Science Centre](https://www.nehrusciencecentre.gov.in) · place · Mumbai: A science centre with things to try out about seeing, light and the senses.
 
 ## Things to buy
-- [A small set of washable poster paints or watercolours](https://www.amazon.in/s?k=washable+poster+colours+for+kids) (material): For the Blot Gallery. A small set from a stationery shop is enough, and any washable paint will do. Used in p1. 
-- [Black chart paper or black craft paper](https://www.amazon.in/s?k=black+chart+paper+sheets) (material): For the Vase or Faces activity. One sheet is enough. Any dark paper will also do. Used in a2. 
-- [A digital stopwatch (optional)](https://www.amazon.in/s?k=digital+stopwatch) (tool): Used in Count the Flips: one cube drawing, two readings, Upside-Down Faces: which looks stranger?, Count the F's, and Spot the Extra Word. About ₹150 to ₹400. A phone stopwatch works well. Used in e1, e3, a1, a6, a7, c1. Get it before Count the Flips: one cube drawing, two readings.
-- [A 30 centimetre ruler with millimetres](https://www.amazon.in/s?k=30+cm+ruler) (tool): Used in Count the Flips: one cube drawing, two readings, Vase or Faces? Cut your own two-way picture, The Triangle That Isn't There. About ₹10 to ₹30. Any school ruler is fine. Used in e1, a2, a3, c2. Get it before Count the Flips: one cube drawing, two readings.
-- [Printed pages for the game cards and the worksheets]() (material): The game pieces and the worksheets are meant to be printed. A copy shop charges about ₹1 to ₹2 a page. Plain paper is fine. Used in g1, g2, ws-core, ws-stretch, ws-challenge. Print the game and the core worksheet before the first session.
+- [A small set of washable poster paints or watercolours](https://www.amazon.in/s?k=washable+poster+colours+for+kids) (material): For the Blot Gallery. The smallest set is enough, and any washable paint will do. Used in p1. 
+- [Black chart paper or black craft paper](https://www.amazon.in/s?k=black+chart+paper+sheets) (material): For Vase or Faces. One sheet is enough, and any dark paper will do. Used in a2. 
+- [A digital stopwatch (optional)](https://www.amazon.in/s?k=digital+stopwatch) (tool): For the experiments where you time people. The stopwatch on a phone does the same job, so you don't need to buy one. Used in e1, e3, a1, a6, a7, c1. Get it before Count the Flips: one cube drawing, two readings.
+- [A 30 centimetre ruler with millimetres](https://www.amazon.in/s?k=30+cm+ruler) (tool): For drawing the cube, the three circles and the face. Any school ruler is fine. Used in e1, a2, a3, c2. Get it before Count the Flips: one cube drawing, two readings.
+- [Printed pages for the game cards and the worksheets]() (material): For the game cards and the worksheets. A copy shop does this for a few rupees a page. Used in g1, g2, ws-core, ws-stretch, ws-challenge. Print the game and the core worksheet before the first session.
 
 ## Warm-up
-- What does a Necker cube do, though its lines never change? → It flips between two readings.
-- What is the name for missing something large because your attention is elsewhere? → Inattentional blindness.
-- What helps you find what you are looking for, and hides other things? → A search image.
-- In the vase and faces drawing, what does the vase become when you see the faces? → The background.
-- What kind of edge do you see in the ghost triangle? → An illusory contour, an edge that is not drawn.
-- What happens to a face when it is turned upside down? → It is harder to recognise, because the brain reads upright faces in a special way.
-- What is the name for seeing faces in sockets and clouds? → Pareidolia.
-- What two tricks does camouflage use? → Matching the background and breaking up the outline.
-- What is the part of the world that an animal can sense called? → Its umwelt.
-- How many readings does the brain show at once? → One.
+- What does a Necker cube do while you look at it? → It flips from one cube to the other, although the lines never change.
+- What is it called when you miss something big because your attention is somewhere else? → Inattentional blindness.
+- What do we call the picture in your mind of the thing that you're looking for? → A search image.
+- When you see the faces in the vase picture, what has the vase become? → The ground, which means the background.
+- You see a white triangle between three circles with slices missing. Who drew its sides? → Nobody. Your brain adds them, and such an edge is called an illusory contour.
+- Why is a face harder to recognise upside down? → The brain reads a face as a whole only when it's the right way up.
+- What is it called when you see a face in a scooter or a cloud? → Pareidolia.
+- Which two tricks does camouflage use? → Matching the background, and breaking up the outline.
+- What is an animal's umwelt? → The part of the world that the animal can sense and act in.
+- How many readings of a picture does your brain show you at a time? → One.
 
 ## Plan
 - Start options: intro, e1, a1, story, g2, big_questions, cards

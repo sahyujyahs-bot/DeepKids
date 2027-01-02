@@ -357,18 +357,23 @@ b += m.lab(-12, -25, 'South America', 0, 0) + m.lab(20, 5, 'Africa', 0)
 o[f'{STO}__term.12'] = flat_page(m, b, 'Do the coasts fit?', 'South America slid next to Africa')
 
 SD = 'sci.seeds-and-life-cycles.seed-dispersal.L4'
-m = Flat(-8.5, 2.2, 49.8, 59, xs=math.cos(math.radians(54)))
+m = Flat(-8.5, 2.2, 49.8, 59, x=20, y=70, w=420, h=490, xs=math.cos(math.radians(54)))
 uk = [r for f in country('United Kingdom') for r in rings(f)]
-b = m.land(lambda n: '#cfe6b8' if n == 'United Kingdom' else '#e8e0cc', stroke=INK)
-rnd = lambda i: ((i * 7919 + 13) % 1000) / 1000
-dots_ = []
-for i in range(4000):
-    lo, la = -6 + rnd(i) * 7.4, 50 + ((i * 104729 + 7) % 1000) / 1000 * 8.8
-    if any(inpoly(lo, la, r) for r in uk) and (la < 52.6 or (la < 55 and rnd(i + 5) < .12) or (la >= 55 and rnd(i + 9) < .02)): dots_.append((lo, la))
-    if len(dots_) >= 70: break
-for lo, la in dots_: b += m.pt(lo, la, 5, '#3d7a2a')
-b += m.arc((-1.2, 52.2), (-3.2, 56.2), -.3, 5) + m.lab(-1.2, 52.2, 'a jay', 28, 36) + text(*[round(v) for v in (m.p(-3.2, 56.2)[0] + 18, m.p(-3.2, 56.2)[1] - 14)], 'a lone oak far away', 's', 'start')
-o[f'{SD}__expl.18'] = flat_page(m, b, 'Oaks in Britain: a jay carries acorns', 'green dots: oak trees (schematic)')
+b = m.land(lambda n: '#dcebc6' if n == 'United Kingdom' else '#e8e0cc', stroke=INK)
+import random
+rn = random.Random(5); oaks = []
+while len(oaks) < 60:  # many oaks in the south
+    lo, la = rn.uniform(-5.6, 1.6), rn.uniform(50.2, 52.9)
+    if any(inpoly(lo, la, r) for r in uk) and all(math.hypot((lo - a) * .6, la - c) > .2 for a, c in oaks): oaks.append((lo, la))
+LONE = ((-3.6, 56.6), (-3.1, 56.75), (-3.3, 56.35))  # one patch far to the north
+b += ''.join(f'<circle cx="{m.p(*q)[0]:.0f}" cy="{m.p(*q)[1]:.0f}" r="6" fill="#2f7a2a"/>' for q in oaks + list(LONE)) + m.arc((-1.2, 53.1), (-2.75, 56.2), .22, 6)
+jx, jy = m.p(.9, 55)
+JAY = '<path d="M-50,6 L-104,20 L-100,38 L-44,24Z" fill="#26242c" stroke="#1f2440" stroke-width="3.5"/><ellipse cx="0" cy="8" rx="58" ry="32" fill="#cf9c86" stroke="#1f2440" stroke-width="4"/><path d="M28,-8 C0,-70 -50,-100 -104,-104 L-96,-82 L-112,-74 L-96,-58 L-104,-44 C-70,-10 -40,8 -6,12Z" fill="#26242c" stroke="#1f2440" stroke-width="4"/><path d="M22,-10 C0,-54 -30,-76 -62,-86 L-66,-60 C-40,-44 -24,-20 -10,2Z" fill="#3f8fe0" stroke="#1f2440" stroke-width="3"/><path d="M12,-22 L-6,-10 M0,-40 L-24,-28 M-18,-58 L-42,-44 M-38,-72 L-58,-62" stroke="#1f2440" stroke-width="3"/><circle cx="60" cy="-16" r="26" fill="#cf9c86" stroke="#1f2440" stroke-width="4"/><path d="M70,2 L90,10 L76,20 L56,10Z" fill="#26242c"/><path d="M84,-20 L112,-10 L84,-4Z" fill="#33323c" stroke="#1f2440" stroke-width="3"/><circle cx="68" cy="-22" r="5" fill="#1f2440"/><ellipse cx="120" cy="-6" rx="13" ry="10" fill="#b5772f" stroke="#1f2440" stroke-width="3"/><path d="M110,-14 Q108,-6 110,2 L118,3 L118,-15Z" fill="#7a5426" stroke="#1f2440" stroke-width="2.5"/>'
+ln = lambda x1, y1, x2, y2: f'<path d="M{x1},{y1} L{x2:.0f},{y2:.0f}" stroke="{INK}" stroke-width="3"/>'
+cap = lambda x, y, s, a='middle': f'<text x="{x}" y="{y}" text-anchor="{a}" font-family="Poppins, Arial, sans-serif" font-weight="600" font-size="25" fill="{INK}">{s}</text>'
+lx, ly = m.p(-3.0, 56.72); sx, sy = m.p(1.2, 52.3)
+b += ln(455, 150, lx, ly) + cap(465, 148, 'a few lone oaks,', 'start') + cap(465, 182, 'far to the north', 'start') + f'<g transform="translate(590 335) scale(1.15)">{JAY}</g>' + cap(590, 410, 'a jay flies off') + cap(590, 443, 'with an acorn') + ln(455, 500, sx, sy) + cap(465, 506, 'many oaks', 'start') + cap(465, 540, 'in the south', 'start')
+o[f'{SD}__expl.18'] = wrap(MK + m.sea() + b + text(400, 42, 'How oaks spread north in Britain', 't') + cap(230, 590, 'each dot stands for some oaks'))
 
 if __name__ == '__main__':
     os.makedirs(sys.argv[1], exist_ok=True)

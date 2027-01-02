@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600"><rect width="800" height="600" fill="#FFF5DC"/><g stroke="#1B2440" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"><ellipse cx="400.0" cy="515.0" rx="320" ry="28" fill="#E3CFA0" stroke="none"/>
+<path d="M110 380 L170 300 H560 L500 380 Z" fill="#8A93A0" />
+<path d="M90 500 L110 380 H500 L520 500 Z" fill="#68717F" />
+<path d="M520 500 L500 380 L560 300 L590 430 Z" fill="#525B69" />
+<path d="M200 325 H510 L480 358 H175 Z" fill="#78818E" stroke-width="4"/>
+<path d="M130 405 H440" fill="none" stroke="#8A93A0" stroke-width="9"/>
+<g transform="translate(640 420)"><path d="M0 -110 C60 -60 70 10 62 50 Q50 85 0 85 Q-50 85 -62 50 C-70 10 -60 -60 0 -110Z" fill="#6B7482" /><ellipse cx="0.0" cy="-130.0" rx="20" ry="20" fill="none" stroke-width="11"/><path d="M-34 40 Q-36 0 -14 -44" fill="none" stroke="#97A0AC" stroke-width="10"/></g>
+<path d="M230 300 L250 215 H500 L520 300 Z" fill="#727B89" />
+<path d="M250 215 L290 160 H540 L500 215 Z" fill="#949DAA" />
+<path d="M520 300 L500 215 L540 160 L568 250 Z" fill="#59626F" /></g></svg>

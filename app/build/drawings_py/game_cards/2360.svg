@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600"><rect width="800" height="600" fill="#DCE8C8"/><g stroke="#1B2440" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"><rect x="0" y="470" width="800" height="130" rx="0" fill="#B98A55" stroke="none"/>
+<ellipse cx="400.0" cy="505.0" rx="350" ry="18" fill="#8F6638" stroke="none"/>
+<path d="M640 490 Q650 430 640 400 H680 Q680 440 690 490Z" fill="#F3E3C8" />
+<path d="M575 405 Q585 320 660 315 Q740 320 748 405 Q660 425 575 405Z" fill="#C9543A" />
+<ellipse cx="625.0" cy="365.0" rx="13" ry="10" fill="#F7E3C8" stroke="none"/>
+<ellipse cx="680.0" cy="350.0" rx="15" ry="11" fill="#F7E3C8" stroke="none"/>
+<ellipse cx="708.0" cy="385.0" rx="10" ry="8" fill="#F7E3C8" stroke="none"/>
+<path d="M740 490 Q744 460 738 445 H764 Q762 465 770 490Z" fill="#F3E3C8" />
+<path d="M706 448 Q712 405 750 403 Q790 408 796 448 Q750 460 706 448Z" fill="#D9694A" />
+<ellipse cx="210.0" cy="360.0" rx="145" ry="140" fill="#7A5230" />
+<path d="M120 300 q30 -50 80 -50 M150 400 q20 24 50 30 M230 330 q24 4 40 26 M180 340 q14 12 34 10 M270 420 q16 -10 24 -30" fill="none" stroke="#5A3A1E" stroke-width="7"/>
+<path d="M430 330 L375 290 L340 300" fill="none" stroke="#1B2440" stroke-width="12"/>
+<path d="M460 320 L400 240 L320 255" fill="none" stroke="#1B2440" stroke-width="12"/>
+<path d="M475 410 L440 450 L395 490" fill="none" stroke="#1B2440" stroke-width="12"/>
+<path d="M500 400 L490 455 L455 498" fill="none" stroke="#1B2440" stroke-width="12"/>
+<path d="M540 400 L560 450 L535 498" fill="none" stroke="#1B2440" stroke-width="12"/>
+<path d="M560 390 L605 440 L600 496" fill="none" stroke="#1B2440" stroke-width="12"/>
+<g transform="translate(490 360) rotate(18)"><path d="M-100 0 Q-95 -75 0 -80 Q75 -75 85 0 Q75 65 0 62 Q-95 60 -100 0Z" fill="#2F3350" /><path d="M-95 0 Q0 -12 50 -5" fill="none" stroke="#7077A0" stroke-width="4"/><path d="M-60 -40 Q-20 -62 30 -56" fill="none" stroke="#7C84B5" stroke-width="10"/><path d="M50 -70 Q95 -60 100 0 Q95 50 50 58 Q66 0 50 -70Z" fill="#3D4268" /><path d="M98 -36 Q150 -30 155 10 Q140 36 97 34Z" fill="#2F3350" /></g>
+<ellipse cx="617.0" cy="392.0" rx="7" ry="7" fill="#fff" stroke-width="3"/></g></svg>

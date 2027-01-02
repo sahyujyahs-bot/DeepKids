@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600"><rect width="800" height="600" fill="#FFF5DC"/><g stroke="#1B2440" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"><ellipse cx="400.0" cy="520.0" rx="330" ry="28" fill="#E3CFA0" stroke="none"/>
+<ellipse cx="400.0" cy="445.0" rx="330" ry="95" fill="#DDE6EA" />
+<ellipse cx="400.0" cy="430.0" rx="330" ry="95" fill="#F7FAFB" />
+<ellipse cx="400.0" cy="428.0" rx="255" ry="64" fill="#E6EEF1" stroke-width="4"/>
+<g transform="translate(380 455) rotate(-6)"><path d="M-130 -14 L-112 -32 H150 L132 -14Z" fill="#FFB05C" /><rect x="-130" y="-14" width="262" height="32" rx="3" fill="#F0822A" /><path d="M132 -14 L150 -32 V2 L132 18Z" fill="#D96A18" /></g>
+<g transform="translate(430 410) rotate(8)"><path d="M-130 -14 L-112 -32 H150 L132 -14Z" fill="#FFB05C" /><rect x="-130" y="-14" width="262" height="32" rx="3" fill="#F0822A" /><path d="M132 -14 L150 -32 V2 L132 18Z" fill="#D96A18" /></g>
+<g transform="translate(360 370) rotate(-12)"><path d="M-130 -14 L-112 -32 H150 L132 -14Z" fill="#FFB05C" /><rect x="-130" y="-14" width="262" height="32" rx="3" fill="#F0822A" /><path d="M132 -14 L150 -32 V2 L132 18Z" fill="#D96A18" /></g>
+<g transform="translate(440 345) rotate(5)"><path d="M-130 -14 L-112 -32 H150 L132 -14Z" fill="#FFB05C" /><rect x="-130" y="-14" width="262" height="32" rx="3" fill="#F0822A" /><path d="M132 -14 L150 -32 V2 L132 18Z" fill="#D96A18" /></g>
+<g transform="translate(390 300) rotate(-20)"><path d="M-130 -14 L-112 -32 H150 L132 -14Z" fill="#FFB05C" /><rect x="-130" y="-14" width="262" height="32" rx="3" fill="#F0822A" /><path d="M132 -14 L150 -32 V2 L132 18Z" fill="#D96A18" /></g>
+<g transform="translate(410 262) rotate(14)"><path d="M-130 -14 L-112 -32 H150 L132 -14Z" fill="#FFB05C" /><rect x="-130" y="-14" width="262" height="32" rx="3" fill="#F0822A" /><path d="M132 -14 L150 -32 V2 L132 18Z" fill="#D96A18" /></g>
+<g transform="translate(620 210) rotate(35)"><path d="M-22 -50 Q-60 -110 -40 -150 Q-15 -120 -10 -60 Q-10 -130 10 -165 Q30 -120 12 -55 Q30 -110 58 -130 Q60 -80 26 -48Z" fill="#5C9E48" /><path d="M-42 -40 Q0 -68 42 -40 Q44 60 0 190 Q-44 60 -42 -40Z" fill="#F0822A" /><path d="M-38 0 h26 M36 30 h-24 M-28 70 h20 M22 105 h-16" fill="none" stroke="#B9560F" stroke-width="5"/></g></g></svg>
