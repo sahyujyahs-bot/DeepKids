@@ -15,14 +15,7 @@
  },
  "expl.1.0": {
   "src": "media/img/sci.animals.invertebrates.L5/expl.1.0.webp",
-  "drawn": true,
-  "ar": 1.577,
-  "crop": [
-   0.03,
-   0.06,
-   0.97,
-   0.9231
-  ]
+  "drawn": true
  },
  "expl.1.1": {
   "src": "media/img/sci.animals.invertebrates.L5/expl.1.1.webp",
@@ -391,8 +384,7 @@
  },
  "story.2": {
   "src": "media/img/sci.animals.invertebrates.L5/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "story.3": {
   "src": "media/img/sci.animals.invertebrates.L5/story.3.webp",

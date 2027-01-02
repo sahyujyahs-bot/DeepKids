@@ -3211,13 +3211,12 @@
  "links": [],
  "videos": [
   {
-   "title": "A video on the size-weight illusion or a lifting trick with two boxes",
-   "channel": "A science teaching channel",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see someone else do the two-box test, with the weights shown on a scale. Do your own test first.",
-   "check": "Choose a short video that shows two boxes of different size on a scale, with the same weight."
+   "title": "Weird physical illusion makes you think objects are impossibly light",
+   "channel": "New Scientist",
+   "mins": 1,
+   "youtube": "_Q6UAJNTy7c",
+   "why": "To see another way in which your eyes change how heavy a thing feels. Do your own test with the two boxes first.",
+   "check": "Found by YouTube search: \"Weird physical illusion makes you think objects are impossibly light\" by New Scientist. Title checked automatically; a parent may still preview it."
   },
   {
    "title": "How optical illusions trick your brain",

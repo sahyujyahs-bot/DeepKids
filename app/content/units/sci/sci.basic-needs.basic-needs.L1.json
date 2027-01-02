@@ -2165,8 +2165,8 @@
    "a": "You can come over, but you can't come in!"
   },
   {
-   "j": "Why can't you breathe on Sunday for the whole week?",
-   "a": "Because by Sunday lunch you would need another breath!"
+   "j": "Why can't you do all your breathing for the week on Sunday?",
+   "a": "Because on Monday you would need another breath!"
   },
   {
    "j": "Why does a snail never forget the house keys?",
@@ -2185,8 +2185,8 @@
    "a": "A shower!"
   },
   {
-   "j": "Why does a pigeon never lose a coat?",
-   "a": "Because all the feathers are fixed on!"
+   "j": "Why does a pigeon never forget a coat at home?",
+   "a": "Because a pigeon always has the feathers on!"
   }
  ],
  "maths": [
@@ -2404,7 +2404,7 @@
    },
    {
     "source": "Taittiriya Upanishad 3.2",
-    "teaching": "Living beings are born from food, they live by food, and in the end they become food for others.",
+    "teaching": "Living beings are born from food, they live by food, and in the end they go back into food.",
     "link": "Your body keeps using up the food you eat, so you need more of it again and again. One day every body goes back to the soil, and plants grow from it.",
     "verse": [
      "अन्नं ब्रह्मेति व्यजानात्",
@@ -2436,8 +2436,8 @@
    }
   ],
   "other_view": {
-   "who": "Many scientists",
-   "view": "Some scientists say the wind alone could explain it. The pigeon moves about while the wind pushes her feathers, and when the pushing stops, she stays. Others say she notices where the wind comes from and looks for a place behind something. Both could be a part of the answer, and we don't know yet."
+   "who": "Some scientists",
+   "view": "Some say that feeling the wind push may be enough to explain it. The pigeon moves about while the wind pushes her feathers, and when the pushing stops, she stays. Others say she notices where the wind comes from and looks for a place behind something. Both could be a part of the answer, and we don't know yet."
   },
   "practice": {
    "title": "Be a wall for your breath",

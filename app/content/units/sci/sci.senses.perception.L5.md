@@ -840,7 +840,7 @@ Mrs Lakshmi laughed and paid. Vennila went on folding. She was wondering what Im
    **Answer:** 3. *Why:* Sense and person, sense and instrument, person and instrument.
 
 ## Videos
-- **A video on the size-weight illusion or a lifting trick with two boxes** (A science teaching channel, 5 min) id `to find`: To see someone else do the two-box test, with the weights shown on a scale. Do your own test first. *Check:* Choose a short video that shows two boxes of different size on a scale, with the same weight.
+- **Weird physical illusion makes you think objects are impossibly light** (New Scientist, 1 min) id `_Q6UAJNTy7c`: To see another way in which your eyes change how heavy a thing feels. Do your own test with the two boxes first. *Check:* Found by YouTube search: "Weird physical illusion makes you think objects are impossibly light" by New Scientist. Title checked automatically; a parent may still preview it.
 - **How optical illusions trick your brain** (TED-Ed, 5 min) id `rfdJyDfIHIc`: To see more illusions, and why the brain guesses. *Check:* 
 - **Watch: How Animals and People See the World Differently** (National Geographic, 3 min) id `6HWVgQdSTDQ`: To see how different the same place can look to other animals and to other people. *Check:* 
 

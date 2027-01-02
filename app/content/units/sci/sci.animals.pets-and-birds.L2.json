@@ -48,7 +48,7 @@
    "tier": "req",
    "more": [
     "The people who live with you, of course. When a family brings an animal home, what the animal needs becomes the family's work, every single day, for the animal's whole life. A dog can live for 12 years or more, and many cats live even longer.",
-    "So what does an animal need? Count it on your fingers. The thumb is food, the right kind for that animal. The next finger is clean water. The third is shelter, which means a safe, dry place to rest, out of the Sun and the rain. The fourth is space, which is room to run, scratch or fly, whatever that animal's body is made to do. And the little finger is company, somebody to be with.",
+    "So what does an animal need? Count it on your fingers. The thumb is food, the right kind for that animal. The next finger is clean water. The third is shelter, which means a safe, dry place to rest, out of the Sun and the rain. The fourth is space, which is room to run, scratch or fly, whatever that animal's body is made to do. And the little finger is company, somebody to be with. And ask a grown-up before you share your own food, because some of it, such as chocolate, can make an animal very ill.",
     "The last two are the easy ones to forget. Think of a dog who is locked in a flat from morning till night. There's food in one bowl and water in another and a soft bed, so it looks as if nothing is missing. But the dog can't run anywhere and there's nobody to be with, so two of the five are missing, space and company. It's the same for one parrot alone in a small cage, because parrots fly far and live in big groups."
    ],
    "pics": [
@@ -73,7 +73,7 @@
    "one_view": "Which foods harm which animals has been found by vets through many cases, and is agreed.",
    "art": "A dog looking at a bar of chocolate with a red cross over it, beside a bowl of proper dog food with a green tick.",
    "context": "The first need, food, and why our food can harm a pet.",
-   "tier": "rec",
+   "tier": "opt",
    "more": [
     "But you eat grapes and nothing happens to you, so how can they hurt a dog? Because the inside of a dog's body doesn't work exactly like yours. Your body can break down what's in chocolate quite quickly and get rid of it. A dog's body is much slower at it, so the harmful part stays inside for many hours.",
     "And each animal is different. A cat has to eat meat or fish, because there are some things a cat's body needs and can't make, and plants don't have enough of them. A cow is made for grass and hay (hay is dried grass). A hen eats grain, green leaves and insects, and she swallows tiny stones as well! Those stones are called grit. She has no teeth, so the stones rub against the grain inside her and grind it.",
@@ -401,6 +401,7 @@
     "Two hops, maybe, from one bar to the other. There's food and water, and no cat can get in. But go through the five needs on your fingers. The space is gone and so is the company. That's why a cage isn't a safe home for a wild bird, even when the people are kind.",
     "And how did the bird get there? Somebody caught them, or took them out of a nest as a baby. Many birds are hurt or die on the way to the market, before anyone buys them. So each time a person buys one, the sellers go and catch more.",
     "In India there's a law about it, the Wild Life (Protection) Act of 1972. It protects most of our wild birds, and nobody may catch them, sell them or keep them. Parakeets are on that list, and so are munias, the tiny birds who are often sold in crowded cages.",
+    "You can still help the wild birds who come to your window by themselves. In summer, put out a shallow dish of water in the shade, where a cat can't reach, and wash it and fill it again every day.",
     "What about the small blue and yellow budgies in a pet shop? Budgies (budgerigars is the full name) come from Australia, and the ones in shops hatched in cages, and so did their parents and grandparents. They wouldn't know how to find food here. A family may keep them. They still need a big cage, time to fly around in a closed room with the fan switched off, and other budgies."
    ],
    "pics": [
@@ -415,7 +416,7 @@
      "caption": "In the cage there is food, water and shelter, but no space and no flock."
     }
    ],
-   "fold": 4
+   "fold": 5
   },
   {
    "concept": "Helping the birds at your window",
@@ -441,7 +442,7 @@
    ],
    "art": "A sparrow standing on a stone in a clay dish of water, beside a hibiscus.",
    "context": "How to help free birds, and both sides of the question of feeding them.",
-   "tier": "rec",
+   "tier": "opt",
    "more": [
     "Take a shallow clay dish, which means one that isn't deep, and pour in water about as deep as two of your fingers are wide. Put a flat stone in the middle, so that a small bird has somewhere to stand and can't fall in. Keep the dish in the shade, where the water stays cool, and up high where a cat can't reach. A grown-up should put it there, so that you never have to lean out.",
     "Then wash it and fill it again every day. Every day, really, because mosquitoes lay their eggs in water that stands still, and dirty water can make the birds ill.",
@@ -1501,7 +1502,7 @@
    ],
    "rules": [
     "To win, get the most points by working out what each animal is missing.",
-    "Shuffle the 24 cards and put them in a pile, with the side about the animal's day facing down. Put the strip with the five needs where everyone can see it.",
+    "Shuffle the 24 cards and put them in a pile, with the side about the animal's day facing up. Put the strip with the five needs where everyone can see it.",
     "When it is your turn, the player on your left takes the top card and reads the animal's day aloud, and doesn't show you the other side. With 2 players, the other player reads.",
     "Say which need is missing: food, water, shelter, space or company. If you think the animal has all five, say 'none'.",
     "The reader turns the card over and reads the answer. If you were right, you get 1 point.",
@@ -1514,9 +1515,9 @@
     {
      "id": "g1s1",
      "mins": 4,
-     "do": "Cut out the 24 cards and the strip from the printed sheets. Shuffle the cards and put them in one pile, with the animal's day facing down.",
+     "do": "Cut out the 24 cards and the strip from the printed sheets. Shuffle the cards and put them in one pile, with the animal's day facing up.",
      "say": "On each card there's an animal, and something may be missing from their day.",
-     "kid": "Cut out the 24 cards and the strip with a grown-up. Shuffle the cards and put them in a pile.",
+     "kid": "Cut out the 24 cards and the strip with a grown-up. Shuffle the cards and put them in a pile with the animal's day on top.",
      "adult": true,
      "parent": "Use child-safe scissors, or cut them yourself. Keep the cards in an envelope for another day."
     },
@@ -1793,9 +1794,9 @@
     {
      "id": "a3s3",
      "mins": 4,
-     "do": "Open 'see why' under the last step and check the piles together. Talk about each surprise.",
+     "do": "Open 'see why' under step 2 and check the piles together. Talk about each surprise.",
      "say": "Which one surprised you? Why do you think a person can eat it and a dog can't?",
-     "kid": "Now read the answers under the last step with a grown-up, and move any slip that needs to go somewhere else. Which one surprised you the most? You can eat a grape, so why can't a dog?",
+     "kid": "Now read the answers under step 2 with a grown-up, and move any slip that needs to go somewhere else. Which one surprised you the most? You can eat a grape, so why can't a dog?",
      "adult": false,
      "ask": [
       {
@@ -1874,7 +1875,7 @@
      "mins": 15,
      "do": "Set the timer for 15 minutes. While it runs, your child draws the four steps in order, and tells you when they think the time is up.",
      "say": "Tell me when you think 15 minutes are over, without looking.",
-     "kid": "Start a timer for 15 minutes. While it runs, draw the four steps in four boxes: wash, tell, doctor, injections. Don't look at the timer. Do you think 15 minutes is over when it's still running? That is how long you wash, without stopping.",
+     "kid": "Start a timer for 15 minutes. While it runs, draw the four steps in four boxes: wash, tell, doctor, injections. Don't look at the timer. Say 'now' when you think the 15 minutes are over, and then look. Were you early? That is how long you wash, without stopping.",
      "adult": false,
      "parent": "Nobody washes anything now. This is only to feel how long it is, so that a real wash isn't stopped too soon.",
      "wait": "15 minutes",
@@ -3514,13 +3515,12 @@
    "why": "To see how to meet a dog safely and how a friendly or worried dog shows it with the body."
   },
   {
-   "title": "Helping birds in summer: a shallow dish of water (find a bird-watching explainer from India)",
-   "channel": "",
-   "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how birds use a water dish and how families keep it clean.",
-   "check": "Find a short video from an Indian bird-watching group. Open it and check that it is accurate before using it."
+   "title": "Jungle Babbler drinks from a water bowl, in the hot Indian summer",
+   "channel": "WildFilmsIndia",
+   "mins": 2,
+   "youtube": "rtmodGXwq0I",
+   "why": "To see a wild bird use a water bowl that somebody put out in the summer, just like the one you will put out.",
+   "check": "Found by YouTube search: \"Jungle Babbler drinks from a water bowl, in the hot Indian summer\" by WildFilmsIndia. Title checked automatically; a parent may still preview it."
   }
  ],
  "warmup": [

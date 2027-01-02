@@ -265,14 +265,7 @@
  },
  "setup.g2.0": {
   "src": "media/img/sci.basic-needs.basic-needs.L1/setup.g2.0.webp",
-  "drawn": true,
-  "ar": 1.203,
-  "crop": [
-   0.0,
-   0.1688,
-   1.0,
-   0.8312
-  ]
+  "drawn": true
  },
  "setup.g2.1": {
   "src": "media/img/sci.basic-needs.basic-needs.L1/setup.g2.1.webp",
@@ -303,8 +296,7 @@
  },
  "story.0": {
   "src": "media/img/sci.basic-needs.basic-needs.L1/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.334
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "story.2": {
   "src": "media/img/sci.basic-needs.basic-needs.L1/story.2.webp",
@@ -313,8 +305,7 @@
  },
  "story.3": {
   "src": "media/img/sci.basic-needs.basic-needs.L1/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.basic-needs.basic-needs.L1/summary.webp",
