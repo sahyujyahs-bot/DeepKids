@@ -1,371 +1,955 @@
 {
  "expl.0.0": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.0.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.0.1": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.0.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.381,
+  "crop": [
+   0.0425,
+   0.07,
+   0.925,
+   0.8933
+  ]
  },
  "expl.0.2": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.0.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.297,
+  "crop": [
+   0.08,
+   0.025,
+   0.825,
+   0.8483
+  ]
  },
  "expl.1.0": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.239,
+  "crop": [
+   0.075,
+   0.0217,
+   0.8488,
+   0.9133
+  ]
  },
  "expl.1.1": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.296,
+  "crop": [
+   0.0525,
+   0.025,
+   0.8925,
+   0.9183
+  ]
  },
  "expl.10.0": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.10.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.15,
+  "crop": [
+   0.0825,
+   0.025,
+   0.835,
+   0.9683
+  ]
  },
  "expl.10.1": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.10.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.11.0": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.11.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.434,
+  "crop": [
+   0.075,
+   0.025,
+   0.8712,
+   0.81
+  ]
  },
  "expl.11.1": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.11.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.415,
+  "crop": [
+   0.055,
+   0.0233,
+   0.9212,
+   0.8683
+  ]
  },
  "expl.11.2": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.11.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.269,
+  "crop": [
+   0.0525,
+   0.0317,
+   0.8975,
+   0.9433
+  ]
  },
  "expl.12.0": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.12.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.12.1": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.12.1.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.501
  },
  "expl.13.0": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.13.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.175,
+  "crop": [
+   0.0975,
+   0.0233,
+   0.855,
+   0.97
+  ]
  },
  "expl.13.1": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.13.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.22,
+  "crop": [
+   0.01,
+   0.025,
+   0.8862,
+   0.9683
+  ]
  },
  "expl.14.0": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.14.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.565,
+  "crop": [
+   0.0612,
+   0.025,
+   0.8862,
+   0.755
+  ]
  },
  "expl.15.0": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.15.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.135,
+  "crop": [
+   0.0912,
+   0.0317,
+   0.8175,
+   0.96
+  ]
  },
  "expl.15.1": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.15.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.062,
+  "crop": [
+   0.1138,
+   0.0233,
+   0.7725,
+   0.97
+  ]
  },
  "expl.16.0": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.16.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.444,
+  "crop": [
+   0.0325,
+   0.025,
+   0.935,
+   0.8633
+  ]
  },
  "expl.16.1": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.16.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.373,
+  "crop": [
+   0.0538,
+   0.0233,
+   0.8838,
+   0.8583
+  ]
  },
  "expl.17.0": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.17.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.329,
+  "crop": [
+   0.0325,
+   0.025,
+   0.935,
+   0.9383
+  ]
  },
  "expl.17.1": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.17.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.244,
+  "crop": [
+   0.0475,
+   0.025,
+   0.9038,
+   0.9683
+  ]
  },
  "expl.17.2": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.17.2.webp",
-  "credit": "(Lucas Richardson), Public domain, via Wikimedia Commons"
+  "credit": "(Lucas Richardson), Public domain, via Wikimedia Commons",
+  "ar": 2.279
  },
  "expl.18.0": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.18.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.27,
+  "crop": [
+   0.04,
+   0.025,
+   0.9225,
+   0.9683
+  ]
  },
  "expl.18.1": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.18.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.336,
+  "crop": [
+   0.09,
+   0.025,
+   0.85,
+   0.8483
+  ]
  },
  "expl.19.0": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.19.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.17,
+  "crop": [
+   0.0938,
+   0.0233,
+   0.7588,
+   0.865
+  ]
  },
  "expl.19.1": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.19.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.216,
+  "crop": [
+   0.0575,
+   0.0233,
+   0.885,
+   0.97
+  ]
  },
  "expl.2.0": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.412,
+  "crop": [
+   0.095,
+   0.0233,
+   0.81,
+   0.765
+  ]
  },
  "expl.2.1": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.416,
+  "crop": [
+   0.035,
+   0.025,
+   0.9362,
+   0.8817
+  ]
  },
  "expl.2.2": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.197,
+  "crop": [
+   0.0788,
+   0.0233,
+   0.8362,
+   0.9317
+  ]
  },
  "expl.20.0": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.20.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.316,
+  "crop": [
+   0.05,
+   0.025,
+   0.9112,
+   0.9233
+  ]
  },
  "expl.20.1": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.20.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.18,
+  "crop": [
+   0.11,
+   0.0233,
+   0.8588,
+   0.97
+  ]
  },
  "expl.21.0": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.21.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.284,
+  "crop": [
+   0.0375,
+   0.0317,
+   0.9262,
+   0.9617
+  ]
  },
  "expl.21.1": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.21.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.55,
+  "crop": [
+   0.0575,
+   0.025,
+   0.835,
+   0.7183
+  ]
  },
  "expl.22.0": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.22.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0,
+  "crop": [
+   0.17,
+   0.0233,
+   0.7212,
+   0.9617
+  ]
  },
  "expl.22.1": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.22.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.49,
+  "crop": [
+   0.0288,
+   0.025,
+   0.9688,
+   0.8667
+  ]
  },
  "expl.3.0": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.192,
+  "crop": [
+   0.0825,
+   0.0317,
+   0.8525,
+   0.9533
+  ]
  },
  "expl.4.0": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.327,
+  "crop": [
+   0.0562,
+   0.025,
+   0.8875,
+   0.8917
+  ]
  },
  "expl.4.1": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.366,
+  "crop": [
+   0.0825,
+   0.025,
+   0.835,
+   0.815
+  ]
  },
  "expl.4.2": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.4.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.511,
+  "crop": [
+   0.005,
+   0.025,
+   0.9875,
+   0.8717
+  ]
  },
  "expl.5.0": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.5.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.951,
+  "crop": [
+   0.19,
+   0.025,
+   0.685,
+   0.96
+  ]
  },
  "expl.5.1": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.5.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.267,
+  "crop": [
+   0.0325,
+   0.025,
+   0.9125,
+   0.96
+  ]
  },
  "expl.6.0": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.6.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.241,
+  "crop": [
+   0.0988,
+   0.025,
+   0.8112,
+   0.8717
+  ]
  },
  "expl.6.1": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.6.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.161,
+  "crop": [
+   0.1312,
+   0.025,
+   0.8038,
+   0.9233
+  ]
  },
  "expl.7.0": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.7.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.478,
+  "crop": [
+   0.0075,
+   0.025,
+   0.985,
+   0.8883
+  ]
  },
  "expl.7.1": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.7.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.478,
+  "crop": [
+   0.0075,
+   0.025,
+   0.985,
+   0.8883
+  ]
  },
  "expl.7.2": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.7.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.478,
+  "crop": [
+   0.0075,
+   0.025,
+   0.985,
+   0.8883
+  ]
  },
  "expl.8.0": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.8.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.157,
+  "crop": [
+   0.1262,
+   0.025,
+   0.84,
+   0.9683
+  ]
  },
  "expl.8.1": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.8.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.8.2": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.8.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.458,
+  "crop": [
+   0.095,
+   0.025,
+   0.86,
+   0.7867
+  ]
  },
  "expl.9.0": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.9.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.413,
+  "crop": [
+   0.0088,
+   0.0233,
+   0.9362,
+   0.8833
+  ]
  },
  "expl.9.1": {
   "src": "media/img/sci.magnets.electromagnets.L5/expl.9.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a1": {
   "src": "media/img/sci.magnets.electromagnets.L5/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.376,
+  "crop": [
+   0.0375,
+   0.025,
+   0.9288,
+   0.9
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.magnets.electromagnets.L5/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.368,
+  "crop": [
+   0.1588,
+   0.025,
+   0.665,
+   0.6483
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.magnets.electromagnets.L5/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.08,
+  "crop": [
+   0.13,
+   0.025,
+   0.7262,
+   0.8967
+  ]
  },
  "flow.ch1": {
   "src": "media/img/sci.magnets.electromagnets.L5/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.383,
+  "crop": [
+   0.01,
+   0.025,
+   0.93,
+   0.8967
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.magnets.electromagnets.L5/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.38,
+  "crop": [
+   0.0375,
+   0.025,
+   0.93,
+   0.8983
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.magnets.electromagnets.L5/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.377,
+  "crop": [
+   0.01,
+   0.025,
+   0.9262,
+   0.8967
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.magnets.electromagnets.L5/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.073,
+  "crop": [
+   0.1312,
+   0.025,
+   0.715,
+   0.8883
+  ]
  },
  "hook": {
   "src": "media/img/sci.magnets.electromagnets.L5/hook.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.63,
+  "crop": [
+   0.0075,
+   0.1167,
+   0.9862,
+   0.8067
+  ]
  },
  "intro.0": {
   "src": "media/img/sci.magnets.electromagnets.L5/intro.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.27,
+  "crop": [
+   0.1075,
+   0.0233,
+   0.8,
+   0.84
+  ]
  },
  "roots.0": {
   "src": "media/img/sci.magnets.electromagnets.L5/roots.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.412,
+  "crop": [
+   0.0188,
+   0.095,
+   0.9212,
+   0.87
+  ]
  },
  "setup.a1.0": {
   "src": "media/img/sci.magnets.electromagnets.L5/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.202,
+  "crop": [
+   0.065,
+   0.025,
+   0.8325,
+   0.9233
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.magnets.electromagnets.L5/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a1.2": {
   "src": "media/img/sci.magnets.electromagnets.L5/setup.a1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.326,
+  "crop": [
+   0.08,
+   0.025,
+   0.8638,
+   0.8683
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.magnets.electromagnets.L5/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.239,
+  "crop": [
+   0.0788,
+   0.0233,
+   0.8362,
+   0.9
+  ]
  },
  "setup.a2.1": {
   "src": "media/img/sci.magnets.electromagnets.L5/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.161,
+  "crop": [
+   0.1312,
+   0.025,
+   0.8038,
+   0.9233
+  ]
  },
  "setup.a2.2": {
   "src": "media/img/sci.magnets.electromagnets.L5/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.12,
+  "crop": [
+   0.0925,
+   0.0233,
+   0.815,
+   0.97
+  ]
  },
  "setup.a3.0": {
   "src": "media/img/sci.magnets.electromagnets.L5/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.184,
+  "crop": [
+   0.095,
+   0.0233,
+   0.835,
+   0.94
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.magnets.electromagnets.L5/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.358,
+  "crop": [
+   0.0375,
+   0.025,
+   0.905,
+   0.8883
+  ]
  },
  "setup.a3.2": {
   "src": "media/img/sci.magnets.electromagnets.L5/setup.a3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.325,
+  "crop": [
+   0.0975,
+   0.025,
+   0.785,
+   0.79
+  ]
  },
  "setup.ch1.0": {
   "src": "media/img/sci.magnets.electromagnets.L5/setup.ch1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.439,
+  "crop": [
+   0.045,
+   0.025,
+   0.9225,
+   0.855
+  ]
  },
  "setup.ch1.1": {
   "src": "media/img/sci.magnets.electromagnets.L5/setup.ch1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.216,
+  "crop": [
+   0.0575,
+   0.0233,
+   0.885,
+   0.97
+  ]
  },
  "setup.ch1.2": {
   "src": "media/img/sci.magnets.electromagnets.L5/setup.ch1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.298,
+  "crop": [
+   0.0575,
+   0.0233,
+   0.8212,
+   0.8433
+  ]
  },
  "setup.ch1.3": {
   "src": "media/img/sci.magnets.electromagnets.L5/setup.ch1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.348,
+  "crop": [
+   0.0612,
+   0.025,
+   0.8575,
+   0.8483
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.magnets.electromagnets.L5/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.386,
+  "crop": [
+   0.02,
+   0.0233,
+   0.96,
+   0.9233
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.magnets.electromagnets.L5/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.457,
+  "crop": [
+   0.0325,
+   0.025,
+   0.9125,
+   0.835
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.magnets.electromagnets.L5/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.3": {
   "src": "media/img/sci.magnets.electromagnets.L5/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.194,
+  "crop": [
+   0.0875,
+   0.0233,
+   0.8688,
+   0.97
+  ]
  },
  "setup.e1.4": {
   "src": "media/img/sci.magnets.electromagnets.L5/setup.e1.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.261,
+  "crop": [
+   0.0362,
+   0.0233,
+   0.9175,
+   0.97
+  ]
  },
  "setup.e1.5": {
   "src": "media/img/sci.magnets.electromagnets.L5/setup.e1.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.301,
+  "crop": [
+   0.07,
+   0.025,
+   0.86,
+   0.8817
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.magnets.electromagnets.L5/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.439,
+  "crop": [
+   0.045,
+   0.025,
+   0.9225,
+   0.855
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.magnets.electromagnets.L5/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e2.2": {
   "src": "media/img/sci.magnets.electromagnets.L5/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.12,
+  "crop": [
+   0.22,
+   0.0233,
+   0.6875,
+   0.8183
+  ]
  },
  "setup.e2.3": {
   "src": "media/img/sci.magnets.electromagnets.L5/setup.e2.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.542,
+  "crop": [
+   0.0575,
+   0.025,
+   0.8462,
+   0.7317
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.magnets.electromagnets.L5/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.59,
+  "crop": [
+   0.07,
+   0.025,
+   0.8725,
+   0.7317
+  ]
  },
  "setup.g1.1": {
   "src": "media/img/sci.magnets.electromagnets.L5/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.161,
+  "crop": [
+   0.1312,
+   0.025,
+   0.8038,
+   0.9233
+  ]
  },
  "setup.g1.2": {
   "src": "media/img/sci.magnets.electromagnets.L5/setup.g1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.357,
+  "crop": [
+   0.0575,
+   0.0233,
+   0.8925,
+   0.8767
+  ]
  },
  "setup.g1.3": {
   "src": "media/img/sci.magnets.electromagnets.L5/setup.g1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.034,
+  "crop": [
+   0.125,
+   0.025,
+   0.75,
+   0.9667
+  ]
  },
  "setup.p1.0": {
   "src": "media/img/sci.magnets.electromagnets.L5/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.377,
+  "crop": [
+   0.0438,
+   0.025,
+   0.9125,
+   0.8833
+  ]
  },
  "setup.p1.1": {
   "src": "media/img/sci.magnets.electromagnets.L5/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.075,
+  "crop": [
+   0.1575,
+   0.1433,
+   0.685,
+   0.85
+  ]
  },
  "setup.p1.2": {
   "src": "media/img/sci.magnets.electromagnets.L5/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.274,
+  "crop": [
+   0.0288,
+   0.025,
+   0.9238,
+   0.9667
+  ]
  },
  "setup.p1.3": {
   "src": "media/img/sci.magnets.electromagnets.L5/setup.p1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.451,
+  "crop": [
+   0.0575,
+   0.1183,
+   0.885,
+   0.8133
+  ]
  },
  "spot.0": {
   "src": "media/img/sci.magnets.electromagnets.L5/spot.0.webp",
@@ -396,7 +980,14 @@
  },
  "spot.3": {
   "src": "media/img/sci.magnets.electromagnets.L5/spot.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.295,
+  "crop": [
+   0.17,
+   0.025,
+   0.8075,
+   0.8317
+  ]
  },
  "spot.4": {
   "src": "media/img/sci.magnets.electromagnets.L5/spot.4.webp",
@@ -415,11 +1006,25 @@
  },
  "story.2": {
   "src": "media/img/sci.magnets.electromagnets.L5/story.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.244,
+  "crop": [
+   0.0575,
+   0.025,
+   0.885,
+   0.9483
+  ]
  },
  "story.4": {
   "src": "media/img/sci.magnets.electromagnets.L5/story.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.326,
+  "crop": [
+   0.075,
+   0.025,
+   0.85,
+   0.855
+  ]
  },
  "story.5": {
   "src": "media/img/sci.magnets.electromagnets.L5/story.5.webp",
@@ -428,7 +1033,14 @@
  },
  "summary": {
   "src": "media/img/sci.magnets.electromagnets.L5/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.256,
+  "crop": [
+   0.0325,
+   0.025,
+   0.9125,
+   0.9683
+  ]
  },
  "term.0": {
   "src": "media/img/sci.magnets.electromagnets.L5/term.0.webp",
@@ -470,7 +1082,14 @@
  },
  "term.12": {
   "src": "media/img/sci.magnets.electromagnets.L5/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.28,
+  "crop": [
+   0.1825,
+   0.2267,
+   0.635,
+   0.6617
+  ]
  },
  "term.13": {
   "src": "media/img/sci.magnets.electromagnets.L5/term.13.webp",
@@ -485,7 +1104,14 @@
  },
  "term.14": {
   "src": "media/img/sci.magnets.electromagnets.L5/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.448,
+  "crop": [
+   0.0525,
+   0.0867,
+   0.8975,
+   0.8267
+  ]
  },
  "term.15": {
   "src": "media/img/sci.magnets.electromagnets.L5/term.15.webp",
@@ -500,11 +1126,19 @@
  },
  "term.16": {
   "src": "media/img/sci.magnets.electromagnets.L5/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.297,
+  "crop": [
+   0.12,
+   0.025,
+   0.7925,
+   0.815
+  ]
  },
  "term.17": {
   "src": "media/img/sci.magnets.electromagnets.L5/term.17.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.501
  },
  "term.18": {
   "src": "media/img/sci.magnets.electromagnets.L5/term.18.webp",
@@ -557,11 +1191,25 @@
  },
  "term.22": {
   "src": "media/img/sci.magnets.electromagnets.L5/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.065,
+  "crop": [
+   0.16,
+   0.1433,
+   0.6788,
+   0.85
+  ]
  },
  "term.23": {
   "src": "media/img/sci.magnets.electromagnets.L5/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.601,
+  "crop": [
+   0.0325,
+   0.1,
+   0.9125,
+   0.76
+  ]
  },
  "term.24": {
   "src": "media/img/sci.magnets.electromagnets.L5/term.24.webp",
@@ -576,7 +1224,14 @@
  },
  "term.25": {
   "src": "media/img/sci.magnets.electromagnets.L5/term.25.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.433,
+  "crop": [
+   0.1138,
+   0.0867,
+   0.7988,
+   0.7433
+  ]
  },
  "term.26": {
   "src": "media/img/sci.magnets.electromagnets.L5/term.26.webp",
@@ -591,7 +1246,14 @@
  },
  "term.27": {
   "src": "media/img/sci.magnets.electromagnets.L5/term.27.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.286,
+  "crop": [
+   0.0675,
+   0.095,
+   0.8662,
+   0.8983
+  ]
  },
  "term.28": {
   "src": "media/img/sci.magnets.electromagnets.L5/term.28.webp",
@@ -705,7 +1367,14 @@
  },
  "term.37": {
   "src": "media/img/sci.magnets.electromagnets.L5/term.37.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.472,
+  "crop": [
+   0.1675,
+   0.1617,
+   0.6662,
+   0.6033
+  ]
  },
  "term.38": {
   "src": "media/img/sci.magnets.electromagnets.L5/term.38.webp",
@@ -714,11 +1383,25 @@
  },
  "term.39": {
   "src": "media/img/sci.magnets.electromagnets.L5/term.39.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.353,
+  "crop": [
+   0.0525,
+   0.0733,
+   0.8525,
+   0.84
+  ]
  },
  "term.4": {
   "src": "media/img/sci.magnets.electromagnets.L5/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.197,
+  "crop": [
+   0.0788,
+   0.0233,
+   0.8362,
+   0.9317
+  ]
  },
  "term.40": {
   "src": "media/img/sci.magnets.electromagnets.L5/term.40.webp",
@@ -793,7 +1476,14 @@
  },
  "term.47": {
   "src": "media/img/sci.magnets.electromagnets.L5/term.47.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.308,
+  "crop": [
+   0.2375,
+   0.175,
+   0.6262,
+   0.6383
+  ]
  },
  "term.5": {
   "src": "media/img/sci.magnets.electromagnets.L5/term.5.webp",
@@ -819,7 +1509,14 @@
  },
  "term.7": {
   "src": "media/img/sci.magnets.electromagnets.L5/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.446,
+  "crop": [
+   0.14,
+   0.13,
+   0.77,
+   0.71
+  ]
  },
  "term.8": {
   "src": "media/img/sci.magnets.electromagnets.L5/term.8.webp",
@@ -834,6 +1531,13 @@
  },
  "term.9": {
   "src": "media/img/sci.magnets.electromagnets.L5/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.161,
+  "crop": [
+   0.1312,
+   0.025,
+   0.8038,
+   0.9233
+  ]
  }
 }
