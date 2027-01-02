@@ -1,9 +1,13 @@
 # Sun, Moon and stars: why the Sun is a star and the Moon is not
 `sci.sky.sun-moon-stars.L3`
 
-**Summary.** The Sun is a star, so why does it look huge while other stars look like tiny dots? In this lesson you will test a near lamp and a far lamp, find out whether a Moon in your room makes its own light, and keep a five-night sky diary.
+**Summary.** The Sun is a star, so why does it look huge while other stars look like tiny dots? In this lesson you will watch a torch from four places and score how big and bright it looks. You will also find out whether a Moon in your room makes its own light, and keep a five-night sky diary.
 
-**Intro.** *Hold up one finger at arm's length. You can hide the whole Moon behind it. But the Moon is about 3,500 kilometres wide, wider than India. How can a finger hide something so big?* Tonight, look up from a window, a balcony or the terrace. From a city you may see only a few dozen stars, because street lights brighten the sky. Some of them twinkle. One or two bright dots may shine steadily. In the daytime the Sun is the brightest light, so bright that you must never look at it. Here is the question for this lesson. Is the Sun a different kind of thing from the stars? Or is it the same kind of thing, just much closer?
+**Intro.** *In the day the Sun is so bright that you must never look at it, and you can feel its heat on your skin. At night a star is a tiny dot, and you feel no heat from it at all. Yet astronomers say the Sun is a star. If that is true, why does the Sun look so big and bright, when every other star looks like a tiny dot?* Tonight, look up from a window, a balcony or the terrace. From a city you may see only a few dozen stars, because street lights brighten the sky. Some of them twinkle. One or two bright dots may shine steadily. 
+
+**The big question, asked again at the end.** If the Sun is a star, why does the Sun look so big and bright, when every other star looks like a tiny dot?
+
+**The idea a true answer holds (only IAm sees this).** The Sun is the same kind of thing as the stars we see at night. It looks so much bigger and brighter only because it is so much nearer to us. A far light looks smaller because it takes up less of what you see. It looks dimmer because its light spreads out on the long trip, so less of it reaches your eye. The next nearest stars are about 270,000 times further away than the Sun.
 
 ## Learning outcomes
 0. I can say what a star, a planet and a moon are, and which of them make their own light.

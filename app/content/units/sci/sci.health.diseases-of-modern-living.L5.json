@@ -2142,14 +2142,14 @@
        "f": "Polished white rice as the main grain.",
        "b": "Debated. Scientists still disagree about how big a part polished rice plays, so put it in the tricky pile.",
        "img": {
-        "src": "media/cards/diseases-of-modern-living-L5-g1-0-21.jpg",
+        "src": "media/cards/diseases-of-modern-living-L5-g1-0-21b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.822,
+        "ar": 1.197,
         "crop": [
-         0.0,
-         0.2683,
-         1.0,
-         0.7317
+         0.1438,
+         0.175,
+         0.7125,
+         0.7933
         ]
        }
       },

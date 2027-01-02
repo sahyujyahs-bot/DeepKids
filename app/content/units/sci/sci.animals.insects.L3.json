@@ -1283,7 +1283,7 @@
        "f": "Mosquito: pupa",
        "b": "A comma-shaped swimmer who does not eat and dives when a shadow falls on her.",
        "img": {
-        "src": "media/cards/insects-L3-g1-0-10.jpg",
+        "src": "media/cards/insects-L3-g1-0-10b.jpg",
         "credit": "drawn for DeepKids",
         "ar": 1.333
        }
@@ -1382,14 +1382,14 @@
        "f": "Grasshopper: nymph",
        "b": "She looks like a small grasshopper with tiny wing buds. Her wings grow with each moult.",
        "img": {
-        "src": "media/cards/insects-L3-g1-0-17.jpg",
+        "src": "media/cards/insects-L3-g1-0-17b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.511,
+        "ar": 1.646,
         "crop": [
-         0.07,
-         0.24,
-         0.8612,
-         0.76
+         0.0,
+         0.19,
+         1.0,
+         0.81
         ]
        }
       },
@@ -1672,15 +1672,9 @@
        "f": "A wasp hovers over a picnic.",
        "b": "A nuisance at the picnic. All summer, the same wasp hunts caterpillars to feed her young.",
        "img": {
-        "src": "media/cards/insects-L3-g2-0-06.jpg",
+        "src": "media/cards/insects-L3-g2-0-06b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.277,
-        "crop": [
-         0.0575,
-         0.0133,
-         0.9038,
-         0.9433
-        ]
+        "ar": 1.333
        }
       },
       {

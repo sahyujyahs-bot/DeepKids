@@ -3,7 +3,11 @@
 
 **Summary.** Where does the energy that moves and heats things around you come from? In this lesson you will hunt for energy at work at home, drop a marble into atta from different heights, and trace where energy came from, step by step.
 
-**Intro.** *Try three things. Switch on a torch. Clap your hands hard. Hold your palm near, not on, a cup of hot tea. The torch gave light, the clap made a sound, and the tea warmed your hand. What do these three have in common?* Each one made something happen. Scientists say that whatever makes something happen needs energy. In this lesson you go on a hunt for energy in your home. You drop a marble into a tray of atta from different heights to see what more energy does. And you find out where the energy for almost everything around you comes from.
+**Intro.** *Lift a marble high above a tray of atta and let go. The marble falls, digs a small hole in the atta and lands with a thud. Then it lies still. What made the marble able to dig that hole? Follow it back, step by step, as far as you can. And now that the marble lies still, where has its movement gone?* Scientists say that whatever makes something happen needs energy. In this lesson you go on a hunt for energy in your home. You drop a marble into a tray of atta from different heights to see what more energy does. And you find out where the energy for almost everything around you comes from.
+
+**The big question, asked again at the end.** A marble falls into a tray of atta, digs a hole and lies still. What made the marble able to dig the hole? Follow it back as far as you can. And where did its movement go when it stopped?
+
+**The idea a true answer holds (only IAm sees this).** Lifting the marble took energy from your arm, and that energy was stored in the marble while it was held up. As the marble fell, the stored energy became movement energy. Your arm's energy came from food, and the food's energy came from sunlight caught by plants. When the marble stopped, its energy passed into moving the atta, the thud and a tiny warming. Energy is never made or used up, only passed on.
 
 ## Learning outcomes
 0. I can say what energy is: what is needed to make something move, light up, heat up or make a sound.
@@ -214,7 +218,7 @@ Arjun took his steel plate and spoon to the window, where the morning sun lay in
   - Check: Which chain is in the right order? → **SUN, rice plant, idli, you running**
 ### g2 · Pass the Sunshine (15 min)
 - **rules:** Make a ball: crumple 6 sheets of yellow paper together into one loose ball. This is the Sun's energy.; Lay the 6 role cards in a row, in order from SUN to CRATER IN THE ATTA. Put the HEAT card on a bowl at the side.; Share the roles out. With 2 players, one takes the first three roles and the other takes the last three. With more players, give out the roles in order, one or more each.; The SUN passes the ball to the RICE PLANT and says, 'I give you my light.' Each player passes it on and says what they do with the energy.; At each of the 5 passes, the receiver tears off one sheet and drops it in the HEAT bowl. This is energy that spreads out as warmth.; At the end, count the sheets left in the ball and the sheets in the HEAT bowl. Add them up.; Playing alone: play every role yourself. Move the ball along the row of cards, tearing off one sheet into the bowl at each pass.
-- **Printable cards: 6 role cards and 1 HEAT card (cut out):** SUN [picture]; RICE PLANT [picture]; IDLI; CHILD; MARBLE LIFTED UP; CRATER IN THE ATTA; HEAT (put this card on a bowl)
+- **Printable cards: 6 role cards and 1 HEAT card (cut out):** SUN [picture]; RICE PLANT [picture]; IDLI [picture]; CHILD; MARBLE LIFTED UP; CRATER IN THE ATTA; HEAT (put this card on a bowl)
 - **s1 (3 min)**  
   *Parent does:* 1. Crumple 6 sheets of yellow paper together into one ball. 2. Lay out the role cards in a row, put the HEAT card on a bowl and share out the roles.  
   *Parent says:* This ball is energy from the Sun. We'll pass it along the chain. Watch what happens to it.  

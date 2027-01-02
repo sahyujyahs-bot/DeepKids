@@ -1251,16 +1251,16 @@
        "f": "A vampire squid's glowing cloud",
        "b": "Alive: yes. When a lamp goes off: needs no lamp, and carries on in the dark. Needs a lamp to start: no. Lives in the sea: yes. Kind: bioluminescence.",
        "img": {
-        "src": "media/cards/living-light-L5-g1-0-15.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.332
+        "src": "media/cards/living-light-L5-g1-0-15b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "A dragonfish's red lamp",
        "b": "Alive: yes. When a lamp goes off: needs no lamp, and carries on in the dark. Needs a lamp to start: no. Lives in the sea: yes. Kind: bioluminescence.",
        "img": {
-        "src": "media/cards/living-light-L5-g1-0-16.jpg",
+        "src": "media/cards/living-light-L5-g1-0-16b.jpg",
         "credit": "drawn for DeepKids",
         "ar": 1.333
        }
@@ -1269,9 +1269,9 @@
        "f": "A milky sea seen from space",
        "b": "Alive: yes. When a lamp goes off: needs no lamp, and carries on in the dark. Needs a lamp to start: no. Lives in the sea: yes. Kind: bioluminescence.",
        "img": {
-        "src": "media/cards/living-light-L5-g1-0-17.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.332
+        "src": "media/cards/living-light-L5-g1-0-17b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       }
      ]

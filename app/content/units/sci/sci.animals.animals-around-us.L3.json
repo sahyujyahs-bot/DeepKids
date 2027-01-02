@@ -601,41 +601,53 @@
       {
        "f": "Crow",
        "img": {
-        "src": "media/cards/animals-around-us-L3-g1-0-00.jpg",
+        "src": "media/cards/animals-around-us-L3-g1-0-00b.jpg",
         "credit": "avocat, CC BY, via iNaturalist",
-        "ar": 1.402
+        "ar": 2.185,
+        "crop": [
+         0.0188,
+         0.1578,
+         0.975,
+         0.633
+        ]
        }
       },
       {
        "f": "Baya weaver bird",
        "img": {
-        "src": "media/cards/animals-around-us-L3-g1-0-01.jpg",
-        "credit": "Ram Dayal Vaishnav, CC BY, via iNaturalist",
-        "ar": 1.22
+        "src": "media/cards/animals-around-us-L3-g1-0-01b.jpg",
+        "credit": "Daniel S. Katz, CC BY, via iNaturalist",
+        "ar": 1.0
        }
       },
       {
        "f": "Tailorbird",
        "img": {
-        "src": "media/cards/animals-around-us-L3-g1-0-02.jpg",
-        "credit": "Pearson Scott Foresman, Public domain, via Wikimedia Commons",
-        "ar": 1.079
+        "src": "media/cards/animals-around-us-L3-g1-0-02b.jpg",
+        "credit": "Sunny Joseph, CC BY, via iNaturalist",
+        "ar": 1.572
        }
       },
       {
        "f": "Rock pigeon",
        "img": {
-        "src": "media/cards/animals-around-us-L3-g1-0-03.jpg",
-        "credit": "Trougnouf, CC BY 4.0, via Wikimedia Commons",
-        "ar": 0.562
+        "src": "media/cards/animals-around-us-L3-g1-0-03b.jpg",
+        "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist",
+        "ar": 1.777,
+        "crop": [
+         0.0,
+         0.4241,
+         1.0,
+         0.5759
+        ]
        }
       },
       {
        "f": "Honey bee",
        "img": {
-        "src": "media/cards/animals-around-us-L3-g1-0-04.jpg",
+        "src": "media/cards/animals-around-us-L3-g1-0-04b.jpg",
         "credit": "John Severns (Severnjc), Public domain, via Wikimedia Commons",
-        "ar": 1.114
+        "ar": 1.264
        }
       },
       {
@@ -665,41 +677,41 @@
       {
        "f": "Indian grey hornbill",
        "img": {
-        "src": "media/cards/animals-around-us-L3-g1-0-08.jpg",
-        "credit": "Jagdish Singh Negi, CC BY, via iNaturalist",
-        "ar": 1.5
+        "src": "media/cards/animals-around-us-L3-g1-0-08b.jpg",
+        "credit": "Rajesh Balakrishnan, CC BY, via iNaturalist",
+        "ar": 1.501
        }
       },
       {
        "f": "Rat",
        "img": {
-        "src": "media/cards/animals-around-us-L3-g1-0-09.jpg",
+        "src": "media/cards/animals-around-us-L3-g1-0-09b.jpg",
         "credit": "Ansil B.R., CC BY, via iNaturalist",
-        "ar": 1.698
+        "ar": 1.495
        }
       },
       {
        "f": "Fruit bat",
        "img": {
-        "src": "media/cards/animals-around-us-L3-g1-0-10.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist",
-        "ar": 1.402
+        "src": "media/cards/animals-around-us-L3-g1-0-10b.jpg",
+        "credit": "sunnyjosef, CC BY, via iNaturalist",
+        "ar": 1.368
        }
       },
       {
        "f": "Potter wasp",
        "img": {
-        "src": "media/cards/animals-around-us-L3-g1-0-11.jpg",
-        "credit": "Hopeland, CC BY, via iNaturalist",
-        "ar": 1.5
+        "src": "media/cards/animals-around-us-L3-g1-0-11b.jpg",
+        "credit": "Haneesh K M, CC0, via iNaturalist",
+        "ar": 1.124
        }
       },
       {
        "f": "Palm squirrel",
        "img": {
-        "src": "media/cards/animals-around-us-L3-g1-0-12.jpg",
-        "credit": "Paulmathi Vinod, CC BY, via iNaturalist",
-        "ar": 0.75
+        "src": "media/cards/animals-around-us-L3-g1-0-12b.jpg",
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 1.698
        }
       },
       {
@@ -713,17 +725,17 @@
       {
        "f": "Black ant",
        "img": {
-        "src": "media/cards/animals-around-us-L3-g1-0-14.jpg",
-        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist",
-        "ar": 1.5
+        "src": "media/cards/animals-around-us-L3-g1-0-14b.jpg",
+        "credit": "stli_, CC BY, via iNaturalist",
+        "ar": 1.402
        }
       },
       {
        "f": "Earthworm",
        "img": {
-        "src": "media/cards/animals-around-us-L3-g1-0-15.jpg",
-        "credit": "renjus box, CC BY, via iNaturalist",
-        "ar": 1.779
+        "src": "media/cards/animals-around-us-L3-g1-0-15b.jpg",
+        "credit": "José Garrido, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       }
      ]
@@ -935,27 +947,27 @@
        "f": "Crow",
        "b": "SUN: a day animal",
        "img": {
-        "src": "media/cards/animals-around-us-L3-g2-0-00.jpg",
+        "src": "media/cards/animals-around-us-L3-g2-0-00b.jpg",
         "credit": "avocat, CC BY, via iNaturalist",
-        "ar": 0.75
+        "ar": 1.22
        }
       },
       {
        "f": "Owl",
        "b": "MOON: a night animal",
        "img": {
-        "src": "media/cards/animals-around-us-L3-g2-0-01.jpg",
+        "src": "media/cards/animals-around-us-L3-g2-0-01b.jpg",
         "credit": "Parth Kansara, CC BY, via iNaturalist",
-        "ar": 0.75
+        "ar": 0.801
        }
       },
       {
        "f": "Fruit bat",
        "b": "MOON: a night animal",
        "img": {
-        "src": "media/cards/animals-around-us-L3-g2-0-02.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist",
-        "ar": 0.75
+        "src": "media/cards/animals-around-us-L3-g2-0-02b.jpg",
+        "credit": "sam-rajnikant, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -971,18 +983,18 @@
        "f": "House gecko",
        "b": "MOON: a night animal",
        "img": {
-        "src": "media/cards/animals-around-us-L3-g2-0-04.jpg",
-        "credit": "Navaneeth Sini George, CC BY, via iNaturalist",
-        "ar": 0.75
+        "src": "media/cards/animals-around-us-L3-g2-0-04b.jpg",
+        "credit": "Sunny Joseph, CC BY, via iNaturalist",
+        "ar": 1.509
        }
       },
       {
        "f": "Butterfly",
        "b": "SUN: a day animal",
        "img": {
-        "src": "media/cards/animals-around-us-L3-g2-0-05.jpg",
-        "credit": "Devin, CC BY, via iNaturalist",
-        "ar": 0.623
+        "src": "media/cards/animals-around-us-L3-g2-0-05b.jpg",
+        "credit": "sunnyjosef, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -1007,9 +1019,15 @@
        "f": "Pigeon",
        "b": "SUN: a day animal",
        "img": {
-        "src": "media/cards/animals-around-us-L3-g2-0-08.jpg",
-        "credit": "Trougnouf, CC BY 4.0, via Wikimedia Commons",
-        "ar": 1.0
+        "src": "media/cards/animals-around-us-L3-g2-0-08b.jpg",
+        "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist",
+        "ar": 1.777,
+        "crop": [
+         0.0,
+         0.4241,
+         1.0,
+         0.5759
+        ]
        }
       },
       {

@@ -782,14 +782,14 @@
        "f": "Mango",
        "b": "KEEPS RIPENING. A raw mango picked hard ripens after picking, and faster with a ripe fruit nearby.",
        "img": {
-        "src": "media/cards/plant-life-cycle-L4-g2-0-01.jpg",
+        "src": "media/cards/plant-life-cycle-L4-g2-0-01b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.101,
+        "ar": 0.967,
         "crop": [
-         0.2325,
-         0.135,
-         0.5875,
-         0.7117
+         0.1762,
+         0.0533,
+         0.6587,
+         0.9083
         ]
        }
       },
@@ -797,14 +797,14 @@
        "f": "Papaya",
        "b": "KEEPS RIPENING. A papaya that is turning yellow at one end ripens fully on the shelf.",
        "img": {
-        "src": "media/cards/plant-life-cycle-L4-g2-0-02.jpg",
+        "src": "media/cards/plant-life-cycle-L4-g2-0-02b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 0.698,
+        "ar": 1.127,
         "crop": [
-         0.2688,
-         0.065,
-         0.4625,
-         0.8833
+         0.0988,
+         0.0,
+         0.8088,
+         0.9567
         ]
        }
       },

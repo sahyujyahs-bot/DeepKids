@@ -626,14 +626,14 @@
        "f": "One bacterium in a spoon of curd",
        "b": "Organism. A single cell can be a whole living being.",
        "img": {
-        "src": "media/cards/levels-of-life-L5-g1-0-02.jpg",
+        "src": "media/cards/levels-of-life-L5-g1-0-02b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.369,
+        "ar": 1.056,
         "crop": [
-         0.0362,
-         0.06,
-         0.8812,
-         0.8583
+         0.0388,
+         0.0,
+         0.7588,
+         0.9583
         ]
        }
       },

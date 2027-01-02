@@ -1550,14 +1550,14 @@
        "f": "A tin of sardines.",
        "b": "D: The tin is sealed and heated so that microbes are killed and no new ones can get in.",
        "img": {
-        "src": "media/cards/kitchen-science-L5-g1-0-20.jpg",
+        "src": "media/cards/kitchen-science-L5-g1-0-20b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.887,
+        "ar": 1.624,
         "crop": [
-         0.0,
-         0.2933,
-         1.0,
-         0.7067
+         0.0688,
+         0.175,
+         0.8625,
+         0.7083
         ]
        }
       },

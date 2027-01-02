@@ -902,9 +902,15 @@
        "f": "Name a butterfly that migrates in South India.",
        "b": "Blue tiger",
        "img": {
-        "src": "media/cards/rhythms-of-nature-L3-g2-1-16.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.332
+        "src": "media/cards/rhythms-of-nature-L3-g2-1-16b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.381,
+        "crop": [
+         0.135,
+         0.12,
+         0.73,
+         0.705
+        ]
        }
       },
       {

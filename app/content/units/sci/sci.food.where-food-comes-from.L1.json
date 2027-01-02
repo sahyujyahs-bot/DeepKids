@@ -297,9 +297,9 @@
        "f": "Milk",
        "b": "Animal. A cow, a buffalo or a goat makes milk.",
        "img": {
-        "src": "media/cards/where-food-comes-from-g1-0-01.jpg",
-        "credit": "Sagnik Dutta Roy, CC BY, via iNaturalist",
-        "ar": 0.753
+        "src": "media/cards/where-food-comes-from-g1-0-01b.jpg",
+        "credit": "Couleur, via Pixabay",
+        "ar": 1.501
        }
       },
       {
@@ -354,9 +354,9 @@
        "f": "Palak",
        "b": "Plant. Palak is the leaf of the palak plant.",
        "img": {
-        "src": "media/cards/where-food-comes-from-L1-g1-0-06.jpg",
-        "credit": "Tanzil Rahman Tonoy, CC0, via iNaturalist",
-        "ar": 1.331
+        "src": "media/cards/where-food-comes-from-L1-g1-0-06b.jpg",
+        "credit": "Wouter Van Landuyt, CC0, via iNaturalist",
+        "ar": 0.753
        }
       },
       {
@@ -426,15 +426,9 @@
        "f": "Peanuts",
        "b": "Plant. Peanuts are seeds. Their pods grow under the soil.",
        "img": {
-        "src": "media/cards/where-food-comes-from-L1-g1-0-12.jpg",
-        "credit": "drawn for DeepKids",
-        "ar": 1.272,
-        "crop": [
-         0.1612,
-         0.195,
-         0.6775,
-         0.71
-        ]
+        "src": "media/cards/where-food-comes-from-L1-g1-0-12b.jpg",
+        "credit": "Couleur, via Pixabay",
+        "ar": 1.536
        }
       },
       {
@@ -848,9 +842,9 @@
       {
        "f": "A palak plant",
        "img": {
-        "src": "media/cards/where-food-comes-from-g2-0-15.jpg",
-        "credit": "Tanzil Rahman Tonoy, CC0, via iNaturalist",
-        "ar": 1.331
+        "src": "media/cards/where-food-comes-from-g2-0-15b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {

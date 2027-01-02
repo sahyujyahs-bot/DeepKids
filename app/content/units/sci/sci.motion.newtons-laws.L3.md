@@ -1,9 +1,13 @@
 # Inertia: why moving things keep moving and still things stay still
 `sci.motion.newtons-laws.L3`
 
-**Summary.** Why do rolled socks dropped while you walk land past the plate instead of on it? In this lesson you will drop socks while walking at different speeds, roll a ball over a towel, a doormat and a bare floor, and play a game of keep going or change.
+**Summary.** You walk past a plate and drop rolled socks just as your hand passes over it. Where will they land? In this lesson you will drop socks while walking at different speeds, and roll a ball over a towel, a doormat and a bare floor. You will also play a game of keep going or change.
 
-**Intro.** *Try this. Put a card on top of a steel tumbler and a coin on the card. Pull the card away slowly. Now set it up again and flick the card away hard and fast with your finger. Where did the coin go each time? Nothing pushed the coin down into the tumbler. So why did it end up inside?* The coin was sitting still, and it went on sitting still while the card shot out from under it. Then gravity pulled it straight down into the tumbler. This is inertia: things keep doing what they are already doing until a force changes it. In this lesson you test it with your own body, with socks, eggs, water and marbles. You find out why a rolling ball on Earth always stops, why a ball on ice slides so far, and why a spacecraft launched in 1977 is still travelling today.
+**Intro.** *Put a plate on the floor. Walk past it, holding a pair of rolled socks out at your side. When your hand is right above the plate, you open it, and you keep walking. Where will the socks land: on the plate, before it or past it? Why do you think so?* Scientists have a word for what you are about to find: inertia. In this lesson you test it with your own body, with socks, eggs, water and marbles. You find out why a rolling ball on Earth always stops, why a ball on ice slides so far, and why a spacecraft launched in 1977 is still travelling today.
+
+**The big question, asked again at the end.** You walk past a plate and let go of rolled socks when your hand is right above it. Where do the socks land, and why?
+
+**The idea a true answer holds (only IAm sees this).** The socks land past the plate, in the direction you were walking. While you carried the socks, they were moving forward with you. After you let go, nothing pushed them back, so they kept moving forward while gravity pulled them down. This is inertia: a thing keeps doing what it is doing until a force changes it. Walk faster, and the socks land further past the plate.
 
 ## Learning outcomes
 0. I can say Newton's first law in my own words: a thing keeps still, or keeps moving in a straight line at the same speed, until a force changes it.

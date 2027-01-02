@@ -770,9 +770,15 @@
       {
        "f": "Bhindi: Fruit (a bhindi pod cut open to show its seeds)",
        "img": {
-        "src": "media/cards/plant-life-cycle-g1-0-19.jpg",
-        "credit": "Sham dattatray chavhan, CC0, via iNaturalist",
-        "ar": 0.75
+        "src": "media/cards/plant-life-cycle-g1-0-19b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.752,
+        "crop": [
+         0.0,
+         0.2267,
+         0.9612,
+         0.7317
+        ]
        }
       },
       "Pumpkin: Seed (a flat pumpkin seed)",
@@ -1059,9 +1065,9 @@
       {
        "f": "Mango",
        "img": {
-        "src": "media/cards/plant-life-cycle-L3-g2-0-13.jpg",
-        "credit": "JillWellington, via Pixabay",
-        "ar": 0.69
+        "src": "media/cards/plant-life-cycle-L3-g2-0-13b.jpg",
+        "credit": "Shutterbug26, via Pixabay",
+        "ar": 1.501
        }
       },
       {

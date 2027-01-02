@@ -1203,15 +1203,9 @@
        "f": "A bicycle tyre went flat.",
        "b": "Effect card. Keep it face up in the middle of the table.",
        "img": {
-        "src": "media/cards/cause-and-effect-L4-g1-0-01.jpg",
+        "src": "media/cards/cause-and-effect-L4-g1-0-01b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 2.74,
-        "crop": [
-         0.0,
-         0.5133,
-         1.0,
-         0.4867
-        ]
+        "ar": 1.333
        }
       },
       {
@@ -1329,9 +1323,15 @@
        "f": "Air escaped through the hole.",
        "b": "A cause of: A bicycle tyre went flat. Without it, the tyre would stay hard.",
        "img": {
-        "src": "media/cards/cause-and-effect-L4-g1-0-11.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.332
+        "src": "media/cards/cause-and-effect-L4-g1-0-11b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.512,
+        "crop": [
+         0.0,
+         0.025,
+         1.0,
+         0.8817
+        ]
        }
       },
       {

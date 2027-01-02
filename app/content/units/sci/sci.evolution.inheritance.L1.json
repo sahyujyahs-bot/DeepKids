@@ -459,9 +459,15 @@
        "f": "A cat and her kitten",
        "b": "Alike: both cats, with fur and whiskers. Different: the kitten is small, and may be another colour.",
        "img": {
-        "src": "media/cards/inheritance-g2-0-02.jpg",
-        "credit": "Devika M B, CC BY, via iNaturalist",
-        "ar": 1.331
+        "src": "media/cards/inheritance-g2-0-02b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.352,
+        "crop": [
+         0.0725,
+         0.125,
+         0.855,
+         0.8433
+        ]
        }
       },
       {
@@ -477,9 +483,9 @@
        "f": "A mango tree and a mango seedling",
        "b": "Alike: the same kind of leaves. Different: the seedling is tiny.",
        "img": {
-        "src": "media/cards/inheritance-g2-0-04.jpg",
-        "credit": "Navaneeth Sini George, CC BY, via iNaturalist",
-        "ar": 0.75
+        "src": "media/cards/inheritance-g2-0-04b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1417,13 +1423,17 @@
     {
      "t": "fill",
      "p": "A child gets features from both of their ______.",
-     "a": ["parents"],
+     "a": [
+      "parents"
+     ],
      "why": "Half of a child's genes come from the mother and half from the father."
     },
     {
      "t": "fill",
      "p": "Gregor Mendel grew pea plants to find out how features are passed from parents to ______.",
-     "a": ["children"],
+     "a": [
+      "children"
+     ],
      "why": "Mendel's pea plants showed that features are passed on from parents to their young."
     },
     {

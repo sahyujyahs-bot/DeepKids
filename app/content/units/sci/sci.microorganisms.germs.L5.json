@@ -692,9 +692,9 @@
        "f": "Cholera: many watery stools and vomiting",
        "b": "WATER AND FOOD. Boiled or filtered water, and ORS in sips to replace lost water.",
        "img": {
-        "src": "media/cards/germs-L5-g1-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.332
+        "src": "media/cards/germs-L5-g1-0-04b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1036,7 +1036,7 @@
        "f": "Children walk through a forest where ticks live.",
        "b": "NET, COVERED SKIN, NO STANDING WATER. Long sleeves, trousers tucked into socks, and a skin check at the end of the day.",
        "img": {
-        "src": "media/cards/germs-L5-g2-0-17.jpg",
+        "src": "media/cards/germs-L5-g2-0-17b.jpg",
         "credit": "drawn for DeepKids",
         "ar": 1.333
        }

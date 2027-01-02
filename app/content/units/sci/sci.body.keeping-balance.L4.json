@@ -992,14 +992,14 @@
        "f": "Insulin, a little. Move down 1.",
        "b": "The pancreas lets out a little insulin, and the cells take some sugar out of the blood.",
        "img": {
-        "src": "media/cards/keeping-balance-L4-g1-2-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.678,
+        "src": "media/cards/keeping-balance-L4-g1-2-00b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.633,
         "crop": [
-         0.1248,
-         0.2353,
-         0.8407,
-         0.6675
+         0.0,
+         0.125,
+         1.0,
+         0.8167
         ]
        }
       },
@@ -1007,14 +1007,14 @@
        "f": "Insulin, some. Move down 2.",
        "b": "With more insulin, the cells take in more sugar.",
        "img": {
-        "src": "media/cards/keeping-balance-L4-g1-2-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.487,
+        "src": "media/cards/keeping-balance-L4-g1-2-01b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.633,
         "crop": [
-         0.094,
-         0.2174,
-         0.8733,
-         0.7826
+         0.0,
+         0.125,
+         1.0,
+         0.8167
         ]
        }
       },
@@ -1022,23 +1022,29 @@
        "f": "Insulin, a lot. Move down 3.",
        "b": "With a lot of insulin, the muscles, the fat and the liver take in a lot of sugar, and the level falls fast.",
        "img": {
-        "src": "media/cards/keeping-balance-L4-g1-2-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.332
+        "src": "media/cards/keeping-balance-L4-g1-2-02b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.633,
+        "crop": [
+         0.0,
+         0.125,
+         1.0,
+         0.8167
+        ]
        }
       },
       {
        "f": "Glucagon, a little. Move up 1.",
        "b": "The pancreas lets out a little glucagon, and the liver lets some stored sugar out.",
        "img": {
-        "src": "media/cards/keeping-balance-L4-g1-2-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.599,
+        "src": "media/cards/keeping-balance-L4-g1-2-03b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.633,
         "crop": [
-         0.1344,
-         0.179,
-         0.8656,
-         0.7212
+         0.0,
+         0.125,
+         1.0,
+         0.8167
         ]
        }
       },
@@ -1046,14 +1052,14 @@
        "f": "Glucagon, some. Move up 2.",
        "b": "With more glucagon, the liver lets out more sugar.",
        "img": {
-        "src": "media/cards/keeping-balance-L4-g1-2-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.475,
+        "src": "media/cards/keeping-balance-L4-g1-2-04b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.633,
         "crop": [
-         0.142,
-         0.1432,
-         0.8407,
-         0.7596
+         0.0,
+         0.125,
+         1.0,
+         0.8167
         ]
        }
       },
@@ -1065,14 +1071,14 @@
        "f": "The liver stores sugar. Move down 2.",
        "b": "Insulin tells the liver to join glucose into glycogen and keep it for later.",
        "img": {
-        "src": "media/cards/keeping-balance-L4-g1-2-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.311,
+        "src": "media/cards/keeping-balance-L4-g1-2-06b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.566,
         "crop": [
          0.0,
-         0.0128,
-         0.9309,
-         0.9463
+         0.09,
+         1.0,
+         0.8517
         ]
        }
       },
@@ -1095,15 +1101,9 @@
        "f": "Muscles take in sugar. Move down 2.",
        "b": "Insulin tells the muscle cells to take in sugar. They use it or store it.",
        "img": {
-        "src": "media/cards/keeping-balance-L4-g1-2-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.5,
-        "crop": [
-         0.023,
-         0.0639,
-         0.9501,
-         0.844
-        ]
+        "src": "media/cards/keeping-balance-L4-g1-2-08b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1119,14 +1119,14 @@
        "f": "Insulin, a little. Move down 1.",
        "b": "The pancreas lets out a little insulin, and the cells take some sugar out of the blood.",
        "img": {
-        "src": "media/cards/keeping-balance-L4-g1-2-10.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.678,
+        "src": "media/cards/keeping-balance-L4-g1-2-10b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.633,
         "crop": [
-         0.1248,
-         0.2353,
-         0.8407,
-         0.6675
+         0.0,
+         0.125,
+         1.0,
+         0.8167
         ]
        }
       },
@@ -1134,14 +1134,14 @@
        "f": "Glucagon, a little. Move up 1.",
        "b": "The pancreas lets out a little glucagon, and the liver lets some stored sugar out.",
        "img": {
-        "src": "media/cards/keeping-balance-L4-g1-2-11.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.599,
+        "src": "media/cards/keeping-balance-L4-g1-2-11b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.633,
         "crop": [
-         0.1344,
-         0.179,
-         0.8656,
-         0.7212
+         0.0,
+         0.125,
+         1.0,
+         0.8167
         ]
        }
       }

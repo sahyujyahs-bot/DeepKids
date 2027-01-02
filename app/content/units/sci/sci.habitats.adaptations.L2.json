@@ -495,69 +495,45 @@
        "f": "Air in!",
        "b": "Your swim bladder fills up. Rise up tall on your toes.",
        "img": {
-        "src": "media/cards/adaptations-L2-g2-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.644,
-        "crop": [
-         0.0,
-         0.1893,
-         1.0,
-         0.8107
-        ]
+        "src": "media/cards/adaptations-L2-g2-0-00b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Air out!",
        "b": "Your swim bladder gets smaller. Sink down into a crouch.",
        "img": {
-        "src": "media/cards/adaptations-L2-g2-0-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.223,
-        "crop": [
-         0.0921,
-         0.0921,
-         0.833,
-         0.9079
-        ]
+        "src": "media/cards/adaptations-L2-g2-0-01b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Tail fin!",
        "b": "Wiggle your bottom from side to side and move two steps forward.",
        "img": {
-        "src": "media/cards/adaptations-L2-g2-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.332
+        "src": "media/cards/adaptations-L2-g2-0-02b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Side fins!",
        "b": "Hold your arms out like side fins and turn round slowly.",
        "img": {
-        "src": "media/cards/adaptations-L2-g2-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.944,
-        "crop": [
-         0.0,
-         0.2634,
-         1.0,
-         0.6854
-        ]
+        "src": "media/cards/adaptations-L2-g2-0-03b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Back fin!",
        "b": "Stand still with one hand on top of your head. Do not wobble.",
        "img": {
-        "src": "media/cards/adaptations-L2-g2-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.489,
-        "crop": [
-         0.0,
-         0.1023,
-         1.0,
-         0.8951
-        ]
+        "src": "media/cards/adaptations-L2-g2-0-04b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -573,54 +549,36 @@
        "f": "Hover!",
        "b": "Your swim bladder is just right. Stay perfectly still, halfway down.",
        "img": {
-        "src": "media/cards/adaptations-L2-g2-0-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.951,
-        "crop": [
-         0.0,
-         0.2123,
-         1.0,
-         0.6829
-        ]
+        "src": "media/cards/adaptations-L2-g2-0-06b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Sandstorm!",
        "b": "You are a camel now. Shut your eyes and pinch your nose for a count of three.",
        "img": {
-        "src": "media/cards/adaptations-L2-g2-0-07.jpg",
+        "src": "media/cards/adaptations-L2-g2-0-07b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.575,
-        "crop": [
-         0.0,
-         0.1533,
-         1.0,
-         0.8467
-        ]
+        "ar": 1.333
        }
       },
       {
        "f": "Hot sand!",
        "b": "You are a camel. Kneel down on your knee pads.",
        "img": {
-        "src": "media/cards/adaptations-L2-g2-0-08.jpg",
+        "src": "media/cards/adaptations-L2-g2-0-08b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.575,
-        "crop": [
-         0.0,
-         0.1533,
-         1.0,
-         0.8467
-        ]
+        "ar": 1.333
        }
       },
       {
        "f": "Out of the water!",
        "b": "Your gills stick together. Freeze, then flop on the floor like a fish.",
        "img": {
-        "src": "media/cards/adaptations-L2-g2-0-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.332
+        "src": "media/cards/adaptations-L2-g2-0-09b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -636,15 +594,9 @@
        "f": "Back in the water!",
        "b": "Stand up and swim with your arms. You can breathe again.",
        "img": {
-        "src": "media/cards/adaptations-L2-g2-0-11.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.93,
-        "crop": [
-         0.0,
-         0.2788,
-         1.0,
-         0.6905
-        ]
+        "src": "media/cards/adaptations-L2-g2-0-11b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       }
      ]
@@ -1852,7 +1804,9 @@
     {
      "t": "fill",
      "p": "A body part that helps a living being live in their place is called an ________.",
-     "a": ["adaptation"],
+     "a": [
+      "adaptation"
+     ],
      "why": "An adaptation is a body part, or a way of behaving, that helps a living being live in their habitat."
     },
     {
@@ -1988,7 +1942,9 @@
     {
      "t": "fill",
      "p": "A camel calf, her mother and her grandmother are three ________ of camels.",
-     "a": ["generations"],
+     "a": [
+      "generations"
+     ],
      "why": "A generation is one step in a family. Adaptations change slowly, over very many generations."
     },
     {
@@ -2161,7 +2117,9 @@
     {
      "t": "fill",
      "p": "Mangrove trees grow ________ roots that stick up out of the mud to get air.",
-     "a": ["breathing"],
+     "a": [
+      "breathing"
+     ],
      "why": "Mangrove mud has very little air in it, so many mangrove trees push breathing roots up into the air."
     },
     {

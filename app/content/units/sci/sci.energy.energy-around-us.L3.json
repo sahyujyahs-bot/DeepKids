@@ -431,9 +431,15 @@
       {
        "f": "urad dal plant",
        "img": {
-        "src": "media/cards/energy-around-us-g1-0-05.jpg",
-        "credit": "S.MORE, CC0, via iNaturalist",
-        "ar": 2.113
+        "src": "media/cards/energy-around-us-g1-0-05b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.353,
+        "crop": [
+         0.0588,
+         0.0667,
+         0.91,
+         0.8967
+        ]
        }
       },
       {
@@ -448,9 +454,9 @@
       {
        "f": "rain filling a dam",
        "img": {
-        "src": "media/cards/energy-around-us-g1-0-08.jpg",
-        "credit": "Jaseem Hamza, CC BY 3.0, via Wikimedia Commons",
-        "ar": 1.331
+        "src": "media/cards/energy-around-us-g1-0-08b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       "tiny sea creatures long ago",

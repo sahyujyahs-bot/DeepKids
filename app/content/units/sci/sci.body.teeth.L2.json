@@ -564,45 +564,27 @@
        "f": "Incisors",
        "b": "The flat front teeth. They have a thin edge, and they bite a piece off.",
        "img": {
-        "src": "media/cards/teeth-L2-g1-0-00.jpg",
+        "src": "media/cards/teeth-L2-g1-0-00b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 0.524,
-        "crop": [
-         0.37,
-         0.1767,
-         0.2612,
-         0.665
-        ]
+        "ar": 1.333
        }
       },
       {
        "f": "Canines",
        "b": "The pointed teeth next to the incisors. They hold tough food and tear it.",
        "img": {
-        "src": "media/cards/teeth-L2-g1-0-01.jpg",
+        "src": "media/cards/teeth-L2-g1-0-01b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 0.544,
-        "crop": [
-         0.3575,
-         0.16,
-         0.285,
-         0.6983
-        ]
+        "ar": 1.333
        }
       },
       {
        "f": "Premolars",
        "b": "The teeth with two points, behind the canines. They crush food. Children don't have them yet.",
        "img": {
-        "src": "media/cards/teeth-L2-g1-0-02.jpg",
+        "src": "media/cards/teeth-L2-g1-0-02b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 0.656,
-        "crop": [
-         0.345,
-         0.21,
-         0.31,
-         0.63
-        ]
+        "ar": 1.333
        }
       },
       {

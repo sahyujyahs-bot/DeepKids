@@ -1391,14 +1391,14 @@
        "f": "Toor dal",
        "b": "Seed",
        "img": {
-        "src": "media/cards/plant-parts-L2-g1-0-17.jpg",
+        "src": "media/cards/plant-parts-L2-g1-0-17b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.603,
+        "ar": 1.433,
         "crop": [
-         0.1688,
-         0.3733,
-         0.6612,
-         0.55
+         0.0738,
+         0.1833,
+         0.8775,
+         0.8167
         ]
        }
       }
@@ -1544,18 +1544,18 @@
        "f": "My leaves are sharp spines.",
        "b": "Cactus",
        "img": {
-        "src": "media/cards/plant-parts-L2-g2-0-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.332
+        "src": "media/cards/plant-parts-L2-g2-0-01b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Where I live, it hardly rains for months.",
        "b": "Cactus",
        "img": {
-        "src": "media/cards/plant-parts-L2-g2-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.332
+        "src": "media/cards/plant-parts-L2-g2-0-02b.jpg",
+        "credit": "Subhadra Devi, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -2351,7 +2351,12 @@
       "Line them up again and measure.",
       "Compare the two lengths."
      ],
-     "a": ["Line up 10 dry chana and measure.", "Leave them in water for a night.", "Line them up again and measure.", "Compare the two lengths."],
+     "a": [
+      "Line up 10 dry chana and measure.",
+      "Leave them in water for a night.",
+      "Line them up again and measure.",
+      "Compare the two lengths."
+     ],
      "why": "You have to measure before you soak them. Without that first number you can't tell if the line has changed.",
      "context": "This question is about the seed soak, where you measured a line of 10 dry chana, left them in water for a night and measured the line again.",
      "how": "e2"

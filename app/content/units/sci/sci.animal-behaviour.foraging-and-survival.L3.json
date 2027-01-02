@@ -472,9 +472,15 @@
        "f": "Three vultures eat a cow who has died in a field.",
        "b": "Scavenges",
        "img": {
-        "src": "media/cards/foraging-and-survival-g1-0-06.jpg",
-        "credit": "Wolfgang Ahlmer, CC BY, via iNaturalist",
-        "ar": 1.5
+        "src": "media/cards/foraging-and-survival-g1-0-06b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.553,
+        "crop": [
+         0.0,
+         0.1417,
+         1.0,
+         0.8583
+        ]
        }
       },
       {

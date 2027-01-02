@@ -1866,15 +1866,9 @@
       {
        "f": "A wood frog in winter. Ice forms between the cells and not inside them.",
        "img": {
-        "src": "media/cards/L5-strange-states-g1-0-frog.jpg",
+        "src": "media/cards/L5-strange-states-g1-0-frogb.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.98,
-        "crop": [
-         0.0875,
-         0.3167,
-         0.825,
-         0.5556
-        ]
+        "ar": 1.333
        }
       },
       {

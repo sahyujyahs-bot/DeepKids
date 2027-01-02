@@ -991,15 +991,9 @@
        "f": "A giant sequoia in California",
        "b": "More than 3,000 years, counted in rings. A perennial and a conifer.",
        "img": {
-        "src": "media/cards/plant-life-cycle-L5-g2-0-16.jpg",
+        "src": "media/cards/plant-life-cycle-L5-g2-0-16b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.527,
-        "crop": [
-         0.0,
-         0.1267,
-         1.0,
-         0.8733
-        ]
+        "ar": 1.333
        }
       },
       {

@@ -534,14 +534,14 @@
        "f": "A gas stove burns LPG under a pan.",
        "b": "Fast burning. LPG joins with oxygen and gives out heat and light.",
        "img": {
-        "src": "media/cards/fire-L4-g1-0-06.jpg",
+        "src": "media/cards/fire-L4-g1-0-06b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 2.031,
+        "ar": 1.397,
         "crop": [
-         0.17,
-         0.4567,
-         0.66,
-         0.4333
+         0.025,
+         0.0867,
+         0.95,
+         0.9067
         ]
        }
       },

@@ -643,9 +643,15 @@
       {
        "f": "HEN: Hen laying an egg",
        "img": {
-        "src": "media/cards/animal-life-cycles-g1-0-11.jpg",
-        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist",
-        "ar": 0.75
+        "src": "media/cards/animal-life-cycles-g1-0-11b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.521,
+        "crop": [
+         0.0,
+         0.1233,
+         1.0,
+         0.8767
+        ]
        }
       },
       "MOSQUITO: Eggs floating on still water",

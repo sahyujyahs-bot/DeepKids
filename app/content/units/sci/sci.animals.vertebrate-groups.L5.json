@@ -560,14 +560,14 @@
        "f": "Every mammal is born alive.",
        "b": "FALSE. The platypus and the four echidnas are mammals, and they lay eggs.",
        "img": {
-        "src": "media/cards/vertebrate-groups-L5-g1-0-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.908,
+        "src": "media/cards/vertebrate-groups-L5-g1-0-01b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 2.216,
         "crop": [
          0.0,
-         0.1816,
+         0.3983,
          1.0,
-         0.6982
+         0.6017
         ]
        }
       },
@@ -885,14 +885,14 @@
        "f": "Murrel, an air-breathing fish",
        "b": "Backbone > bony skeleton > thin fan fins",
        "img": {
-        "src": "media/cards/vertebrate-groups-L5-g2-0-03.jpg",
+        "src": "media/cards/vertebrate-groups-L5-g2-0-03b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.415,
+        "ar": 1.483,
         "crop": [
-         0.0325,
-         0.115,
-         0.835,
-         0.7867
+         0.0438,
+         0.0917,
+         0.925,
+         0.8317
         ]
        }
       },
@@ -900,14 +900,14 @@
        "f": "Lungfish",
        "b": "Backbone > bony skeleton > fleshy fins with bones",
        "img": {
-        "src": "media/cards/vertebrate-groups-L5-g2-0-04.jpg",
+        "src": "media/cards/vertebrate-groups-L5-g2-0-04b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.415,
+        "ar": 1.774,
         "crop": [
-         0.0325,
-         0.115,
-         0.835,
-         0.7867
+         0.0,
+         0.2483,
+         1.0,
+         0.7517
         ]
        }
       },

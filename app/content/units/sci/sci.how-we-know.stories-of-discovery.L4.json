@@ -705,9 +705,15 @@
        "f": "Black ink is made of many colours.",
        "b": "Check: put a dot of washable black felt-tip ink near the end of a strip of tissue. Dip the end in a little water. Many black inks spread out into bands of colour.",
        "img": {
-        "src": "media/cards/stories-of-discovery-L4-g2-0-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.332
+        "src": "media/cards/stories-of-discovery-L4-g2-0-01b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.359,
+        "crop": [
+         0.1238,
+         0.125,
+         0.8762,
+         0.86
+        ]
        }
       },
       {

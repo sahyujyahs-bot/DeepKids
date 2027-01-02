@@ -3,7 +3,11 @@
 
 **Summary.** Why do cows and elephants spend most of the day eating? In this lesson you will cut paper caterpillars to test which ones a hunter misses, hide a paper animal at home, and play a game of hunt, graze or hide.
 
-**Intro.** *Cut 20 small strips from a newspaper and 20 from plain paper. Scatter them all over an open newspaper on the floor. Now pick up as many as you can in 20 seconds, one at a time. Which ones did you miss?* Picking small strips off a newspaper is like what a bird does every day when she hunts insects on a tree. The insects stay alive only if the bird misses them. In this lesson you find out how animals find their food: by grazing, browsing, chasing, waiting and trapping. You also find out how prey animals stay alive, and why a body that is hidden in one place can be easy to see in another.
+**Intro.** *A moth lands on the trunk of a tree where hungry birds hunt all day. She does not rest at once. She walks a little and turns round, this way and that, and then she stops. After that she does not move at all until dark. Why does she turn about before she stops? And why does she keep so still all day?* A bird hunts insects on a tree every day. The insects stay alive only if the bird misses them. In this lesson you find out how animals find their food: by grazing, browsing, chasing, waiting and trapping. You also find out how prey animals stay alive.
+
+**The big question, asked again at the end.** A moth turns about on a tree trunk before she rests, and then keeps still all day. Why does she turn about, and why does she keep so still?
+
+**The idea a true answer holds (only IAm sees this).** A body is hidden only where her colour and pattern match the place she is in. The moth turns until her pattern lines up with the cracks in the bark. The same moth on a white wall would be easy to see. She keeps still because many hunters notice movement first, even when the colours match. Over many generations, prey who were easy to see were eaten more often, so colours that stay hidden became common.
 
 ## Learning outcomes
 0. I can explain what foraging means, and name ways animals get food: grazing, browsing, hunting, scavenging and filtering.

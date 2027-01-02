@@ -596,14 +596,14 @@
        "f": "A woven cotton dupatta.",
        "b": "Has a grain. It has threads in two directions, and it stretches most on the slant. Test: pull it along the threads, then on the diagonal.",
        "img": {
-        "src": "media/cards/properties-L4-g1-0-06.jpg",
+        "src": "media/cards/properties-L4-g1-0-06b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.382,
+        "ar": 1.349,
         "crop": [
-         0.12,
-         0.1267,
-         0.76,
-         0.7333
+         0.0412,
+         0.0783,
+         0.9175,
+         0.9067
         ]
        }
       },
@@ -770,14 +770,14 @@
        "f": "A coconut husk rope.",
        "b": "Has a grain. The husk fibres run along the rope and are twisted together. The rope is strong along its length.",
        "img": {
-        "src": "media/cards/properties-L4-g1-0-18.jpg",
+        "src": "media/cards/properties-L4-g1-0-18b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.294,
+        "ar": 1.931,
         "crop": [
-         0.245,
-         0.1767,
-         0.66,
-         0.68
+         0.085,
+         0.3033,
+         0.9125,
+         0.63
         ]
        }
       },

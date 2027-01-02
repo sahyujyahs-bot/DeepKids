@@ -435,14 +435,14 @@
        "f": "Dosa batter cooks into a dosa",
        "b": "Stays changed. A dosa cannot turn back into batter.",
        "img": {
-        "src": "media/cards/kitchen-science-L2-g1-0-09.jpg",
+        "src": "media/cards/kitchen-science-L2-g1-0-09b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.83,
+        "ar": 1.82,
         "crop": [
-         0.1075,
-         0.3433,
-         0.7825,
-         0.57
+         0.0188,
+         0.245,
+         0.9625,
+         0.705
         ]
        }
       },

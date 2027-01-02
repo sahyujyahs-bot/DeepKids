@@ -2377,9 +2377,15 @@
        "f": "Charcoal glowing in a kangri.",
        "b": "Gives out heat. Charcoal joins with oxygen and gives out a lot of heat.",
        "img": {
-        "src": "media/cards/reaction-energy-L4-g1-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.332
+        "src": "media/cards/reaction-energy-L4-g1-0-03b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 0.925,
+        "crop": [
+         0.2162,
+         0.1667,
+         0.5712,
+         0.8233
+        ]
        }
       },
       {
@@ -2446,14 +2452,14 @@
        "f": "A click-disc hand-warmer after the click.",
        "b": "Gives out heat. The liquid freezes into crystals and the pouch heats.",
        "img": {
-        "src": "media/cards/reaction-energy-L4-g1-0-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-        "ar": 1.463,
+        "src": "media/cards/reaction-energy-L4-g1-0-08b.jpg",
+        "credit": "drawn for DeepKids",
+        "ar": 1.186,
         "crop": [
-         0.048,
-         0.0691,
-         0.952,
-         0.867
+         0.09,
+         0.0033,
+         0.82,
+         0.9217
         ]
        }
       },
@@ -2605,7 +2611,7 @@
        "f": "A firefly's light.",
        "b": "Little heat. The energy comes out mostly as light, with almost no heat.",
        "img": {
-        "src": "media/cards/reaction-energy-L4-g1-0-22.jpg",
+        "src": "media/cards/reaction-energy-L4-g1-0-22b.jpg",
         "credit": "drawn for DeepKids",
         "ar": 1.333
        }

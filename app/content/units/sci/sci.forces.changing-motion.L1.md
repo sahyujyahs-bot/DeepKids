@@ -3,7 +3,11 @@
 
 **Summary.** Tap a rolling ball from behind and it goes faster. Tap it from the front and it slows or stops. In this lesson you will watch a ceiling fan start and stop, test taps on a ball, and flick a bottle cap to see if a bigger flick goes further.
 
-**Intro.** *Roll a ball slowly across the floor. Can you make it stop without grabbing it?* A rolling ball keeps going until something pushes against it. A push from behind makes it faster. A push from the front slows it or stops it. You also find out why a rolling ball stops on its own.
+**Intro.** *Roll a ball across the floor and take your hand away. Now nobody is touching the ball. It rolls slower and slower, and then it stops. Why does the ball stop, when nobody stopped it?* Today you will tap a rolling ball from behind and from the front, and see what each tap does. You will flick a bottle cap gently and then hard. You will also watch a ceiling fan after it is switched off.
+
+**The big question, asked again at the end.** A ball rolls across the floor. Nobody touches it, but it slows down and stops. Why?
+
+**The idea a true answer holds (only IAm sees this).** A moving thing keeps moving until something pushes against it. The floor rubs against the rolling ball, and the air pushes against it too. These pushes go against the way the ball is moving, so they slow it down. They are small pushes, so the ball slows down slowly and then stops. On a towel the rubbing is bigger, so the ball stops sooner.
 
 ## Learning outcomes
 0. By the end I can say that a push or a pull can start a thing moving, and can stop it.
@@ -172,7 +176,7 @@ Kannan put his hand out too, and Ammu rolled the coconut to him, very slowly.
 ## Games
 ### g1 · Which Way to Push? (10 min)
 - **rules:** Cut out the 8 cards and the 2 arrows: green is SAME WAY and red is AGAINST.; Put the cards in a pile, front side up. The grown-up reads the front of the top card to the player whose turn it is.; The player says SAME WAY or AGAINST, and lays the green or red arrow next to the card.; The grown-up reads the back. A right answer wins the card. For a START card, any arrow is right, because a still thing is not moving any way yet.; After a wrong answer, the grown-up shows the right push with a ball or a hand. The card goes to the bottom of the pile to come round again.; Players take turns. The game ends when all 8 cards are won. Whoever has the most cards wins, and a tie means you all win. With two people, the child plays and tries to win all 8.
-- **Printable cards: 8 moving cards:** A swing is moving forward. Make it go FASTER. (back: Push the same way: from behind, as it swings away.); A ball is rolling to the door. Make it STOP. (back: Push against it: put a hand in front.); A toy car is rolling slowly. Make it go FASTER. (back: Push the same way: tap it from behind.); A bicycle is going down a hill. Make it go SLOWER. (back: Push against it: squeeze the brakes.); A boat is gliding to the steps. Make it STOP. (back: Push against it: push the oar forward in the water.); A ball is lying still. Make it START. (back: Push it any way you like: a tap starts it rolling.); A duck is flying down to the pond. She wants to SLOW DOWN. (back: Push against the way she is going: feet out in front, wings spread wide.) [picture]; A friend on roller skates is rolling slowly. Make her go FASTER. (back: Push the same way: a gentle push on her back.)
+- **Printable cards: 8 moving cards:** A swing is moving forward. Make it go FASTER. (back: Push the same way: from behind, as it swings away.); A ball is rolling to the door. Make it STOP. (back: Push against it: put a hand in front.); A toy car is rolling slowly. Make it go FASTER. (back: Push the same way: tap it from behind.); A bicycle is going down a hill. Make it go SLOWER. (back: Push against it: squeeze the brakes.); A boat is gliding to the steps. Make it STOP. (back: Push against it: push the oar forward in the water.); A ball is lying still. Make it START. (back: Push it any way you like: a tap starts it rolling.) [picture]; A duck is flying down to the pond. She wants to SLOW DOWN. (back: Push against the way she is going: feet out in front, wings spread wide.) [picture]; A friend on roller skates is rolling slowly. Make her go FASTER. (back: Push the same way: a gentle push on her back.)
 - **Printable tokens: 2 big paper arrows:** SAME WAY arrow (green); AGAINST arrow (red)
 - **s1 (2 min)**  
   *Parent does:* 1. Cut out the cards and the two arrows. 2. Explain green means SAME WAY and red means AGAINST.  
@@ -192,7 +196,7 @@ Kannan put his hand out too, and Ammu rolled the coconut to him, very slowly.
 ### g2 · Cheetah, Snail, Statue (8 min)
 - **safety:** Walk, do not run. Play barefoot or in shoes, not in socks on tiles, so nobody slips.
 - **rules:** Clear a space. Players walk, never run, on a floor that is not slippery.; The caller holds up GO, CHEETAH, SNAIL or STATUE, in any order. Players follow the card.; After each STATUE, the caller asks one player what their feet did to stop.; After 4 STATUEs, the caller swaps with another player. The game ends when every player has been the caller once.
-- **Printable cards: 4 caller cards:** GO (back: Start walking. Your feet push back on the floor.); CHEETAH (back: Walk faster. Push harder with your feet.); SNAIL (back: Walk slower. Push less with your feet.); STATUE (back: Stop and freeze. Your feet push forward on the floor to stop you.)
+- **Printable cards: 4 caller cards:** GO (back: Start walking. Your feet push back on the floor.) [picture]; CHEETAH (back: Walk faster. Push harder with your feet.) [picture]; SNAIL (back: Walk slower. Push less with your feet.) [picture]; STATUE (back: Stop and freeze. Your feet push forward on the floor to stop you.) [picture]
 - **s1 (1 min)**  
   *Parent does:* Clear a space and read the rules.  
   *Parent says:* I will hold up a card. Do what it says. Walk, never run.  

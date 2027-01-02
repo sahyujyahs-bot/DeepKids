@@ -847,14 +847,14 @@
        "f": "One paper napkin",
        "b": "GLOWS. One napkin is translucent.",
        "img": {
-        "src": "media/cards/transparent-opaque-L2-g1-0-02.jpg",
+        "src": "media/cards/transparent-opaque-L2-g1-0-02b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.075,
+        "ar": 1.033,
         "crop": [
-         0.15,
-         0.0817,
-         0.7012,
-         0.87
+         0.1588,
+         0.0617,
+         0.705,
+         0.91
         ]
        }
       },
@@ -862,14 +862,14 @@
        "f": "A whole roll of toilet paper",
        "b": "DARK. Enough layers stop all the light.",
        "img": {
-        "src": "media/cards/transparent-opaque-L2-g1-0-03.jpg",
+        "src": "media/cards/transparent-opaque-L2-g1-0-03b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.902,
+        "ar": 1.516,
         "crop": [
-         0.1112,
-         0.2767,
-         0.7775,
-         0.545
+         0.1,
+         0.2417,
+         0.815,
+         0.7167
         ]
        }
       },
@@ -937,14 +937,14 @@
        "f": "A slice of rock, ground thinner than paper",
        "b": "GLOWS. Most rocks let light through when they are this thin.",
        "img": {
-        "src": "media/cards/transparent-opaque-L2-g1-0-08.jpg",
+        "src": "media/cards/transparent-opaque-L2-g1-0-08b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.711,
+        "ar": 1.382,
         "crop": [
-         0.1375,
-         0.275,
-         0.725,
-         0.565
+         0.0688,
+         0.085,
+         0.9138,
+         0.8817
         ]
        }
       },
@@ -1132,14 +1132,14 @@
        "f": "One paper napkin",
        "b": "Curtain",
        "img": {
-        "src": "media/cards/transparent-opaque-L2-g2-0-05.jpg",
+        "src": "media/cards/transparent-opaque-L2-g2-0-05b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 1.075,
+        "ar": 1.027,
         "crop": [
-         0.15,
-         0.0817,
-         0.7012,
-         0.87
+         0.1562,
+         0.0583,
+         0.7062,
+         0.9167
         ]
        }
       },
@@ -1156,14 +1156,14 @@
        "f": "A dry onion skin",
        "b": "Curtain",
        "img": {
-        "src": "media/cards/transparent-opaque-L2-g2-0-07.jpg",
+        "src": "media/cards/transparent-opaque-L2-g2-0-07b.jpg",
         "credit": "drawn for DeepKids",
-        "ar": 0.89,
+        "ar": 1.396,
         "crop": [
-         0.2112,
-         0.0733,
-         0.5775,
-         0.865
+         0.0988,
+         0.1383,
+         0.8025,
+         0.7667
         ]
        }
       },
@@ -1579,7 +1579,9 @@
     {
      "t": "fill",
      "p": "Each layer of paper stops some of the ____.",
-     "a": ["light"],
+     "a": [
+      "light"
+     ],
      "why": "Each layer stops some light and lets the rest go on. So more layers let less light through."
     },
     {
@@ -1869,7 +1871,9 @@
     {
      "t": "fill",
      "p": "Light that comes out of a pile of translucent paper is a glow, not a clear ____.",
-     "a": ["picture"],
+     "a": [
+      "picture"
+     ],
      "why": "The layers scatter the light, so the picture gets mixed up, but some light still comes out."
     }
    ]
