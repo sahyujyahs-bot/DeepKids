@@ -6,43 +6,37 @@
  },
  "expl.1": {
   "src": "media/img/sci.animal-behaviour.foraging-and-survival.L3/expl.1.webp",
-  "credit": "Subhadra Devi, CC BY, via iNaturalist",
-  "ar": 1.331
- },
- "expl.2": {
-  "src": "media/img/sci.animal-behaviour.foraging-and-survival.L3/expl.2.webp",
-  "credit": "Kristof Zyskowski, CC BY, via iNaturalist",
-  "ar": 1.501
- },
- "expl.3": {
-  "src": "media/img/sci.animal-behaviour.foraging-and-survival.L3/expl.3.webp",
   "credit": "Shiva Shenoy, CC BY, via iNaturalist",
   "ar": 1.0
  },
+ "expl.11": {
+  "src": "media/img/sci.animal-behaviour.foraging-and-survival.L3/expl.11.webp",
+  "drawn": true,
+  "ar": 1.331
+ },
+ "expl.12": {
+  "src": "media/img/sci.animal-behaviour.foraging-and-survival.L3/expl.12.webp",
+  "credit": "Ram Dayal Vaishnav, CC BY, via iNaturalist"
+ },
+ "expl.2": {
+  "src": "media/img/sci.animal-behaviour.foraging-and-survival.L3/expl.2.webp",
+  "credit": "Subhadra Devi, CC BY, via iNaturalist",
+  "ar": 1.331
+ },
  "expl.4": {
   "src": "media/img/sci.animal-behaviour.foraging-and-survival.L3/expl.4.webp",
-  "credit": "Pete Bradshaw, CC BY, via iNaturalist",
-  "ar": 0.891
- },
- "expl.5": {
-  "src": "media/img/sci.animal-behaviour.foraging-and-survival.L3/expl.5.webp",
-  "credit": "Morten Ross, CC BY, via iNaturalist",
+  "credit": "Kristof Zyskowski, CC BY, via iNaturalist",
   "ar": 1.501
  },
  "expl.6": {
   "src": "media/img/sci.animal-behaviour.foraging-and-survival.L3/expl.6.webp",
-  "drawn": true,
-  "ar": 1.331
+  "credit": "Pete Bradshaw, CC BY, via iNaturalist",
+  "ar": 0.891
  },
- "expl.7": {
-  "src": "media/img/sci.animal-behaviour.foraging-and-survival.L3/expl.7.webp",
-  "drawn": true,
-  "ar": 1.331
- },
- "expl.8": {
-  "src": "media/img/sci.animal-behaviour.foraging-and-survival.L3/expl.8.webp",
-  "drawn": true,
-  "ar": 1.331
+ "expl.9": {
+  "src": "media/img/sci.animal-behaviour.foraging-and-survival.L3/expl.9.webp",
+  "credit": "Morten Ross, CC BY, via iNaturalist",
+  "ar": 1.501
  },
  "flow.a1": {
   "src": "media/img/sci.animal-behaviour.foraging-and-survival.L3/flow.a1.webp",
@@ -137,8 +131,8 @@
   "drawn": true,
   "ar": 1.0
  },
- "setup.a3.0": {
-  "src": "media/img/sci.animal-behaviour.foraging-and-survival.L3/setup.a3.0.webp",
+ "setup.a3.1": {
+  "src": "media/img/sci.animal-behaviour.foraging-and-survival.L3/setup.a3.1.webp",
   "drawn": true,
   "ar": 1.307,
   "crop": [
@@ -148,13 +142,13 @@
    0.765
   ]
  },
- "setup.a3.1": {
-  "src": "media/img/sci.animal-behaviour.foraging-and-survival.L3/setup.a3.1.webp",
+ "setup.a3.2": {
+  "src": "media/img/sci.animal-behaviour.foraging-and-survival.L3/setup.a3.2.webp",
   "drawn": true,
   "ar": 1.0
  },
- "setup.a3.2": {
-  "src": "media/img/sci.animal-behaviour.foraging-and-survival.L3/setup.a3.2.webp",
+ "setup.a3.3": {
+  "src": "media/img/sci.animal-behaviour.foraging-and-survival.L3/setup.a3.3.webp",
   "drawn": true,
   "ar": 1.0
  },
@@ -271,8 +265,8 @@
    0.9388
   ]
  },
- "setup.e2.1": {
-  "src": "media/img/sci.animal-behaviour.foraging-and-survival.L3/setup.e2.1.webp",
+ "setup.e2.2": {
+  "src": "media/img/sci.animal-behaviour.foraging-and-survival.L3/setup.e2.2.webp",
   "drawn": true,
   "ar": 1.106,
   "crop": [
@@ -280,17 +274,6 @@
    0.0975,
    0.9512,
    0.86
-  ]
- },
- "setup.e2.2": {
-  "src": "media/img/sci.animal-behaviour.foraging-and-survival.L3/setup.e2.2.webp",
-  "drawn": true,
-  "ar": 1.104,
-  "crop": [
-   0.01,
-   0.12,
-   0.9712,
-   0.88
   ]
  },
  "setup.g1.0": {
@@ -443,8 +426,7 @@
  },
  "term.5": {
   "src": "media/img/sci.animal-behaviour.foraging-and-survival.L3/term.5.webp",
-  "credit": "Tiago Lubiana, CC0, via iNaturalist",
-  "ar": 1.778
+  "credit": "avocat, CC BY, via iNaturalist"
  },
  "term.6": {
   "src": "media/img/sci.animal-behaviour.foraging-and-survival.L3/term.6.webp",

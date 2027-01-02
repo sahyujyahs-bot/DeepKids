@@ -1168,7 +1168,14 @@
        "b": "We walked to the side of a river. Or: we walked to the place that looks after money.",
        "img": {
         "src": "media/cards/perception-L4-g2-0-10c.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.681,
+        "crop": [
+         0.0,
+         0.2067,
+         1.0,
+         0.7933
+        ]
        }
       },
       {
@@ -1176,7 +1183,14 @@
        "b": "I can't find my spectacles. Or: I can't find the glasses that we drink from.",
        "img": {
         "src": "media/cards/perception-L4-g2-0-11c.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.354,
+        "crop": [
+         0.0962,
+         0.11,
+         0.9038,
+         0.89
+        ]
        }
       }
      ]

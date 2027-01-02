@@ -967,7 +967,14 @@
        "b": "TALL TALE. Crows have small brains, but with very many neurons packed into them, and they make tools.",
        "img": {
         "src": "media/cards/animal-minds-L3-g1-0-11c.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.352,
+        "crop": [
+         0.0575,
+         0.02,
+         0.9175,
+         0.905
+        ]
        }
       },
       {

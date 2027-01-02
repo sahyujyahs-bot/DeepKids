@@ -1,37 +1,51 @@
 {
  "expl.0": {
   "src": "media/img/sci.water.water-at-home.L1/expl.0.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
+ },
+ "expl.0.0": {
+  "src": "media/img/sci.water.water-at-home.L1/expl.0.0.webp",
+  "drawn": true
  },
  "expl.1": {
   "src": "media/img/sci.water.water-at-home.L1/expl.1.webp",
-  "drawn": true,
-  "ar": 1.12,
-  "crop": [
-   0.0175,
-   0.0362,
-   0.965,
-   0.8612
-  ]
+  "drawn": true
+ },
+ "expl.1.0": {
+  "src": "media/img/sci.water.water-at-home.L1/expl.1.0.webp",
+  "drawn": true
  },
  "expl.10": {
   "src": "media/img/sci.water.water-at-home.L1/expl.10.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
  },
  "expl.11": {
   "src": "media/img/sci.water.water-at-home.L1/expl.11.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
  },
  "expl.12": {
   "src": "media/img/sci.water.water-at-home.L1/expl.12.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
+ },
+ "expl.12.0": {
+  "src": "media/img/sci.water.water-at-home.L1/expl.12.0.webp",
+  "drawn": true
  },
  "expl.13": {
   "src": "media/img/sci.water.water-at-home.L1/expl.13.webp",
+  "drawn": true,
+  "ar": 1.0
+ },
+ "expl.13.0": {
+  "src": "media/img/sci.water.water-at-home.L1/expl.13.0.webp",
+  "credit": "Aditya Rao, CC BY, via iNaturalist"
+ },
+ "expl.14": {
+  "src": "media/img/sci.water.water-at-home.L1/expl.14.webp",
+  "drawn": true
+ },
+ "expl.15": {
+  "src": "media/img/sci.water.water-at-home.L1/expl.15.webp",
   "drawn": true,
   "ar": 1.216,
   "crop": [
@@ -43,63 +57,39 @@
  },
  "expl.2": {
   "src": "media/img/sci.water.water-at-home.L1/expl.2.webp",
-  "drawn": true,
-  "ar": 1.247,
-  "crop": [
-   0.08,
-   0.035,
-   0.9025,
-   0.965
-  ]
+  "drawn": true
  },
  "expl.3": {
   "src": "media/img/sci.water.water-at-home.L1/expl.3.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
  },
  "expl.4": {
   "src": "media/img/sci.water.water-at-home.L1/expl.4.webp",
-  "drawn": true,
-  "ar": 1.063,
-  "crop": [
-   0.1538,
-   0.0333,
-   0.74,
-   0.9283
-  ]
+  "drawn": true
  },
  "expl.5": {
   "src": "media/img/sci.water.water-at-home.L1/expl.5.webp",
-  "drawn": true,
-  "ar": 1.09,
-  "crop": [
-   0.145,
-   0.0333,
-   0.7725,
-   0.945
-  ]
+  "drawn": true
+ },
+ "expl.5.0": {
+  "src": "media/img/sci.water.water-at-home.L1/expl.5.0.webp",
+  "drawn": true
  },
  "expl.6": {
   "src": "media/img/sci.water.water-at-home.L1/expl.6.webp",
-  "drawn": true,
-  "ar": 1.184,
-  "crop": [
-   0.0962,
-   0.0333,
-   0.82,
-   0.9233
-  ]
+  "drawn": true
+ },
+ "expl.6.0": {
+  "src": "media/img/sci.water.water-at-home.L1/expl.6.0.webp",
+  "drawn": true
  },
  "expl.7": {
   "src": "media/img/sci.water.water-at-home.L1/expl.7.webp",
-  "drawn": true,
-  "ar": 1.022,
-  "crop": [
-   0.1325,
-   0.035,
-   0.685,
-   0.8933
-  ]
+  "drawn": true
+ },
+ "expl.7.0": {
+  "src": "media/img/sci.water.water-at-home.L1/expl.7.0.webp",
+  "drawn": true
  },
  "expl.8": {
   "src": "media/img/sci.water.water-at-home.L1/expl.8.webp",
@@ -112,93 +102,41 @@
    0.7163
   ]
  },
+ "expl.8.0": {
+  "src": "media/img/sci.water.water-at-home.L1/expl.8.0.webp",
+  "drawn": true
+ },
  "expl.9": {
   "src": "media/img/sci.water.water-at-home.L1/expl.9.webp",
-  "drawn": true,
-  "ar": 1.415,
-  "crop": [
-   0.0575,
-   0.035,
-   0.9125,
-   0.86
-  ]
+  "drawn": true
  },
  "flow.a1": {
   "src": "media/img/sci.water.water-at-home.L1/flow.a1.webp",
-  "drawn": true,
-  "ar": 2.89,
-  "crop": [
-   0.0,
-   0.3033,
-   0.95,
-   0.4383
-  ]
+  "drawn": true
  },
  "flow.a2": {
   "src": "media/img/sci.water.water-at-home.L1/flow.a2.webp",
-  "drawn": true,
-  "ar": 1.484,
-  "crop": [
-   0.0538,
-   0.165,
-   0.885,
-   0.795
-  ]
+  "drawn": true
  },
  "flow.a3": {
   "src": "media/img/sci.water.water-at-home.L1/flow.a3.webp",
-  "drawn": true,
-  "ar": 2.544,
-  "crop": [
-   0.065,
-   0.285,
-   0.8712,
-   0.4567
-  ]
+  "drawn": true
  },
  "flow.a4": {
   "src": "media/img/sci.water.water-at-home.L1/flow.a4.webp",
-  "drawn": true,
-  "ar": 2.299,
-  "crop": [
-   0.095,
-   0.2617,
-   0.8275,
-   0.48
-  ]
+  "drawn": true
  },
  "flow.ch1": {
   "src": "media/img/sci.water.water-at-home.L1/flow.ch1.webp",
-  "drawn": true,
-  "ar": 1.422,
-  "crop": [
-   0.025,
-   0.0683,
-   0.9225,
-   0.865
-  ]
+  "drawn": true
  },
  "flow.e1": {
   "src": "media/img/sci.water.water-at-home.L1/flow.e1.webp",
-  "drawn": true,
-  "ar": 1.385,
-  "crop": [
-   0.0325,
-   0.0683,
-   0.8988,
-   0.865
-  ]
+  "drawn": true
  },
  "flow.e2": {
   "src": "media/img/sci.water.water-at-home.L1/flow.e2.webp",
-  "drawn": true,
-  "ar": 1.274,
-  "crop": [
-   0.0875,
-   0.095,
-   0.825,
-   0.8633
-  ]
+  "drawn": true
  },
  "flow.p1": {
   "src": "media/img/sci.water.water-at-home.L1/flow.p1.webp",
@@ -211,10 +149,13 @@
    0.8967
   ]
  },
+ "hook": {
+  "src": "media/img/sci.water.water-at-home.L1/hook.webp",
+  "drawn": true
+ },
  "intro": {
   "src": "media/img/sci.water.water-at-home.L1/intro.webp",
-  "drawn": true,
-  "ar": 1.333
+  "drawn": true
  },
  "roots.0": {
   "src": "media/img/sci.water.water-at-home.L1/roots.0.webp",
@@ -234,13 +175,11 @@
  },
  "setup.a1.1": {
   "src": "media/img/sci.water.water-at-home.L1/setup.a1.1.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
  },
  "setup.a1.2": {
   "src": "media/img/sci.water.water-at-home.L1/setup.a1.2.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
  },
  "setup.a2.0": {
   "src": "media/img/sci.water.water-at-home.L1/setup.a2.0.webp",
@@ -255,13 +194,11 @@
  },
  "setup.a2.1": {
   "src": "media/img/sci.water.water-at-home.L1/setup.a2.1.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
  },
  "setup.a2.2": {
   "src": "media/img/sci.water.water-at-home.L1/setup.a2.2.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
  },
  "setup.a3.0": {
   "src": "media/img/sci.water.water-at-home.L1/setup.a3.0.webp",
@@ -270,13 +207,7 @@
  },
  "setup.a3.1": {
   "src": "media/img/sci.water.water-at-home.L1/setup.a3.1.webp",
-  "drawn": true,
-  "ar": 1.0
- },
- "setup.a3.2": {
-  "src": "media/img/sci.water.water-at-home.L1/setup.a3.2.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
  },
  "setup.a4.0": {
   "src": "media/img/sci.water.water-at-home.L1/setup.a4.0.webp",
@@ -291,14 +222,7 @@
  },
  "setup.a4.1": {
   "src": "media/img/sci.water.water-at-home.L1/setup.a4.1.webp",
-  "drawn": true,
-  "ar": 1.189,
-  "crop": [
-   0.0,
-   0.1362,
-   1.0,
-   0.8412
-  ]
+  "drawn": true
  },
  "setup.a4.2": {
   "src": "media/img/sci.water.water-at-home.L1/setup.a4.2.webp",
@@ -311,16 +235,13 @@
    0.8488
   ]
  },
+ "setup.a4.3": {
+  "src": "media/img/sci.water.water-at-home.L1/setup.a4.3.webp",
+  "drawn": true
+ },
  "setup.ch1.0": {
   "src": "media/img/sci.water.water-at-home.L1/setup.ch1.0.webp",
-  "drawn": true,
-  "ar": 1.158,
-  "crop": [
-   0.0,
-   0.1112,
-   1.0,
-   0.8638
-  ]
+  "drawn": true
  },
  "setup.ch1.1": {
   "src": "media/img/sci.water.water-at-home.L1/setup.ch1.1.webp",
@@ -335,22 +256,23 @@
  },
  "setup.ch1.2": {
   "src": "media/img/sci.water.water-at-home.L1/setup.ch1.2.webp",
-  "drawn": true,
-  "ar": 1.13,
-  "crop": [
-   0.0,
-   0.11,
-   1.0,
-   0.885
-  ]
+  "drawn": true
+ },
+ "setup.ch1.3": {
+  "src": "media/img/sci.water.water-at-home.L1/setup.ch1.3.webp",
+  "drawn": true
  },
  "setup.e1.0": {
   "src": "media/img/sci.water.water-at-home.L1/setup.e1.0.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
  },
  "setup.e1.1": {
   "src": "media/img/sci.water.water-at-home.L1/setup.e1.1.webp",
+  "drawn": true,
+  "ar": 1.0
+ },
+ "setup.e1.2": {
+  "src": "media/img/sci.water.water-at-home.L1/setup.e1.2.webp",
   "drawn": true,
   "ar": 1.143,
   "crop": [
@@ -360,10 +282,14 @@
    0.875
   ]
  },
- "setup.e1.2": {
-  "src": "media/img/sci.water.water-at-home.L1/setup.e1.2.webp",
+ "setup.e1.3": {
+  "src": "media/img/sci.water.water-at-home.L1/setup.e1.3.webp",
   "drawn": true,
   "ar": 1.0
+ },
+ "setup.e1.4": {
+  "src": "media/img/sci.water.water-at-home.L1/setup.e1.4.webp",
+  "drawn": true
  },
  "setup.e2.0": {
   "src": "media/img/sci.water.water-at-home.L1/setup.e2.0.webp",
@@ -389,14 +315,11 @@
  },
  "setup.e2.2": {
   "src": "media/img/sci.water.water-at-home.L1/setup.e2.2.webp",
-  "drawn": true,
-  "ar": 1.178,
-  "crop": [
-   0.0,
-   0.1388,
-   1.0,
-   0.8488
-  ]
+  "drawn": true
+ },
+ "setup.e2.3": {
+  "src": "media/img/sci.water.water-at-home.L1/setup.e2.3.webp",
+  "drawn": true
  },
  "setup.g1.0": {
   "src": "media/img/sci.water.water-at-home.L1/setup.g1.0.webp",
@@ -412,6 +335,10 @@
   "src": "media/img/sci.water.water-at-home.L1/setup.g1.2.webp",
   "drawn": true,
   "ar": 1.0
+ },
+ "setup.g1.3": {
+  "src": "media/img/sci.water.water-at-home.L1/setup.g1.3.webp",
+  "drawn": true
  },
  "setup.p1.0": {
   "src": "media/img/sci.water.water-at-home.L1/setup.p1.0.webp",
@@ -431,13 +358,23 @@
  },
  "setup.p1.2": {
   "src": "media/img/sci.water.water-at-home.L1/setup.p1.2.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
+ },
+ "setup.p1.3": {
+  "src": "media/img/sci.water.water-at-home.L1/setup.p1.3.webp",
+  "drawn": true
+ },
+ "setup.p1.4": {
+  "src": "media/img/sci.water.water-at-home.L1/setup.p1.4.webp",
+  "drawn": true
  },
  "spot.0": {
   "src": "media/img/sci.water.water-at-home.L1/spot.0.webp",
-  "drawn": true,
-  "ar": 1.333
+  "drawn": true
+ },
+ "spot.1": {
+  "src": "media/img/sci.water.water-at-home.L1/spot.1.webp",
+  "drawn": true
  },
  "spot.2": {
   "src": "media/img/sci.water.water-at-home.L1/spot.2.webp",
@@ -446,8 +383,7 @@
  },
  "spot.3": {
   "src": "media/img/sci.water.water-at-home.L1/spot.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true
  },
  "spot.4": {
   "src": "media/img/sci.water.water-at-home.L1/spot.4.webp",
@@ -482,14 +418,7 @@
  },
  "story.3": {
   "src": "media/img/sci.water.water-at-home.L1/story.3.webp",
-  "drawn": true,
-  "ar": 1.559,
-  "crop": [
-   0.0,
-   0.145,
-   1.0,
-   0.855
-  ]
+  "drawn": true
  },
  "summary": {
   "src": "media/img/sci.water.water-at-home.L1/summary.webp",
@@ -498,19 +427,11 @@
  },
  "term.0": {
   "src": "media/img/sci.water.water-at-home.L1/term.0.webp",
-  "drawn": true,
-  "ar": 1.333
+  "drawn": true
  },
  "term.1": {
   "src": "media/img/sci.water.water-at-home.L1/term.1.webp",
-  "drawn": true,
-  "ar": 0.715,
-  "crop": [
-   0.2575,
-   0.0733,
-   0.485,
-   0.905
-  ]
+  "drawn": true
  },
  "term.10": {
   "src": "media/img/sci.water.water-at-home.L1/term.10.webp",
@@ -541,14 +462,7 @@
  },
  "term.13": {
   "src": "media/img/sci.water.water-at-home.L1/term.13.webp",
-  "drawn": true,
-  "ar": 0.687,
-  "crop": [
-   0.2912,
-   0.1483,
-   0.4162,
-   0.8083
-  ]
+  "drawn": true
  },
  "term.14": {
   "src": "media/img/sci.water.water-at-home.L1/term.14.webp",
@@ -596,14 +510,7 @@
  },
  "term.18": {
   "src": "media/img/sci.water.water-at-home.L1/term.18.webp",
-  "drawn": true,
-  "ar": 1.231,
-  "crop": [
-   0.19,
-   0.0817,
-   0.6262,
-   0.6783
-  ]
+  "drawn": true
  },
  "term.19": {
   "src": "media/img/sci.water.water-at-home.L1/term.19.webp",
@@ -618,14 +525,7 @@
  },
  "term.2": {
   "src": "media/img/sci.water.water-at-home.L1/term.2.webp",
-  "drawn": true,
-  "ar": 1.295,
-  "crop": [
-   0.0075,
-   0.11,
-   0.7675,
-   0.79
-  ]
+  "drawn": true
  },
  "term.20": {
   "src": "media/img/sci.water.water-at-home.L1/term.20.webp",
@@ -667,14 +567,7 @@
  },
  "term.24": {
   "src": "media/img/sci.water.water-at-home.L1/term.24.webp",
-  "drawn": true,
-  "ar": 1.24,
-  "crop": [
-   0.1575,
-   0.0867,
-   0.685,
-   0.7367
-  ]
+  "drawn": true
  },
  "term.25": {
   "src": "media/img/sci.water.water-at-home.L1/term.25.webp",
@@ -700,30 +593,15 @@
  },
  "term.27": {
   "src": "media/img/sci.water.water-at-home.L1/term.27.webp",
-  "drawn": true,
-  "ar": 1.333
+  "drawn": true
  },
  "term.28": {
   "src": "media/img/sci.water.water-at-home.L1/term.28.webp",
-  "drawn": true,
-  "ar": 1.498,
-  "crop": [
-   0.0,
-   0.11,
-   1.0,
-   0.89
-  ]
+  "drawn": true
  },
  "term.29": {
   "src": "media/img/sci.water.water-at-home.L1/term.29.webp",
-  "drawn": true,
-  "ar": 1.496,
-  "crop": [
-   0.17,
-   0.0983,
-   0.66,
-   0.5883
-  ]
+  "drawn": true
  },
  "term.3": {
   "src": "media/img/sci.water.water-at-home.L1/term.3.webp",
@@ -825,14 +703,7 @@
  },
  "term.39": {
   "src": "media/img/sci.water.water-at-home.L1/term.39.webp",
-  "drawn": true,
-  "ar": 0.648,
-  "crop": [
-   0.2988,
-   0.15,
-   0.4025,
-   0.8283
-  ]
+  "drawn": true
  },
  "term.4": {
   "src": "media/img/sci.water.water-at-home.L1/term.4.webp",
@@ -863,14 +734,7 @@
  },
  "term.5": {
   "src": "media/img/sci.water.water-at-home.L1/term.5.webp",
-  "drawn": true,
-  "ar": 1.189,
-  "crop": [
-   0.2025,
-   0.1133,
-   0.6912,
-   0.775
-  ]
+  "drawn": true
  },
  "term.6": {
   "src": "media/img/sci.water.water-at-home.L1/term.6.webp",
@@ -885,14 +749,7 @@
  },
  "term.7": {
   "src": "media/img/sci.water.water-at-home.L1/term.7.webp",
-  "drawn": true,
-  "ar": 0.721,
-  "crop": [
-   0.2588,
-   0.08,
-   0.4825,
-   0.8917
-  ]
+  "drawn": true
  },
  "term.8": {
   "src": "media/img/sci.water.water-at-home.L1/term.8.webp",

@@ -1,903 +1,1098 @@
 # Where food comes from: tracing a meal back to plants and the Sun
 `sci.food.where-food-comes-from.L3`
 
-**Summary.** Curd comes from milk, milk comes from a cow, and a cow eats grass. So where does your dinner really start? In this lesson you will sort foods by where they come from, turn milk into curd, sprout moong, and trace a meal back to the Sun.
+**Summary.** You know that curd is made from milk, and milk comes from a cow, and the cow eats grass. But then what does the grass eat? In this lesson you sort the food in your kitchen by where it came from, turn milk into curd, sprout moong, and follow your own dinner back to the place where it started.
 
-**Intro.** *Look at your plate at your next meal and pick one thing, such as curd. Curd came from milk, the milk came from a cow, and the cow ate grass. But nobody feeds the grass. So what do you think the grass is made from? And if you follow an egg or a piece of fish back, one step at a time, why do you also end at a living being whom nobody feeds?* Most children say food comes from the shop. That is true, but it is only the last step. Before the shop there was a farm, a dairy, a tree or a fishing boat. Before the farm there was a seed. This lesson follows food back, step by step, to where it begins. On the way, you split open a seed and find a tiny plant inside. You find out what turns milk into curd overnight. And you meet deep-sea animals whose food chain does not start with sunlight.
+**Intro.** *Look at the curd on your plate. It was made from milk, the milk came from a cow, and the cow made that milk from the grass she ate. But nobody goes to a field and feeds the grass. So what is the grass made from? And if you take an egg, or a piece of fish, and go back one step at a time in the same way, where do you think you'll end up?* If someone asks where food comes from, most of us say the shop, and that's true, we did buy it there. But the shop didn't make it. Before the shop there was a farm, or a dairy, or a fishing boat, or a tree, and before the farm there was a seed. In this lesson we keep asking "and before that?" until we can't go back any further. On the way you'll open a seed and look for the baby plant inside, and find out who turns milk into curd while you are asleep. You'll also meet some animals at the bottom of the sea who live where no sunlight ever reaches.
 
-**The big question, asked again at the end.** A cow eats grass, but nobody feeds the grass. What is the grass made from? And why does the trail of an egg or a fish also end at a living being whom nobody feeds?
+**The big question, asked again at the end.** The cow eats grass, but nobody feeds the grass. So what is the grass made from? And where do you end up if you follow an egg or a fish back, one step at a time?
 
-**The idea a true answer holds (only IAm sees this).** Grass is not made from soil. Green plants make their food from a gas in the air and water, joined using the energy of sunlight, and soil gives only a little. Every animal we get food from ate plants, or ate animals that ate plants. So on land every food chain starts with a plant, and in water most start with tiny algae. Only a few things we eat, such as salt and water, were never alive.
+**The idea a true answer holds (only IAm sees this).** Grass plants make their own food, out of water and a gas in the air called carbon dioxide, using the energy of sunlight. Very little comes from the soil. The hen ate grain, which came from a plant. The big fish ate small fish, who ate tiny green algae floating in the water, and algae make food from sunlight too. So on land we end at a plant, in the sunlit sea at algae, and behind them both is the Sun.
 
 ## Learning outcomes
-0. I can trace a food back to where it came from: a plant, an animal, a fungus or tiny living thing, or the non-living Earth.
-1. I can say which part of a plant a food comes from: root, stem, leaf, flower, fruit or seed.
-2. I can name foods we get from animals, and say what those animals eat.
-3. I can explain that every food chain starts with plants, and that plants make food from sunlight, air and water.
-4. I can run a fair test, changing only one thing, and record my results in a table and a bar chart.
-5. I can describe old Indian knowledge about food, like the six tastes and eating with the seasons. I can say which parts science agrees with and which are still argued about.
-6. I can give three examples from newer science. Deep-sea vent life eats chemicals instead of sunlight. Seed banks keep food safe for the future. My own body is rebuilt from what I eat.
+0. I can sort foods into the four places they come from: plants, animals, fungi and microbes, and the Earth.
+1. I can say which part of a plant a food is: root, stem, leaf, flower, fruit or seed.
+2. I can name foods we get from animals, and say what those animals ate.
+3. I can explain what green plants make their food from.
+4. I can plan a fair test, where only one thing is changed.
+5. I can say why families in different places and seasons eat different food.
+6. I can name living beings whose food does not begin with sunlight.
 
 ## Terms
-- **Food**: Anything a living thing takes in to get energy and to build their body. *e.g.* Rice gives you energy to run. Dal helps build your muscles.
-- **Plant**: A living thing that makes their own food from sunlight, air and water. They grow rooted in one place. *e.g.* A rice plant, a mango tree and a tulsi plant.
-- **Root**: The part of a plant that grows under the ground. It holds the plant in place and takes in water from the soil. *e.g.* Carrot, radish (mooli) and beetroot are roots we eat.
-- **Stem**: The part of a plant that holds the plant up and carries water and food. Some stems grow under the ground. *e.g.* Sugarcane is a stem. A potato is a fat underground stem.
-- **Leaf**: The flat green part of a plant that catches sunlight and makes food. *e.g.* Palak, methi, cabbage and curry leaves are leaves we eat.
-- **Flower**: The part of a plant that makes seeds. Some flowers and flower buds are food. *e.g.* Cauliflower and banana flower are flowers. A clove is a dried flower bud.
-- **Fruit**: The part of a plant that grows from a flower and holds the seeds. *e.g.* Mango, guava and banana are fruits. So are tomato, bhindi and brinjal.
-- **Seed**: A baby plant inside a tough coat, with a store of food beside them. Dry seeds are dormant: they rest until they get water. *e.g.* Rice, wheat, moong, peanuts and jeera are all seeds.
-- **Grain**: The seed of a grass plant that we eat. *e.g.* Rice, wheat, ragi, jowar, bajra and maize are grains.
-- **Pulses**: The dried seeds of bean and pea plants. We cook them as dal. *e.g.* Moong, toor, masoor, chana and rajma are pulses.
-- **Cooking oil**: Oil pressed out of the seeds or flesh of a plant, used for cooking. *e.g.* Mustard oil, groundnut oil, til oil and coconut oil.
-- **Fungus (more than one: fungi)**: A living thing that is not a plant and not an animal. They cannot make food from sunlight. They feed on dead or living things around them. *e.g.* Mushrooms are fungi. So is the yeast that makes bread rise.
-- **Microbe**: A living thing far too small to see without a microscope. Some microbes make us ill. Many help us. *e.g.* Tiny microbes turn milk into curd and make idli batter rise.
-- **Bacteria**: One kind of microbe. Each one is a single living cell. Bacteria live almost everywhere: in soil, water, air and inside our bodies. *e.g.* Bacteria called lactobacillus turn milk into curd.
-- **Fermentation**: When microbes slowly change a food by feeding on it. The food often turns sour, bubbly or thick. *e.g.* Idli batter left overnight rises and smells sour. That is fermentation.
-- **Mineral**: A non-living material that comes from rocks, soil or the sea, such as salt. Our bodies need small amounts of some minerals, like iron and calcium. *e.g.* Salt is a mineral. Plants take up iron and calcium from the soil, and we get them by eating the plants.
-- **Photosynthesis**: How a green plant makes food. Their leaves use the energy of sunlight to join carbon dioxide from the air with water, making sugar. *e.g.* A mango leaf in the sun is making food right now.
-- **Food chain**: A list of who eats whom, starting from a plant. *e.g.* A cow eats grass. You drink the cow's milk. So the chain is grass, then cow, then you.
-- **Starch**: A kind of food that plants make and store, mostly in seeds, roots and underground stems. It gives us energy. *e.g.* Rice, potato, chapati and ragi are full of starch.
-- **Crop**: A plant that farmers grow in large amounts. *e.g.* Rice, wheat, sugarcane and cotton are crops.
-- **Seasonal food**: Food that grows and is fresh at a certain time of year. *e.g.* Mangoes in summer. Carrots, peas and sarson in winter.
-- **Rasa**: The old Sanskrit word for taste. Old Indian books named six rasas. *e.g.* Sweet, sour, salty, pungent (spicy), bitter and astringent (the dry, puckery feel of raw banana).
-- **Nectar**: A sweet juice made inside flowers. Bees drink it and turn it into honey. *e.g.* A bee sipping from a mustard flower is collecting nectar.
-- **Farming**: Growing plants and keeping animals for food, instead of only finding them in the wild. People began farming about 11,000 years ago. *e.g.* Before farming, people gathered fruit, roots and seeds, and hunted animals.
-- **Seed bank**: A safe store where seeds of many kinds of crop are kept, so they are never lost. *e.g.* The Svalbard Global Seed Vault in Norway keeps more than a million packets of seeds deep inside a frozen mountain.
-- **Hydrothermal vent**: A crack in the deep sea floor where very hot, mineral-rich water gushes out. Strange animals live around it without any sunlight. *e.g.* Giant tube worms live beside vents about 2.5 kilometres under the Pacific Ocean.
-- **Atom**: The tiny building block that everything is made of, far too small to see. *e.g.* Some of the atoms in your dal will become part of your body.
-- **Energy**: What it takes to move, grow, keep warm or change. Food carries energy that first came from the Sun. *e.g.* The energy in a banana lets you run and jump.
+- **Food**: Anything a living being takes in to get energy and to build their own body. *e.g.* Rice gives you energy to run, and dal gives your body material to build muscles.
+- **Plant**: A living being who stays rooted in one place. Green plants make their own food from sunlight, air and water. *e.g.* Rice, tulsi and a mango tree are all plants, even though one is small and one is huge.
+- **Root**: The part of a plant that usually grows down into the soil. It holds the plant in place and takes in water. *e.g.* When you eat a carrot, a radish (mooli) or a beetroot, you are eating a root.
+- **Stem**: The part that holds the leaves up and carries water to them. Most stems grow above the ground, but some grow under it. *e.g.* The sugarcane we chew is a stem. Ginger is a stem too, one that grows under the ground.
+- **Leaf**: The flat part of a plant, usually green, that catches sunlight and makes food. *e.g.* Palak, methi, cabbage and curry leaves are leaves that we eat.
+- **Flower**: The part of a plant where seeds and fruit begin. Some flowers and flower buds are food. *e.g.* The yellow flowers of mustard later make mustard seeds. We eat cauliflower and banana flower before they get that far.
+- **Fruit**: The part that grows from a flower and has the seeds inside. *e.g.* Mango and guava are fruits. So are tomato and bhindi, because they grew from flowers and have seeds inside.
+- **Seed**: A baby plant with a store of food, both packed inside a coat. *e.g.* Rice, wheat, moong, peanuts and jeera are seeds.
+- **Grain**: The seeds of plants from the grass family, grown for food. *e.g.* Rice, wheat, ragi, jowar, bajra and maize are grains.
+- **Pulses**: The dried seeds of bean and pea plants. We cook many of them as dal. *e.g.* Moong, toor, masoor, chana and rajma are pulses.
+- **Cooking oil**: Oil that people press out of parts of plants, mostly out of seeds. *e.g.* Mustard oil comes from mustard seeds, and groundnut oil comes from peanuts.
+- **Fungus (more than one: fungi)**: Living beings who are not plants and not animals. They can't make food from sunlight, so they feed on other things, often dead wood and leaves. *e.g.* Mushrooms are fungi. Yeast, which makes bread rise, is also a fungus, but so small that you need a microscope to see one.
+- **Microbe**: A living being so small that you need a microscope to see them. Some can make us ill, many do us no harm, and many help us. *e.g.* The bacteria in curd are microbes, and so is the yeast in bread.
+- **Bacteria**: One kind of microbe. The whole body of each one is a single cell. *e.g.* Bacteria live in soil, in water, on your skin and inside your gut.
+- **Fermentation**: When microbes feed on a food and change it while they do. The food may turn sour or bubbly or thick. *e.g.* Idli batter kept in a warm place overnight is fermenting, and you can smell that it has turned sour.
+- **Mineral**: A material from rocks, soil or the sea that was never alive. Our bodies need small amounts of some minerals. *e.g.* Salt is a mineral. Iron is another one, which plants take up from the soil and we get by eating the plants.
+- **Photosynthesis**: How green plants make food. Using the energy of sunlight, they join water with a gas from the air, carbon dioxide, and make sugar. *e.g.* A mango leaf out in the sun is doing photosynthesis right now.
+- **Food chain**: Who is eaten by whom, written in order, starting from whoever makes their own food. *e.g.* Grass, then a cow, then a child who drinks her milk.
+- **Starch**: A kind of food that plants make and store for later. It gives us energy when we eat it. *e.g.* A potato is full of starch. A brown liquid called iodine turns blue-black where it touches starch.
+- **Crop**: A plant that farmers grow a lot of, to eat or to sell. *e.g.* Rice, wheat, sugarcane and cotton are crops.
+- **Seasonal food**: Food that ripens or is harvested at a certain time of the year. *e.g.* Mangoes come in summer. Carrots and peas come in winter in most of north India.
+- **Rasa**: A Sanskrit word for taste. Old books of Ayurveda name six rasas. *e.g.* Jaggery is sweet, lemon is sour, salt is salty, chilli is pungent, karela is bitter and raw banana is astringent, which means it makes your mouth feel dry.
+- **Nectar**: A sweet juice that flowers make. Bees drink it, carry it home and turn it into honey. *e.g.* The mustard fields in winter are full of bees collecting nectar.
+- **Farming**: Growing plants and keeping animals for food, instead of finding all your food in the wild. *e.g.* This field is a farm for rice. People began farming about 11,000 years ago.
+- **Seed bank**: A safe place where seeds of many kinds are stored, so that no kind is lost. *e.g.* India keeps one in New Delhi. Another, in Svalbard in Norway, is inside a frozen mountain.
+- **Hydrothermal vent**: A crack in the floor of the deep sea where very hot water gushes out, full of chemicals from the rocks below. *e.g.* Giant tube worms live beside vents in the Pacific Ocean, where it is completely dark.
+- **Atom**: One of the tiny pieces that everything is made of, so small that no ordinary microscope can show one. *e.g.* The dal on your plate is made of atoms, and so is the plate.
+- **Energy**: What is needed to move, to grow, to stay warm or to change anything. *e.g.* You get yours from food, and banana plants get theirs from sunlight.
 
 ## Explanations
-### What food is, and the four places it comes from · *defined*
-**Definition:** Food is anything a living thing takes in to get energy and to build their body. Our food comes from four kinds of places: plants, animals, fungi and microbes, and the non-living Earth.
+### The four places our food comes from · *defined*
+**Definition:** Food is anything a living being takes in to get energy and to build their body. Ours comes from plants, from animals, from fungi and microbes, and from the Earth.
 
-Look at any meal and sort it. Rice, dal, vegetables, fruit and spices come from plants. Milk, curd, ghee, eggs, fish and honey come from animals. Mushrooms are fungi, and curd and idli batter are changed by microbes, tiny living things. Salt and water are the odd ones out. They were never alive. They come from the sea, the rocks and the rain. So almost all of our food was once part of something alive.
-- e.g. A plate of idli, sambar and coconut chutney: rice and urad dal (plants), tiny microbes that made the batter rise, tamarind and vegetables (plants), salt (the Earth), water (the Earth).
-- e.g. A glass of lassi: milk from a cow or buffalo, microbes that turned the milk into curd, sugar from sugarcane, and water.
-- e.g. A mushroom masala: mushrooms (fungi), onion and tomato (plants), oil from mustard or groundnut seeds, and salt.
+Imagine your lunch today is idli with sambar and chutney, and you want to put every single thing in it on the right plate: plant, animal, fungi and microbes, or Earth. The rice and the dal in the idli grew on plants, and so did the coconut, the tamarind and the vegetables. If you have some curd with it, the milk for that came from an animal.
+
+Then what goes on the third plate? Fungi are living beings who are not plants and not animals, and mushrooms are the ones you know best. Microbes are living beings so small that you need a microscope to see them. They were in the idli batter all night, feeding on it and filling it with bubbles, so the idli wouldn't be soft without them.
+
+Salt and water are left over, and they don't fit on any of these three plates, because they were never alive. Salt comes from the sea or from rocks, and water comes from rain, rivers and under the ground. So they go on a plate of their own, for the Earth. Can you think of any other food that was never alive? There are very few, so almost everything you eat was made by somebody living.
+- e.g. A glass of lassi needs milk from a cow or a buffalo, bacteria who turned that milk into curd, sugar from sugarcane, and water.
+- e.g. In mushroom masala, the mushrooms are fungi, the onion, tomato and oil are from plants, and the salt is from the Earth.
 ### Which part of the plant are we eating? · *defined*
-**Definition:** We eat all six parts of plants: roots, stems, leaves, flowers, fruits and seeds. From each plant we usually eat only one or two parts.
+**Definition:** A plant has six main parts, and people eat all six: root, stem, leaf, flower, fruit and seed.
 
-A plant is one living thing doing many jobs. The root takes in water and often stores food. The stem holds the plant up and carries water. Leaves make food from sunlight. Flowers make seeds. Fruits hold the seeds. Seeds are baby plants with food packed around them. People found out long ago which parts of which plants are good to eat. Some surprises: a potato is not a root. It is a fat underground stem, and its 'eyes' are buds that can grow shoots. Ginger and haldi are underground stems too. Cinnamon is the bark of a tree. A clove is a dried flower bud. Saffron is the thread-like middle part of a crocus flower.
+Think of a plant standing in the soil. Down below are the roots, which hold the plant in place and take in water. The stem holds everything up and carries the water to the leaves, and the leaves catch sunlight and make food.
+
+After some time there are flowers. A part of the flower grows into a fruit, and inside the fruit there are seeds. So flower, fruit and seed come one after the other, and if you've ever seen a small green tomato with a dried flower still stuck to one end, you have seen it happening.
+
+Now look at the vegetable basket. A carrot grew straight down into the soil and took in water, so it's a root. Palak is leaves. The white part of a cauliflower is hundreds of flower buds packed tightly together, and we eat them before they can open. A mango is a fruit, and when you eat rice, dal or peanuts you are eating seeds.
 - e.g. Roots: carrot, radish, beetroot, sweet potato.
-- e.g. Stems: sugarcane, potato, ginger, haldi, lotus stem (kamal kakdi).
-- e.g. Leaves: palak, methi, cabbage, curry leaves, tea leaves.
-- e.g. Flowers: cauliflower, banana flower, cloves, saffron.
-- e.g. Fruits: mango, banana, tomato, bhindi, brinjal, chilli, pepper.
-- e.g. Seeds: rice, wheat, all dals, peanuts, jeera, mustard, coffee beans.
-### Is a tomato a fruit or a vegetable? · *debated*
-This sounds like a silly question, but people really argue about it. The answer depends on who is doing the sorting. Botanists have a clear meaning for 'fruit'. 'Vegetable' is a cooking word, not a science word.
-- e.g. Bhindi, brinjal, cucumber, pumpkin, chilli and tomato all grow from flowers and hold seeds.
-- e.g. Nobody puts brinjal in a fruit salad, even though a botanist calls it a fruit.
-- **Botanists, the scientists who study plants:** A fruit is the part that grows from a flower and holds the seeds. So tomato, bhindi and brinjal are fruits. 'Vegetable' is not a science word at all. It just means any other plant part we eat.
-- **Cooks:** A fruit is sweet and eaten raw or as a dessert. A vegetable is cooked in a poriyal or a curry. So a tomato is a vegetable.
-- **Judges of the United States Supreme Court, in 1893:** A family of tomato importers argued that tomatoes were fruits, so they should not pay the tax on imported vegetables. The judges agreed that botanists call tomatoes fruits. But they ruled that in everyday speech a tomato is a vegetable, so the tax had to be paid.
-### Food from animals, and what the animals ate · *defined*
-**Definition:** Some of our food comes from animals: milk and everything made from it, eggs, honey, meat and fish. Every one of those animals got their own food from plants, or from animals that ate plants.
+- e.g. Stems: sugarcane, ginger, lotus stem (kamal kakdi).
+- e.g. Leaves: palak, methi, cabbage, curry leaves, tea.
+- e.g. Flowers: cauliflower, banana flower, clove (a dried flower bud).
+- e.g. Fruits: mango, banana, tomato, bhindi, brinjal, chilli.
+- e.g. Seeds: rice, wheat, all dals, peanuts, jeera, mustard.
+### Why a potato is a stem, and other surprises · *defined*
+**Definition:** A potato is a fat stem that grew under the ground. You can tell by its eyes, which are buds.
 
-Milk comes from cows, buffaloes and goats. From milk we make curd, paneer, butter, ghee and khoa. Hens lay eggs. Fish, prawns and crabs come from rivers and the sea. Honey is made by honeybees. They drink sweet nectar from flowers and store it in little wax cells in their hive. They fan it with their wings until most of the water evaporates. That means the water turns into vapour and goes into the air. One worker bee makes only about a twelfth of a teaspoon of honey in her whole life. So every spoon of honey is the work of many bees and many thousands of flowers. Now ask what each animal ate. A cow eats grass and fodder. A hen eats grain. A bee drinks nectar. A fish eats algae, tiny water creatures or smaller fish. So animal food is really plant food that has passed through an animal first.
-- e.g. Ghee comes from butter, which comes from milk, which came from a cow, which ate grass.
-- e.g. Honey comes from bees, which drank nectar from flowers.
-- e.g. Some families eat no animal food at all. Some eat milk but no eggs or meat. Families make different choices for health, belief and kindness.
-### Food made by fungi and microbes · *defined*
-**Definition:** Fungi and microbes are living things that are not plants and not animals. Mushrooms are fungi we eat. Many microbes help make our food, by fermenting it.
+A potato comes out of the soil, just like a carrot does. So why don't we call it a root? Leave an old potato in a basket for a few weeks and you'll see why. Small shoots come out of its eyes. Those eyes are buds, and a bud is a place on a stem from where a new shoot can grow. A carrot has no eyes anywhere on its side.
 
-Mushrooms are not plants. They have no green leaves and cannot make food from sunlight. They feed on dead leaves, wood or soil. Scientists have found that fungi are actually more closely related to animals than to plants. Microbes are even smaller living things. Put a spoon of curd into warm milk and leave it overnight. Bacteria from the old curd feed on the sugar in the milk. They make lactic acid, which turns the milk thick and sour. By morning there are billions of them, and the milk has become curd. Idli and dosa batter rise and turn sour for the same reason. Bacteria and yeasts feed on the soaked rice and urad dal. Yeasts are tiny fungi, each just one cell. People in India have used microbes to make curd, idli, dhokla, kanji and appam for many hundreds of years. They did it long before anyone knew microbes existed.
-- e.g. Curd is milk changed by bacteria.
-- e.g. Bread and bhatura rise because yeast makes tiny bubbles of gas.
-- e.g. Idli batter left overnight rises and smells sour.
-### Salt and water: food that was never alive · *defined*
-**Definition:** Salt and water are the two common foods that do not come from plants, animals or microbes. They come from the non-living Earth.
+So a potato is a stem, which got fat because the plant stores food in it. Ginger and haldi are underground stems too, and you can find the buds on a piece of ginger if you look for the small bumps.
 
-Water falls as rain, flows in rivers and sits under the ground. Our bodies are more than half water, and we lose some every day in sweat, breath and urine. Salt is a mineral. Most of India's salt comes from Gujarat. There, people let sea water into shallow fields called salt pans. The Sun dries the water away and leaves white salt crystals behind. Rock salt, sendha namak, is dug out of the ground. It is the salt from seas that dried up millions of years ago. Our bodies also need tiny amounts of other minerals, like iron and calcium. Plants take them up from the soil, and we get them by eating the plants.
-- e.g. Salt pans in the Rann of Kutch in Gujarat, and the Sambhar salt lake in Rajasthan.
-- e.g. A cucumber is about 95 parts water out of every 100. So even plant food is mostly water from the Earth.
-### Every food chain begins with a plant, and every plant begins with the Sun · *defined*
-**Definition:** A food chain is a list of who eats whom. On land, every food chain starts with a plant, and in water most start with tiny algae. Plants and algae make food using the energy of sunlight. So the energy in almost all food first came from sunlight.
-
-Follow your curd back. Curd came from milk. Milk came from a cow. The cow ate grass. The grass grew using sunlight, air and water. Follow fish curry back. The fish ate smaller fish. The smaller fish ate tiny floating algae. The algae made food from sunlight. Every chain on land and in the sunlit sea ends at a plant or an alga, and then at the Sun. There is a rough rule too. When a cow eats grass, only about a tenth of the grass's energy ends up in the cow's body. The rest is used for moving, keeping warm and living. So it takes a lot of grass to feed one cow. Feeding people on plants directly needs much less land.
-- e.g. Sun, then grass, then cow, then milk, then you.
-- e.g. Sun, then algae in the sea, then small fish, then big fish, then fish curry.
-- e.g. Sun, then mustard flower, then bee, then honey, then you.
-### What plants make their food from · *defined*
-**Definition:** Green plants make their food from air, water and sunlight. Their leaves take in a gas from the air called carbon dioxide. Their roots take in water. Sunlight gives the energy to join them into sugar. This is called photosynthesis.
-
-Most people guess that plants eat soil. About 380 years ago, a scientist named Jan Baptist van Helmont, in what is now Belgium, tested this. He weighed some dry soil and put the soil in a pot. He planted a small willow tree in the pot and gave the tree only rainwater. Five years later, the tree had grown about 30 times heavier. But the soil had lost only a tiny pinch of weight. So the tree had not eaten the soil. Van Helmont thought the tree was made of water. Scientists later found that most of the tree's dry wood was built from carbon dioxide, a gas in the air. A wheat grain, a mango and a grain of rice are mostly built out of air and water, joined together using the energy of sunlight. The soil gives only small amounts of minerals.
-- e.g. A tall coconut tree is built mostly from air and water.
-- e.g. A few months ago, much of the rice on your plate was carbon dioxide in the air. That air was over a paddy field. The rice plant joined that gas with water, using sunlight.
+There are more surprises in the masala box. Cinnamon is bark, the outer layer of a tree's stem. A clove is a flower bud that was picked and dried before it opened. Saffron is the thin red threads from the middle of a crocus flower, and each flower has only three, which is one reason why it costs so much.
+- e.g. If you plant a piece of potato that has an eye, a whole new potato plant can grow from it.
+- e.g. Don't eat a potato that has turned green or has long shoots. It can make you ill, so a grown-up should throw it away or plant it.
 ### What is inside a seed · *defined*
-**Definition:** A seed is a baby plant inside a tough coat, with a store of food beside them. When we eat grains, dal and nuts, we are eating that stored food.
+**Definition:** A seed has a baby plant inside, and a store of food for that baby plant. The stored food is what we eat.
 
-Soak a chana or a peanut overnight and gently split the seed in two. You will find two fat halves and, at one end, a tiny curled baby plant. The fat halves are the baby plant's food store. They are full of starch, protein and oil that the mother plant packed for them. A dry seed is dormant, which means resting. Seeds can stay that way for months, or even years, as long as they are dry and cool. When they get water and warmth, they start to grow, using their food store to make a root and a shoot. That is why seeds are such good food for us. They are small, they keep for a long time, and they are packed with energy. Rice, wheat, ragi, bajra, all the dals, peanuts, and even jeera and mustard are seeds. Many cooking oils are simply the food store of seeds, squeezed out. Mustard oil comes from mustard seeds, groundnut oil from peanuts, and til oil from sesame seeds. Coconut oil comes from the white flesh inside a coconut. Each region cooks with the oil of the plants that grow nearby: mustard oil in Bengal and much of north India, coconut oil in Kerala, and til oil in Tamil Nadu.
-- e.g. Soaked moong grows a little white root in a day or two.
-- e.g. A whole grain of brown rice has a tiny baby plant at one end. Polishing white rice rubs most of that baby plant off.
-- e.g. People have stored seeds for months between harvests since farming began.
-- e.g. Mustard, groundnut and til oil are pressed out of seeds. Coconut oil comes from the white flesh of the coconut.
-### You are built out of your food · *defined*
-**Definition:** Your body is made of atoms. Almost all of them came from the food you ate, and the water and air you took in. Your body keeps replacing its old parts with new parts built from food.
+If you soak a chana overnight and pull off the skin, it opens into two fat halves. Look at the edge where they were joined and you'll find a tiny pale curl, smaller than a grain of rice. That is a baby plant.
 
-When you eat, your body breaks food down into tiny pieces. It uses some for energy, like fuel. It uses the rest as building blocks. The lining of your gut is rebuilt every few days. Each red blood cell lasts only about 120 days, about four months, and is then replaced with a new one. So the blood in you now was built from food you ate in the last few months. The carbon atoms in today's rice were carbon dioxide in the air over a paddy field last season. Before that, they may have been in a tree, a dinosaur, or the breath of someone long ago. Atoms do not wear out. They just move from one living thing to the next. And apart from hydrogen, most of those atoms were first made inside stars that burned out before the Sun was born.
-- e.g. The dal you eat this week helps build the muscles you use next month.
-- e.g. A carbon atom in your fingernail may once have been in a mango, a cow and the air.
-### Life with no sunlight: food at the bottom of the sea · *defined*
-**Definition:** Deep under the sea, where sunlight never reaches, some living things get their food from chemicals instead of light. They live around hot springs on the sea floor called hydrothermal vents.
+And what are the two fat halves for? They're food. A seed that falls on the ground has no green leaves yet, so the baby plant can't make food. They live on what the parent plant packed into the seed, mostly starch, protein and oil, until their own leaves are open. Starch and oil give energy, and protein is for building a body.
 
-In 1977, scientists dived more than 2 kilometres down to the floor of the Pacific Ocean in a small submarine called Alvin. They were studying hot springs on the sea floor. To their amazement, they found crowds of life there: giant tube worms taller than a child, white crabs and huge clams. There are no plants down there, because there is no light. So what is at the start of the food chain? Microbes. They take chemicals from the hot vent water and use them to make food, the way plants use sunlight. This is called chemosynthesis, which means making with chemicals. The giant tube worms have no mouth and no stomach. Billions of these microbes live inside their bodies and feed them from within. Some scientists think the very first life on Earth may have begun near vents like these. That is still an idea, not proven.
-- e.g. Giant tube worms near vents can grow taller than a grown-up.
-- e.g. Some microbes in soil and in deep rocks also make food from chemicals, without sunlight.
-### Six tastes or five? Old Indian knowledge meets today's science · *debated*
-About 2,000 years ago, the Charaka Samhita, one of the oldest books of Ayurveda, India's traditional medicine, named six tastes, or rasas. They are madhura (sweet), amla (sour), lavana (salty), katu (pungent or spicy), tikta (bitter) and kashaya (astringent, the dry puckery feel of raw banana or strong tea). It taught that a good meal should have all six in balance. A festive thali often still does. Today, scientists study the taste cells on the tongue. They agree with some of the old list and explain other parts differently.
-- e.g. A thali with sweet payasam, sour lemon pickle, salty papad, spicy chutney, bitter karela and astringent raw banana poriyal has all six rasas.
-- e.g. When you bite a chilli, your mouth feels hot, even though the chilli itself is not hot.
-- **The Charaka Samhita, an Ayurveda book about 2,000 years old:** There are six tastes. Each one has its own effect on the body. A healthy meal balances all six.
-- **Taste scientists today:** The tongue has taste cells for five basic tastes: sweet, sour, salty, bitter and umami. Umami is a savoury taste, found in ripe tomatoes, mushrooms and cheese. It was named in 1908 by Kikunae Ikeda, a Japanese chemist. Spicy is not a taste at all. Chilli switches on nerves that sense heat and pain. David Julius shared a Nobel Prize in 2021 partly for finding the nerve sensor that chilli switches on. Astringent is a touch feeling, a drying of the mouth.
-- **Scientists still arguing:** Some think there may be more basic tastes, such as a taste for fat. So nobody can yet say for sure how many tastes there are.
-### Eating with the seasons and the place · *debated*
-In every part of India, people have long eaten what grows nearby, at that time of year. Ayurveda books describe how food should change with each of the six seasons, or ritus. This idea is called ritucharya. Grandparents say things like 'eat curd rice and buttermilk in summer' and 'eat til and jaggery in winter'. Some of this matches what science knows. Some has not been tested. Put a summer plate beside a winter plate and you can see the difference. Summer foods are cool and watery. Winter foods are warm and rich. Food also changes from home to home. A Gujarati, a Bengali, a Tamil and a Punjabi family may all cook a different dinner, because different foods grow near them and every family has its own favourites. No dinner is better or worse than another. Ask about a friend's dish with real interest, and say thank you when you taste it.
-- e.g. Summer: watermelon, tender coconut, buttermilk (neer mor), aam panna and cucumber, all very watery.
-- e.g. Winter: sarson ka saag, gajar halwa, hot vegetable soups and apples from Kashmir and Himachal Pradesh. Add the til laddoo and jaggery sweets of Pongal and Sankranti. All are filling and rich.
-- e.g. Rice and fish in Bengal and Kerala, where there are many rivers and plenty of rain. Bajra and jowar in dry Rajasthan, where little water falls.
-- e.g. Punjab: makki di roti with sarson saag in winter. Kerala: coconut grows all along the coast, so coconut goes into the curries and the oil. Tamil Nadu: rice and dal cooked into sambar, with dosa and idli on the side.
-- e.g. Home favourites: ask an elder which dish your family makes that no one else on your street makes, and why it is made that way.
-- **Old Ayurveda books and many families:** Each season changes the body, so food should change too. Eating seasonal, local food keeps the body in balance with nature.
-- **Nutrition scientists:** Seasonal food that grew nearby is often fresher and cheaper. Some vitamins, like vitamin C, slowly break down after a fruit is picked. Watery summer foods help replace the water we sweat out. Rich winter foods give energy. But many specific old rules have never been tested carefully, so we cannot say if they are right.
-- **Some farmers and environmental scientists:** Local, seasonal food often needs less fuel to transport and store. But this is not always true. It depends on how the food was grown and moved.
-### How people started farming, and how our kitchen travelled the world · *defined*
-**Definition:** For most of human history, people found their food in the wild. Farming began about 11,000 years ago, separately in several parts of the world. Since then, crops have travelled across the world with traders.
+We need energy and something to build our bodies with, too. So when we eat rice, chapati, dal or peanuts, we're eating the food that was packed for a baby plant. Some seeds have a lot of oil in them, and people press it out to cook with. That's what mustard oil is: it comes out of mustard seeds.
 
-Before farming, people gathered fruit, roots, seeds and honey, and they hunted and fished. Then, in a few places, people began to sow seeds and keep animals. One of the earliest farming villages in South Asia is Mehrgarh, in what is now Pakistan. People there grew barley and wheat and kept cattle about 9,000 years ago. Later, crops travelled. Ragi first grew in East Africa and reached India about 4,000 years ago. Chilli, potato, tomato, peanut and maize all came from the Americas. They reached India only about 400 to 500 years ago, many of them on Portuguese ships. Before that, Indian food got its heat from black pepper and long pepper. Black pepper grows wild in the forests of Kerala, and traders took it all the way to ancient Rome. People in India were also among the first to turn sugarcane juice into sugar crystals. The English word 'sugar' comes, through Persian and Arabic, from the Sanskrit word 'sharkara'.
-- e.g. Aloo, tamatar and mirchi are in almost every Indian kitchen, but none of them grew in India 600 years ago.
-- e.g. Black pepper from Kerala was once so valuable that it was called black gold.
+A dry seed in a jar is still alive, only resting. We say the seed is dormant. Dormant seeds use up hardly any of their food, and so they can wait for months or years until there's water.
+- e.g. Cut a soaked peanut open and the baby plant is at the pointed end.
+- e.g. Whole grains of brown rice still have the baby plant at one end. Most of it is rubbed off when rice is polished white.
+- e.g. Whole moong can sprout, but split moong dal can't, because the two halves have been pulled apart.
+### Where cooking oil comes from · *defined*
+**Definition:** Most cooking oils are pressed out of seeds. The oil is food that was stored for the baby plant.
+
+Rub a peanut hard on a piece of paper and then hold the paper up to the light. There'll be a shiny patch that doesn't dry up, because oil has come out of the peanut. In an oil mill, a heavy machine presses lots of seeds together until the oil runs out of them.
+
+Groundnut oil comes from peanuts, mustard oil from mustard seeds and til oil from sesame seeds. Coconut oil is pressed from the white part inside a coconut, which is the food store of a very big seed.
+
+In every part of India, people first learnt to cook with the oil of whatever grew near them. So mustard oil became common in Bengal and much of north India, coconut oil in Kerala, groundnut oil in Gujarat, and til oil in Tamil Nadu. Some people can become very ill from peanuts or sesame, so ask before you share food made with them.
+- e.g. After the oil is pressed out, the flat cake of seeds that's left is often fed to cows and buffaloes.
+### Is a tomato a fruit or a vegetable? · *debated*
+People have argued about this one even in a court. It depends on who is sorting, because the word "fruit" has a clear meaning in science, and the word "vegetable" doesn't. It's a word from the kitchen.
+
+So both answers can be right, if you say which way you're sorting. By the way, if a tomato is a fruit to a scientist, then so are bhindi, brinjal, cucumber, pumpkin and chilli. All of them grow from flowers and have seeds inside.
+- e.g. Nobody puts brinjal in a fruit salad, even though a botanist calls it a fruit.
+- **Botanists, the scientists who study plants:** The part that grows from a flower and holds the seeds is the fruit, whether it is sweet or not. So a tomato is a fruit.
+- **Cooks:** We call something a fruit if it's sweet and we eat it as it is, or as a dessert. A tomato goes into the dal and the curry, so for us it's a vegetable.
+- **Judges of the United States Supreme Court, in 1893:** There was a tax on vegetables brought in from other countries, but not on fruit, so a family who sold tomatoes said that theirs were fruits. The judges agreed that botanists call them fruits. But they decided that in everyday talk a tomato is a vegetable, so the tax had to be paid.
+### Food from animals, and what the animals ate · *defined*
+**Definition:** Milk, eggs, honey, fish and meat come from animals. Those animals ate plants, or ate other animals who had eaten plants.
+
+A cow makes milk in her body for her calf, and people take some of it. Buffaloes and goats give us milk too, and from milk we make curd, paneer, butter and ghee. Hens lay eggs. Fish, prawns and crabs come from rivers and the sea, and honey is made by bees.
+
+But a cow can't make milk out of nothing. She needs something to make it from, and that is the grass and fodder she eats (fodder is dried grass and other plants kept for animals). In the same way a hen makes her eggs from the grain and insects she pecks up, and bees make honey from nectar, the sweet juice in flowers.
+
+What about fish? A big fish may have eaten smaller fish, so it looks as if there's no plant anywhere. Go one step further back. The small fish ate even smaller creatures, and they ate algae, tiny green beings floating in the water who make their own food as plants do. So when we eat animal food, we're eating something that an animal made out of plants, or algae, that were eaten earlier.
+- e.g. Ghee is made from butter, butter from milk, and the milk from grass that a cow or buffalo ate.
+- e.g. Some families eat meat and fish, some eat eggs but no meat, some only milk, and some nothing from animals at all. They have different reasons, such as their beliefs, their health, or not wanting to hurt animals.
+### How bees make honey · *defined*
+**Definition:** Honey is nectar that bees have carried home, changed and dried until it is thick.
+
+A bee lands on a mustard flower and drinks the nectar at the bottom of it. Nectar is mostly water with some sugar in it, so it's thin and runny, and it would soon go bad if they kept it that way.
+
+Back in the hive, she passes it to another bee, mouth to mouth, and the bees pass it on again and again. Each time, they mix in something from their bodies that changes the sugar. Then they put it in little six-sided rooms of wax and fan it with their wings. The moving air carries away most of the water, and what stays behind is thick, sweet honey.
+
+Why do they go to so much trouble? It's their food for the months when few flowers are open. One worker bee makes only about a twelfth of a teaspoon of honey in her whole life, so a teaspoon of honey is the life's work of about twelve bees. Babies below one year should never be given honey, because it can make them very ill.
+- e.g. Honey can look and taste different each time, because the nectar came from different flowers: mustard, jamun, litchi or the trees of the Sundarbans.
+### Mushrooms are not plants · *defined*
+**Definition:** Mushrooms are fungi. They can't make food from sunlight, and they feed on dead wood, dead leaves and other things around them.
+
+Mushrooms come up from the ground, they stay in one place, and the shopkeeper keeps them next to the vegetables. So it's natural to think they are plants. But look for a green leaf on one. There isn't any, and without something green a mushroom can't make food from sunlight.
+
+How do they eat, then? Most of the fungus is hidden. Thin white threads run through the soil or the dead log, and these threads let out juices that break the wood into tiny pieces, which they then soak up. The mushroom you see is the part that comes up to spread spores, and a spore is a very tiny speck from which a new fungus can grow.
+
+When scientists compared the cells of plants, animals and fungi, they found that fungi are closer relatives of animals than of plants. So a mushroom is a closer relative of yours than of the palak lying next to it.
+- e.g. Yeast is a fungus too, but each one is a single cell. They help bread and bhatura to rise.
+- e.g. Never pick and eat a wild mushroom. Some are deadly, and they can look just like the ones we can eat.
+### Who turns milk into curd? · *defined*
+**Definition:** Bacteria turn milk into curd. They feed on the sugar in the milk and make an acid, and the acid makes the milk sour and thick.
+
+At night someone at home stirs a small spoon of curd into warm milk and leaves it, and in the morning the whole bowl is curd. Nobody cooked it or stirred it again. So who did the work? It was bacteria, who are microbes, and each of them is one tiny living cell. There are millions of them in that spoon of old curd.
+
+Milk has some sugar in it, which is why even plain milk tastes a little sweet. The bacteria feed on that sugar, and as they do, they make an acid called lactic acid. Lemon juice has an acid in it too (a different one), and you know how that tastes. So as the acid collects, the milk turns sour.
+
+And why does it get thick? Milk is full of protein, in tiny bits that float around separately. When there's enough acid, these bits stick to each other and make a soft net all through the bowl, and the water is caught in the net. That's why set curd holds its shape when you take out a spoonful.
+
+When microbes change food like this, we call it fermentation. It doesn't mean that every microbe is good to eat. Some can make us very ill, so food that smells bad or has fuzzy mould on it should be thrown away.
+- e.g. The spoon of old curd is called a starter, because it brings the bacteria who start the next bowl.
+- e.g. Curd needs all three: the grass that the cow ate, the cow who made the milk, and the bacteria who changed it.
+### Idli, dosa and bread have helpers too · *defined*
+**Definition:** Microbes feed on batter or dough and make bubbles of gas, and the bubbles make it rise.
+
+If you've seen idli batter in the evening and again in the morning, you know that it climbs up the vessel. Nobody added more. It is the same amount of rice and dal, but now it's full of tiny bubbles.
+
+The bubbles are made by microbes who were already on the rice and dal. Some are bacteria, who turn the batter sour as well, and some are yeasts. While they feed on the batter they let out a gas, carbon dioxide, and the thick batter holds the gas inside. When the idli is steamed, the soft holes stay. The holes in bread and bhatura are made the same way, mostly by yeast.
+
+People in India have made curd, and sour batters and drinks, for a very long time, and nobody then knew that microbes exist. How did they learn to do it? By trying, and watching, and teaching their children which corner of the kitchen is warm enough.
+- e.g. Dhokla, appam, kanji and many pickles are fermented foods.
+- e.g. In the hills of Nagaland and Manipur, people ferment soya beans into axone and hawaijar.
+### Salt and water, which were never alive · *defined*
+**Definition:** Salt and water come from the Earth. No plant, animal or microbe made them.
+
+Most of India's salt comes from Gujarat. People there let sea water, or salty water pumped from under the ground, into wide shallow fields called salt pans. The Sun and the wind dry up the water. The salt can't float away into the air with it, so it stays behind as white crystals, and workers rake them into heaps.
+
+The work is hard, because the salt and the sunlight hurt the workers' skin and eyes, and they are often paid very little for it. In Tamil Nadu, near Thoothukudi, many of them are women.
+
+There is salt inside some rocks as well. Rock salt (sendha namak) is dug out of the ground, where it was left behind by seas that dried up millions of years ago.
+
+Our bodies can't go without water for more than a few days, because more than half of the body is water and we keep losing some in sweat, urine and breath. We don't only drink it. A cucumber is about 95 parts water out of every 100, so you get a lot of water from food too.
+- e.g. Sambhar Lake in Rajasthan is a salty lake, where salt has been made for hundreds of years.
+### What plants make their food from · *defined*
+**Definition:** Green plants make their food from water and a gas in the air, called carbon dioxide. Sunlight gives the energy to join them. This is called photosynthesis.
+
+A cow eats grass, but what does the grass eat? Most people would say soil, because that's where plants stand. But plants don't eat soil. They make their own food, and mostly from two things that don't look like food at all: water, and a gas in the air.
+
+The gas is carbon dioxide. There's a little of it in the air all around you, and you breathe some out with every breath. It goes into a leaf through holes so tiny that you can't see them, mostly on the underside. The water comes up from the roots. Inside the green part of the leaf, the energy of sunlight is used to join the two, and the plant gets sugar. Some oxygen is left over and goes out into the air, and that's the gas we need to breathe.
+
+What does the plant do with the sugar? Some is used for energy straight away. The rest is built into starch, wood, leaves and seeds. So the rice on your plate was made mostly out of water and air.
+
+Then is soil of no use? Plants do need it, for the water in it, for a place to hold on to, and for small amounts of minerals. They can't be healthy without those minerals, but it's a tiny part of what a plant is made of. A scientist once grew a tree in a pot for five years, and when he weighed the soil again it was almost as heavy as before.
+- e.g. A tall coconut palm is built mostly from water and air.
+- e.g. A plant kept in the dark for long turns pale and weak, even in the best soil, because without light there's no energy to make food with.
+### The willow tree in a pot · *defined*
+**Definition:** A man called Jan van Helmont weighed a pot of soil before and after a tree grew in it for five years. The tree got much heavier, and the soil hardly lost anything.
+
+How could you check whether a plant is made from soil? Almost 400 years ago Jan van Helmont, who lived in what is now Belgium, thought of a way. He dried some soil and weighed it, about 90 kilograms. Then he planted a small willow in it, which weighed a little over 2 kilograms, and for five years he gave the tree only water.
+
+At the end the tree weighed about 77 kilograms. That's more than thirty times as heavy. If all that had come out of the soil, the pot would have been nearly empty. But when he dried the soil and weighed it again, only about 60 grams were missing, which is as heavy as one egg.
+
+So the tree was not made from the soil. Van Helmont decided it must be made entirely of water, since that was all he had given. Can you see what he forgot? The tree was also standing in air, all day, for five years, and he never thought of weighing that. More than a hundred years later, other scientists found that plants take in carbon dioxide from the air.
+- e.g. He weighed things in old pounds. The kilograms here are worked out from his numbers and rounded.
+### Where does a food chain start? · *defined*
+**Definition:** A food chain shows who is eaten by whom, in order. On land it starts with a plant, and in the sunlit sea with algae, because they can make food using sunlight.
+
+Let's go back from a bowl of curd. Curd was milk, the milk was made by a cow, and the cow ate grass. And the grass? We can't go to anyone that the grass ate, because grass plants make their own food using sunlight. So that's where the chain begins.
+
+If we write it forwards, we get: grass, cow, milk, curd, you. We call this a food chain. The arrows show which way the food goes, so the arrow from the grass points to the cow, who eats it.
+
+Now try a fish. You ate a big fish, the big fish ate small fish, the small fish ate tiny creatures in the water, and they ate algae. Algae live in water and most of them are too small to see one by one, but there are so many that the sea can look green. They use sunlight just as plants do.
+
+No animal can do this. A cow can stand in the sun all day, and she'll get warm, but she won't make any food. That's why, wherever there is sunlight, you'll find a plant or an alga (that's the word for one of the algae) at the start. So the energy in your curd and your chapati came from the Sun first.
+- e.g. Sunlight, mustard flowers, bees, honey, you.
+- e.g. Sunlight, a wheat plant, chapati, you. In this chain there's no other animal between the plant and you.
+### Where does the energy go? · *defined*
+**Definition:** When an animal eats a plant, only a small part of the energy stays in the animal's body. As a rough rule, we say about a tenth.
+
+Suppose a cow eats grass with 10 spoons of energy in it. We can't really measure energy in spoons, but it helps us to count. She uses most of it just to live: to walk, to breathe, to keep her body warm, and to chew and digest the grass itself. Some goes out in her dung too.
+
+Only about 1 spoon out of the 10 becomes part of her body. This is a rough rule, worked out from many measurements, and it can be a good deal more or less for different animals.
+
+So people who eat an animal get only a little of the energy that was in the grass. To feed people on meat and milk takes more land than to feed them on grain and dal. But cows and goats can also live on dry grass and hillsides where nobody could grow rice, and that's a part of the question as well.
+- e.g. Your body does the same. Most of the energy in your breakfast goes into keeping you alive, warm and moving.
+### How to make a test fair · *defined*
+**Definition:** In a fair test you change only one thing and keep everything else the same. Then you know what made the difference.
+
+Suppose you want to know if a chana plant grows better with more water. You take two pots and give one of them half a cup of water every day, and the other only a spoonful. The first pot is near the window, and the second is under the bed. After two weeks the first plant is taller. Was it the water?
+
+You can't tell! It may have been the water, or it may have been the light. Two things were different, so you don't know which one did it. To make it fair, put both pots at the same window, with the same soil and the same kind of seed, and change only the water. Now if one plant grows taller, it's because of the water.
+
+One seed may also be weak for no reason that we can see, so it's better to put several seeds in each pot than just one.
+
+Then you write down what you measured in a table, with a row for each pot, so that you don't have to remember it. You can turn the table into a bar chart, with one bar for each pot, and the taller the plant, the taller the bar. Then you can see the difference without reading a single number.
+- e.g. Racing with a friend is fair if you both start at the same line, at the same moment.
+- e.g. If you want to know which cup keeps tea hot longer, the tea has to be equally hot, and the same amount, in both.
+### Why families eat different food in different places and seasons · *debated*
+**Definition:** People have long cooked with what grows near them at that time of the year. That is why dinner in Rajasthan, Bengal and Kerala is different.
+
+Rice plants need a lot of water, and Bengal has big rivers and plenty of rain, so rice grows well there and people eat it almost every day. Much of Rajasthan is dry. Bajra and jowar can grow with very little rain, so for a long time people there have made their rotis from bajra. In Kerala there are coconut palms everywhere, so coconut goes into the curry and its oil into the pan.
+
+The season matters too. In the hot months there are watermelons and cucumbers, and people drink buttermilk. These are mostly water, and on a hot day we sweat and lose water, so they help to put it back. In the cold months of north India there are carrots, peas and mustard greens, and people make gajar halwa and til laddoos. These have a lot of fat or sugar in them, so they give plenty of energy.
+
+Nowadays lorries and trains bring food from far away and cold stores keep it, so you can buy apples in Chennai in May. Even then, people love the food they grew up with. If a friend opens a tiffin with something you've never seen, ask what it's called and how it's made. There isn't one right dinner.
+
+Ayurveda, India's old medicine, has whole chapters on what to eat in each of the six seasons, or ritus. Is all of it right? Some of it fits what scientists have found, and some hasn't been tested yet.
+- e.g. Punjab in winter: makki di roti with sarson da saag.
+- e.g. Tamil Nadu: rice with sambar, and dosa and idli made from rice and urad dal.
+- e.g. Assam: rice with a sour fish curry, and tea from the gardens there.
+- e.g. Ask an elder which dish your family makes that nobody else on your street makes.
+- **Old Ayurveda books, and many families today:** Each season changes the body, so the food should change too. Food that is in season and grown nearby keeps the body in balance.
+- **Nutrition scientists:** Food that grew nearby is often fresher and cheaper, and some vitamins do get less while fruit is stored. But many of the old rules about particular foods have never been tested, so we can't say yet if they're right.
+- **Scientists who study farming and the climate:** Food from nearby needs less fuel to move. But how it was grown matters as well. A tomato from a heated greenhouse next door can use up more fuel than one brought from a warm place far away.
+### Are there six tastes or five? · *debated*
+Old books of Ayurveda, such as the Charaka Samhita, which is about 2,000 years old, name six tastes, or rasas: sweet, sour, salty, pungent (the burning of chilli and pepper), bitter and astringent. Astringent is when your mouth feels dry and rough, as it does after raw banana or strong black tea.
+
+Scientists today count in another way. They look for cells on the tongue that react to a food and send a message to the brain. For sweet, sour, salty and bitter they have found such cells, so these four are in both lists. They've also found cells for a fifth taste, umami, which you get from ripe tomatoes and mushrooms. A chemist in Japan, Kikunae Ikeda, gave it that name in 1908.
+
+But they haven't found taste cells for the other two. Chilli switches on nerves whose job is to warn you about heat and pain, and you can feel it on your lips or even on your hands, where there are no taste cells. The dryness of raw banana seems to be a feeling of touch. So are there six, or five? It depends on what you decide to call a taste.
+- e.g. A meal with payasam, lemon pickle, papad, chutney, karela and raw banana has all six rasas in it.
+- e.g. Chilli makes your mouth feel hot, but a thermometer in the chutney wouldn't show any heat.
+- **The Charaka Samhita:** There are six tastes, each has its own effect on the body, and a good meal has all six.
+- **Many taste scientists today:** There are five basic tastes that the tongue has special cells for: sweet, sour, salty, bitter and umami. Pungent and astringent are feelings in the mouth.
+- **Scientists who are still looking:** There may be more than five. Some think that we can taste fat as well, and they're testing it.
+### The animals who live without sunlight · *defined*
+**Definition:** Around hot cracks in the floor of the deep sea, microbes make food using chemicals from the hot water instead of sunlight. Other animals there live on those microbes.
+
+We said that food chains start with sunlight. Does that have to be true everywhere? In 1977 some scientists went down to the floor of the Pacific Ocean, about two and a half kilometres deep, in a small submarine called Alvin. No sunlight reaches that far, so no plant or alga can make food there. They had gone to look at hot springs, and they expected almost nobody to be living there.
+
+But there were crowds of animals: clams, crabs, and worms as tall as a grown-up, living in white tubes with red tips. What were they all eating?
+
+Hot water comes out of the cracks, which are called hydrothermal vents, and it's full of chemicals from the rocks below. Some microbes can take in these chemicals and get energy from them, and with that energy they make their own food, the way plants do with sunlight. This is called chemosynthesis, which means making with chemicals.
+
+The giant tube worms have no mouth and no stomach as grown-ups. Billions of these microbes live inside their bodies. The worms bring them the chemicals through their red tips, and the microbes make food that feeds the worms. So the food chain here starts with microbes, and with chemicals instead of light.
+- e.g. White crabs near the vents nibble at the microbes and at other animals.
+- e.g. Microbes also live in rocks far below the ground, in complete darkness, and some of them make food from chemicals too.
+### Your body is made from what you eat · *defined*
+**Definition:** Your body breaks food into very small pieces. It uses some of them for energy, and builds new parts of you with others.
+
+Your chapati doesn't go into your arm as a piece of chapati. In your stomach and intestines it's broken into pieces so small that they can pass into your blood, and the blood carries them all over the body. Some are used for energy, and some are used to build.
+
+Build what? You're growing, so you need more bone, muscle and skin every year. But even grown-ups keep building, because parts of the body wear out. The inside lining of your intestine is made new every few days. A red blood cell, one of the tiny cells that make your blood red, lasts only about 120 days, which is four months. So the red blood cells in you today were made in the last few months, from what you ate.
+- e.g. Dal, eggs, milk and peanuts have a lot of protein, which the body uses to build muscles.
+- e.g. Some cells stay with you for your whole life, such as most of the nerve cells in your brain.
+### Where were these atoms before? · *defined*
+**Definition:** Everything is made of atoms. They don't get used up when you eat. They move from one thing to another.
+
+Food is made of tiny pieces called atoms, and your body is too. Take one carbon atom (carbon is one kind of atom, and there is a lot of it in food) in a grain of rice. A few months ago it was floating in the air above the field, as a part of carbon dioxide. A rice plant took it in and made it into starch.
+
+Now you eat the rice. That atom may become a part of your muscle for some time, or your body may use the starch for energy. Then the atom is joined with oxygen and you breathe it out, as carbon dioxide again. And then another plant may take it in.
+
+So atoms go round and round. The same atom could have been in a mango once, or a dinosaur, or somebody's breath, though nobody can follow a single atom to check. Where did atoms come from in the first place? Scientists have worked out that most kinds, carbon too, were made inside stars, long before there was an Earth.
+- e.g. When a leaf falls and rots, fungi and bacteria send its carbon back into the air in the same way.
+### Seed banks · *defined*
+**Definition:** A seed bank keeps seeds of many kinds of crop, very dry and very cold, so that they stay alive for many years.
+
+There isn't just one kind of rice. In India alone farmers have grown many thousands of kinds: some can stand in floods, some manage with little rain, and some smell wonderful. But when everyone starts growing the same few kinds, nobody sows the others any more, and once the last seeds of a kind are dead, we can't get that kind back.
+
+So people store them. Water and warmth are what start a seed growing. If you keep seeds very dry, and as cold as a freezer, they stay dormant, which means alive but resting, and they age very slowly. Every few years someone at the bank takes out a few seeds and sows them, to check that they can still grow.
+
+India's national gene bank in New Delhi keeps hundreds of thousands of packets. There is also a store in Svalbard, an island in Norway near the North Pole, dug deep into a frozen mountain. Countries from all over the world send a second set of their seeds there, in case something happens to the first set.
+
+Farmers have been doing this at home for thousands of years. In many villages it's the women who choose the best seeds after the harvest and keep them for the next year. In Maharashtra, Rahibai Popere began saving the local seeds of her village, and she built up a seed bank that other farmers now use.
+- e.g. In 2015, seeds were taken out of Svalbard for the first time. Scientists needed them because war in Syria had cut them off from their own seed bank.
+### How farming began · *defined*
+**Definition:** For most of human history, people found their food in the wild. Farming began about 11,000 years ago, in several places separately.
+
+Human beings have lived on Earth for about 300,000 years, and for nearly all of that time nobody had a field. People gathered fruit, roots, seeds and honey, they fished, and they hunted. They had to know a great deal: which plants are safe to eat, and where and when to find them.
+
+Then, in a few parts of the world, people began to sow some of the seeds they had gathered, and to keep animals near them. In the next harvest they again kept back the seeds of the plants they liked best. After doing this for hundreds of years, the plants themselves changed, and that's why wheat today has bigger grains than the wild grasses it came from.
+
+One of the oldest farming villages found in South Asia is Mehrgarh, now in Pakistan, where people grew barley and wheat. For a long time it was thought to be about 9,000 years old. In 2025 scientists tested teeth from people buried there, and now they think it began about 7,000 years ago.
+
+With fields to look after, people stayed in one place and built villages. It wasn't easier for everyone. Farming is hard work, and when the rain didn't come, there was hunger. Some people in India, such as many of the Jarawa in the Andamans, still live by gathering, hunting and fishing.
+- e.g. It was probably often women who knew the wild seeds best, because in many groups they did much of the gathering.
+### Chilli and potato came to India by ship · *defined*
+**Definition:** Many foods we cook every day first grew in other parts of the world, and were brought here by travellers and traders.
+
+Can you imagine Indian food without chilli, potato or tomato? Six hundred years ago, nobody in India had ever seen one. They grew only in the Americas, on the other side of the world, where people had been farming them for thousands of years.
+
+After European ships reached the Americas, about 500 years ago, sailors carried these plants to other countries. Portuguese ships brought many of them to India: chilli first, and potato, tomato, maize, peanut and cashew with them or later on. So what made food hot before that? Black pepper, which grows wild in the forests of Kerala, and long pepper, and ginger.
+
+Food went out of India as well. Traders took black pepper all the way to Rome about 2,000 years ago, and people there paid a lot for it. Ragi came the other way, from East Africa, thousands of years ago. And people in India found out how to make sugar crystals from the juice of sugarcane. The English word "sugar" goes back to the Sanskrit word "sharkara".
+- e.g. Tea, which we think of as so Indian, was first grown and drunk in China.
 ### How will everyone be fed in the future? · *debated*
-There are more than 8 billion people on Earth. In the 1960s, India did not grow enough grain and feared famine. Scientists, including M. S. Swaminathan, worked with farmers to grow new kinds of wheat and rice that gave much bigger harvests. This was called the Green Revolution, and within a few years India could feed itself. But it used a lot of water, fertiliser and pesticide. Today people argue about what to do next.
-- e.g. In Punjab, so much water is pumped up for rice that the water under the ground is falling year after year.
-- e.g. Millets like ragi, jowar and bajra need much less water than rice. The United Nations named 2023 the International Year of Millets, after India proposed it.
-- e.g. Seed banks, like the one in Svalbard in Norway, store seeds of many crops in case any are lost.
-- **Supporters of the Green Revolution:** New high-yield seeds and fertiliser saved millions of people from hunger. Science must keep making better crops.
-- **Critics, like the Indian writer and activist Vandana Shiva:** The Green Revolution harmed soil and water, and pushed out India's many old local crops. Farming should go back to many crops, local seeds and fewer chemicals.
-- **M. S. Swaminathan himself, later in life:** He called for an 'Evergreen Revolution': growing more food while caring for the soil, water and small farmers.
-- **Other scientists:** Some try new foods: meat grown from animal cells, insects (about 2 billion people already eat them), or seaweed and algae. Whether these will become common is still open.
+There are more than 8 billion people on Earth, and all of them need to eat every day. In the 1960s India didn't grow enough grain and had to buy it from other countries. Then scientists, M. S. Swaminathan among them, and farmers began to grow new kinds of wheat and rice that gave much bigger harvests. This is called the Green Revolution, and after some years India was growing enough grain for everyone.
+
+But the new plants needed a lot of water, fertiliser (minerals that are put into the soil to make plants grow more) and pesticide (poison that kills insects who eat the crop). In Punjab so much water has been pumped up for the fields that the water under the ground goes lower almost every year. So what should we do next? People don't agree.
+- e.g. Ragi, jowar and bajra need much less water than rice. India asked for 2023 to be the International Year of Millets, and the United Nations agreed.
+- e.g. The world already grows enough food for everyone. Many people still go hungry, because they can't pay for it or because of war, and a lot of food is thrown away.
+- **People who support the Green Revolution:** The new seeds and the fertiliser saved millions of people from hunger. We should go on making better seeds.
+- **Critics, such as the writer and activist Vandana Shiva:** It harmed the soil and the water, and it pushed out many of India's own kinds of crops. We should go back to growing many crops together, with local seeds and fewer chemicals.
+- **M. S. Swaminathan, later in his life:** He asked for an "Evergreen Revolution", where we grow more food and also take care of the soil, the water and small farmers.
+- **Scientists who work on new foods:** Some grow meat from animal cells, and some are trying seaweed and algae. Insects are already eaten in many places. In Odisha, for example, there is a chutney made from red weaver ants.
 
 ## Mostly agreed
-- Almost all of our food comes from living things: plants, animals, fungi and microbes. Salt and water are the main foods that come from the non-living Earth. *How we know:* Trace any food back, step by step. You always reach a plant, an animal, a fungus, a microbe, the sea or the rocks.
-- Green plants make their food from air, water and sunlight. The soil gives them only small amounts of minerals. *How we know:* Van Helmont's willow tree grew about 30 times heavier, but the soil in the pot hardly lost any weight. Later scientists showed plants take in carbon dioxide from the air and need light to grow.
-- On land and in the sunlit sea, every food chain begins with plants or algae, which use sunlight. *How we know:* Animals cannot make food from light. Every animal we eat ate plants, or ate other animals that ate plants.
-- Seeds hold a baby plant and a store of food, mostly starch, protein and oil. *How we know:* Split a soaked seed and you can see the baby plant. A drop of iodine turns the food store blue-black, which shows starch is there.
-- Microbes turn milk into curd and make batters rise. *How we know:* Warm milk with a spoon of curd sets by morning. Boiled milk with no curd added does not. Under a microscope, curd is full of bacteria.
-- Some living things at deep-sea vents get their food from chemicals, not sunlight. *How we know:* Scientists in the submarine Alvin first saw these communities in 1977. Since then, hundreds of vent sites have been studied.
+- Almost all our food was made by someone living: plants, animals, fungi or microbes. Salt and water come from the Earth. *How we know:* You can take any food on your plate and go back one step at a time, and this is where you get to.
+- Green plants make their food from water and carbon dioxide, using the energy of sunlight. They take only small amounts of minerals from the soil. *How we know:* Van Helmont's willow became more than thirty times heavier in five years, and the soil in the pot was only about 60 grams lighter. Later, other scientists measured plants taking in carbon dioxide when there is light.
+- On land and in the sunlit sea, food chains start with plants or algae. *How we know:* No animal can make food from sunlight. All of them have to eat plants or algae, or someone who has eaten them.
+- A seed has a baby plant inside, and a store of food, mostly starch, protein and oil. *How we know:* You can see the baby plant when you open a soaked seed, and we can test the food store for starch, protein and oil.
+- Bacteria turn milk into curd. *How we know:* Under a microscope, curd is full of bacteria. Milk in which all the bacteria have been killed, and where no new ones can get in, doesn't turn into curd.
+- Around vents in the deep sea there are living beings whose food is made using chemicals instead of sunlight. *How we know:* Scientists saw them from the submarine Alvin in 1977, and since then hundreds of vents have been found and studied.
 
 ## How we found out
-**Louis Pasteur, Justus von Liebig and Eduard Buchner, 1857 to 1897.** For thousands of years, people made curd, bread and idli without knowing why the food changed. In the 1830s, a few scientists looked at fermenting liquids under microscopes and saw tiny yeast cells. But the famous German chemist Justus von Liebig said fermentation was only a chemical breakdown, like rotting. The yeast cells, he said, were not doing the work. In 1857, the French scientist Louis Pasteur studied liquids that were turning sour, like souring milk. Under his microscope he found living cells far smaller than yeast. When he added a few of them to a fresh sugary liquid, they multiplied, and the liquid turned sour. Without them, it stayed fresh. He showed that each kind of fermentation is done by its own kind of living microbe. In 1897, Eduard Buchner found that juice squeezed out of yeast, with no living cells left inside, could also ferment sugar. It held enzymes, chemicals the yeast makes. So both sides were partly right: living microbes do the work, using chemicals they make.  
-*What people believed before:* Fermentation is only a chemical breakdown, like rotting, and the tiny living cells in it play no part.
+**Louis Pasteur, Justus von Liebig and Eduard Buchner, 1857 to 1897.** People had made curd, bread and idli for thousands of years, and nobody knew why the food changed. Then there were microscopes. In the 1830s a few scientists looked at fermenting drinks and saw tiny round yeast cells in them, and they thought that these were alive and were doing the work. Justus von Liebig, a famous chemist in Germany, didn't agree. He said it was only something breaking down by itself, like a thing that rots.
+
+In 1857 Louis Pasteur, in France, was looking at liquids that had turned sour, as milk does. Under his microscope he saw living cells that were much smaller than yeast. He took a few of them and put them into a fresh sugary liquid. There were soon many more of them, and the liquid turned sour. He found that different microbes make different changes: some make things sour, and others make the bubbles.
+
+That seemed to settle it. But in 1897 Eduard Buchner, in Germany, squeezed the juice out of yeast, so that there were no living cells left in it, and the juice still changed sugar into bubbles of gas and alcohol. There were substances in the juice, made by the yeast, that could do this work. We call them enzymes. So living microbes do it, and they do it with the help of chemicals that they make.  
+*What people believed before:* Milk turns sour and batter rises because something in them breaks down by itself, as things do when they rot. The tiny cells that you can see in them have nothing to do with it.
 
 ## Challenging perspectives
 - **Food comes from the shop.** (Many young children, and many grown-ups in cities who never see a farm; *rejected*)  
-  For: The shop is where we buy it, and where we last saw it before it reached home.  
-  Against: The shop is only the last step. Every food in the shop came from a farm, a sea, a forest, a dairy or a salt pan. Someone grew it, caught it or made it.
+  For: It's where we buy our food, and the last place we saw it before it came home.  
+  Against: The shop only sells it. Before that someone grew it, caught it or made it, on a farm, in a dairy, at sea or in a salt pan.
 - **Plants get their food from the soil.** (Most people, for thousands of years, including the Greek thinker Aristotle; *rejected*)  
-  For: Plants grow in soil, and they die if they are pulled out of it.  
-  Against: Van Helmont's willow tree grew huge while the soil in the pot hardly changed. Plants make their own food from air, water and sunlight. Soil gives them water, a firm place to stand and a little of some minerals.
+  For: Plants stand in soil, and most of them die if you pull them out.  
+  Against: Van Helmont's willow became very heavy, and the soil in the pot hardly lost any weight. Plants make their food from water and carbon dioxide, using sunlight. What they get from soil is water, something to hold on to, and a small amount of minerals.
 - **Mushrooms are a kind of plant.** (Many older books, and most people; *rejected*)  
-  For: Mushrooms grow out of the ground, they cannot walk, and they are sold with vegetables.  
-  Against: Mushrooms have no green leaves and cannot make food from sunlight. They feed on dead things like wood and leaves. Studies of their cells show fungi are more closely related to animals than to plants.
+  For: They come up from the ground, they don't walk about, and they're sold with the vegetables.  
+  Against: They have nothing green and can't make food from sunlight, so they feed on things like dead wood and leaves. Scientists who compared their cells found that fungi are closer relatives of animals than of plants.
 - **Spicy food and worry cause stomach ulcers, painful sores inside the stomach.** (Most doctors, until the 1980s; *rejected*)  
   For: People with ulcers often felt worse after spicy food or a worrying day.  
-  Against: In 1982, two doctors in Australia, Robin Warren and Barry Marshall, found that most ulcers are caused by a bacterium. Other doctors did not believe them. So in 1984 Marshall drank a cup of the bacteria himself. His stomach became sore and swollen, and medicine that kills bacteria cured him. They won a Nobel Prize in 2005. Spicy food can still upset some stomachs, but it is not the main cause of ulcers.
+  Against: In 1982 two doctors in Australia, Robin Warren and Barry Marshall, found bacteria living in the stomachs of people with ulcers. Most doctors didn't believe that bacteria could cause them. So in 1984 Marshall drank a cup of the bacteria himself, and became ill. (Nobody should ever do this at home.) Later tests showed that medicines that kill the bacteria cure most of these ulcers, and the two won a Nobel Prize in 2005. Some medicines for pain can cause ulcers too. If your stomach hurts often, tell a grown-up, so that a doctor can find out why.
 - **Old food traditions are just superstition, and only modern science knows about food.** (Some people today; *debated*)  
-  For: Some old rules have no evidence behind them, and a few are wrong.  
-  Against: Many traditions came from careful watching over hundreds of years. People made curd and idli with microbes long before microbes were discovered. Eating millets in dry places and watery foods in summer makes good sense. The fair way is to test each old idea, not to accept or reject them all.
+  For: Some old rules have no evidence, and a few have turned out to be wrong.  
+  Against: Many came from watching carefully for hundreds of years. People made curd and idli with microbes long before anyone had seen a microbe, and they grew millets where there was little rain. It's fairer to test each old idea than to throw all of them away, or to believe all of them.
 - **The tongue has separate areas: sweet at the tip, salty and sour at the sides, bitter at the back.** (School books all over the world, for most of the 1900s; *rejected*)  
-  For: A drawing called the 'tongue map' was printed in thousands of books, based on a German study from 1901.  
-  Against: The study only found small differences. An American psychologist, Edwin Boring, redrew it in 1942 so that it looked like separate zones. In 1974, Virginia Collings tested it carefully and found every taste can be sensed all over the tongue. You can test it yourself with sugar water on the back of your tongue.
+  For: A drawing called the tongue map was printed in thousands of books. It was based on a German study from 1901.  
+  Against: The study had found only very small differences. In 1942 an American psychologist, Edwin Boring, drew its numbers again in a way that made them look like separate areas. In 1974 Virginia Collings tested it once more and found that every taste can be sensed all around the tongue. You can test it with a little sugar water on the side of yours.
 - **M. S. Swaminathan and a few scientists fed India.** (Many history books and news stories; *debated*)  
-  For: Swaminathan led the work that brought high-yield wheat and rice to Indian farms. He won the first World Food Prize, in 1987.  
-  Against: Millions of farmers, many of them women, took the risk of growing the new seeds and did the work. Earlier scientists helped too. E. K. Janaki Ammal, one of India's first women botanists, bred sweeter sugarcane in Coimbatore in the 1930s. Credit belongs to many hands.
+  For: Swaminathan led the work that brought the new wheat and rice to India's farms, and he won the first World Food Prize, in 1987.  
+  Against: Millions of farmers, and many of them were women, took the risk of sowing seeds they didn't know, and did the work in the fields. Other scientists had prepared the way as well. In the 1930s in Coimbatore, E. K. Janaki Ammal, one of India's first women botanists, worked on making sugarcane sweeter.
 
 ## Roots
-We have been following food back to where it comes from: plants, animals, tiny living things, the Earth and the Sun. Now we ask what that tells us about ourselves and the world.
+We followed food back to plants, to animals, to beings too small to see, to the Earth and to the Sun. What does that tell us about who we are?
 
-**Deep truth.** Sort any meal, and almost every food on it was made by something alive. Plants made the rice and dal, a cow made the milk, and bacteria made the curd. In the Milk to Curd test, warm milk with no curd added stayed runny, because no bacteria were working on the milk. So almost everything you eat was, a short time ago, part of another living thing.  
-*Habit it breaks:* We say 'I made dinner', or that food comes from the shop. Cooking and buying are real work, but they only change or move food that plants, animals and microbes made.  
-*Evidence:* In Kitchen Detective, every food except salt and water went on a plate. The plates were for plants, animals, or fungi and tiny living things. In the Milk to Curd test, milk set into curd only where living bacteria from old curd were added and kept warm.
+**Deep truth.** Almost everything you eat was part of another living being, or was made by one, a short time ago. Plants made the rice and the dal, a cow made the milk, and bacteria made it into curd. And now it's becoming you. So where does the rice plant stop, and where do you begin?  
+*Habit it breaks:* We say "I made dinner", or "food comes from the shop". Cooking and buying are real work. But nobody in the kitchen can make a grain of rice.  
+*Evidence:* When you sorted 20 foods in Kitchen Detective, only salt and water belonged on the plate for things that were never alive. And in the curd test, you could do everything right, and without the bacteria there would be no curd.
 
-- *who am i:* Your body is built out of what you ate. Rice, dal, milk and fruit are broken down and rebuilt into you.
-- *what is life:* Living things make food and pass it on. A plant stores food in their seed, a cow turns grass into milk, and your body turns both into you.
-- *what is this world:* Grass stores the energy of the Sun. A cow turns the grass into milk. The milk helps build the body of a child.
+- *who am i:* Your body was built out of rice, dal, milk and fruit, and it's still being built from what you eat today.
+- *what is life:* Nobody living makes themselves all alone. A plant needs air, water and light, a cow needs the plant, and you need them both.
+- *what is this world:* Sunlight falls on the grass, the cow eats the grass, and a child drinks the milk. They look like separate things, but each of them goes on into the next.
 
-Most food starts as sunlight caught by a leaf. A wheat plant uses that energy to build their grain. A cow uses grass to build milk, and curd bacteria use milk to build more bacteria. Your body uses all of these to build you. Each living thing takes what another made and builds their own body from it, so every meal links many lives into one chain.
+Look at what happens to one bit of food. A wheat plant took in some air and water and built a grain. Somebody ground it, and you ate it, and a part of it is now in your arm. One day it'll leave your body and go back into the air or the soil, and another plant may take it up. So for a while it's wheat and for a while it's you.
 
-- **Taittiriya Upanishad 3.2.1 and 3.10.6 (the Bhrigu Valli):** “अन्नं ब्रह्मेति व्यजानात् / अन्नाद्ध्येव खल्विमानि भूतानि जायन्ते / अन्नेन जातानि जीवन्ति / अन्नं प्रयन्त्यभिसंविशन्तीति / अहमन्नमहमन्नमहमन्नम्” The young Bhrigu asks his father what is truly real. His father tells him to find out for himself, by looking deeply. The first thing Bhrigu understands is that food is the great reality. From food all beings are born. By food they live. Into food they return. At the end of the teaching, the one who understands sings: 'I am food, I am food, I am food. I am the eater of food.' (In this lesson, curd came from milk, milk from grass, and grass from sunlight, air and water. Bhrigu's teaching says the same: every eater is made of food, and in the end becomes food for others.)
-- **Thich Nhat Hanh, The Heart of Understanding (1988), the sheet of paper:** Look deeply at a sheet of paper and you can see a cloud in it. Without the cloud there is no rain, without rain no tree, and without the tree no paper. He called this 'interbeing': nothing exists by itself alone. (Look deeply at a chapati and you see the Sun, the rain, the wheat field, the farmer and the miller. The chapati is made of things that are not chapati.)
-- **Robin Wall Kimmerer, Braiding Sweetgrass (2013), the chapter 'The Honorable Harvest':** Robin Wall Kimmerer, a Potawatomi botanist, shares the Indigenous teaching she calls the Honourable Harvest. Take only what you need. Never take the first one you find, and never take more than half. Share what you take, and give thanks for it. (In the story, the seed keepers did not eat the seeds, so the crops could be grown again. Farmers everywhere save part of each harvest as seed for the next sowing.)
-- Science (settled): Almost every food chain begins with sunlight caught by plants or algae. The atoms in your body came from your food, water and air, and they are always being replaced.
-- Science (idea): Some scientists think the very first life may have begun at deep-sea vents, feeding on chemicals, before any plant existed.
-- Other view, Many biologists, and the Charvaka thinkers of ancient India: Many biologists say eating is chemistry: food is broken into small pieces and rebuilt into a body. On this view, the chain from the Sun to your plate is energy and atoms moving, and there is nothing more to it. The Charvaka thinkers also taught that only matter is real, and that the self ends when the body dies.
-- Practice, The Slow Bite (3 min): Take one small piece of chapati, a raisin or a slice of fruit. Hold it in your palm and just look at it for a moment. Close your eyes. Think of the Sun that shone on it. Think of the rain, the soil and the farmer. Now put it in your mouth, but don't chew yet. Feel it on your tongue. Chew very slowly, and swallow. This food is now becoming you. Sit quietly for three breaths.
-- Ask: Where does your food stop and you begin?
-- Ask: Can you find any food on your plate today that no living thing helped to make?
-- Ask: If your body is always being rebuilt from food, what part of you stays the same?
+- **Taittiriya Upanishad 3.2.1 and 3.10.6 (the Bhrigu Valli):** “अन्नं ब्रह्मेति व्यजानात् / अन्नाद्ध्येव खल्विमानि भूतानि जायन्ते / अन्नेन जातानि जीवन्ति / अन्नं प्रयन्त्यभिसंविशन्तीति / अहमन्नमहमन्नमहमन्नम्” Bhrigu asks his father what everything comes from. His father doesn't tell him. He says: find out. So Bhrigu thinks hard, and the first thing he understands is that it is food. All beings are born from food, they live by food, and when they die they go back into food. At the end of this teaching somebody who has understood it sings: "I am food, I am food, I am food. I am the eater of food." (We found the same when we followed the curd back. Everybody who eats is made of food, and becomes food for somebody else one day.)
+- **Thich Nhat Hanh, The Heart of Understanding (1988), the sheet of paper:** He asks us to look at a sheet of paper until we can see a cloud in it. Without the cloud there's no rain, without rain the tree can't grow, and without the tree there's no paper. He called this interbeing, which means that nothing exists all by itself. (You can do the same with a chapati. The rain is in it, and the Sun, and the wheat plant, and the person who ground the flour.)
+- **Robin Wall Kimmerer, Braiding Sweetgrass (2013), the chapter 'The Honorable Harvest':** She is a botanist and belongs to the Potawatomi people of North America. She writes down what her people teach about taking food from the land. Don't take the first one you find. Take only what you need, and never more than half. Share it, and say thank you. (In the story, the people who guarded the seeds didn't take them, even when they were hungry. And farmers keep back a part of every harvest to sow again.)
+- Science (settled): Most food chains begin with plants or algae, who use sunlight. Your body is built from what you eat and drink and the air you breathe, and many of its parts are replaced again and again.
+- Science (idea): Some scientists think that the first living beings lived on chemicals at deep-sea vents, long before there were plants.
+- Other view, Many biologists, and the Charvaka thinkers of ancient India: Many biologists say that eating is chemistry. Food is broken down into small pieces and built up again, and there's no need to say that the rice plant and you are one. The Charvaka thinkers said that only the things we can see and touch are real, and that when the body dies, nothing of the person is left.
+- Practice, The Slow Bite (3 min): Take a small piece of chapati or fruit, and hold it in your hand. Look at it for a moment. Who do you think was needed for it: which plant, which people, what weather? Now put it in your mouth and don't chew yet. What do you notice? Then chew it very slowly, and swallow. Can you say when it stops being chapati and starts being you? Sit quietly for three breaths.
+- Ask: The food on your plate isn't you yet. Tomorrow some of it will be. When does it change?
+- Ask: Is there anything on your plate that no living being helped to make?
+- Ask: Your body is being made new from food all the time. What is it about you that stays the same?
 
 ## Deep and big questions
-- *deep:* A plant is our food. So what is a plant's food? (hint: A huge tree grew in a pot, but the soil in the pot hardly changed. Where did the tree come from?)
-- *deep:* If you follow any food back far enough, where do you always end up? (hint: Try your curd, your chapati and your fish. What is at the very start of each chain?)
-- *deep:* When you eat a grain of rice, are you eating something alive? (hint: Whole moong and unpolished rice can still sprout. Does cooking change that?)
-- *big:* Your blood is rebuilt every few months from food. So are you the same person you were last year? (hint: Think of a river. The water is always new, but it is still the same river.)
-- *deep:* Is there any food that is not, in some way, sunlight? (hint: Think of salt, water, and the tube worms at deep-sea vents.)
-- *big:* Who brought your lunch to you today? Count every person you can think of. (hint: Start with whoever cooked it. Then the shopkeeper, the driver, the miller, the farmer. Who else?)
-- *big:* Some families eat no animal food. Some eat fish every day. Why might people make different choices about food? (hint: Think about health, belief, kindness to animals, what grows nearby and what costs less.)
-- *big:* Many people around the world still do not get enough food, even though the world grows enough for everyone. Why might that be? (hint: Think about who can pay, how far food travels, and how much is thrown away.)
-- *big:* In 1941, during a long war, starving scientists in the city of Leningrad guarded a store of seeds and did not eat them. When is it right to save something for the future instead of using it now? (hint: What would happen to next year's food if every farmer ate all their seeds?)
-- *deep:* Old books said there are six tastes. Scientists say five, maybe more. How would you decide what counts as a taste? (hint: What would you need to find on the tongue, or in the brain?)
-- *big:* Could people one day live without plants, eating food made by microbes or machines? (hint: The tube worms at deep-sea vents live without plants. What would people miss?)
-- *deep:* A cow lives on grass, but you could not. Why can a cow get food out of grass, when your body cannot? (hint: A cow's stomach is full of tiny microbes who break the tough grass down for her. Do we have helpers like that inside us too?)
+- *deep:* We eat plants. So what do plants eat? (hint: Plants stand in soil, but a tree can grow for years in the same pot and the soil is still there. What else is around the plant all the time?)
+- *deep:* When you eat a grain of rice, are you eating somebody who is alive? (hint: Whole moong and brown rice can still sprout. What about after they're cooked?)
+- *big:* Much of your blood is made new every few months, from food. So are you the same person you were last year? (hint: The water in a river is always new. Do we call it the same river?)
+- *deep:* Is there any food that has nothing to do with the Sun? (hint: Think of salt and water. And think of the animals in the darkest part of the sea.)
+- *big:* How many people did it take to bring you your lunch today? (hint: Begin with whoever cooked it. Who sold them the rice? Who drove it there?)
+- *big:* Some families eat no animal food, and some eat fish every day. Why do people choose differently? (hint: Think of what grows nearby, what they believe, what it costs, and how they feel about animals.)
+- *big:* The world grows enough food for everyone, and still many people go hungry. How can that be? (hint: Who can pay for food, and who can't? How much of it is thrown away?)
+- *big:* In a war in 1941, scientists in the city of Leningrad were starving, but they guarded a store of seeds and did not eat them. When is it right to save something for later, even if you need it now? (hint: What would happen to next year's food if every farmer ate all the seeds?)
+- *deep:* An old Indian list has six tastes, and today's scientists have five. How would you decide what is a taste and what isn't? (hint: Would you look for something on the tongue, or go by what it feels like?)
+- *big:* Could people live without any plants one day, on food made by microbes or machines? (hint: What would the microbes and the machines need? And what would people miss?)
 
 ## Story: A Field in Every Packet
-*The siege of Leningrad (September 1941 to January 1944) is real. So is Nikolai Vavilov's great seed collection at the Institute of Plant Industry on St Isaac's Square, his seed-collecting journeys to Ethiopia, Afghanistan and the Americas, his arrest in 1940 and his death of hunger in prison in 1943. Several of the Institute's workers died of hunger during the siege while guarding the seeds. Accounts differ on how many. In the worst weeks of that winter, the bread ration for children really fell to 125 grams a day. Nina, her mother Vera and the night with the peas are made up.*
+*For the parent: the siege of Leningrad (September 1941 to January 1944) really happened. So did Nikolai Vavilov's seed collection on St Isaac's Square, his journeys to collect it, his arrest in 1940 and his death in prison in 1943, where he was starving. Several people who worked there died of hunger while they guarded the seeds, and accounts differ on how many. In the worst weeks children really got only 125 grams of bread a day. Nina, her mother Vera and the night with the peas are made up. The story speaks of hunger and death, so read it first yourself.*
 
-In the winter of 1941, the city of Leningrad was shut in like a box. An army had closed every road. No trains came in with flour. No lorries came in with potatoes. The snow fell and fell, and the city grew quieter and thinner every day.
+In the winter of 1941 nobody could get into the city of Leningrad, and nobody could get out. An army had closed the roads around it. No trains came in with flour and no lorries came with potatoes, and it snowed almost every day.
 
-Nina was ten. Each morning she stood in the bread queue with her mother and came home with a slice of bread no bigger than her palm. It was dark and damp and tasted of sawdust. That was all there was for the whole day. She ate it in tiny bites, making each bite last, the way you make a story last when you know it is nearly over.
+Nina was ten. Each morning she stood in the bread queue with her mother, and they came home with a slice for each of them that was no bigger than Nina's palm. It was dark and damp, and some of it was really sawdust. It had to last the whole day, so she ate it in the smallest bites she could manage.
 
-Nina's mother, Vera, worked in a grand old building on St Isaac's Square. Inside, it was the strangest library in the world. It had no books. Its shelves held boxes, and the boxes held packets, and the packets held seeds. Wheat from the mountains of Ethiopia. Peas from the valleys of Afghanistan. Beans and maize from Mexico, potatoes from the high Andes, rice from everywhere rice had ever grown. A scientist called Nikolai Vavilov had spent his life travelling the world to collect them. He was not there now. He had been arrested the year before, and nobody would say where he was.
+Nina's mother, Vera, worked in a big old building on St Isaac's Square. It was something like a library, with shelves up to the ceiling, but there were boxes on the shelves instead of books, and in the boxes there were packets of seeds. There was wheat from the mountains of Ethiopia, and peas from Afghanistan, and beans and maize from Mexico, and rice from many countries. A scientist called Nikolai Vavilov had travelled all over the world to collect them. He wasn't there any more. He had been arrested the year before, and nobody would say where he was.
 
-Their flat had no heating, so Nina came to work with her mother. The seed library had no heating either, but at least there were people. They moved slowly, in coats and scarves and gloves with the fingertips cut off. They spoke softly, as if loud words cost too much. Their faces had gone grey and sharp.
+There was no heating in their flat, so Nina came to work with her mother. It was just as cold there, but at least there were other people. They worked in their coats and scarves, and in gloves with the fingertips cut off so that they could hold a pencil. They walked slowly and didn't talk much, and their faces had become thin and grey.
 
-One afternoon Nina stood in front of a shelf of rice. She did a sum in her head, and it made her angry. 'There are tonnes of seeds here,' she said. 'Tonnes. And people are dying in the street. Why don't you just cook them?'
+One afternoon Nina stood in front of a shelf of rice and tried to work out how many people it would feed, and it made her angry. "There are tonnes of seeds here," she said, "and people are dying in the street. Why don't you just cook them?"
 
-Her mother did not get cross. She only looked tired. 'If we cook them, we eat for a week,' she said. 'And then the war ends, and the farmers come to us for seeds, and the shelves are empty. Then there is no wheat, no peas, no rice. Not next year. Not ever.'
+Her mother wasn't cross. She only looked tired. "If we cook them, we eat for a week," she said. "Then the war ends one day, and the farmers come to us for seeds, and the shelves are empty. Some of these don't grow anywhere else any more. What will we give them?"
 
-Nina did not understand. Food was food. You were hungry, and there it was.
+Nina had no answer, but she was still hungry, and food was food.
 
-That night, the cold was so bad that her mother fell asleep at her desk with her head on her arms. It was Nina's turn to keep watch. The rats were the real danger. They were starving too. They chewed through boxes and ate whatever they found. Nina sat with a small lamp and a broom, and listened to the building creak.
+That night her mother was so tired that she fell asleep at her desk, with her head on her arms, and it was Nina's turn to keep watch. They had to watch for rats. The rats were starving too, and they chewed through the boxes and ate whatever they found inside. Nina sat with a small lamp and a broom and listened.
 
-Then she heard it. A scratching, a skitter, and then a soft patter like rain. She lifted the lamp. A box on a low shelf had been gnawed open, and a packet inside had split. Green-grey peas lay spilled across the floor.
+Then she heard scratching, and something small began to fall on the floor, one after another. She held up the lamp. A box on a low shelf had been gnawed open and a packet in it had split, and there were peas all over the floor.
 
-Nina knelt and gathered them into her lap, one by one. Her stomach twisted. She put a single pea in her mouth. The pea sat on her tongue, hard as a pebble. It tasted of dust, and very faintly of summer.
+Nina knelt down and picked them up, one by one, and put them in her lap. Her stomach hurt. She put one pea in her mouth. It was as hard as a stone, and it tasted of dust, and a little bit of summer.
 
-Then she remembered something.
+And then she remembered something from the autumn, before the hunger had started.
 
-Long before the hunger, in the autumn, her mother had soaked a pea from their kitchen in a cup of water overnight. In the morning she had split the pea with her thumbnail and held the halves under the lamp. Inside were two fat pale halves, and tucked at one edge, a tiny curled thing with two folded leaves, like a sleeping baby holding their knees. 'That is the plant,' her mother had said. 'And these two fat halves are their lunch. Their mother packed this lunch before they were born. When we eat peas, we are eating the baby's lunchbox.'
+Her mother had put a pea from their kitchen in a cup of water, and left it there overnight. In the morning she had opened it with her thumbnail and held it under the lamp for Nina to see. There were two fat halves, and at the edge, between them, there was something tiny and curled up. "That's the plant," her mother had said. "And these two halves are the lunch. The parent plant packed it for the baby. So when we eat peas, we're eating somebody's lunchbox."
 
-Nina took the pea out of her mouth and held the little seed up to the lamp. There was a baby in there. Asleep. Waiting for water and warmth and spring.
+Nina took the pea out of her mouth and looked at it under the lamp. There was a baby plant in there, waiting for water.
 
-She began to count on her cold fingers. Plant one pea, and they grow into a plant. One plant makes perhaps five pods. Each pod holds perhaps six peas. That is thirty peas. Plant those thirty, and there are thirty plants. Thirty plants make nine hundred peas. And the year after that…
+She began to count on her cold fingers. If you sow one pea, you get one plant. Say that plant makes five pods, with six peas in each. That's thirty peas. If you sow all thirty, you get thirty plants, and each of them makes thirty peas again, so that's nine hundred. And the year after that?
 
-She stopped, because the number had become too big to hold.
+She stopped there, because the number was getting too big for her fingers. But she could see it in her head, a whole field, green from one end to the other.
 
-In her mouth, the pea would be gone in one swallow. In the ground, the pea was a field.
+If she ate this pea, it would be gone before she could even taste it properly.
 
-Nina wiped the pea on her sleeve and put the seed back in the packet. Then she found every other pea on the floor, even the one that had rolled under the radiator. She counted them twice. Forty-seven. She tied the packet tight with a piece of string, and on the paper, in her best handwriting, she wrote: 47. All here.
+Nina wiped the pea on her sleeve and put it back into the packet. Then she looked for all the others, and she found even the one that had rolled under the radiator. She counted them twice, and there were forty-seven. She tied the packet with string, and on the paper, in her best handwriting, she wrote: 47. All here.
 
-In the morning her mother woke stiff and blinking. She saw the box, and the tied packet, and the number written on it. She looked at Nina for a long moment. Then she took a pencil, and beside the 47 she wrote her own initials, very small, as if signing something important.
+In the morning her mother woke up, stiff from the cold. She saw the gnawed box and the tied packet, and she read the number. She looked at Nina for a long time. Then she took a pencil and wrote her own initials next to the 47, very small, the way she did with important papers.
 
-The siege lasted two more winters. Some of the people in the seed library did not live to see the end of the siege. They died of hunger at their desks, beside sacks of rice and boxes of seeds they never opened. Nikolai Vavilov, the man who had gathered the seeds so that nobody would ever starve, died of hunger in a prison far away.
+The siege went on for two more winters. Some of the people who worked there did not live to see the end of it. They died of hunger, with rice and wheat and beans on the shelves around them, and they had not eaten them. Nikolai Vavilov, who had collected the seeds because he wanted nobody in the world to starve, died in a prison far away, and he was starving too.
 
-But the seeds survived. After the war, they went out from St Isaac's Square to farms across the country, packet by packet. They were sown in spring soil. They woke up and ate their lunch and pushed out roots and shoots, and grew, and made more seeds, and those seeds made more.
+But most of the seeds were saved. After the war they were sent out to farms, packet by packet, and sown. They took in water, and the baby plants used up their lunch and pushed out roots and shoots, and in the summer there were new seeds.
 
-Somewhere, a pea plant is climbing a stick in a garden right now. Many generations back, that plant's family began with seeds that lived through that winter. Now the plant turns their leaves to the Sun.
+Plants whose families go back to those packets are still growing in fields today. Perhaps, somewhere, one of them is a pea plant, climbing up a stick in the sun.
 
-**For the parent:** For the parent: Nina's turn comes when she sees that seeds are not only food. Each seed is a living baby plant with a store of food, waiting to grow. Eaten, a seed is one mouthful. Planted, a seed becomes a plant that makes many more seeds. Most of our food is seeds or other plant parts. Every bit of it comes from living things that keep making more of themselves. That is why farmers have always kept back their best seeds, even in hungry years.
+**For the parent:** For the parent: Nina sees that a seed is food and also a living baby plant. Eaten, one pea is a mouthful. Sown, the same pea gives thirty, and then nine hundred. That's why farmers keep back part of every harvest, even in hungry years. If your child asks whether the scientists were right, there is no need to settle it. People still disagree about that.
 
-- Ask: Why did the scientists in the story not cook the seeds, even though they were starving?
-- Ask: What did Nina remember about the inside of a pea? What were the two fat halves for?
-- Ask: Nina counted: one pea could become thirty, then nine hundred. How did she work that out?
-- Ask: Why do you think Nina's mother wrote her initials next to Nina's number?
-- Ask: Is there anything in your home that is kept for later, instead of being used now? Why?
+- Ask: Why didn't the people who worked there cook the seeds, even though they were starving? Would you have?
+- Ask: What had Nina seen inside the pea, and what were the two fat halves for?
+- Ask: Nina counted one pea, then thirty, then nine hundred. How did she get these numbers?
+- Ask: Why do you think her mother wrote her initials next to the 47?
+- Ask: Is there something in your home that is kept for later, though you could use it now?
 
 ## Games
 ### g1 · Pass the Sunlight (20 min)
-- **rules:** Put the 4 SUN cards in a row in the middle of the table. Every chain starts from a SUN card, and any number of chains can start from the same SUN. Shuffle the other 33 cards and deal 5 to each player. Put the rest face down as a pile.; On your turn, play cards from your hand to start a new chain or to add to a chain already on the table, yours or anyone's. To start a chain, put a plant (or Tiny algae in the sea) next to a SUN card. To add to a chain, put the next card at its end.; A chain must make sense going forwards. For example: SUN, Grass, Cow, Milk. A chain does not need an animal: SUN, Rice plant, Rice is a full chain.; Say the chain out loud: 'The Sun fed the grass. The grass fed the cow. The cow made milk.' If everyone agrees each step is true, you score 1 point for each card you played this turn. If anyone thinks a step is wrong, talk it over. A wrong card goes back to your hand and scores nothing.; HELPER cards show where microbes change a food. Curd must come right after HELPER: curd bacteria, and Idli right after HELPER: idli microbes. For example: Milk, HELPER: curd bacteria, Curd. Rice plant, HELPER: idli microbes, Idli.; EARTH cards: play one next to your chain for 1 bonus point if you can say where that salt or water came from (the sea, the rocks, the rain).; The SURPRISE card needs no SUN. Play it alone and explain what feeds the animals at a deep-sea vent. A good explanation scores 3 points.; At the end of your turn, draw cards from the pile until you hold 5 again. If you could not play any card, put back up to 2 cards at the bottom of the pile and draw 2 new ones.; Keep score on a piece of paper. When the pile is empty, play on until nobody can play any more cards, or until a whole round passes with no one playing. The player with the most points wins. If points are equal, the players share the win.
+- **rules:** You win by having the most points at the end. You get a point for each card that you add to a food chain on the table.; Put the 4 SUN cards in a row in the middle of the table. Shuffle the other 33 cards, give 5 to each player, and put the rest face down in a pile. The youngest player starts, and then you go round to the left.; On your turn, play as many cards as you can. To start a chain, put a plant card, or the card Tiny algae in the sea, next to a SUN card. Several chains can start from the same SUN. To make a chain longer, put the next card at its end. It can be anybody's chain.; Each card must be eaten by the next one, or turned into the next one. For example: SUN, Grass, Cow, Milk. A chain doesn't need an animal in it, so SUN, Rice plant, Rice is a good chain too.; Say the chain aloud as you play: "The Sun gives energy to the grass. The cow eats the grass. The cow makes milk." If everyone agrees, you get 1 point for each card you played in this turn. If somebody doesn't agree, talk about it. A card that is wrong goes back into your hand.; HELPER cards are for microbes. Curd can only be played right after HELPER: curd bacteria, and Idli only right after HELPER: idli microbes. So a chain can go Milk, HELPER: curd bacteria, Curd, or Rice plant, HELPER: idli microbes, Idli.; An EARTH card can be put beside any chain. You get 1 point for it if you can say where that salt or water came from.; The SURPRISE card doesn't need a SUN. Put it down by itself and explain who makes the food at a deep-sea vent, and from what. A good explanation gets 3 points.; After your turn, take cards from the pile until you have 5 again. If you couldn't play anything, you may put up to 2 cards under the pile and take 2 new ones.; When the pile is empty, go on until nobody can play. Then count the points. If two players have the same, they share the win.
 - **Printable cards: 37 chain cards to cut out:** SUN; SUN; SUN; SUN; Grass [picture]; Rice plant [picture]; Wheat plant [picture]; Mango tree [picture]; Sugarcane [picture]; Mustard flower [picture]; Coconut palm [picture]; Tiny algae in the sea; Toor plant; Cow [picture]; Hen [picture]; Goat [picture]; Honeybee [picture]; Small fish [picture]; Big fish [picture]; Milk [picture]; Curd [picture]; Ghee; Egg; Honey [picture]; Fish curry; Chapati [picture]; Rice; Mango [picture]; Jaggery; Coconut chutney; Dal; Idli; HELPER: curd bacteria; HELPER: idli microbes; EARTH: salt; EARTH: water; SURPRISE: deep-sea vent microbes
 - **s1 (3 min)**  
-  *Parent does:* 1. Put the 4 SUN cards in a row in the middle of the table. 2. Shuffle the other 33 cards and deal 5 to each player. 3. Put the rest in a face-down pile.  
-  *Parent says:* In this game, you build food chains. Each chain shows how energy from the Sun passes from one living thing to the next, until it reaches a plate. Every chain starts from a SUN card.  
-  *Child mode:* Look at your 5 cards. Which one could go next to a SUN card?
+  *Parent does:* 1. Put the 4 SUN cards in a row in the middle. 2. Shuffle the other 33 cards and give 5 to each player. 3. Put the rest face down in a pile.  
+  *Parent says:* We're going to build food chains. A food chain shows who is eaten by whom, and each of ours starts at a SUN card.  
+  *Know this first:* A food chain is a row of cards where each one is eaten by the next one, or turned into the next one. It starts with somebody who can make food from sunlight.  
+  *Child mode:* Put the 4 SUN cards in a row in the middle of the table. Shuffle the other cards, give 5 to each player and put the rest face down in a pile. You win by adding the most cards to food chains. Look at your 5 cards now. Which one could go next to a SUN?
 - **s2 (4 min)**  
-  *Parent does:* Build one practice chain together: SUN, Mustard flower, Honeybee, Honey.  
-  *Parent says:* Let's build one together. The Sun feeds the mustard flower. The bee drinks nectar from the flower. The bee makes honey. The SUN card was already on the table, so we score for the three cards we play: 3 points.  
-  *Child mode:* Practice chain: SUN, mustard flower, bee, honey. Say each step out loud.
-  - Check: Which card should come between Grass and Milk? → **Cow**
+  *Parent does:* Look through the pile and everyone's cards for Mustard flower, Honeybee and Honey, and build the chain together next to a SUN. Then put the three back into the pile and shuffle it. Anyone who gave a card takes a new one.  
+  *Parent says:* Let's make one together, just for practice. The Sun gives energy to the mustard plant. The bee drinks nectar from the flower. The bee makes honey.  
+  *Child mode:* Find three cards: Mustard flower, Honeybee and Honey. Put them in the right order next to a SUN card and say each step aloud. In the real game you'd get 3 points for this, 1 for each card you played. Put the three cards back into the pile and shuffle it.
+  - Check: Somebody has put down SUN and then Grass, and wants to end with Milk. Which card has to go between Grass and Milk? → **Cow**
 - **s3 (10 min)**  
-  *Parent does:* 1. Take turns playing cards and building chains. 2. Say your chain out loud. 3. Others agree or challenge each step. 4. Write each score on paper. 5. Draw cards back up to 5.  
-  *Parent says:* Say each step of your chain. If anyone thinks a step is wrong, they can challenge it, and we decide together.  
-  *Child mode:* Play cards to make a chain. Say every step. Others can challenge a wrong step! Then draw back up to 5 cards.
-  - Note: Good chains: SUN, Rice plant, Rice. SUN, Wheat plant, Chapati. SUN, Grass, Cow, Milk, HELPER: curd bacteria, Curd. SUN, Tiny algae in the sea, Small fish, Big fish, Fish curry. SUN, Sugarcane, Jaggery. Challenge wrong steps kindly: 'Does a hen make honey?' For the SURPRISE card, a good answer is this. Deep-sea microbes make food from chemicals in hot vent water. They need no sunlight at all.
+  *Parent does:* Take turns to play cards, say the chain, agree or talk it over, write the points, and take cards until you have 5 again.  
+  *Parent says:* Say each step of your chain aloud. If somebody thinks a step is wrong, we'll talk about it.  
+  *Child mode:* On your turn, put down as many cards as fit, and say the whole chain aloud. Each card you played gives 1 point if everyone agrees that it is right. Then take cards from the pile until you have 5 again. Curd and Idli need their HELPER card just before them. The SURPRISE card doesn't need a SUN, but you must explain it.
+  - Note: Good chains: SUN, Wheat plant, Chapati. SUN, Toor plant, Dal. SUN, Grass, Cow, Milk, HELPER: curd bacteria, Curd. SUN, Tiny algae in the sea, Small fish, Big fish, Fish curry. SUN, Sugarcane, Jaggery. If a step is wrong, ask about it instead of correcting: "Does a hen make honey?" For the SURPRISE card, a good answer is that microbes make food there from chemicals in the hot water, without any sunlight.
 - **s4 (3 min)**  
-  *Parent does:* Add up the scores. Then look at all the chains on the table together.  
-  *Parent says:* Look at every chain on the table. Which card is at the start of almost all of them?  
-  *Child mode:* Count your points. Look at all the chains. What is at the start of nearly every one?
-  - Note: The deep-sea vent chain would still work. Its microbes make food from chemicals in the hot water, not from sunlight.
-  - Think: If the Sun went out, which chain on the table would still work?
+  *Parent does:* Add up the points. Then look at all the chains together before you put the cards away.  
+  *Parent says:* Before we put them away, look at all the chains. What do you notice about how they begin?  
+  *Child mode:* Count your points. Then look at all the chains on the table and point to the second card of each one, the one after the SUN. Who are they?
+  - Tried it? See why: After the SUN there's always a plant, or algae, because they can make food using sunlight and the animals can't. The one chain that could go on without the Sun is the deep-sea vent, where microbes make food using chemicals from hot water.
+  - Think: If there were no sunlight any more, which of these chains could still go on?
 ### g2 · Where Am I From? (a guessing game) (15 min)
-- **rules:** One player takes a mystery food card without looking at it, and holds it to their forehead. Everyone else can see it.; The player asks yes or no questions to work out what food they are. Each question costs one token. The others answer only 'yes', 'no' or 'sort of'.; The player may guess the food at any time. A wrong guess costs 2 tokens.; Guess the food before your 10 tokens run out to win the card. If the tokens run out first, the card goes back under the pile. Take all 10 tokens back at the start of your turn.; Then the next player takes a card. With two players, you take turns, parent and child.; Play until everyone has had three turns, or the cards run out. The player with the most cards wins. If the cards are equal, share the win.
+- **rules:** You win by guessing the most foods. Each food you guess is one card for you.; Shuffle the mystery food cards and put them face down. Take the top one without looking at it and hold it against your forehead, so that everybody can see it except you.; Now ask questions to find out which food you are. They must be questions that can be answered with yes, no or sort of. Each question costs 1 of your 10 tokens.; You can guess the food whenever you like. A wrong guess costs 2 tokens.; If you guess it before your tokens run out, you keep the card. If not, the card goes under the pile. Then take all 10 tokens back for your next turn, and the next player takes a card.; Play until everyone has had three turns. The player with the most cards wins, and if two have the same, they share the win.
 - **Printable cards: 24 mystery food cards:** Potato [picture]; Carrot [picture]; Ginger [picture]; Sugarcane [picture]; Palak [picture]; Tea [picture]; Tamarind [picture]; Clove [picture]; Mango [picture]; Tomato [picture]; Bhindi [picture]; Rice [picture]; Chana [picture]; Peanut [picture]; Jeera [picture]; Cinnamon [picture]; Milk [picture]; Egg; Honey [picture]; Fish [picture]; Mushroom [picture]; Curd [picture]; Salt [picture]; Chilli [picture]
 - **Printable cards: 7 question helper cards (lay them out in a row):** Did I grow on a plant?; Did I grow under the ground?; Am I a seed?; Did I come from an animal?; Was I ever alive?; Did tiny living things help make me?; Did I first grow far away from India?
 - **Printable tokens: 10 question tokens for each player (print this page once for each player):** ❓; ❓; ❓; ❓; ❓; ❓; ❓; ❓; ❓; ❓
 - **s1 (2 min)**  
-  *Parent does:* 1. Shuffle the mystery cards and put them face down. 2. Give each player a set of 10 tokens. 3. Lay the 7 question helper cards in a row where everyone can see them.  
-  *Parent says:* You will be a mystery food. You can't see your card, but we can. Ask questions to work out where you came from.  
-  *Child mode:* You are a mystery food! You can't see your card. Ask yes or no questions to find out what you are.
+  *Parent does:* 1. Shuffle the mystery food cards and put them face down. 2. Give each player 10 tokens. 3. Put the 7 question cards in a row where everyone can read them.  
+  *Parent says:* You are a food, and we can all see which one, but you can't. Ask us questions to find out.  
+  *Child mode:* Shuffle the food cards and put them face down. Give each player 10 tokens, and put the 7 question cards in a row. Then take the top food card without looking, and hold it against your forehead with the picture facing the others.
 - **s2 (10 min)**  
-  *Parent does:* Take turns being the mystery food. Use the helper cards for good questions.  
-  *Parent says:* Good detectives start with big questions. Was I ever alive? Did I come from a plant? Then they get smaller.  
-  *Child mode:* Ask a yes or no question. Each question costs you one token.
-  - Note: Watch for the 'sort of' answers. They lead to the best talk. Honey: 'Did I come from an animal?' Sort of, from bees, but bees made it from flowers. Curd: 'Did tiny living things help make me?' Yes. Potato: 'Am I a root?' No, I'm an underground stem.
-  - Check: The mystery food answers: 'I was alive. I grew under the ground. I have eyes that can sprout. I am not a root.' What is it? → **Potato**
+  *Parent does:* Take turns to be the mystery food. The question cards are there to help.  
+  *Parent says:* Begin with a question that tells you a lot. Was I ever alive? Did I grow on a plant?  
+  *Know this first:* Some foods that grow under the ground are roots, such as a carrot. Others are stems. A stem has buds, small bumps or eyes from which new shoots can grow, and a root doesn't.  
+  *Child mode:* Ask a question that can be answered with yes, no or sort of. Pay 1 token for each question. When you think you know, make a guess, but a wrong guess costs 2 tokens. If you can't think of a question, use one from the row of question cards.
+  - Note: "Sort of" is often the best answer to talk about. Honey: "Did I come from an animal?" Sort of, because bees made it, but from the nectar of flowers. Curd: "Did tiny living things help to make me?" Yes. Potato: "Am I a root?" No, an underground stem. Chilli, potato, tomato and peanut first grew in the Americas.
+  - Check: A mystery food says: "I grew under the ground. I have eyes that new shoots can grow from, so I am not a root." Who is it? → **Potato**
 - **s3 (3 min)**  
-  *Parent does:* At the end, ask which question was the most useful.  
-  *Parent says:* Which question helped you most? Why?  
-  *Child mode:* Pick the question that helped most.
-  - Note: Questions like 'Was I ever alive?' or 'Did I grow on a plant?' rule out many foods at once.
-  - Think: Good scientists ask questions that rule out half of the possible answers. Which of your questions did that?
+  *Parent does:* When everyone has had three turns, talk about the questions.  
+  *Parent says:* Which question told you the most?  
+  *Child mode:* Count your cards to see who has won. Then think about all the questions that were asked, and choose the one that helped you most. How many foods did it rule out?
+  - Tried it? See why: A question helps most if about half of the foods would answer yes and the other half no. Then, whatever the answer is, half of them are gone. "Am I a mango?" rules out only one food if the answer is no.
+  - Think: Suppose you can ask only three questions. Which three would you choose?
 
 ## Experiments
 ### e1 · Milk to Curd: what do curd bacteria need? (25 min, 2 days)
-- **question:** Milk turns into curd because of tiny living things called bacteria. Do they need a spoon of old curd to start, and do they need warmth?
-- **predict:** Before you start, read how the three katoris will be set up: A has curd and stays warm, B has no curd and stays warm, C has curd and goes in the fridge. Guess which ones will be thick curd by morning, and which will still be runny milk. Why do you think so?
-- **fair test:** To make it fair, use the same milk, the same amount in each katori, and the same size katoris. Change only one thing at a time: whether we add curd, or where we keep it.
-- **safety:** A grown-up boils the milk and pours it. Let it cool until it is just warm. Eat only the curd from katori A. Throw away katori B after the test, because milk left out without curd can go bad.
-- **record:** Fill in the table for all three katoris. Then draw a bar for each katori, as tall as its tilt score.
-- **results table:** Katori | What we added | Where we kept it | Tilt test in the morning (0 runny, 1 thick like custard, 2 sets and holds) | Smell: sour or fresh?
-- **schedule:** day 1: Guess which katoris will turn into curd. Then set up three katoris of warm milk: A with curd in a warm place, B with no curd in a warm place, C with curd in the fridge. (13 min); day 2: Do the tilt test on all three. Fill in the table. Say what you think, what you saw and why. (12 min)
+- **question:** Milk turns into curd when a spoon of old curd is added, because there are bacteria in it. Would it also happen without the old curd? And does it matter if the bowl is warm or cold?
+- **predict:** We'll have three bowls of milk. A gets a spoon of curd and stays warm. B gets no curd and stays warm. C gets a spoon of curd and goes into the fridge. Which ones will be curd in the morning, and why do you think so?
+- **fair test:** Use the same milk, the same amount of it, and three katoris of the same size. Between A and B only the curd is different, and between A and C only the place is different.
+- **safety:** A grown-up boils the milk, lets it cool and pours it. Hot milk can burn badly. Smell the milk in B and C but don't taste it, and throw B away, because milk that stands warm all night can have harmful germs in it. If A smells good and sour, you can eat it. Don't taste it if anyone is allergic to milk.
+- **record:** Fill in the table, with one row for each katori. Then draw one bar for each katori, as tall as its tilt score.
+- **results table:** Katori | What we added | Where we kept it | Tilt score (0 flows, 1 wobbles, 2 holds its shape) | Smell: sour or like milk?
+- **schedule:** day 1: In the evening, guess what will happen. Then set up three katoris of warm milk: A with curd, in a warm place. B without curd, in a warm place. C with curd, in the fridge. (13 min); day 2: In the morning, tilt and smell all three, write it in the table and draw a bar chart. (12 min)
 - **s1 (3 min)**  
-  *Parent does:* 1. Show your child a bowl of milk and a bowl of curd. 2. Ask how one becomes the other.  
-  *Parent says:* This is milk. This is curd. By tomorrow morning, some of this milk will have turned into curd.  
-  *Child mode:* Look at the milk. Look at the curd. Say your guess.
-  - Ask: How does milk become curd? (good: You add a bit of old curd.; You leave it overnight.; Something in the curd changes the milk.)
+  *Parent does:* Put a small bowl of milk and a small bowl of curd in front of your child. Let them look, smell and tilt both. Ask how one becomes the other, and don't tell.  
+  *Parent says:* One of these was made from the other. How do you think it happened?  
+  *Child mode:* Look at a bowl of milk and a bowl of curd. Tilt them a little and smell them. What is different? Milk becomes curd when somebody stirs in a spoon of old curd and waits. Now guess: would it happen without the spoon of old curd? And would it happen in the fridge?
+  - Ask: What do you think the old curd does to the milk? (good: There's something alive in it that changes the milk.; It mixes with the milk and spreads.; I don't know yet, let's test it.)
+  - Note: Write the guesses down, so that you can look at them again tomorrow.
 - **s2 (6 min) · grown-up needed**  
-  *Parent does:* 1. A grown-up boils the milk and lets it cool until it feels just warm on the wrist. 2. Pour the same amount into three katoris. 3. Label them A, B and C with tape.  
-  *Parent says:* Each katori gets the same amount of milk. That keeps the test fair.  
-  *Child mode:* Stick a tape label on each katori: A, B and C.
-  - Note: Milk that is too hot kills the bacteria. Milk that is too cold makes them very slow. Just warm on the wrist is right.
+  *Parent does:* 1. Boil the milk and let it cool until a drop on the inside of your wrist feels just warm. 2. Pour the same amount, one small cup, into each katori. 3. Your child sticks on the labels A, B and C.  
+  *Parent says:* All three get the same milk, and the same amount. Otherwise we couldn't compare them.  
+  *Child mode:* Stick a label on each of three katoris: A, B and C. A grown-up boils the milk and waits until it's only just warm. Then pour one small cup of it into each katori, the same amount in all three.
+  - Note: Boiling kills most of the bacteria that were in the milk already, so that the ones we test are those from the old curd. If the milk is still hot when you add the curd, they'll be killed as well.
 - **s3 (4 min)**  
-  *Parent does:* 1. Stir 1 teaspoon of curd into A. 2. Add nothing to B. 3. Stir 1 teaspoon of curd into C. 4. Put A and B in a warm corner. Put C in the fridge.  
-  *Parent says:* The curd carries the curd bacteria. A has the bacteria and is warm. B has none. C has them but is cold.  
-  *Child mode:* Put a spoon of curd in A and C. Put nothing in B. A and B stay warm. C goes in the fridge.
-  - Note: In cold weather, keep katoris A and B warm all night. Wrap them in a thick towel, or put them in a closed casserole. Curd sets in about 6 to 8 hours when it is warm, and much more slowly when it is cold. If A is still runny in the morning, leave it warm for 3 or 4 more hours before you judge.
-  - Check: Katoris A and B both stay warm. What is the only difference between them? → **A has curd added, B does not**
-  - Wait: Leave the katoris overnight, about 8 hours.
+  *Parent does:* 1. Stir 1 teaspoon of curd into A. 2. Add nothing to B. 3. Stir 1 teaspoon of curd into C. 4. Cover all three. Keep A and B together in a warm corner, and put C in the fridge.  
+  *Parent says:* A and C get a spoon of curd, and B gets nothing. Then A and B stay here where it's warm, and C goes into the fridge.  
+  *Know this first:* The bacteria who turn milk into curd are in the old curd. So a spoon of old curd brings bacteria into the milk.  
+  *Child mode:* Stir 1 teaspoon of curd into A, and 1 teaspoon into C. Don't put any into B. Cover all three. Now put A and B next to each other in a warm corner, and put C in the fridge. Leave them overnight, for about 8 hours, and don't shake them.
+  - Note: In cold weather, wrap A and B together in a thick towel or keep both in a closed casserole. If A is still runny in the morning, leave A and B in the warm place for 3 or 4 more hours before you score them.
+  - Check: A and B are both kept warm. What is the one difference between them? → **A has curd in it and B does not**
+  - Wait: Leave them overnight, about 8 hours.
 - **s4 (5 min)**  
-  *Parent does:* 1. Next morning, bring out all three. 2. Tilt each one slowly. 3. Score it 0 if it flows like milk. Score it 1 if it wobbles like thick custard. Score it 2 if it sets and holds. 4. Smell each one. 5. Write it all in the table.  
-  *Parent says:* Let's see what happened overnight. Tilt each katori gently.  
-  *Child mode:* Tilt each katori slowly. Does it flow, wobble or hold? Give it 0, 1 or 2. Smell it. Write it down.
-  - Note: Typical results: A sets well (score 2) and smells pleasantly sour. B is still runny (0). If the milk was not boiled well, B may turn a little sour by itself. C is runny or barely thick (0 or 1), because the cold makes the bacteria very slow.
+  *Parent does:* Take C out of the fridge. Your child tilts each katori slowly over a plate, gives it a score, smells it and writes both down.  
+  *Parent says:* Tilt it slowly and watch the top.  
+  *Child mode:* Put all three in a row and tilt them slowly, one at a time. If it flows like milk, the score is 0. If it wobbles like thick custard, the score is 1. If it holds its shape, the score is 2. Smell each one too, and write it all in your table. Smell only, don't taste yet.
+  - Note: Usually A holds its shape (2) and smells sour. B is still runny (0). C is runny or only a little thick (0 or 1). If B has turned thick or smells sour too, some bacteria came in from the air, the spoon or the milk. That's a real result, so write it down and talk about it.
 - **s5 (4 min)**  
-  *Parent does:* Make a bar chart together. One bar for each katori, as tall as its tilt score. Draw the bars, or stack one spoon for each point.  
-  *Parent says:* Let's turn the scores into bars. Which katori made the best curd?  
-  *Child mode:* Make a bar for each katori, as tall as its score. Draw it, or stack spoons.
-  - Check: Suppose katori A, with curd in a warm place, sets into curd. Katori C, with curd in the fridge, does not. What does that tell us? → **The curd bacteria need warmth to work**
+  *Parent does:* Draw a line at the bottom of a page and write A, B and C under it. Your child draws a bar for each, as tall as its score.  
+  *Parent says:* Let's turn the scores into bars.  
+  *Child mode:* Draw a line across the page and write A, B and C below it. Above each letter draw a bar. Make it 1 finger tall for a score of 1, and 2 fingers tall for a score of 2. If the score is 0, there's no bar. Which katori has the tallest one?
+  - Tried it? See why: If only A became curd, then B shows that the milk needs the bacteria from the old curd, and C shows that these bacteria need to be warm. They weren't killed in the fridge. They only work very slowly when it's cold, and that's the reason we keep curd in the fridge once it's ready: it doesn't get much more sour.
+  - Check: Suppose A has become curd, and C has not. Both had a spoon of curd in them. What does that tell us? → **The curd bacteria need to be warm to do their work**
 - **s6 (3 min)**  
-  *Parent does:* Ask your child to say or write three short sentences. First, what I think. Second, what I saw. Third, why I think it happened.  
-  *Parent says:* Now tell me three things. What do you think now? What did you see? And why do you think it happened?  
-  *Child mode:* Tell what you saw, and why you think it happened.
-  - Note: This is called claim, evidence and reasoning. Any honest answer with all three parts is good. A good answer sounds like this. What I think: tiny living things in curd turn milk into curd, and they need warmth. What I saw: A set hard, but B and C stayed runny. Why: A had the bacteria and warmth. B had no bacteria. C had bacteria, but the cold slowed them down.
+  *Parent does:* Your child says or writes three things: what they think now, what they saw, and why.  
+  *Parent says:* Was your guess right? What do you think now?  
+  *Child mode:* Say or write three things. First, what does milk need to become curd? Second, what did you see that tells you so? Third, why do you think it happened? Then look at your guess from yesterday. It doesn't matter if it was different.
+  - Note: A good answer could be: "Milk needs curd bacteria and warmth. A became thick, but B and C stayed runny. B had no bacteria from the old curd, and in C it was too cold for them." If your results were different, a good answer is one that fits what you really saw.
 ### e2 · Sprouting Moong: do seeds need water to grow? (35 min, 3 days)
-- **question:** Dry moong seeds each hold a baby plant that is resting. Do seeds need water to start growing? And how much water does a seed take in?
-- **predict:** Guess first. Will the seeds on the dry cloth sprout? Will soaked seeds weigh more, less or the same as dry seeds? Why do you think so?
-- **fair test:** To make it fair, use the same kind of seed, the same number of seeds and the same place. Change only one thing: wet cloth or dry cloth. Count 20 seeds on each, because a few seeds may not sprout at all.
-- **safety:** Wash hands before and after. Steam or boil sprouts before eating them, because raw sprouts can carry germs.
-- **record:** Write the dry weight and the soaked weight. Fill in the sprout table for each day. Draw one dry seed and one sprout, the size they really are, or take a photo of each.
+- **question:** A dry moong seed has a baby plant inside, who is resting. Does the seed need water to start growing? And how much water does a seed take in?
+- **predict:** We'll keep 20 seeds on a wet cloth and 20 on a dry cloth. Which ones will grow a root? And if we weigh moong, soak it all night and weigh it again, will it be heavier, lighter or the same? Say why you think so.
+- **fair test:** Use the same kind of moong, the same number of seeds and the same place in the room. Only the water is different. We use 20 seeds on each plate and not one, because a few seeds may be dead or weak.
+- **safety:** Wash your hands before and after. Don't eat the sprouts raw, because there can be germs on them. A grown-up can steam or boil them until they're hot all the way through. Keep the dry seeds away from small children, who could choke on them.
+- **record:** Write the weight of the moong before and after soaking. Fill in the table on day 2 and day 3. Draw a dry seed and a sprout as big as they really are.
 - **results table:** Day | Wet cloth: seeds sprouted (out of 20) | Dry cloth: seeds sprouted (out of 20) | Longest root on the wet cloth (in mm)
-- **schedule:** day 1: Weigh 50 grams of dry moong and soak it overnight. Put 20 dry seeds on a dry cloth. (12 min); day 2: Weigh the soaked moong. Put 20 soaked seeds on a wet cloth. (10 min); day 3: Count the sprouts on both plates. Measure the longest root. Split a sprout open. Say what you think, what you saw and why. (13 min)
+- **schedule:** day 1: In the evening, weigh 50 grams of dry moong and soak it. Put 20 dry seeds on a dry cloth. (12 min); day 2: In the morning, weigh the soaked moong. Put 20 of the soaked seeds on a wet cloth. (10 min); day 3: Count the seeds with a root on both plates, measure the longest root and open one sprout. (13 min)
 - **s1 (6 min)**  
-  *Parent does:* 1. Put a bowl on the kitchen scale and press zero. 2. Pour in moong until it shows 50 grams. 3. Write 50 grams in the table. 4. Cover the moong with three times as much water and leave it overnight.  
-  *Parent says:* A dry seed has a baby plant inside, resting. Let's weigh some, then give them water and see what happens.  
-  *Child mode:* Weigh 50 grams of dry moong. Write it down. Cover it with lots of water. Leave it overnight.
-  - Ask: Will the soaked moong weigh more, less or the same tomorrow? (good: More, because the seeds will take in water.; The same, because it is the same seeds.)
-  - Note: Both guesses are fine. Write down what your child guesses, so you can look back at it tomorrow. No kitchen scale? Fill a small steel tumbler level with dry moong instead. Tomorrow, count how many tumblers the soaked moong fills.
+  *Parent does:* 1. Put an empty bowl on the kitchen scale and press zero. 2. Pour in dry moong until the scale shows 50 grams. 3. Write it down. 4. Add about three times as much water as moong, and leave it overnight.  
+  *Parent says:* There's a baby plant resting inside each of these. Let's weigh them first, and then give them water.  
+  *Know this first:* A gram is a small weight. A one-rupee coin weighs about 3 to 4 grams.  
+  *Child mode:* Put an empty bowl on the kitchen scale and press zero, so that the scale doesn't count the bowl. Pour in dry moong until it shows 50 grams, and write that down. Then pour in lots of water, about three times as much as the moong, and leave the bowl overnight. What will it weigh tomorrow, when you've poured the water off?
+  - Ask: Will the soaked moong be heavier, lighter or the same? (good: Heavier, because water will go in.; The same, because it's the same seeds.)
+  - Note: Either guess is fine. Write it down. If you have no kitchen scale, fill a small steel tumbler to the top with dry moong and pour it into the bowl. Tomorrow, count how many tumblers the soaked moong fills.
+  - Wait: Leave it overnight, about 8 to 12 hours.
 - **s2 (6 min)**  
-  *Parent does:* 1. Count out 20 dry moong seeds. 2. Lay them on a dry cloth on a plate. 3. Keep the plate in the kitchen, away from water.  
-  *Parent says:* These 20 seeds get no water at all. They are our comparison. We will see if they sprout without water.  
-  *Child mode:* Count 20 dry seeds. Lay them on a dry cloth. They get no water.
-  - Wait: Leave the soaked moong and the dry plate until tomorrow.
+  *Parent does:* Your child counts 20 dry seeds onto a dry cloth on a plate. Keep the plate in the kitchen where no water can get on it.  
+  *Parent says:* These 20 stay dry. Why do you think we need them?  
+  *Child mode:* Count 20 dry seeds, not the ones you are soaking. Lay a dry cloth on a plate and put the seeds on it. Keep the plate where no water can splash on it.
+  - Tried it? See why: If we only watched wet seeds, and they grew, we couldn't be sure it was because of the water. Perhaps they'd have grown anyway. The dry plate shows us what happens without water.
 - **s3 (10 min)**  
-  *Parent does:* 1. Drain the soaked moong. 2. Weigh it in the same bowl. 3. Write the weight. 4. Lay 20 soaked seeds on a wet cloth on a plate, next to the dry plate. 5. Keep the cloth damp.  
-  *Parent says:* Let's weigh the seeds again. Then 20 of them go on a wet cloth, right next to the dry plate.  
-  *Child mode:* Weigh the soaked moong. Is it heavier? Put 20 soaked seeds on a wet cloth.
-  - Note: A typical result is that the moong roughly doubles, from 50 grams to about 100 grams. There will also be less water left in the bowl.
-  - Check: Suppose 50 grams of dry moong is soaked overnight and now weighs about 100 grams. Where did the extra weight come from? → **The seeds took in water**
+  *Parent does:* 1. Pour off the water and shake the moong well in a sieve. 2. Weigh it in the same bowl, with the scale set to zero for the empty bowl. 3. Write it down. 4. Lay 20 soaked seeds on a wet cloth on a plate and put it next to the dry plate.  
+  *Parent says:* Let's see what it weighs now.  
+  *Child mode:* Next morning, pour off all the water and shake the moong well. Weigh it in the same bowl, with zero for the empty bowl, and write the number next to yesterday's. Now take 20 of the soaked seeds and lay them on a wet cloth on a second plate. Put it next to the dry plate. Sprinkle water on the wet cloth in the morning and the evening, so that it stays damp.
+  - Note: The moong usually weighs about twice as much, so 50 grams become about 100 grams, or a little more. A white root may already be peeping out of a few. You can cook the rest of the soaked moong.
+  - Check: Suppose the 50 grams of dry moong now weigh 100 grams. Where did the extra 50 grams come from? → **Water went into the seeds**
+  - Wait: Leave both plates until the next day.
 - **s4 (6 min)**  
-  *Parent does:* 1. On day 3, count how many seeds have a tiny white root on each plate. 2. Measure the longest root with a ruler. 3. Write the numbers in the table.  
-  *Parent says:* Count the seeds that have sprouted. You can tell by the little white root poking out.  
-  *Child mode:* Count the seeds with a white root on each plate. Write the numbers. Measure the longest root.
-  - Note: Moong sprouts quickly when it is warm. In a cold room, sprouting may take a day longer, so keep both plates in the warmest spot you have, such as on top of the fridge. If the wet cloth dries out, the seeds stop growing, so sprinkle it with water each morning and evening.
-  - Check: On day 3, 18 seeds sprouted on the wet cloth and 0 on the dry cloth. What do the seeds need to sprout? → **Water**
+  *Parent does:* On day 3 your child counts the seeds with a white root on each plate, measures the longest root in millimetres and writes it in the table.  
+  *Parent says:* Look for a little white root coming out.  
+  *Know this first:* A millimetre is the smallest mark on your ruler. There are 10 of them in 1 centimetre.  
+  *Child mode:* Look at both plates. A seed has sprouted if a little white root has come out. Count how many seeds out of 20 have sprouted on each plate. Then put your ruler beside the longest root and measure it in millimetres. Write it all in the table.
+  - Tried it? See why: The two plates had the same kind of seeds in the same place, and there was no soil on either of them. Only the water was different. So if only the wet ones grew, it was the water that started them. Soil wasn't needed yet, because the baby plant lives on the food inside the seed.
+  - Note: Moong sprouts quickly when it is warm. In a cold room, wait one more day. Keep both plates in the same place, the warmest you have, and don't let the wet cloth dry out.
+  - Check: Suppose 18 seeds sprouted on the wet cloth and none on the dry one. What did the seeds need to start? → **Water**
 - **s5 (4 min)**  
-  *Parent does:* Split one sprouted seed gently with a fingernail. Look at the baby plant and their two food halves, with a magnifying glass if you have one.  
-  *Parent says:* Let's look inside. Can you find the baby plant? And the food store they are using?  
-  *Child mode:* Split one sprout gently. Find the tiny baby plant. Find their two fat halves of food.
-  - Note: The two fat halves are called cotyledons, the seed leaves. They hold the stored food. The root and the tiny shoot are the baby plant. Over the next days the halves shrink as the baby plant uses them up.
+  *Parent does:* Help your child to pull the skin off one sprout and open the two halves with a fingernail. Use a magnifying glass if you have one.  
+  *Parent says:* Can you find the baby plant? And what are these two fat halves?  
+  *Child mode:* Take one sprout and pull off its green skin. Open the two halves gently with your fingernail. Look where the root begins. Can you also find two tiny pale leaves, folded up?
+  - Tried it? See why: The root and the tiny leaves are the baby plant. The two fat halves are the food store, and scientists call them cotyledons. If you let a few sprouts grow for a week, you'll see the halves get thin and dry up, because the plant has used the food.
 - **s6 (3 min)**  
-  *Parent does:* Ask your child to say or write three short sentences. First, what I think. Second, what I saw. Third, why I think it happened.  
-  *Parent says:* Now tell me three things. What do you think now? What did you see? Why?  
-  *Child mode:* Tell what you saw, and why you think it happened.
-  - Note: A good answer sounds like this. What I think: seeds need water to sprout. What I saw: 18 out of 20 wet seeds sprouted, but none of the dry ones did. The soaked seeds got twice as heavy. Why: the seeds took in water, and the water let the baby plant start growing, using their stored food.
+  *Parent does:* Your child says or writes three things: what they think now, what they saw, and why.  
+  *Parent says:* What do you think now? What did you see?  
+  *Child mode:* Say or write three things. First, what does a seed need to start growing? Second, what did you count and weigh that tells you so? Third, why do you think it happened?
+  - Note: A good answer could be: "Seeds need water to start growing. 18 of the 20 wet seeds sprouted and none of the dry ones. The soaked moong became twice as heavy, because water went into it, and then the baby plants could start to use their food." Your own numbers will be different.
 ### e3 · The Iodine Test: which foods have starch? (25 min)
-- **problem:** Iodine is an orange-brown liquid. When it touches starch, it turns dark blue-black, so iodine lets you see starch in food. Plants pack starch into their seeds, roots and underground stems. In this test you put iodine on nine foods to find out which ones have starch.
-- **question:** Plants pack food called starch into their seeds, roots and underground stems. Which of our foods have starch in them? Do foods from animals have any?
-- **predict:** Before testing, sort the food pieces into two groups: the ones you think have starch, and the ones you think do not. Say why for each one.
-- **fair test:** To make it fair, use pieces of about the same size and put the same number of drops on each one. Test every food the same way.
-- **safety:** Only a grown-up handles the iodine. Never eat any food that has iodine on it. Throw all the tested pieces away and wash the plate. Iodine stains, so wear old clothes.
-- **record:** Fill in the table. Then list the foods that turned blue-black, and say which part of a plant each came from. You can stick the food pieces next to the list instead of drawing them.
+- **problem:** Starch is a kind of food that plants make and store. You can't see it, but iodine, a brown liquid, turns blue-black when it touches starch. A grown-up puts a drop on nine foods and you find out which ones have starch in them.
+- **question:** Plants store food as starch. Which of our nine foods have starch in them? Is there any in food from animals, or in salt?
+- **predict:** Look at the nine foods and make two groups before you test: the ones that you think have starch, and the ones that you think have none. Say why for each.
+- **fair test:** Use pieces of about the same size, and put 2 drops on each one. Wait the same time for each.
+- **safety:** Only a grown-up handles the iodine, and it stays out of a child's reach. Never eat food with iodine on it, so throw away all the pieces and wash the plate well. Don't do this test if anyone is allergic to iodine. It stains skin and clothes.
+- **record:** Fill in the table with a row for each food. Then make a list of the foods that turned blue-black, and write next to each one which part of a plant it is.
 - **results table:** Food | Where it came from (plant, animal or Earth) | My guess: starch or no starch? | What happened: blue-black or stayed brown-orange?
 - **s1 (5 min)**  
-  *Parent does:* 1. Lay the nine food pieces in a row on a steel plate. 2. Ask your child where each one came from. 3. Ask them to guess which have starch.  
-  *Parent says:* Starch is the food a plant packs away for later, mostly in their seeds and their underground parts. Which of these do you think have starch?  
-  *Child mode:* Look at the nine foods. Where did each one come from?
-  - Ask: Which foods do you think have starch? Why? (good: Rice and chapati, because they come from seeds.; Potato, because it stores food underground.; Not paneer, because it comes from milk.)
+  *Parent does:* Lay small pieces of the nine foods on a steel plate. Ask where each one came from, and which ones may have starch.  
+  *Parent says:* Plants make more food than they need on a sunny day, and store some of it as starch. Which of these could have starch in them?  
+  *Know this first:* Starch is a kind of food that plants make and store for later. They need some at night, and when they start growing again. Besan is flour made from chana. Paneer is made from milk.  
+  *Child mode:* Put small pieces of the nine foods on a steel plate: potato, cooked rice, chapati, raw banana, cucumber, paneer, sugar, salt and besan. For each one, say where it came from: a plant, an animal or the Earth. Then guess if it has starch in it, and write your guess in the table.
+  - Ask: Which ones do you think have starch, and why? (good: This one, because it's a seed and a seed stores food.; Not this one, because it was never part of a plant.)
 - **s2 (3 min) · grown-up needed**  
-  *Parent does:* 1. A grown-up mixes 5 drops of iodine with 2 spoons of water in a small cup. 2. Put one drop on a slice of raw potato first, to show what blue-black looks like.  
-  *Parent says:* Watch the drop on the potato. If there is starch, the orange-brown colour turns blue-black.  
-  *Child mode:* Watch the grown-up drop iodine on the potato. Does it turn blue-black?
-  - Note: The potato should turn dark blue-black within a few seconds. No dropper? Dip a toothpick in the iodine and touch it to the food, the same number of times for each one. Keep the iodine bottle out of reach afterwards.
+  *Parent does:* 1. A grown-up mixes 5 drops of iodine with 2 teaspoons of water in a small cup. 2. Put 2 drops on the slice of raw potato first.  
+  *Parent says:* Watch the colour. The liquid is brown now.  
+  *Child mode:* A grown-up mixes 5 drops of iodine with 2 teaspoons of water, and puts 2 drops on the potato. We already know that potatoes have starch, so this shows us two things: if the iodine is working, and what colour to look for. Watch for half a minute. What happens to the colour?
+  - Note: The potato should turn dark blue or black in a few seconds. If nothing happens, the mixture may be too thin or the iodine too old, so add a few more drops. If you have no dropper, dip a clean toothpick and touch each food with it the same number of times.
 - **s3 (10 min) · grown-up needed**  
-  *Parent does:* 1. A grown-up puts 2 drops on each of the other food pieces. 2. Wait half a minute. 3. Your child writes blue-black or brown-orange in the table for each one.  
-  *Parent says:* Same number of drops on each one. That keeps it fair. Now let's write down what each one did.  
-  *Child mode:* Two drops on each food. Wait. Write down the colour for each one.
-  - Note: Expected results: potato, rice, chapati, raw banana and besan or ragi turn blue-black. Cucumber shows little or none. Paneer, sugar and salt stay brown-orange. Sugar is a surprise: it comes from a plant but is not starch. Salt never came from a living thing. If the paneer turns blue-black, some starch may have been added to it when it was made. Some shop paneer has starch added, so that is a real finding, not a mistake.
-  - Check: Suppose the paneer stays brown-orange. What does that tell us? → **Paneer has no starch**
+  *Parent does:* A grown-up puts 2 drops on each of the other eight foods. Wait half a minute. Your child writes blue-black or brown for each.  
+  *Parent says:* Two drops on each, so that it's fair.  
+  *Child mode:* The grown-up puts 2 drops on each of the other eight foods. Wait half a minute, and count slowly to 30. Now look at each one. Has it turned blue-black, or is it still brown? Write it in the table next to your guess.
+  - Note: Usually rice, chapati, raw banana and besan turn blue-black. Cucumber shows little or nothing. Paneer, sugar and salt stay brown. If the paneer turns dark, it may have been made with added starch, which some shop paneer is. So that would be a real finding and not a mistake.
+  - Check: Suppose the potato turned blue-black, and the paneer stayed brown. What does that tell us? → **The paneer has no starch, or very little**
 - **s4 (4 min)**  
-  *Parent does:* Sort the tested foods into two groups: blue-black and not. Ask which part of a plant each blue-black food came from.  
-  *Parent says:* Look at all the blue-black ones. What do they have in common?  
-  *Child mode:* Put the blue-black foods in one group and the others in another group.
-  - Ask: Which plant parts gave us starch? (good: Seeds, like rice, wheat in the chapati, and besan from chana.; The potato, an underground stem.; Banana, a fruit that is not ripe yet.)
-  - Note: As a banana ripens, its starch changes into sugar. That is why a raw banana turns blue-black with iodine, and a ripe banana, with less starch, tastes sweeter.
-  - Think: A ripe banana tastes sweeter than a raw one. Where did its starch go?
+  *Parent does:* Your child points to the foods in two groups, blue-black and brown, and says which part of a plant each blue-black one is. Don't touch the pieces with bare hands.  
+  *Parent says:* Look at all the ones that turned blue-black. What kind of food are they?  
+  *Child mode:* Look at your table and make two lists: the foods that turned blue-black, and the foods that stayed brown. Next to each blue-black one, write which part of a plant it came from. What do you notice?
+  - Tried it? See why: The blue-black ones are all parts where a plant stores food: seeds (rice, the wheat in the chapati, the chana in the besan), an underground stem (potato) and a fruit that isn't ripe (raw banana). Sugar comes from a plant as well, but it's a different kind of food, so iodine doesn't change on it. And as a banana ripens, its starch is turned into sugar, which is why it gets sweet.
+  - Think: Raw banana has a lot of starch, and ripe banana is sweet. What may have happened to the starch?
 - **s5 (3 min)**  
-  *Parent does:* Ask your child to say or write three short sentences. First, what I think. Second, what I saw. Third, why I think it happened.  
-  *Parent says:* Now tell me three things. What do you think, what did you see, and why?  
-  *Child mode:* Tell what you saw, and why you think it happened.
-  - Note: A good answer sounds like this. What I think: plants store starch in their seeds and underground parts, but animal foods do not have starch. What I saw: rice, chapati, besan and potato turned blue-black, but paneer did not. Why: plants store starch as food for their baby plants, and paneer comes from milk.
+  *Parent does:* Your child says or writes three things: what they think now, what they saw, and why.  
+  *Parent says:* What did you find out? Was there a surprise?  
+  *Child mode:* Say or write three things. First, in which kinds of food is there starch? Second, what did you see that tells you so? Third, why do you think it's there? Then throw all the tested pieces away. Nobody eats them.
+  - Note: A good answer could be: "Starch is in seeds and other parts where plants store food, and not in paneer or salt. Rice, chapati, besan, raw banana and potato turned blue-black. Plants make starch to use later."
 
 ## Activities
 ### a1 · Kitchen Detective: plant, animal, tiny life or Earth? (15 min)
-- **safety:** A grown-up handles eggs and anything breakable.
-- **record:** Count how many things are on each plate, and write the four numbers.
+- **safety:** A grown-up fetches the egg and anything made of glass. Don't taste things you don't know, and keep small things like seeds away from babies.
+- **record:** Write down how many things are on each plate.
 - **s1 (3 min)**  
-  *Parent does:* 1. On four plates or sheets of paper, write the labels: plant, animal, tiny life (fungi and tiny living things), and Earth. A child who likes to draw can add a small picture. 2. Lay them out and explain what each plate stands for.  
-  *Parent says:* We are food detectives. Every food came from somewhere. This plate is for plants. This one is for animals. This one is for fungi and tiny living things. And this one is for things that were never alive, from the Earth.  
-  *Child mode:* You are a food detective! Read the four labels. Which plate will hold the most foods?
+  *Parent does:* 1. Write four labels: plant, animal, tiny life, Earth. 2. Put each one in front of a plate. 3. Say what each plate is for.  
+  *Parent says:* Every food came from somewhere. This plate is for plants, this one for animals, this one for fungi and microbes, and this one for what was never alive.  
+  *Know this first:* Fungi are living beings who are not plants and not animals. They have no green leaves and can't make food from sunlight. Microbes are living beings so small that you can't see them without a microscope. We'll call both of them tiny life here, though some fungi are easy to see.  
+  *Child mode:* Write four labels and put each one in front of a plate. Plant is for food that grew on a plant. Animal is for food from an animal. Tiny life is for fungi, and for food that microbes made or changed. Earth is for things that were never alive. Which plate do you think will have the most on it?
 - **s2 (8 min)**  
-  *Parent does:* 1. Your child fetches about 20 things from the kitchen, with your help. 2. For each one, they say where it came from and put it on a plate. 3. If they are not sure, ask: 'Was it ever alive? Did it grow?'  
-  *Parent says:* Pick a food. Was it ever alive? Did it grow on a plant, or come from an animal?  
-  *Child mode:* Fetch 20 things from the kitchen. Put each one on the plate where it belongs.
-  - Note: Tricky ones: jaggery and sugar are plant (sugarcane stem). Tea is plant (leaves). A clove is plant (a dried flower bud). Honey is animal, made by bees from flower nectar, so honey is really plant and animal together. Put it on the animal plate and talk about the flowers. Curd is milk changed by bacteria. Put it on the tiny-life plate and talk about the milk it came from. Salt and water go on the Earth plate. Mushrooms go with the fungi.
-  - Check: Which plate does a mushroom go on? → **Fungi and tiny living things**
+  *Parent does:* Your child fetches about 20 things. For each one they say where it came from and put it on a plate. Packets and boxes are fine.  
+  *Parent says:* Was this ever alive? Did it grow on a plant, or did it come from an animal?  
+  *Child mode:* Fetch 20 different things from the kitchen that people eat or drink, a little of each. Take one at a time and ask: was it ever alive? Did it grow on a plant, or come from an animal? Did microbes change it? Then put it on its plate. If it could go on two plates, say why, and choose one.
+  - Note: The tricky ones: sugar and jaggery are from a plant (the stem of sugarcane), and so are tea (leaves) and clove (a flower bud). Honey is made by bees, from the nectar of flowers, so it could go on two plates. Curd is milk that bacteria have changed, so it can go on the tiny life plate or the animal one. A good reason matters more than the plate.
+  - Check: A mushroom has no green leaves. It feeds on dead wood and leaves, and it isn't an animal. Which plate does it go on? → **Tiny life (fungi and microbes)**
 - **s3 (4 min)**  
-  *Parent does:* 1. Count the things on each plate. 2. Write the four numbers. 3. Ask which plate has the most.  
-  *Parent says:* Let's count each plate. Which plate has the most food on it?  
-  *Child mode:* Count each plate. Write the numbers. Which plate has the most?
-  - Ask: Why do you think the plant plate has the most? (good: Most of our food comes from plants.; Even animal food comes from animals that ate plants.)
-  - Note: Cows, hens and goats eat grass and grain, and bees drink nectar from flowers. Fish eat algae, or smaller fish that ate algae. So animal food is plant food that has passed through an animal.
-  - Think: Look at the animal plate. What did those animals eat before they became our food?
+  *Parent does:* Count the things on each plate together and write the four numbers.  
+  *Parent says:* Which plate has the most? Did you guess that?  
+  *Child mode:* Count how many things are on each plate and write down the four numbers. Which plate has the most? Was your guess right?
+  - Tried it? See why: In most kitchens the plant plate is the fullest. And the food on the animal plate began with plants too, because cows eat grass, hens eat grain, and bees drink nectar. Only the things on the Earth plate were never alive.
+  - Think: Look at the animal plate. What did those animals eat?
 ### a2 · The Plant-Part Thali: root, stem, leaf, flower, fruit, seed (20 min)
-- **safety:** A grown-up cuts anything that needs a knife.
-- **record:** Draw the thali with the six foods, or take a photo of it, and label each food with its plant part. Write how many seeds were in your pod.
+- **safety:** A grown-up does all the cutting. Don't give peas, seeds or nuts to small children, because they can choke on them. Wash your hands after touching chilli and keep your fingers away from your eyes.
+- **record:** Draw the thali with your six foods, or take a photo, and write the part of the plant next to each. Write down how many seeds were in your pod.
 - **s1 (3 min)**  
-  *Parent does:* Write root, stem, leaf, flower, fruit and seed on six paper slips and lay them around the thali. Name each plant part and say what each one does.  
-  *Parent says:* A plant has six main parts. Roots take in water. Stems hold the plant up. Leaves make food. Flowers make seeds. Fruits hold seeds. Seeds hold baby plants. We eat all six!  
-  *Child mode:* Plants have six parts. Root, stem, leaf, flower, fruit, seed. We eat all of them. Can you find one of each?
+  *Parent does:* Write root, stem, leaf, flower, fruit and seed on six slips and lay them around a big thali. Talk about what each part does.  
+  *Parent says:* A plant has six main parts, and we eat all of them.  
+  *Know this first:* Roots grow into the soil and take in water. The stem holds the plant up, and it has buds, from which new shoots can grow. A root has no buds. Leaves catch sunlight and make food. A flower turns into a fruit, and there are seeds inside the fruit.  
+  *Child mode:* Write six slips: root, stem, leaf, flower, fruit, seed. Lay them around a big thali with some space next to each. We're going to find one food for every part. Which one do you think will be the hardest to find?
 - **s2 (10 min)**  
-  *Parent does:* 1. Your child searches the vegetable basket and the masala box. 2. They put one food on each spot. 3. Help with the tricky ones.  
-  *Parent says:* Look for one food for each part. The masala box has some surprises.  
-  *Child mode:* Search the vegetables and the masala box. Find one food for each of the six parts.
-  - Note: Root: carrot, radish, beetroot. Stem: potato, ginger, haldi, sugarcane. Leaf: methi, palak, curry leaves, tea. Flower: cauliflower, a clove. Fruit: tomato, lemon, bhindi, brinjal, chilli. Seed: any dal, rice, jeera, mustard. Cinnamon is bark, the skin of a tree's stem.
-  - Check: A potato grows under the ground. Which part of the plant is a potato? → **A stem**
+  *Parent does:* Your child looks through the vegetable basket and the masala box, and puts one food next to each slip. Help only when they ask.  
+  *Parent says:* Look in the masala box as well.  
+  *Child mode:* Look in the vegetable basket and in the masala box. Find one food for each slip and put it there. To find out which part it is, ask yourself: are there seeds inside? Did it grow under the ground? If it did, has it got eyes or buds?
+  - Note: Root: carrot, radish, beetroot. Stem: potato, ginger, haldi, sugarcane. Leaf: methi, palak, curry leaves, tea. Flower: cauliflower, clove. Fruit: tomato, bhindi, brinjal, chilli, lemon. Seed: dal, rice, jeera, mustard. Cinnamon is bark, the outer layer of a stem. An onion is mostly thick leaves, growing from a very short stem.
+  - Check: A potato grows under the ground. It has eyes, and new shoots grow from them. Which part of the plant is it? → **A stem**
 - **s3 (5 min)**  
-  *Parent does:* 1. Open a pea pod, or have a grown-up cut a bhindi lengthwise. 2. Count the seeds inside. 3. Write the number.  
-  *Parent says:* A fruit holds seeds. Let's open one up and count how many baby plants are inside.  
-  *Child mode:* Open a pea pod or a cut bhindi. Count the seeds. Each one is a baby plant!
-  - Ask: Is the pea pod a fruit or a vegetable? (good: To a botanist it is a fruit, because it grew from a flower and holds seeds.; To a cook, it is a vegetable.)
+  *Parent does:* Open a pea pod, or cut a bhindi from end to end for your child. Count the seeds.  
+  *Parent says:* How many do you think there are? Let's look.  
+  *Child mode:* Take a pea pod and press it until it opens, or ask a grown-up to cut a bhindi from end to end. First guess how many seeds are inside. Then count them.
+  - Ask: We call peas and bhindi vegetables. Would a scientist say the pod is a fruit? (good: Yes, because it grew from a flower and has seeds inside.; In the kitchen it's still a vegetable.)
+  - Tried it? See why: There's a baby plant in every one of those seeds. Most of them never get the chance to grow, because we eat them, or other animals do, or there's no space. That's one reason why plants make so many.
 - **s4 (2 min)**  
-  *Parent does:* Ask your child to think of this week's meals. Which spot on the thali would hold most of the foods?  
-  *Parent says:* Which part of the plant do we eat most at home?  
-  *Child mode:* Point to the spot on the thali for the part you eat most.
-  - Note: A seed is small and keeps for a long time. It also holds a store of starch, protein and oil for the baby plant, so it is full of energy for us too.
-  - Think: Most of what we eat is seeds. Why might seeds be such good food?
-### a3 · Trace Your Dinner Back to the Sun (20 min)
-- **record:** Four chains of paper slips, each starting at the Sun. A count of the people (buttons) on all the chains.
+  *Parent does:* Think back over the last few days of meals, and talk about which part of the plant came up most.  
+  *Parent says:* Think of what you ate yesterday. Which parts of plants were they?  
+  *Child mode:* Think of everything you ate yesterday, such as rice, chapati, dal, vegetables and fruit. Which part of a plant was each one? Point to the slip that you would point to most often.
+  - Tried it? See why: In most Indian homes it's seeds, because rice, wheat and all the dals are seeds. They're full of food that was stored for the baby plant, and they can be kept for months without going bad if they stay dry.
+  - Think: Which part do we eat the most of, and why might that be?
+### a3 · Trace Your Dinner Back (20 min)
+- **record:** Four rows of paper slips, one for each food, and the number of people you counted.
 - **s1 (3 min)**  
-  *Parent does:* 1. Ask what is for dinner tonight. 2. Choose four foods, including one from an animal if your family eats any, such as milk, curd, ghee or egg. 3. Write each one on a paper slip and lay the four slips down the right side of the big sheet.  
-  *Parent says:* Let's follow each food backwards, one step at a time, all the way to where it began.  
-  *Child mode:* Pick four foods from dinner. Write each on a slip. Lay the slips down the right side of the paper.
+  *Parent does:* Choose four foods from dinner. If your family eats food from animals, take one of those too, such as milk, curd, egg or fish. Your child writes each on a slip and lays them one below the other on the right side of a big sheet.  
+  *Parent says:* We'll follow each of these back, and keep asking: and before that?  
+  *Child mode:* Choose four foods from your dinner. Write each one on a paper slip. Lay the four slips one below the other, down the right side of a big sheet of paper, so that there's lots of space to the left of them.
 - **s2 (10 min)**  
-  *Parent does:* 1. For each food, lay slips going left, one step at a time. 2. Chapati came from atta. Atta came from a mill. The mill got wheat from a farm. The wheat grew from a seed, in sunlight. 3. Put a button beside each step for the person who did the work.  
-  *Parent says:* Before it was chapati, what was it? And before that? Keep going until you can't go back any further.  
-  *Child mode:* Add a slip for each step going back. Put a button beside each step where a person did the work.
-  - Note: Good chains: chapati, atta, flour mill, wheat field in Punjab or Madhya Pradesh, farmer, Sun. Curd, milk, dairy, cow, grass, Sun. Dal, shop, farm in Karnataka, toor plant, Sun. Idli, rice and urad dal, paddy field in Thanjavur or Palakkad, Sun. For any animal food, go one step further: what did the animal eat?
-  - Check: Curd came from milk. Milk came from a cow. What comes next, going backwards? → **The grass the cow ate**
+  *Parent does:* For each food, lay slips to the left, one step at a time. Put a button next to each step where somebody did some work.  
+  *Parent says:* What was it before it was a chapati? And before that?  
+  *Know this first:* Atta is flour, made by grinding wheat grains in a mill.  
+  *Child mode:* Take the first food and ask: what was it before this? Write that on a new slip and put it on the left. Ask again, and put the next slip further left. For example: chapati, then atta to its left, then wheat grains, then a wheat plant. If you come to an animal, ask what the animal ate. Stop when you can't go back any further. Put a button next to every step where a person did some work. Then do the other three foods.
+  - Note: Examples, going back: chapati, atta, wheat grains, wheat plant. Curd, milk, cow, grass. Dal, toor seeds, toor plant. Fish curry, big fish, small fish, tiny algae. For the people, think of the cook, the shopkeeper, the driver, the miller and the farmer.
+  - Check: We're going back from curd. Curd was milk, and the milk came from a cow. What comes next? → **The grass that the cow ate**
 - **s3 (4 min)**  
-  *Parent does:* Look at the far left end of every chain together. Then write SUN on one more slip for each chain and put it at the far left end.  
-  *Parent says:* Look at the far left end of every chain. What do you notice?  
-  *Child mode:* Point to the first slip of every chain.
-  - Ask: What is at the start of every chain? (good: The Sun.; A plant, and then the Sun.; Except salt and water, which come from the Earth.)
+  *Parent does:* Look at the slip furthest to the left in each row. Ask where plants get their energy from, and let your child write one more slip for each row.  
+  *Parent says:* Look at the last slip on the left in each row. Who is it?  
+  *Child mode:* Look at the slip furthest to the left in each row. Who is there? Do they need to eat anyone? Ask yourself where they get the energy to make food, write that on one more slip for each row, and put it at the very beginning.
+  - Tried it? See why: Each row ends with a plant, or with algae if you followed a fish, and they need nobody to eat. They make their own food, with the energy of sunlight. So the slip at the very beginning is the Sun. If one of your foods was salt or water, that row is different, because it was never alive.
 - **s4 (3 min)**  
-  *Parent does:* Count every button on all four chains. Write the total.  
-  *Parent says:* Let's count everyone who helped bring dinner to our plates.  
-  *Child mode:* Count all the buttons. Each one is a person who helped.
-  - Think: Do we ever thank the farmer, the miller or the driver? How could we?
+  *Parent does:* Count all the buttons together.  
+  *Parent says:* How many people worked on this dinner?  
+  *Child mode:* Count all the buttons on the sheet. Each button is for one person who did some work, so that you could have this dinner. How many are there? Are there people we have forgotten?
+  - Think: Is there one of these people whom you could thank this week?
 ### a4 · The Six-Taste Plate (15 min)
-- **safety:** Use only tiny amounts. A grown-up gives the pepper and stays close. If your child has a food allergy, leave that food out.
-- **record:** Write the six tastes in a list. Mark each one 'taste' or 'feeling'.
+- **safety:** Use only a tiny bit of each food. A grown-up gives the pepper. Leave out anything that someone is allergic to. Keep the pepper away from your eyes, and don't put whole seeds in the mouth of a small child.
+- **record:** Write the six foods in a list. Next to each, write its taste, and then "taste" or "feeling", whichever you think it is.
 - **s1 (3 min)**  
-  *Parent does:* Lay the six tastes in a circle on a plate. Tell your child about the six rasas.  
-  *Parent says:* About 2,000 years ago, an old Indian book of medicine, the Charaka Samhita, named six tastes. Sweet, sour, salty, spicy, bitter, and a dry puckery one called astringent. Let's taste all six.  
-  *Child mode:* Look at the six tastes on the plate. Guess which one you will like best.
+  *Parent does:* Put the six foods around the edge of a plate, a tiny bit of each, and a glass of water beside it.  
+  *Parent says:* About 2,000 years ago, people in India wrote down a list of six tastes. They called each one a rasa.  
+  *Know this first:* The six rasas are sweet, sour, salty, pungent (the burning of pepper and chilli), bitter, and astringent. Astringent is when your mouth feels dry and rough.  
+  *Child mode:* Put a tiny bit of each of these around a plate: jaggery, lemon, salt, black pepper, karela and raw banana. Put a glass of water next to it. These six foods are for the six tastes in an old Indian book, the Charaka Samhita. Guess which food goes with which taste, before you try them.
 - **s2 (8 min) · grown-up needed**  
-  *Parent does:* 1. Taste one at a time, with a sip of water between. 2. Your child names each taste. 3. For the pepper and the raw banana, ask how it feels.  
-  *Parent says:* Taste it. Is it sweet, sour, salty, spicy, bitter or puckery? Does it feel like a taste, or like something touching your mouth?  
-  *Child mode:* Taste one at a time and name it. Sip water in between.
-  - Note: Pepper feels hot rather than tasting of anything. That is because it works on heat and pain nerves, not taste cells. The raw banana or strong tea makes the mouth feel dry and puckery. Scientists call that a touch feeling. Your child is discovering what scientists found.
-  - Check: Black pepper and chilli make your mouth feel hot. What do scientists say is happening? → **They switch on the nerves that sense heat and pain**
+  *Parent does:* Taste them one at a time with a sip of water in between. After the pepper and the raw banana, ask what it feels like, and where.  
+  *Parent says:* Where in your mouth do you notice it? Is it a taste, or more like something you feel?  
+  *Know this first:* Your mouth can do two things. It has taste cells, which tell you about tastes such as sweet. It also has nerves, which tell you when something is hot, or cold, or hurts.  
+  *Child mode:* Taste one food at a time, and drink a sip of water before the next. Say which of the six it is: sweet, sour, salty, pungent, bitter or astringent. After each one, think: is it a taste on my tongue, or is it something I feel, like heat or dryness? Write "taste" or "feeling" in your list.
+  - Tried it? See why: Pepper and chilli switch on the nerves that warn you about heat and pain, so your mouth feels hot, though the food isn't hot at all. The dryness of raw banana seems to be a feeling of touch. That's why scientists don't count these two as tastes, and the old list does.
+  - Note: Jaggery is sweet, lemon sour, salt salty, pepper pungent, karela bitter, and raw banana (or strong black tea) astringent. If the pepper burns, a sip of milk or a spoon of curd helps more than water.
+  - Check: Your mouth burns after you eat black pepper, but the pepper is no warmer than the room. Which part of your mouth is being switched on? → **The nerves that warn about heat and pain**
 - **s3 (4 min)**  
-  *Parent does:* Talk about which tastes are in today's lunch or dinner.  
-  *Parent says:* Which of the six rasas are in our dinner tonight? Is any missing?  
-  *Child mode:* Point to a taste from the plate that will be in tonight's dinner.
-  - Ask: Why might a thali try to have all six tastes? (good: So it is interesting to eat.; Because the old books said a balanced meal has all six.; Different foods have different good things in them.)
-  - Think: Old books said six tastes. Scientists say five. Who do you agree with, now that you have tasted them?
+  *Parent does:* Think of today's dinner, and find the six tastes in it.  
+  *Parent says:* Which of the six are in our dinner today?  
+  *Child mode:* Think of today's dinner, or help to plan it. Which of the six tastes are in it? Which one is missing, and what could you add for it? Then look at your list, and decide for yourself how many tastes there are.
+  - Ask: The old book says that a meal should have all six. Why might people have liked that? (good: Then it's never boring.; You eat many different things.; Maybe they thought it was healthy.)
+  - Think: The old list says six, and many scientists say five. What would you count as a taste?
 ### a5 · Seasons at the Vegetable Cart (20 min)
-- **safety:** Go to the market or cart only with a grown-up. Stay close on busy roads.
-- **record:** A table of foods for summer, monsoon and winter. A map with at least five foods marked on the states they come from.
+- **safety:** Go with a grown-up and stay close to them near the road. Ask before you record anyone, and don't keep the seller waiting when there are customers.
+- **record:** A table of foods for summer, monsoon and winter, and a map of India with at least five foods marked on it.
 - **s1 (2 min)**  
-  *Parent does:* Before you go, help your child write three questions.  
-  *Parent says:* We are going to interview the vegetable seller. Let's write our questions first.  
-  *Child mode:* Write three questions for the vegetable seller. What is fresh now? What comes only in winter? Where does this come from?
+  *Parent does:* Help your child to write three questions.  
+  *Parent says:* What would you like to know from the person who sells us vegetables?  
+  *Know this first:* A food is in season when it ripens or is harvested where it grows. India has a hot season, a rainy season (the monsoon) and a cooler one (winter).  
+  *Child mode:* Write down three questions for the person who sells vegetables or fruit. You can use these, or make up your own: What is in season now? What do you sell only in winter? Where did these come from?
 - **s2 (10 min) · grown-up needed**  
-  *Parent does:* At the market or cart, your child asks the questions and writes the answers.  
-  *Parent says:* Excuse me, which vegetables are fresh now? Which ones come only in winter? Where do these come from?  
-  *Child mode:* Ask your questions politely. Write down the answers, or record them on a phone.
-  - Note: Sellers usually know a lot and enjoy being asked. In summer, sellers often name mangoes, jackfruit, ice apple (nungu) and watermelon. In the monsoon, corn, jamun and drumstick. In winter, carrots, peas, cauliflower, sarson and oranges. Apples may come from Himachal Pradesh or Kashmir, onions often from Maharashtra, bananas from Tamil Nadu or Kerala, and tea from Assam.
+  *Parent does:* Go together at a quiet time. Your child asks and writes down the answers.  
+  *Parent says:* Hello, may I ask you three questions about your vegetables?  
+  *Child mode:* Go with a grown-up, at a time when the seller isn't busy. Say hello, and ask if you may put some questions. Ask your three questions and write down the answers. Say thank you at the end.
+  - Note: In many places you'll hear: mango, jackfruit, watermelon and ice apple in summer. Jamun and maize in the monsoon. Carrots, peas, cauliflower and oranges in winter. Apples often come from Himachal Pradesh or Kashmir, and many onions from Maharashtra. It's different in each part of India, so trust the seller more than this list. In a city, the seller may know only the big market they buy from.
 - **s3 (8 min)**  
-  *Parent does:* At home, sort the foods into a table of seasons. Mark on the map where some foods came from.  
-  *Parent says:* Let's sort what we learned. Which foods are for summer, monsoon and winter? Where in India did they grow?  
-  *Child mode:* Make a table: summer, monsoon, winter. Mark on the map where some foods grew.
-  - Note: Today lorries, trains and planes carry food from one place to another, and fridges and cold stores keep it fresh. Long ago, food had to be eaten where and when it grew, or dried, salted or pickled to keep.
-  - Check: Watermelon, cucumber and tender coconut are summer foods. What do they have in common that helps on a hot day? → **They are full of water**
-  - Think: Why can we buy some foods in every season now, but people long ago could not?
+  *Parent does:* At home, make a table with three columns and mark the places on a map of India.  
+  *Parent says:* Where did all these come from?  
+  *Child mode:* At home, draw a table with three columns: summer, monsoon and winter. Write each food in its column. Then take a map of India and mark the places you heard about, with the name of the food next to each.
+  - Tried it? See why: Lorries and trains bring food from places where it's ripe, and cold stores keep some of it for months. Before there were any, people ate what was ripe nearby, and dried, salted or pickled some of it for later.
+  - Check: Watermelon, cucumber and tender coconut are mostly water. Why is that useful on a hot day? → **They put back some of the water we lose when we sweat**
+  - Think: You can buy some foods all year round now. How is that possible?
 ### a6 · The Travelling Masala Box: a family recipe (25 min)
-- **record:** The first page of a family cookbook: the dish, who taught it, the ingredients, and a small mark beside each ingredient showing where in the world it first came from.
+- **record:** The first page of a family cookbook: the name of the dish, who taught it, what goes into it, and a mark for where each thing first grew.
 - **s1 (10 min)**  
-  *Parent does:* Your child asks an elder: What is the dish called? Who taught you? What goes into it? When was it made?  
-  *Parent says:* Every family has dishes that have been cooked for many years. Let's ask about one, and write it down so it is never lost.  
-  *Child mode:* Ask an older relative or neighbour about a dish they loved as a child. What goes in it? Who taught them? Write it down.
+  *Parent does:* Your child asks an elder: What is the dish called? Who taught it to you? What goes into it? When did you eat it?  
+  *Parent says:* Somebody in our family, or next door, knows a dish that nobody has written down.  
+  *Child mode:* Ask an older person, such as a grandparent or a neighbour, about a dish they loved when they were your age. What is it called? Who made it? What goes into it? When did they eat it? Write down everything that goes into it, one below the other.
 - **s2 (10 min)**  
-  *Parent does:* 1. Read the ingredient list together. 2. For each one, decide: did it first grow in India, or did it come from far away? 3. Mark it with a small symbol.  
-  *Parent says:* Some of these foods have always grown in India. Some came on ships from the other side of the world. Let's find out which.  
-  *Child mode:* Look at each ingredient. Did it first grow in India, or far away? Mark it.
-  - Note: First grew in or near India: black pepper, cardamom, haldi, ginger, mango, moong and urad dal. Rice was farmed very early in both India and China. From the Americas, about 500 years ago: chilli, potato, tomato, peanut, maize and cashew. From Africa long ago: ragi, and probably bhindi. From West Asia: wheat and barley.
-  - Check: Which of these did NOT grow in India 600 years ago? → **Chilli**
+  *Parent does:* Read the list together. Your child guesses for each ingredient: first grown in or near India, or far away. Then open the note and check.  
+  *Parent says:* All of these are in our kitchen now. But where did each one grow first?  
+  *Child mode:* Look at your list. For each thing, guess where people first grew it: in or near India, or far away in another part of the world? Draw a small house next to it for India, and a small ship for far away. When you've guessed all of them, open "Tried it? See why" and check.
+  - Tried it? See why: First grown in or near India: black pepper, cardamom, ginger, haldi, mango, brinjal, moong, urad and toor. Rice was grown very early in both India and China. From the Americas, in the last 500 years or so: chilli, potato, tomato, peanut, maize and cashew. From Africa, thousands of years ago: ragi, jowar and bajra. From West Asia: wheat, barley and chana.
+  - Check: Six hundred years ago, which of these could nobody in India have cooked with? → **Chilli**
 - **s3 (5 min)**  
-  *Parent does:* Look at how many ingredients came from far away.  
-  *Parent says:* How many of the dish's ingredients travelled across the world to reach this kitchen?  
-  *Child mode:* Count the ingredients from far away. Are you surprised?
-  - Note: There is no single right answer. Chilli has been grown in India for about 500 years, and families in every region have made it part of their own cooking.
-  - Think: If a dish uses chilli from the Americas, is it still an Indian dish? What makes a food belong to a place?
+  *Parent does:* Count the ingredients with a ship, and talk about it.  
+  *Parent says:* How many came from far away?  
+  *Child mode:* Count the things with a ship next to them. How many of them first grew far away? Is the dish still from here, if some of its ingredients came from the other side of the world?
+  - Note: There's no right answer. Chilli has been grown in India for about 500 years, and by now every region has its own ways of cooking with it.
+  - Think: What makes a dish belong to a place?
 
 ## Projects
 ### p1 · The Windowsill Farm: greens grown in light and in the dark (60 min, 10 days)
-- **safety:** Wash the greens before eating, and eat only the ones from the sunny tray that look fresh and green.
+- **safety:** Wash your hands after touching soil. A grown-up cuts with sharp scissors. Wash the greens well and cook them before you eat them, because soil and sprouting seeds can have germs. Don't eat them if they smell bad or there is mould.
 - **record:** A table of heights for both trays on days 5, 7 and 10, and a colour note for each. A drawing or photo of one seedling from each tray.
-- **schedule:** day 1: Fill two trays with soil. Sow the same number of seeds in each. Put one on a sunny windowsill and one in a dark cupboard. (15 min); day 3: Water both trays the same. Count the seedlings in each tray. (5 min); day 5: Water both. Measure the tallest seedling in each tray. Note the colour. (5 min); day 7: Water both. Measure again. Draw one seedling from each tray. (5 min); day 10: Measure and compare. Harvest the sunny tray's greens with scissors and add them to a meal. Say what you think, what you saw and why. (30 min)
+- **schedule:** day 1: Fill two trays with soil and sow the same amount of seeds in each. Put one on a sunny windowsill and one in a dark cupboard. (15 min); day 3: Give both the same water. Count the seedlings in each. (5 min); day 5: Water both. Measure the tallest seedling in each tray and write down the colour. (5 min); day 7: Water both. Measure again and draw one seedling from each. (5 min); day 10: Measure for the last time and compare. Cut the greens from the sunny tray, wash them and cook them in a meal. (30 min)
 - **s1 (15 min)**  
-  *Parent does:* 1. Fill both trays with 3 cm of soil. 2. Sprinkle the same amount of seeds on each, about one tablespoon. 3. Cover with a thin layer of soil and water gently. 4. Put tray A on a sunny windowsill. 5. Put tray B in a dark cupboard.  
-  *Parent says:* We will grow our own food. Both trays get the same seeds, soil and water. Only one thing is different: light.  
-  *Child mode:* Fill two trays with soil. Sow the same seeds in each. One goes in the sun. One goes in a dark cupboard.
-- **s2 (5 min)**  
-  *Parent does:* Water both trays with the same amount. Count the seedlings.  
-  *Parent says:* Same water for both trays. Have the seeds sprouted?  
-  *Child mode:* Give both trays the same water. Count the seedlings in each.
-  - Ask: Did the seeds in the dark sprout too? (good: Yes, because seeds use their own packed food to start.; Yes, they don't need light to sprout.)
+  *Parent does:* 1. Fill both trays with soil, 3 cm deep. 2. Sprinkle 1 tablespoon of seeds on each. 3. Cover them with a thin layer of soil and water gently. 4. Put tray A on a sunny windowsill and tray B in a dark cupboard.  
+  *Parent says:* Both trays get the same seeds, the same soil and the same water. What's the one thing that's different?  
+  *Child mode:* Fill two trays with soil, about as deep as two of your fingers are wide (3 centimetres). Sprinkle 1 tablespoon of methi or moong seeds on each, and cover them with a little soil. Give both the same amount of water. Put a label A on one and put it on a sunny windowsill. Put a label B on the other and put it in a dark cupboard, and close the door. Guess: will anything grow in B?
+  - Note: Water the soil a little every day if it feels dry, always the same amount in both trays. Open the cupboard only for that.
   - Wait: Come back on day 3.
+- **s2 (5 min)**  
+  *Parent does:* Give both trays the same water. Count the seedlings in each, or count in one corner if there are too many.  
+  *Parent says:* What has happened in each tray?  
+  *Child mode:* On day 3, give both trays 4 tablespoons of water. Then count the young plants in each tray. If there are too many, count the ones in one corner, as big as your palm, in both trays. Is there anyone growing in the dark?
+  - Tried it? See why: Seeds can start in the dark, because the food they need is packed inside them. That's how it is under the soil, too. So at first there may be no difference between the trays.
+  - Wait: Come back on day 5.
 - **s3 (10 min)**  
-  *Parent does:* On days 5 and 7, water both trays and measure the tallest seedling in each. Note the colour.  
-  *Parent says:* Let's measure. And look at the colours. Are they the same green?  
-  *Child mode:* Measure the tallest seedling in each tray with a ruler. Write the heights and the colours in the table.
-  - Note: Usually the dark tray grows taller at first, but pale yellow and thin. The seedlings stretch, searching for light, using up their seed food. The sunny tray grows shorter, sturdy and green, because those seedlings are making new food from light.
-  - Check: The seedlings in the dark cupboard are tall, thin and pale yellow. Why? → **They are using up their seed's food, stretching to find light**
-  - Wait: Come back on day 5, then day 7.
+  *Parent does:* On day 5 and day 7, give both the same water, measure the tallest seedling in each and write down its colour.  
+  *Parent says:* Look at the colour as well as the height.  
+  *Child mode:* On day 5, and again on day 7, give both trays the same water. Put your ruler on the soil and measure the tallest young plant in each tray, in centimetres. Write down the two heights, and the colour of the leaves in each tray.
+  - Tried it? See why: Plants in the dark put nearly everything into growing tall, because that's how a young plant under the soil gets up to the light. But they're only using the food from the seed, and without light they can't make more, or make the green stuff that catches light. So they stay pale, and after some time they die.
+  - Note: Usually the plants in the dark are taller, but thin, pale yellow and floppy. The ones on the windowsill are shorter, stronger and green. Many children expect the tall ones to be the healthy ones, so ask which ones they think are doing better, and why.
+  - Check: Suppose the young plants in the dark are tall, thin and pale yellow. Both trays got the same water. What are they living on? → **The food that was stored in their seeds**
+  - Wait: Do this on day 5 and again on day 7. Then come back on day 10.
 - **s4 (20 min) · grown-up needed**  
-  *Parent does:* 1. On day 10, measure both trays and compare. 2. Snip the sunny greens with scissors. 3. Wash them and add them to dal, a poriyal or a salad.  
-  *Parent says:* The sunny tray turned light into food we can eat. Let's harvest it.  
-  *Child mode:* Measure both trays. Snip the sunny greens. Wash them. Add them to your dinner!
+  *Parent does:* 1. Measure both trays for the last time. 2. Cut the greens from the sunny tray just above the soil. 3. Wash them well and cook them in dal or a sabzi.  
+  *Parent says:* Now we can eat what the sunlight helped to make.  
+  *Child mode:* On day 10, measure both trays for the last time and write it down. Then cut the greens in the sunny tray with scissors, just above the soil. Wash them well. A grown-up cooks them with you, in a dal or a sabzi. Put tray B in the light for a few days now and see what happens.
 - **s5 (10 min)**  
-  *Parent does:* Ask your child to say or write three short sentences. First, what I think. Second, what I saw. Third, why I think it happened.  
-  *Parent says:* Which tray made food? What did you see? Why do you think so?  
-  *Child mode:* Tell what you saw, and why you think it happened.
-  - Note: A good answer sounds like this. What I think: plants need light to make food. What I saw: the dark seedlings grew tall but pale and floppy, and the sunny ones were green and strong. Why: in the dark, the seedlings only used up the food stored in their seeds. In the sun, the leaves made new food from light, air and water.
+  *Parent does:* Your child says or writes three things: what they think now, what they saw, and why.  
+  *Parent says:* What does light do for a plant?  
+  *Child mode:* Say or write three things. First, what do plants need light for? Second, what did you see in the two trays that tells you so? Third, why do you think it happened?
+  - Note: A good answer could be: "Plants need light to make food. The ones in the dark became tall but pale and floppy, and the ones in the sun were green and strong. In the dark they only had the food from their seeds."
 
 ## Challenges
 ### c1 · The Seed Safe (30 min)
-- **problem:** Farmers must keep seeds safe for months, until the next sowing season. Damp makes seeds sprout or go mouldy. Insects eat them. Design a seed safe that keeps 50 moong seeds dry and whole for one week, in the dampest place in your home.
-- **your turn:** Now invent your own seed safe. Plan it, build it, and test it beside the open plate for a week. Count how many seeds stayed dry and whole.
-- **constraints:** No fridge.; Use only things you can find at home.; It must stay in the bathroom or another damp place for one week.
-- **general:** Dry the seeds well first, on a plate in a sunny window. Dry seeds stay dormant.; Use an airtight steel dabba or glass jar with a tight lid, so damp air cannot get in.; Keep it off the floor, away from water.
-- **creative:** Many Indian farmers mix dried neem leaves into stored grain and dal. Neem helps keep insects away.; Some families keep a few dried red chillies in the rice tin for the same reason.; In parts of India, seeds were stored in clay pots sealed with cow dung and mud, or mixed with wood ash.
+- **problem:** After the harvest, farmers keep some seeds for the next sowing, and they have to wait for months. If the seeds get damp, they sprout too early or go mouldy. Can you build something that keeps 50 moong seeds dry and whole for one week, in the dampest place in your home?
+- **your turn:** Now make up one of your own. Plan it, build it, and see after a week how many of your 50 seeds are still dry and whole.
+- **constraints:** You can't use the fridge.; Use only things that you find at home.; Your seed safe has to stay in the bathroom, or another damp place, for the whole week.
+- **general:** Dry the seeds first, on a plate at a sunny window for a day, because water can hide inside them.; Use a steel dabba or a glass jar with a tight lid, so that damp air can't get in.; Keep it up on a shelf and not on the wet floor.
+- **creative:** Many farmers in India put dried neem leaves between the seeds, to keep insects away.; Put a little cloth bag of very dry rice in the jar with the seeds. The dry rice takes up some of the damp.; In some villages seeds are kept in clay pots that are closed with mud and cow dung, or mixed with ash from the fire.
 - **s1 (5 min)**  
-  *Parent does:* Explain the problem. Put 50 seeds on an open plate in the bathroom as the comparison.  
-  *Parent says:* In the story A Field in Every Packet, the seeds were the most precious thing in the city. Farmers have the same job every year. Can we keep seeds safe from damp?  
-  *Child mode:* Seeds must stay dry and safe until sowing time. Put 50 seeds on an open plate in the bathroom. That is the comparison.
+  *Parent does:* Explain the problem. Put 50 dry seeds on an open plate in the bathroom.  
+  *Parent says:* Farmers have to keep seeds safe until the next rains. What could go wrong with them in all that time?  
+  *Know this first:* A dry seed is alive, but resting. If a seed gets enough water, the baby plant inside starts to grow, and then it can't be stored any more.  
+  *Child mode:* Count 50 dry moong seeds onto an open plate and put it in the bathroom, out of everyone's way. Nothing protects these seeds. In a week you'll compare them with the seeds in your own seed safe, and then you'll know if it really helped.
 - **s2 (5 min)**  
-  *Parent does:* Together, list three ways to keep seeds dry. Choose the two best to build.  
-  *Parent says:* Before we build, let's think like engineers. What are three ways to keep seeds dry?  
-  *Child mode:* Think of three ways to keep seeds dry. Say them, or sketch them.
+  *Parent does:* Your child thinks of three ways to keep water away from the seeds, and chooses the best one or two.  
+  *Parent says:* How could the damp get in? And how could you stop it?  
+  *Child mode:* Think about how the damp could get to the seeds: from the air, from the floor, from splashes. Now draw or say three different ways to stop it. Choose the one or two that you think are best.
+  - Note: Let your child think first. The ideas on the other pages are for later, to compare with.
 - **s3 (12 min)**  
-  *Parent does:* 1. Build one or two designs. 2. Put 50 seeds in each. 3. Place them in the damp place next to the open plate. 4. Each day, sprinkle a few drops of water on the open plate and outside each seed safe.  
-  *Parent says:* Let's build our two best ideas and put them in the same damp place as the open plate.  
-  *Child mode:* Build your two best ideas. Put 50 seeds in each. Put them next to the open plate.
+  *Parent does:* 1. Build one or two seed safes. 2. Put 50 seeds in each. 3. Put them beside the open plate. 4. Every day, sprinkle a few drops of water on the seeds on the open plate and the same number on the outside of each seed safe.  
+  *Parent says:* Every day we'll sprinkle a little water on all of them, as if it was raining.  
+  *Child mode:* Build your seed safe and put 50 dry seeds inside. Put it in the bathroom, next to the open plate. Once a day, sprinkle 10 drops of water on the open plate and 10 drops on the outside of your seed safe. Leave them for a week, and don't open it.
   - Wait: Leave them for one week.
 - **s4 (8 min)**  
-  *Parent does:* After a week, open each one. Count the seeds that sprouted, went mouldy, or stayed dry and whole.  
-  *Parent says:* Let's count. Which seed safe kept the most seeds dry and whole?  
-  *Child mode:* Open each seed safe. Count the dry, whole seeds. Which design won?
-  - Note: If the open seeds look the same after a week, press them: damp seeds feel softer and may smell musty. A safe that lets damp in will show it. As for the Think question, dry seeds stay dormant, so they do not sprout or go mouldy. Cold slows down the slow ageing that even a dry seed goes through. So the seeds stay alive for many years.
-  - Check: Why do damp seeds start to sprout in a store? → **Water starts the baby plant inside growing**
-  - Think: Seed banks keep seeds very dry and very cold, deep inside a frozen mountain. Why both?
+  *Parent does:* After a week, open each one and count the seeds that are dry and whole.  
+  *Parent says:* How many of the 50 are still dry and whole?  
+  *Child mode:* After one week, open your seed safe. Put the seeds in three groups: dry and whole, sprouted, and soft or mouldy. Count each group, and do the same for the open plate. How many of the 50 did your seed safe keep dry? Throw the mouldy ones away without smelling them, and wash your hands.
+  - Tried it? See why: Kept dry, the seeds don't sprout, and mould can't grow on them. Cold helps in another way. Even a resting seed gets older, and in the cold that happens much more slowly, so the seeds stay alive for more years.
+  - Note: If the seeds on the open plate look the same as before, press one. Damp seeds are a little softer, and may smell musty.
+  - Check: Why do damp seeds begin to sprout in a store, before the farmer wants them to? → **Water starts the baby plant inside growing**
+  - Think: A seed bank keeps its seeds very dry and also very cold. Why would they want both?
 ### c2 · Dinner on Mars (25 min)
-- **problem:** Four astronauts will live on Mars for two years. Mars has no farms, no cows, no sea, and sunlight less than half as strong as on Earth. Plan where every food on their menu will come from.
-- **your turn:** Now design your own Mars menu. For each food, lay out its whole chain on paper slips, from where its energy starts to the astronaut's plate. Or draw it.
-- **constraints:** A rocket can carry only a small amount of food, because every kilogram costs a lot to send.; The food must give energy and help build bodies.; You must plan at least one breakfast, lunch and dinner.
-- **general:** Carry dried food that keeps for a long time, like grains, dals and dried fruit.; Grow quick plants under lamps in a greenhouse, like lettuce, methi and potatoes.; Recycle water carefully, because there are no rivers.
-- **creative:** Grow algae in tanks of water under lamps. Algae grow fast and make food from light.; Use microbes that make food from chemicals, like the microbes at deep-sea vents.; Ferment food with microbes to make it last longer, like curd and pickles.
+- **problem:** Four astronauts are going to live on Mars for two years. Nothing that we know of lives there. There's no soil with rotting leaves in it, no sea and no air that we can breathe, and the sunlight is less than half as strong as here. Plan what they'll eat, and where each food will come from.
+- **your turn:** Now plan your own menu. For each food, lay out its whole food chain on paper slips, from where the energy comes from to the plate. You can draw it, too.
+- **constraints:** The rocket can carry only a little food, because every kilogram costs a lot to send.; The food must give energy, and also what the body needs to build itself.; Plan at least one breakfast, one lunch and one dinner.
+- **general:** Carry dry food that keeps for a long time and doesn't weigh much, such as grains, dals and dried fruit.; Grow plants that are ready quickly, such as lettuce and methi, in a closed room with lamps.; Clean all the used water and use it again.
+- **creative:** Grow algae in tanks of water under lamps. They grow fast.; Use microbes who can make food using chemicals, as they do at the vents in the deep sea.; Take some curd bacteria or yeast along, and ferment some of the food.
 - **s1 (5 min)**  
-  *Parent does:* Read the problem together. List what Mars does not have.  
-  *Parent says:* On Earth, our food comes from fields, animals, the sea and the Sun. What does Mars not have?  
-  *Child mode:* Mars has no farms, no cows and no sea. The sunlight is weaker than on Earth. What can the astronauts eat?
+  *Parent does:* Read the problem together. Make a list of what we use to get food on Earth, and cross out what Mars doesn't have.  
+  *Parent says:* What do we have here, that they won't have on Mars?  
+  *Child mode:* Four astronauts will live on Mars for two years. Write a list of everything that helps to make your food on Earth, such as rain, soil, bees and sunlight. Now cross out whatever Mars doesn't have. There is some sunlight on Mars, but it's less than half as strong as here. What is left?
 - **s2 (10 min)**  
-  *Parent does:* Plan breakfast, lunch and dinner. For each food, write where it comes from.  
-  *Parent says:* Where will each food come from? And where does its energy start?  
-  *Child mode:* Plan three meals. For each food: carry it, grow it, or make it?
-  - Note: Here is a real space fact. In 2015, astronauts on the International Space Station ate red lettuce. They had grown the lettuce on board, under special lamps. Plants on Mars would need lamps, warmth and water, because Mars is very cold and its soil has harmful salts.
-  - Check: Astronauts grow lettuce under lamps in a space station. Where does the lettuce's energy come from? → **The electric light from the lamps**
+  *Parent does:* Your child plans breakfast, lunch and dinner, and writes carry, grow or make next to each food.  
+  *Parent says:* Will they take it with them, grow it there, or make it there?  
+  *Know this first:* Green plants need light, water, warmth and carbon dioxide to make food. The air on Mars is almost all carbon dioxide, but there's very little of it, and it's very cold outside.  
+  *Child mode:* Plan a breakfast, a lunch and a dinner. Next to each food, write how the astronauts get it. Carry means that they bring it in the rocket. Grow means that they grow it on Mars, in a closed room. Make means that they make it from something else, such as curd from milk powder.
+  - Note: In 2015 astronauts on the International Space Station ate red lettuce that they had grown there under lamps. On Mars the soil has harmful salts in it, so plants would need clean soil, or water with minerals.
+  - Check: On the space station, lettuce plants grow under electric lamps. Where do they get the energy to make their food? → **From the light of the lamps**
 - **s3 (7 min)**  
-  *Parent does:* Read the usual and creative ideas. Improve your menu.  
-  *Parent says:* Here is what space engineers usually suggest, and some wilder ideas. Can you improve your plan?  
-  *Child mode:* Look at the usual ideas and the creative ones. Can you make your menu better?
+  *Parent does:* Read the usual ideas and the unusual ideas together. Your child chooses what to change in the menu.  
+  *Parent says:* Some other people have thought about this too. Do you want to use any of their ideas?  
+  *Child mode:* Now read the other ideas on this challenge. Is there one that makes your menu better? Look at your plan again. Is there too much to carry? Is there something for energy, and something to build the body, such as dal? Change what you want to change.
 - **s4 (3 min)**  
-  *Parent does:* Your child presents the menu.  
-  *Parent says:* Tell me your menu. Where does each food's energy start?  
-  *Child mode:* Read out your menu to your grown-up.
+  *Parent does:* Your child presents the menu, and you ask questions like an astronaut.  
+  *Parent says:* I'm going to be one of the astronauts. What will I eat?  
+  *Child mode:* Read your menu to your family. For each food, say where its energy comes from first: the Sun, a lamp, or something else. Let them ask you questions.
   - Note: The astronauts would have to do every job themselves, such as growing, cooking and recycling, or machines would have to do them.
-  - Think: On Earth, many people bring your food to you. On Mars, who would do all those jobs?
+  - Think: On Earth, many people work so that you can eat. Who will do all those jobs on Mars?
 
 ## Worksheets
 ### Food Detective (core) (core, 16 questions)
-1. (write) Pick one food you ate today. Trace it back, one step at a time, until you reach the Sun. Write each step.  
-   **Answer:** For example: my idli was made from rice and urad dal batter. The rice and urad dal are seeds from plants in a field. The plants made their food using sunlight. So: idli, batter, rice and urad dal, plants, Sun.. *Why:* A strong answer goes step by step, with no jumps, and ends with a plant using sunlight. If the food is from an animal, the answer goes one step further, to what the animal ate.
-2. (sort) Sort these foods onto four plates. Where did each one come from?  
-   **Answer:** rice → Plant; mango → Plant; egg → Animal; fish → Animal; mushroom → Fungi and microbes; baker's yeast → Fungi and microbes; salt → Non-living Earth; water → Non-living Earth. *Why:* Rice and mango grow on plants. Eggs come from hens, and fish are animals. Mushrooms and yeast are fungi. Salt and water were never alive. Only the last plate holds things that were never alive.
-3. (match) Match each food to the part of the plant we eat.  
-   **Answer:** radish → root; sugarcane → stem; methi → leaf; banana flower (vazhaipoo) → flower; guava → fruit; moong → seed. *Why:* A radish is a root. Sugarcane is a stem. Methi is a leaf. Vazhaipoo is the flower of the banana plant. A guava is a fruit. Moong is a seed.
-4. (write) Someone says, "Paneer comes from a cow, not from a plant. So paneer has nothing to do with plants." What have they missed?  
-   **Answer:** They have missed the step before the cow. The cow made the milk from the grass and fodder she ate. Grass is a plant that grew using sunlight. So paneer is plant food that passed through a cow.. *Why:* A strong answer goes one step further back than the animal, to what the animal ate.
+1. (write) Choose one food you ate today. Go back one step at a time, and write each step, until you can't go back any further.  
+   **Answer:** For example: my idli was made from batter. The batter was made from rice and urad dal. They are the seeds of plants. The plants made their food using sunlight.. *Why:* A strong answer leaves no step out, and ends with somebody who makes their own food. If the food came from an animal, it also says what the animal ate.
+2. (sort) Where did each of these foods come from? Put each one on the right plate.  
+   **Answer:** rice → Plant; mango → Plant; egg → Animal; fish → Animal; mushroom → Fungi and microbes; baker's yeast → Fungi and microbes; salt → Non-living Earth; water → Non-living Earth. *Why:* Rice and mango grew on plants. An egg comes from a hen, and a fish is an animal. Mushrooms and yeast are fungi. Salt and water were never alive.
+3. (match) Which part of the plant do we eat? Match each food to its part.  
+   **Answer:** radish → root; sugarcane → stem; methi → leaf; banana flower (vazhaipoo) → flower; guava → fruit; moong → seed. *Why:* A radish grew down into the soil, so it's a root. We chew the stem of sugarcane and cook the leaves of methi. Vazhaipoo is the flower of the banana plant. Guava has seeds inside, so it's a fruit, and each moong is a seed.
+4. (write) Someone says: "Paneer comes from a cow, so it has nothing to do with plants." What have they forgotten?  
+   **Answer:** They have forgotten what the cow ate. She made the milk from grass and fodder, and those are plants.. *Why:* A strong answer goes one step further back, from the cow to the grass.
 5. (truefalse) A mushroom is a kind of plant.  
-   **Answer:** False. *Why:* False. A mushroom is a fungus. Fungi have no green leaves and do not make food from sunlight. They feed on dead wood and leaves. Fungi are a separate kind of living being.
+   **Answer:** False. *Why:* Mushrooms are fungi. They have no green leaves and can't make food from sunlight. They feed on things like dead wood and leaves.
 6. (mcq) In the Milk to Curd test, which katori set into thick curd by morning?  
    Options: Milk with nothing added, kept warm / Milk with curd added, kept in the fridge / Milk with curd added, kept warm  
-   **Answer:** Milk with curd added, kept warm. *Why:* The curd bacteria need to be added, and they need warmth to work. If you picked 'nothing added', you may think milk sets by itself. If you picked 'the fridge', remember that cold slows the bacteria down.
-7. (write) Mushrooms grow on a damp, dead log in a shady corner. A tulsi plant kept in a dark cupboard turns pale and weak. Why can the mushrooms grow in the dark when the tulsi cannot?  
-   **Answer:** The tulsi is a plant and makes her food from air and water using sunlight, so in the dark she cannot make new food. Mushrooms are fungi. They do not make food from light. They feed on the dead wood of the log, so they can grow in the dark.. *Why:* A strong answer says how each one gets food: the plant makes food with light, the fungus takes food from dead things.
+   **Answer:** Milk with curd added, kept warm. *Why:* The milk needs bacteria from the old curd, and the bacteria need to be warm. The milk with nothing added had none from the old curd. In the fridge they were there, but it was too cold for them to do much.
+7. (write) Mushrooms can grow on a dead log in a very dark corner. But if you keep a tulsi plant in a dark cupboard, the leaves turn pale and the plant gets weak. Why?  
+   **Answer:** Tulsi is a green plant and needs light to make food. In the dark there's no energy for that. Mushrooms don't make food from light. They feed on the dead wood, and they can do that in the dark.. *Why:* A strong answer says how each of them gets food.
 8. (fill) Milk turns into curd because of tiny living beings called ____.  
-   **Answer:** ['bacteria', 'microbes']. *Why:* Bacteria from a spoon of old curd feed on the sugar in warm milk. They make an acid that turns the milk thick and sour.
-9. (order) Put this food chain in order, starting from the beginning.  
-   **Answer:** ['Sun', 'grass', 'cow', 'milk', 'curd']. *Why:* The Sun gives grass the energy to make food. The cow eats the grass. The cow makes milk. Bacteria turn the milk into curd.
+   **Answer:** ['bacteria', 'microbes']. *Why:* They come from the spoon of old curd. They feed on the sugar in the milk and make an acid, which makes the milk sour and thick.
+9. (order) Put this food chain in order. Begin with where the energy comes from.  
+   **Answer:** ['Sun', 'grass', 'cow', 'milk', 'curd']. *Why:* Grass plants make food using sunlight. The cow eats the grass and makes milk, and bacteria turn the milk into curd.
 10. (sort) Sort these into grains, which are seeds of grass plants, and pulses, which are seeds of bean and pea plants.  
-   **Answer:** rice → Grains; moong → Pulses; wheat → Grains; chana → Pulses; ragi → Grains; rajma → Pulses. *Why:* Rice, wheat and ragi are seeds of grass plants, called grains. Moong, chana and rajma are seeds of bean and pea plants, called pulses. Both are seeds.
+   **Answer:** rice → Grains; moong → Pulses; wheat → Grains; chana → Pulses; ragi → Grains; rajma → Pulses. *Why:* Rice, wheat and ragi are seeds of plants from the grass family. Moong, chana and rajma are seeds of bean and pea plants.
 11. (truefalse) When we eat dal, we are eating seeds.  
-   **Answer:** True. *Why:* True. Dals are the dried seeds of pulse plants. Soak whole moong and they will sprout a root.
-12. (draw) Draw a soaked chana seed split open. Label the baby plant and the food store.  
-   **Answer:** A split seed with a small curled baby plant at one edge, and the two big halves labelled 'food store'.. *Why:* A seed holds a baby plant and a store of food. The big halves hold the food the baby plant uses when they start to grow.
-13. (match) Match each food to the living thing that helped make it.  
-   **Answer:** honey → honeybee; curd → bacteria; egg → hen; paneer → cow or buffalo; bread → yeast. *Why:* Bees make honey from nectar. Bacteria turn milk into curd. A hen lays an egg. Paneer is made from the milk of a cow or buffalo. Yeast makes bread rise.
+   **Answer:** True. *Why:* Dals are seeds of plants like moong, toor and masoor. If you soak whole moong, you can see them sprout.
+12. (draw) Draw a soaked chana that has been opened into its two halves. Write "baby plant" and "food store" in the right places.  
+   **Answer:** Two fat halves with "food store" written on them, and something small and curled at the edge with "baby plant" next to it.. *Why:* The baby plant is tiny, and sits at the edge where the two halves were joined. The halves are the food.
+13. (match) Who helped to make each food? Match them.  
+   **Answer:** honey → honeybee; curd → bacteria; egg → hen; paneer → cow or buffalo; bread → yeast. *Why:* Bees make honey from nectar. Bacteria turn milk into curd. Hens lay eggs. Paneer is made from the milk of a cow or a buffalo. Yeast makes the bubbles in bread.
 14. (truefalse) A hen is an animal, so an egg has nothing to do with plants.  
-   **Answer:** False. *Why:* False. A hen eats grain and other plant food, and makes the egg from that food. So an egg is plant food that has passed through an animal.
-15. (truefalse) A friend's family eats very different food from ours, so their food must be wrong.  
-   **Answer:** False. *Why:* Different places, seasons and family traditions give different food. A different dinner is not a wrong one.
-16. (mcq) Which of these food chains is the longest?  
+   **Answer:** False. *Why:* The hen made the egg from what she ate, and much of that was grain, which comes from plants.
+15. (truefalse) My friend's family eats very different food from mine, so their food must be wrong.  
+   **Answer:** False. *Why:* Families cook with what grows near them, with what they learnt from their elders, and with what they like. There isn't one right dinner.
+16. (mcq) Which of these food chains has the most steps?  
    Options: Sun, rice plant, rice / Sun, sugarcane, jaggery / Sun, algae, small fish, big fish, fish curry / Sun, mango tree, mango  
-   **Answer:** Sun, algae, small fish, big fish, fish curry. *Why:* The fish curry chain has five links. Each of the others has only three. Every extra animal in a chain adds one more link.
+   **Answer:** Sun, algae, small fish, big fish, fish curry. *Why:* The fish curry chain has five steps, and the others have three. There are two animals in it, so it gets longer.
 ### Food Journeys (stretch) (stretch, 18 questions)
-1. (match) Each masala comes from one part of a plant. Match each masala to that part.  
-   **Answer:** jeera → seed; cinnamon → bark; haldi → underground stem; clove → flower bud; curry leaves → leaf; black pepper → fruit. *Why:* Jeera is a seed. Cinnamon is bark, the outside of a tree's stem. Haldi is an underground stem. A clove is a dried flower bud. Curry leaves are leaves. Each peppercorn is a small dried fruit.
-2. (match) Match each cooking oil to what gives the oil.  
-   **Answer:** mustard oil → mustard seeds; groundnut oil → peanuts; til oil → sesame seeds; coconut oil → white flesh of the coconut. *Why:* Plants pack oil into their seeds as food for their babies, and people press the oil out. Peanuts and sesame are seeds. Coconut oil comes from the white flesh inside the coconut.
-3. (mcq) A botanist is a scientist who studies plants. To a botanist, which of these is a fruit?  
+1. (match) Each of these comes from one part of a plant. Match them.  
+   **Answer:** jeera → seed; cinnamon → bark; haldi → underground stem; clove → flower bud; curry leaves → leaf; black pepper → fruit. *Why:* Jeera is a seed. Cinnamon is the bark of a tree. Haldi is a stem that grew under the ground. A clove is a flower bud, picked before it opened. Curry leaves are leaves, and a peppercorn is a whole small fruit that was dried.
+2. (match) What is each oil pressed from? Match them.  
+   **Answer:** mustard oil → mustard seeds; groundnut oil → peanuts; til oil → sesame seeds; coconut oil → white flesh of the coconut. *Why:* Plants store oil in their seeds as food for the baby plant. Mustard seeds, peanuts and sesame are all seeds. The white part inside a coconut is the food store of a very big seed.
+3. (mcq) A botanist is a scientist who studies plants. Which of these would a botanist call a fruit?  
    Options: Potato / Radish / Bhindi / Keerai  
-   **Answer:** Bhindi. *Why:* Botanists call any part that grows from a flower and holds seeds a fruit. Bhindi is full of seeds, so it is a fruit, even though a cook calls it a vegetable. Potato is a stem, radish is a root and keerai is leaves.
-4. (order) Put the steps of making curd at home in order.  
-   **Answer:** ['Let boiled milk cool until it is just warm', 'Stir in a spoon of old curd', 'Keep the katori in a warm place overnight', 'Bacteria feed on the milk, and the milk turns thick and sour']. *Why:* Hot milk would kill the bacteria, so the milk cools first. The old curd brings the bacteria. Warmth lets them work overnight, and they turn the milk into curd.
+   **Answer:** Bhindi. *Why:* Bhindi grew from a flower and is full of seeds, so to a botanist it's a fruit. A potato is a stem, a radish is a root, and keerai is leaves.
+4. (order) How do you make curd at home? Put the steps in order.  
+   **Answer:** ['Let boiled milk cool until it is just warm', 'Stir in a spoon of old curd', 'Keep the katori in a warm place overnight', 'Bacteria feed on the milk, and the milk turns thick and sour']. *Why:* If the milk is too hot, the bacteria die, so you have to wait first. The old curd brings the bacteria, and they need warmth and time to do their work.
 5. (mcq) In the iodine test, which food turned blue-black?  
    Options: Paneer / Salt / Sugar / Cooked rice  
-   **Answer:** Cooked rice. *Why:* Rice is a seed, full of the starch the plant packed for their baby. Iodine turns blue-black on starch. Paneer comes from milk and salt from the Earth. Sugar is easy to get wrong: sugar comes from a plant, but sugar is a different kind of food from starch.
+   **Answer:** Cooked rice. *Why:* Rice is a seed, and plants store starch in their seeds. Paneer is made from milk, and salt was never alive. Sugar does come from a plant, but it isn't starch.
 6. (truefalse) Animals store their food as starch, just like plants.  
-   **Answer:** False. *Why:* False. Starch is how plants store food. That is why paneer did not turn blue-black in the iodine test. Animals store food mostly as fat, and a little as glycogen, a starch-like store in the liver and muscles.
-7. (fill) Making food with the help of microbes, like curd and idli batter, is called ____.  
-   **Answer:** ['fermentation']. *Why:* In fermentation, microbes feed on a food and slowly change it. The food often turns sour, bubbly or thick.
-8. (write) In a warm Chennai kitchen, idli batter rises overnight. In a cold Delhi winter, the batter often stays flat unless it is kept somewhere warm. Curd also sets in warm milk but stays runny in the fridge. Use what you know about curd to explain why the batter stays flat in the cold.  
-   **Answer:** Idli batter rises because microbes in it feed and make gas. Curd bacteria work only when the milk is warm, and milk in the fridge stays runny. So in a cold kitchen the batter microbes work very slowly, and the batter stays flat.. *Why:* A strong answer links the two: both are microbes at work, and both need warmth.
+   **Answer:** False. *Why:* Plants store starch. Animals store most of their extra food as fat. They also keep a little of something like starch, called glycogen, in the liver and the muscles.
+7. (fill) When microbes change a food, as they do in curd and idli batter, we call it ____.  
+   **Answer:** ['fermentation']. *Why:* The microbes feed on the food and change it while they do. It may get sour, bubbly or thick.
+8. (write) In a warm kitchen in Chennai, idli batter rises overnight. In a cold kitchen in Delhi in January, it often stays flat. Use what you know about curd to explain why.  
+   **Answer:** The batter rises because microbes in it feed and make gas. Curd bacteria work only slowly in the fridge, because it's cold. So the microbes in the batter must be slow in a cold kitchen as well, and they make very little gas.. *Why:* A strong answer says that microbes do the work in both, and that they need to be warm.
 9. (perspective) Three people are arguing about where curd comes from.  
-   **Answer:** A strong answer picks one and backs it up, for example with the Milk to Curd test, where milk with no curd added stayed runny. It then admits that the others are right too, because curd needs a plant, an animal and microbes.. *Why:* All three are partly right. Curd needs grass that grew in sunlight, a cow who made milk, and bacteria who turned the milk sour and thick. The strength is in the reasons.
-10. (mcq) Honey is sweet. Where did that sweetness first come from?  
-   Options: The bee's own body fat / Sugar made by a flowering plant, using sunlight / The wax of the hive  
-   **Answer:** Sugar made by a flowering plant, using sunlight. *Why:* Bees drink nectar, a sugary juice made by flowers. The plant made that sugar using the energy of sunlight. The bees thicken it into honey, but the sweetness began in the plant.
-11. (sort) Sort these into usual summer foods and usual winter foods in India.  
-   **Answer:** mango → Summer; til-jaggery sweets of Pongal and Sankranti → Winter; buttermilk → Summer; gajar halwa → Winter; watermelon → Summer; til laddoo → Winter. *Why:* Mangoes and watermelons ripen in summer, and buttermilk cools us. Mustard greens and carrots grow in winter, and sesame and jaggery sweets give lots of energy in the cold.
-12. (write) Pick two places in India, for example Punjab and Kerala. Name one dish from each. Then write why the two places eat different foods.  
-   **Answer:** For example: Punjab makes makki di roti with sarson saag, because maize and mustard grow in its fields. Kerala makes fish curry with coconut, because coconut palms grow along the coast and the sea is close. Each place cooks with what grows or is caught nearby.. *Why:* A strong answer names a real dish for each place and links each one to what grows or is found there. Any two places are fine. It speaks of each dish with respect.
-13. (fill) Warm, rich winter foods like til laddoo and gajar halwa give the body lots of ____ to stay active in the cold.  
-   **Answer:** ['energy']. *Why:* Rich foods are full of the energy that plants stored. Summer foods are watery and help replace sweat; winter foods give energy.
-14. (mcq) In the Windowsill Farm, the seedlings in the dark cupboard grew tall, thin and pale yellow. What were they living on?  
-   Options: Food they made from light / The soil / Food from the dark / The food packed in their seeds  
-   **Answer:** The food packed in their seeds. *Why:* In the dark, a seedling cannot make new food. They live on the food stored in their seed, stretching to look for light. 'The soil' is the old idea that plants eat soil, which van Helmont's willow tree showed was wrong.
-15. (truefalse) A dry moong seed sitting in a jar in the kitchen is not alive.  
-   **Answer:** False. *Why:* False. A dry seed is alive, but resting. Scientists call this dormant. Give the seed water and warmth, and the baby plant inside wakes up and grows. A dead seed would never sprout.
-16. (draw) Draw a whole plant and label six parts: root, stem, leaf, flower, fruit, seed. Next to each label, write a food from your own kitchen that is that part. Try not to use radish, sugarcane, methi, vazhaipoo, guava or moong.  
-   **Answer:** Root under the soil, for example carrot or beetroot. Stem, for example potato, an underground stem. Leaves, for example curry leaves or keerai. A flower, for example cauliflower. A fruit, for example tomato or brinjal. Seeds, for example rice or peanut.. *Why:* Every part of a plant can be food. A strong drawing puts each part in the right place and finds a new, real food for each one.
-17. (order) Put the steps of making salt in the salt pans in order.  
-   **Answer:** ['Sea water flows into shallow fields', 'The Sun dries the water', 'White salt crystals are left behind', 'Workers rake the white salt into heaps']. *Why:* Sea water is let into the fields. The Sun dries the water away, and the salt that was in the water stays behind as crystals. Then the workers rake it into heaps.
-18. (mcq) Before farming, people got food by gathering wild plants and hunting. Why did farming let people stay in one place and build villages?  
+   **Answer:** A strong answer chooses one person and gives a reason, for example that milk without old curd stayed runny in our test, so bacteria are needed. It also says what someone else has right.. *Why:* Each of them is partly right, because curd needs all three: the grass, the cow and the bacteria. What makes an answer strong is the reason.
+10. (mcq) Honey is sweet. Who made that sugar first?  
+   Options: The bees, out of their own fat / The plants, using sunlight / The wax in the hive  
+   **Answer:** The plants, using sunlight. *Why:* Plants make sugar using sunlight, and put some of it into the nectar in their flowers. The bees collect the nectar, change the sugar a little and dry it, and then it's honey.
+11. (sort) Which of these do people in India usually eat in summer, and which in winter?  
+   **Answer:** mango → Summer; til-jaggery sweets of Pongal and Sankranti → Winter; buttermilk → Summer; gajar halwa → Winter; watermelon → Summer; til laddoo → Winter. *Why:* Mangoes and watermelons are ripe in summer, and buttermilk puts back some of the water we sweat out. Carrots for gajar halwa are harvested in winter, and sweets with til and jaggery give a lot of energy.
+12. (write) Choose two places in India that are far from each other. Write the name of one dish from each, and why people there cook it.  
+   **Answer:** For example: makki di roti and sarson da saag in Punjab, because maize and mustard grow in the fields. Fish curry with coconut in Kerala, because there are coconut palms and the sea is near.. *Why:* A strong answer names a real dish for each place, and says what grows or is caught there.
+13. (fill) Til laddoos and gajar halwa have a lot of fat or sugar in them, so they give us plenty of ____.  
+   **Answer:** ['energy']. *Why:* Fat and sugar are full of energy, and our bodies use energy to move and to stay warm.
+14. (mcq) In the Windowsill Farm, the young plants in the dark cupboard were tall, thin and pale yellow. What were they living on?  
+   Options: Food that they made from light / The soil / The darkness / The food that was stored in their seeds  
+   **Answer:** The food that was stored in their seeds. *Why:* They had no light, so they couldn't make new food. Until it ran out, they used the food from their seeds. Soil isn't food for plants.
+15. (truefalse) A dry moong seed in a jar in the kitchen is dead.  
+   **Answer:** False. *Why:* It's alive, but resting, and we call that dormant. Give the seed water, and the baby plant inside begins to grow. A dead seed can't do that.
+16. (draw) Draw a whole plant and write the names of its six parts: root, stem, leaf, flower, fruit and seed. Next to each part, write a food from your own kitchen. Try not to use radish, sugarcane, methi, banana flower, guava or moong.  
+   **Answer:** For example: root, carrot. Stem, potato. Leaf, curry leaves. Flower, cauliflower. Fruit, tomato. Seed, rice.. *Why:* The root is in the soil, the stem goes up from it, and the seeds are inside the fruit. A strong answer finds a real food for all six.
+17. (order) How is salt made in a salt pan? Put the steps in order.  
+   **Answer:** ['Sea water flows into shallow fields', 'The Sun dries the water', 'White salt crystals are left behind', 'Workers rake the white salt into heaps']. *Why:* The water goes into the air and the salt can't, so it's left behind. Only then can the workers rake it up.
+18. (mcq) Before there were farms, people found their food in the wild and often moved from place to place. Why could they stay in one place when they began to farm?  
    Options: Wild animals stopped moving / Farming needed no work / They could grow food near their homes year after year / Rivers stopped flooding  
-   **Answer:** They could grow food near their homes year after year. *Why:* Hunters and gatherers had to follow the food. With fields and animals near home, people could stay put, store food and build villages. Farming began about 11,000 years ago.
+   **Answer:** They could grow food near their homes year after year. *Why:* If the food grows next to your home every year, you don't have to follow it. You also have to stay and look after the field.
 ### From the Sun to the Sea Floor (challenge) (challenge, 15 questions)
-1. (write) Before 1977, scientists thought every food chain began with sunlight. Then they found crabs and tube worms living around hot vents deep under the sea, where no light reaches. Why was this a surprise? What feeds these animals?  
-   **Answer:** It was a surprise because no plant can grow without light, so there seemed to be nothing to start a food chain. The animals are fed by microbes that make food from chemicals in the hot vent water, the way plants use sunlight.. *Why:* A strong answer says why scientists expected nothing, and names the microbes that use chemicals instead of light. This is called chemosynthesis.
-2. (write) About 380 years ago, a scientist called van Helmont grew a willow tree in a pot for five years. The tree got about 30 times heavier, but the soil hardly changed. What does this tell us about what plants are made of?  
-   **Answer:** The tree did not get their weight from the soil, because the soil stayed almost the same. So the weight must have come from what the tree took in: water and, as later scientists found, air. Plants build themselves mostly from air and water, using the energy of sunlight.. *Why:* Van Helmont thought it was all water. Later scientists found most of a plant's weight comes from carbon dioxide gas in the air. A strong answer uses the evidence: the soil did not change.
-3. (mcq) A cow eats a field of grass. About how much of the grass's energy ends up stored in the cow's body?  
+1. (write) Before 1977, most scientists thought that nearly all life depends on sunlight. Then they found crabs, clams and giant worms around hot vents in the deep sea, where it's completely dark. Why were they so surprised? And what do these animals live on?  
+   **Answer:** They were surprised because plants and algae can't grow without light, so they thought there would be hardly any food. But microbes there make food using chemicals from the hot water, and the animals live on the microbes.. *Why:* A strong answer says why light seemed to be needed, and who makes the food instead.
+2. (write) Van Helmont grew a willow tree in a pot for five years and gave the tree only water. The tree became more than 30 times as heavy, but the soil was nearly as heavy as before. What does this tell us about what a tree is made of?  
+   **Answer:** The tree can't be made of soil, because hardly any soil was gone. So it must have come from something else that the tree took in, which is water and, as scientists found out later, carbon dioxide from the air.. *Why:* Van Helmont thought it was only water, because he didn't think of the air. A strong answer uses the weight of the soil as its reason.
+3. (mcq) A cow eats grass. As a rough rule, how much of the energy in the grass becomes part of her body?  
    Options: All of it / About half / About a tenth / None  
-   **Answer:** About a tenth. *Why:* This is a rough rule. Most of the grass's energy is used by the cow for walking, keeping warm, breathing and living. Only about a tenth is stored in her body. 'All of it' forgets that a cow uses energy all day, just like you.
-4. (write) Only about a tenth of the energy passes on at each step of a food chain. Use this rough rule to explain why feeding people on milk and meat takes more land than feeding them on grains and dal.  
-   **Answer:** When people eat grains and dal, they get the plant's energy directly. When a cow eats the plants first, she uses up most of the energy. Only about a tenth is left in her milk and meat. So to get the same energy from animal food, many more fields of plants are needed.. *Why:* A strong answer uses the tenth rule: every extra step in a food chain loses most of the energy, so shorter chains need less land.
+   **Answer:** About a tenth. *Why:* She uses most of it to live: to move, to breathe, to digest and to stay warm. About a tenth is a rough rule, and for real animals it can be more or less.
+4. (write) As a rough rule, only about a tenth of the energy is passed on at each step of a food chain. Use this to explain why it takes more land to feed people on milk and meat than on grains and dal.  
+   **Answer:** If people eat grains and dal, they get the energy of the plants directly. If a cow eats the plants first, she uses most of the energy herself. So we need many more plants, and more land, to get the same energy from her milk and meat.. *Why:* A strong answer says that there's one more step, and that most of the energy is used up in it.
 5. (perspective) People disagree about how much milk, eggs and meat we should eat, now that we know animal food takes more land.  
-   **Answer:** A strong answer picks a side with a reason from the unit, for example the tenth rule, or that cows can turn grass people cannot eat into milk. It then gives the other side its due. It may suggest a middle way, such as less animal food, or animals fed on leftovers.. *Why:* This is a real trade-off. Each view has true facts behind it, and families and countries weigh them differently.
+   **Answer:** A strong answer chooses a side and gives a reason, such as the energy that is used up by the animal, or that cows can eat grass that people can't. Then it answers somebody from another side fairly.. *Why:* All three say something true. Families and countries have to decide what matters more to them.
 6. (truefalse) The red blood cells in your body now were built from food you ate in the last few months.  
-   **Answer:** True. *Why:* True. Each red blood cell lasts only about 120 days, about four months. Your body keeps making new ones, built from what you eat.
-7. (write) During a war, scientists guarding a big seed collection were starving, but they did not eat the seeds. Give two reasons why saving the seeds was so important.  
-   **Answer:** First, each seed is a baby plant that can grow into a plant that makes many more seeds. Eaten, a seed is one mouthful, but planted, a seed becomes a field. Second, the collection held many kinds of crops from all over the world. If they were lost, farmers might never get them back.. *Why:* Seeds are both food and the future of food. A strong answer gives both reasons: one seed grows into many, and many kinds of crops must not be lost.
-8. (mcq) In the iodine test, sugar did not turn blue-black. Sugar comes from sugarcane, a plant. What does that tell us?  
-   Options: Not every plant food is starch / Sugar is from an animal / The iodine was broken / Sugarcane is not a plant  
-   **Answer:** Not every plant food is starch. *Why:* Plants make many kinds of food: sugar, starch, oil and protein. Iodine shows only starch. 'The iodine was broken' is a good thing to check. But in the iodine test, the potato was tested first and turned blue-black, so the iodine worked.
-9. (sort) Sort these by what was at the very start of their food chain.  
-   **Answer:** chapati → Sunlight; honey → Sunlight; tube worm → Chemicals from a deep-sea vent; salt → Never alive; fish curry → Sunlight; vent crab → Chemicals from a deep-sea vent. *Why:* Chapati, honey and fish curry all trace back to plants or algae using sunlight. Tube worms and vent crabs depend on microbes that use chemicals from the vents. Salt was never alive.
-10. (mcq) You want to find out whether methi seedlings need light to turn green. You set up two trays. Which setup is a fair test?  
+   **Answer:** True. *Why:* A red blood cell lasts for about 120 days, which is four months. Your body is making new ones all the time, from what you eat.
+7. (write) In the story, the people in the seed store were starving, but they did not eat the seeds. Give two reasons why the seeds mattered so much.  
+   **Answer:** One seed can grow into a plant with many seeds, so the seeds could feed far more people later. And there were kinds of crops in the store that might not grow anywhere else any more, so they could have been lost for ever.. *Why:* A strong answer has both: one seed becomes many, and a kind that is lost can't be brought back.
+8. (mcq) Sugar comes from sugarcane, which is a plant. But iodine didn't turn blue-black on it. What does that tell us?  
+   Options: Not every food from a plant is starch / Sugar is from an animal / The iodine was broken / Sugarcane is not a plant  
+   **Answer:** Not every food from a plant is starch. *Why:* Plants make many kinds of food, such as sugar, starch, oil and protein, and iodine only shows starch. Was the iodine working? Yes, because it turned blue-black on the potato.
+9. (sort) What is at the very beginning of each food chain: sunlight, or chemicals from a vent? Or was it never alive at all?  
+   **Answer:** chapati → Sunlight; honey → Sunlight; tube worm → Chemicals from a deep-sea vent; salt → Never alive; fish curry → Sunlight; vent crab → Chemicals from a deep-sea vent. *Why:* Chapati, honey and fish curry go back to plants or algae, who use sunlight. Tube worms and vent crabs live on microbes who use chemicals. Salt was never alive.
+10. (mcq) You want to find out if methi plants need light to turn green. Which of these is a fair test?  
    Options: One tray in the sun with lots of water, one in the dark with a little water / Methi seeds in the sun, moong seeds in the dark / One tray in the sun, and no second tray / Same seeds, soil and water. One tray in the sun, one in a dark cupboard  
-   **Answer:** Same seeds, soil and water. One tray in the sun, one in a dark cupboard. *Why:* A fair test changes only one thing, here the light. The seeds, soil and water stay the same. In the other setups, water or the seeds also change, so you could not tell what made the difference.
-11. (write) Some people say old food traditions are just superstition. Others say they are always right. What do you think? Give one example that supports your answer.  
-   **Answer:** Any answer with a reason and an example. For example: some old traditions were clever, because people made curd and idli with microbes long before microbes were discovered. But each old rule should be tested, because some have never been checked.. *Why:* The fair way is to test each idea, not to accept or reject them all. A strong answer gives a real example and a reason.
-12. (mcq) Millets like ragi, jowar and bajra are being grown more again in India. What is one big reason?  
+   **Answer:** Same seeds, soil and water. One tray in the sun, one in a dark cupboard. *Why:* Only the light is different in this one. In the others the water or the seeds are different too, or there's nothing to compare with.
+11. (write) Some people say that old ideas about food are just superstition. Others say that they're always right. What do you think? Give an example.  
+   **Answer:** Any answer with a reason and an example. For example: people made curd with microbes long before they knew that microbes exist, so some old knowledge is very good. But other old rules have never been tested, so we can't be sure of them.. *Why:* A strong answer gives a real example and doesn't treat all old ideas as the same.
+12. (mcq) Farmers in India are growing more ragi, jowar and bajra again. What is one good reason for that?  
    Options: They grow without any sunlight / They are new crops that were never grown in India before / They need much less water than rice  
-   **Answer:** They need much less water than rice. *Why:* Millets grow well with little rain, while rice needs a lot of water. In places like Punjab, pumping water for rice is making the water under the ground fall. Millets are not new: people in India have grown them for thousands of years. Like every plant, they need sunlight.
+   **Answer:** They need much less water than rice. *Why:* Millets can grow with much less water than rice, and in some places the water under the ground is running low. They aren't new: people here have grown them for thousands of years.
 13. (truefalse) Fungi, like mushrooms, are more closely related to animals than to plants.  
-   **Answer:** True. *Why:* True. Studies of their cells and their genes show that fungi and animals share a closer ancestor than fungi and plants do. That surprised many people, because mushrooms grow in one place like plants.
-14. (write) The carbon atoms in your rice were carbon dioxide in the air a few months ago. Where might they go after you eat them? Write two places.  
-   **Answer:** Some will become part of my body, like my blood or muscles. Some I will breathe out as carbon dioxide, and a plant may take them in again to make new food.. *Why:* Atoms do not wear out. They move from air to plant to animal and back to the air, again and again. A strong answer names one place in the body and one way back to a plant.
-15. (fill) Microbes at deep-sea vents make food from chemicals instead of sunlight. This is called ____.  
-   **Answer:** ['chemosynthesis']. *Why:* Chemosynthesis means making food with chemicals. Plants do the same job with sunlight, which is called photosynthesis.
+   **Answer:** True. *Why:* Scientists compared the cells and the genes of all three. Fungi and animals have a closer ancestor in common than fungi and plants have. Genes are the instructions inside each cell.
+14. (write) The carbon atoms in your rice were in the air a few months ago, in carbon dioxide. Where could they go after you've eaten the rice? Write two places.  
+   **Answer:** Some can become part of my body, for example my muscles. Some I breathe out as carbon dioxide, and a plant may take them in again.. *Why:* Atoms aren't used up. A strong answer has one place in the body, and one way back to the air or to a plant.
+15. (fill) At deep-sea vents, microbes make food using chemicals and not sunlight. This is called ____.  
+   **Answer:** ['chemosynthesis']. *Why:* The word means making with chemicals. Photosynthesis means making with light.
 
 ## Videos
-- **What's the Difference Between Fruits and Vegetables?** (SciShow Kids, 4 min) id `DTK-uWx_VQo`: A clear, friendly look at why a botanist calls tomatoes and cucumbers fruits. It matches the card on fruits and vegetables. *Check:* Preview it before showing it to your child.
-- **How does milk turn into curd? Kitchen Chemistry** (Pratham Open School, 4 min) id `1mJjajDylxA`: An Indian explainer on how bacteria in curd turn milk thick and sour. Watch it after the Milk to Curd test. *Check:* Preview it before showing it to your child.
-- **What are hydrothermal vents?** (Woods Hole Oceanographic Institution, 3 min) id `xFAu8CqCtR8`: Real footage from the deep sea, from the scientists who run the submarine Alvin. It shows life that lives without sunlight. Good for the parent and curious older children. *Check:* Preview it before showing it to your child.
+- **What's the Difference Between Fruits and Vegetables?** (SciShow Kids, 4 min) id `DTK-uWx_VQo`: It shows why a botanist calls tomatoes and cucumbers fruits. *Check:* Preview it before showing it to your child.
+- **How does milk turn into curd? Kitchen Chemistry** (Pratham Open School, 4 min) id `1mJjajDylxA`: It explains how bacteria make milk thick and sour. Watch it after you've done the curd test. *Check:* Preview it before showing it to your child.
+- **What are hydrothermal vents?** (Woods Hole Oceanographic Institution, 3 min) id `xFAu8CqCtR8`: You can see real pictures of vents in the deep sea, filmed by the scientists who work with the submarine Alvin. *Check:* Preview it before showing it to your child.
 
 ## Quiz
 1. (mcq) Which of these foods comes from a plant?  
    Options: Ghee / Egg / Paneer / Jaggery  
-   **Answer:** Jaggery. *Why:* Jaggery is made from sugarcane juice, so it comes from a plant stem. Ghee and paneer come from milk, and eggs come from hens. Picking ghee often happens because ghee is yellow and oily like plant oil, but ghee is made from butter.
-2. (mcq) Which plate does salt belong on?  
+   **Answer:** Jaggery. *Why:* Jaggery is made from the juice of sugarcane, which is a plant. Ghee and paneer are made from milk, and eggs come from hens.
+2. (mcq) You are sorting your food by where it came from. Which plate does salt go on?  
    Options: Plant / Animal / The non-living Earth / Fungi and microbes  
-   **Answer:** The non-living Earth. *Why:* Salt is a mineral from the sea or from rocks. It was never alive. Picking 'plant' sometimes happens because salt is found in so many plant dishes.
-3. (mcq) What part of the plant is a carrot?  
+   **Answer:** The non-living Earth. *Why:* Salt comes from the sea or from rocks. It was never alive.
+3. (mcq) Which part of the plant is a carrot?  
    Options: Stem / Root / Fruit  
-   **Answer:** Root. *Why:* A carrot is a root. It grows straight down, stores food and has no eyes or buds. Picking 'stem' often comes from knowing that a potato is a stem, and guessing all underground food is the same.
-4. (mcq) What part of the plant is cauliflower?  
+   **Answer:** Root. *Why:* A carrot grows straight down into the soil and takes in water, so it's a root.
+4. (mcq) Which part of the plant is the white part of a cauliflower?  
    Options: Leaf / Root / Flower  
-   **Answer:** Flower. *Why:* Cauliflower is a big bunch of flower buds packed tightly together. The name even says flower. Picking 'leaf' is a natural guess, because a cauliflower comes wrapped in big green leaves. But the white part we eat is the flower buds.
-5. (mcq) When we eat rice, dal or peanuts, which part of the plant are we eating?  
+   **Answer:** Flower. *Why:* The white part is hundreds of flower buds, packed tightly together. The green part around it is leaves.
+5. (mcq) Which part of the plant are we eating when we eat rice, dal or peanuts?  
    Options: Roots / Seeds / Leaves  
-   **Answer:** Seeds. *Why:* Rice, dal and peanuts are all seeds: baby plants with their food packed around them. Picking 'roots' happens with peanuts, because they grow under the ground. But a peanut is a seed inside a pod.
-6. (mcq) Mustard oil is squeezed out of which part of the mustard plant?  
+   **Answer:** Seeds. *Why:* All three are seeds. Peanuts grow under the ground, but they're seeds in a pod.
+6. (mcq) Which part of the mustard plant does mustard oil come from?  
    Options: The roots / The seeds / The leaves  
-   **Answer:** The seeds. *Why:* Mustard seeds hold a store of oil, packed there as food for the baby plant. Pressing the seeds squeezes the oil out. Mustard leaves are eaten as saag, but they do not give oil.
-7. (mcq) A cow gives milk. What did the cow eat to make her milk?  
+   **Answer:** The seeds. *Why:* There is oil in mustard seeds, as food for the baby plant. People press the seeds and the oil runs out.
+7. (mcq) What does a cow make her milk from?  
    Options: Grass and fodder / Milk / Nothing  
-   **Answer:** Grass and fodder. *Why:* A cow makes milk from the grass and fodder she eats. That is why animal food is really plant food that has passed through an animal. Picking 'nothing' means imagining milk just appears inside the cow.
-8. (mcq) What is at the very start of almost every food chain on land?  
+   **Answer:** Grass and fodder. *Why:* She makes the milk from the grass and fodder that she eats. So milk begins with plants too.
+8. (mcq) What is at the beginning of a food chain on land?  
    Options: A lion / A shop / A cow / A plant, using sunlight  
-   **Answer:** A plant, using sunlight. *Why:* Every food chain on land starts with a plant, which makes food from sunlight. Picking 'a cow' means starting in the middle. The cow ate grass first.
-9. (mcq) What do plants make most of their own body from?  
+   **Answer:** A plant, using sunlight. *Why:* Plants can make food using sunlight, and animals can't. So on land somebody has to eat a plant before anyone else can eat.
+9. (mcq) What do plants make most of their body from?  
    Options: Soil / Air and water / Fertiliser  
-   **Answer:** Air and water. *Why:* Plants use sunlight to join carbon dioxide from the air with water. Picking 'soil' is the old idea that van Helmont tested. His willow tree grew huge, but the soil in the pot hardly changed.
-10. (mcq) In the Milk to Curd test, why do we keep everything the same except one thing?  
-   Options: Because it looks neater / To use less milk / So we know which change made the difference  
-   **Answer:** So we know which change made the difference. *Why:* If only one thing changes, that one thing must have caused the difference. That is a fair test. Picking 'looks neater' misses the reason. A test can be messy and still fair, or neat and still unfair.
-11. (mcq) Look at the bar chart from Sprouting Moong. Which plate had more sprouted seeds?  
+   **Answer:** Air and water. *Why:* Plants join water with carbon dioxide from the air, using the energy of sunlight. From the soil they take only small amounts of minerals.
+10. (mcq) Why do we change only one thing in a fair test?  
+   Options: Because it looks neater / Because it needs less milk / So that we know what made the difference  
+   **Answer:** So that we know what made the difference. *Why:* If two things are different, you can't tell which one made the difference. If only one is, you know.
+11. (mcq) Look at the bar chart. On which plate did more seeds sprout?  
    Options: The wet cloth / The dry cloth / They were the same  
-   **Answer:** The wet cloth. *Why:* The wet cloth's bar is much taller: 18 seeds sprouted, and none on the dry cloth. Seeds need water to sprout. Picking 'the same' might mean the chart was not read. The dry bar is at zero.
-12. (mcq) Old Indian books named six tastes, or rasas. Which one of these is in that list?  
+   **Answer:** The wet cloth. *Why:* The bar for the wet cloth goes up to 18. For the dry cloth there's no bar, because none of those seeds sprouted.
+12. (mcq) Old books of Ayurveda name six tastes, or rasas. Which of these is one of them?  
    Options: Crunchy / Cold / Astringent, the dry puckery feel of raw banana / Colourful  
-   **Answer:** Astringent, the dry puckery feel of raw banana. *Why:* The six rasas are sweet, sour, salty, pungent, bitter and astringent. Astringent is the dry feeling from raw banana or strong tea. Crunchy and cold are about texture and temperature, not taste.
-13. (mcq) Why do many families eat watery foods like watermelon and buttermilk in summer?  
+   **Answer:** Astringent, the dry puckery feel of raw banana. *Why:* The six are sweet, sour, salty, pungent, bitter and astringent. Crunchy and cold tell you how food feels, and they aren't in the list.
+13. (mcq) Why is it good to have watery foods like watermelon and buttermilk on a hot day?  
    Options: They help replace the water we lose in sweat / They are only sold in summer by law / They make us sweat more  
-   **Answer:** They help replace the water we lose in sweat. *Why:* On hot days we sweat a lot, and watery foods help replace that water. This is old knowledge that science agrees with. Picking 'make us sweat more' turns the idea upside down.
-14. (mcq) At lunch, your friend opens a tiffin with a dish you have never seen. What is the kindest and most curious thing to do?  
-   Options: Ask what it is called and what goes into it / Say it smells strange / Tell her to eat what you eat  
-   **Answer:** Ask what it is called and what goes into it. *Why:* Families eat differently because of the place they live, the season and their own traditions. Asking shows respect and teaches you something new. Saying it smells strange or telling her to change would hurt her, and no family's food is wrong.
-15. (mcq) A winter plate has gajar halwa and a hot soup. A summer plate has cucumber and buttermilk. What is the main difference in what each plate does for us?  
-   Options: The summer plate gives energy, and the winter plate gives water / There is no difference, because all food does the same thing / The summer plate gives back water we sweat out, and the winter plate gives lots of energy  
-   **Answer:** The summer plate gives back water we sweat out, and the winter plate gives lots of energy. *Why:* Cucumber and buttermilk are very watery, so they replace the water we lose in sweat. Gajar halwa and soup are warm and rich, so they give energy in the cold. The other answers swap the two jobs or ignore them.
-16. (mcq) Rajasthan is dry and gets little rain. Bengal has many rivers and plenty of rain. Why do many families in Rajasthan eat bajra and jowar, while many in Bengal eat rice?  
-   Options: They eat what grows well in the place where they live / Rice is not allowed in Rajasthan / Bajra and jowar need more water than rice  
-   **Answer:** They eat what grows well in the place where they live. *Why:* Rice needs a lot of water, so it grows well in rainy, river-rich Bengal. Bajra and jowar manage with little water, so they grow well in dry Rajasthan. Picking 'bajra and jowar need more water' turns it upside down.
-17. (mcq) Deep in the sea there is no sunlight at all. Yet whole groups of animals live around hot vents there. What could their food chain start with?  
-   Options: Plants growing in the dark / Microbes that make food from chemicals in the hot water / Nothing: the animals need no food  
-   **Answer:** Microbes that make food from chemicals in the hot water. *Why:* At the vents, microbes make food from chemicals in the hot water, and the animals depend on them. Before scientists found this in 1977, most thought every animal community depended on sunlight. Plants cannot grow without light.
-18. (mcq) Why do seed banks, like the one in Svalbard in Norway, keep seeds very dry and very cold?  
-   Options: To make the seeds taste better / So the baby plants stay dormant and alive for many years / To kill the seeds  
-   **Answer:** So the baby plants stay dormant and alive for many years. *Why:* Water and warmth start a seed growing. Kept dry and cold, the baby plant inside stays dormant and alive for a very long time. Picking 'to kill the seeds' is the opposite of the plan. A dead seed can never be grown again.
+   **Answer:** They help replace the water we lose in sweat. *Why:* When it's hot we sweat and lose water. Watery food and drinks help to put it back.
+14. (mcq) Your friend opens a tiffin with a dish that you've never seen. What would be a good thing to do?  
+   Options: Ask what it is called and what goes into it / Say it smells strange / Tell your friend to eat what you eat  
+   **Answer:** Ask what it is called and what goes into it. *Why:* Then your friend can tell you about it, and you learn something. Saying that it smells strange would hurt, and there isn't one right dinner.
+15. (mcq) A winter plate has gajar halwa and til laddoos on it. A summer plate has cucumber and buttermilk. What does each one give us most of?  
+   Options: Summer plate: energy. Winter plate: water. / Both give exactly the same. / Summer plate: water. Winter plate: energy.  
+   **Answer:** Summer plate: water. Winter plate: energy.. *Why:* Cucumber and buttermilk are mostly water. Gajar halwa has a lot of fat and sugar, so it gives plenty of energy.
+16. (mcq) Rajasthan gets little rain, and Bengal has big rivers and lots of rain. Why do many families in Rajasthan eat bajra, and many in Bengal eat rice?  
+   Options: They eat what grows well where they live / Rice is not allowed in Rajasthan / Bajra needs more water than rice  
+   **Answer:** They eat what grows well where they live. *Why:* Rice needs a lot of water and grows well in Bengal. Bajra and jowar can manage with little rain, so they grow well in Rajasthan.
+17. (mcq) Around hot vents in the deep sea it's completely dark, but many animals live there. Who makes the food at the start of their food chain?  
+   Options: Plants that grow in the dark / Microbes, using chemicals from the hot water / Nobody, because these animals don't eat  
+   **Answer:** Microbes, using chemicals from the hot water. *Why:* The microbes get energy from the chemicals and make food with it, and the animals live on the microbes. Plants can't grow there, because there's no light.
+18. (mcq) Why do seed banks keep their seeds very dry and very cold?  
+   Options: To make them taste better / So that they stay alive but don't start to grow / To kill the seeds  
+   **Answer:** So that they stay alive but don't start to grow. *Why:* Water and warmth start a seed growing. In the dry and the cold they go on resting, and stay alive for many years.
 
 ## Applications
-- Farming: knowing which part of a plant we eat tells farmers what to grow, when to harvest, and which seeds to save.
-- Dairies, like the milk co-operatives of Gujarat, turn milk into curd, butter, ghee and paneer, using microbes for some of them.
-- Idli, dosa, dhokla, appam, bread and pickles all use microbes to ferment food.
-- Seed banks, like the Svalbard Global Seed Vault in Norway and India's national gene bank in New Delhi, keep crop seeds safe for the future.
-- Plant breeders cross different kinds of a crop to grow sweeter sugarcane, rust-proof wheat or rice that needs less water.
-- Salt pans in Gujarat and Tamil Nadu use sunlight to dry sea water and make salt.
-- Beekeepers keep bee boxes near mustard and sunflower fields. The bees make honey and help the crops make seeds.
-- Doctors and nutrition scientists use what we know about food to plan meals for schools, like India's midday meals.
-- Space agencies grow plants under lamps, so astronauts can one day grow their own food on long journeys.
-- Kitchen gardens, terrace farms and windowsill microgreens let city families grow some of their own food.
-- Scientists studying hot springs and deep-sea vents have found microbes with heat-proof enzymes, now used in laboratories all over the world.
-- Composting returns peels and leftovers to the soil, which feeds the next plants.
+- Farmers need to know which part of a plant we eat, so that they know when to harvest. Palak has to be cut before the flowers come, and mustard only after the seeds are ready.
+- Dairies, like the milk co-operatives of Gujarat, use bacteria to turn milk into curd for thousands of families every day.
+- Bakers, and people who sell idli and dosa, need to keep their microbes warm enough, or the dough and the batter won't rise.
+- Seed banks, such as India's national gene bank in New Delhi, store seeds of thousands of kinds of crop, so that they aren't lost.
+- Plant breeders cross different kinds of a crop, and can get rice that needs less water or wheat that doesn't get ill so easily.
+- Salt workers in Gujarat and Tamil Nadu use the Sun and the wind to get salt out of sea water.
+- Beekeepers put their boxes next to mustard or sunflower fields. The bees make honey, and they also carry pollen from flower to flower, so the plants make more seeds.
+- People who plan school lunches choose food that gives energy, such as rice, and food that helps to build the body, such as dal.
+- Astronauts have grown lettuce in space under lamps, to find out how people could grow food on long journeys.
+- Families in cities grow methi, tulsi or chillies in pots on a balcony, if there's enough light.
+- A scientist can test bacteria from hot springs for substances that still work in great heat. One of these is now used in laboratories all over the world to copy DNA.
+- Peels and leftovers can be turned into compost by fungi, bacteria and worms, and then plants can use the minerals again.
 
 ## Spotted around us
-- The masala box: seeds (jeera, mustard), bark (cinnamon), a flower bud (clove), an underground stem (haldi) and a fruit (black pepper), all in one round tin.
-- A spoon of old curd stirred into warm milk at night, so a new bowl of curd is ready by morning.
-- Rice fields in the monsoon, green and flooded, from a train window.
-- Bee boxes beside yellow mustard fields in winter, or beside sunflower fields.
-- White heaps of salt at salt pans by the sea.
-- The seasonal fruit cart changing through the year: mangoes, then jamun, then oranges and guavas.
-- A grain store with neem leaves or dried red chillies tucked inside, to keep insects away.
-- Idli batter rising overnight in a warm kitchen corner.
+- In the masala box: jeera and mustard are seeds, haldi is an underground stem that was ground to powder, and a clove is a flower bud.
+- Somebody stirring a spoon of old curd into warm milk before going to bed.
+- Rice fields standing in water, seen from a train in the monsoon.
+- Wooden boxes for bees next to a yellow mustard field in winter.
+- White heaps of salt beside the sea or near a salt lake.
+- The fruit cart changing in the course of a year: mangoes, then jamun, then guavas and oranges.
+- Neem leaves or dried red chillies in the rice tin, to keep insects away.
+- Idli batter that has climbed up the vessel by the morning.
 
 ## Open questions
-- **How did the very first living things get their food, before there were any plants?** Some scientists think life began at deep-sea vents, feeding on chemicals. Others think it began in warm pools on land. Nobody was there to see, and the clues are four billion years old.
-- **How many basic tastes are there?** Most scientists now accept five. Some argue for more, such as a taste for fat. It depends on finding special taste cells for each one.
-- **How can we grow enough food for everyone without harming the soil, water and air?** Scientists, farmers and governments disagree about the best mix of new seeds, old seeds, chemicals, millets and new foods.
-- **Which old food traditions are good for health, and which are not?** Many traditional rules have never been tested carefully. Testing them fairly takes many years and many people.
-- **Exactly how do the trillions of microbes in our gut help us use our food?** Scientists have only begun to study them in detail. They know the microbes matter, but not yet all the ways.
-- **How long can a dry, dormant seed stay alive?** Some seeds sprout after hundreds of years, but most do not. Seed banks are still learning how long each kind of seed lasts.
-- **Will meat grown from cells, insects or algae ever become everyday food?** These foods already exist, but nobody yet knows if they will become cheap, safe and popular enough.
-- **Is there life in the dark oceans under the ice of moons like Europa, feeding on chemicals like vent life does?** Some moons of Jupiter and Saturn have hidden oceans, and maybe vents. Space missions are being sent to look, but nobody knows yet.
+- **Before there were any plants, how did the first living beings get their food?** Some scientists think that life began at vents in the deep sea, where there are chemicals to live on. Others think that it began in warm pools on land. It was about four billion years ago and hardly any clues are left.
+- **How many basic tastes are there?** Many scientists say five. Some think that we can taste fat as well. They have to find out if the tongue has cells for it, and if the brain treats it as a taste of its own.
+- **How can we grow enough food for everybody and not harm the soil, the water and the air?** People have tried many ways, and each one has some good sides and some bad ones. What works in a wet place may not work in a dry one.
+- **Which of the old rules about food are good for our health?** Most of them have never been tested. To test even one fairly, many people have to eat in a certain way for a long time.
+- **How do all the microbes in our gut help us with our food?** There are trillions of them, of many kinds, and they are different in each person. Scientists know that they matter, and are still finding out what each kind does.
+- **How long can a dry seed stay alive?** A date palm was grown from a seed that was about 2,000 years old. Most seeds die much sooner than that, and nobody knows exactly why some last so long.
+- **Will meat grown from cells, or food from algae, be everyday food one day?** Both can already be made. Nobody knows yet if they will be cheap enough, and if people will like them.
+- **Is there somebody living in the dark oceans under the ice of other moons?** Europa, a moon of Jupiter, probably has an ocean under its ice, and there may be vents at the bottom. Spacecraft are on their way to look at it more closely.
 
 ## Questions to ask kids
-- What did this food look like a year ago?
-- Which part of the plant is on your plate right now?
-- What did the animal that gave us this milk eat?
-- Is there any sunlight on your plate today?
-- Who grew this rice? Where do you think they live?
-- Which of the six tastes is in this meal? Which is missing?
-- Is this a summer food or a winter food?
-- Which of these spices travelled from far away to reach our kitchen?
-- If you could save only one seed for next year, which would you choose?
-- Your body is building itself from this meal. Which part might it build?
-- Shall we leave a spoon of curd to make tomorrow's curd?
+- What was this food a year ago?
+- Which part of a plant is on your plate now?
+- What did the animal eat who gave us this milk?
+- Who do you think grew this rice?
+- Is there any food here that was never alive?
+- Which of the six tastes are in this meal?
+- Do we eat this in summer, in winter, or all year?
+- Which of these things first grew far away from India?
+- If you could keep only one kind of seed for next year, which would it be?
+- Did any microbes help with this meal?
+- Shall we keep a spoon of this curd for tomorrow?
 
 ## Jokes
 - Why did the tomato blush? *Because she saw the salad dressing.*
 - Why did the potato go to the eye doctor? *She had too many eyes to look after.*
-- What do you call a mushroom that tells good jokes? *A fun-gi.*
+- Why does everyone invite the mushroom to parties? *Because he's a fun guy. (Say fungi aloud!)*
 - Why do bees have sticky hair? *Because they use honeycombs.*
-- Why did the carrot get a medal? *She was outstanding in her field.*
-- What did the tube worm say when asked about sunshine? *Never heard of it. I eat chemicals.*
-- What did the cow say to the grass? *Thanks for lunch. I'll pass it on.*
-- Why did the milk go to bed early? *It wanted to wake up as curd.*
+- Why did the carrot get a prize? *She was outstanding in her field.*
+- What did the milk say to the spoon of curd? *Stay the night. You'll change my life.*
+- The cow asked the grass, "What did you have for lunch?" *"Just some light food."*
+- Knock, knock. Who's there? Lettuce. Lettuce who? *Lettuce in, it's cold in this fridge!*
 
 ## Connected maths
-- In Sprouting Moong, 50 grams of dry moong was soaked overnight. In the morning it weighed 100 grams. How many grams of water did the seeds take in? How many times heavier were they? **The seeds took in 50 grams of water. They were 2 times as heavy.**. The seeds started at 50 grams. They ended at 100 grams. 100 take away 50 is 50, so they took in 50 grams of water. And 100 is 2 lots of 50, so the soaked seeds weighed 2 times as much as the dry seeds. (queues `math.weight-capacity.weight.L3`)
-- In Sprouting Moong, suppose you counted the sprouted seeds on the wet cloth each day: after 1 day, 3 seeds. After 2 days, 12 seeds. After 3 days, 18 seeds. Draw a bar chart. On which day did the most new seeds sprout? **The second day. 9 new seeds sprouted that day. Here is the bar chart.**. Draw one bar for each day, as tall as its count. To find the new seeds each day, subtract the day before. Second day: 12 take away 3 is 9 new seeds. Third day: 18 take away 12 is 6 new seeds. 9 is more than 6 and more than 3, so the second day had the most new sprouts. (queues `math.data.bar-charts.L3`)
-- In Kitchen Detective, suppose you sorted 20 kitchen things. 13 were from plants, 3 from animals, 2 from fungi and microbes, and 2 from the Earth. Make a pictograph where one 🌿 stands for 1 thing. Did more than half of the things come from plants? **Yes. 13 out of 20 is more than half, because half of 20 is 10.**. Draw 13 symbols in the plant row, 3 in the animal row, 2 in the fungi and microbes row and 2 in the Earth row. Check: 13 + 3 + 2 + 2 = 20. Half of 20 is 10. 13 is more than 10, so more than half of the food came from plants. (queues `math.data.pictographs.L3`)
-- In the Plant-Part Thali, suppose you opened a pea pod and counted 6 peas. Suppose one pea plant grows 5 pods like this one. How many peas is that? If every one of those peas were planted and grew the same, how many pea plants would there be next year? **30 peas, and so 30 pea plants next year.**. 5 pods with 6 peas in each is 5 groups of 6. 6 + 6 + 6 + 6 + 6 = 30. So one plant makes 30 peas. Each pea is a baby plant, so planting all 30 could give 30 new pea plants. This is the sum Nina did in the story A Field in Every Packet. (queues `math.multiplication.equal-groups.L3`)
-- In Trace Your Dinner, suppose you counted the people on each food's chain: chapati 6 people, dal 5 people, curd 4 people, banana 5 people. How many people helped bring the dinner altogether? **20 people.**. Add the four chains: 6 + 5 = 11. 11 + 4 = 15. 15 + 5 = 20. So 20 people helped. That does not even count the ones we cannot see, like the people who made the tractor or the cooking gas. (queues `math.addition-subtraction.word-problems.L3`)
+- 50 grams of dry moong were soaked overnight. In the morning they weighed 100 grams. How many grams of water went into the seeds? And how many times as heavy are they now? **50 grams of water. They are 2 times as heavy.**. First find out how much heavier they got: 100 take away 50 is 50, so 50 grams of water went in. Then see how many times 50 fits into 100. It fits 2 times, so they're 2 times as heavy. (queues `math.weight-capacity.weight.L3`)
+- Suppose you counted the sprouted seeds on the wet cloth every day. After 1 day there were 3, after 2 days there were 12, and after 3 days there were 18. Draw a bar chart. On which day did the most new seeds sprout? **On the second day, when 9 new seeds sprouted.**. Draw three bars, 3, 12 and 18 tall. Each bar has all the seeds so far in it, so the new ones are the difference from the day before. Day 1: 3 new ones. Day 2: 12 take away 3 is 9. Day 3: 18 take away 12 is 6. So day 2 had the most. (queues `math.data.bar-charts.L3`)
+- Suppose you sorted 20 things from the kitchen. 13 came from plants, 3 from animals, 2 from fungi and microbes, and 2 from the Earth. Draw a pictograph with one leaf for each thing. Did more than half of them come from plants? **Yes. Half of 20 is 10, and 13 is more than 10.**. Draw 13 leaves in the row for plants, 3 in the row for animals, and 2 in each of the other rows. Check that it makes 20: 13 and 3 is 16, and 2 and 2 more is 20. Half of 20 is 10, and the row for plants is longer than that. (queues `math.data.pictographs.L3`)
+- A pea pod has 6 peas in it. Suppose a pea plant grows 5 pods like this one. How many peas is that? And if you sow all of them, and each one grows, how many pea plants will you have? **30 peas, and so 30 pea plants.**. 5 pods with 6 peas in each is 6 + 6 + 6 + 6 + 6, which makes 30. You can also write it as 5 × 6 = 30. Each pea can grow into one plant, so there would be 30 plants. (queues `math.multiplication.equal-groups.L3`)
+- Suppose you counted the people who worked for each food in your dinner: 6 for the chapati, 5 for the dal, 4 for the curd and 5 for the banana. How many people is that altogether? **20 people.**. Add them one after the other. 6 and 5 is 11. 11 and 4 is 15. 15 and 5 is 20. (queues `math.addition-subtraction.word-problems.L3`)
 
 ## Song
 Sunlight on My Plate (sci.food.L3): Topic-level song
@@ -921,24 +1116,24 @@ Sunlight on My Plate (sci.food.L3): Topic-level song
 - [Hand magnifying glass](https://www.amazon.in/s?k=magnifying+glass+for+kids) (tool): To see the baby plant inside a split seed, and the salt crystals and seeds in the masala box. Used in e2, a2. 
 - [Tops and Bottoms, by Janet Stevens](https://www.amazon.in/s?k=Tops+and+Bottoms+Janet+Stevens) (book): A funny picture book about a clever hare who tricks a lazy bear by knowing which part of each plant we eat. Read it just before the Plant-Part Thali, then hunt for the 'tops', 'bottoms' and 'middles' in your own vegetable basket. Used in a2. 
 - [The Murder of Nikolai Vavilov, by Peter Pringle](https://www.amazon.in/s?k=The+Murder+of+Nikolai+Vavilov+Peter+Pringle) (book): For the parent: the true history behind the story, about Vavilov, his seed collection and the siege of Leningrad. Read the siege chapter before telling the story, to answer your child's questions about what really happened. Used in c1. 
-- [A 30 centimetre ruler with millimetres](https://www.amazon.in/s?k=30+cm+ruler) (tool): Used in Sprouting Moong: do seeds need water to grow?, The Windowsill Farm: greens grown in light and in the dark. About ₹10 to ₹30. Any school ruler is fine. Used in e2, p1. Get it before Sprouting Moong: do seeds need water to grow?.
-- [A dropper](https://www.amazon.in/s?k=plastic+dropper) (tool): Used in The Iodine Test: which foods have starch?. About ₹10 to ₹40. A clean pen refill or straw with a finger on top can drop water. Used in e3. Get it before The Iodine Test: which foods have starch?.
-- [Paper masking tape](https://www.amazon.in/s?k=paper+masking+tape) (material): Used in Milk to Curd: what do curd bacteria need?. About ₹30 to ₹60 a roll. Chalk or a line of chappals marks a floor. Used in e1. Get it before Milk to Curd: what do curd bacteria need?.
-- [Whole seeds for sprouting (moong, chana or beans)](https://www.amazon.in/s?k=whole+moong+dal) (material): Used in Sprouting Moong: do seeds need water to grow?, The Plant-Part Thali: root, stem, leaf, flower, fruit, seed, The Six-Taste Plate. Less than ₹20. Use whole seeds from the grocery shop, never split dal. Used in e2, a2, a4, p1, c1. Get it before Sprouting Moong: do seeds need water to grow?.
+- [A 30 centimetre ruler with millimetres](https://www.amazon.in/s?k=30+cm+ruler) (tool): Used in Sprouting Moong: do seeds need water to grow?, The Windowsill Farm: greens grown in light and in the dark. About ₹10 to ₹30. Any school ruler is fine. Used in e2, p1. Get it before Sprouting Moong: do seeds need water to grow?
+- [A dropper](https://www.amazon.in/s?k=plastic+dropper) (tool): Used in The Iodine Test. About ₹10 to ₹40. A clean pen refill or straw with a finger on top can drop water. Used in e3. Get it before The Iodine Test: which foods have starch?
+- [Paper masking tape](https://www.amazon.in/s?k=paper+masking+tape) (material): Used in Milk to Curd: what do curd bacteria need? About ₹30 to ₹60 a roll. Chalk or a line of chappals marks a floor. Used in e1. Get it before Milk to Curd: what do curd bacteria need?
+- [Whole seeds for sprouting (moong, chana or beans)](https://www.amazon.in/s?k=whole+moong+dal) (material): Used in Sprouting Moong: do seeds need water to grow?, The Plant-Part Thali: root, stem, leaf, flower, fruit, seed, The Six-Taste Plate. Less than ₹20. Use whole seeds from the grocery shop, never split dal. Used in e2, a2, a4, p1, c1. Get it before Sprouting Moong: do seeds need water to grow?
 - [Printed pages for the game cards and the worksheets]() (material): The game pieces and the worksheets are meant to be printed. A copy shop charges about ₹1 to ₹2 a page. Plain paper is fine. Used in g1, g2, ws-core, ws-stretch, ws-challenge. Print the game and the core worksheet before the first session.
 
 ## Warm-up
-- Name one food from a plant and one from an animal. → For example, rice from a plant and milk from a cow.
-- What part of the plant is a carrot? → A root.
-- What part of the plant is a potato? → An underground stem. Its eyes are buds.
-- What turns milk into curd? → Tiny living things called bacteria.
+- Name one food that came from a plant, and one that came from an animal. → For example, rice from a plant and milk from a cow.
+- Which part of the plant is a carrot? → The root.
+- Which part of the plant is a cauliflower? → The flower. It's many flower buds packed together.
+- Who turns milk into curd? → Bacteria.
 - Is a mushroom a plant? → No. Mushrooms are fungi.
 - Name a food that was never alive. → Salt, or water.
-- Who makes honey, and from what? → Honeybees, from the nectar of flowers.
-- What is at the start of almost every food chain? → A plant, using sunlight.
-- What is inside a seed? → A baby plant and their store of food.
-- Which came to India from the Americas: chilli or black pepper? → Chilli. Black pepper grows wild in Kerala.
-- What lives at deep-sea vents without any sunlight? → Microbes that make food from chemicals, and the tube worms, crabs and clams that depend on them.
+- What do bees make honey from? → From nectar, the sweet juice in flowers.
+- Who is at the start of a food chain on land? → A plant, because plants can make food using sunlight.
+- What is inside a seed? → A baby plant and a store of food.
+- Which one came to India from the Americas, chilli or black pepper? → Chilli.
+- Who makes the food at deep-sea vents, where there's no sunlight? → Microbes, using chemicals from the hot water.
 
 ## Plan
 - Start options: story, a1, e1, big_questions, cards, g1, a3

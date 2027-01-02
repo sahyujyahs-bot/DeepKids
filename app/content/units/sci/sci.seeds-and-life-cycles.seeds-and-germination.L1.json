@@ -574,7 +574,14 @@
        "f": "A tamarind seed",
        "img": {
         "src": "media/cards/seeds-and-germination-L1-g1-0-06c.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.048,
+        "crop": [
+         0.2562,
+         0.195,
+         0.49,
+         0.6233
+        ]
        }
       },
       {
@@ -611,7 +618,14 @@
        "f": "A sunflower seed",
        "img": {
         "src": "media/cards/seeds-and-germination-L1-g1-0-10c.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.551,
+        "crop": [
+         0.32,
+         0.1117,
+         0.3262,
+         0.79
+        ]
        }
       },
       {
@@ -626,7 +640,14 @@
        "f": "A tiny banyan seed",
        "img": {
         "src": "media/cards/seeds-and-germination-L1-g1-0-12c.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.483,
+        "crop": [
+         0.0,
+         0.26,
+         0.8938,
+         0.48
+        ]
        }
       },
       {
@@ -641,7 +662,14 @@
        "f": "A chilli seed",
        "img": {
         "src": "media/cards/seeds-and-germination-L1-g1-0-14c.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.221,
+        "crop": [
+         0.155,
+         0.1117,
+         0.6988,
+         0.7633
+        ]
        }
       },
       {
@@ -741,7 +769,14 @@
        "b": "Curl up small and keep still. A dry seed is waiting.",
        "img": {
         "src": "media/cards/seeds-and-germination-L1-g2-0-00c.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.367,
+        "crop": [
+         0.2262,
+         0.23,
+         0.5588,
+         0.545
+        ]
        }
       },
       {
@@ -824,7 +859,14 @@
        "b": "Hang down slowly, arms and head too. A young plant who gets no water goes soft.",
        "img": {
         "src": "media/cards/seeds-and-germination-L1-g2-0-08c.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.713,
+        "crop": [
+         0.0,
+         0.2217,
+         1.0,
+         0.7783
+        ]
        }
       },
       {

@@ -1,344 +1,598 @@
 {
  "id": "sci.air.air-around-us.L4",
- "title": "Air pushes: why a card holds up a glass of water, and nothing really sucks",
+ "title": "Air pushes: why a card holds up a glass of water, and why nothing really sucks",
  "level": 4,
  "summary": {
-  "text": "Why does a card stay on an upside-down glass of water, with nothing gluing it? The air is pushing it. In this lesson you will do that trick, test a bottle with a hole and a straw with a hole, and watch a bottle squash itself.",
-  "art": "A full glass turned upside down over a basin with a playing card holding in the water, and small arrows pushing up on the card from the air below."
+  "text": "You will turn a full glass of water upside down with only a card under it, make a bottle that stops leaking when you close its cap, and sip through a straw that has a hole in it. You will also watch a bottle get crushed with nobody touching it. By the end you can say how hard air pushes on your hand, why you don't notice it, and what really lifts the juice when you sip.",
+  "art": "A tumbler with a card, a straw in a glass and a bottle with a small hole, the three things this lesson tests."
  },
  "intro": {
-  "hook": "A plastic bottle full of water has a small hole near the bottom. With the cap off, water runs out of the hole. Screw the cap on tight, and the water stops, though the hole is still open. Take the cap off, and the water runs again. Nobody touched the hole. So why does the water stop when the cap is on?", "again": "A bottle of water has an open hole near the bottom. Why does the water stop running when the cap is screwed on tight?", "answer": "Air pushes on everything it touches, from every direction, so it pushes in at the hole too. With the cap on, a little water leaves, and the air shut in at the top gets more room. It spreads out and pushes less on the water. Then the air outside pushes in at the hole as hard as the water pushes out, and the water stops. Nothing sucks the water back: the push of the air holds it.",
-  "text": "Nobody blocked the hole, and the cap never touched it. Something you cannot see is at work at the hole, and it is strong enough to hold up a whole glass of water. In this lesson you find out what it is. You test a bottle with a hole, a straw with a hole and a bottle that crushes itself. You also find out how people first proved that air has a push, and why it lifts water only ten metres and no more.",
-  "art": "A child holding a glass of water upside down over a basin, with a card staying in place at the rim and no hand under it."
+  "hook": "Take a plastic bottle full of water and make one tiny hole in its side, near the bottom. With the cap off, water runs out of the hole. Now screw the cap on tight. The water runs for a few more seconds, gets slower and stops, although the hole is still open and nobody is covering it. Take the cap off and the water runs again. The cap is at the top and the hole is at the bottom, so how can the cap stop the water?",
+  "again": "A bottle of water has an open hole near the bottom. Why does the water stop running when the cap at the top is screwed on tight?",
+  "answer": "Air pushes on everything it touches, from every side, so it pushes on the water at the hole too. With the cap off, air also pushes down on the water from the top, and the water runs out because of its own weight. With the cap on, no new air can get in. A little water leaves, so the air inside has more room and pushes less. Soon the air outside pushes in at the hole as hard as the water and the air inside push out, and the water stops.",
+  "text": "You can't see what is holding the water back, but you can test it. First you'll see if a card can hold up a whole glass of water. Then you'll test the bottle with the hole, a straw with a hole, and a bottle that gets crushed by itself. You'll also find out how people first measured the push of the air, and why that push can lift water about ten metres and no higher.",
+  "art": "A child holding a full tumbler of water upside down over a basin, with a flat card under it.",
+  "hook_art": "Two bottles with the same small hole near the bottom. The cap of the first is off and water runs out. The cap of the second is on, and there is a question mark at its hole."
  },
  "outcomes": [
-  "I can explain that air pushes on everything it touches, from every direction, with about 1 kilogram of push on each square centimetre.",
-  "I can explain why we do not notice the push of air, even though it is very strong.",
-  "I can explain why a card holds the water in an upside-down glass, and why water stops running out of a capped bottle with a hole.",
-  "I can explain that suction is not a pull from an empty place, but a push from the side that has more air.",
-  "I can say what happens to air pressure as you go up a hill or a mountain, and why your ears pop.",
-  "I can run a fair test with a control, and say my claim, my evidence and my reasoning.",
-  "I can use area and weight to work out how big a push of air is on a surface.",
-  "I can explain how Torricelli's tube showed that air has weight, and why a straw or a pump can lift water only about ten metres."
+  "I can explain that air pushes on everything it touches, from every side, about as hard as 1 kilogram resting on each square centimetre.",
+  "I can explain why we don't notice the push of the air, even though it is very strong.",
+  "I can explain why a card holds the water in an upside-down glass, and why water stops running out of a closed bottle with a hole.",
+  "I can explain that nothing sucks: when we say something is sucked in, the air on the other side is pushing it.",
+  "I can say what happens to the push of the air as you go up a hill, and why your ears pop.",
+  "I can plan a fair test with a control, and say what I think, what I saw and how the two fit together.",
+  "I can use area to work out how hard the air pushes on a whole surface.",
+  "I can explain what Torricelli's tube showed, and why a straw or a pump at the top can lift water only about ten metres."
  ],
  "cards_mins": 20,
  "terms": [
   {
    "term": "Atmosphere",
-   "meaning": "The deep layer of air that wraps around the whole Earth. Gravity holds it there.",
-   "example": "We live at the bottom of the atmosphere, which is like a deep sea of air.",
+   "meaning": "The deep layer of air around the whole Earth. The Earth's gravity keeps it there.",
+   "example": "We live at the bottom of the atmosphere, in the same way that a crab lives at the bottom of the sea.",
    "art": "The Earth seen from space with a thin blue layer of air around it."
   },
   {
    "term": "Pressure",
-   "meaning": "How hard something pushes on each square centimetre of a surface.",
-   "example": "A drawing pin has a point so small that all your push is squeezed onto a tiny spot, and the pressure is very high.",
+   "meaning": "How hard something pushes on each square centimetre of a surface. A square centimetre is a square 1 centimetre long and 1 centimetre wide.",
+   "example": "When you push a drawing pin, your whole push goes into one tiny point, so the pressure at the point is very high and the pin goes into the board.",
    "art": "A thumb pressing a drawing pin into a board, with the point tiny and the flat end wide."
   },
   {
    "term": "Air pressure",
-   "meaning": "The push of air on every surface it touches. It comes from billions of air particles hitting the surface every second.",
-   "example": "Air pressure at sea level pushes with about 1 kilogram of weight on every square centimetre.",
+   "meaning": "How hard the air pushes on each square centimetre of whatever it touches. The push comes from tiny particles of air hitting the surface again and again.",
+   "example": "Near the sea, the air pushes on every square centimetre about as hard as a 1-kilogram packet of sugar resting there.",
    "art": "A flat hand with small arrows pressing on it from all sides, and tiny particles bouncing on the skin."
   },
   {
    "term": "Area",
-   "meaning": "How much flat surface something has, counted in square centimetres.",
-   "example": "A card 10 centimetres long and 6 centimetres wide has an area of 60 square centimetres.",
-   "art": "A card on squared paper with the squares counted along its length and width."
+   "meaning": "How much flat surface something has. We count it in squares, such as square centimetres.",
+   "example": "A card that is 10 centimetres long and 6 centimetres wide has an area of 60 square centimetres, because 6 rows of 10 squares fit on it.",
+   "art": "A card on squared paper, 10 squares long and 6 squares wide."
   },
   {
    "term": "Balanced pushes",
-   "meaning": "Two pushes that are equal and opposite, so a thing does not move.",
-   "example": "When you press your palms together as hard as you can, neither hand moves.",
+   "meaning": "Two pushes on the same thing that are equally strong and come from opposite sides, so the thing doesn't move.",
+   "example": "Press your palms together as hard as you can. Each hand is pushed hard, and still neither of them moves.",
    "art": "Two hands drawn pressed palm to palm, with two equal arrows pointing at each other from the left and right. A small dotted line between the palms. Label: 'balanced'. Plain background."
   },
   {
    "term": "Vacuum",
    "meaning": "A space with no air in it, or almost none.",
-   "example": "Space between the planets is nearly a vacuum.",
+   "example": "The space between the planets is nearly a vacuum.",
    "art": "A glass jar with the air pumped out and a few tiny particles floating inside."
   },
   {
    "term": "Suction",
-   "meaning": "The word for what happens when some air is taken away from one side of a thing, so the air on the other side pushes the thing towards the gap.",
-   "example": "When you sip through a straw, air pushing on your drink in the glass lifts the drink up the straw.",
+   "meaning": "The word we use when some air is taken away from one side of a thing, so that the air on the other side pushes it that way.",
+   "example": "When you sip through a straw, we call it suction, but the air pushing on the drink in the glass is what lifts the drink.",
    "art": "A straw in a glass with arrows pushing down on the drink in the glass and nothing pushing on the drink in the straw."
   },
   {
    "term": "Barometer",
    "meaning": "An instrument that measures air pressure.",
-   "example": "A barometer on a weather station falls when a storm is coming.",
+   "example": "People at a weather station read the barometer every day, because the reading often falls when a storm is coming.",
    "art": "A round dial barometer on a wall with a pointer between the words rain and fair."
   },
   {
    "term": "Altitude",
    "meaning": "How high a place is above the sea.",
-   "example": "Ooty is at an altitude of about 2,200 metres, so its air pushes less than the air in Chennai.",
+   "example": "Ooty is at an altitude of about 2,200 metres, so the air there pushes less than the air in Chennai, which is beside the sea.",
    "art": "A hill with a flag at the top marked 2,200 metres and a beach at the bottom marked 0."
   },
   {
    "term": "Lift pump",
-   "meaning": "A hand pump with its working part down in the water, so it pushes the water up the pipe instead of waiting for the air to push it up.",
-   "example": "The India Mark II hand pump has its cylinder deep down inside the borehole.",
+   "meaning": "A hand pump that has its working part deep down in the water. It lifts the water from there, so it can be used where the water is very deep.",
+   "example": "The India Mark II, which you see in many villages, has its working part far below the ground.",
    "art": "A village hand pump with a cut-away pipe showing the cylinder far below the ground in the water."
   },
   {
    "term": "Mercury",
-   "meaning": "A silvery metal that is liquid at room temperature and about 13.6 times heavier than the same amount of water. It is poisonous, so never play with it.",
-   "example": "Torricelli used mercury in his tube because mercury is so heavy that a short tube of it balances the push of the air.",
+   "meaning": "A silvery metal that is liquid in an ordinary room. It is about 13.6 times as heavy as the same amount of water. It is poisonous, so nobody should ever touch it or play with it.",
+   "example": "The thin silver line in an old glass thermometer is mercury. If one breaks, leave the room and call a grown-up.",
    "art": "A glass tube filled with shiny silver liquid, standing upright, with a bold warning label beside it showing a skull-and-crossbones. A small caution hand sign. Label: 'mercury, poisonous'."
   },
   {
    "term": "Expand",
-   "meaning": "To spread out into more space.",
-   "example": "A sealed packet of chips puffs up when you take it up a hill, because the air inside expands.",
+   "meaning": "To take up more room than before.",
+   "example": "The air inside a closed packet of chips expands when you take it up a hill, and the packet puffs up.",
    "art": "A small flat packet of chips at the bottom of a hill and a puffed-up packet at the top."
   },
   {
    "term": "Particle",
-   "meaning": "A tiny piece of matter, much too small to see. Air is made of particles that fly about in every direction.",
-   "example": "One breath holds far more air particles than there are grains of sand on every beach on Earth, going by the usual estimate.",
+   "meaning": "A very tiny piece of something, much too small to see. Air is made of particles that fly about in every direction.",
+   "example": "One breath has more particles of air in it than there are grains of sand on all the beaches of the Earth, as far as anyone can estimate the sand.",
    "art": "Many small coloured balls flying in all directions inside a box, with arrows showing them hitting the walls."
   },
   {
    "term": "Siphon",
-   "meaning": "A tube that moves liquid up and over a rim and down to a lower place, with no pouring or pumping once it starts.",
-   "example": "A farmer can empty a tank into a lower field through a pipe full of water.",
+   "meaning": "A tube full of liquid that carries the liquid up over an edge and down to a lower place. Once it starts, it keeps going without a pump.",
+   "example": "A farmer can empty a tank into a lower field through a bent pipe that is full of water.",
    "art": "A water tank on a high stand with a bent pipe over the rim leading to a bucket on the ground."
   }
  ],
  "explanations": [
   {
-   "concept": "Air pushes on everything it touches, from every direction",
+   "concept": "Air pushes on everything it touches, from every side",
    "status": "defined",
-   "definition": "Air pressure is the push of air on a surface. The air pushes on the top, the bottom and the sides of every thing in it, all at once.",
-   "description": "Air is made of particles that fly about and bump into whatever they meet. Each bump is a tiny push. A surface is hit billions of times every second, so the tiny pushes add up to one steady push. Because the particles fly in every direction, the push is the same in every direction. It pushes down on the top of the table. It pushes up on the underside. It pushes sideways on the wall. This is why the card on the glass holds when the glass is turned sideways too.",
-   "examples": [
-    "Air pushes on your whole body all day, on your front, your back and your sides.",
-    "A card held under an upside-down glass is pushed up by the air below it.",
-    "A closed bottle taken to a hill station swells or squashes because the air outside pushes differently there."
+   "context": "This card is about where the push of the air comes from.",
+   "definition": "Air pushes on the top, the bottom and the sides of everything in it, all at the same time.",
+   "description": "You know that air is a real thing, made of particles that are far too small to see. These particles are never still. They fly about very fast, and they bump into everything they meet: your face, the table, the wall, the water in a glass. Each bump is a tiny push, much too small to notice. But on a patch as small as your thumbnail there are so many bumps every second that nobody could count them, and together they make one steady push that never stops.",
+   "more": [
+    "And which way does air push? You might say down, because the air is above us. But the particles are flying in every direction, so they hit the underside of the table as often as its top, and they hit the wall sideways. So air pushes up just as hard as it pushes down, and just as hard sideways.",
+    "Remember the card on the glass. It stayed on when the glass was upside down, and it stayed on when you tilted the glass onto its side. The air was pushing on the card each time, first upwards and then sideways."
    ],
-   "art": "A flat card in the air with arrows pushing on it from above, below and both sides, all the same length.",
+   "examples": [
+    "Right now air is pushing on your front, your back and both your sides.",
+    "Air pushes up on the underside of a table as hard as it pushes down on the top.",
+    "Air pushes on both sides of a leaf, a wall and a sheet of paper."
+   ],
    "perspectives": [],
-   "tier": "req"
+   "art": "A card in the air with four arrows pushing on it, from above, from below and from both sides. All four arrows are the same size.",
+   "tier": "req",
+   "pics": [
+    {
+     "at": 0,
+     "art": "Particles of air, drawn as blue dots, hitting a wall and bouncing off.",
+     "caption": "Each blue dot is a particle of air, drawn much too big. Every hit is a tiny push on the wall."
+    }
+   ]
   },
   {
-   "concept": "How big the push is: about 1 kilogram on each square centimetre",
+   "concept": "How hard the air pushes: 1 kilogram on every square centimetre",
    "status": "defined",
-   "definition": "At sea level, air presses on each square centimetre with about 1 kilogram of weight. On a table 1 metre by 1 metre, that is about 10 tonnes.",
-   "description": "The air above you is a tall pile, going up about a hundred kilometres before it thins away. That air has weight, and the weight of the pile above a patch of ground pushes down on it. The pile above one square centimetre weighs about 1 kilogram. A child's flat hand is about 70 square centimetres. So the air pushes on each side of the hand with a weight of about 70 kilograms. Air pushes sideways and up just as hard as it pushes down, because its particles bump into things from every direction.",
-   "examples": [
-    "On a patch as big as your thumbnail, the air pushes with about the weight of a packet of sugar.",
-    "A door 2 metres high and 1 metre wide has about 20 tonnes of air pushing on each side of it.",
-    "The push on a postcard is about 150 kilograms on each side."
+   "context": "This card is about how strong the push is, and why it is that strong.",
+   "definition": "Near the sea, air pushes on every square centimetre about as hard as 1 kilogram resting there.",
+   "description": "Draw a small square on paper, 1 centimetre long and 1 centimetre wide. That's one square centimetre, about as big as your thumbnail. Now think of all the air standing above that little square, going straight up, past the birds, past the clouds and past the aeroplanes, for about a hundred kilometres. The air gets thinner and thinner on the way up, but it's a very tall pile, and air has weight.",
+   "more": [
+    "How much does that whole pile weigh? People have measured it, and it's about 1 kilogram, which is as heavy as a packet of sugar. So the air presses on your little square as hard as a packet of sugar standing on it would. How hard something pushes on each square centimetre is called its pressure, and the pressure of air is called air pressure.",
+    "But we said that air pushes sideways and up too. How can a weight above you push sideways? The pile of air squeezes the air at the bottom, so the particles down here are packed close together. Crowded particles hit everything around them more often, and they hit it from every side. So the push is 1 kilogram on each square centimetre of a wall as well, and on each square centimetre of a ceiling."
    ],
-   "art": "A child's flat hand with a label that says 70 square centimetres, and a big sack of rice beside it marked 70 kilograms.",
+   "examples": [
+    "The air above one square centimetre of a beach weighs about 1 kilogram.",
+    "The air pushes on your thumbnail about as hard as a packet of sugar resting on it."
+   ],
    "perspectives": [],
-   "tier": "req"
+   "art": "A tall column of air standing on one square centimetre of ground. The dots of air are close together at the bottom and far apart at the top.",
+   "tier": "req",
+   "pics": [
+    {
+     "at": 1,
+     "art": "A small square labelled 1 square centimetre with a 1-kilogram packet of sugar standing on it.",
+     "caption": "The air presses on one square centimetre as hard as this packet does."
+    }
+   ]
   },
   {
-   "concept": "Why we do not notice the push",
+   "concept": "A bigger surface gets a bigger push",
    "status": "defined",
-   "definition": "We do not notice air pressure because it is balanced. The air pushes in from outside, and the fluids and air inside our bodies push out with the same strength.",
-   "description": "A push that is balanced does not move anything, so we do not notice it. Inside your body there is air in your lungs, and your blood, your cells and your gut are full of water. They all push outward at the same strength as the air outside pushes inward. We feel the push only when it changes quickly, as in an aeroplane or a lift going up a tall building, because then the outside push changes and the inside one takes a little while to catch up. That is the pop in your ears.",
-   "examples": [
-    "You do not notice the push of about 70 kilograms of air on each side of your hand.",
-    "Your ears pop in a fast lift because the push outside has changed.",
-    "A fish in the deep sea does not notice the huge push of water on her, because her body pushes back."
+   "context": "This card is about working out the push of the air on a whole hand, card or door.",
+   "definition": "The push on a whole surface is the pressure multiplied by the area.",
+   "description": "One square centimetre gets 1 kilogram of push. And a surface with two of those squares? It gets 2 kilograms, because the air pushes on each square. So if you want to know how hard the air pushes on something, count how many square centimetres it has. That number is called its area.",
+   "more": [
+    "Take a postcard that is 15 centimetres long and 10 centimetres wide. You can fit 10 rows of 15 squares on it, and 15 times 10 is 150. So its area is 150 square centimetres, and the air pushes on one side of it with about 150 kilograms.",
+    "Your flat hand has an area of about 70 square centimetres, so the air pushes on your palm about as hard as a 70-kilogram sack of rice. And a door that is 2 metres high and 1 metre wide gets about 20,000 kilograms, which is 20 tonnes, or about as much as four big elephants! Then why doesn't the door fly open? Because there is air on the other side of the door as well, and it pushes back with 20 tonnes."
    ],
-   "art": "A child standing with arrows pointing inwards on the skin and arrows of the same size pointing outwards from inside the body.",
+   "examples": [
+    "A postcard gets about 150 kilograms of push on each side.",
+    "A tabletop 1 metre long and 1 metre wide gets about 10 tonnes from above, and about 10 tonnes from below."
+   ],
    "perspectives": [],
-   "tier": "rec"
+   "art": "A child's flat hand beside a big sack of rice. The air pushes on the hand as hard as the whole sack would.",
+   "tier": "req",
+   "pics": [
+    {
+     "at": 1,
+     "art": "A postcard covered with squares, 15 along the length and 10 along the width.",
+     "caption": "15 squares along and 10 squares down make 150 square centimetres."
+    },
+    {
+     "at": 2,
+     "art": "A door seen from its edge with one big arrow from each side, both marked 20 tonnes.",
+     "caption": "The air pushes on both sides of the door equally, so the door stays still."
+    }
+   ]
+  },
+  {
+   "concept": "Why we don't notice the push",
+   "status": "defined",
+   "context": "This card is about why such a strong push doesn't squash us.",
+   "definition": "We don't notice the push of the air because our bodies push back just as hard. The two pushes are balanced.",
+   "description": "If 70 kilograms are pushing on your palm, why doesn't your hand go flying? One reason is that the air is pushing on the back of your hand too, with another 70 kilograms, and the two pushes cancel out. When two pushes are equally strong and come from opposite sides, we say they are balanced, and a thing with balanced pushes on it doesn't move.",
+   "more": [
+    "But shouldn't your hand be squashed flat in the middle, then? It would be, if it was empty. Your body is full of water, in your blood and in all your cells, and water is very hard to squash. The air presses on you, and the water inside you presses back just as hard. In your lungs and ears there is air, and that air pushes outwards just as hard as the air outside pushes in.",
+    "Your body has been like this all your life, so there is nothing for you to notice. You feel the push of the air only when one side changes and the other side hasn't caught up yet, as your ears do when you drive up a hill."
+   ],
+   "examples": [
+    "Your palm gets about 70 kilograms of push, and the back of your hand gets about 70 kilograms too.",
+    "A deep-sea fish lives under a much bigger push from the water, and her body pushes back just as hard, so she isn't squashed."
+   ],
+   "perspectives": [],
+   "art": "A child standing still. Brown arrows from outside show the air pushing in, and blue arrows show the body pushing out.",
+   "tier": "req",
+   "pics": [
+    {
+     "at": 1,
+     "art": "A close-up of skin. The air outside pushes in with one arrow, and the water inside the body pushes out with an arrow of the same size.",
+     "caption": "The push of the air and the push from inside are equally strong."
+    }
+   ]
+  },
+  {
+   "concept": "When air gets more room, it pushes less",
+   "status": "defined",
+   "context": "This card is about what happens to the push when air is squeezed or spread out.",
+   "definition": "The same air pushes harder when it has less room, and it pushes less when it has more room.",
+   "description": "Think of ten children running about in a small room with their eyes closed. They'll bump into the walls all the time. Now put the same ten children in a big hall. There will be far fewer bumps, because each child has to run a longer way before meeting a wall. The particles of air are like that (only they never get tired).",
+   "more": [
+    "So if you shut some air in a box and make the box bigger, the same particles are spread out over more room. Fewer of them hit each bit of the wall in a second, and the air pushes less. Make the box smaller and they are crowded together, so they hit the walls more often and the air pushes harder. You can feel this with a cycle pump: close its hole with your finger, press the handle down, and the squeezed air pushes back at you.",
+    "Keep this one idea with you, because the bottle with the hole, the straw and the suction hook all work by it. Shut some air in, give it more room, and it pushes less than the air outside."
+   ],
+   "examples": [
+    "A cycle tyre feels hard because a lot of air is crowded into a small space.",
+    "When you pull up the handle of a closed pump, the air inside spreads out and pushes less."
+   ],
+   "perspectives": [],
+   "art": "Two boxes with the same ten particles in each. In the small box they are crowded and the arrows on the walls are big. In the large box they are spread out and the arrows are small.",
+   "tier": "req"
   },
   {
    "concept": "Why a card holds the water in an upside-down glass",
    "status": "defined",
-   "definition": "The card stays on because the air pushes up on it much harder than the water pushes down on it.",
-   "description": "A glass of water 10 centimetres tall pushes down on the card with about 10 grams of weight on each square centimetre. The air below pushes up with about 1,000 grams on each square centimetre. The air wins by about 100 times. For the water to fall, the card has to move away, and the water has to leave a gap above it. If the glass is full to the brim, there is no air in the glass to fill the gap, so the water cannot fall. The only way the water can go is if the card bends a little and lets some air in. A smooth, flat card stops that.",
-   "examples": [
-    "A card held over a full tumbler that has been turned upside down stays in place.",
-    "A full bottle with a hole low down stops dripping when the cap is on.",
-    "A drinks tin with one hole in the top pours slowly and in jerks, and with two holes it pours smoothly."
+   "context": "This card is about the first thing you tried, the card on the glass.",
+   "definition": "The card stays on because the air pushes up on it much harder than the water pushes down.",
+   "description": "There are two pushes on the card, so let's compare them. The water above it is heavy and pushes down. If the water is 10 centimetres tall, it pushes on each square centimetre of the card with about 10 grams, because a little column of water 1 centimetre wide, 1 centimetre deep and 10 centimetres tall weighs 10 grams. Under the card there is only air, and it pushes up on each square centimetre with about 1 kilogram, which is 1,000 grams. So the push from below is about 100 times as strong.",
+   "more": [
+    "Then why does the glass have to be full? If you leave air in the glass, that air is pushing down on the water too, with the same 1,000 grams at first. Then the push from below isn't much stronger any more. The card can still stay on, if it sinks by less than a millimetre. That gives the air inside a little more room, so it pushes less. But if the card sinks too far, air gets in at the edge, and everything falls into your basin. With a full glass there is no air above the water at all, so it works best.",
+    "And when you tilt the glass onto its side? The air pushes on the card from the side just as hard as it did from below, so the card still holds."
    ],
-   "art": "A glass upside down with a card, an upward arrow of air as long as a ruler and a tiny downward arrow of water.",
+   "examples": [
+    "A postcard can hold the water in a full tumbler that is upside down.",
+    "If you push one edge of the card down with your finger, air gets in and the water falls."
+   ],
    "perspectives": [],
+   "art": "An upside-down glass full of water with a card under it. A small arrow shows the water pushing down with 10 grams, and a big arrow shows the air pushing up with 1,000 grams.",
+   "tier": "req",
+   "pics": [
+    {
+     "at": 2,
+     "art": "The same glass on its side, with the air pushing on the card from the side.",
+     "caption": "With the glass on its side, the air pushes sideways on the card."
+    }
+   ]
+  },
+  {
+   "concept": "Why the water stops when the cap is on",
+   "status": "defined",
+   "context": "This card answers the question from the start, about the bottle with the hole.",
+   "definition": "With the cap on, the air shut inside the bottle gets more room and pushes less, until the air outside can hold the water back.",
+   "description": "Look at the hole near the bottom of the bottle. What is pushing the water out through it, and what is pushing it back in? Outside the hole there is air, pushing in. Inside, two things push out: the weight of the water above the hole, and the air above the water, which is pressing down on it.",
+   "more": [
+    "First take the cap off. Now the air above the water is joined to the air in the room, so it pushes exactly as hard as the air outside the hole. Those two pushes cancel out, and only the weight of the water is left. So the water runs out. Each time a bit of water leaves, new air comes in through the top and takes its place.",
+    "Now screw the cap on. The water still runs at first. But no new air can come in, so the air that is shut inside has to spread out to fill the place of the water that left. We know what happens when air gets more room: it pushes less. After a few spoonfuls of water, the air inside and the weight of the water together push out exactly as hard as the air outside pushes in. The pushes are balanced, and the water stops.",
+    "If you make a second hole high up, above the water, air can come in there. It works just like taking the cap off, so the water runs again."
+   ],
+   "examples": [
+    "Water runs smoothly from a dispenser can or a big jar only if air can get in at the top.",
+    "If you make one small hole in a tin of oil, the oil comes out in jerks. Make a second hole for the air, and it pours smoothly."
+   ],
+   "perspectives": [],
+   "art": "A bottle with the cap off and a hole near the bottom. One arrow shows air pushing down on the water from the open top, and another of the same size shows air pushing in at the hole. Water runs out.",
+   "tier": "req",
+   "pics": [
+    {
+     "at": 2,
+     "art": "The same bottle with the cap on. The dots of air inside are spread out and push with a small arrow. The air outside pushes in at the hole with a big arrow, and no water runs.",
+     "caption": "With the cap on, the air inside has spread out and pushes less, so the air outside can hold the water back."
+    }
+   ]
+  },
+  {
+   "concept": "How do we know the cap did it? The control",
+   "status": "defined",
+   "context": "This card is about what makes a test fair, so that you can trust what it tells you.",
+   "definition": "In a fair test you change only one thing. The control is the part of the test where you leave that one thing out, so that you have something to compare with.",
+   "description": "Suppose you had tested one bottle with the cap on, and then a different bottle, with a bigger hole, with the cap off. The second one leaks. Was it because of the cap, or because of the bigger hole? You couldn't tell, because two things changed at once.",
+   "more": [
+    "That's why you used the same bottle, the same hole and the same amount of water each time, and changed only the cap. So if the water does something different, the cap must be the reason. The test with the cap off is called the control. It shows you what the hole does when nobody is trying to stop the water. In the straw test, the plain straw with no hole was the control.",
+    "When you tell someone what you found, say three things. Say what you think is true: \"The water stops because no air can get in at the top.\" Scientists call this the claim. Then say what you saw, which is the evidence: \"It stopped with the cap on, but it ran when there was a hole high up, even though the cap was on.\" Then say how the one shows the other, which is the reasoning: \"The second hole let air in and nothing else had changed, so it must have been the air.\""
+   ],
+   "examples": [
+    "The bottle with the cap off is the control for the bottle with the cap on.",
+    "To test if a plant needs light, you keep one plant in the light as the control and a second one of the same kind in the dark, and water both the same."
+   ],
+   "perspectives": [],
+   "art": "Two bottles that are the same in every way, with the same hole and the same water. Only the cap is different.",
    "tier": "rec"
   },
   {
-   "concept": "Nothing sucks: suction is a push from the side that has more air",
+   "concept": "Nothing sucks: what really lifts the juice in a straw",
    "status": "defined",
-   "definition": "A straw does not pull a drink. It takes some air out of the straw, so less air pushes on the drink inside it. The air pushing on the drink in the glass then lifts the drink up the straw.",
-   "description": "When you sip, you make the space inside your mouth bigger, and the air in your mouth and straw spreads out and pushes less. The air outside is now pushing harder on the drink in the glass than the air in the straw is pushing on the drink inside the straw. The harder push wins, and the drink goes up. A hole in the straw lets air in, so the push inside the straw is as big as the push outside again, and the drink stays down. A vacuum cleaner, a suction hook and a dropper all work this way.",
-   "examples": [
-    "A straw with a hole in it does not work. Cover the hole with a finger and it works again.",
-    "A suction hook stays on a tile because the air outside pushes it flat against the tile.",
-    "A dropper fills when you squeeze it, put it in water, and let go."
+   "context": "This card is about what happens when you sip, and about the word \"suck\".",
+   "definition": "When you sip, you take away some of the air in the straw. The air pushing on the juice in the glass then lifts the juice up the straw.",
+   "description": "Put a straw into a glass of juice, and don't sip yet. The air pushes down on the juice in the glass. It also pushes down on the juice inside the straw, equally hard, so the juice stays at the same height in both. Now you sip. You make the space in your mouth bigger, and the air from the straw spreads out into it. It has more room, so it pushes less. But the air on the juice in the glass is pushing as hard as before, and it pushes the juice up the straw and into your mouth.",
+   "more": [
+    "Are you sure your mouth isn't pulling the juice? Remember the straw with a hole near the top. You sipped just as hard, but the juice didn't come. Air came in through the hole and filled the straw, so the air in the straw could push as hard as the air outside. If pulling was enough, the hole would have made no difference.",
+    "Suction is the word for this. But an empty place can't pull, because there is nothing in it to pull with. Whenever something looks as if it was sucked in, look at the other side and you'll find the air that is pushing.",
+    "A suction hook works like this too. When you press the rubber cup onto a tile, you squeeze the air out from under it. The cup tries to spring back, so the little air that is left gets more room and pushes less. The air in the room pushes the cup flat against the tile."
    ],
-   "art": "A straw in a glass of juice with a big arrow pushing down on the juice in the glass, and nothing pushing on the juice inside the straw.",
+   "examples": [
+    "A dropper fills when you squeeze it, put the tip in water and let go, because the air outside pushes the water in.",
+    "A vacuum cleaner has a fan that throws the air out of the machine, so the air in the room rushes in and carries the dust along.",
+    "On the Moon there is no air to push on your juice, so a straw in an open glass wouldn't work."
+   ],
    "perspectives": [],
-   "tier": "req"
+   "art": "A straw in a glass of juice while someone sips. Big arrows show the air pushing down on the juice in the glass, and a small arrow shows the thin air in the straw.",
+   "tier": "req",
+   "pics": [
+    {
+     "at": 1,
+     "art": "A straw with a hole near the top. Air comes in through the hole, and the juice in the straw stays as low as the juice in the glass.",
+     "caption": "Air comes in through the hole, so the push is equal inside and outside the straw."
+    },
+    {
+     "at": 3,
+     "art": "A rubber cup on a tile, cut in half and seen from the side. Arrows from the room push it against the tile.",
+     "caption": "The air in the room pushes the rubber cup against the tile."
+    }
+   ]
   },
   {
-   "concept": "Air pressure falls as you go up",
+   "concept": "Higher up, the air pushes less",
    "status": "defined",
-   "definition": "The higher you go, the less air is above you, so the air pushes less. At the top of Mount Everest, the push is about one third of the push at sea level.",
-   "description": "Air is thickest at the bottom, because it is squashed by all the air above it. As you climb, there is less air above you, and the air around you is thinner. At 5,500 metres, which is about as high as a base camp on Everest, the push is about half the push at sea level. A sealed bottle taken up a mountain swells, because the air inside still pushes at sea-level strength and the air outside pushes less. Taken down again, it squashes. Weather also changes air pressure a little each day, and a falling reading often means a storm is on its way.",
-   "examples": [
-    "A packet of chips puffs up on the way to Ooty or Munnar.",
-    "Inside an aeroplane, the air is kept at the push you would feel on a mountain about 2,000 metres high. Outside, at the height the plane flies, the push is much smaller still.",
-    "Cooking takes longer high in the hills, because water boils at a lower temperature there."
+   "context": "This card is about what happens to the push of the air when you go up a hill, and why your ears pop.",
+   "definition": "The higher you go, the less air there is above you, so the air pushes less.",
+   "description": "The air pushes because of the tall pile of air above it. So what happens if you climb up into the pile? Some of the air is now below you, and there is less above you, so the push is smaller. In Ooty, which is about 2,200 metres above the sea, the air pushes about three quarters as hard as in Chennai. At 5,500 metres, a little higher than the camp where people start climbing Mount Everest, it is about half. At the top of Everest it is only about one third.",
+   "more": [
+    "Now take a closed packet of chips from Chennai to Ooty. The air inside was shut in beside the sea, and it is still pushing as hard as it did there. The air outside is pushing less, so the packet puffs up. If you close an empty bottle in Ooty and bring it down, the opposite happens: the air in Chennai pushes harder than the air you shut in, and the bottle gets squashed a little.",
+    "Your ears do the same thing. Behind your eardrum, the thin skin deep inside your ear, there is a small space with air in it. As the car climbs, the air outside pushes less, but the air behind the eardrum is still pushing as before, so the eardrum bulges outwards and your ear feels full. A narrow tube joins that space to the back of your throat. When you swallow or yawn the tube opens, some air gets out, and you hear a pop. Then both sides push equally again.",
+    "Air pressure also changes a little from day to day in the same place. When it falls, clouds and rain are often on their way, so people who forecast the weather watch it. But it isn't a promise, because rain also depends on wind, warmth and how much water there is in the air."
    ],
-   "art": "A mountain with three labels, sea level, halfway up and the top, and air particles getting fewer on the way up.",
+   "examples": [
+    "A packet of chips puffs up on the road to Ooty or Munnar.",
+    "Inside an aeroplane, pumps keep the air about as thick as it is on a mountain 2,000 metres high, because the air outside is much too thin to breathe."
+   ],
    "perspectives": [],
-   "tier": "rec"
+   "art": "A mountain with dots of air around it, crowded at the sea and far apart at the top. Labels show the full push at the sea, half at 5,500 metres and about one third at the top of Mount Everest.",
+   "tier": "req",
+   "pics": [
+    {
+     "at": 2,
+     "art": "The inside of an ear. The eardrum has air on both sides, and a narrow tube goes from the space behind it to the throat.",
+     "caption": "The tube opens when you swallow, and the air on both sides of the eardrum becomes equal."
+    }
+   ]
   },
   {
-   "concept": "How far air can lift water: about ten metres",
+   "concept": "Why air can lift water only ten metres",
    "status": "defined",
-   "definition": "The push of the air can hold up a column of water about 10 metres tall. This is why a straw or a pump at the top of a pipe cannot lift water from deeper than about 10 metres.",
-   "description": "Think of a tube standing in a tank of water, with all the air taken out of the tube. The air pushes on the water in the tank and forces water up the tube. The water stops rising when the weight of the water in the tube equals the push of the air. At sea level that happens at about 10.3 metres. Torricelli used mercury, which is 13.6 times heavier than water, so the column was 13.6 times shorter, about 76 centimetres. In real pumps the limit is a bit lower, about 7 or 8 metres, because some air always leaks in. For deeper wells, the pump is put down in the water and pushes the water up.",
-   "examples": [
-    "In a mercury barometer, the column of mercury stands about 76 centimetres tall.",
-    "A hand pump on top of a borewell stops working when the water falls below about 7 metres.",
-    "An India Mark II pump has its cylinder deep down so it can work from much deeper."
+   "context": "This card is about why even the strongest pump at the top of a pipe can't lift water from a deep well.",
+   "definition": "The push of the air can hold up water about 10 metres tall. After that, the water is as heavy as the push is strong.",
+   "description": "If the air can push juice up a straw, could it push water up a very, very long straw? Imagine a pipe standing in a well, and a pump at the top that takes all the air out of the pipe. The air pushes on the water in the well and the water climbs up the pipe. But the higher it climbs, the more water there is in the pipe, and all of it is heavy and pushes back down.",
+   "more": [
+    "Let's work out where it has to stop. Think of a thin pipe whose opening is 1 square centimetre. The air can push up on it with about 1 kilogram. Each 10 centimetres of water in this pipe weighs 10 grams, so 1 metre weighs 100 grams, and 10 metres weigh 1,000 grams, which is 1 kilogram. So when the water is about 10 metres tall, it pushes down just as hard as the air pushes up, and it can't climb any more. That's about as tall as a house with three floors.",
+    "And what if the pipe is wider? Then the air has more square centimetres to push on, but there is also more water to hold up, so the answer is still 10 metres. A stronger pump doesn't help either, because once the pump has taken out all the air, there's nothing more it can take out. In a real pump a little air always leaks in, so it can lift water only about 7 or 8 metres."
    ],
-   "art": "Two tubes side by side, one with water 10 metres high and one with silver mercury 76 centimetres high, both standing in open dishes.",
+   "examples": [
+    "A hand pump with its working part at the top stops giving water when the water in the ground falls below about 7 or 8 metres.",
+    "A perfect pump on Mount Everest could lift water only 3 or 4 metres, because the air there pushes only a third as hard."
+   ],
    "perspectives": [],
-   "tier": "rec"
+   "art": "A pipe standing in water beside a house with three floors. The water in the pipe is 10 metres tall, as high as the house.",
+   "tier": "req",
+   "pics": [
+    {
+     "at": 1,
+     "art": "A thin pipe with 1 kilogram of water in it pushing down, and 1 kilogram of air pushing up. The two are equal.",
+     "caption": "10 metres of water in this thin pipe weigh 1 kilogram, the same as the push of the air."
+    }
+   ]
   },
   {
-   "concept": "Pressure at the level of particles",
+   "concept": "Torricelli's tube: seeing how hard the air pushes",
    "status": "defined",
-   "definition": "Pressure is made by particles hitting a surface. More particles in the same space, or faster particles, mean more hits and a bigger push.",
-   "description": "Take a bicycle pump and press the plunger with your finger over the hole. The same air is squeezed into less space. The particles are closer and hit the walls more often, so the push grows. Warm the air and the particles move faster, so each bump is harder, and the push grows again. A sealed bottle of hot air that cools has fewer and slower bumps, and the pressure inside falls. This is what happens in the Bottle That Squashes Itself. The particles are tiny and always moving, so even still air is a very busy place.",
-   "examples": [
-    "A pumped-up tyre has more particles in the same space, so it pushes hard.",
-    "A hot sealed bottle that is cooled pushes less on its walls.",
-    "A pressure cooker raises the push inside, so water boils at a higher temperature."
+   "context": "This card is about a glass tube that showed people, in the 1640s, that air has weight and pushes.",
+   "definition": "Torricelli used mercury, a very heavy liquid, so that a tube shorter than a child could show the push of the air.",
+   "description": "A tube of water more than ten metres tall is hard to use indoors. Evangelista Torricelli, who lived in Italy almost 400 years ago, had a better idea. Mercury is a silvery metal that is liquid in an ordinary room, and it is 13.6 times as heavy as water. So the air should hold up a much shorter column of it, 13.6 times shorter, and that comes to about 76 centimetres. (Mercury is poisonous. They didn't know it then, and nobody should try this at home.)",
+   "more": [
+    "His friend Vincenzo Viviani took a glass tube about 1 metre long, closed at one end, and filled it to the top with mercury. He covered the open end with his finger, turned the tube over, put the open end into a dish of mercury and took his finger away. The mercury in the tube went down a little way, and then it stopped, about 76 centimetres above the dish.",
+    "Why didn't it all run out? The air was pushing down on the mercury in the dish, and that push held up the mercury in the tube. And what was in the space it left at the top of the tube? No air could have got in there, so it was almost empty. An empty space can't hold anything up, so it had to be the push of the air.",
+    "A few years later, Florin Périer carried a tube like this up a mountain in France. At the top, the mercury stood more than 8 centimetres lower. There was less air above the mountain, so it pushed less. This showed that the push comes from the weight of the air above us. An instrument that measures it is called a barometer."
    ],
-   "art": "Two boxes of flying particles, one with a few and one with many, with longer arrows on the walls of the box with many.",
+   "examples": [
+    "In a mercury barometer beside the sea, the mercury stands about 76 centimetres tall.",
+    "On top of Mount Everest it would stand only about 25 centimetres tall."
+   ],
    "perspectives": [],
+   "art": "A glass tube standing upside down in a dish of silver mercury. The mercury in the tube is 76 centimetres tall, with an empty space above it, and arrows show the air pushing on the dish.",
+   "tier": "rec",
+   "pics": [
+    {
+     "at": 2,
+     "art": "Three tubes of mercury, one at the bottom of a mountain, one halfway up and one at the top. The mercury is lower in each higher tube.",
+     "caption": "The higher they carried the tube, the lower the mercury stood. The difference is drawn bigger than it was."
+    }
+   ]
+  },
+  {
+   "concept": "Warm air pushes harder, and cool air pushes less",
+   "status": "defined",
+   "context": "This card is about what crushed bottle A.",
+   "definition": "Warm particles move faster and hit harder. When air that is shut in cools down, it pushes less.",
+   "description": "There is one more way to change how hard air pushes, and it has nothing to do with room. When you warm air, its particles fly faster, so they hit the walls harder and more often. When the air cools, they slow down and push less.",
+   "more": [
+    "Now think about bottle A. The hot water filled it with warm air and steam, which is water that has become a gas. Then you closed it and cooled it down. The particles of air slowed down, and most of the steam turned back into drops of water, so there was much less gas left to push on the walls from inside. The air in the room was still pushing on the outside as hard as ever, and the thin plastic gave way.",
+    "Bottle C was warmed and cooled in the same way, but it was open. As the air in it cooled, more air came in from the room, so both sides kept pushing equally and the bottle kept its shape."
+   ],
+   "examples": [
+    "A balloon shrinks a little in the fridge.",
+    "The button on the lid of a jam jar is pulled down when you buy it: the jam was closed in hot, and when it cooled, the air outside pushed the lid in."
+   ],
+   "perspectives": [],
+   "art": "Two closed bottles. In the warm one the particles have long tails and push hard. In the cool one they have short tails and push less, and the sides of the bottle bend inwards.",
    "tier": "opt"
   },
   {
-   "concept": "How a siphon works",
+   "concept": "How a hand pump can work where the water is deeper",
+   "status": "defined",
+   "context": "This card is about the hand pumps you see in villages and by the road.",
+   "definition": "If the working part of the pump is down in the water, it can lift water from much deeper than ten metres.",
+   "description": "In many parts of India the water under the ground is much deeper than ten metres. But people do get that water with a hand pump, so how is it done?",
+   "more": [
+    "The pump you see at the top is only the handle. The part that does the work is a tube with a piston in it. A piston is a round plug that fits the tube tightly and slides up and down. This part sits at the bottom of the pipe, under the water. When you push the handle down, a long rod pulls the piston up, and the piston carries the water above it up the pipe. So the water isn't waiting for the air to push it up. Your own arms are lifting it, a little with every stroke, and that's why a deep pump is hard work.",
+    "The best-known one is the India Mark II. It grew out of a pump made in Solapur in Maharashtra, and it was tested in Indian villages in the 1970s. It can lift water from about 40 metres down, and people in many other countries use it now."
+   ],
+   "examples": [
+    "An India Mark II hand pump has its piston deep under the ground, below the top of the water.",
+    "An electric pump for a borewell is also let down into the water on a long pipe."
+   ],
+   "perspectives": [],
+   "art": "Two hand pumps cut open to show the ground. In the first, the piston is at the top and the water is too deep. In the second, the piston is down in the water.",
+   "tier": "opt"
+  },
+  {
+   "concept": "Why dal takes longer to cook in the hills",
+   "status": "defined",
+   "context": "This card is about what the push of the air does to boiling water.",
+   "definition": "When the air pushes less, water boils before it gets so hot, so food takes longer to cook.",
+   "description": "When water boils, bubbles of steam grow inside it. The air is pushing on the water all the time, so the steam has to push hard enough to make room for a bubble. Beside the sea, the water has to get as hot as 100 degrees before the steam can do that.",
+   "more": [
+    "In the hills the air pushes less, so the bubbles can grow sooner. In Ooty water boils at about 93 degrees, and after that it doesn't get any hotter, however high you turn the gas. Dal cooks more slowly in water at 93 degrees than in water at 100 degrees.",
+    "A pressure cooker does the opposite. The lid keeps the steam in, and the crowded steam pushes harder and harder on the water. So the water can get to about 120 degrees before it boils, and the dal is soft much sooner. When the steam pushes hard enough to lift the weight on top, some of it gets out, and that's the whistle. Never try to open the lid while there is still steam inside, because it would come out all at once and burn you."
+   ],
+   "examples": [
+    "Water boils at about 100 degrees in Chennai and at about 93 degrees in Ooty.",
+    "In Ladakh, where the air pushes even less, a pressure cooker is a great help with rice and dal."
+   ],
+   "perspectives": [],
+   "art": "Three pots of boiling water: 93 degrees in the hills, 100 degrees by the sea and 120 degrees in a pressure cooker.",
+   "tier": "opt"
+  },
+  {
+   "concept": "How does a siphon work? People still argue about it",
    "status": "debated",
-   "definition": "",
-   "description": "A siphon is a tube full of water that carries water up over a rim and down to a lower place. Everyone agrees on what a siphon does. Scientists still argue about the best way to explain why it works. The old textbook explanation says the push of the air on the water in the top tank is what drives the water up and over. Some experiments suggest that this is not the whole story.",
+   "definition": "A siphon is a tube full of water that carries the water up over an edge and down to a lower place.",
+   "description": "Put one end of a tube full of water into a high bucket and let the other end hang down into a lower one. The water climbs up over the edge and runs down, and it keeps going until the high bucket is almost empty. Everybody agrees that it works. But what makes the water climb over the edge?",
    "examples": [
     "A farmer empties a tank into a lower field through a pipe.",
-    "A fish tank cleaner moves dirty water into a bucket through a tube.",
-    "Some experiments have kept a siphon running with much of the air pressure taken away."
+    "Someone cleaning a fish tank lets the dirty water run down a tube into a bucket."
    ],
    "art": "A tube arching over the rim of a high tank into a bucket below, with arrows showing water flowing down the long side.",
    "perspectives": [
     {
-     "who": "The air pressure explanation, found in many older textbooks",
-     "explanation": "The air pushes on the water in the top tank and forces it up and over the bend. The siphon would stop in a place with no air."
+     "who": "Many older physics schoolbooks",
+     "explanation": "The air pushes on the water in the high bucket and lifts it over the edge, as it lifts juice in a straw. So a siphon shouldn't work where there is no air."
     },
     {
-     "who": "The chain explanation, supported by some physicists who tested siphons at low pressure",
-     "explanation": "The water in the tube acts like a chain, because its particles stick to each other. The longer, heavier side of the chain falls down and pulls the rest after it. Some experiments report siphons running at much lower pressure, which suggests that air pressure is not what drives them. Others, such as Richert and Binder in 2011, tested this and found that pressure still matters."
+     "who": "Stephen Hughes, a physicist in Australia, who wrote about a very big siphon in 2010",
+     "explanation": "The particles of water hold on to each other like the links of a chain. The side that hangs down further is heavier, so it falls and draws the rest of the water over the edge behind it. So gravity makes a siphon run."
+    },
+    {
+     "who": "Alex Richert and P.-M. Binder, who tested siphons in 2011",
+     "explanation": "Gravity moves the water, but the push of the air matters too, because it helps to keep the water in one piece at the top of the bend, where it could break apart."
     }
    ],
-   "tier": "opt"
+   "tier": "opt",
+   "context": "This card is about a bent tube that can empty a bucket by itself.",
+   "more": [
+    "Many older schoolbooks say that the air does it, by pushing on the water in the high bucket. Some scientists have tested this by running a siphon where most of the air was taken away, and they don't all agree on what their tests show. So here is a thing you can build with two buckets and a tube that scientists are still talking about."
+   ]
   }
  ],
  "agreed": [
   {
-   "text": "Air has weight and pushes on everything it touches, from every direction.",
-   "evidence": "Torricelli's mercury tube, tried around 1643, and thousands of barometers since then show that the air's push holds up a column of mercury about 76 centimetres tall."
+   "text": "Air has weight, and it pushes on everything it touches, from every side.",
+   "evidence": "In the 1640s Torricelli's tube showed that the push of the air can hold up 76 centimetres of mercury. Barometers all over the world have shown the same thing every day since then."
   },
   {
-   "text": "At sea level, air pushes with about 1 kilogram of weight on each square centimetre.",
-   "evidence": "This has been measured with barometers in every country. The reading is about 1,013 millibars at sea level on an average day."
+   "text": "Near the sea, air pushes on each square centimetre about as hard as 1 kilogram resting there.",
+   "evidence": "It is measured with barometers in every country. On an average day near the sea they show about 1,013 hectopascals, the unit you see in a weather app."
   },
   {
-   "text": "Air pressure falls as you go higher, and the atmosphere has no sharp top.",
-   "evidence": "Périer's climb of the Puy de Dôme in 1648 showed this, and so have many balloon, aeroplane and mountain readings since."
+   "text": "Air pushes less the higher you go, and there is no sharp line where the air ends.",
+   "evidence": "Florin Périer measured it on a mountain in 1648. Since then it has been measured with balloons, aeroplanes and rockets."
   },
   {
-   "text": "Drinking through a straw, using a suction hook and running a vacuum cleaner all work because air pushes from the side that has more of it.",
-   "evidence": "The straw stops working when a hole lets the air in, and starts again when the hole is covered."
+   "text": "Straws, suction hooks and vacuum cleaners work because air pushes from the side where the pressure is higher.",
+   "evidence": "Make a hole in the straw and it stops working. Cover the hole and it works again. Inside a container with almost no air, suction cups fall off."
   },
   {
-   "text": "The push on a thing is the pressure multiplied by its area.",
-   "evidence": "In the same air, a large flat surface such as a door gets a much bigger total push than a small one such as a card."
+   "text": "The push on a whole surface is the pressure multiplied by the area.",
+   "evidence": "In 1654 Otto von Guericke pumped the air out of two big copper bowls that were held together by nothing else. Teams of horses could hardly pull them apart, because the air was pushing on such a large surface."
   }
  ],
  "challenging": [
   {
-   "claim": "Nature hates empty space, so water has to follow a pump's piston to fill the gap.",
-   "who": "Aristotle and many thinkers for nearly 2,000 years.",
-   "for": "Water does follow a piston up a pipe, and a gap never seemed to open.",
-   "against": "Pumps stop working above about 10 metres, so the 'hatred' has a limit. Torricelli's tube made a real empty space at the top, and nature did not fill it.",
+   "claim": "Nature hates an empty space, so water has to follow a pump's piston to fill the gap.",
+   "who": "Aristotle, and many thinkers for nearly 2,000 years.",
+   "for": "When you pull up the piston of a pump, the water does follow it, and nobody had ever seen a gap.",
+   "against": "Water follows the piston for only about 10 metres and then stops. If nature hated every gap, it wouldn't stop there. And at the top of Torricelli's tube there was an empty space that nothing filled.",
    "status": "rejected"
   },
   {
-   "claim": "Suction pulls things towards an empty place.",
-   "who": "Many people, and most everyday speech.",
-   "for": "It feels like the straw pulls the drink, and the word is used everywhere.",
-   "against": "A hole in the straw stops the drink rising, even though you sip just as hard. An empty space has nothing in it to pull with. The push comes from the air on the other side.",
+   "claim": "When something is sucked in, the empty place is pulling it.",
+   "who": "Most of us, every time we say \"suck\".",
+   "for": "It feels as if your mouth is pulling the juice, and everybody uses the word.",
+   "against": "With a hole near the top of the straw, you sip just as hard and no juice comes. An empty place has nothing in it that could pull. The push comes from the air on the other side.",
    "status": "rejected"
   },
   {
-   "claim": "Air pressure pushes down, because the air is above us.",
-   "who": "Many children, and some adults.",
-   "for": "The weight of the air above does cause the pressure.",
-   "against": "In the Card on the Glass, the card held the water even when the glass was tilted onto its side. Air pushes sideways and up just as hard, because its particles fly in every direction.",
+   "claim": "Air only pushes down, because the air is above us.",
+   "who": "Many children and grown-ups, when they first hear that air has weight.",
+   "for": "The weight of the air above us really is the reason for the push.",
+   "against": "The card held the water in when the glass was upside down, so air pushes up. It held when the glass was on its side too, so air pushes sideways.",
    "status": "rejected"
   },
   {
-   "claim": "A tall tree lifts water like a straw, using the push of the air.",
-   "who": "Many people, because it is a natural guess.",
-   "for": "Water goes up a tree just as water goes up a straw.",
-   "against": "The push of air can lift water only about 10 metres, but some trees are over 100 metres tall. Scientists think the leaves pull the water up. The water holds together like a chain, because its particles stick to each other. The details are still debated.",
+   "claim": "A tall tree lifts water in the way a straw does, by the push of the air.",
+   "who": "Many people who have drunk through a straw and then looked up at a tree.",
+   "for": "Water goes up inside a tree, just as juice goes up inside a straw.",
+   "against": "The push of the air can lift water only about 10 metres, and some trees are more than 100 metres tall. Most scientists think that water leaving the leaves pulls up the water below it, because particles of water hold on to each other. They are still working out the details.",
    "status": "debated"
   },
   {
-   "claim": "A fall in air pressure usually means that rain or a storm is on the way.",
-   "who": "Weather forecasters and sailors for over 300 years.",
-   "for": "In many places, low pressure goes with clouds, rain and wind.",
-   "against": "Pressure alone does not tell you the weather. A forecast also needs temperature, wind and water in the air.",
+   "claim": "When the air pressure falls, rain or a storm is often on its way.",
+   "who": "Sailors and people who forecast the weather, for more than 300 years.",
+   "for": "In many places, low pressure comes with clouds, wind and rain.",
+   "against": "It doesn't always happen. To make a good forecast you also have to know about the wind, the warmth and the water in the air.",
    "status": "accepted"
   }
  ],
  "big_questions": [
   {
-   "q": "About 70 kilograms of air pushes on each side of your hand, and you feel nothing. If a push is the same on every side, is it still a push?",
+   "q": "About 70 kilograms of air push on each side of your hand, and your hand doesn't move. If two pushes cancel out, are they still there?",
    "kind": "deep",
-   "hint": "Think about what happens when you take the air from one side away."
+   "hint": "What would happen if the air on one side went away?"
   },
   {
-   "q": "A deep-sea fish lives with a push on her body a hundred times bigger than the push we feel. For her, is that push big, small, or just normal?",
+   "q": "A deep-sea fish has a hundred times more push on her body than you have on yours. For her, is that a big push, a small one, or just how the world is?",
    "kind": "big",
-   "hint": "Think about who is doing the feeling."
+   "hint": "Who is it that decides what is normal?"
   },
   {
-   "q": "Is a vacuum cleaner sucking or is the air pushing? Does it matter which word we use?",
+   "q": "An astronaut goes where there is almost no air. What does she have to take with her, and what is each thing for?",
+   "kind": "big",
+   "hint": "Air does two jobs for your body. One is breathing. What is the other?"
+  },
+  {
+   "q": "People believed Aristotle for almost 2,000 years when he said that nature hates an empty space. How do you decide when to believe an old idea and when to test it?",
+   "kind": "big",
+   "hint": "Well-makers had seen that their pumps stopped at about ten metres. Who listened to them?"
+  },
+  {
+   "q": "If you could see air, what would you see around you right now?",
    "kind": "deep",
-   "hint": "In the Straw with a Hole, the hole stopped the drink rising. Think about why, and about what the word 'suck' makes us picture."
+   "hint": "Think of the corner of the ceiling, under your bed, and the air between your eyes and this page."
   },
   {
-   "q": "Space is almost a vacuum. A rocket going up leaves the air behind. How does an astronaut stay alive, and what does she carry along with her?",
+   "q": "The air in your lungs was in the room a moment ago, and soon it will be in the room again. Where does the air end and where do you begin?",
    "kind": "big",
-   "hint": "Think about the push of the air on a body, and the air inside it."
+   "hint": "Some of the air you breathe in stays in your blood."
   },
   {
-   "q": "For 2,000 years people trusted Aristotle's famous idea that nature hates an empty space. Then Torricelli tested it. How do you decide when to trust an old idea, and when to test it?",
-   "kind": "big",
-   "hint": "Well-makers in Italy saw that their pumps would not lift water higher than about ten metres. Think about who listened to them."
-  },
-  {
-   "q": "Air pushes from the high-pressure side to the low-pressure side, and that makes wind. Does a big wind start from a small difference in pushes?",
+   "q": "Is a vacuum cleaner sucking, or is the air pushing? Does it matter which word we use?",
    "kind": "deep",
-   "hint": "Think about the straw. What does a small difference in push do to a drink?"
-  },
-  {
-   "q": "The air is part of you every time you breathe. Where does the air end and you begin?",
-   "kind": "big",
-   "hint": "Think about the air in your lungs a second ago, and a second from now."
+   "hint": "What do you picture when you hear \"suck\"? Is that what really happens?"
   }
  ],
  "story": {
@@ -376,23 +630,23 @@
   ]
  },
  "roots": {
-  "context": "We have found that air pushes on everything, that you never notice it, and that sucking is really air pushing. Now we ask what this tells us about ourselves and the world.",
+  "context": "You have found out that air pushes on everything, that you don't notice it, and that sucking is really air pushing. What does that tell us about ourselves and about the world?",
   "deep_truth": {
-   "truth": "Nothing sucks. When you sip through a straw, you take air out of the straw, so less air pushes on the drink inside it. The air pushing on the drink in the glass lifts it up. Suction is always a push from the side that has more air.",
-   "habit": "We say 'suck' and picture the empty place pulling. But an empty place has nothing in it to pull with. The word makes us look at the gap, when the push comes from the other side.",
-   "evidence": "In the Straw with a Hole, the straw with a hole near the top did not work, though the sip was just as hard. Covering the hole made it work again. Torricelli's tube stopped at 76 centimetres because the air's push, not a pull from the empty space, held the mercury up."
+   "truth": "Nothing sucks. When you sip, you take some air out of the straw, and the air on the juice in the glass pushes the juice up. Whenever something seems to be sucked in, air is pushing it from the other side.",
+   "habit": "We say \"suck\", and we picture an empty place that pulls. So we look at the empty place, where there is nothing to see, and we miss the air that is doing the work on the other side.",
+   "evidence": "With a hole near the top of the straw, you sipped just as hard and the juice didn't come. When you covered the hole, it came. And in Torricelli's tube the mercury stopped at 76 centimetres, because that is as much as the push of the air can hold."
   },
   "three": {
-   "who_am_i": "About 70 kilograms of air pushes on each side of your hand, and you feel nothing. The air pushes in on your hand and your body pushes back out with the same strength. The two pushes balance, so you are not squashed and you feel nothing.",
-   "what_is_life": "A fish, a bird and a tree each live in a place where the air or water pushes with a different strength, and each body pushes back from inside. Each body is made to push back at the strength of the push it has always lived with.",
-   "what_is_this_world": "We live at the bottom of a deep sea of air. Wind, weather, a straw and a pump all happen because the push is bigger in one place than in another."
+   "who_am_i": "The air is pushing on each side of your hand with about 70 kilograms, and your body is pushing back. It has done that since before you could think about it, and nobody had to teach you.",
+   "what_is_life": "A crow in the sky, a crab on the beach and a fish in the deep sea each live under a different push, and each body pushes back just as hard as it needs to. Bring the deep-sea fish up quickly and she can be hurt, because her body fits the place where she lives.",
+   "what_is_this_world": "We live at the bottom of a deep sea of air. When it pushes a little harder in one place than in another, air moves, and that's the wind. The same difference fills your straw and your lungs."
   },
-  "thread": "Still air looks empty and calm. Zoom in and it is billions of particles, flying and hitting every surface every second. The calm is really countless tiny pushes that balance each other. A straw, a pump, the wind and a storm all begin in the same way. One push becomes a little bigger than the push against it. So even where we see nothing, a great deal is going on.",
+  "thread": "The air in a quiet room looks empty and still. But its particles are flying about and hitting every wall, every leaf and every bit of your skin, all the time. It seems quiet because they push equally from all sides. When one side pushes a little less, even for a moment, something moves: juice in a straw, a curtain, a storm.",
   "teachings": [
    {
     "source": "Rig Veda 10.168, the hymn to Vata, the wind",
-    "teaching": "Hymn 10.168 of the Rig Veda says that the sound of the wind is heard but its form is not seen, and it calls the wind the self, or breath, of the gods (verse 4, as paraphrased).",
-    "link": "We cannot see air, but we know it by what it does. It holds a card on a glass of water and lifts a drink up a straw.",
+    "teaching": "This hymn is for Vata, the wind. It says that we hear the sound of the wind but don't see any form, and it calls the wind the breath of the gods.",
+    "link": "We can't see air either. We know about it from what it does, such as holding a card on a glass.",
     "verse": [
      "आत्मा देवानां भुवनस्य गर्भो यथावशं चरति देव एषः ।",
      "घोषा इदस्य शृण्विरे न रूपं तस्मै वाताय हविषा विधेम"
@@ -401,8 +655,8 @@
    },
    {
     "source": "Heraclitus, fragment B51 (Diels and Kranz numbering), ancient Greece, about 500 BCE",
-    "teaching": "Heraclitus said that things hold together by pulling against each other in opposite directions, like the string and the wood of a bow or a lyre.",
-    "link": "The card holds because the water pushes down and the air pushes up. The balance of two opposite pushes keeps it still.",
+    "teaching": "Heraclitus said that a thing can hold together because it is pulled in opposite directions. His example was a bow, where the string pulls one way and the wood pulls the other way.",
+    "link": "The card on the glass has two opposite pushes on it too, and it stays where it is because of both.",
     "verse": [
      "οὐ ξυνιᾶσιν ὅκως διαφερόμενον ἑωυτῷ συμφέρεται· παλίντονος ἁρμονίη ὅκωσπερ τόξου καὶ λύρης"
     ],
@@ -411,29 +665,29 @@
   ],
   "science": [
    {
-    "text": "Pressure comes from air particles hitting a surface billions of times every second. Their number and their speed set the size of the push.",
+    "text": "The push of the air comes from particles hitting a surface. How many there are and how fast they move decide how strong the push is.",
     "status": "settled"
    },
    {
-    "text": "Empty space is never quite empty. Experiments have measured a tiny push between two metal plates in a vacuum, the Casimir effect.",
+    "text": "Even a space with no air isn't completely empty. Two metal plates placed very close together in a vacuum are pushed towards each other by a tiny amount. This is called the Casimir effect, and it has been measured.",
     "status": "settled"
    }
   ],
   "other_view": {
-   "who": "Many physicists",
-   "view": "A difference in pressure can be described either way. 'The air pushes the drink up' and 'the straw sucks the drink up' are two ways of describing the same difference. The sums come out the same. So the word suction is fine for daily life, as long as we remember that nothing pulls from an empty place."
+   "who": "Many physics teachers and engineers",
+   "view": "They say that \"suction\" is a perfectly good word. \"The air pushes the juice up\" and \"the straw sucks the juice up\" are about the same difference in pressure, and if you work it out with numbers you get the same answer. They only ask you to remember that an empty place can't pull."
   },
   "practice": {
    "title": "Two pushes that cancel",
    "mins": 3,
-   "say": "Sit still and put your palms together in front of your chest. Push gently, then harder, then harder still. Notice that neither hand moves. Two strong pushes can look like nothing at all. Now relax your hands. Breathe in slowly three times. Feel the air coming in and going out. The air outside and the air in your chest are pushing on each other all day, in perfect balance.",
-   "kid": "Press your palms together. Push hard. Neither hand moves. Two strong pushes can look like nothing. Now breathe in slowly three times. Feel the air go in and out."
+   "say": "Sit comfortably and put your palms together in front of your chest. Push a little, then harder, then as hard as you can. Look at your hands. Both are being pushed hard, and they aren't moving. Now let your hands rest. Breathe in slowly and breathe out slowly, three times. When your chest gets bigger, the air in it has more room and pushes less, so the air in the room pushes its way in. Can you feel it come in through your nose?",
+   "kid": "Put your palms together in front of your chest and push as hard as you can. Your hands don't move, because each is pushing as hard as the other. Now rest your hands and breathe in and out slowly, three times. When your chest gets bigger, the air in the room pushes its way in. Can you feel it in your nose?"
   },
   "ask": [
-   "If a push is the same on every side, and you feel nothing, what else around you might be pushing without you noticing?",
-   "A fish in the deep sea lives with a push on her body a hundred times bigger than the push we feel. Is that push big, or small, or just normal? Who decides?",
-   "Is a vacuum cleaner sucking, or is the air pushing? Does it matter which word we use?",
-   "The air in your lungs a second ago is now in the room. Where does the air end and you begin?"
+   "Your hand is being pushed from both sides, and you didn't know it until now. What else might be going on around you that you don't notice?",
+   "Who is right about how strong the push of the sea is, you or the deep-sea fish?",
+   "If nobody had ever said the word \"suck\", how would you explain a straw to a friend?",
+   "The air you are breathing out now will be breathed in by someone else, perhaps a tulsi plant or a crow. Whose air is it?"
   ],
   "art": "A child sitting on a floor in the evening with palms pressed together, and soft arrows of air around her, equal on every side."
  },
@@ -2457,24 +2711,24 @@
  ],
  "open_questions": [
   {
-   "q": "How exactly does a siphon work? Is it air pressure, or the pull of one side of the water on the other?",
-   "why_open": "Everyone agrees on what a siphon does. Physics teachers and scientists still argue about the best explanation."
+   "q": "How exactly does a siphon work?",
+   "why_open": "Everybody agrees on what a siphon does. Scientists and teachers still disagree about how much the push of the air has to do with it."
   },
   {
-   "q": "How do deep-sea animals keep their bodies working under a push hundreds of times bigger than the push we feel?",
-   "why_open": "Scientists have found chemicals in deep-sea fish that seem to protect their proteins, but they do not yet know the whole story."
+   "q": "How do animals in the deepest sea keep their bodies working under such a big push?",
+   "why_open": "The push is so strong there that it bends the proteins in a body out of shape. Deep-sea fish have a chemical called TMAO that seems to protect their proteins, but it can't be the whole answer, because other animals live deeper than any fish we know of."
   },
   {
-   "q": "Is any space really empty, a perfect vacuum?",
-   "why_open": "Even in the emptiest space, scientists measure tiny pushes and flickers of energy. What is really there is still being studied."
+   "q": "Is there any place that is completely empty?",
+   "why_open": "Even between the galaxies there are a few particles. And in the emptiest space people can make, they still measure tiny pushes. What is really there is still being studied."
   },
   {
-   "q": "How do the tallest trees lift water more than 100 metres, when air can lift it only about 10?",
-   "why_open": "Scientists think leaves pull water up in a chain, but the details are still debated and tested."
+   "q": "How do the tallest trees lift water more than 100 metres?",
+   "why_open": "Most scientists think the leaves pull the water up like a chain. But a chain of water breaks easily when bubbles form in it, and how trees deal with that is still being studied."
   },
   {
-   "q": "Can we forecast the weather perfectly if we measure the air pressure everywhere?",
-   "why_open": "The air is made of billions of billions of particles, and a tiny difference at the start can grow into a big one. Nobody knows how far ahead a forecast can ever be right."
+   "q": "How many days ahead can anybody forecast the weather?",
+   "why_open": "Air has far too many particles to follow each one, and a tiny difference today can become a big one next week. Forecasts for a few days are good now. Nobody is sure where the limit is."
   }
  ],
  "ask_kids": [
@@ -2803,13 +3057,13 @@
    "intro",
    "a1",
    "e1",
+   "a2",
+   "e2",
    "summary",
    "terms",
    "explanations",
    "story",
    "g1",
-   "a2",
-   "e2",
    "videos",
    "ws-core",
    "a3",
@@ -2865,15 +3119,18 @@
    "Ayrton, H., 1915, the anti-gas fan (see Evelyn Sharp, Hertha Ayrton: a memoir, 1926)",
    "Torricelli experiment date: historians differ between 1643 and 1644 (Institute and Museum of the History of Science, Florence), so the unit says about 1643",
    "Ayrton fan: Science Museum Group and Imperial War Museum (idea of May 1915)",
-   "Yancey and others, PNAS 111, 2014: the deepest-fish depth of about 8,200 m is an extrapolation"
+   "Yancey and others, PNAS 111, 2014: the deepest-fish depth of about 8,200 m is an extrapolation",
+   "Al-Farabi, Risala fi'l-khala (Article on vacuum), translated by N. Lugal and A. Sayili, 1951; A. Sayili, Belleten 15, 1951",
+   "Gasparo Berti's water tube, about 1640 to 1643: Museo Galileo, Florence",
+   "India Mark II hand pump: UNICEF Supply Division (cylinder 15 to 45 m down, 3 m riser pipes); the Sholapur pump and field tests of 1976-77"
   ]
  },
  "how_we_found_out": {
-  "story": "About 2,300 years ago, the Greek thinker Aristotle taught that nature hates an empty space, so water has to follow a pump's piston to keep any gap from opening. People believed this for almost 2,000 years. Then, in the 1600s, well-makers in Italy found that their pumps would not lift water higher than about ten metres, and no one could say why. Around 1643, Evangelista Torricelli guessed that the weight of the air was holding the water up. His helper, Vincenzo Viviani, filled a glass tube about a metre long with mercury, a liquid metal 13.6 times heavier than water, and turned it over in a dish. The mercury sank to about 76 centimetres and stopped, leaving a space at the top. In 1648, Blaise Pascal's brother-in-law, Florin Périer, carried the tube up the Puy de Dôme, a mountain in France. The higher he went, the lower the mercury stood.",
-  "who": "Evangelista Torricelli and Vincenzo Viviani in Italy, and Blaise Pascal and Florin Périer in France",
-  "when": "About 1643, and 1648",
-  "wrong_idea": "The wrong idea was Aristotle's: that nature hates a vacuum and so fills every gap. The pump limit of about ten metres, Torricelli's empty space at the top of the tube, and the lower mercury on the mountain showed that the weight of air does the pushing, and that it pushes less with height.",
-  "context": "Does a pump really suck water up, or does something else push it? This card tells the true story of how people in Italy and France found out that the weight of air does the pushing."
+  "story": "If you pull up the piston in a pump, the water follows it. Why? About 2,300 years ago Aristotle, a thinker in Greece, had an answer. He said that nature hates an empty space, so the water has to rush in and fill the gap. Most people in Europe believed him for almost 2,000 years.\n\nBut not everybody left it there. More than 1,000 years ago al-Farabi, a thinker who lived in Baghdad, wrote about people who drew the air out of a small bottle, closed it with a finger, put it upside down in water and took the finger away. The water went up into the bottle. Was it because the empty space pulled the water? Al-Farabi said there was no empty space in the bottle. The air that was left had spread out.\n\nIn the 1600s, well-makers in Italy knew something that Aristotle's idea couldn't explain. Their pumps lifted water about ten metres and no higher, however well they were made. We don't know the names of these well-makers. Gasparo Berti in Rome wanted to see it for himself. Around 1640 he fixed a lead pipe about 11 metres tall to the outside of a house, filled it with water, and opened the bottom in a tub. The water came down to about ten metres and stopped there.\n\nEvangelista Torricelli thought he knew why. It wasn't the empty space at the top that held the water up. The air outside was pushing on the water in the tub. To test it with something smaller he chose mercury, which is 13.6 times as heavy as water. Around 1643 his friend Vincenzo Viviani filled a glass tube with it and turned it over in a dish, and the mercury stopped at about 76 centimetres, just as they had worked out.\n\nIn France, Blaise Pascal thought of one more test. If the weight of the air was doing it, the mercury should stand lower on a mountain. He was ill and lived far from the mountain, so in 1648 he asked his sister Gilberte's husband, Florin Périer, to carry the tube up the Puy de Dôme. A second tube stayed at the bottom with a monk, Father Chastin, who watched it all day, and it didn't change. At the top, the mercury stood more than 8 centimetres lower.",
+  "who": "Al-Farabi in Baghdad, Gasparo Berti, Evangelista Torricelli and Vincenzo Viviani in Italy, and Blaise Pascal, Florin Périer and Father Chastin in France. And well-makers whose names nobody wrote down.",
+  "when": "Al-Farabi lived until about 950 CE. Berti, Torricelli and Viviani did their tests around 1640 to 1644, and Périer climbed the mountain in 1648.",
+  "wrong_idea": "Most people in Europe believed that nature hates an empty space, and that this is why water follows the piston of a pump.",
+  "context": "This is about how people found out what really lifts the water in a pump, and why it took them so long."
  },
  "playtest": "Read as a parent and child in a city flat would use it, but not yet tried at home. Card on the Glass: fill the glass to the very top and slide the card on with no bubble. A paper card gets soggy after a minute, so a plastic card or a laminated sheet is better. Bottle with a Hole: a hole as thin as a sewing needle, about 1 millimetre, 4 centimetres from the bottom, is best. With a hole as wide as a matchstick the water keeps dribbling even with the cap on, and a very thin bottle may squash a little and let a bit more out. The steps say what to do. Squashing Bottle: the water must be hot but not boiling, or the bottle itself shrinks. Control bottle C shows this. Bottle A should squash within about 30 seconds, but a thick bottle may only dent, and the steps say to use a thin one. Suction Hook: small hooks typically hold about 0.5 to 2 kilograms, and the calculation shows the most that a perfect cup could hold, so the numbers do not match on purpose. Jar Barometer: the movement is a few millimetres, and heat moves it too, so keep it out of the sun. The siphon challenge works best with a clear tube that is completely full of water. The videos have no address yet. Facts to verify before the unit goes live: the Galileo pump limit of about 18 braccia, the Périer date of 19 September 1648, the Hertha Ayrton fan date of 1915, the claim that a breath holds more air particles than there are grains of sand on all the beaches, the Hughes and Richert and Binder papers on siphons, the Rig Veda 10.168 wording, and the boiling temperature of about 93 degrees at 2,000 metres.",
  "warm": {

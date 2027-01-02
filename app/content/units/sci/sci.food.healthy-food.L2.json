@@ -3,293 +3,521 @@
  "title": "Healthy food: foods that help us grow, give us energy and protect us",
  "level": 2,
  "summary": {
-  "text": "Spit makes thick rice paste go runny, but water does not. Why? In this lesson you will run that spit test and sort your own lunch by what each food does for your body. You will also play a card sorting game.",
-  "art": "Two steel katoris of white paste side by side: in one a spoon stands in thick paste, in the other the paste has gone thin and watery and runs off the spoon."
+  "text": "In this lesson you stir your own spit into thick rice paste and watch what it does. You sort your lunch by what each food does for your body, play two card games with Indian foods, and find out why a laddu is for some days and dal is for every day.",
+  "art": "A spoon of spit held over one of three steel katoris, two with white rice paste and one with curd, with a question mark above them."
  },
  "intro": {
-  "hook": "Think of a lunch of rice, dal, a vegetable and curd. That is four different foods on one plate. Why do we eat so many different foods at one meal? Why not fill up on just the one you like best?",
-  "again": "Why do we eat many different foods at one meal? Why not fill up on just the one you like best?",
-  "answer": "Food does three main jobs: it helps you grow and mend, gives you energy, and protects you from illness. Different foods are best at different jobs. Dal, milk and eggs help you grow, rice and chapati give most of your energy, and vegetables and fruit protect you. So a plate with several foods does all three jobs. A treat you love gives lots of energy, but does little to help you grow or to protect you.",
-  "text": "Here is something to try. Chew a piece of plain chapati for a long time. It starts to taste a little sweet, because something in your mouth is changing the food. In this lesson we test what spit does to rice-flour paste. We find out why food gives us energy. We also sort the foods of your own lunch by what they do for your body. And we ask why sweets are treats, not every-meal foods.",
-  "art": "A girl of seven chewing slowly with her eyes closed, holding a torn piece of chapati, with a curious look on her face."
+  "hook": "Think of a lunch of rice, dal, a vegetable and curd. Somebody cooked four different things for that one plate, and it would have been much less work to make only rice. So why do we eat so many different foods at one meal? Why not fill up on just the one you like best?",
+  "again": "Why do we eat many different foods at one meal, and not fill up on just the one we like best?",
+  "answer": "Your body needs three things from food: something to grow and mend with, energy to move and think, and help to stay well. Dal, eggs and milk are best for growing, rice and chapati give most of the energy, and vegetables and fruit help you stay well. No single food does all three well enough for a child who is growing. If you ate only rice, or only sweets, you'd be full, but your body would still be missing some of what it needs.",
+  "text": "Chew a small piece of plain chapati for a long time, about thirty chews, before you swallow. Does the taste change? Something in your mouth is already working on that food. In this lesson you test what your spit does, sort the foods of your own lunch by what they do for you, and find out why a sweet is a treat and not a whole meal.",
+  "art": "A girl of seven chewing slowly with her eyes closed, holding a torn piece of chapati, with a curious look on her face.",
+  "hook_art": "A steel thali with four foods on it: rice, dal, a green vegetable and curd, each with its name."
  },
  "outcomes": [
   "By the end I can say the three jobs food does: help me grow, give me energy, and protect me.",
   "By the end I can name two foods for each job, from meals we eat at home.",
-  "By the end I can show that my spit makes thick starch paste runny, and say that it is cutting starch into sugar.",
+  "By the end I can explain what my spit does to the starch in rice and chapati.",
   "By the end I can say why sweets, fried snacks and sweet drinks are treats, good in small amounts.",
-  "By the end I can say that one food often does more than one job.",
+  "By the end I can name a food that does more than one job.",
   "By the end I can make a guess, test it fairly, and say what I saw."
  ],
  "cards_mins": 10,
  "terms": [
   {
    "term": "Energy",
-   "meaning": "Energy is what your body uses to move, think, keep warm and grow.",
+   "meaning": "Energy is what gets used up when your body does anything at all: when you run, think, keep warm, and when your heart beats while you sleep. You get it from food.",
    "example": "You use energy when you run up the stairs of your building.",
    "art": "A child running up a flight of stairs in a block of flats, with a bowl of rice on a table behind."
   },
   {
    "term": "Grow foods",
-   "meaning": "Grow foods help your body build and mend itself: muscles, skin, hair and blood. Scientists call the main building part protein.",
+   "meaning": "Grow foods have a lot of protein. Protein is what your body uses to build and mend muscles, skin, hair and blood.",
    "example": "Dal, chana, milk, curd, paneer, eggs, fish and groundnuts are grow foods.",
    "art": "A steel plate with a bowl of dal, a glass of milk, a boiled egg and a small heap of groundnuts."
   },
   {
-   "term": "Energy foods",
-   "meaning": "Energy foods give your body most of the energy it uses. Grains, potatoes, sugar, ghee and oil are energy foods.",
-   "example": "Rice, ragi, chapati, idli, poha and potatoes are energy foods.",
+   "term": "Go foods",
+   "meaning": "Go foods give your body most of its energy, so they are also called energy foods. Grains and potatoes are go foods because they are full of starch. Ghee, oil and sugar give a lot of energy too.",
+   "example": "Rice, ragi, chapati, idli, poha and potatoes are go foods.",
    "art": "A heap of rice, a ragi ball, a chapati, two idlis and a potato on a banana leaf."
   },
   {
    "term": "Protect foods",
-   "meaning": "Protect foods help your body stay well and fight illness. They give tiny amounts of helpers called vitamins and minerals.",
+   "meaning": "Protect foods have vitamins and minerals, which help your body stay well. You need only tiny amounts of them, but you do need them.",
    "example": "Greens, carrots, tomatoes, guavas, amla, bananas and papaya are protect foods.",
-   "art": "A bunch of green spinach, a carrot, a tomato, a guava, two amla and a slice of papaya."
+   "art": "Guavas growing on a tree."
   },
   {
    "term": "Starch",
-   "meaning": "Starch is the main food stored in grains and potatoes. It is made of many sugar pieces joined in long chains.",
+   "meaning": "Starch is food that plants like rice, wheat and potato store for themselves. It is made of many tiny pieces of sugar joined in a long chain.",
    "example": "Rice, ragi, wheat and potatoes are full of starch.",
-   "art": "A grain of rice drawn very big, with a zoom-in circle showing a long chain of small beads."
+   "art": "A grain of rice, with a zoom-in circle showing a chain of small beads. Each bead is one piece of sugar."
   },
   {
    "term": "Cereal",
-   "meaning": "A cereal is a grain that people grow and eat, like rice, wheat, ragi or bajra. Cereals are full of starch.",
-   "example": "Rice in Kerala, wheat for chapati in Punjab and ragi in Karnataka.",
+   "meaning": "A cereal is a grass plant that we grow for the grain, and the grain is called a cereal too. Rice, wheat, ragi and bajra are cereals, and all of them are full of starch.",
+   "example": "People eat a lot of rice in Kerala, wheat chapatis in Punjab, and ragi in Karnataka.",
    "art": "Four small heaps of grain: white rice, golden wheat, brown ragi and round bajra."
   },
   {
    "term": "Pulse",
-   "meaning": "A pulse is the dried seed of a bean or lentil plant. Pulses give protein for growing.",
-   "example": "Moong, masoor, chana and rajma are all pulses. We cook them as dal.",
+   "meaning": "A pulse is the dried seed of a bean, pea or lentil plant. Pulses give protein for growing, and starch for energy too.",
+   "example": "Moong, masoor, chana and rajma are pulses. We cook them as dal and curries.",
    "art": "Four small bowls of moong, masoor, chana and rajma, each with a label."
   },
   {
    "term": "Saliva",
-   "meaning": "Saliva is the proper word for spit. It wets your food and starts breaking it down.",
-   "example": "Your mouth fills with saliva when you smell hot dosa.",
+   "meaning": "Saliva is another word for spit. It wets your food so that you can swallow, and it starts to cut up the starch in the food.",
+   "example": "Your mouth fills with saliva when you smell a hot dosa.",
    "art": "A child smelling a plate of hot dosa, with a small speech bubble showing a watering mouth."
   },
   {
    "term": "Treat",
-   "meaning": "A treat is a food we have now and then, in a small amount. Treats have lots of sugar, fat or salt, and very little that helps you grow or stay well.",
+   "meaning": "A treat is a food we eat now and then, in a small amount. Treats have a lot of sugar, fat or salt, and very little that helps you grow or stay well.",
    "example": "A laddu at Diwali, a piece of mysorepak, or a packet of chips on a trip.",
-   "art": "A small steel plate holding one laddu, one piece of mysorepak and a few chips, with a small label Treat. Shown close from above on a plain table, bright and simple."
+   "art": "A steel plate with one laddu, one piece of mysorepak and a few chips."
   }
  ],
  "explanations": [
   {
    "concept": "Food has three main jobs",
    "status": "defined",
-   "definition": "Food helps your body grow and mend, gives it energy, and protects it from illness.",
-   "description": "Your body grows taller every year, mends a cut finger, and runs, thinks and keeps warm. Food does all of this. Grow foods like dal, milk, eggs and fish give protein, the main building part of muscle, skin and blood. Energy foods like rice, ragi, chapati and potatoes give most of your energy. Protect foods like greens, vegetables and fruit give vitamins and minerals, which help you stay well.",
+   "description": "You're taller than you were on your last birthday, and the scrape you got on your knee last month has closed up. Your body made that new bone and new skin from what you ate. Building and mending is the first job of food, and the foods that are best at it are called grow foods. Dal, milk, curd, eggs and fish are grow foods.",
    "examples": [
-    "An idli with sambar and a banana gives energy from the idli, grow food from the dal in the sambar, and protect food from the vegetables and banana.",
-    "Poha with peanuts, peas and a squeeze of lemon is a breakfast with all three jobs.",
-    "Fish curry and rice, eaten in Bengal and Kerala, gives grow food and energy food. A side of greens adds protect food."
+    "Idli with sambar and a banana: the idli is a go food, the dal in the sambar is a grow food, and the vegetables and the banana are protect foods.",
+    "Poha with groundnuts, peas and a squeeze of lemon has all three jobs on one plate.",
+    "Fish curry and rice, eaten in Bengal and Kerala, gives a grow food and a go food. Some greens beside it add a protect food."
    ],
    "perspectives": [],
-   "context": "This card says what food does for your body.",
-   "art": "A child-sized thali divided into three coloured parts: rice and chapati in yellow, dal and curd in red, greens and fruit in green.",
-   "tier": "req"
-  },
-  {
-   "concept": "Food families, and food that mends",
-   "status": "idea",
-   "description": "Foods come in families with their own names. Rice, wheat, ragi and bajra are cereals, which are grains. Dal, rajma, chana and moong are pulses, which are dried seeds of bean plants. Fruits, vegetables and milk are families too. Food also mends you. When you scrape your knee, the protein in dal, egg or paneer helps build new skin. The vitamin C in a guava, an amla or a lemon helps the cut close.",
-   "examples": [
-    "Chapati is made from wheat, a cereal. The dal you eat with it is a pulse.",
-    "A guava eaten after a scraped knee gives vitamin C to help the cut close.",
-    "Curd, a vegetable sabzi and a fruit are three more families on one plate."
+   "context": "What food does for your body.",
+   "art": "A round plate in three parts. Dal and milk are in the part marked Grow, rice and chapati in Go, and greens and a carrot in Protect.",
+   "tier": "req",
+   "definition": "Food helps your body grow and mend, gives it energy, and helps it stay well.",
+   "more": [
+    "The second job is energy. Energy isn't a thing you can see or hold. It's the word we use for what gets used up whenever anything moves, grows or gets warm. You need energy to run and climb, but also to think, to keep warm, and to keep your heart beating when you're fast asleep. The foods that give most of it are called go foods (or energy foods), like rice, ragi, chapati and potatoes.",
+    "The third job is to help you stay well, so that your blood, your eyes and your skin work as they should, and your body can fight illness. Greens, carrots, guavas and other vegetables and fruit are best at this, and we call them protect foods.",
+    "So what would happen if you ate only rice, every day, because you love rice? You'd have energy to run about, but far too little to build new muscle with, and not enough to stay well. This is why we eat many foods and not only one."
    ],
-   "perspectives": [],
-   "context": "This card names the food families and says how food repairs the body.",
-   "art": "A table with piles of rice, wheat, dal, a guava, a bowl of vegetables and a glass of milk, each with a name card.",
-   "tier": "req"
+   "pics": [
+    {
+     "at": 2,
+     "art": "Three columns. Grow: dal, milk and an egg. Go: rice, a chapati and a potato. Protect: spinach leaves, a carrot and a guava.",
+     "caption": "Three foods for each job."
+    }
+   ]
   },
   {
-   "concept": "How energy foods give us energy",
+   "concept": "Grow foods: what you are built from",
    "status": "defined",
-   "definition": "Energy foods are full of starch, and starch is long chains of sugar. Your body cuts the chains into sugar and uses the sugar for energy.",
-   "description": "Rice and chapati do not taste sweet, but their starch is made of sugar pieces joined in long chains. Saliva, or spit, has a helper called amylase that cuts the chains into short pieces of sugar. That is why chapati tastes a little sweet if you chew it for a long time. It is also why spit made the thick rice-flour paste runny in the Spit Test. Your gut finishes the job, and the sugar goes into your blood for every part of you to use.",
+   "description": "Between 6 and 10 years old, most children grow about 5 or 6 cm taller every year. To get taller you need more bone, more muscle, more skin and more blood. Where does your body get all of that from? It builds it out of food, and for building, the most useful part of food is called protein. Dal, chana, groundnuts, milk, curd, paneer, eggs, fish and meat all have a lot of protein.",
+   "examples": [
+    "Hair and nails grow all the time, and both are made almost completely of protein.",
+    "Families who eat no meat, fish or eggs get protein from dal, chana, rajma, groundnuts, milk, curd and paneer.",
+    "Grown-ups have stopped getting taller, but they still need protein, because skin, blood and muscle wear out and have to be made again."
+   ],
+   "perspectives": [],
+   "context": "What protein is, and what your body does with it.",
+   "art": "A bowl of dal, a glass of milk, an egg, a fish and groundnuts, each with a name.",
+   "tier": "req",
+   "definition": "Grow foods have a lot of protein, which the body uses to build and mend itself.",
+   "more": [
+    "But if you eat dal, why don't you turn into dal? Because your body first takes the protein of the dal apart into small pieces. Then it joins the pieces again in a new order, and that makes your own muscle, your own hair and your own skin.",
+    "Your body mends itself in the same way. When you scrape your knee, a hard scab forms on top, and new skin is being built under it. That new skin is made with protein from what you've been eating."
+   ],
+   "pics": [
+    {
+     "at": 1,
+     "art": "Coloured blocks joined as dal protein, then the same blocks loose, then the same blocks joined in a new order as the child's own protein.",
+     "caption": "Each block is one small piece of protein. The same pieces are used again in a new order."
+    },
+    {
+     "at": 2,
+     "art": "Three pictures of a knee: a fresh scrape, a brown scab on top with new skin growing under it, and the healed knee.",
+     "caption": "A scraped knee, from the first day to healed."
+    }
+   ]
+  },
+  {
+   "concept": "Protect foods: tiny amounts that keep you well",
+   "status": "defined",
+   "description": "Spinach doesn't have much protein, and it gives very little energy. So why do grown-ups keep putting it on your plate? Because of things in it that are far too small to see or to taste, called vitamins and minerals. You need only a tiny amount of each in a day, for some of them less than a grain of salt. But your body can't make most of them by itself, so they have to come from food.",
+   "examples": [
+    "A scraped knee needs two jobs done: protein from dal or an egg to build the skin, and vitamin C from a guava to help the cut close.",
+    "A banana, a papaya and a slice of cucumber are all protect foods.",
+    "Milk and ragi have a lot of a mineral called calcium, which goes into your bones and teeth."
+   ],
+   "perspectives": [],
+   "context": "What vitamins and minerals are.",
+   "art": "Spinach, a carrot, a tomato, a guava, two amla and a slice of papaya, each with a name.",
+   "tier": "req",
+   "definition": "Protect foods have vitamins and minerals. The body needs only tiny amounts of them, but it can't stay well without them.",
+   "more": [
+    "Each one helps with different work. Vitamin C, which is in guava, amla and lemon, helps a cut close. Your body makes vitamin A from carrots, papaya and greens, and uses it for your eyes. Iron is a mineral in greens, dal and meat, and your blood needs it to carry oxygen, the part of the air that keeps you alive, around your body.",
+    "What happens if one is missing? If somebody gets no vitamin C for a few months, their gums bleed and their cuts stop healing. When they eat fruit like guava or amla again, they get better. Since no one fruit or vegetable has enough of everything, it's good to eat different ones, of different colours."
+   ],
+   "pics": [
+    {
+     "at": 1,
+     "art": "Three rows. Guava, amla and lemon with a closing cut. Carrot, papaya and greens with an eye. Greens and dal with a drop of blood.",
+     "caption": "Vitamin C, vitamin A and iron, where to find them and what they help with."
+    }
+   ]
+  },
+  {
+   "concept": "Starch: sugar joined in long chains",
+   "status": "defined",
+   "description": "Why do rice, chapati and potatoes give you so much energy? All three come from plants, and a plant makes sugar in the leaves, using sunlight. The plant doesn't use up all of this sugar at once. A rice plant joins the extra sugar into long chains and stores them in the grain, for the baby plant that will grow from it one day. These chains are called starch.",
+   "examples": [
+    "Rice, wheat, ragi, jowar, bajra, maize, potato, sweet potato and tapioca are all full of starch.",
+    "Ragi mudde, a ball of cooked ragi flour eaten in Karnataka, is mostly starch and water, so it is a go food.",
+    "Poha is rice that has been pressed flat, so it has as much starch as other rice."
+   ],
+   "perspectives": [],
+   "context": "What is inside go foods.",
+   "art": "A rice plant with a grain, and a zoom-in circle showing chains of beads inside the grain.",
+   "tier": "req",
+   "definition": "Starch is food stored in grains and potatoes. It is made of many tiny pieces of sugar joined in a long chain.",
+   "more": [
+    "Look at the picture and think of each bead as one tiny piece of sugar. We drew ten, but a real chain has hundreds of pieces, or even thousands, and there are more chains in one grain of rice than anyone could count.",
+    "Then why doesn't plain rice taste sweet, if it is made of sugar? Your tongue can only notice small pieces of sugar. A whole chain is too big, so it tastes of almost nothing until something cuts it up. And your body has something that can."
+   ],
+   "pics": [
+    {
+     "at": 1,
+     "art": "One chain of ten beads, labelled: one bead is one piece of sugar, the whole chain is starch.",
+     "caption": "A very short piece of a starch chain."
+    }
+   ]
+  },
+  {
+   "concept": "Your spit cuts starch into sugar",
+   "status": "defined",
+   "description": "In the Spit Test we stirred spit into one bowl of thick rice paste and water into another. After ten minutes the paste with spit was runny, and the paste with water was still thick. Why? When rice flour is cooked in water, the long starch chains spread out and get tangled up with each other, a bit like a bowl of noodles. The tangle holds the water in, so the paste is thick.",
    "examples": [
     "A piece of chapati chewed thirty times starts to taste a little sweet.",
-    "Thick rice-flour paste with spit stirred in goes runny in about ten minutes.",
-    "Ragi mudde, a ball of cooked ragi flour eaten in Karnataka, is mostly starch, so it is an energy food."
+    "If you lick your spoon and put it back in a bowl of thick kheer, the kheer can go thin.",
+    "Everybody's spit has amylase, but some people have much more of it than others, so their paste goes runny faster."
    ],
    "perspectives": [],
-   "context": "This card says how rice and chapati turn into energy. It goes with the Spit Test experiment.",
-   "art": "A long chain of round beads in a mouth, being snipped into short pieces by small scissors labelled amylase.",
-   "tier": "req"
+   "context": "What happened in the Spit Test, and how rice and chapati become energy.",
+   "art": "A long chain of ten beads, and below it the same ten beads cut into five short pieces. An arrow between them is marked amylase cuts.",
+   "tier": "req",
+   "definition": "Spit has a helper called amylase, which cuts starch into small pieces of sugar. The body uses the sugar for energy.",
+   "more": [
+    "Spit (the proper word is saliva) is mostly water, but it also has a helper in it called amylase, which you say as AM-ih-layz. Amylase cuts the starch chains into small pieces. Small pieces can't tangle, so they slide past each other, and the paste runs.",
+    "This happens every time you eat rice or chapati. The small pieces are sugar, and your tongue can taste them, which is why a piece of chapati chewed for a long time starts to taste a little sweet.",
+    "You usually swallow long before all the starch is cut. So your gut, the long tube in your belly that food passes through, has more amylase and finishes the cutting. The sugar then goes through the wall of the gut into your blood, and the blood carries it to every part of you, from your toes to your brain, to be used for energy.",
+    "And the curd? We put spit in that too, and it stayed thick. Curd is thick because of the protein in milk. Amylase can cut only starch, so it can't do anything to the protein."
+   ],
+   "pics": [
+    {
+     "at": 1,
+     "art": "Left: long tangled chains, labelled thick paste. Right: the same beads in short pieces of two, labelled runny paste. Between them an arrow marked amylase cuts.",
+     "caption": "The same paste before and after the amylase in spit has cut the chains. Not to scale."
+    },
+    {
+     "at": 3,
+     "art": "A child's body in outline with the path of food: mouth, food pipe, stomach and gut, and then an arrow from the gut to the blood.",
+     "caption": "Where the sugar goes after you swallow."
+    }
+   ]
   },
   {
-   "concept": "Treats in small amounts",
+   "concept": "How do we know it was the spit?",
    "status": "defined",
-   "definition": "Treats give lots of energy from sugar or fat, but little to help you grow or protect you. So they are best now and then, in small amounts.",
-   "description": "Sweets, sweet drinks, chips and fried snacks taste very good and give a lot of energy quickly. But they do little to help you grow or to protect you. If treats fill your tummy, there is less room for foods that build and protect you. Sugar also stays on your teeth, where tiny living beings called bacteria feed on the sugar and make acid. So a treat is for sometimes, like payasam at Onam or a sweet at Durga Puja. Many people call these foods junk food. A plate of dal, rice, sabzi and curd is the opposite. It fills you up and helps you grow, run and stay well.",
+   "description": "When you stir spit into paste you also make it wetter. So maybe the paste went runny only because it got wetter, and the spit had nothing special in it? That's a good doubt to have, and it is the reason we had a second bowl of paste.",
    "examples": [
-    "Many sweet fizzy drinks have about 4 to 5 teaspoons of sugar in one 200 ml glass.",
-    "A small plate of murukku at Diwali is a treat. A plate every day after school is not.",
-    "A guava gives sweetness and vitamins that protect you, together. A packet of sweets gives only the sweetness."
+    "To find out if a plant grows taller in sunlight, you would use two plants of the same kind and the same size, give them the same water, and change only the light.",
+    "Counting how long the paste hangs on the spoon is better than only looking, because you can compare two numbers.",
+    "If two friends race and one starts ahead, you can't tell who is faster. That race isn't a fair test."
    ],
    "perspectives": [],
-   "context": "This card says why some foods are treats.",
-   "art": "A banana leaf at an Onam feast, with rice, vegetables and dal, and one small cup of payasam at the edge.",
-   "tier": "rec"
+   "context": "Why there was a bowl with water in the Spit Test.",
+   "art": "Two katoris of white paste. A spoon of water goes into one, and a spoon of spit into the other.",
+   "tier": "req",
+   "more": [
+    "Into that bowl we stirred plain water, half a teaspoon, the same amount as the spit. Everything else was the same too: the paste came from one pot, both bowls got 2 tablespoons, both were stirred ten times, and both waited ten minutes. Only one thing was different, water in one bowl and spit in the other. If you change only one thing, you can tell what made the difference, and we call that a fair test.",
+    "The bowl with water stayed thick, so wetness alone wasn't enough. It had to be something in the spit.",
+    "You also made a guess before the test. Maybe you said the bowl with water would go runniest, and then it didn't. That doesn't mean you did badly or that the test is broken. You just say, \"My guess was wrong, the spit did something that water didn't do.\" Scientists' guesses turn out wrong very often, and that is how they find out new things."
+   ],
+   "pics": [
+    {
+     "at": 1,
+     "art": "Two katoris side by side with a list of what is the same: paste from one pot, 2 tablespoons, 10 stirs, 10 minutes. Under them, one thing that is different: water, spit.",
+     "caption": "What was the same in the two bowls of paste, and what was different."
+    }
+   ],
+   "definition": "In a fair test only one thing is different, so we can tell what made the difference."
+  },
+  {
+   "concept": "Treats, now and then",
+   "status": "defined",
+   "description": "Laddus, chips, fizzy drinks and samosas taste very good, and they do give you energy, a lot of it. So why can't we have them for lunch every day? Because that is nearly all they give. Most of them have very little protein, and hardly any vitamins and minerals.",
+   "examples": [
+    "A few murukkus at Diwali are a treat. A plateful every day after school would leave less room for dinner.",
+    "A ripe guava tastes sweet too, but it also gives you vitamin C. A packet of sweets gives you only the sugar.",
+    "Some people call chips and fizzy drinks junk food. Treat is a kinder word, and it also tells you how often to eat them."
+   ],
+   "perspectives": [],
+   "context": "Why some foods are for now and then.",
+   "art": "A banana leaf with rice, dal and vegetables, and one small cup of payasam at the edge.",
+   "tier": "req",
+   "definition": "Treats give a lot of energy from sugar or fat, but very little that helps you grow or stay well. So they are best now and then, in small amounts.",
+   "more": [
+    "Your tummy has only so much room. If you fill it with chips at five o'clock, you won't want the dal and vegetables at dinner, and then your body doesn't get what it needs to build and mend itself. When this happens once, nothing much goes wrong. When it happens every day, your body keeps missing something.",
+    "How much sugar are we talking about? Many fizzy drinks have about 5 level teaspoons of sugar in one 200 ml glass. Anything very sweet is also hard on your teeth, if you have it often.",
+    "None of this makes a treat a bad food, or you a bad person for liking it. Payasam at Onam, sheer khurma at Eid, sandesh at Durga Puja and cake at Christmas are part of the fun of being together. Eat it slowly and enjoy it, along with a meal that has all three jobs in it."
+   ],
+   "pics": [
+    {
+     "at": 1,
+     "art": "Two outlines of a stomach. One is filled with chips and a sweet drink, and a bowl of dal and vegetables waits outside. The other has dal, rice and vegetables with room for a small sweet.",
+     "caption": "If treats fill your stomach, there is no room left for the dal and vegetables."
+    }
+   ]
   },
   {
    "concept": "One food can do more than one job",
    "status": "idea",
-   "description": "Most foods are a mix. Milk gives protein to grow, fat and sugar for energy, and calcium for bones and teeth. Dal gives protein and starch. Groundnuts give protein and lots of fat. So when we call dal a grow food, we mean growing is the job it does best. Nutrition scientists sort food in many ways, and they do not all use the same groups.",
+   "description": "Imagine you have three sheets of paper marked Grow, Go and Protect. Which one would you put milk on? Milk has protein, so it helps you grow. But it also has fat and sugar, which give you energy, and calcium, a mineral that makes bones and teeth strong. So milk could go on all three sheets, and that isn't a mistake.",
    "examples": [
-    "Milk helps you grow, gives energy, and keeps bones strong.",
-    "Rajma and chana give protein for growing, and starch for energy.",
-    "Ragi gives energy, and also a lot of calcium for bones."
+    "Rajma and chana give protein for growing and starch for energy.",
+    "Ragi gives energy, and also a lot of calcium for your bones.",
+    "A banana has sugar for energy, and vitamins and minerals too."
    ],
    "perspectives": [
     {
      "who": "Teachers and doctors who use three food groups",
-     "explanation": "Grow, energy and protect are easy to remember, and they help a family plan a meal with a bit of everything."
+     "explanation": "Grow, go and protect are easy to remember, and a family can use them to check a meal in a minute, without weighing anything."
     },
     {
      "who": "Nutrition scientists",
-     "explanation": "Real foods are mixtures. They count the protein, starch, fat, vitamins and minerals in each food, and use more than three groups."
+     "explanation": "Real foods are mixtures, so they measure how much protein, starch, fat, vitamins and minerals each food has. India's food scientists in Hyderabad use many more than three groups."
     }
    ],
-   "context": "This card is about foods that do more than one job.",
-   "art": "A glass of milk in the middle, with three arrows to a growing child, a running child and a strong white tooth.",
-   "tier": "rec"
+   "context": "Foods that fit on more than one sheet.",
+   "art": "A glass of milk in the middle, with three arrows going out to the words grow, go and protect.",
+   "tier": "req",
+   "more": [
+    "Most foods are like this. Dal is a grow food because it has a lot of protein, but it has even more starch than protein, so it gives energy too. Groundnuts have protein, and so much oil that people press them to make cooking oil. Even rice has a little protein in it.",
+    "So when we call something a grow food, we only mean that we eat it mostly for that job. It's a handy way to check a plate: is there something for growing, something for energy and something to protect me? If one is missing, you know what to add."
+   ],
+   "pics": [
+    {
+     "at": 1,
+     "art": "A table with ticks. Milk: grow, go, protect. Dal: grow, go, protect. Groundnuts: grow and go. Rice: go, with a small tick for grow.",
+     "caption": "A big tick is a job the food does well. A small tick means a little."
+    }
+   ]
+  },
+  {
+   "concept": "Food families: cereals and pulses",
+   "status": "defined",
+   "description": "Shopkeepers, farmers and cooks sort foods in a different way, by what part of which plant it is. Rice, wheat, ragi, jowar and bajra are all grains, the small dry seeds of plants in the grass family. They are called cereals. Breakfast cereal from a box gets its name from them, because it is made from grains too.",
+   "examples": [
+    "Chapati is made from wheat, which is a cereal. The dal you eat with it is a pulse.",
+    "Besan, the flour in pakoras, is ground chana, so it comes from a pulse.",
+    "Fruits, vegetables, milk and eggs are other families of food."
+   ],
+   "perspectives": [],
+   "context": "Another way to sort food, by the plant it comes from.",
+   "art": "Four steel bowls: rice and wheat marked cereals, moong and chana marked pulses.",
+   "tier": "opt",
+   "more": [
+    "Moong, masoor, chana and rajma are seeds as well, but they come from bean, pea and lentil plants, and they grow inside a pod. Once they are dry we call them pulses. Dal is made from pulses, often with the skin taken off and each seed split in two.",
+    "Cereals are mostly starch. Pulses have starch too, but about two or three times as much protein. That's why so many meals in India have one of each: dal and rice, rajma and chawal, chapati and chana, or idli, which is made from rice and urad dal together."
+   ],
+   "pics": [
+    {
+     "at": 1,
+     "art": "Left: a head of wheat with its grains, labelled cereal. Right: an open pod with round seeds, labelled pulse.",
+     "caption": "Cereal grains grow on a grass plant. Pulses grow in a pod."
+    }
+   ],
+   "quiz": [
+    12
+   ],
+   "definition": "Cereals are the grains of plants in the grass family. Pulses are the dried seeds of bean, pea and lentil plants."
   },
   {
    "concept": "Water, the drink your body needs",
-   "status": "idea",
-   "description": "More than half of your body is water. Water carries the good parts of food around your body in your blood. It also leaves your body as sweat, which cools you on a hot day, and as pee, which takes away waste. You lose water all day, so you must drink to replace it. Water gives no energy and does not build muscle like dal does. But without it, no food can do its work. Thirst is your body asking for water.",
+   "status": "defined",
+   "description": "Is water a grow food, a go food or a protect food? None of them, really. Water gives you no energy, and you can't build muscle out of it the way you can from dal. But more than half of your body is water, and without it no food could do its work.",
    "examples": [
-    "After a game of kabaddi your shirt is wet with sweat. A glass of water gives back what you lost.",
-    "On a hot day in Rajasthan, people drink chaas, nimbu pani and plain water from a matka to stay cool inside.",
-    "Fruits like watermelon and cucumber have a lot of water in them, so they help too."
+    "After a game of kabaddi your shirt is wet with sweat. Drinking water gives back what you lost.",
+    "On a hot day in Rajasthan, people drink chaas, nimbu pani and plain water from a matka.",
+    "Watermelon and cucumber are almost all water, so they help too."
    ],
    "perspectives": [],
-   "context": "This card says what water does, which no food group does.",
-   "art": "A child drinking from a steel glass after play, with arrows showing water going into the blood and out as sweat.",
-   "tier": "rec"
+   "context": "What water does for you.",
+   "art": "A steel glass of water beside a clay matka.",
+   "tier": "opt",
+   "more": [
+    "Your blood is mostly water, and it carries the sugar, protein and vitamins from your food to every part of you. Water also leaves your body all day long. Some goes out as sweat, which cools you when it dries, some as pee, which takes away waste, and some in your breath.",
+    "What goes out has to come back in, so you need to drink through the day, and more when it's hot or when you've been running. Feeling thirsty is your body asking for water."
+   ],
+   "pics": [
+    {
+     "at": 1,
+     "art": "A glass of water with an arrow into a child's body, and three arrows out: sweat, pee and breath.",
+     "caption": "Water goes in when you drink, and leaves in three ways."
+    }
+   ],
+   "quiz": [
+    14
+   ],
+   "definition": "Water carries food around the body, cools it, and takes waste out. We lose water all day, so we need to drink."
   },
   {
    "concept": "Different ages need different food",
-   "status": "idea",
-   "description": "A tiny baby needs only milk for about the first six months, and mother's milk is best. Then the baby slowly starts soft foods like mashed rice, dal water and banana. In many Indian families this first rice is a small ceremony called annaprashan. A child is growing taller every year, so a child needs plenty of grow foods like dal, milk and eggs, and energy foods for running and play. Grandparents have finished growing. Their teeth are often weaker, so they eat softer food like khichdi and curd. Many elders also eat less salt and sugar, and need calcium to keep bones strong. Everyone still needs all three jobs of food, just in different amounts and in a form their body can manage.",
+   "status": "defined",
+   "description": "If there's a baby in your family, you may have noticed that they get no dal and no rice at first. For about the first six months a baby needs only milk, and breast milk is best if they can have it. It has everything a tiny baby needs for all three jobs, and a baby's body isn't ready for other food yet. Babies who can't have breast milk get a special milk made for babies.",
    "examples": [
-    "A six-month-old tastes a smear of mashed banana. A seven-year-old eats an egg and a chapati.",
-    "A grandmother with weak teeth has soft khichdi with ghee and a glass of buttermilk.",
-    "The whole family sits at one meal, but each plate is a little different."
+    "A seven-month-old tastes a little mashed banana while a seven-year-old eats an egg and a chapati.",
+    "A grandmother with weak teeth has soft khichdi with a little ghee.",
+    "Someone who is expecting a baby needs more food than before, and extra iron, because a baby is growing inside them."
    ],
    "perspectives": [],
-   "context": "This card says why a baby, a child and a grandparent do not eat the same things.",
+   "context": "Why a baby, a child and a grandparent eat different things.",
    "art": "Three bowls on a table: mashed banana for a baby, a full thali for a child, and soft khichdi for a grandmother.",
-   "tier": "rec"
+   "tier": "opt",
+   "more": [
+    "At around six months, the baby starts on soft foods like mashed rice, dal and banana, along with the milk. In many Indian families the first rice is a small ceremony, called annaprashan in many places and choroonu in Kerala.",
+    "You are growing and running about, so you need plenty of grow foods and go foods for your size. Grandparents have stopped growing, but they still need protein to keep their muscles strong, and calcium for their bones. Some have weaker teeth, and they may like soft food such as khichdi and curd. A doctor may ask some of them to eat less salt or sugar.",
+    "So everybody at the table needs all three jobs of food, in different amounts, and sometimes in a softer form."
+   ],
+   "quiz": [
+    15
+   ],
+   "definition": "Everybody needs all three jobs of food, in different amounts at different ages."
+  },
+  {
+   "concept": "What sugar does to your teeth",
+   "status": "defined",
+   "description": "Your mouth is full of bacteria, living beings so small that you need a microscope to see them. Many of them do you no harm. But some of them eat the sugar that stays on your teeth after something sweet, and as they feed they make acid, something sour like lemon juice.",
+   "examples": [
+    "A sticky toffee stays on your teeth much longer than a guava does.",
+    "Sipping a sweet drink for an hour gives the bacteria sugar for an hour."
+   ],
+   "perspectives": [],
+   "context": "Why very sweet food is hard on teeth.",
+   "art": "A tooth drawn big, with sugar on top and tiny bacteria beside it.",
+   "tier": "opt",
+   "more": [
+    "The acid slowly takes the hard outside of the tooth away, and after many months there can be a small hole. Your spit washes the acid off again, but it needs some time to do that. So having sweets many times in a day is harder on your teeth than having one sweet with your lunch.",
+    "Brush twice a day with toothpaste, and drink some water after something sweet. If a tooth hurts, tell a grown-up, because a dentist can mend a small hole before it gets big."
+   ],
+   "pics": [
+    {
+     "at": 1,
+     "art": "Three pictures of a tooth: sugar on the tooth, bacteria feeding on the sugar and making acid, and a small hole.",
+     "caption": "Sugar stays on the tooth, bacteria feed on it and make acid, and after many months there is a small hole."
+    }
+   ],
+   "definition": "Bacteria on the teeth feed on sugar and make acid, and the acid can make a hole in a tooth."
   }
  ],
  "agreed": [
   {
    "text": "The body needs protein to grow and mend, energy to move and keep warm, and vitamins and minerals to stay well.",
-   "evidence": "Children who do not get enough protein grow slowly. People who go without certain vitamins fall ill in ways doctors know well, and get better when those foods are added back."
+   "evidence": "Children who get too little protein grow slowly. People who go without a vitamin fall ill in ways doctors know well, and they get better when that food is added back."
   },
   {
-   "text": "Saliva starts breaking down starch in the mouth.",
-   "evidence": "Saliva has an enzyme called amylase, which cuts starch into sugars. You can see it thin a starch paste, and taste it in a chapati chewed for a long time."
+   "text": "Saliva starts to break down starch in the mouth.",
+   "evidence": "Saliva has amylase, which cuts starch into sugar. You can see it make a starch paste runny, and you can taste it in a chapati chewed for a long time."
   },
   {
    "text": "Lots of sugar, often, harms teeth.",
-   "evidence": "Bacteria in the mouth feed on sugar and make acid. Dentists find more holes in the teeth of people who have sweet food and drink often."
+   "evidence": "Bacteria in the mouth feed on sugar and make acid. Dentists find more holes in the teeth of people who often have sweet food and drinks."
   }
  ],
  "challenging": [
   {
    "claim": "Rice is bad for you, and you should stop eating it.",
    "who": "Some diet advice online",
-   "for": "White rice gives energy quickly, and eating very large amounts with little else is not healthy.",
-   "against": "Rice has fed families in South and East India for thousands of years. It gives energy, and some protein. Eaten with dal, vegetables and curd, rice is part of a healthy meal. How much you eat, and what you eat with it, matters more than the rice itself.",
+   "for": "White rice gives energy quickly, and a big plate of it with very little else leaves out the other two jobs.",
+   "against": "People in South and East India have eaten rice for thousands of years. It gives energy and a little protein, and with dal, vegetables and curd it makes a healthy meal. How much you eat, and what you eat with it, matters more than the rice itself.",
    "status": "rejected",
-   "context": "This card is about a claim you may hear about rice."
+   "context": "You may hear this about rice."
   },
   {
    "claim": "Fruit juice is as good as eating the fruit.",
    "who": "A common belief",
    "for": "Juice comes from fruit, and fresh juice does have vitamins in it.",
-   "against": "Squeezing leaves the pulp and skin behind, and much of the fibre goes with them. A glass of juice holds the sugar of several fruits, and goes down fast. Doctors advise eating whole fruit more often than drinking juice.",
+   "against": "When fruit is squeezed, the pulp and skin are left behind, and most of the fibre goes with them (fibre is the part of plants your body can't break down, and it helps food move through your gut). One glass can hold the sugar of several fruits, and you drink it in a minute. Doctors ask us to eat whole fruit more often than we drink juice.",
    "status": "debated",
-   "context": "This card is about juice and whole fruit."
+   "context": "Juice and whole fruit."
   },
   {
    "claim": "Sweet foods are the only foods that give us sugar.",
    "who": "What many children and grown-ups think",
-   "for": "Sweets taste of sugar, and plain rice and chapati do not.",
-   "against": "Starch in rice, ragi, wheat and potatoes is made of sugar pieces in chains. Your body cuts the chains, so these foods give sugar too. The spit test shows it starting in the mouth.",
+   "for": "Sweets taste of sugar, and plain rice and chapati don't.",
+   "against": "The starch in rice, ragi, wheat and potatoes is made of sugar pieces in long chains. Your body cuts the chains, so these foods give you sugar too. In the Spit Test you saw this cutting begin.",
    "status": "rejected",
-   "context": "This card is about where the body's sugar comes from."
+   "context": "Where the sugar in your body comes from."
   }
  ],
  "big_questions": [
   {
-   "q": "Your spit starts to cut the starch in rice before you even swallow it. When does food stop being food and start being you?",
+   "q": "Why do you think people everywhere make special sweets for festivals?",
+   "kind": "big",
+   "hint": "Think of Pongal, Onam, Eid, Christmas and Diwali. What do the sweets mean to the people who make them and share them?"
+  },
+  {
+   "q": "A cow grows big and strong on grass. Why can't you?",
+   "kind": "big",
+   "hint": "A cow has a huge stomach with four parts, full of tiny living beings that can break grass down. What do you have in yours?"
+  },
+  {
+   "q": "Your lunch goes into your mouth as rice and dal, and some of it becomes your skin and your blood. When does food stop being food and start being you?",
    "kind": "deep",
    "hint": "Think about the mouth, the tummy, the blood, and the new skin on a healed cut."
   },
   {
-   "q": "A chapati does not taste sweet, but your body turns it into sugar. Can a food be different on the inside from how it tastes or looks?",
+   "q": "A chapati doesn't taste sweet, but your body turns it into sugar. What else is different inside from how it looks or tastes?",
    "kind": "deep",
-   "hint": "Think of milk. It looks like one plain white drink, but it helps you grow, gives you energy and protects you."
-  },
-  {
-   "q": "Why do you think people everywhere make special sweets for festivals?",
-   "kind": "big",
-   "hint": "Think of Pongal, Onam, Eid, Christmas and Diwali. What do the sweets mean to the family?"
-  },
-  {
-   "q": "A cow can grow big and strong on grass. Why can't you?",
-   "kind": "big",
-   "hint": "Think about the tiny living beings in a cow's stomach that help her break grass down."
+   "hint": "Think of milk. It looks like one plain white drink, but there is protein, fat, sugar and calcium in it."
   }
  ],
  "story": {
   "title": "The Payasam That Went Thin",
   "mins": 7,
   "read_aloud": true,
-  "note": "Lakshmi, Kannan and their family are made up. Payasam is a real sweet dish served at an Onam sadya. It really does go thin if a licked spoon is put back in, when it is thickened with rice or other starch.",
+  "note": "Lakshmi, Kannan and their family are made up. Payasam is a real sweet, served at an Onam sadya. When it is thickened with rice or another starch, it really can go thin if a licked spoon is put back in.",
   "text": [
-   "Lakshmi was seven. Every year at Onam, her family went to Ammamma's house in Kochi. Ammamma was her grandmother. This year her cousin Kannan came too. Kannan was six, and he had never been to a sadya before.",
-   "A sadya is a big Onam feast, served on a banana leaf. In the morning, the whole house smelled of coconut and ghee. Ammamma stood at the stove, stirring a big uruli of rice payasam. The payasam was thick and creamy, the colour of pale gold.",
+   "Lakshmi was seven, and every year at Onam her family went to Ammamma's house in Kochi. Ammamma was her grandmother. This year her cousin Kannan came too. He was six, and he had never been to a sadya before.",
+   "A sadya is a big Onam feast, served on a banana leaf. In the morning the whole house smelled of coconut and ghee. Ammamma stood at the stove and stirred a big brass pot, called an uruli, full of rice payasam. It was thick and creamy, and pale gold.",
    "'Can I taste it?' asked Kannan.",
    "Ammamma laughed. She poured a little payasam into a small steel bowl and gave it to him with a spoon. 'This bowl is yours,' she said. 'But never put your spoon back in my big uruli. Do you know why?'",
    "Kannan shook his head.",
    "'Lakshmi knows,' said Ammamma.",
-   "Lakshmi did not know. She thought hard. Maybe it was about germs? Ammamma only smiled and went back to her stirring.",
-   "Kannan sat on the step with his bowl. He took a spoonful and licked the spoon clean. Then he dipped the spoon back into his bowl and took another. He licked it again and dipped it again. He was eating very slowly, because he wanted the payasam to last.",
+   "Lakshmi did not know. She thought hard. Was it about germs? Ammamma only smiled and went back to her stirring.",
+   "Kannan sat on the step with his bowl. He took a spoonful and licked the spoon clean, and then he dipped it back into the bowl and took another. He was eating very slowly, because he wanted the payasam to last.",
    "After a while, Lakshmi came to sit next to him. She looked into his bowl. 'Kannan, your payasam has gone all thin,' she said. 'Look. It is runny, like milk.'",
-   "Kannan tipped his bowl. The payasam slid across the bottom like water. Lakshmi ran to the kitchen and looked into the big uruli. Ammamma's payasam was still thick. When she tipped a ladle, it fell off slowly, in a heavy ribbon.",
+   "Kannan tipped his bowl, and the payasam slid across the bottom like water. Lakshmi ran to the kitchen to look into the big uruli. Ammamma's payasam was still thick. When she tipped the ladle, it came off slowly and in lumps.",
    "'Ammamma,' said Lakshmi. 'Kannan's payasam went thin, and yours did not. They came from the same pot.'",
    "'What did Kannan do to his?' asked Ammamma.",
-   "Lakshmi thought. 'He licked the spoon,' she said slowly. 'Then he put it back in. Again and again.' Her eyes went wide. 'Is it the spit? Does spit make payasam thin?'",
-   "'Find out,' said Ammamma. 'Then you will know it for yourself, not because I told you.'",
-   "So Lakshmi did a test. She poured two spoons of thick payasam into one bowl, and two spoons into another. Into the first bowl she stirred a spoon of plain water. Into the second bowl she stirred a little of her own spit. Kannan laughed so much that he fell over. Then they waited, and watched.",
-   "The bowl with water stayed thick. The bowl with spit grew thinner and thinner. After ten minutes, it ran like milk.",
+   "Lakshmi thought about it. 'He licked the spoon,' she said slowly, 'and then he put it back in, again and again.' She looked at Kannan's spoon. 'Is it the spit? Does spit make payasam thin?'",
+   "'Find out,' said Ammamma. 'Then you'll know it because you saw it, and not because I told you.'",
+   "So Lakshmi did a test. She waited until some payasam was cool, and put two spoons of it into one small bowl and two spoons into another. Into the first she stirred a little plain water. Into the second she stirred the same amount of her own spit. Kannan laughed so much that he fell over. Then they waited, and nobody was allowed to eat from either bowl.",
+   "The payasam with water stayed thick. The one with spit got thinner and thinner, and after ten minutes it ran like milk.",
    "'The spit did it,' said Lakshmi. 'But how?'",
-   "Ammamma sat down with them. 'The rice in the payasam is full of starch,' she said. 'Starch is what makes it thick. Your spit has a helper in it that cuts starch into small pieces of sugar. Once the starch is cut, the payasam cannot stay thick.'",
+   "Ammamma sat down with them. 'Rice is full of starch,' she said, 'and the starch makes the payasam thick. Starch is made of long chains, too small to see. Your spit has something in it that cuts the chains into small pieces of sugar. Once they're cut, the payasam can't stay thick.'",
    "'Sugar?' said Kannan. 'My spit makes sugar?'",
-   "'It starts to,' said Ammamma. 'Chew a bit of plain rice for a long time, and you will taste it. That is how your body gets energy from rice and chapati and ragi. It cuts the starch into sugar, and uses the sugar to run and play.'",
-   "At lunch, the banana leaves were laid in a long row. Ammamma and the aunties served rice first, then parippu, then sambar, avial, thoran, pachadi, pickle and crisp banana chips. Lakshmi showed Kannan each one.",
-   "'Rice is an energy food,' she said. 'Parippu is dal, so it is a grow food. The avial and thoran are vegetables. They are protect foods. They help you stay well.'",
+   "'It starts to,' said Ammamma. 'Chew a bit of plain rice for a long time, and you will taste it. Your body does this with chapati and ragi as well. It cuts the starch into sugar, and uses the sugar for running and playing.'",
+   "At lunch, the banana leaves were laid in a long row. Ammamma and the aunties and uncles served rice, parippu, sambar, avial, thoran, pachadi, pickle and crisp banana chips. Lakshmi showed Kannan each one.",
+   "'Rice is a go food, it gives you energy,' she said. 'Parippu is dal, so it's a grow food. Avial and thoran are vegetables, so they're protect foods. They help you stay well.'",
    "'And the payasam?' asked Kannan.",
-   "'Payasam is a treat,' said Lakshmi. 'It is very sweet. We have it at Onam, and a little is enough.'",
-   "Kannan ate one ladle of payasam at the end. He did not lick his spoon and put it back in the pot. He grinned at Lakshmi.",
-   "That evening, Lakshmi lay on the cool floor and thought. Ammamma's payasam had looked like one thing, thick and sweet. But inside it was starch and sugar and milk. Inside her mouth, the starch had started to become sugar. And inside her body, the sugar would become running and jumping and growing. She wondered where the food stopped and she began."
+   "'That's a treat,' said Lakshmi. 'It's very sweet, and we have it at Onam.'",
+   "Kannan had one ladle of payasam at the end, and he made it last. When Ammamma asked if he wanted to scrape the uruli, he held up his spoon and said, 'I need a clean one. I've licked this.'",
+   "That evening Lakshmi lay on the cool floor and thought about it all. The payasam had looked like one thing, but there was starch and sugar and milk in it. In her mouth the starch had already started to turn into sugar. By now some of that sugar must be in her blood, and tomorrow she would run with it. So when did the payasam stop being payasam, and start being her? She couldn't decide, and she fell asleep before she had an answer."
   ],
-  "epiphany": "Lakshmi sees that Kannan's payasam went thin while Ammamma's stayed thick, and works out that the spit on his spoon did it. Her test shows that spit cuts the starch that makes payasam thick.",
+  "epiphany": "Lakshmi notices that Kannan's payasam went thin while Ammamma's stayed thick, and works out that the spit on his spoon did it. Her test shows that spit cuts the starch that makes payasam thick.",
   "ask": [
    "Why did Kannan's payasam go thin, but not Ammamma's?",
-   "How did Lakshmi test her idea? Why did she use one bowl with water?",
-   "Which foods on the sadya leaf were grow foods, energy foods and protect foods?"
+   "How did Lakshmi test her idea? Why did she stir water into one bowl?",
+   "Which foods on the banana leaf were grow foods, go foods and protect foods?"
   ],
   "art": [
    "A grandmother stirring a big brass uruli of golden payasam in a Kerala kitchen, with a girl and a small boy watching.",
@@ -303,7 +531,7 @@
    "title": "Grow, Go or Protect? A card sorting game",
    "mins": 15,
    "players": "1 to 4 players and a grown-up",
-   "context": "You sort 20 food cards by the job each food does best: Grow, Go (energy) or Protect. Foods that are treats go on a Treat sheet. You will find out which foods do more than one job.",
+   "context": "There are 20 food cards, and you sort them by the job each food does best: Grow, Go (that means energy) or Protect. Treats get a small sheet of their own. Get the sheet right and you score a tick.",
    "printables": [
     {
      "kind": "cards",
@@ -593,43 +821,48 @@
      "items": [
       "A red sheet with a big G: 'Grow: builds and mends me'",
       "A yellow sheet with a big 'Go': 'Go: gives me energy'",
-      "A green sheet with a big P: 'Protect: keeps me well'",
+      "A green sheet with a big P: 'Protect: helps me stay well'",
       "A small pink sheet with a star: 'Treat: now and then'"
      ]
     }
    ],
    "rules": [
-    "Label four sheets of paper and lay them on the floor. Mix the cards and stack them face down. Each player starts a tally on paper.",
-    "Take turns. Turn over the top card and read the food aloud. Say which sheet it goes on, and why.",
-    "Another player reads the back aloud. If you were right, put the card on that sheet and add a tick to your tally. If the back names two jobs, either sheet counts.",
-    "If you were wrong, put the card on the sheet the back names. You get no tick.",
-    "When the pile is empty, the player with most ticks wins. Playing alone? Count your ticks out of 20, and try to beat your score next time.",
-    "Last, count the cards on each sheet. Is the Treat sheet the smallest?"
+    "Write Grow, Go, Protect and Treat on four sheets of paper and lay them on the floor. Mix the 20 cards and stack them with the food names facing up and the backs hidden. Each player has a piece of paper to put ticks on.",
+    "Take turns. Pick up the top card without turning it over, and read the food aloud. Say which sheet it goes on, and why you think so.",
+    "Another player turns the card over and reads the back aloud. If you were right, put the card on that sheet and give yourself a tick. If the back names two jobs, either sheet is right.",
+    "If you were wrong, put the card on the sheet that the back names. You don't get a tick this time.",
+    "When all the cards are used up, the player with the most ticks wins. If you play alone, count your ticks out of 20 and try to beat that next time.",
+    "At the end, count the cards on each sheet. Which sheet has the most, and which has the fewest?"
    ],
    "setup": [
     {
-     "art": "Four coloured sheets on the floor, red, yellow, green and a small pink one, with a stack of food cards beside them.",
-     "caption": "1. Lay out the four sheets. Stack the cards."
+     "art": "Four sheets on the floor marked Grow, Go, Protect and Treat, with a stack of food cards beside them.",
+     "caption": "1. Lay out the four sheets and stack the cards."
     },
     {
-     "art": "A child holding a card that says 'Guava' over the green sheet.",
-     "caption": "2. Turn a card, say why, and put it on a sheet."
+     "art": "A child holding up a card that says Guava, with a question mark and the three sheets below.",
+     "caption": "2. Read the food, pick a sheet, and say why."
+    },
+    {
+     "art": "A hand turning over a card from a sheet. The back of the card has lines of writing.",
+     "caption": "3. Read the backs again and look for two jobs."
     }
    ],
    "flow": [
     {
      "id": "s1",
      "mins": 3,
-     "do": "1. Cut out the 20 cards. 2. Write Grow, Go, Protect and Treat on four sheets of paper. 3. Mix the cards and stack them face down.",
-     "say": "Every food has a main job. Grow foods build you. Go foods give energy. Protect foods keep you well. Treats are for now and then.",
-     "kid": "Learn the four sheets: Grow, Go, Protect and Treat."
+     "do": "1. Cut out the 20 cards. 2. Write Grow, Go, Protect and Treat on four sheets of paper. 3. Mix the cards and stack them with the food names facing up.",
+     "say": "We're going to sort foods by the job they do for your body. Let's make the four sheets first.",
+     "kid": "Write Grow, Go, Protect and Treat on four sheets of paper, one word on each, and lay them on the floor. Mix the 20 cards and stack them beside the sheets with the food names facing up.",
+     "know": "Grow foods help your body build and mend itself. Go foods give you energy to move, think and keep warm. Protect foods help you stay well. A treat is a food for now and then, with a lot of sugar, fat or salt in it."
     },
     {
      "id": "s2",
      "mins": 10,
-     "do": "Take turns to turn a card, say which sheet it goes on and why, and put it there. Another player reads the back aloud.",
+     "do": "Take turns to pick up a card, say which sheet it goes on and why, and put it there. Another player reads the back aloud.",
      "say": "Where does this one go? Why do you think so? Let's read the back.",
-     "kid": "Turn a card. Which sheet? Say why.",
+     "kid": "Pick up the top card and read the food. Say which sheet it goes on, and why. Then another player reads the back aloud. If you were right, put the card on that sheet and give yourself a tick. If not, put it on the sheet that the back names. Now it's the next player's turn.",
      "check": {
       "t": "mcq",
       "q": "Which sheet does rice go on?",
@@ -639,26 +872,28 @@
        "Protect"
       ],
       "a": 1,
-      "why": "Rice is mostly starch. Your body cuts starch into sugar and uses it for energy."
+      "why": "Rice is mostly starch. Your body cuts the starch into sugar and uses the sugar for energy."
      },
-     "parent": "If you did the spit test, remind your child that starch foods are the Go foods. Players who get a card wrong still learn from the back, so keep the mood light."
+     "parent": "Nobody needs to know the foods before they play. A wrong guess still teaches, because the back gives the reason, so keep the mood light."
     },
     {
      "id": "s3",
      "mins": 2,
-     "do": "Count the cards on each sheet. Then look at the cards on the Grow, Go and Protect sheets, and find the ones whose back names two jobs.",
-     "say": "Some backs named two jobs. Can you find them? Why might a food do two jobs?",
-     "kid": "Look at the backs. Find the cards with two jobs.",
+     "do": "Count the cards on each sheet. Then look at the backs of the cards on the Grow, Go and Protect sheets, and find the ones that name two jobs.",
+     "say": "Some of the backs named two jobs. Can you find them? How can one food do two jobs?",
+     "kid": "Count the cards on each sheet. Then turn the cards over and read the backs again. Find the foods that do two jobs.",
      "ask": [
       {
        "q": "Which foods do two jobs?",
        "good": [
-        "Milk.",
-        "Groundnuts.",
-        "Banana."
+        "Milk: grow and energy.",
+        "Groundnuts: grow, and energy from their oil.",
+        "Banana: protect and energy.",
+        "Idli, because it has urad dal in it."
        ]
       }
-     ]
+     ],
+     "after": "Most foods are a mix of things. Milk has protein, which you grow with, and it has fat and sugar too, which give energy. Each card goes on the sheet for the job we mostly eat it for."
     }
    ]
   },
@@ -667,7 +902,7 @@
    "title": "Fill the Thali: a collecting card game",
    "mins": 15,
    "players": "2 to 4 players",
-   "context": "In this game you collect cards to fill a thali, a plate of food, with one Grow, one Go (energy) and one Protect food. You may keep one Treat as well. You will practise telling which job each food does.",
+   "context": "You collect cards to fill a thali with one Grow food, one Go food (energy) and one Protect food. The first to fill all three bowls wins. You may keep one Treat as well.",
    "printables": [
     {
      "kind": "cards",
@@ -1030,42 +1265,47 @@
       "A Grow bowl on a round thali: one card goes here",
       "A Go bowl on the same thali: one card goes here",
       "A Protect bowl on the same thali: one card goes here",
-      "A small star-shaped Treat spot at the edge of the thali: one Treat card goes here"
+      "A small star at the edge of the thali: one Treat card goes here"
      ]
     }
    ],
    "rules": [
-    "Each player takes a sheet of paper and writes four places on it: a Grow bowl, a Go bowl, a Protect bowl and a Treat star. Mix the cards. Give each player 3 cards to hold, with the food names facing you. Put the rest face down in a pile.",
-    "On your turn, pick up the top card of the pile. You now hold 4 cards. Then do one of two things: lay one card on your thali, or put one card face up on a new discard pile. You end your turn holding 3 cards.",
-    "Before you lay a card on your thali, say its job. Another player reads the back. If you were right, put the card in the matching bowl, if that bowl is empty. If you were wrong, the card goes on the discard pile.",
-    "Each bowl holds one card. A Treat goes only on the Treat star, and only one. When you lay a Treat, take another turn straight away. If you already have a Treat on your star, any other Treat goes on the discard pile.",
-    "If the pile runs out, shuffle the discard pile and turn it face down as the new pile.",
-    "The first player with a Grow, a Go and a Protect food on their thali says 'Full thali!' and wins. The Treat is a bonus, not needed to win."
+    "Each player draws a big thali on a sheet of paper, with three bowls marked Grow, Go and Protect and a star marked Treat. Mix the cards and give each player 3 to hold, with the food names facing them. Put the rest in a pile with the food names facing up.",
+    "On your turn, take the top card of the pile. Now you're holding 4 cards. Either lay one card on your thali, or put one on the discard pile, which is the pile of cards nobody wanted. You finish your turn with 3 cards in your hand.",
+    "Before you lay a card on your thali, say the food's job. Another player reads the back. If you were right and that bowl is empty, the card goes in the bowl. If you were wrong, the card goes on the discard pile.",
+    "Each bowl holds one card. A Treat goes only on the star, and only one fits there. When you lay a Treat, you get another turn straight away. If your star already has a Treat, any other Treat you get goes on the discard pile.",
+    "If the pile runs out, mix the discard pile and use it as the new pile.",
+    "The first player with a Grow, a Go and a Protect food on their thali says 'Full thali!' and wins. You don't need the Treat to win."
    ],
    "setup": [
     {
-     "art": "A drawn thali with three bowls marked Grow, Go and Protect and a small star marked Treat, with cards in two bowls.",
-     "caption": "1. Label your thali sheet. Take 3 cards."
+     "art": "A drawn thali with three empty bowls marked Grow, Go and Protect and a star marked Treat, and three cards.",
+     "caption": "1. Draw your thali and take 3 cards."
     },
     {
-     "art": "A child laying a 'Papaya' card in the Protect bowl of a paper thali, smiling.",
-     "caption": "2. Pick up, put down, and fill a bowl when you can."
+     "art": "A child holding four cards, with a pile of cards on one side and the discard pile on the other.",
+     "caption": "2. Take a card, then lay one or put one away."
+    },
+    {
+     "art": "A thali with a card in each of the three bowls, all turned so the names can't be read, with a question mark.",
+     "caption": "3. Say the job of each food."
     }
    ],
    "flow": [
     {
      "id": "s1",
      "mins": 2,
-     "do": "1. Give each player 3 cards and a labelled thali sheet. 2. Explain that a full thali needs one food for each job, and that the star spot is for one Treat.",
-     "say": "A full thali has a grow food, a go food for energy, and a protect food. You may have one treat, but no more.",
-     "kid": "Fill your thali: one Grow, one Go, one Protect."
+     "do": "1. Each player draws a thali with four places. 2. Give each player 3 cards. 3. Explain that a full thali needs one food for each job, and that the star is for one Treat.",
+     "say": "A full thali has a grow food, a go food for energy, and a protect food. There's room for one treat, but you don't need it to win.",
+     "kid": "You win if you're the first to fill your thali with one Grow, one Go and one Protect food. Draw a big thali with three bowls and a star, and write Grow, Go, Protect and Treat on them. Then take 3 cards, and hold them so that you see the food names.",
+     "know": "Grow foods build and mend your body. Go foods give you energy. Protect foods help you stay well. Treats are for now and then."
     },
     {
      "id": "s2",
      "mins": 11,
-     "do": "Play in turns. Before a player lays a card, ask them to say its job. Another player then reads the back.",
-     "say": "What job does dosa do? Let's check the back.",
-     "kid": "Say the job. Then check the back.",
+     "do": "Play in turns. Before a player lays a card, ask them to say the food's job. Another player then reads the back.",
+     "say": "What job does this food do? Let's check the back.",
+     "kid": "On your turn, take the top card from the pile. Choose one card to put on your thali, say what job the food does, and let another player check the back. If you don't want to lay a card, or you got the job wrong, put one card on the discard pile. Stop when somebody has filled all three bowls.",
      "check": {
       "t": "mcq",
       "q": "A player has sambar and dosa on their thali. Which card do they need now?",
@@ -1075,16 +1315,18 @@
        "Rajma"
       ],
       "a": 1,
-      "why": "Sambar is the grow food and dosa is the go food. Papaya is a protect food, so it fills the last bowl."
-     }
+      "why": "Sambar has dal in it, so it is the grow food, and dosa is the go food. The Protect bowl is still empty, and papaya is a protect food."
+     },
+     "parent": "A card that is laid wrongly goes on the discard pile, so a player always ends a turn with 3 cards in hand. Laying a Treat on an empty star gives one more turn."
     },
     {
      "id": "s3",
      "mins": 2,
      "do": "Look at the winning thali together. Ask which food does which job, and why a full thali needs all three.",
-     "say": "Look at the winning thali. Which food is the grow food, which is the go food, and which is the protect food? Why does a full thali need one of each?",
-     "kid": "Point to each food in the winning thali and say its job.",
-     "parent": "Each food in the winning thali does a different job. The grow food builds and mends the body, the go food gives energy, and the protect food helps the body stay well. A good answer says that a meal with only one kind leaves out the other two jobs."
+     "say": "Look at the winning thali. Which food does which job? Why do we need all three?",
+     "kid": "Look at the winning thali. Point to each food and say its job. What would be missing if one of the bowls was empty?",
+     "parent": "A good answer names what would be missing. Without the grow food there is less to build and mend the body with, without the go food there is less energy, and without the protect food the body doesn't get enough vitamins and minerals.",
+     "after": "Each food does a different job, so if one bowl stays empty, the other two can't make up for it."
     }
    ]
   }
@@ -1092,18 +1334,18 @@
  "experiments": [
   {
    "id": "e1",
-   "title": "The Spit Test: what does saliva do to thick rice paste?",
+   "title": "The Spit Test: what does spit do to thick rice paste?",
    "mins": 34,
    "days": 1,
-   "context": "In this experiment you stir a little of your own spit into thick rice-flour paste. You stir water into another bowl of the same paste. You also stir spit into curd. Then you wait ten minutes and see which ones go runny. You will find out what spit does to starch, the food that rice and other grains store inside.",
-   "question": "We stir water into one bowl of thick rice paste, spit into a second bowl, and spit into a bowl of curd. Which ones will go runny?",
-   "predict": "Look at the three bowls. Which ones do you think will go runny in ten minutes? Why do you think so?",
-   "fair_test": "The two paste bowls get the same amount of paste from the same pot, the same amount of water or spit, the same number of stirs, and the same waiting time. Only one thing changes between them: water or spit. The curd bowl is a different food, so it is not a fair comparison with the paste. It shows whether spit thins everything or only starch.",
+   "context": "You stir a little of your own spit into thick rice paste, and plain water into another bowl of the same paste. You stir spit into some curd too. After ten minutes you find out which bowls went runny.",
+   "question": "If we stir water into thick rice paste, spit into the same rice paste, and spit into curd, which ones will go runny?",
+   "predict": "Look at the three bowls. Which ones do you think will be runny after ten minutes? Why do you think so?",
+   "fair_test": "The two bowls of paste get paste from the same pot, the same amount of it, the same amount of water or spit, the same number of stirs and the same waiting time. Only one thing is different: one gets water and the other gets spit. The curd is a different food, so we can't compare it with the paste. We use it to find out if spit makes every thick food runny.",
    "results_table": [
     "Bowl",
     "My guess: runny or thick?",
-    "Spoon drip count at the start",
-    "Spoon drip count after 10 minutes",
+    "Drip count at the start",
+    "Drip count after 10 minutes",
     "Runny or thick?"
    ],
    "materials": [
@@ -1113,7 +1355,7 @@
     },
     {
      "item": "water, for cooking the paste",
-     "qty": "half a small cup"
+     "qty": "half a small cup (about 100 ml)"
     },
     {
      "item": "a small pan and the stove, used by a grown-up",
@@ -1124,15 +1366,15 @@
      "qty": "2 tablespoons"
     },
     {
-     "item": "3 small steel katoris or bowls, all the same",
+     "item": "small steel katoris or bowls, all the same",
      "qty": 3
     },
     {
-     "item": "3 teaspoons, and a tablespoon for sharing out the paste",
+     "item": "3 teaspoons and 1 tablespoon",
      "qty": 4
     },
     {
-     "item": "a piece of lemon or tamarind to look at, to make spit come",
+     "item": "a piece of lemon or tamarind to look at, which makes spit come",
      "qty": 1
     },
     {
@@ -1140,18 +1382,18 @@
      "qty": 1
     }
    ],
-   "safety": "A grown-up cooks the paste on the stove and lets it cool fully before the child touches it. Throw the paste and curd away at the end and wash the bowls with soap. Do not eat them.",
+   "safety": "A grown-up cooks the paste, because the stove and the hot paste can burn. Let the paste cool fully before the child touches it. Use only your own spit, since illness can pass from one person to another in spit. Nobody eats the paste or the curd. Throw it away at the end and wash the bowls and spoons with soap.",
    "schedule": [
     {
      "day": 1,
      "mins": 34,
-     "what": "Cook and cool the paste, set up three bowls, wait ten minutes, then do the spoon drip test."
+     "what": "Cook and cool the paste, set up three bowls, count the drips, add spit or water, wait ten minutes, and count again."
     }
    ],
-   "record": "Fill in the results table. Write the drip count for each bowl, and whether it is thick or runny after ten minutes. Take a photo of the three bowls, or draw them.",
+   "record": "Fill in the table with the two drip counts for each bowl, and write if it is thick or runny after ten minutes. You can also take a photo of the three bowls, or draw them.",
    "example_chart": {
     "type": "table",
-    "title": "Made-up example results",
+    "title": "How to fill in the table (made-up numbers; the empty places are for after the ten minutes)",
     "cols": [
      "Bowl",
      "Guess",
@@ -1161,44 +1403,56 @@
     ],
     "rows": [
      [
-      "Rice paste and water",
-      "Thick",
+      "1: rice paste and water",
+      "(your guess)",
       "8",
-      "7",
-      "Still thick"
+      "",
+      ""
      ],
      [
-      "Rice paste and spit",
-      "Thick",
+      "2: rice paste and spit",
+      "(your guess)",
       "8",
-      "1",
-      "Runny, like milk"
+      "",
+      ""
      ],
      [
-      "Curd and spit",
-      "Runny",
+      "3: curd and spit",
+      "(your guess)",
       "6",
-      "6",
-      "Still thick"
+      "",
+      ""
      ]
     ]
    },
    "setup": [
     {
-     "art": "A grown-up stirring a small pan of white paste on the stove, and the paste cooling in a steel bowl.",
-     "caption": "1. A grown-up cooks rice flour and water into a thick paste. Let it cool."
+     "art": "A grown-up stirring a pan of white paste on the stove, and the paste cooling on a plate.",
+     "caption": "1. A grown-up cooks the paste. Then it cools."
     },
     {
-     "art": "Three steel katoris in a row: two with white paste and one with curd, each with a teaspoon beside it.",
-     "caption": "2. Put paste in two bowls and curd in the third."
+     "art": "Three katoris numbered 1, 2 and 3: paste, paste and curd, with 2 tablespoons in each.",
+     "caption": "2. Paste in bowls 1 and 2, curd in bowl 3."
     },
     {
-     "art": "A child dribbling a little spit into a teaspoon, with a piece of lemon on the table in front of them.",
-     "caption": "3. Look at a lemon to make spit come. Collect one teaspoon."
+     "art": "A spoon tipped over a katori with a lump of paste hanging on it, and the numbers 1, 2, 3.",
+     "caption": "3. Tip the spoon and count until it falls off."
     },
     {
-     "art": "A spoon lifted from a bowl of runny paste, with paste falling off it in a thin stream, and a child counting on their fingers.",
-     "caption": "4. After ten minutes, lift a spoonful. Count until it drips off."
+     "art": "A half-full teaspoon beside a lemon, and three katoris marked water, spit and spit.",
+     "caption": "4. Water into bowl 1, spit into bowls 2 and 3."
+    },
+    {
+     "art": "Three katoris and a clock that shows ten minutes.",
+     "caption": "5. Wait ten minutes without stirring."
+    },
+    {
+     "art": "A table with the drip counts at the start filled in, and the next column empty.",
+     "caption": "6. Count again and write the numbers."
+    },
+    {
+     "art": "A child looking at the three katoris with a question mark, and a bar of soap.",
+     "caption": "7. What did the spit do? Say what you think."
     }
    ],
    "flow": [
@@ -1206,77 +1460,81 @@
      "id": "s1",
      "mins": 6,
      "adult": true,
-     "do": "1. Stir 1 level tablespoon of rice flour into half a small cup of cold water. 2. Heat it on low, stirring, until it turns thick and see-through at the edges. 3. Pour it into a bowl and let it cool fully.",
-     "say": "I am cooking rice flour in water. Watch it go thick. Rice flour is full of starch, the food that rice stores inside. Hot water makes starch swell and turn thick.",
-     "kid": "A grown-up cooks the flour in water. Watch it turn thick.",
-     "parent": "Aim for paste like thick custard: it should fall slowly off a spoon. If it is too stiff to pour, stir in a spoon of water. Cornflour or ragi flour work too. Best of all, cook it 20 minutes before you start, so it is cool. Or stand the bowl in a plate of cold water. Hot paste would stop the test working, and could burn."
+     "do": "1. Stir 1 level tablespoon of rice flour into half a small cup (about 100 ml) of cold water. 2. Heat it on low and keep stirring until it turns thick. 3. Pour it into a wide plate or bowl and let it cool fully.",
+     "say": "I'm cooking rice flour in water. Watch what happens to it.",
+     "kid": "We want to find out what your spit does to rice. First a grown-up cooks 1 level tablespoon of rice flour in half a small cup of water, and you watch it turn thick. Then the paste has to cool until it isn't warm at all.",
+     "parent": "Aim for a paste like thick custard, which falls slowly off a spoon. If it is too stiff, stir in a spoon of water. Cornflour or ragi flour work too. It is easiest to cook it about 20 minutes before you start, or to stand the plate of paste in cold water. Hot paste can burn, and heat would also stop the spit from working.",
+     "know": "Rice is full of starch, food that the rice plant stored in the grain. Hot water makes the starch swell, and that is what makes the paste thick."
     },
     {
      "id": "s2",
      "mins": 4,
      "do": "1. Put 2 tablespoons of paste into bowl 1 and 2 tablespoons into bowl 2. 2. Put 2 tablespoons of curd into bowl 3. 3. Ask for a guess and a reason.",
-     "say": "Bowl 1 gets water. Bowl 2 gets your spit. Bowl 3 is curd, and gets your spit too. Which ones will go runny?",
-     "kid": "Bowl 1 gets water. Bowls 2 and 3 get spit. Guess which ones will go runny.",
+     "say": "Bowl 1 will get water, bowl 2 will get your spit, and bowl 3 is curd and will get your spit too. Which ones will go runny?",
+     "kid": "Put 2 tablespoons of paste in bowl 1, 2 tablespoons of paste in bowl 2, and 2 tablespoons of curd in bowl 3. Soon you'll stir water into bowl 1, and your spit into bowls 2 and 3. Which ones do you think will go runny? Write your guess in the table.",
      "ask": [
       {
        "q": "Why do you think those bowls will go runny?",
        "good": [
         "Water makes things thin, so bowl 1.",
-        "Spit is wet, so maybe bowl 2 and 3.",
-        "Nothing will change. Spit is just water."
+        "Spit is wet, so maybe bowls 2 and 3.",
+        "Nothing will change, because it's only a little."
        ]
       }
      ],
-     "parent": "Write each guess in the table. Many children guess the water bowl will go runniest. That is a good guess, because water does thin things a little."
+     "parent": "Write each guess in the table. Many children guess the bowl with water. That is a sensible guess, because adding water does make many things thinner."
     },
     {
      "id": "s3",
      "mins": 4,
-     "do": "1. Before adding anything, lift a spoonful from each bowl and count how long until it drips off. 2. Write the drip counts down.",
-     "say": "Let's measure how thick each bowl is now. Lift a spoonful, tip the spoon, and count one, two, three until it falls off.",
-     "kid": "Lift a spoonful. Tip it. Count until it falls off.",
-     "parent": "Count at a steady speed, about one count each second. Thick paste hangs on for a long count. Runny paste falls off at once. This gives us a number to compare later, so we are not only guessing by eye."
+     "do": "1. Stir each bowl ten times so that it is smooth. 2. Lift a spoonful from each bowl, tip the spoon, and count until the first bit falls off. 3. Write the three drip counts in the table.",
+     "say": "Let's measure how thick each bowl is now. Tip the spoon and count one, two, three, until it falls off.",
+     "kid": "Stir each bowl ten times so it's smooth. Then lift a spoonful, tip the spoon, and count at a steady speed until the first bit falls off. That number is the drip count. Do it for each bowl, with a clean spoon each time, and write the three numbers under \"Drip count at the start\".",
+     "parent": "Count about one number each second, and tip the spoon the same way every time. The curd may have a different number from the paste, and that's fine. Each bowl is compared only with itself later.",
+     "know": "We need a way to measure how thick something is. A thick paste hangs on to the spoon for a long count, and a runny one falls off almost at once. We'll call the number you reach the drip count."
     },
     {
      "id": "s4",
      "mins": 4,
-     "do": "1. Your child looks at a lemon or tamarind to make spit come. 2. They let spit run into a clean teaspoon until it is about half full. They do this twice, once for bowl 2 and once for bowl 3. 3. Stir one half-spoon of spit into bowl 2 and the other into bowl 3. 4. Stir half a teaspoon of water into bowl 1. 5. Stir each bowl ten times.",
-     "say": "Look at the lemon. Think about how sour it is. Can you feel your mouth filling with spit? Let it run into the spoon.",
-     "kid": "Look at the lemon. Feel the spit come. Let it run into the spoon.",
-     "parent": "Thinking about sour food really does make saliva flow. Half a teaspoon of spit in each bowl is plenty. Use a different spoon for each bowl. Set a timer for 10 minutes."
+     "do": "1. Your child looks at a lemon or tamarind to make spit come. 2. They let spit run into a clean teaspoon until it is about half full, and stir it into bowl 2. 3. They do it once more for bowl 3. 4. Stir half a teaspoon of water into bowl 1. 5. Stir each bowl ten times.",
+     "say": "Look at the lemon and think how sour it is. Can you feel your mouth filling with spit? Let it run into the spoon.",
+     "kid": "Look at the lemon and think how sour it tastes. Can you feel the spit coming? Let it run into a clean teaspoon until the spoon is half full, and put it into bowl 2. Fill half a spoon again, for bowl 3. Bowl 1 gets half a teaspoon of plain water. Now stir each bowl ten times, with its own spoon.",
+     "parent": "Seeing or thinking about sour food really does make saliva flow. Set a timer for 10 minutes. Keep the spoons apart, because a little spit in bowl 1 would spoil the test."
     },
     {
      "id": "s5",
      "mins": 10,
      "do": "1. Leave the bowls for 10 minutes without stirring. 2. While you wait, take turns to name foods that are full of starch.",
-     "say": "Now we wait ten minutes. No stirring. While we wait, let's name foods full of starch. I say rice. Your turn.",
-     "kid": "Wait ten minutes. Do not stir. Name foods full of starch.",
-     "parent": "Starchy foods include rice, ragi, wheat, jowar, bajra, potato, sweet potato, tapioca, idli, dosa, poha and bread."
+     "say": "Now we wait ten minutes, and nobody stirs. Let's name foods that are full of starch. I say rice. Your turn.",
+     "kid": "Leave the bowls alone for ten minutes, without stirring. While you wait, take turns to name foods that are full of starch. How many can you find in your kitchen?",
+     "parent": "Rice, ragi, wheat, jowar, bajra, potato, sweet potato, tapioca, idli, dosa, poha and bread all have a lot of starch.",
+     "know": "Starch is in grains like rice and wheat, in everything made from them, and in potatoes."
     },
     {
      "id": "s6",
      "mins": 4,
-     "do": "1. Stir each bowl twice. 2. Do the spoon drip count again for each bowl. 3. Tip each bowl gently and watch how the paste moves.",
-     "say": "Let's count again, the same way as before.",
-     "kid": "Count again for each bowl. Tip each bowl and watch the paste move.",
+     "do": "1. Stir each bowl twice. 2. Do the drip count again for each bowl. 3. Tip each bowl gently and watch how the paste moves.",
+     "say": "Let's count again, in the same way as before.",
+     "kid": "Stir each bowl twice. Then lift a spoonful, tip the spoon and count, the same way as before, and write the numbers under \"after 10 minutes\". Now tip each bowl a little and watch. Which ones run, and which ones don't?",
      "ask": [
       {
-       "q": "What happened to each bowl?",
+       "q": "What happened in each bowl?",
        "good": [
-        "The spit paste went runny.",
-        "The water paste stayed thick.",
+        "The paste with spit went runny.",
+        "The paste with water stayed thick.",
         "The curd stayed thick even with spit."
        ]
       }
      ],
-     "parent": "The paste with spit is usually much thinner after 10 minutes, and runs across the bowl when tipped. The water paste stays almost the same. The curd stays thick, because curd is thick from milk protein, not starch. If the spit bowl has hardly changed, wait 10 more minutes and count again. People's spit works at different speeds."
+     "parent": "If bowl 2 has hardly changed, wait 10 more minutes and count again. People's spit works at different speeds.",
+     "after": "The paste with spit usually goes much thinner in ten minutes and runs across the bowl. The paste with water stays almost the same, and so does the curd."
     },
     {
      "id": "s7",
      "mins": 2,
-     "do": "Ask your child what they think spit does, and what they saw that tells them so. Then tell them about amylase. Throw the paste and curd away and wash the bowls.",
-     "say": "What do you think spit does? What did you see that tells you? Spit has a helper called amylase. It cuts starch into sugar.",
-     "kid": "Tell your grown-up what you saw. Then listen to why it happened.",
+     "do": "Ask your child what they think spit does, and what they saw that tells them so. Then read the reason together. Throw the paste and curd away and wash the bowls with soap.",
+     "say": "What do you think spit does? What did you see that makes you think so?",
+     "kid": "Look at your table. What do you think spit does, and which bowls tell you so? Tell your grown-up before you read the reason. Then throw everything away and wash the bowls and spoons with soap.",
      "check": {
       "t": "mcq",
       "q": "Which bowl went runny?",
@@ -1286,12 +1544,13 @@
        "Curd with spit"
       ],
       "a": 1,
-      "why": "Spit has amylase, which cuts the long starch chains that make the paste thick. Water does not. Curd is thick from milk protein, not starch, so amylase does not thin it."
+      "why": "Spit has amylase, which cuts the long starch chains that make the paste thick. Water doesn't cut them, and curd is thick from milk protein, not from starch."
      },
-     "parent": "A strong answer has a claim, evidence and a reason. For example: 'Spit changes starch. The spit paste dripped off in 1 count, but the water paste took 7. The curd did not change, so spit works on starch.'"
+     "parent": "A strong answer says what they think and what they saw. For example: 'Spit changes starch. The paste with spit fell off at once, but the paste with water still hung on. The curd didn't change, so spit doesn't make everything runny.'",
+     "after": "Spit has a helper in it called amylase. Starch is made of long chains, and the long chains make the paste thick. Amylase cuts them into small pieces of sugar, so the paste goes runny. Water can't cut them. Curd is thick because of the protein in milk and has no starch, so amylase has nothing to cut there."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"The Spit Test: what does saliva do to thick rice paste?\": rice flour, water, small pan and the stove, thick curd, 3 small steel katoris or bowls, 3 teaspoons, piece of lemon or tamarind. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Three steel katoris, a small pan, rice flour, a glass of water, curd, a lemon, three teaspoons and a clock."
   }
  ],
  "activities": [
@@ -1300,14 +1559,14 @@
    "title": "Grow, Go or Protect? Sort your lunch",
    "mins": 15,
    "days": 1,
-   "context": "In this activity you look at your own lunch, or the food in your kitchen. You sort each food by its main job: grow, go (energy) or protect. You will find out if your lunch has a food for every job.",
+   "context": "You take the foods of your own lunch, or foods from the kitchen, and put each one on a sheet for its main job: grow, go (energy) or protect. Then you see if your lunch has something on every sheet.",
    "materials": [
     {
-     "item": "your lunch on a plate, or 9 foods from the kitchen, for example rice, chapati, dal, curd, an egg or paneer, a carrot, a tomato, a banana and some greens",
-     "qty": 9
+     "item": "your lunch on a plate, or foods from the kitchen, for example rice, a chapati, dal, curd, an egg or paneer, a carrot, a tomato, a banana and some greens",
+     "qty": "about 9 foods"
     },
     {
-     "item": "three sheets of paper or three plates, marked with a red G for grow, a yellow E for energy and a green P for protect",
+     "item": "sheets of paper or plates, marked Grow in red, Go in yellow and Protect in green",
      "qty": 3
     }
    ],
@@ -1315,86 +1574,92 @@
     {
      "day": 1,
      "mins": 15,
-     "what": "Sort nine foods onto the three sheets, then look for foods that do more than one job."
+     "what": "Sort about nine foods onto three sheets, then look for foods that do more than one job."
     }
    ],
-   "record": "Take a photo of your three sheets with the foods on them, or write the foods in three lists: G, E and P.",
+   "record": "Take a photo of your three sheets with the foods on them, or write the foods in three lists: Grow, Go and Protect.",
    "setup": [
     {
-     "art": "Three sheets of paper on a kitchen floor marked with a red G, a yellow E and a green P.",
-     "caption": "1. Mark three sheets: G for grow, E for energy, P for protect."
+     "art": "Three sheets of paper marked Grow in red, Go in yellow and Protect in green.",
+     "caption": "1. Make the three sheets."
     },
     {
-     "art": "A child placing a bowl of dal on the red G sheet, with rice on the yellow sheet and a carrot on the green one.",
-     "caption": "2. Put each food on the sheet for its main job."
+     "art": "A hand holding a bowl of curd above the three sheets, with a question mark.",
+     "caption": "2. Which sheet does each food go on?"
+    },
+    {
+     "art": "Two sheets side by side with an empty dotted circle touching both.",
+     "caption": "3. Put a food with two jobs between two sheets."
     }
    ],
    "flow": [
     {
      "id": "s1",
      "mins": 3,
-     "do": "1. Lay out the three marked sheets. 2. Say what each job means, with one example.",
-     "say": "Grow foods build your muscles, skin and blood, like dal. Energy foods give you the energy to move, like rice. Protect foods help you stay well, like carrots.",
-     "kid": "Learn the three sheets: G is grow, E is energy, P is protect."
+     "do": "1. Write Grow, Go and Protect on three sheets and lay them out. 2. Say what each job means, with one example.",
+     "say": "Grow foods, like dal, help you build muscle, skin and blood. Go foods, like rice, give you energy. Protect foods, like carrots, help you stay well.",
+     "kid": "Does your lunch do all three jobs? Let's find out. Write Grow on one sheet in red, Go on one in yellow and Protect on one in green, and lay them side by side on the table or the floor.",
+     "know": "Your body needs three things from food. Grow foods help you build new muscle, skin and blood, and mend a cut. Go foods give you energy to run, think and keep warm. Protect foods help you stay well. Dal is a grow food, rice is a go food, and a carrot is a protect food."
     },
     {
      "id": "s2",
      "mins": 8,
      "do": "Your child picks up each food, says its name, and puts it on a sheet. Ask why for each one.",
      "say": "Where does this one go? Why do you think so?",
-     "kid": "Pick a food. Which sheet? Say why.",
+     "kid": "Pick up one food and say its name. Is it best for growing, for energy, or for staying well? Put it on that sheet, say why, and go on to the next one. If you aren't sure, make your best guess. Is any sheet still empty at the end?",
      "check": {
       "t": "mcq",
-      "q": "Where does a bowl of dal go?",
+      "q": "Where does a bowl of curd go?",
       "options": [
-       "Energy",
+       "Go",
        "Grow",
        "Protect"
       ],
       "a": 1,
-      "why": "Dal is rich in protein, which builds and mends the body. It also gives some energy, but growing is the job it is best at."
+      "why": "Curd is made from milk and has a lot of protein, which your body uses to build and mend itself. It gives some energy too, but we eat it mostly as a grow food."
      },
-     "parent": "Rice, chapati, ragi, idli and potato are energy foods. Dal, curd, milk, egg, fish, paneer and groundnuts are grow foods. Vegetables, greens and fruit are protect foods. Accept a good reason even if it differs from these."
+     "parent": "Rice, chapati, ragi, idli and potato are go foods. Dal, curd, milk, eggs, fish, paneer and groundnuts are grow foods. Vegetables, greens and fruit are protect foods. If your child puts a food elsewhere with a good reason, that's fine. Keep wet foods in their bowls."
     },
     {
      "id": "s3",
      "mins": 4,
-     "do": "Ask if any food could go on two sheets. Put it between them.",
-     "say": "Can any food do two jobs? Milk helps you grow, and gives energy too. Can you find another one?",
-     "kid": "Find a food that does two jobs. Put it between two sheets.",
+     "do": "Ask if any food could go on two sheets, and put it between them.",
+     "say": "Can any of these foods do two jobs? Why do you think so?",
+     "kid": "Look at your sheets again. Is there a food that could go on two of them? Put it between the two sheets, so that it touches both, and say why.",
      "ask": [
       {
        "q": "Which food could go on two sheets?",
        "good": [
-        "Milk, grow and energy.",
-        "Dal, grow and energy.",
-        "Banana, energy and protect."
+        "Milk or curd: grow and go.",
+        "Dal: grow and go.",
+        "Banana: go and protect."
        ]
       }
      ],
-     "parent": "This is the most important step. Most foods are a mix, and the three sheets are a helpful sort, not exact boxes."
+     "parent": "This step matters most. The three sheets are a helpful way to sort, but real foods are mixtures, so there is often more than one good answer.",
+     "after": "Most foods do more than one job. Dal has protein for growing and starch for energy. A banana has sugar for energy, and vitamins too. We put each food on the sheet for the job we mostly eat it for."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Grow, Go or Protect? Sort your lunch\": your lunch on a plate, three sheets of paper or three plates. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Three empty sheets marked Grow, Go and Protect, and a plate of foods that haven't been sorted yet."
   },
   {
    "id": "a2",
    "title": "Make Poha: one breakfast, three jobs",
    "mins": 25,
    "days": 1,
-   "context": "In this activity you help make poha, a breakfast of flattened rice cooked with peanuts, peas, onion and lemon. It is eaten across Maharashtra and Madhya Pradesh, and many other places. You will find out which food on your plate does which job.",
+   "context": "You help to make poha, a breakfast of flattened rice cooked with groundnuts, peas, onion and lemon. People eat it in Maharashtra, Madhya Pradesh and many other places. When it's on your plate, you find out which part does which job.",
    "materials": [
     {
      "item": "thick poha (flattened rice)",
      "qty": "1 cup"
     },
     {
-     "item": "a handful of groundnuts",
-     "qty": 1
+     "item": "groundnuts (leave them out if anyone is allergic to nuts, and use extra peas)",
+     "qty": "1 handful"
     },
     {
-     "item": "a handful of green peas, fresh or frozen, or a chopped carrot",
-     "qty": 1
+     "item": "green peas, fresh or frozen, or a chopped carrot",
+     "qty": "1 handful"
     },
     {
      "item": "1 small onion, a pinch of turmeric, salt, a spoon of oil, mustard seeds and curry leaves",
@@ -1416,72 +1681,84 @@
      "what": "Rinse the poha, cook it with a grown-up, then find the three jobs on the plate."
     }
    ],
-   "record": "Tell your grown-up one food on your plate for each job. Or take a photo of your plate, or draw it and colour each part red for grow, yellow for energy or green for protect.",
+   "record": "Tell your grown-up one food on your plate for each job. Or draw your plate, and colour each part red for grow, yellow for go or green for protect.",
    "setup": [
     {
-     "art": "A child rinsing flat white poha in a steel sieve under a tap, the flakes going soft.",
-     "caption": "1. Rinse the poha in a sieve until soft."
+     "art": "A hand holding a sieve of white poha under a running tap.",
+     "caption": "1. Rinse the poha for about 10 seconds."
     },
     {
-     "art": "A grown-up stirring yellow poha with peanuts and green peas in a pan, while a child squeezes a lemon over it.",
-     "caption": "2. A grown-up cooks it. You add lemon and coriander."
+     "art": "A pan on the stove, and the things that go in, in order: groundnuts, mustard seeds and curry leaves, onion, peas and turmeric, poha.",
+     "caption": "2. A grown-up cooks. You call out what goes in next."
+    },
+    {
+     "art": "A hand squeezing half a lemon over a plate of yellow poha, with coriander beside it.",
+     "caption": "3. Squeeze the lemon and sprinkle the coriander."
+    },
+    {
+     "art": "A plate of poha with groundnuts and peas and three question marks: go, grow, protect.",
+     "caption": "4. Find one food for each job."
     }
    ],
    "flow": [
     {
      "id": "s1",
      "mins": 5,
-     "do": "1. Your child puts the poha in a sieve and rinses it under the tap for about 10 seconds. 2. Leave it to soften for 5 minutes.",
+     "do": "1. Your child puts the poha in a sieve and rinses it under the tap for about 10 seconds. 2. Leave it in the sieve to soften for 5 minutes.",
      "say": "Feel the dry poha first. Then rinse it under the tap. What do you notice?",
-     "kid": "Rinse the poha. Feel how the flakes change.",
-     "parent": "Rinse only briefly. Soaking too long makes poha mushy."
+     "kid": "Put 1 cup of poha in a sieve and feel a dry flake between your fingers. Rinse it under the tap for about 10 seconds, and leave it to drain for 5 minutes. Feel a flake again. What changed?",
+     "parent": "Rinse it only for a short time. Poha that soaks too long turns to mush. If anyone at home is allergic to groundnuts, leave them out.",
+     "know": "Poha is rice that has been partly cooked and then pressed flat, so it cooks in a few minutes."
     },
     {
      "id": "s2",
      "mins": 12,
      "adult": true,
-     "do": "1. A grown-up heats the oil and adds mustard seeds, curry leaves and peanuts. 2. Add the onion, then the peas and turmeric. 3. Add the poha and salt and stir for 2 minutes.",
-     "say": "I will do the cooking, because the oil is hot. You tell me what goes in next.",
-     "kid": "A grown-up cooks. You say what goes in next.",
-     "parent": "Keep your child back from the hot oil. Mustard seeds splutter."
+     "do": "1. A grown-up heats the oil, and fries the groundnuts until they are light brown. 2. Add the mustard seeds and curry leaves, then the chopped onion, the peas and the turmeric, and cook until the peas are soft. 3. Add the poha and salt and stir for 2 minutes.",
+     "say": "I'll do the cooking, because the oil is hot. You tell me what goes in next.",
+     "kid": "A grown-up does the cooking, because hot oil can jump out of the pan and burn. Stand back from the stove and call out what goes in next: oil, groundnuts, mustard seeds and curry leaves, onion, peas and turmeric, and last the poha and salt.",
+     "parent": "Mustard seeds splutter and curry leaves spit, so keep your child well back from the stove."
     },
     {
      "id": "s3",
      "mins": 3,
-     "do": "Your child squeezes the lemon over the poha and sprinkles the coriander.",
-     "say": "Squeeze the lemon all over. Lemon is a protect food. It has vitamin C, which helps cuts heal.",
-     "kid": "Squeeze the lemon. Sprinkle the coriander.",
-     "parent": "Lemon juice and coriander add vitamin C. Adding the lemon at the end keeps more of it, because long cooking breaks some vitamin C down."
+     "do": "1. Take the pan off the stove and put the poha on plates. 2. Your child squeezes the lemon over it and sprinkles the coriander.",
+     "say": "Squeeze the lemon all over, and then sprinkle the coriander.",
+     "kid": "When the poha is on the plates and off the stove, squeeze the half lemon over it and sprinkle the coriander. Don't touch the pan, which stays hot for a long time.",
+     "parent": "Lemon stings in a cut or in the eyes, so wash hands afterwards.",
+     "know": "Lemon and coriander leaves have vitamin C, which helps a cut to close.",
+     "after": "Why does the lemon go on last? Cooking breaks down some of the vitamin C, so more of it is left if the lemon never goes in the hot pan."
     },
     {
      "id": "s4",
      "mins": 5,
      "do": "Eat together. Ask your child to find one food for each job on the plate.",
-     "say": "Find an energy food on your plate. Now a grow food. Now a protect food.",
-     "kid": "Point to one food for each job.",
+     "say": "Can you find a go food on your plate? A grow food? A protect food?",
+     "kid": "Let it cool a little, and eat it sitting down. While you eat, find one food on your plate that gives you energy, one that helps you grow, and one that helps you stay well.",
      "ask": [
       {
        "q": "What job does each food on your plate do?",
        "good": [
-        "Poha is energy, because it is rice.",
-        "Peanuts help me grow.",
-        "Peas, lemon and coriander protect me."
+        "Poha gives energy, because it is rice.",
+        "Groundnuts help me grow.",
+        "Peas, lemon and coriander help me stay well."
        ]
       }
-     ]
+     ],
+     "after": "Poha is rice, so it is the go food. Groundnuts have a lot of protein, so they're the grow food, and they give energy too. The peas, onion, lemon and coriander help you stay well, and peas have some protein as well."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Make Poha: one breakfast, three jobs\": thick poha, handful of groundnuts, handful of green peas, 1 small onion, half a lemon and some coriander leaves, sieve. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "The things for poha laid out with their names: dry poha, groundnuts, peas, an onion, half a lemon and coriander."
   },
   {
    "id": "a3",
    "title": "How Many Spoons? Nimbu pani made two ways",
    "mins": 15,
    "days": 1,
-   "context": "In this activity you make two tumblers of nimbu pani, lemon water. One has 1 spoon of sugar. One has 4 spoons. You taste both, and then see how much sugar a glass of fizzy drink from a shop can hold. You will find out why a sweet drink is a treat.",
+   "context": "You make nimbu pani (lemon water) in two tumblers, one with 1 spoon of sugar and one with 4, and taste both. Then you guess how much sugar there is in a glass of fizzy drink from a shop.",
    "materials": [
     {
-     "item": "2 steel tumblers of water, each about 200 ml",
+     "item": "steel tumblers of drinking water, each about 200 ml",
      "qty": 2
     },
     {
@@ -1489,8 +1766,8 @@
      "qty": 1
     },
     {
-     "item": "sugar and a teaspoon",
-     "qty": "5 level teaspoons"
+     "item": "sugar, and a teaspoon",
+     "qty": "about 10 level teaspoons"
     },
     {
      "item": "a pinch of salt",
@@ -1505,53 +1782,59 @@
     {
      "day": 1,
      "mins": 15,
-     "what": "Make two tumblers of nimbu pani, taste them, and make a heap of sugar to show a sweet drink."
+     "what": "Make two tumblers of nimbu pani, taste them, and make a heap of sugar to show how much is in a fizzy drink."
     }
    ],
-   "record": "Write how many spoons of sugar were in A and in B, and which tumbler you liked more. Or take a photo of the two tumblers and the sugar heap.",
+   "record": "Write how many spoons of sugar were in A and in B, which one you liked more, and your guess for the fizzy drink.",
    "setup": [
     {
-     "art": "Two steel tumblers of water with half a lemon squeezed into each, one with 1 spoon of sugar beside it and one with 4.",
-     "caption": "1. Squeeze lemon into two tumblers. Add 1 spoon of sugar to one and 4 to the other."
+     "art": "Two tumblers marked A and B with half a lemon above each, and 1 spoon of sugar beside A and 4 beside B.",
+     "caption": "1. Half a lemon in each, 1 spoon of sugar in A and 4 in B."
     },
     {
-     "art": "A small heap of 5 level teaspoons of sugar on a white plate next to a glass of fizzy drink.",
-     "caption": "2. Make a heap of 5 spoons of sugar. That is the sugar in many sweet drinks."
+     "art": "A child's hand holding tumbler A, with tumbler B beside it.",
+     "caption": "2. Take a small sip of each."
+    },
+    {
+     "art": "An empty white plate, a teaspoon, a bowl of sugar and a glass of fizzy drink with a question mark.",
+     "caption": "3. How many spoons are in the fizzy drink? Make a heap of your guess."
     }
    ],
    "flow": [
     {
      "id": "s1",
      "mins": 5,
-     "do": "1. Call the tumblers A and B. Squeeze half a lemon into each and add a pinch of salt. 2. Your child adds 1 level spoon of sugar to tumbler A and 4 to tumbler B. 3. Stir both until the sugar disappears.",
-     "say": "Tumbler A gets one spoon of sugar. Tumbler B gets four. Count them in with me.",
-     "kid": "Add the sugar. Stir until it is gone."
+     "do": "1. Call the tumblers A and B. Squeeze half a lemon into each and add a pinch of salt. 2. Your child adds 1 level teaspoon of sugar to A and 4 to B. 3. Stir both until you can't see the sugar any more.",
+     "say": "Tumbler A gets one spoon of sugar and tumbler B gets four. Count them with me.",
+     "kid": "Call the two tumblers A and B. Squeeze half a lemon into each and add a pinch of salt. Put 1 level teaspoon of sugar in A and 4 in B. Stir both until you can't see the sugar any more.",
+     "know": "A level teaspoon is one that isn't heaped. Push the extra sugar off the top with a finger, so that every spoon is the same."
     },
     {
      "id": "s2",
      "mins": 4,
      "do": "Your child takes one small sip from each tumbler and says which they like more.",
-     "say": "Take one small sip of each. Which tastes nicer to you? Can you still taste the lemon in B?",
-     "kid": "Sip each one. Notice how sweet each one tastes.",
-     "parent": "Many children like B at first. That is fine, and honest. Ask if A is still nice. Share the drinks with the family rather than one child drinking all of B."
+     "say": "Take one small sip of each. Which do you like more? Can you still taste the lemon in B?",
+     "kid": "Take a small sip of A, then a small sip of B. Which one do you like more? Can you still taste the lemon in B? Then share the drinks with your family.",
+     "parent": "Many children like B more, and there's nothing wrong with that. Ask if A tastes good as well. Share the drinks, so that one child doesn't drink all of B."
     },
     {
      "id": "s3",
      "mins": 6,
-     "do": "1. Make a heap of 5 level teaspoons of sugar on the white plate. 2. Tell your child this is about how much sugar is in one glass of many sweet fizzy drinks.",
-     "say": "This heap is five spoons of sugar. Many sweet fizzy drinks have this much in one glass. That is more than your sweet tumbler B.",
-     "kid": "Look at the heap. Think of drinking all of it in one glass.",
+     "do": "1. Ask your child to guess how many level teaspoons of sugar are in a 200 ml glass of fizzy drink, and to make a heap that size on the plate. 2. Read the answer together and change the heap. 3. Put the sugar back in the jar.",
+     "say": "How much sugar do you think is in one glass of a fizzy drink from a shop? Show me with the spoon.",
+     "kid": "How many level teaspoons of sugar do you think there are in one 200 ml glass of a fizzy drink from a shop? Put that many on the white plate. Then open the answer and make your heap bigger or smaller until it's right.",
      "ask": [
       {
-       "q": "Why is a fizzy drink a treat, not an everyday drink?",
+       "q": "Why is a fizzy drink a treat, and not an everyday drink?",
        "good": [
-        "It has lots of sugar.",
-        "The sugar is bad for my teeth.",
-        "It fills me up but does not help me grow."
+        "It has a lot of sugar.",
+        "Too much sugar, too often, is hard on my teeth.",
+        "It doesn't help me grow or stay well."
        ]
       }
      ],
-     "parent": "A level teaspoon of sugar is about 4 grams. Many sweet fizzy drinks have about 10 grams of sugar in every 100 ml, so a 200 ml glass has about 20 grams. Pour the sugar back in the jar after."
+     "parent": "A level teaspoon of sugar is about 4 g. Many sweet fizzy drinks have about 10 g of sugar in every 100 ml, so a 200 ml glass has about 20 g. If you have a bottle or a packet of juice at home, find the line for sugar per 100 ml on the label together.",
+     "after": "Many fizzy drinks have about 5 level teaspoons of sugar in one 200 ml glass. That is even more than in tumbler B. It is easy not to notice, because they are cold and sour, and that hides some of the sweetness."
     }
    ],
    "art": "A tidy flat-lay on a plain table of everything for \"How Many Spoons? Nimbu pani made two ways\": 2 steel tumblers of water, 1 lemon, sugar and a teaspoon, pinch of salt, small white plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
@@ -1563,7 +1846,7 @@
    "title": "My Week of Plates: colour the three jobs",
    "mins": 35,
    "days": 7,
-   "context": "In this project you record your lunch or dinner every day for a week. You mark each food with a dot: red for grow, yellow for go, green for protect or pink for a treat. At the end you count the dots. You will find out which job your meals do most, and which job they miss.",
+   "context": "Every day for a week you write down what was on your plate at lunch or dinner, and put a coloured dot by each food: red for grow, yellow for go, green for protect and pink for a treat. Then you count the dots, and find out which job your meals do most and which one they miss.",
    "materials": [
     {
      "item": "7 sheets of paper, or one notebook page for each day",
@@ -1611,15 +1894,19 @@
      "what": "Record the last plate. Count the red, yellow, green and pink dots for the whole week."
     }
    ],
-   "record": "Seven days of foods with coloured dots, and a count of each colour at the end.",
+   "record": "Seven days of foods with coloured dots, and how many there are of each colour at the end.",
    "setup": [
     {
-     "art": "A notebook page with a round plate drawn on it, holding rice coloured yellow, dal coloured red and beans coloured green.",
-     "caption": "1. List your foods. Put a coloured dot by each."
+     "art": "A page with Day 1 at the top, empty lines for foods, and four crayons marked grow, go, protect and treat.",
+     "caption": "1. Write each food and choose its dot."
     },
     {
-     "art": "Seven small drawn plates in a row with a tally of red, yellow, green and pink marks underneath.",
-     "caption": "2. After seven days, count each colour."
+     "art": "Seven pages numbered 1 to 7. The first has lines and the others are empty.",
+     "caption": "2. A new page every day for seven days."
+    },
+    {
+     "art": "Seven pages in a row, and under them four boxes, one for each colour, still empty.",
+     "caption": "3. Count the dots of each colour."
     }
    ],
    "flow": [
@@ -1627,38 +1914,40 @@
      "id": "s1",
      "mins": 5,
      "do": "After lunch or dinner, your child writes down each food that was on their plate and puts a coloured dot by it. They can also draw the plate and colour each food.",
-     "say": "What was on your plate today? Write each food. Put a red dot by grow foods, yellow by go foods, green by protect foods, and pink by treats.",
-     "kid": "List what you ate. Put a dot by each food. Red is grow, yellow is go, green is protect and pink is a treat.",
-     "parent": "Draw the same meal each day, lunch or dinner, so the days are fair to compare. A mixed dish like sambar can get two colours."
+     "say": "What was on your plate today? Let's write each food and choose its dot.",
+     "kid": "Choose lunch or dinner, and use that same meal all week. Write the day at the top of a page, and then each food that was on your plate. Put a dot by each one: red for grow, yellow for go, green for protect, pink for a treat. A food that does two jobs, like sambar, gets two dots.",
+     "parent": "Use the same meal each day, so that the days can be compared. This is about noticing, not about scoring anyone's plate, so please don't scold or praise what was eaten.",
+     "know": "Grow foods help you build and mend your body, like dal, egg and curd. Go foods give you energy, like rice and chapati. Protect foods help you stay well, like vegetables and fruit. Treats have a lot of sugar, fat or salt."
     },
     {
      "id": "s2",
      "mins": 4,
      "wait": "Record a plate every day for 7 days.",
      "do": "Each day, your child writes down the foods on their plate and adds the coloured dots.",
-     "say": "Time to write down today's plate and add the dots. Which colour is there most?",
-     "kid": "Write today's foods. Add a dot to each."
+     "say": "What was on your plate today? Which colour is there most of?",
+     "kid": "Take a new page each day. Write the foods from your plate and put a dot by each: red for grow, yellow for go, green for protect, pink for a treat.",
+     "parent": "If you miss a day, leave it empty and carry on the next day."
     },
     {
      "id": "s3",
      "mins": 10,
      "wait": "Come back on day 7.",
      "do": "1. Lay out all seven days. 2. Count the red, yellow, green and pink dots. 3. Ask what your child notices.",
-     "say": "Let's count each colour. Which colour came most? Which came least? Was there a day with no green?",
-     "kid": "Count the dots of each colour.",
+     "say": "Which colour came most, and which came least? Was there a day with no green?",
+     "kid": "Lay all seven pages side by side. Count the red dots, then the yellow, the green and the pink, and write the four numbers. Which colour came most? Is there a day with a colour missing?",
      "ask": [
       {
-       "q": "What would you add to make your plates more even?",
+       "q": "What would you add next week, and on which day?",
        "good": [
-        "More green, like fruit or greens.",
+        "Some fruit or greens on the day with no green.",
         "A grow food on the day with no dal."
        ]
       }
      ],
-     "parent": "Most Indian meals have plenty of yellow, because rice, chapati, ragi and millets are the base. That is normal. Look for days with no red or no green, and talk about one easy change."
+     "parent": "Most Indian meals have plenty of yellow, because rice, chapati, ragi and other grains fill most of the plate. That is how it should be. Look for days with no red or no green, and think of one easy change together."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"My Week of Plates: colour the three jobs\": 7 sheets of paper, red. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Seven empty pages numbered 1 to 7 and four crayons: red, yellow, green and pink."
   }
  ],
  "challenges": [
@@ -1666,36 +1955,40 @@
    "id": "c1",
    "title": "A Festival Plate with a Treat",
    "mins": 20,
-   "context": "This is a planning challenge. Festivals have special sweets, and that is part of the joy. Can you plan a festival meal that has a treat and all three jobs too?",
-   "problem": "Plan a plate for a festival your family keeps, like Pongal, Onam, Eid, Christmas, Bihu or Diwali. It must have one sweet treat, and a grow, a go and a protect food.",
+   "context": "Every festival has special sweets, and they're part of the fun. Can you plan a festival meal that has a treat and also does all three jobs?",
+   "problem": "Plan a plate for a festival your family or your friends keep, like Pongal, Onam, Eid, Christmas, Bihu or Diwali. It needs one sweet treat, a grow food, a go food and a protect food.",
    "constraints": [
-    "Use dishes your family really makes for that festival.",
-    "Only one treat on the plate, in a small amount.",
-    "It must have a grow, a go and a protect food."
+    "Use dishes that people really make for that festival.",
+    "Put only one treat on the plate, in a small amount.",
+    "Have a grow food (it builds and mends you), a go food (it gives you energy) and a protect food (it helps you stay well)."
    ],
    "materials": [
     "paper and crayons",
     "a family member to ask about festival dishes"
    ],
    "general": [
-    "Pongal: ven pongal of rice and moong dal for go and grow, a vegetable kootu for protect, and a little sakkarai pongal as the treat.",
+    "Pongal: ven pongal, which is rice and moong dal, for go and grow, a vegetable kootu for protect, and a little sakkarai pongal as the treat.",
     "Eid: rice, a meat or chana curry, a salad of cucumber and onion, and a small bowl of sheer khurma as the treat.",
-    "Bihu: rice, fish or dal, a green leafy vegetable, and a few pithas as the treat."
+    "Bihu: rice, fish or dal, a green leafy vegetable, and one pitha as the treat."
    ],
    "creative": [
-    "Make the treat with fruit: banana in the payasam, or a chopped mango next to a small ladoo.",
-    "Serve the treat at the end, in a small cup, so the plate fills up with the other foods first.",
+    "Put fruit in the treat, like banana in the payasam or a piece of mango beside a small laddu.",
+    "Serve the treat at the end in a small cup, after the rest of the plate.",
     "Share one big sweet between two people."
    ],
-   "your_turn": "Now plan your own festival plate. Draw it and label each food grow, go, protect or treat, or write the dishes as a list. Show it to the cook in your family.",
+   "your_turn": "Now plan your own festival plate. Draw it and write grow, go, protect or treat beside each food, or write the dishes as a list. Show it to whoever cooks in your family and ask what they would change.",
    "setup": [
     {
-     "art": "A child drawing a banana leaf on paper with rice, a vegetable, dal and one small sweet at the edge.",
-     "caption": "1. Draw your festival plate."
+     "art": "A child asking a grandmother, What do we cook?, with a pencil and a list of empty lines.",
+     "caption": "1. Write down the dishes for your festival."
     },
     {
-     "art": "The finished drawing labelled with G, E and P next to each food, and a star next to the sweet.",
-     "caption": "2. Label each food. Put a star by the treat."
+     "art": "An empty banana leaf with four dotted circles marked grow, go, protect and a star.",
+     "caption": "2. Choose a food for each job and one small treat."
+    },
+    {
+     "art": "A drawing on paper, seen from behind, held up to show the family.",
+     "caption": "3. Show your plate and say why."
     }
    ],
    "flow": [
@@ -1703,36 +1996,38 @@
      "id": "s1",
      "mins": 5,
      "do": "Read the problem aloud. Ask your child which festival they want to plan for, and what dishes the family makes.",
-     "say": "Which festival shall we plan for? What do we cook for it? Which of those is the treat?",
-     "kid": "Pick a festival. What does your family cook?",
-     "parent": "Ask a grandparent or aunt if you can. They often know the dishes best."
+     "say": "Which festival shall we plan for? What do we cook for it?",
+     "kid": "Choose a festival. What do people cook for it in your home, or in a friend's home? Ask someone in your family and write down all the dishes you can think of.",
+     "parent": "Ask an older relative or a neighbour too, if you can. They often know dishes that nobody makes any more."
     },
     {
      "id": "s2",
      "mins": 10,
      "do": "Your child plans the plate with one treat and a food for each job. They can draw it and label each food, or write the dishes as a list with a job beside each.",
-     "say": "Plan your plate. Is there a grow, a go and a protect food? Where is the treat?",
-     "kid": "Choose one food for each job. Add one treat. Draw it or write it."
+     "say": "Is there a grow food, a go food and a protect food on your plate? Which one is the treat?",
+     "kid": "From your list, choose one food that helps you grow, one that gives energy, one that helps you stay well, and one small treat. Draw them on a plate or a banana leaf. Write the job beside each food, and put a star by the treat.",
+     "parent": "Many festival dishes do two jobs, such as ven pongal with rice and dal, and then one dish can cover both."
     },
     {
      "id": "s3",
      "mins": 5,
      "do": "Look at the plate together. Ask why the treat is there, and why only one.",
-     "say": "Why is it good to have a treat at a festival? Why only one?",
-     "kid": "Look at the treat on your plate. Say why it is there.",
+     "say": "Why is it good to have a treat at a festival? And why only one?",
+     "kid": "Look at your plate once more. Does it follow all the rules? Then say why you chose that treat, and why there is only one.",
      "ask": [
       {
        "q": "Why only one treat?",
        "good": [
-        "So there is room for the other foods.",
-        "Too much sugar hurts my teeth.",
-        "A treat is special because it is not every day."
+        "So that there is room for the other foods.",
+        "Too much sugar, too often, is hard on my teeth.",
+        "It's more special when it isn't every day."
        ]
       }
-     ]
+     ],
+     "after": "A sweet that comes only at a festival is something to look forward to. And with only one on the plate there's room for the foods that help you grow and stay well."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"A Festival Plate with a Treat\": paper and crayons, family member. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A sheet of paper with an empty banana leaf drawn on it, and crayons beside it."
   }
  ],
  "videos": [
@@ -1768,10 +2063,10 @@
    "opts": [
     "Sweet, sour and salty",
     "Grow, go and protect",
-    "Hot, cold and warm"
+    "Breakfast, lunch and dinner"
    ],
    "a": 1,
-   "why": "Food helps your body grow and mend, gives it energy, and protects it from illness. Sweet, sour and salty are tastes, not jobs.",
+   "why": "Food helps your body grow and mend, gives it energy to go, and protects it from illness. Sweet, sour and salty are tastes.",
    "outcome": 0
   },
   {
@@ -1783,7 +2078,7 @@
     "Jalebi"
    ],
    "a": 1,
-   "why": "Dal is rich in protein, which builds and mends the body. Rice is a go food. Jalebi is a treat.",
+   "why": "Dal has a lot of protein, which your body uses to build and mend itself. Rice is a go food, and jalebi is a treat.",
    "outcome": 1
   },
   {
@@ -1795,32 +2090,32 @@
     "Chips"
    ],
    "a": 0,
-   "why": "Spinach and other greens give vitamins and minerals that help you stay well.",
+   "why": "Spinach has vitamins and minerals, which help you stay well. Chapati is a go food, and chips are a treat.",
    "outcome": 1
   },
   {
    "t": "mcq",
-   "p": "In the spit test, the rice paste with water stayed thick. The one with spit went runny. Why?",
+   "p": "In the Spit Test, the rice paste with water stayed thick, and the paste with spit went runny. Why?",
    "opts": [
-    "Spit is colder than water",
-    "Spit is thicker than water",
-    "Spit cuts starch into sugar"
+    "Spit is wetter than water",
+    "Spit is warmer than water",
+    "Spit cuts starch into small pieces of sugar"
    ],
    "a": 2,
-   "why": "Spit has amylase, which cuts the long starch chains that keep the paste thick.",
+   "why": "Spit has amylase, which cuts the long starch chains. The long chains were what kept the paste thick.",
    "outcome": 2,
    "how": "e1"
   },
   {
    "t": "mcq",
-   "p": "Spit has amylase, which cuts starch. You stir spit into a bowl of thick curd. Why does the curd not go runny?",
+   "p": "You stir spit into a bowl of thick curd, and it stays thick. Why?",
    "opts": [
     "There was too much curd",
     "The curd was cold",
-    "Curd is thick from milk protein, not starch"
+    "Curd is thick because of milk protein, and spit cuts only starch"
    ],
    "a": 2,
-   "why": "Amylase cuts starch. Curd is thick because milk protein has set, not because of starch, so amylase does not thin it.",
+   "why": "Amylase in spit cuts starch. Curd has no starch. It is thick because of the protein in milk.",
    "outcome": 2,
    "how": "e1"
   },
@@ -1833,7 +2128,7 @@
     "Cucumber"
    ],
    "a": 0,
-   "why": "Ragi is mostly starch, which your body cuts into sugar for energy.",
+   "why": "Ragi is mostly starch, which your body cuts into sugar and uses for energy. An egg is a grow food, and cucumber is a protect food.",
    "outcome": 1
   },
   {
@@ -1845,52 +2140,52 @@
     "It has no water in it"
    ],
    "a": 0,
-   "why": "Many sweet fizzy drinks have 4 to 5 teaspoons of sugar in a glass, and almost nothing else that helps you grow or stay well.",
+   "why": "Many fizzy drinks have about 5 level teaspoons of sugar in a 200 ml glass, and almost nothing that helps you grow or stay well.",
    "outcome": 3
   },
   {
    "t": "mcq",
-   "p": "Milk helps you grow, gives energy and keeps bones strong. What does this show?",
+   "p": "Milk helps you grow, gives you energy, and has calcium for your bones. What does this show?",
    "opts": [
     "Milk is a treat",
     "Milk has no protein",
     "One food can do more than one job"
    ],
    "a": 2,
-   "why": "Most foods are a mix. Milk gives protein, fat, sugar and calcium.",
+   "why": "Most foods are a mix. Milk has protein, fat, sugar and calcium in it, so it does several jobs.",
    "outcome": 4
   },
   {
    "t": "mcq",
-   "p": "Before the Spit Test, you guess that the bowl of rice paste with water will go runniest. It stays thick. What should you say?",
+   "p": "You guess that the bowl of paste with water will go runniest, but it stays thick. What should you say?",
    "opts": [
     "The test is broken.",
-    "My guess was wrong. Spit did something water did not.",
+    "My guess was wrong. The spit did something water didn't do.",
     "Water always makes things runny."
    ],
    "a": 1,
-   "why": "A good scientist changes their idea when the test shows something new.",
+   "why": "A guess that turns out wrong isn't a bad guess. You change your idea when the test shows you something new.",
    "outcome": 5,
    "how": "e1"
   },
   {
    "t": "mcq",
-   "p": "Why did the two paste bowls get the same amount of paste?",
+   "p": "In the Spit Test, why did both bowls of paste get the same amount?",
    "opts": [
     "To save paste",
-    "So that only one thing changed, and the test was fair",
-    "So the bowls looked nice"
+    "So that only one thing was different, and the test was fair",
+    "So that the bowls looked nice"
    ],
    "a": 1,
-   "why": "In a fair test, only one thing changes. Here it was what we stirred into the paste: water or spit.",
+   "why": "In a fair test you change only one thing. Here that was what we stirred in, water or spit.",
    "outcome": 5,
    "how": "e1"
   },
   {
    "t": "truefalse",
-   "p": "A small treat at a festival is fine, as part of a meal with grow, go and protect foods.",
+   "p": "A small sweet at a festival is fine, along with a meal that has grow, go and protect foods.",
    "a": true,
-   "why": "True. Treats are part of the fun of festivals. The trouble comes when treats are eaten often and push other foods out.",
+   "why": "True. A treat now and then is part of the fun. It is a problem only if you have treats so often that there's no room for other foods.",
    "outcome": 3
   },
   {
@@ -1902,19 +2197,20 @@
     "Fruits"
    ],
    "a": 0,
-   "why": "Pulses are dried seeds of bean and lentil plants, and they give protein. Cereals are grains like rice and wheat. Fruits grow on plants as fleshy, often sweet, parts.",
-   "outcome": 1
+   "why": "Pulses are the dried seeds of bean, pea and lentil plants. Cereals are grains, like rice and wheat.",
+   "outcome": 1,
+   "card": 9
   },
   {
    "t": "mcq",
-   "p": "You scrape your knee. Which meal helps new skin grow back?",
+   "p": "You scrape your knee. Which meal helps the new skin grow?",
    "opts": [
     "A packet of chips and a sweet fizzy drink",
     "Dal, rice and a guava",
     "Only a plate of jalebi"
    ],
    "a": 1,
-   "why": "The protein in dal helps build new skin, and the vitamin C in a guava helps the cut close. Chips, fizzy drinks and jalebi are treats with little of either.",
+   "why": "Your body builds new skin with the protein in dal, and the vitamin C in a guava helps the cut close. Chips, fizzy drinks and jalebi have very little of either.",
    "outcome": 0
   },
   {
@@ -1926,20 +2222,22 @@
     "Your body lost water in the sweat and needs it back"
    ],
    "a": 2,
-   "why": "Sweat is mostly water, so you must replace it. Water gives no energy and does not build muscle, but food cannot do its work without it.",
-   "outcome": 0
+   "why": "Sweat is mostly water, so you need to drink to get it back. Water gives no energy, and you can't build muscle out of it.",
+   "outcome": 0,
+   "card": 10
   },
   {
    "t": "mcq",
-   "p": "Why does a baby of four months get only milk, and not rice and dal?",
+   "p": "Why does a baby of four months get only milk, and no rice or dal?",
    "opts": [
-    "Babies do not need to grow",
-    "Milk has all a tiny baby needs, and the baby's body is not ready for other food yet",
-    "Rice and dal are poison for everyone"
+    "Babies don't need to grow",
+    "Milk has everything a tiny baby needs, and the baby's body isn't ready for other food yet",
+    "Rice and dal are bad for everyone"
    ],
    "a": 1,
-   "why": "A tiny baby's body can manage milk, and milk gives all three jobs. Soft foods start slowly at about six months. Babies grow very fast, and rice and dal are fine later.",
-   "outcome": 1
+   "why": "Milk does all three jobs for a tiny baby. Babies start on soft foods at about six months, along with milk.",
+   "outcome": 1,
+   "card": 11
   }
  ],
  "worksheets": [
@@ -1951,7 +2249,7 @@
    "items": [
     {
      "t": "sort",
-     "p": "Colour each food by its main job: red for grow, yellow for go, green for protect.",
+     "p": "Look at the six foods in the picture. Colour each one by its main job: red for grow, yellow for go, green for protect.",
      "cats": [
       "Grow",
       "Go",
@@ -1984,8 +2282,8 @@
       ]
      ],
      "a": "see items",
-     "why": "Dal and egg are rich in protein, for growing. Rice and ragi are mostly starch, for energy. Carrot and guava give vitamins that protect.",
-     "art": "Six small pictures: a bowl of dal, a heap of rice, a carrot, an egg, a ragi ball and a guava."
+     "why": "Dal and egg have a lot of protein, for growing. Rice and ragi are mostly starch, for energy. Carrot and guava have vitamins, which help you stay well.",
+     "art": "Six foods to colour in: a bowl of dal, a heap of rice, a carrot, an egg, a ragi ball and a guava."
     },
     {
      "t": "match",
@@ -2011,7 +2309,7 @@
      "t": "truefalse",
      "p": "A chapati gives you sugar, even though it does not taste sweet.",
      "a": true,
-     "why": "True. A chapati is mostly starch, and starch is sugar pieces in chains. Your body cuts the chains into sugar."
+     "why": "True. A chapati is mostly starch, and starch is made of pieces of sugar joined in chains. Your body cuts the chains into sugar."
     },
     {
      "t": "odd",
@@ -2023,51 +2321,51 @@
       "Chapati"
      ],
      "a": 2,
-     "why": "Paneer is mostly protein and fat from milk, so it is a grow food. Idli, potato and chapati are full of starch."
+     "why": "Paneer is protein and fat from milk, so it is a grow food. Idli, potato and chapati are full of starch."
     },
     {
      "t": "write",
-     "p": "Say it out loud, and a grown-up writes it: why did we put water in one bowl in the spit test?",
+     "p": "Say it out loud, and a grown-up writes it: in the Spit Test, why did we stir plain water into one bowl of paste?",
      "lines": 2,
-     "a": "To check that it was the spit, not just the wetness, that made the paste runny.",
-     "why": "A strong answer says the water bowl is there to compare. If the water bowl had gone runny too, it would show that any wet thing thins the paste.",
+     "a": "To check that the spit made the paste runny, and not just that it got wetter.",
+     "why": "A strong answer says that the bowl with water is there to compare. If it had gone runny too, then any wet thing would do it, and the spit would be nothing special.",
      "how": "e1"
     },
     {
      "t": "perspective",
-     "p": "A girl and her brother are looking at a packet of chips. They disagree about it.",
+     "p": "A girl and her brother are looking at a packet of chips, and they disagree.",
      "views": [
       {
-       "who": "The first person",
-       "says": "Chips are made from potato. Potato is a go food. So chips are healthy."
+       "who": "The girl",
+       "says": "Chips are made from potato, and potato is a go food. So chips are healthy."
       },
       {
-       "who": "The second person",
-       "says": "Chips are a treat. They are fried in oil and have lots of salt."
+       "who": "Her brother",
+       "says": "Chips are a treat. They're fried in oil and have a lot of salt."
       }
      ],
-     "ask": "Who do you agree with? Why? Then say one thing the other person has right.",
+     "ask": "Who do you agree with, and why? Then say one thing that the other one has right.",
      "lines": 3,
-     "a": "A strong answer picks a side with a reason, for example: 'The second person, because frying adds lots of oil, and chips have lots of salt.' Then it is fair to the first person: chips really are made from potato, and they do give energy.",
-     "why": "Both are partly right. Chips start as potato, a go food. But frying and salt change them, so they give lots of energy and salt, and very little that protects you."
+     "a": "A strong answer picks a side and gives a reason, for example: 'Her brother, because frying adds a lot of oil, and chips have a lot of salt.' Then it is fair to the girl: chips really are made from potato, and they do give energy.",
+     "why": "Both are partly right. Chips start as potato, which is a go food, but the oil and salt change them. They give a lot of energy and very little that helps you grow or stay well."
     },
     {
      "t": "label",
-     "p": "Idli, sambar and a banana are on a plate. Write G for grow, E for energy or P for protect.",
-     "a": "E next to the idli, G next to the sambar, P next to the banana. The banana could also get an E.",
-     "why": "Idli is mostly rice starch. Sambar is made with dal, a grow food, and vegetables. A banana is a protect food, and it also gives sugar for energy.",
+     "p": "Look at the plate. Write Grow, Go or Protect in the box beside each food: the idlis, the sambar and the banana.",
+     "a": "Go beside the idlis, Grow beside the sambar, and Protect beside the banana. The banana could also get a Go.",
+     "why": "Idli is mostly rice, which is full of starch. Sambar is made with dal, a grow food, and it has vegetables too. A banana is a protect food, and its sugar gives energy.",
      "art": "A steel plate with two idlis, a bowl of sambar and a banana, with an empty box beside each."
     },
     {
      "t": "mcq",
-     "p": "You eat a big plate of sweets, and now you do not want your dinner. What is the problem?",
+     "p": "You eat a big plate of sweets in the evening, and now you don't want your dinner. What is the problem?",
      "opts": [
       "Sweets have too much protein",
       "There is no problem",
       "Sweets filled you up, so there is no room for grow and protect foods"
      ],
      "a": 2,
-     "why": "Sweets give lots of energy but do little to help you grow or stay well. When they fill the tummy, the body misses the foods that build and protect it."
+     "why": "Sweets give a lot of energy, but very little that helps you grow or stay well. If they fill you up, there's no room for the foods that do."
     },
     {
      "t": "mcq",
@@ -2078,13 +2376,13 @@
       "Sugar comes only from sugarcane"
      ],
      "a": 1,
-     "why": "Starch is sugar pieces joined in chains. Spit and the gut cut the chains, so starchy foods give sugar even when they do not taste sweet."
+     "why": "Starch is pieces of sugar joined in chains. Your spit and your gut cut the chains, so starchy foods give you sugar even when they don't taste sweet."
     },
     {
      "t": "truefalse",
      "p": "A guava can taste sweet and still be a protect food.",
      "a": true,
-     "why": "True. A guava has some sugar, and lots of vitamin C. Taste does not tell you a food's job."
+     "why": "True. A guava has some sugar and a lot of vitamin C. The taste doesn't tell you what job a food does."
     },
     {
      "t": "match",
@@ -2104,7 +2402,7 @@
       ]
      ],
      "a": "pairs as given",
-     "why": "Everyone needs the three jobs of food, but a baby, a child and an elder need them in different forms and amounts."
+     "why": "Everyone needs the three jobs of food, but a baby, a child and a grandparent need them in different amounts, and sometimes in a softer form."
     },
     {
      "t": "fill",
@@ -2113,7 +2411,7 @@
       "cereals",
       "pulses"
      ],
-     "why": "Cereals are grains. Pulses are dried seeds of bean and lentil plants."
+     "why": "Cereals are grains. Pulses are the dried seeds of bean, pea and lentil plants."
     }
    ]
   },
@@ -2128,33 +2426,33 @@
      "p": "Say it out loud, and a grown-up writes it: why does a chapati start to taste sweet if you chew it for a long time?",
      "lines": 2,
      "a": "Spit cuts the starch in the chapati into sugar, and we can taste the sugar.",
-     "why": "A strong answer says that the starch was there all along, and spit turns some of it into sugar while you chew."
+     "why": "A strong answer says that the starch was there from the beginning, and that spit turns some of it into sugar while you chew."
     },
     {
      "t": "perspective",
      "p": "A girl and her grandmother are talking about milk.",
      "views": [
       {
-       "who": "The first person",
-       "says": "Milk is a grow food. It goes on the red sheet only."
+       "who": "The girl",
+       "says": "Milk is a grow food. It goes on the Grow sheet only."
       },
       {
-       "who": "The first person's grandmother",
-       "says": "Milk does all three jobs. It helps you grow, gives energy and keeps bones strong."
+       "who": "Her grandmother",
+       "says": "Milk does all three jobs. It helps you grow, gives you energy, and has calcium for your bones."
       }
      ],
-     "ask": "Who do you agree with? Why? Then say one thing the other person has right.",
+     "ask": "Who do you agree with, and why? Then say one thing that the other one has right.",
      "lines": 3,
-     "a": "A strong answer picks a side and gives a reason, for example: 'Grandmother, because milk has protein, fat and sugar, and calcium too.' Then it is fair to the first person: growing is the job milk is best known for.",
-     "why": "Most foods do more than one job. Sorting by the main job is a handy short cut, but it hides the rest."
+     "a": "A strong answer picks a side and gives a reason, for example: 'Her grandmother, because milk has protein, fat, sugar and calcium.' Then it is fair to the girl: growing is the job we mostly drink milk for.",
+     "why": "Most foods do more than one job. Sorting by the main job is quick and useful, but it leaves the other jobs out."
     },
     {
      "t": "draw",
-     "p": "Draw a thali with one grow food, one go food, one protect food and one small treat. Label each one.",
+     "p": "Draw a grow food, a go food, a protect food and one small treat in the empty thali. Write the job beside each one.",
      "a": "Any thali with a food for each job and one small treat, labelled.",
-     "why": "A strong drawing has a real food for each job and keeps the treat small.",
+     "why": "A strong drawing has a real food for each job, and the treat is the smallest.",
      "how": "g2",
-     "art": "An empty round thali with four spaces."
+     "art": "An empty round thali with four spaces marked grow, go, protect and treat."
     },
     {
      "t": "fill",
@@ -2163,13 +2461,13 @@
       "starch",
       "sugar"
      ],
-     "why": "Starch is long chains of sugar. Amylase in spit cuts the chains into smaller sugar pieces."
+     "why": "Starch is long chains of sugar. Amylase in spit cuts the chains into small pieces."
     },
     {
      "t": "truefalse",
      "p": "Everyone's spit thins starch paste at exactly the same speed.",
      "a": false,
-     "why": "False. People have different amounts of amylase in their spit, so some people's spit thins the paste faster than others'."
+     "why": "False. Some people have more amylase in their spit than others, so their paste goes runny faster."
     },
     {
      "t": "mcq",
@@ -2180,25 +2478,25 @@
       "A packet of sweet fruit drink"
      ],
      "a": 1,
-     "why": "Water has no sugar and gives your body the water it lost. Sweet drinks are treats, because of all their sugar."
+     "why": "Water has no sugar, and it gives your body back the water it lost. Sweet drinks are treats, because of all their sugar."
     },
     {
      "t": "write",
      "p": "Say it out loud, and a grown-up writes it: a friend says, 'If a food is healthy, I can eat as much as I like.' What would you tell them?",
      "lines": 2,
-     "a": "Even healthy foods are best in a mix. If you eat only one food, you miss the other jobs.",
-     "why": "A strong answer says that the body needs all three jobs, so a plate of only one food, even a healthy one, leaves something out."
+     "a": "Even healthy foods are best in a mix. If I fill up on only one food, I miss the other jobs.",
+     "why": "A strong answer says that the body needs all three jobs, so a plate of only one food leaves something out, even if that food is a healthy one."
     },
     {
      "t": "mcq",
      "p": "Why is one laddu at Diwali fine, but a laddu after every meal is not?",
      "opts": [
-      "A treat is fine now and then, but every meal it fills the tummy and pushes out grow and protect foods",
+      "A treat is fine now and then, but at every meal it leaves less room for grow and protect foods",
       "Laddus are bad for everyone",
       "Diwali laddus have no sugar"
      ],
      "a": 0,
-     "why": "A treat gives lots of energy but does little to help you grow or stay well. Having it often leaves less room for the foods that build and protect you."
+     "why": "A laddu gives a lot of energy, but very little to help you grow or stay well. Once in a while that's no problem at all."
     },
     {
      "t": "write",
@@ -2217,148 +2515,148 @@
       "Rice"
      ],
      "a": 3,
-     "why": "Egg, fish and dal are rich in protein for growing. Rice is mostly starch, so it is a go food."
+     "why": "Egg, fish and dal have a lot of protein for growing. Rice is mostly starch, so it is a go food."
     },
     {
      "t": "write",
      "p": "Say it out loud, and a grown-up writes it: your friend says, 'Water is not food, so it does nothing for me.' What would you say?",
      "lines": 2,
-     "a": "Water gives no energy, but more than half of my body is water. It carries food parts in my blood and leaves as sweat to cool me, so I must keep drinking.",
-     "why": "A strong answer says water is not a food that gives energy or builds muscle, and also says what it does for the body."
+     "a": "Water gives no energy, but more than half of my body is water. My blood needs it to carry food around, and I lose it as sweat, so I have to keep drinking.",
+     "why": "A strong answer agrees that water gives no energy, and then says what it does do for the body."
     },
     {
      "t": "mcq",
-     "p": "Your grandfather has a cut on his hand. Which meal helps it heal best?",
+     "p": "Your grandfather has a small cut on his hand that is healing. Which meal helps most?",
      "opts": [
       "Only sweet tea",
       "Dal, an egg and a guava",
       "A packet of chips"
      ],
      "a": 1,
-     "why": "Dal and egg give protein to build new skin. A guava gives vitamin C to help the cut close. Sweet tea and chips give little of either."
+     "why": "Dal and egg have protein to build new skin with, and a guava has vitamin C to help the cut close. Sweet tea and chips have very little of either."
     }
    ]
   }
  ],
  "applications": [
-  "Doctors and nurses check what young children eat, and give extra grow foods to children who are growing slowly.",
-  "Schools across India serve a midday meal of rice or roti with dal and vegetables, so children get all three jobs at lunch.",
-  "Cooks thicken payasam, gravies and kheer with starch, and food factories use amylase to turn starch into sweet syrups.",
-  "India adds iodine to salt, and many states add iron to rice in schemes for school meals, to protect people from illness."
+  "Doctors, nurses and anganwadi workers weigh and measure small children. If a child is growing slowly, they help the family add more food, with plenty of grow foods.",
+  "Government schools across India serve a midday meal, usually rice or roti with dal and vegetables, so that children get all three jobs at lunch.",
+  "Cooks use starch to make payasam, kheer and gravies thick. Food factories use amylase to turn starch into sweet syrup.",
+  "In India, a tiny amount of a mineral called iodine is added to table salt. People who get too little iodine can fall ill, and nearly everybody eats salt, so it reaches them that way."
  ],
  "spotted": [
   {
-   "text": "Banana-leaf meals at an Onam sadya or in a restaurant, with rice, sambar, vegetables and a small payasam.",
-   "art": "A banana leaf with rice, sambar, several vegetables and a small cup of payasam."
+   "text": "A meal on a banana leaf, at an Onam sadya or in a restaurant, with rice, sambar, many vegetables and a small payasam.",
+   "art": "A banana leaf with rice and many small heaps of vegetables."
   },
   {
-   "text": "A school midday meal of rice, dal and vegetables served from big steel vessels.",
+   "text": "The midday meal at a school, with rice, dal and vegetables served out of big steel vessels.",
    "art": "Children sitting in a row with steel plates while a cook serves rice and dal from a big vessel."
   },
   {
-   "text": "Ragi mudde served with soppu saaru, a greens curry.",
+   "text": "Ragi mudde with soppu saaru, a thin curry of greens, in a home or a small hotel in Karnataka.",
    "art": "A round brown ragi ball in a bowl of green curry."
   },
   {
-   "text": "Sweet shops before Diwali, Eid and Durga Puja, piled with laddus, jalebis and rasgullas.",
+   "text": "A sweet shop before Diwali, Eid or Durga Puja, with trays full of laddus, jalebis and rasgullas.",
    "art": "A sweet shop counter with trays of laddus, jalebis and white rasgullas."
   },
   {
-   "text": "Fruit carts with guavas, papayas and bananas at street corners in every city.",
+   "text": "A fruit cart at the street corner with guavas, papayas and bananas.",
    "art": "A handcart heaped with guavas, papayas and bunches of bananas."
   }
  ],
  "open_questions": [
   {
    "q": "Why does some people's spit have more amylase than others'?",
-   "why_open": "People have different numbers of copies of the gene for spit amylase. Some scientists found that groups with starch-rich traditional diets often have more copies. How much this matters for health is still argued about."
+   "why_open": "DNA is the set of instructions inside your cells, and one small part of it tells them how to make spit amylase. Some people have that part written out only twice, and others have it many more times, so they make more. Groups of people who have eaten a lot of starch for a very long time often have more copies. Scientists still don't agree on how much this matters for health."
   },
   {
    "q": "How does the body know how much of each food it needs?",
-   "why_open": "Hunger, fullness and cravings come from signals between the gut, the blood and the brain. Many of these signals have been found, but how they all work together is still being studied."
+   "why_open": "Your gut, your blood and your brain send each other signals, and that's why you feel hungry or full. Scientists have found many of these signals, but they're still working out how they all fit together."
   },
   {
    "q": "Why do sweet things taste so good?",
-   "why_open": "Babies like sweet tastes from birth. One idea is that sweetness once meant a safe food full of energy. Scientists still argue about how much our love of sweet is born in us and how much we learn."
+   "why_open": "Babies like sweet tastes from the day they are born. One idea is that long ago a sweet taste meant ripe fruit, which was safe to eat and full of energy. Nobody knows yet how much of our love for sweet things we are born with, and how much we learn."
   }
  ],
  "ask_kids": [
   "Which food on your plate today is a grow food?",
-  "What do you think your spit is doing to your rice right now?",
+  "What do you think your spit is doing to the rice in your mouth right now?",
   "Is there a food on the table that does two jobs?",
   "Which treat would you choose for a festival, and why?",
-  "Why do you think you feel hungry before lunch?"
+  "What are you using energy for when you sit completely still?"
  ],
  "jokes": [
   {
-   "j": "Why did the idli go to school?",
-   "a": "To get steamed up about learning!"
+   "j": "Why is the idli always so calm?",
+   "a": "Because all the steam is already out!"
   },
   {
    "j": "What did the rice say to the spit?",
-   "a": "Stop cutting me into little pieces!"
+   "a": "Hey, stop cutting me short!"
   },
   {
-   "j": "Why was the carrot so good at hide and seek?",
-   "a": "They always kept an eye out!"
+   "j": "Why are carrots so good at hide and seek?",
+   "a": "They can always see you coming!"
   },
   {
    "j": "Why did the banana go to the doctor?",
-   "a": "They were not peeling well!"
+   "a": "The banana wasn't peeling well!"
   },
   {
    "j": "What did the payasam say when it went runny?",
-   "a": "Someone licked the spoon again!"
+   "a": "All right, who licked the spoon?"
   },
   {
    "j": "What did the dosa say to the tawa?",
-   "a": "You always make me flip!"
+   "a": "I flip for you!"
   },
   {
-   "j": "Why did the tomato turn red?",
-   "a": "Because they saw the salad dressing!"
+   "j": "What do you call a potato who watches cricket all day?",
+   "a": "A spec-tater!"
   },
   {
-   "j": "What did the milk say to the curd?",
-   "a": "You have really thickened up since I last saw you!"
+   "j": "What did the curd say to the milk?",
+   "a": "I used to be just like you, until I settled down!"
   }
  ],
  "maths": [
   {
-   "problem": "In the spit test, the rice paste with water took 8 counts to drip off the spoon at the start, and 7 counts after ten minutes. The paste with spit took 8 counts at the start and 1 count after ten minutes. Which paste changed more?",
-   "answer": "The paste with spit. It went from 8 counts to 1 count. The water paste went only from 8 to 7.",
-   "explain": "8 take away 1 is 7, so the spit paste dropped 7 counts. 8 take away 7 is 1, so the water paste dropped only 1 count. 7 is much more than 1.",
+   "problem": "In somebody's Spit Test, the paste with water had a drip count of 8 at the start and 7 after ten minutes. The paste with spit had 8 at the start and 1 after ten minutes. Which paste changed more, and by how much?",
+   "answer": "The paste with spit. Its count went down by 7, and the other one went down by only 1.",
+   "explain": "8 take away 1 is 7, so the count for the paste with spit went down by 7. 8 take away 7 is 1, so the count for the paste with water went down by 1.",
    "math_unit": "math.addition-subtraction.meaning.L2",
    "how": "e1",
-   "context": "This is about the spit test, where you stirred spit or water into rice-flour paste.",
-   "why_maths": "Taking away the counts shows how much each paste changed, so we can compare them fairly."
+   "context": "The drip count is how far you can count before the paste falls off a tipped spoon. A big number means thick paste.",
+   "why_maths": "Taking one count away from the other tells you how much each paste changed, so you can compare them."
   },
   {
-   "problem": "Tumbler A of nimbu pani has 1 spoon of sugar. Tumbler B has 4 spoons. A glass of sweet fizzy drink has about 5 spoons. How many more spoons are in the fizzy drink than in tumbler A?",
+   "problem": "Tumbler A of nimbu pani has 1 spoon of sugar and tumbler B has 4. A glass of fizzy drink has about 5 spoons. How many more spoons are in the fizzy drink than in tumbler A?",
    "answer": "4 more spoons.",
    "explain": "Count on from 1 to 5: 2, 3, 4, 5. That is 4 more spoons.",
    "math_unit": "math.number-sense.comparing-ordering.L2",
    "how": "a3",
-   "context": "This is about making nimbu pani two ways.",
-   "why_maths": "Comparing spoons shows how much more sugar a sweet drink holds than a drink we make at home."
+   "context": "This goes with the two tumblers of nimbu pani.",
+   "why_maths": "Counting the spoons shows you how much more sugar a fizzy drink has than a drink you make at home."
   },
   {
-   "problem": "In your week of plates, you drew 12 yellow foods, 6 red foods and 3 green foods. You want as many green as red next week. How many more green foods do you need?",
+   "problem": "In your week of plates you counted 12 yellow dots, 6 red dots and 3 green dots. Next week you want as many green dots as red ones. How many more green foods do you need?",
    "answer": "3 more green foods.",
-   "explain": "You had 3 green and 6 red. 6 take away 3 is 3. So 3 more green foods would make them equal.",
+   "explain": "You had 3 green dots and 6 red ones. 6 take away 3 is 3, so 3 more green foods make them equal.",
    "math_unit": "math.data.pictographs.L2",
    "how": "p1",
-   "context": "This is about the week of plates project, where you colour each food by its job.",
-   "why_maths": "Counting the colours shows which job is missing from a week of meals, and how many foods would balance it."
+   "context": "In the week of plates, red is for grow foods, yellow for go foods and green for protect foods.",
+   "why_maths": "Counting the dots shows which job your meals are short of, and how many foods would fix it."
   },
   {
-   "problem": "The Grow, Go or Protect game has 20 cards. 7 are grow, 5 are go, and 6 are protect. The rest are treats. How many treat cards are there?",
+   "problem": "The Grow, Go or Protect game has 20 cards. 7 are grow, 5 are go and 6 are protect, and all the others are treats. How many treat cards are there?",
    "answer": "2 treat cards.",
    "explain": "7 and 5 make 12. 12 and 6 make 18. 20 take away 18 is 2.",
    "math_unit": "math.data.sorting-and-tallies.L2",
    "how": "g1",
-   "context": "This is about the Grow, Go or Protect card sorting game.",
-   "why_maths": "Adding up the groups and finding the rest shows how small the treat pile is next to the others."
+   "context": "This goes with the card sorting game.",
+   "why_maths": "If you know the total and all the other groups, you can work out the last group without counting it."
   }
  ],
  "song": {
@@ -2411,14 +2709,14 @@
    "used_in": [
     "a1"
    ],
-   "plan": "Read it together before the food plate activity."
+   "plan": "Read it together before you sort your lunch."
   },
   {
    "id": "b-whole-seeds-for-sprouting--m",
-   "item": "Whole seeds for sprouting (moong, chana or beans)",
+   "item": "Thick poha (flattened rice), 500 g",
    "kind": "material",
-   "why": "Used in Make Poha: one breakfast, three jobs. Less than ₹20. Use whole seeds from the grocery shop, never split dal.",
-   "url": "https://www.amazon.in/s?k=whole+moong+dal",
+   "why": "For Make Poha: one breakfast, three jobs. Any grocery shop has it. Choose the thick kind, because thin poha turns to mush when you rinse it.",
+   "url": "https://www.amazon.in/s?k=thick+poha",
    "used_in": [
     "a2"
    ],
@@ -2437,6 +2735,17 @@
     "ws-stretch"
    ],
    "plan": "Print the game and the core worksheet before the first session."
+  },
+  {
+   "id": "b-rice-flour",
+   "item": "Rice flour, the smallest packet",
+   "kind": "material",
+   "why": "For the Spit Test. You need only 1 tablespoon, so ragi flour or cornflour from your kitchen will do just as well.",
+   "url": "https://www.amazon.in/s?k=rice+flour",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Check the kitchen before the Spit Test."
   }
  ],
  "warmup": [
@@ -2454,7 +2763,7 @@
   },
   {
    "q": "What does spit do to starch?",
-   "a": "It cuts starch into sugar."
+   "a": "It cuts starch into small pieces of sugar."
   },
   {
    "q": "Is a jalebi an everyday food or a treat?",
@@ -2462,7 +2771,7 @@
   },
   {
    "q": "Can one food do two jobs?",
-   "a": "Yes. Milk helps you grow and gives energy."
+   "a": "Yes. Milk helps you grow and gives you energy too."
   }
  ],
  "plan": {
@@ -2529,23 +2838,23 @@
   ]
  },
  "roots": {
-  "context": "In the Spit Test, spit turned thick rice paste runny. We learned that starchy foods become sugar inside us. Now we ask what that tells us about ourselves and the world.",
+  "context": "In the Spit Test, spit turned thick rice paste runny, because it was cutting starch into sugar. What does that tell us about ourselves, and about the world?",
   "deep_truth": {
-   "truth": "In the Spit Test, your spit turned the thick rice paste runny, but water did not. Spit cuts starch into sugar. Rice and ragi do not taste sweet, yet they become sugar inside you. So you cannot tell which foods give you sugar just by tasting them.",
-   "habit": "We sort food by taste, into sweet and not sweet, and think only sweet foods give us sugar. But taste only tells us what a food is like in the mouth. It does not tell us what the body turns the food into.",
-   "evidence": "In the spit test, the rice paste with spit dripped off the spoon almost at once after ten minutes, while the paste with water stayed thick. Curd with spit stayed thick too, because curd is not thickened by starch. A chapati chewed thirty times starts to taste a little sweet."
+   "truth": "Rice and ragi don't taste sweet, but your body turns them into sugar. In the Spit Test you saw it begin: the paste with spit went runny, and the paste with water didn't. So you can't tell what a food will become inside you just by tasting it.",
+   "habit": "We sort food by taste, into sweet and not sweet, and think that only sweet foods give us sugar. But taste tells us only what a food is like in the mouth. It doesn't tell us what the body makes from it.",
+   "evidence": "After ten minutes, the rice paste with spit fell off the spoon almost at once, while the paste with water still hung on. Curd with spit stayed thick too, because there is no starch in curd. And a chapati chewed thirty times starts to taste a little sweet."
   },
   "three": {
-   "who_am_i": "Your body is built from the food you eat. The dal you ate last week is part of your muscles now.",
-   "what_is_life": "Living beings take food and change it into themselves. Your spit, your gut and every cell in you are doing this all day.",
-   "what_is_this_world": "The rice on your plate grew from sunlight, rain and soil. Inside you, it becomes the energy you run and think with."
+   "who_am_i": "Your body is built from what you eat. Some of the dal you ate last week is part of your muscles now.",
+   "what_is_life": "Living beings take in food and change it into themselves. Your spit, your gut and every cell in you are doing this all day, and so is the tree outside, with air, water and sunlight.",
+   "what_is_this_world": "The rice on your plate grew from sunlight, air, rain and soil. Inside you, it becomes the energy you run and think with."
   },
-  "thread": "Sunlight falls on a rice plant, and the plant makes sugar and joins the sugar into starch in the grain. You eat the rice, and your spit and gut cut the starch back into sugar. Your cells use that sugar to move, think and grow. The energy that left the Sun is the same energy you run with. Your cells sense how much sugar they have, and use it or store it. Some people see this as a kind of thinking, done by cells and not only by brains. Many scientists call it an automatic chemical response.",
+  "thread": "Sunlight falls on a rice plant. The plant uses it to make sugar, and joins the sugar into starch in the grain. You eat the rice, and your spit and your gut cut the starch back into sugar. Your cells, the tiny living parts you are made of, use that sugar to move, think and grow. So the energy you run with came from the Sun. Your cells can also sense how much sugar there is, and they use it or store it. Some people see this as a kind of thinking, done by cells and not only by brains. Many scientists say it happens by chemistry, without any thinking.",
   "teachings": [
    {
     "source": "Taittiriya Upanishad 2.1 to 2.2",
-    "teaching": "The Upanishad describes the body as the 'self made of food'. It says that all beings come from food, live on food, and go back into food.",
-    "link": "In the spit test you saw food starting to change inside you. What you eat really does become your body.",
+    "teaching": "This old Sanskrit text says that the body is made of food. All beings come from food, live by food, and go back into food in the end.",
+    "link": "In the Spit Test you saw food starting to change. Some of what you eat really does become your body.",
     "verse": [
      "स वा एष पुरुषोऽन्नरसमयः",
      "अन्नाद्वै प्रजाः प्रजायन्ते",
@@ -2557,8 +2866,8 @@
    },
    {
     "source": "Thirukkural 942, by Thiruvalluvar",
-    "teaching": "The body needs no medicine if you eat only after the last meal has been digested.",
-    "link": "Digesting starts in the mouth, as the spit test showed. Eating in a measured way, and not filling up on treats, lets the body do its work.",
+    "teaching": "Thiruvalluvar says in Tamil that the body needs no medicine if you eat only after your last meal has been digested, which means broken down and used.",
+    "link": "Digesting starts in the mouth, as you saw with the spit. He asks us to give the body time to finish. Of course, if you're ill you still need a doctor and medicine.",
     "verse": [
      "மருந்தென வேண்டாவாம் யாக்கைக்கு அருந்தியது",
      "அற்றது போற்றி உணின்."
@@ -2568,37 +2877,37 @@
   ],
   "science": [
    {
-    "text": "Saliva has an enzyme called amylase that cuts starch into sugar. Digestion starts in the mouth.",
+    "text": "Saliva has amylase, which cuts starch into sugar. So digestion starts in the mouth.",
     "status": "settled"
    },
    {
-    "text": "People have different numbers of copies of the gene for spit amylase. Groups with starch-rich traditional diets often have more copies. Whether this changes their health is still argued about.",
+    "text": "People have different numbers of copies of the instructions for making spit amylase. Groups who have eaten a lot of starch for a very long time often have more copies. Scientists still argue about whether this changes their health.",
     "status": "debated"
    }
   ],
   "other_view": {
    "who": "Many nutrition scientists",
-   "view": "They say 'it all becomes sugar' is too simple. Sugar from a whole fruit, starch in whole grains, and sugar in a sweet drink reach the blood at different speeds, with different helpers alongside. So the form a food comes in still matters."
+   "view": "They say that 'it all becomes sugar' is too simple. The sugar from a whole fruit, from whole grains and from a sweet drink reaches the blood at different speeds, and whole foods bring vitamins and fibre along. So the form in which you eat something still matters."
   },
   "practice": {
    "title": "Chew until it changes",
    "mins": 3,
-   "say": "Take one small piece of plain chapati or a spoon of plain rice. Close your eyes. Chew it slowly, thirty times, and do not swallow yet. Notice the taste at the start. Notice the taste at the end. Your mouth is changing this food. Soon it will be part of you.",
-   "kid": "Chew a piece of chapati thirty times. Close your eyes. Does the taste change? Your body is changing the food."
+   "say": "Take one small piece of plain chapati or a spoon of plain rice. Sit down and close your eyes. Chew it slowly, thirty times, without swallowing yet. What did it taste like at the start? What does it taste like now? Your spit is changing this food, and soon some of it will be part of you.",
+   "kid": "Sit down with a small piece of plain chapati. Close your eyes and chew it slowly, thirty times, before you swallow. Does the taste change?"
   },
   "ask": [
    "When you chew a chapati, when does it stop being chapati and start being you?",
-   "Rice tastes plain, but it becomes sugar inside you. Can other things be different on the inside from how they look or taste?",
-   "Your cells decide whether to use sugar or store it. Is that a kind of thinking?"
+   "Rice tastes plain, but it becomes sugar inside you. What else is different inside from how it looks or tastes?",
+   "Your cells use sugar or store it, depending on how much there is. Is that a kind of thinking?"
   ],
   "art": "A child with eyes closed, chewing slowly, with a faint picture of a rice field and the Sun behind, and a thread of light from the Sun to the child."
  },
  "how_we_found_out": {
-  "context": "How did people find out that leafy foods protect our blood? This card tells the true story of a woman scientist who worked in India.",
-  "story": "In 1928, an English doctor and scientist called Lucy Wills came to Bombay, now Mumbai. Another doctor, Margaret Balfour, had asked her to help. Many young women who worked in the cotton mills were very ill when they were expecting babies. Their blood was weak and pale, an illness called anaemia. Some doctors thought it was the same as another kind of anaemia. Wills looked at what the women ate. The poorest women ate very few vegetables, fruit, milk or eggs. Wills fed rats and monkeys meals like the women's, and they became anaemic too. When she added a cheap paste made from yeast, the animals got better. So did the women. The cure was in the food. Years later, scientists found the helper in the food that had cured them. They called it folic acid, from the Latin word for leaf, because green leaves like spinach are full of it.",
+  "context": "How did people find out that a food could cure pale, weak blood? This is the story of Lucy Wills, and of the women in Mumbai whose illness she studied.",
+  "story": "In 1928 an English doctor and scientist called Lucy Wills came to Bombay, which is now Mumbai. Another doctor, Margaret Balfour, had asked her to help. Many poor women there, and many who worked in the cloth mills, fell very ill while they were expecting a baby. Their blood was weak and pale, an illness called anaemia, and some of them died.\n\nWills asked what the women ate. The poorest women ate very few vegetables and very little fruit, milk or eggs, because they couldn't afford them. Could the illness come from what was missing in their food? She fed rats, and later monkeys, meals like the women's, and the animals fell ill in the same way. Today many people ask if it is right to make animals ill to learn something.\n\nThen she gave the monkeys a cheap, salty paste made from yeast, the same tiny living beings that make bread rise. They got better. When she gave it to the women, they got better too. So something in the paste was curing them, but nobody knew what it was. About ten years later other scientists found it, in spinach. They called it folic acid, from the Latin word for leaf. Today doctors around the world give folic acid to people who are expecting a baby. We know Lucy Wills's name, but the names of the women in Mumbai who took part were not made famous, and nobody could have found this out without them.",
   "who": "Lucy Wills, an English doctor and scientist, working in Bombay with women patients, at the invitation of Dr Margaret Balfour",
   "when": "She began in Bombay in 1928 and reported the yeast cure in 1931. Folic acid was named in 1941.",
-  "wrong_idea": "Some doctors thought the anaemia of these women was the same illness as another known anaemia. Wills showed it came from what was missing in their food, and that a food could cure it.",
+  "wrong_idea": "Some doctors thought these women had the same illness as another anaemia they already knew, and they didn't think it had to do with vegetables, fruit or milk.",
   "art": "A woman scientist in 1920s clothes at a laboratory bench in Bombay, with a bowl of greens and a jar of yeast paste beside her notebook."
  },
  "playtest": "We walked through every game, experiment and activity as a parent and a child would in a flat. In the two card games, the rules left players stuck: wrong cards in the sorting game went to the bottom of the pile so it never ended, and Treat cards in the thali game did nothing. We fixed both and printed the thali as four spots. The spit test paste was far too thin with 1 teaspoon of flour, so it is now 1 level tablespoon. We also removed repeated spit-test questions, the weak jokes, and unfair or unintroduced wording in the quiz and maths.",
@@ -2644,7 +2953,7 @@
    [
     "Dal is only a grow food and gives the body nothing else.",
     false,
-    "Dal gives protein to help you grow, and also starch for energy."
+    "Dal gives protein to help you grow, and starch for energy too."
    ],
    [
     "Treats are best now and then, because they give lots of energy but little else.",

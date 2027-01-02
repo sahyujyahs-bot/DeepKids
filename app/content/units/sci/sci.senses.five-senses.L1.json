@@ -677,7 +677,14 @@
        "b": "Tongue, and eyes too",
        "img": {
         "src": "media/cards/five-senses-L1-g1-1-13c.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.827,
+        "crop": [
+         0.07,
+         0.3533,
+         0.88,
+         0.415
+        ]
        }
       },
       {
@@ -694,7 +701,14 @@
        "b": "All five: eyes, nose, tongue, skin, and ears when you slurp",
        "img": {
         "src": "media/cards/five-senses-L1-g1-1-15c.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.901,
+        "crop": [
+         0.2188,
+         0.0367,
+         0.5712,
+         0.845
+        ]
        }
       }
      ]

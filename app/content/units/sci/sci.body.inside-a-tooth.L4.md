@@ -324,7 +324,7 @@ Plaque that stays for weeks becomes hard, and a brush can't remove it, so the de
 
 And if there is a hole? The dentist first numbs the tooth so that it doesn't hurt, then takes out the soft part and puts in a filling. You can always ask what's going to happen next, and you can agree on a sign, such as raising your hand, to ask them to stop.
 
-People have been treating teeth for a very long time. At Mehrgarh, in present-day Pakistan, teeth from graves have neat drilled holes that were made between about 9,000 and 7,500 years ago. They're among the oldest signs of dental work known anywhere. In 1920 Rafiuddin Ahmed opened what is often called India's first dental college, in Kolkata.
+People have been treating teeth for a very long time. At Mehrgarh, in present-day Pakistan, teeth from graves have neat drilled holes that were made about 7,000 years ago. Scientists used to think the holes were up to 9,000 years old, until new tests on teeth from the same graves in 2025 gave a later date. They're among the oldest signs of dental work known anywhere. In 1920 Rafiuddin Ahmed opened what is often called India's first dental college, in Kolkata.
 - e.g. An orthodontist is a dentist who straightens teeth, for example with braces.
 ### A shark never runs out of teeth · *defined*
 **Definition:** Some animals, such as sharks and crocodiles, replace each tooth many times in their lives.

@@ -1,14 +1,11 @@
 {
  "expl.0": {
   "src": "media/img/sci.food.food-for-all-ages.L1/expl.0.webp",
-  "drawn": true,
-  "ar": 1.164,
-  "crop": [
-   0.0,
-   0.0188,
-   1.0,
-   0.8588
-  ]
+  "drawn": true
+ },
+ "expl.0.0": {
+  "src": "media/img/sci.food.food-for-all-ages.L1/expl.0.0.webp",
+  "drawn": true
  },
  "expl.1": {
   "src": "media/img/sci.food.food-for-all-ages.L1/expl.1.webp",
@@ -23,6 +20,26 @@
  },
  "expl.10": {
   "src": "media/img/sci.food.food-for-all-ages.L1/expl.10.webp",
+  "drawn": true
+ },
+ "expl.10.0": {
+  "src": "media/img/sci.food.food-for-all-ages.L1/expl.10.0.webp",
+  "drawn": true
+ },
+ "expl.10.1": {
+  "src": "media/img/sci.food.food-for-all-ages.L1/expl.10.1.webp",
+  "drawn": true
+ },
+ "expl.11": {
+  "src": "media/img/sci.food.food-for-all-ages.L1/expl.11.webp",
+  "drawn": true
+ },
+ "expl.12": {
+  "src": "media/img/sci.food.food-for-all-ages.L1/expl.12.webp",
+  "drawn": true
+ },
+ "expl.13": {
+  "src": "media/img/sci.food.food-for-all-ages.L1/expl.13.webp",
   "drawn": true,
   "ar": 1.21,
   "crop": [
@@ -32,19 +49,12 @@
    0.7925
   ]
  },
- "expl.11": {
-  "src": "media/img/sci.food.food-for-all-ages.L1/expl.11.webp",
-  "drawn": true,
-  "ar": 0.985,
-  "crop": [
-   0.135,
-   0.0838,
-   0.725,
-   0.7362
-  ]
+ "expl.14": {
+  "src": "media/img/sci.food.food-for-all-ages.L1/expl.14.webp",
+  "drawn": true
  },
- "expl.12": {
-  "src": "media/img/sci.food.food-for-all-ages.L1/expl.12.webp",
+ "expl.15": {
+  "src": "media/img/sci.food.food-for-all-ages.L1/expl.15.webp",
   "drawn": true,
   "ar": 1.46,
   "crop": [
@@ -54,16 +64,9 @@
    0.685
   ]
  },
- "expl.13": {
-  "src": "media/img/sci.food.food-for-all-ages.L1/expl.13.webp",
-  "drawn": true,
-  "ar": 1.116,
-  "crop": [
-   0.0,
-   0.1038,
-   1.0,
-   0.8962
-  ]
+ "expl.16": {
+  "src": "media/img/sci.food.food-for-all-ages.L1/expl.16.webp",
+  "drawn": true
  },
  "expl.2": {
   "src": "media/img/sci.food.food-for-all-ages.L1/expl.2.webp",
@@ -76,41 +79,48 @@
    0.5138
   ]
  },
+ "expl.2.0": {
+  "src": "media/img/sci.food.food-for-all-ages.L1/expl.2.0.webp",
+  "drawn": true
+ },
+ "expl.2.1": {
+  "src": "media/img/sci.food.food-for-all-ages.L1/expl.2.1.webp",
+  "drawn": true
+ },
  "expl.3": {
   "src": "media/img/sci.food.food-for-all-ages.L1/expl.3.webp",
-  "drawn": true,
-  "ar": 1.391,
-  "crop": [
-   0.0,
-   0.2075,
-   1.0,
-   0.7188
-  ]
+  "drawn": true
+ },
+ "expl.3.0": {
+  "src": "media/img/sci.food.food-for-all-ages.L1/expl.3.0.webp",
+  "drawn": true
  },
  "expl.4": {
   "src": "media/img/sci.food.food-for-all-ages.L1/expl.4.webp",
-  "drawn": true,
-  "ar": 1.149,
-  "crop": [
-   0.0075,
-   0.0788,
-   0.9925,
-   0.8638
-  ]
+  "drawn": true
+ },
+ "expl.4.0": {
+  "src": "media/img/sci.food.food-for-all-ages.L1/expl.4.0.webp",
+  "drawn": true
  },
  "expl.5": {
   "src": "media/img/sci.food.food-for-all-ages.L1/expl.5.webp",
-  "drawn": true,
-  "ar": 1.165,
-  "crop": [
-   0.0462,
-   0.17,
-   0.9075,
-   0.7788
-  ]
+  "drawn": true
+ },
+ "expl.5.0": {
+  "src": "media/img/sci.food.food-for-all-ages.L1/expl.5.0.webp",
+  "drawn": true
  },
  "expl.6": {
   "src": "media/img/sci.food.food-for-all-ages.L1/expl.6.webp",
+  "drawn": true
+ },
+ "expl.7": {
+  "src": "media/img/sci.food.food-for-all-ages.L1/expl.7.webp",
+  "drawn": true
+ },
+ "expl.8": {
+  "src": "media/img/sci.food.food-for-all-ages.L1/expl.8.webp",
   "drawn": true,
   "ar": 1.747,
   "crop": [
@@ -120,38 +130,21 @@
    0.5725
   ]
  },
- "expl.7": {
-  "src": "media/img/sci.food.food-for-all-ages.L1/expl.7.webp",
-  "drawn": true,
-  "ar": 0.648,
-  "crop": [
-   0.2312,
-   0.0625,
-   0.6075,
-   0.9375
-  ]
- },
- "expl.8": {
-  "src": "media/img/sci.food.food-for-all-ages.L1/expl.8.webp",
-  "drawn": true,
-  "ar": 1.864,
-  "crop": [
-   0.02,
-   0.2312,
-   0.96,
-   0.515
-  ]
- },
  "expl.9": {
   "src": "media/img/sci.food.food-for-all-ages.L1/expl.9.webp",
-  "drawn": true,
-  "ar": 1.091,
-  "crop": [
-   0.0062,
-   0.105,
-   0.9762,
-   0.895
-  ]
+  "drawn": true
+ },
+ "expl.9.0": {
+  "src": "media/img/sci.food.food-for-all-ages.L1/expl.9.0.webp",
+  "drawn": true
+ },
+ "expl.9.1": {
+  "src": "media/img/sci.food.food-for-all-ages.L1/expl.9.1.webp",
+  "drawn": true
+ },
+ "expl.9.2": {
+  "src": "media/img/sci.food.food-for-all-ages.L1/expl.9.2.webp",
+  "drawn": true
  },
  "flow.a1": {
   "src": "media/img/sci.food.food-for-all-ages.L1/flow.a1.webp",
@@ -164,21 +157,17 @@
    0.8817
   ]
  },
+ "flow.a2": {
+  "src": "media/img/sci.food.food-for-all-ages.L1/flow.a2.webp",
+  "drawn": true
+ },
  "flow.a3": {
   "src": "media/img/sci.food.food-for-all-ages.L1/flow.a3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true
  },
  "flow.a4": {
   "src": "media/img/sci.food.food-for-all-ages.L1/flow.a4.webp",
-  "drawn": true,
-  "ar": 2.654,
-  "crop": [
-   0.0612,
-   0.2883,
-   0.8625,
-   0.4333
-  ]
+  "drawn": true
  },
  "flow.a5": {
   "src": "media/img/sci.food.food-for-all-ages.L1/flow.a5.webp",
@@ -193,25 +182,15 @@
  },
  "flow.ch1": {
   "src": "media/img/sci.food.food-for-all-ages.L1/flow.ch1.webp",
-  "drawn": true,
-  "ar": 1.396,
-  "crop": [
-   0.0438,
-   0.075,
-   0.9212,
-   0.88
-  ]
+  "drawn": true
  },
  "flow.e1": {
   "src": "media/img/sci.food.food-for-all-ages.L1/flow.e1.webp",
-  "drawn": true,
-  "ar": 1.602,
-  "crop": [
-   0.0,
-   0.12,
-   0.9675,
-   0.805
-  ]
+  "drawn": true
+ },
+ "flow.g1": {
+  "src": "media/img/sci.food.food-for-all-ages.L1/flow.g1.webp",
+  "drawn": true
  },
  "flow.p1": {
   "src": "media/img/sci.food.food-for-all-ages.L1/flow.p1.webp",
@@ -224,6 +203,10 @@
    0.8767
   ]
  },
+ "hook": {
+  "src": "media/img/sci.food.food-for-all-ages.L1/hook.webp",
+  "drawn": true
+ },
  "intro": {
   "src": "media/img/sci.food.food-for-all-ages.L1/intro.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
@@ -231,22 +214,18 @@
  },
  "roots.0": {
   "src": "media/img/sci.food.food-for-all-ages.L1/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true
  },
  "setup.a1.0": {
   "src": "media/img/sci.food.food-for-all-ages.L1/setup.a1.0.webp",
-  "drawn": true,
-  "ar": 1.387,
-  "crop": [
-   0.0925,
-   0.2112,
-   0.8825,
-   0.6362
-  ]
+  "drawn": true
  },
  "setup.a1.1": {
   "src": "media/img/sci.food.food-for-all-ages.L1/setup.a1.1.webp",
+  "drawn": true
+ },
+ "setup.a1.2": {
+  "src": "media/img/sci.food.food-for-all-ages.L1/setup.a1.2.webp",
   "drawn": true,
   "ar": 1.869,
   "crop": [
@@ -269,61 +248,42 @@
  },
  "setup.a2.1": {
   "src": "media/img/sci.food.food-for-all-ages.L1/setup.a2.1.webp",
-  "drawn": true,
-  "ar": 1.434,
-  "crop": [
-   0.035,
-   0.2175,
-   0.93,
-   0.6488
-  ]
+  "drawn": true
+ },
+ "setup.a2.2": {
+  "src": "media/img/sci.food.food-for-all-ages.L1/setup.a2.2.webp",
+  "drawn": true
  },
  "setup.a3.0": {
   "src": "media/img/sci.food.food-for-all-ages.L1/setup.a3.0.webp",
-  "drawn": true,
-  "ar": 1.591,
-  "crop": [
-   0.0175,
-   0.2675,
-   0.9788,
-   0.615
-  ]
+  "drawn": true
  },
  "setup.a3.1": {
   "src": "media/img/sci.food.food-for-all-ages.L1/setup.a3.1.webp",
-  "drawn": true,
-  "ar": 2.556,
-  "crop": [
-   0.0062,
-   0.3125,
-   0.9938,
-   0.3888
-  ]
+  "drawn": true
+ },
+ "setup.a3.2": {
+  "src": "media/img/sci.food.food-for-all-ages.L1/setup.a3.2.webp",
+  "drawn": true
  },
  "setup.a4.0": {
   "src": "media/img/sci.food.food-for-all-ages.L1/setup.a4.0.webp",
-  "drawn": true,
-  "ar": 4.615,
-  "crop": [
-   0.0,
-   0.405,
-   0.825,
-   0.1788
-  ]
+  "drawn": true
  },
  "setup.a4.1": {
   "src": "media/img/sci.food.food-for-all-ages.L1/setup.a4.1.webp",
-  "drawn": true,
-  "ar": 1.516,
-  "crop": [
-   0.0888,
-   0.2675,
-   0.9112,
-   0.6012
-  ]
+  "drawn": true
+ },
+ "setup.a4.2": {
+  "src": "media/img/sci.food.food-for-all-ages.L1/setup.a4.2.webp",
+  "drawn": true
  },
  "setup.a5.0": {
   "src": "media/img/sci.food.food-for-all-ages.L1/setup.a5.0.webp",
+  "drawn": true
+ },
+ "setup.a5.1": {
+  "src": "media/img/sci.food.food-for-all-ages.L1/setup.a5.1.webp",
   "drawn": true,
   "ar": 1.839,
   "crop": [
@@ -333,10 +293,9 @@
    0.5438
   ]
  },
- "setup.a5.1": {
-  "src": "media/img/sci.food.food-for-all-ages.L1/setup.a5.1.webp",
-  "drawn": true,
-  "ar": 1.0
+ "setup.a5.2": {
+  "src": "media/img/sci.food.food-for-all-ages.L1/setup.a5.2.webp",
+  "drawn": true
  },
  "setup.ch1.0": {
   "src": "media/img/sci.food.food-for-all-ages.L1/setup.ch1.0.webp",
@@ -356,19 +315,15 @@
  },
  "setup.ch1.2": {
   "src": "media/img/sci.food.food-for-all-ages.L1/setup.ch1.2.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
+ },
+ "setup.ch1.3": {
+  "src": "media/img/sci.food.food-for-all-ages.L1/setup.ch1.3.webp",
+  "drawn": true
  },
  "setup.e1.0": {
   "src": "media/img/sci.food.food-for-all-ages.L1/setup.e1.0.webp",
-  "drawn": true,
-  "ar": 1.473,
-  "crop": [
-   0.0,
-   0.3212,
-   1.0,
-   0.6788
-  ]
+  "drawn": true
  },
  "setup.e1.1": {
   "src": "media/img/sci.food.food-for-all-ages.L1/setup.e1.1.webp",
@@ -383,14 +338,19 @@
  },
  "setup.e1.2": {
   "src": "media/img/sci.food.food-for-all-ages.L1/setup.e1.2.webp",
-  "drawn": true,
-  "ar": 1.041,
-  "crop": [
-   0.11,
-   0.1112,
-   0.8175,
-   0.785
-  ]
+  "drawn": true
+ },
+ "setup.e1.3": {
+  "src": "media/img/sci.food.food-for-all-ages.L1/setup.e1.3.webp",
+  "drawn": true
+ },
+ "setup.e1.4": {
+  "src": "media/img/sci.food.food-for-all-ages.L1/setup.e1.4.webp",
+  "drawn": true
+ },
+ "setup.e1.5": {
+  "src": "media/img/sci.food.food-for-all-ages.L1/setup.e1.5.webp",
+  "drawn": true
  },
  "setup.g1.0": {
   "src": "media/img/sci.food.food-for-all-ages.L1/setup.g1.0.webp",
@@ -401,6 +361,10 @@
   "src": "media/img/sci.food.food-for-all-ages.L1/setup.g1.1.webp",
   "drawn": true,
   "ar": 1.0
+ },
+ "setup.g1.2": {
+  "src": "media/img/sci.food.food-for-all-ages.L1/setup.g1.2.webp",
+  "drawn": true
  },
  "setup.p1.0": {
   "src": "media/img/sci.food.food-for-all-ages.L1/setup.p1.0.webp",
@@ -420,33 +384,48 @@
  },
  "setup.p1.2": {
   "src": "media/img/sci.food.food-for-all-ages.L1/setup.p1.2.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
+ },
+ "spot.0": {
+  "src": "media/img/sci.food.food-for-all-ages.L1/spot.0.webp",
+  "drawn": true
  },
  "spot.1": {
   "src": "media/img/sci.food.food-for-all-ages.L1/spot.1.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "spot.2": {
+  "src": "media/img/sci.food.food-for-all-ages.L1/spot.2.webp",
+  "drawn": true
+ },
+ "spot.3": {
+  "src": "media/img/sci.food.food-for-all-ages.L1/spot.3.webp",
+  "credit": "avocat, CC BY, via iNaturalist"
+ },
+ "spot.4": {
+  "src": "media/img/sci.food.food-for-all-ages.L1/spot.4.webp",
+  "drawn": true
+ },
+ "spot.5": {
+  "src": "media/img/sci.food.food-for-all-ages.L1/spot.5.webp",
+  "drawn": true
+ },
  "story.0": {
   "src": "media/img/sci.food.food-for-all-ages.L1/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true
  },
  "story.2": {
   "src": "media/img/sci.food.food-for-all-ages.L1/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.334
+  "drawn": true
  },
  "story.3": {
   "src": "media/img/sci.food.food-for-all-ages.L1/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true
  },
  "summary": {
   "src": "media/img/sci.food.food-for-all-ages.L1/summary.webp",
-  "drawn": true,
-  "ar": 1.667
+  "drawn": true
  },
  "term.0": {
   "src": "media/img/sci.food.food-for-all-ages.L1/term.0.webp",
@@ -472,14 +451,7 @@
  },
  "term.10": {
   "src": "media/img/sci.food.food-for-all-ages.L1/term.10.webp",
-  "drawn": true,
-  "ar": 4.507,
-  "crop": [
-   0.07,
-   0.4162,
-   0.755,
-   0.1675
-  ]
+  "drawn": true
  },
  "term.11": {
   "src": "media/img/sci.food.food-for-all-ages.L1/term.11.webp",
@@ -598,14 +570,7 @@
  },
  "term.21": {
   "src": "media/img/sci.food.food-for-all-ages.L1/term.21.webp",
-  "drawn": true,
-  "ar": 0.99,
-  "crop": [
-   0.135,
-   0.0838,
-   0.725,
-   0.7325
-  ]
+  "drawn": true
  },
  "term.22": {
   "src": "media/img/sci.food.food-for-all-ages.L1/term.22.webp",
