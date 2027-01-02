@@ -158,7 +158,7 @@ def unit_page(u, siblings):
     ex = (u.get('experiments') or [None])[0]
     if ex:
         b.append(f'<section><h2>One experiment to try</h2><div class="card"><h3>{esc(ex["title"])}</h3><p class="eyebrow">About {ex.get("mins", 30)} minutes</p><p><b>The question:</b> {esc(ex.get("question", ""))}</p>'
-                 + (f'<p><b>Predict first:</b> {esc(ex["predict"])}</p>' if ex.get('predict') else '') + '</div></section>')
+                 + (f'<p><b>Guess first:</b> {esc(ex["predict"].removeprefix("Guess first. "))}</p>' if ex.get('predict') else '') + '</div></section>')
     rows = []
     for key, name, what, unit in PARTS:
         if not u.get(key): continue

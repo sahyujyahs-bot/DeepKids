@@ -2300,7 +2300,7 @@
       "an arrow on the field line pointing from the north pole towards the south pole"
      ],
      "why": "Outside the magnet a field line goes from the north pole to the south pole, so your arrow has to point that way.",
-     "art": "A blank bar magnet with one curved field line drawn from one end to the other, and three empty label lines."
+     "art": "A blank bar magnet with one curved field line drawn from one end to the other, and an empty box for the name of each end."
     },
     {
      "t": "match",

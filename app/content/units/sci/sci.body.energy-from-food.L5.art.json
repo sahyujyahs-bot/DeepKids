@@ -4,69 +4,249 @@
   "drawn": true,
   "ar": 1.501
  },
+ "expl.0.0": {
+  "src": "media/img/sci.body.energy-from-food.L5/expl.0.0.webp",
+  "drawn": true,
+  "ar": 1.334,
+  "crop": [
+   0.025,
+   0.0233,
+   0.9238,
+   0.9233
+  ]
+ },
  "expl.1": {
   "src": "media/img/sci.body.energy-from-food.L5/expl.1.webp",
   "drawn": true,
-  "ar": 1.424,
+  "ar": 1.205,
   "crop": [
-   0.04,
-   0.0263,
-   0.9188,
-   0.9681
+   0.07,
+   0.03,
+   0.86,
+   0.9517
+  ]
+ },
+ "expl.1.0": {
+  "src": "media/img/sci.body.energy-from-food.L5/expl.1.0.webp",
+  "drawn": true,
+  "ar": 1.206,
+  "crop": [
+   0.015,
+   0.02,
+   0.8838,
+   0.9767
+  ]
+ },
+ "expl.1.1": {
+  "src": "media/img/sci.body.energy-from-food.L5/expl.1.1.webp",
+  "drawn": true,
+  "ar": 1.192,
+  "crop": [
+   0.0688,
+   0.0267,
+   0.8612,
+   0.9633
   ]
  },
  "expl.10": {
   "src": "media/img/sci.body.energy-from-food.L5/expl.10.webp",
   "drawn": true,
-  "ar": 1.976,
+  "ar": 1.285,
   "crop": [
-   0.0662,
-   0.0933,
-   0.9338,
-   0.63
+   0.0375,
+   0.0233,
+   0.93,
+   0.965
+  ]
+ },
+ "expl.10.0": {
+  "src": "media/img/sci.body.energy-from-food.L5/expl.10.0.webp",
+  "drawn": true,
+  "ar": 1.315,
+  "crop": [
+   0.0725,
+   0.0233,
+   0.8862,
+   0.8983
+  ]
+ },
+ "expl.10.1": {
+  "src": "media/img/sci.body.energy-from-food.L5/expl.10.1.webp",
+  "drawn": true,
+  "ar": 1.188,
+  "crop": [
+   0.07,
+   0.0233,
+   0.86,
+   0.965
   ]
  },
  "expl.11": {
   "src": "media/img/sci.body.energy-from-food.L5/expl.11.webp",
   "drawn": true,
-  "ar": 1.698,
+  "ar": 1.392,
   "crop": [
-   0.0075,
-   0.0333,
-   0.985,
-   0.7733
+   0.0175,
+   0.0233,
+   0.9538,
+   0.9133
+  ]
+ },
+ "expl.11.0": {
+  "src": "media/img/sci.body.energy-from-food.L5/expl.11.0.webp",
+  "drawn": true,
+  "ar": 1.164,
+  "crop": [
+   0.1162,
+   0.0233,
+   0.8438,
+   0.9667
+  ]
+ },
+ "expl.11.1": {
+  "src": "media/img/sci.body.energy-from-food.L5/expl.11.1.webp",
+  "drawn": true,
+  "ar": 1.839,
+  "crop": [
+   0.0575,
+   0.03,
+   0.885,
+   0.6417
   ]
  },
  "expl.12": {
   "src": "media/img/sci.body.energy-from-food.L5/expl.12.webp",
   "drawn": true,
-  "ar": 1.145,
+  "ar": 1.38,
   "crop": [
-   0.1325,
-   0.0333,
-   0.7975,
-   0.9283
+   0.0412,
+   0.0233,
+   0.9312,
+   0.9
+  ]
+ },
+ "expl.12.0": {
+  "src": "media/img/sci.body.energy-from-food.L5/expl.12.0.webp",
+  "drawn": true,
+  "ar": 1.268,
+  "crop": [
+   0.1412,
+   0.0233,
+   0.8588,
+   0.9033
   ]
  },
  "expl.13": {
   "src": "media/img/sci.body.energy-from-food.L5/expl.13.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.334
+  "drawn": true,
+  "ar": 1.333
+ },
+ "expl.13.0": {
+  "src": "media/img/sci.body.energy-from-food.L5/expl.13.0.webp",
+  "drawn": true,
+  "ar": 1.272,
+  "crop": [
+   0.1025,
+   0.03,
+   0.83,
+   0.87
+  ]
  },
  "expl.14": {
   "src": "media/img/sci.body.energy-from-food.L5/expl.14.webp",
+  "drawn": true,
+  "ar": 1.549,
+  "crop": [
+   0.0262,
+   0.0233,
+   0.9738,
+   0.8383
+  ]
+ },
+ "expl.14.0": {
+  "src": "media/img/sci.body.energy-from-food.L5/expl.14.0.webp",
+  "drawn": true,
+  "ar": 1.314,
+  "crop": [
+   0.1062,
+   0.0233,
+   0.8112,
+   0.8233
+  ]
+ },
+ "expl.15": {
+  "src": "media/img/sci.body.energy-from-food.L5/expl.15.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "expl.15.0": {
+  "src": "media/img/sci.body.energy-from-food.L5/expl.15.0.webp",
+  "drawn": true,
+  "ar": 1.181,
+  "crop": [
+   0.1162,
+   0.0217,
+   0.8575,
+   0.9683
+  ]
+ },
+ "expl.15.1": {
+  "src": "media/img/sci.body.energy-from-food.L5/expl.15.1.webp",
+  "credit": "Sindhu Haridas, CC BY, via iNaturalist",
+  "ar": 0.815
+ },
+ "expl.16": {
+  "src": "media/img/sci.body.energy-from-food.L5/expl.16.webp",
+  "drawn": true,
+  "ar": 1.182,
+  "crop": [
+   0.1013,
+   0.03,
+   0.8512,
+   0.96
+  ]
+ },
+ "expl.16.0": {
+  "src": "media/img/sci.body.energy-from-food.L5/expl.16.0.webp",
+  "drawn": true,
+  "ar": 1.278,
+  "crop": [
+   0.0612,
+   0.0233,
+   0.9188,
+   0.9583
+  ]
+ },
+ "expl.17": {
+  "src": "media/img/sci.body.energy-from-food.L5/expl.17.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
+ },
+ "expl.18": {
+  "src": "media/img/sci.body.energy-from-food.L5/expl.18.webp",
   "drawn": true,
   "ar": 1.333
  },
  "expl.2": {
   "src": "media/img/sci.body.energy-from-food.L5/expl.2.webp",
   "drawn": true,
-  "ar": 1.288,
+  "ar": 1.463,
   "crop": [
-   0.075,
-   0.0333,
-   0.8,
-   0.8283
+   0.045,
+   0.02,
+   0.9162,
+   0.835
+  ]
+ },
+ "expl.2.0": {
+  "src": "media/img/sci.body.energy-from-food.L5/expl.2.0.webp",
+  "drawn": true,
+  "ar": 1.286,
+  "crop": [
+   0.05,
+   0.0233,
+   0.8825,
+   0.915
   ]
  },
  "expl.3": {
@@ -80,8 +260,41 @@
    0.8799
   ]
  },
+ "expl.3.0": {
+  "src": "media/img/sci.body.energy-from-food.L5/expl.3.0.webp",
+  "drawn": true,
+  "ar": 1.107,
+  "crop": [
+   0.1175,
+   0.0233,
+   0.765,
+   0.9217
+  ]
+ },
  "expl.4": {
   "src": "media/img/sci.body.energy-from-food.L5/expl.4.webp",
+  "drawn": true,
+  "ar": 1.424,
+  "crop": [
+   0.04,
+   0.0263,
+   0.9188,
+   0.9681
+  ]
+ },
+ "expl.4.0": {
+  "src": "media/img/sci.body.energy-from-food.L5/expl.4.0.webp",
+  "drawn": true,
+  "ar": 1.361,
+  "crop": [
+   0.02,
+   0.02,
+   0.9575,
+   0.9383
+  ]
+ },
+ "expl.5": {
+  "src": "media/img/sci.body.energy-from-food.L5/expl.5.webp",
   "drawn": true,
   "ar": 1.536,
   "crop": [
@@ -91,59 +304,146 @@
    0.9024
   ]
  },
- "expl.5": {
-  "src": "media/img/sci.body.energy-from-food.L5/expl.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.071,
+ "expl.5.0": {
+  "src": "media/img/sci.body.energy-from-food.L5/expl.5.0.webp",
+  "drawn": true,
+  "ar": 1.433,
   "crop": [
-   0.0793,
-   0.0058,
-   0.7997,
-   0.9942
+   0.0475,
+   0.03,
+   0.9312,
+   0.8667
+  ]
+ },
+ "expl.5.1": {
+  "src": "media/img/sci.body.energy-from-food.L5/expl.5.1.webp",
+  "drawn": true,
+  "ar": 1.57,
+  "crop": [
+   0.0525,
+   0.0233,
+   0.8988,
+   0.7633
   ]
  },
  "expl.6": {
   "src": "media/img/sci.body.energy-from-food.L5/expl.6.webp",
   "drawn": true,
-  "ar": 0.84,
+  "ar": 1.377,
   "crop": [
-   0.1612,
-   0.035,
-   0.55,
-   0.8733
+   0.0575,
+   0.0233,
+   0.885,
+   0.8567
+  ]
+ },
+ "expl.6.0": {
+  "src": "media/img/sci.body.energy-from-food.L5/expl.6.0.webp",
+  "drawn": true,
+  "ar": 1.17,
+  "crop": [
+   0.0762,
+   0.0233,
+   0.7738,
+   0.8817
+  ]
+ },
+ "expl.6.1": {
+  "src": "media/img/sci.body.energy-from-food.L5/expl.6.1.webp",
+  "drawn": true,
+  "ar": 1.298,
+  "crop": [
+   0.0475,
+   0.0233,
+   0.8925,
+   0.9167
+  ]
+ },
+ "expl.6.2": {
+  "src": "media/img/sci.body.energy-from-food.L5/expl.6.2.webp",
+  "drawn": true,
+  "ar": 1.237,
+  "crop": [
+   0.0475,
+   0.02,
+   0.8925,
+   0.9617
   ]
  },
  "expl.7": {
   "src": "media/img/sci.body.energy-from-food.L5/expl.7.webp",
   "drawn": true,
-  "ar": 1.341,
+  "ar": 1.333
+ },
+ "expl.7.0": {
+  "src": "media/img/sci.body.energy-from-food.L5/expl.7.0.webp",
+  "drawn": true,
+  "ar": 1.343,
   "crop": [
-   0.105,
-   0.0333,
-   0.89,
-   0.885
+   0.1188,
+   0.0233,
+   0.8562,
+   0.85
   ]
+ },
+ "expl.7.1": {
+  "src": "media/img/sci.body.energy-from-food.L5/expl.7.1.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.8": {
   "src": "media/img/sci.body.energy-from-food.L5/expl.8.webp",
   "drawn": true,
-  "ar": 1.616,
+  "ar": 1.066,
   "crop": [
-   0.05,
-   0.0333,
-   0.935,
-   0.7717
+   0.1138,
+   0.0233,
+   0.7725,
+   0.9667
+  ]
+ },
+ "expl.8.0": {
+  "src": "media/img/sci.body.energy-from-food.L5/expl.8.0.webp",
+  "drawn": true,
+  "ar": 1.229,
+  "crop": [
+   0.0575,
+   0.03,
+   0.885,
+   0.96
   ]
  },
  "expl.9": {
   "src": "media/img/sci.body.energy-from-food.L5/expl.9.webp",
   "drawn": true,
-  "ar": 1.238,
+  "ar": 1.181,
+  "crop": [
+   0.1475,
+   0.03,
+   0.7988,
+   0.9017
+  ]
+ },
+ "expl.9.0": {
+  "src": "media/img/sci.body.energy-from-food.L5/expl.9.0.webp",
+  "drawn": true,
+  "ar": 1.279,
   "crop": [
    0.07,
-   0.035,
-   0.7612,
-   0.82
+   0.03,
+   0.86,
+   0.8967
+  ]
+ },
+ "expl.9.1": {
+  "src": "media/img/sci.body.energy-from-food.L5/expl.9.1.webp",
+  "drawn": true,
+  "ar": 1.267,
+  "crop": [
+   0.13,
+   0.0233,
+   0.7825,
+   0.8233
   ]
  },
  "flow.a1": {
@@ -191,9 +491,19 @@
   "drawn": true,
   "ar": 1.333
  },
+ "hook": {
+  "src": "media/img/sci.body.energy-from-food.L5/hook.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "intro": {
   "src": "media/img/sci.body.energy-from-food.L5/intro.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
+ },
+ "intro.0": {
+  "src": "media/img/sci.body.energy-from-food.L5/intro.0.webp",
+  "drawn": true,
   "ar": 1.333
  },
  "roots.0": {
@@ -201,73 +511,369 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a1.0": {
+  "src": "media/img/sci.body.energy-from-food.L5/setup.a1.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a1.1": {
+  "src": "media/img/sci.body.energy-from-food.L5/setup.a1.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a1.2": {
+  "src": "media/img/sci.body.energy-from-food.L5/setup.a1.2.webp",
+  "drawn": true,
+  "ar": 1.246,
+  "crop": [
+   0.095,
+   0.0233,
+   0.81,
+   0.8667
+  ]
+ },
+ "setup.a2.0": {
+  "src": "media/img/sci.body.energy-from-food.L5/setup.a2.0.webp",
+  "drawn": true,
+  "ar": 0.91,
+  "crop": [
+   0.2312,
+   0.0233,
+   0.6288,
+   0.9217
+  ]
+ },
+ "setup.a2.1": {
+  "src": "media/img/sci.body.energy-from-food.L5/setup.a2.1.webp",
+  "drawn": true,
+  "ar": 1.229,
+  "crop": [
+   0.095,
+   0.0233,
+   0.86,
+   0.9333
+  ]
+ },
+ "setup.a2.2": {
+  "src": "media/img/sci.body.energy-from-food.L5/setup.a2.2.webp",
+  "drawn": true,
+  "ar": 1.065,
+  "crop": [
+   0.235,
+   0.0217,
+   0.7375,
+   0.9233
+  ]
+ },
+ "setup.a3.0": {
+  "src": "media/img/sci.body.energy-from-food.L5/setup.a3.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a3.1": {
+  "src": "media/img/sci.body.energy-from-food.L5/setup.a3.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a3.2": {
+  "src": "media/img/sci.body.energy-from-food.L5/setup.a3.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a3.3": {
+  "src": "media/img/sci.body.energy-from-food.L5/setup.a3.3.webp",
+  "drawn": true,
+  "ar": 1.279,
+  "crop": [
+   0.0925,
+   0.0217,
+   0.825,
+   0.86
+  ]
+ },
+ "setup.a4.0": {
+  "src": "media/img/sci.body.energy-from-food.L5/setup.a4.0.webp",
+  "drawn": true,
+  "ar": 1.118,
+  "crop": [
+   0.145,
+   0.11,
+   0.71,
+   0.8467
+  ]
+ },
+ "setup.a4.1": {
+  "src": "media/img/sci.body.energy-from-food.L5/setup.a4.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a4.2": {
+  "src": "media/img/sci.body.energy-from-food.L5/setup.a4.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.c1.0": {
+  "src": "media/img/sci.body.energy-from-food.L5/setup.c1.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.c1.1": {
+  "src": "media/img/sci.body.energy-from-food.L5/setup.c1.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.c1.2": {
+  "src": "media/img/sci.body.energy-from-food.L5/setup.c1.2.webp",
+  "drawn": true,
+  "ar": 1.282,
+  "crop": [
+   0.1075,
+   0.0233,
+   0.785,
+   0.8167
+  ]
+ },
+ "setup.c2.0": {
+  "src": "media/img/sci.body.energy-from-food.L5/setup.c2.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.c2.1": {
+  "src": "media/img/sci.body.energy-from-food.L5/setup.c2.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.c2.2": {
+  "src": "media/img/sci.body.energy-from-food.L5/setup.c2.2.webp",
+  "drawn": true,
+  "ar": 1.282,
+  "crop": [
+   0.1075,
+   0.0233,
+   0.785,
+   0.8167
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.body.energy-from-food.L5/setup.e1.0.webp",
   "drawn": true,
-  "ar": 1.325,
-  "crop": [
-   0.07,
-   0.0333,
-   0.785,
-   0.79
-  ]
+  "ar": 1.333
  },
  "setup.e1.1": {
   "src": "media/img/sci.body.energy-from-food.L5/setup.e1.1.webp",
   "drawn": true,
-  "ar": 1.171,
-  "crop": [
-   0.07,
-   0.0333,
-   0.7862,
-   0.895
-  ]
+  "ar": 1.333
  },
  "setup.e1.2": {
   "src": "media/img/sci.body.energy-from-food.L5/setup.e1.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.3": {
   "src": "media/img/sci.body.energy-from-food.L5/setup.e1.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.e1.4": {
+  "src": "media/img/sci.body.energy-from-food.L5/setup.e1.4.webp",
+  "drawn": true,
+  "ar": 1.251,
+  "crop": [
+   0.105,
+   0.0233,
+   0.8775,
+   0.935
+  ]
+ },
+ "setup.e1.5": {
+  "src": "media/img/sci.body.energy-from-food.L5/setup.e1.5.webp",
+  "drawn": true,
+  "ar": 1.221,
+  "crop": [
+   0.0575,
+   0.0233,
+   0.885,
+   0.9667
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.body.energy-from-food.L5/setup.e2.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true,
+  "ar": 1.243,
+  "crop": [
+   0.0,
+   0.06,
+   0.8638,
+   0.9267
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.body.energy-from-food.L5/setup.e2.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true,
+  "ar": 1.116,
+  "crop": [
+   0.0912,
+   0.0233,
+   0.78,
+   0.9317
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.body.energy-from-food.L5/setup.e2.2.webp",
   "drawn": true,
-  "ar": 1.593,
+  "ar": 1.326,
   "crop": [
-   0.0825,
-   0.0367,
-   0.86,
-   0.72
+   0.0688,
+   0.0267,
+   0.8788,
+   0.8833
   ]
  },
  "setup.e2.3": {
   "src": "media/img/sci.body.energy-from-food.L5/setup.e2.3.webp",
   "drawn": true,
-  "ar": 1.246,
+  "ar": 1.342,
   "crop": [
-   0.0825,
-   0.035,
-   0.86,
-   0.92
+   0.0688,
+   0.025,
+   0.8788,
+   0.8733
+  ]
+ },
+ "setup.e2.4": {
+  "src": "media/img/sci.body.energy-from-food.L5/setup.e2.4.webp",
+  "drawn": true,
+  "ar": 1.483,
+  "crop": [
+   0.0325,
+   0.0233,
+   0.9362,
+   0.8417
+  ]
+ },
+ "setup.g1.0": {
+  "src": "media/img/sci.body.energy-from-food.L5/setup.g1.0.webp",
+  "drawn": true,
+  "ar": 1.767,
+  "crop": [
+   0.045,
+   0.1933,
+   0.91,
+   0.6867
+  ]
+ },
+ "setup.g1.1": {
+  "src": "media/img/sci.body.energy-from-food.L5/setup.g1.1.webp",
+  "drawn": true,
+  "ar": 1.242,
+  "crop": [
+   0.045,
+   0.0233,
+   0.91,
+   0.9767
   ]
  },
  "setup.g1.2": {
   "src": "media/img/sci.body.energy-from-food.L5/setup.g1.2.webp",
   "drawn": true,
+  "ar": 1.665,
+  "crop": [
+   0.0325,
+   0.1933,
+   0.9325,
+   0.7467
+  ]
+ },
+ "setup.g2.0": {
+  "src": "media/img/sci.body.energy-from-food.L5/setup.g2.0.webp",
+  "drawn": true,
+  "ar": 1.393,
+  "crop": [
+   0.0325,
+   0.0217,
+   0.895,
+   0.8567
+  ]
+ },
+ "setup.g2.1": {
+  "src": "media/img/sci.body.energy-from-food.L5/setup.g2.1.webp",
+  "drawn": true,
+  "ar": 1.374,
+  "crop": [
+   0.045,
+   0.0233,
+   0.91,
+   0.8833
+  ]
+ },
+ "setup.g2.2": {
+  "src": "media/img/sci.body.energy-from-food.L5/setup.g2.2.webp",
+  "drawn": true,
+  "ar": 1.49,
+  "crop": [
+   0.045,
+   0.0233,
+   0.9012,
+   0.8067
+  ]
+ },
+ "setup.g2.3": {
+  "src": "media/img/sci.body.energy-from-food.L5/setup.g2.3.webp",
+  "drawn": true,
+  "ar": 1.186,
+  "crop": [
+   0.07,
+   0.0233,
+   0.86,
+   0.9667
+  ]
+ },
+ "setup.p1.0": {
+  "src": "media/img/sci.body.energy-from-food.L5/setup.p1.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.p1.1": {
+  "src": "media/img/sci.body.energy-from-food.L5/setup.p1.1.webp",
+  "drawn": true,
+  "ar": 1.369,
+  "crop": [
+   0.07,
+   0.02,
+   0.885,
+   0.8617
+  ]
+ },
+ "setup.p1.2": {
+  "src": "media/img/sci.body.energy-from-food.L5/setup.p1.2.webp",
+  "drawn": true,
+  "ar": 1.228,
+  "crop": [
+   0.0462,
+   0.0233,
+   0.8888,
+   0.965
+  ]
+ },
+ "setup.p1.3": {
+  "src": "media/img/sci.body.energy-from-food.L5/setup.p1.3.webp",
+  "drawn": true,
+  "ar": 1.271,
+  "crop": [
+   0.0575,
+   0.0233,
+   0.885,
+   0.9283
+  ]
+ },
+ "spot.3": {
+  "src": "media/img/sci.body.energy-from-food.L5/spot.3.webp",
+  "credit": "Shiva Shenoy, CC BY, via iNaturalist",
+  "ar": 1.778
+ },
+ "spot.4": {
+  "src": "media/img/sci.body.energy-from-food.L5/spot.4.webp",
+  "credit": "Dr. Subhasish Arandhara, CC BY, via iNaturalist",
   "ar": 1.333
  },
  "spot.5": {
@@ -297,13 +903,13 @@
  },
  "story.4": {
   "src": "media/img/sci.body.energy-from-food.L5/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), retouched for DeepKids",
+  "ar": 1.333
  },
  "story.5": {
   "src": "media/img/sci.body.energy-from-food.L5/story.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), retouched for DeepKids",
+  "ar": 1.333
  },
  "story.6": {
   "src": "media/img/sci.body.energy-from-food.L5/story.6.webp",
@@ -313,7 +919,7 @@
  "summary": {
   "src": "media/img/sci.body.energy-from-food.L5/summary.webp",
   "drawn": true,
-  "ar": 1.667
+  "ar": 1.333
  },
  "term.0": {
   "src": "media/img/sci.body.energy-from-food.L5/term.0.webp",
@@ -329,18 +935,24 @@
  "term.1": {
   "src": "media/img/sci.body.energy-from-food.L5/term.1.webp",
   "drawn": true,
-  "ar": 0.909,
+  "ar": 0.852,
   "crop": [
-   0.2175,
-   0.035,
-   0.6212,
-   0.9117
+   0.165,
+   0.0233,
+   0.6112,
+   0.9567
   ]
  },
  "term.10": {
   "src": "media/img/sci.body.energy-from-food.L5/term.10.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true,
+  "ar": 1.126,
+  "crop": [
+   0.1188,
+   0.0233,
+   0.76,
+   0.9
+  ]
  },
  "term.11": {
   "src": "media/img/sci.body.energy-from-food.L5/term.11.webp",
@@ -371,8 +983,14 @@
  },
  "term.14": {
   "src": "media/img/sci.body.energy-from-food.L5/term.14.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true,
+  "ar": 1.191,
+  "crop": [
+   0.0912,
+   0.0233,
+   0.8638,
+   0.9667
+  ]
  },
  "term.15": {
   "src": "media/img/sci.body.energy-from-food.L5/term.15.webp",
@@ -497,7 +1115,24 @@
  },
  "term.9": {
   "src": "media/img/sci.body.energy-from-food.L5/term.9.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true,
+  "ar": 1.132,
+  "crop": [
+   0.1188,
+   0.0233,
+   0.7625,
+   0.8983
+  ]
+ },
+ "ws.ws-stretch.8": {
+  "src": "media/img/sci.body.energy-from-food.L5/ws.ws-stretch.8.webp",
+  "drawn": true,
+  "ar": 1.043,
+  "crop": [
+   0.055,
+   0.0233,
+   0.7275,
+   0.93
+  ]
  }
 }

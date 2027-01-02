@@ -3,8 +3,8 @@
  "units": {
   "sci.plants.colours-of-fruit-and-flowers.L4": {
    "videos": [
-    {"title": "Photosynthesis in organisms", "channel": "Khan Academy", "youtube": "_BLShUdXbN4", "mins": 4, "pitch": "stretch", "matches": "Shows that chlorophyll in green parts catches light to make food, the idea behind card 1 on leaf pigments.", "confidence": "medium"},
-    {"title": "Properties of acids and bases", "channel": "Khan Academy", "youtube": "028VyNbK2bY", "mins": 7, "pitch": "stretch", "matches": "Explains what makes a substance an acid or a base, the idea behind card 5 and the lemon and baking soda test.", "confidence": "medium"}
+    {"title": "Photosynthesis in organisms", "channel": "Khan Academy", "youtube": "_BLShUdXbN4", "mins": 4, "pitch": "stretch", "matches": "Shows that chlorophyll in green parts catches light to make food, the idea behind card 2 on leaf pigments.", "confidence": "medium"},
+    {"title": "Properties of acids and bases", "channel": "Khan Academy", "youtube": "028VyNbK2bY", "mins": 7, "pitch": "stretch", "matches": "Explains what makes a substance an acid or a base, the idea behind card 6 and the lemon and baking soda test.", "confidence": "medium"}
    ]
   },
   "sci.genetics.albinism.L4": {"videos": [], "note": "No Khan Academy video fits ages 9-10 for melanin, genes or albinism."},
