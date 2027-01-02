@@ -477,7 +477,7 @@ Devika looked at the curd. She looked at her sign. Curd did not grow white threa
 - **s3 (4 min)**  
   *Parent does:* 1. Lay out the four slips. 2. Guess the two pairs of sisters. 3. Guess whether the letters will agree with the bodies. 4. Write both guesses down.  
   *Parent says:* Two pairs of these are sisters. Who belongs with whom, do you think? What makes you say so?  
-  *Child mode:* Lay the four slips in front of you, Being 1 to Being 4. Two of them are sisters, which means their messages were copied from the same parent, and the other two are sisters as well. Look at the bodies and guess who belongs with whom. Then guess whether counting the letters will give you the same pairs. Write both guesses down before you count anything.
+  *Child mode:* Lay the four slips in front of you, Being 1 to Being 4. Two of them are sisters, which means their messages were copied from the same parent, and the other two are sisters as well. Look at the bodies and guess who belongs with whom. Then guess whether counting the letters will give you the same pairs. Write both guesses down before you count anything. Then fill in the "Do they look alike?" column of your table: yes or no for each of the six pairs.
   - Ask: Why do you think so? (good: Beings 1 and 2 both stand still, so they look like sisters.; I'm not sure the bodies tell us, because it was the message that got copied.)
   - Note: Please don't correct the guess. Most children pair them by their bodies.
 - **s4 (10 min)**  
@@ -511,7 +511,7 @@ Devika looked at the curd. She looked at her sign. Curd did not grow white threa
 - **safety:** Don't open the pouches once mould has grown, and don't sniff at them, because mould lets out tiny spores that can make people sneeze or wheeze. At the end the closed pouches go straight into the dustbin. Don't eat the sprouts: raw sprouts can carry germs that make you ill.
 - **record:** Fill in the table on days 3, 5 and 7. For the mould write: none, a few specks, about a quarter, about half or nearly all. For the seedlings write the colour and the height of five of them. At the end write what you thought would happen, what you saw, and why you think it happened.
 - **results table:** Day | Mould on chapati in the light | Mould on chapati in the dark | Seedlings in the light: colour and height | Seedlings in the dark: colour and height
-- **schedule:** day 1: Set up two chapati pouches and two saucers of seeds. Put one of each in the light and one of each under the box. Write your guesses. (20 min); day 3: Look at all four quickly and write what you see. Add a teaspoon of water to each saucer of seeds. (5 min); day 5: Look again and write what you see. Add a teaspoon of water to each saucer of seeds. (5 min); day 7: Judge the mould on each piece of chapati. Measure five seedlings from each saucer. Write what you found and why. (15 min)
+- **schedule:** day 1: Set up two chapati pouches and two saucers of seeds. Put one of each in the light and one of each under the box. Write your guesses. (20 min); day 3: Look at all four quickly and write what you see. Give both saucers of seeds the same amount of water, as you do every day so the cotton stays wet. (5 min); day 5: Look again and write what you see. Give both saucers of seeds the same amount of water, as you do every day so the cotton stays wet. (5 min); day 7: Judge the mould on each piece of chapati. Measure five seedlings from each saucer. Write what you found and why. (15 min)
 - **s1 (10 min)**  
   *Parent does:* 1. Cut the chapati into two equal halves. 2. Sprinkle a teaspoon of water over each. 3. Leave them open for 30 minutes. 4. Close each one in a clear pouch. 5. Write Light on one and Dark on the other.  
   *Parent says:* Spores of mould are floating in the air in here, far too small to see. We leave the chapati open so that some of them land on it.  
@@ -521,7 +521,7 @@ Devika looked at the curd. She looked at her sign. Curd did not grow white threa
 - **s2 (6 min)**  
   *Parent does:* 1. Put wet cotton wool on two saucers, 3 teaspoons of water on each. 2. Spread 20 seeds on each. 3. Put one pouch and one saucer in the light. 4. Put the others beside them under a box.  
   *Parent says:* Both sets get the same water and the same warmth. Only one of them gets light.  
-  *Child mode:* Put a pad of cotton wool on each of two saucers and wet each pad with 3 teaspoons of water. Spread 20 methi seeds on each. Put the Light pouch and one saucer on a bright shelf, but not where the sun shines on them. Put the Dark pouch and the other saucer right beside them, and turn a box upside down over those two. The edge of the box must touch the shelf all the way round, so that no light gets in.
+  *Child mode:* Put a pad of cotton wool on each of two saucers and wet each pad with 3 teaspoons of water. Spread 20 methi seeds on each. Put the Light pouch and one saucer on a bright shelf, but not where the sun shines on them. Put the Dark pouch and the other saucer right beside them, and turn a box upside down over those two. The edge of the box must touch the shelf all the way round, so that no light gets in. Every day after this, check that the cotton in both saucers is still wet. If it is drying, give both the same amount of water, so that it stays wet but not swimming.
   - Note: Lift the box only to look and to add water, and put it back straight away.
 - **s3 (4 min)**  
   *Parent does:* 1. Guess about the mould. 2. Guess about the seedlings. 3. Write both guesses and why.  
@@ -530,15 +530,15 @@ Devika looked at the curd. She looked at her sign. Curd did not grow white threa
   - Ask: Why do you think so? (good: I've seen mould in dark cupboards, so I think the dark won't stop it.; Plants need light, so I think the ones in the dark won't be healthy.)
   - Note: Please don't correct the guesses. Many children expect everything to grow worse in the dark.
 - **s4 (5 min)**  
-  *Parent does:* 1. Lift the box. 2. Look at both pouches, closed, and at both saucers. 3. Write it in the table. 4. Add a teaspoon of water to each saucer. 5. Put the box back.  
+  *Parent does:* 1. Lift the box. 2. Look at both pouches, closed, and at both saucers. 3. Write it in the table. 4. Give both saucers the same amount of water. 5. Put the box back.  
   *Parent says:* What has changed on each chapati? What do the seeds look like in each saucer?  
-  *Child mode:* It's day 3. Lift the box. Look at both pieces of chapati through the pouch, without opening it, and at both saucers. Write in your table what you see. Add one teaspoon of water to each saucer, and put the box back over the same two.
+  *Child mode:* It's day 3. Lift the box. Look at both pieces of chapati through the pouch, without opening it, and at both saucers. Write in your table what you see. Give both saucers the same amount of water, enough to keep the cotton wet, and put the box back over the same two.
   - Note: There may be no mould to see yet. Seeds should have sprouted in both saucers, since methi needs water and warmth to sprout, and not light.
   - Wait: Do this on day 3
 - **s5 (5 min)**  
-  *Parent does:* 1. Look at all four. 2. Write what you see. 3. Add a teaspoon of water to each saucer. 4. Put the box back.  
+  *Parent does:* 1. Look at all four. 2. Write what you see. 3. Give both saucers the same amount of water. 4. Put the box back.  
   *Parent says:* Is there more mould on one than on the other? How do the two lots of seedlings differ?  
-  *Child mode:* It's day 5. Look at all four again. Is there mould now? Is there more of it on one piece than on the other? How are the seedlings in the two saucers different? Write it all in your table. Give each saucer a teaspoon of water and put the box back.
+  *Child mode:* It's day 5. Look at all four again. Is there mould now? Is there more of it on one piece than on the other? How are the seedlings in the two saucers different? Write it all in your table. Water both saucers as before and put the box back.
   - Wait: Do this on day 5
 - **s6 (8 min)**  
   *Parent does:* 1. Judge the mould through the closed pouch. 2. Measure five seedlings from each saucer. 3. Write colours and heights. 4. Put the closed pouches in the dustbin. 5. Wash your hands.  

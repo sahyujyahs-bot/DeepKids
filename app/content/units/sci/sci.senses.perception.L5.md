@@ -653,7 +653,7 @@ Mrs Lakshmi laughed and paid. Vennila went on folding. She was wondering what Im
 - **a4s2 (10 min)**  
   *Parent does:* The helper follows the secret list. One cube at a time, and no talking or laughing with food in the mouth.  
   *Parent says:* Chew slowly. What is it?  
-  *Child mode:* Sit down, shut your eyes and pinch your nose with two fingers. The helper puts one cube on your tongue with a spoon. Chew it slowly and say 'apple' or 'potato'. Then let go of your nose, and swallow. The helper writes down what you said and doesn't tell you if it was right. Have a sip of water, and do this with 4 cubes. Then do 4 more with your nose free, but your eyes still shut. Count the right guesses in each round.
+  *Child mode:* Sit down, shut your eyes and pinch your nose with two fingers. The helper puts one cube on your tongue with a spoon. Chew it slowly, then hold up one finger for apple or two fingers for potato. Then let go of your nose, and swallow. The helper writes down your guess and doesn't tell you if it was right. Have a sip of water, and do this with 4 cubes. Then do 4 more with your nose free, but your eyes still shut. Count the right guesses in each round.
   - Ask: Did you get more right with your nose pinched or with your nose free? (good: With my nose free, because then I could smell it too.; With my nose pinched, the apple and the potato were hard to tell apart.)
   - Ask: So what is it that we call taste? (good: Something the brain puts together from the tongue and the nose.)
   - Tried it? See why: Many people find it much harder with the nose pinched. The tongue can tell sweet, sour, salty, bitter and savoury, but the special smell of an apple goes up from your mouth into your nose from behind. Pinch your nose, and the air stops moving, so the smell doesn't get there. The brain puts tongue and nose together, and we call all of it taste. That's why food seems to taste of nothing when you have a cold.
@@ -977,3 +977,6 @@ A Guess at the World (sci.senses.L5): Topic-level song
 - D. Hoffman, M. Singh and C. Prakash, 2015, 'The interface theory of perception', Psychonomic Bulletin and Review.
 - D. Chalmers, 1995, 'Facing up to the problem of consciousness', Journal of Consciousness Studies.
 - A. Seth, 2021, Being You.
+- J. F. Werker and R. C. Tees, 1984, 'Cross-language speech perception', Infant Behavior and Development.
+- M. Dar and others, 2017, on hearing an Urdu sound contrast, which cites the 1984 results (eprints.whiterose.ac.uk/126529).
+- Surveys of colour vision deficiency in India, PubMed Central and J. Birch, 2012, 'Worldwide prevalence of red-green color deficiency', Journal of the Optical Society of America A.

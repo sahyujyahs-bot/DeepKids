@@ -228,7 +228,7 @@ This is a third way to hide. A bird can see that something is there, but she rea
 ### Every kind of animal has a world of their own · *defined*
 **Definition:** Each kind of animal senses only a part of the world, and acts in that part. That part is called the umwelt.
 
-A yellow flower looks plain yellow to you. For a honeybee who comes to the same flower, the middle is dark and the tips are bright, like a target. How can one flower look like two?
+Many flowers look plain yellow to you. For a honeybee who comes to one of these flowers, the middle is dark and the tips are bright, like a target. How can one flower look like two?
 
 Your eyes have cells that catch three kinds of light, which are roughly red, green and blue, and your brain mixes their signals into all the colours you know. Bees have three kinds too, but theirs are for green, for blue and for ultraviolet, a kind of light that is in sunshine and that our eyes can't catch. In many flowers the tips of the petals send ultraviolet back and the middle soaks it up. So a bee gets a pattern that leads her to the nectar, the sweet liquid she has come for, and we don't get that pattern at all. (Red, on the other hand, looks very dark to a bee.)
 
@@ -305,7 +305,7 @@ So in a fair test you change one thing and keep everything else the same: the sa
 
 There's one more thing to think of. Somebody's second turn may be different just because they've practised, or because their eyes are tired. So let half of the people begin with just looking and the other half begin with trying. Then practice helps both parts equally.
 
-Why not ask only one person? Because that person might be unusual. If three people see 4, 7 and 10 flips, you can work out the average: add them up, which makes 21, and share that equally among the three, which makes 7 each. Write down all the numbers as well, so that one can see how different people were.
+Why not ask only one person? Because that person might be unusual. If three people see 4, 7 and 10 flips, you can work out the average: add them up, which makes 21, and share that equally among the three, which makes 7 each. Write down all the numbers as well, so that you can see how different the people were.
 
 At the end, be careful what you say. If five of your eight people saw an animal in a blot, you can say 'five of our eight people saw an animal'. You can't say that everybody sees animals in blots, because you asked only eight, and maybe they were all from your own family. And if a result is zero, or not what you hoped for, it goes into the table like all the others.
 - e.g. To compare two kinds of bulb, put both in the same lamp in the same room.
@@ -433,7 +433,7 @@ So Thatha stopped looking for a bug, and looked at one leaf after another instea
 
 "Her," said Leela Chithi.
 
-Close up, she had lines like the veins of a leaf and a brown edge. She also had a small head with two feelers, and six legs, some of them flat and wide like little pieces of leaf. She was a leaf insect, and she looks like this all her life.
+Close up, she had lines like the veins of a leaf and a brown edge. She also had a small head with two feelers, and six legs, some of them flat and wide like little pieces of leaf. She was a leaf insect, and she hides like this every day of her grown life.
 
 Thatha stared for a long time. "Forty years in the forest," he said at last, "and I must have looked at her a dozen times."
 
@@ -858,7 +858,7 @@ As for the leaf insect, Chithi carried her back to the station in her box, and p
 3. (match) Match each name with the example.  
    **Answer:** Colour constancy → a white shirt looks white in the shade and under a yellow bulb; Inverted face effect → it takes longer to know your cousin in an upside-down photo; Change blindness → a clock disappears while the screen is grey, and nobody notices; Umwelt → nearly all there is for a tick is a smell, warmth and skin. *Why:* The flashcards explain each of these names, if you'd like to look at them again.
 4. (sort) Who notices this? Sort each one under the right animal.  
-   **Answer:** the smell of somebody who walked past long ago → Dog; a pattern in ultraviolet light on a flower → Honeybee; the warmth of a mouse in the dark → Pit viper; red and green look much alike → Dog; red looks very dark → Honeybee; pits on the face feel the warmth → Pit viper. *Why:* Each of them senses only a part of the world. A bee doesn't know about the mouse, and the pit viper doesn't know about the pattern on the flower.
+   **Answer:** the smell of somebody who walked past long ago → Dog; a pattern in ultraviolet light on a flower → Honeybee; the warmth of a mouse in the dark → Pit viper; fewer colours than most people see → Dog; red looks very dark → Honeybee; pits on the face feel the warmth → Pit viper. *Why:* Each of them senses only a part of the world. A bee doesn't know about the mouse, and the pit viper doesn't know about the pattern on the flower.
 5. (truefalse) One person sees a photo of a dress as blue and black, and another sees the same photo as white and gold. So the photo must have been changed in between.  
    **Answer:** False. *Why:* False. It's the same photo with the same colours. The two brains probably make different guesses about the light in it.
 6. (write) Two people look at the same photo of a dress. One sees blue and black, and the other sees white and gold. Explain how that can happen, and use the word 'light'.  

@@ -42,11 +42,11 @@ def head(x, y, s=1, skin=SK, hair='#2c2540', mood='smile', style='short', eyes='
     else: b += path(MOUTH[mood], 'none', 3.5)
     return g(b, x, y, s)
 def backhead(x, y, s=1, hair='#2c2540'): return g(circ(0, 0, 38, hair), x, y, s)
-def kid(x, y, s=1, shirt=ORG, skin=SK, arms=((-52, 130), (52, 130)), legs=True, h=None, pants='#4c5b9c', back=False, **k):
-    b = ''
+def kid(x, y, s=1, shirt=ORG, skin=SK, arms=((-52, 130), (52, 130)), legs=True, h=None, pants='#4c5b9c', back=False, behind=False, **k):
+    b = ''.join(tube(f'M{s_ * 30},60 L{s_ * 54},104 L{s_ * 22},132', 15, shirt) for s_ in (-1, 1)) if behind else ''
     if legs: b += rect(-24, 150, 20, 74, pants, 6) + rect(4, 150, 20, 74, pants, 6) + el(-16, 226, 17, 8, '#6b4a3a') + el(16, 226, 17, 8, '#6b4a3a')
     b += rect(-34, 42, 68, 116, shirt, 20)
-    for sx, (ax, ay) in zip((-30, 30), arms): b += tube(f'M{sx},60 L{ax},{ay}', 15, shirt) + circ(ax, ay, 10, skin)
+    for sx, (ax, ay) in zip((-30, 30), () if behind else arms): b += tube(f'M{sx},60 L{ax},{ay}', 15, shirt) + circ(ax, ay, 10, skin)
     b += backhead(0, 0) if back else head(0, 0, 1, skin, **k)
     return g(b, x, y, s)
 
@@ -61,13 +61,13 @@ def dog(x, y, s=1, mood='happy', col='#b5804a', left=False):
         b = tube('M-52,-14 Q-92,-12 -98,-40', 9, col) + f'<path class="o" d="M-60,-6 C-64,-60 -20,-112 16,-116 L44,-76 L34,-6Z" fill="{col}"/>' + leg(28, -70, 32, -8) + el(-28, -16, 34, 18, col); hx, hy = 42, -124
     else:
         low = 16 if mood == 'scared' else 0
-        t = {'happy': 'M-82,-84 Q-112,-112 -98,-140', 'scared': 'M-78,-62 Q-92,-30 -52,-26', 'angry': 'M-82,-86 L-140,-96'}[mood]
+        t = {'happy': 'M-82,-84 Q-112,-112 -98,-140', 'scared': 'M-78,-62 Q-92,-30 -52,-26', 'relaxed': 'M-82,-82 Q-108,-74 -106,-38', 'angry': 'M-82,-86 L-140,-96'}[mood]
         b = (tube(t, 9, col) if mood != 'scared' else '') + leg(-62, -60, -64, -8) + leg(-40, -58, -40, -8) + leg(34, -58, 34, -8) + leg(56, -60, 58, -8)
         b += el(-10, -74 + low, 82, 32, col) + (tube(t, 9, col) if mood == 'scared' else ''); hx, hy = 78, -112 + low * 2.4
     ear = {'scared': el(-26, -8, 22, 9, d, -18), 'angry': poly([(-24, -22), (-16, -54), (2, -28)], d)}.get(mood, el(-20, 2, 12, 24, d, 14))
     hd = circ(0, 0, 31, col) + el(30, 10, 22, 14, '#e0b98a') + dot(48, 4, 7) + dot(8, -7, 5)
     if mood == 'angry': hd += ln(0, -20, 16, -14) + poly([(22, 18), (27, 28), (32, 18), (37, 28), (42, 18)], '#fff')
-    elif mood in ('happy', 'bow'): hd += path('M18,20 Q30,30 42,19', '#d9607a', 3)
+    elif mood in ('happy', 'bow', 'relaxed'): hd += path('M18,20 Q30,30 42,19', '#d9607a', 3)
     return (flip if left else g)(b + g(hd + ear, hx, hy), x, y, s)
 
 def bird(x, y, s=1, col=BLACK, left=False, bend=False, beak='#55505f', belly=None, extra=''):
@@ -320,9 +320,19 @@ def gate(x, y): return rect(x, y - 230, 20, 230, '#6b6b78', 3) + rect(x + 190, y
 save('term.1', rect(-10, 440, 820, 170, GRASS, 0) + gate(540, 450) + dog(270, 470, 1.3, 'happy') + path('M60,360 l60,0 M40,400 l70,0', 'none', 5, '#8a8698') + path('M660,330 l20,-22 M670,360 l30,-4 M664,384 l24,14', 'none', 5, RED) + big(660, 190, 'click!', 34, RED) + big(290, 540, 'somebody is coming home', 30), '#dceffa')
 save('term.5', ln(400, 30, 400, 570, 4) + path('M90,330 C90,470 310,470 310,330Z', STEEL) + el(200, 330, 110, 24, '#eec04a') + tube('M215,330 L300,160', 12, '#8f95a3') + el(206, 340, 24, 15, '#8f95a3') + big(200, 520, 'a spoon', 32) + log(430, 360, 350, 110) + el(700, 364, 24, 10, '#3f2c1c') + bird(530, 360, 1) + tube('M610,262 L634,268 L700,364', 8, '#c9a06a') + big(590, 520, 'a twig', 32))
 save('term.12', table(420) + kid(160, 190, 1.25, ORG, SK, ((-40, 190), (150, 170)), legs=False, style='plait') + kid(640, 190, 1.25, BLUE, SK2, ((-60, 180), (50, 180)), legs=False, mood='flat') + rect(-10, 420, 820, 190, WOOD, 0) + ''.join(cup(x, 510) for x in (290, 400, 510)) + cloud(160, 84, .8) + cloud(640, 84, .8) + big(400, 50, 'Which cup?', 30) + big(140, 470, 'looks for it', 25) + big(665, 470, 'does not know', 25) + big(665, 500, 'either', 25))
+def own(back): return tube('M32,62 L72,34 L28,-2', 15, ORG) + circ(20, -9, 9, SK) if not back else tube('M32,62 L70,30 L36,-14', 15, ORG)
+save('term.15', rect(300, 24, 420, 540, '#2f8f83', 20) + rect(322, 46, 376, 496, '#d3ecf7', 10) + path('M350,150 L420,70 M350,210 L470,76', 'none', 6, '#ffffff') + g(kid(0, 0, 1, ORG, SK, ((-50, 130),), legs=False) + circ(3, -11, 8, YEL) + own(False), 540, 220, 1.9)
+    + g(own(True) + kid(0, 0, 1, ORG, SK, ((-52, 130),), legs=False, back=True), 190, 330, 2) + big(155, 70, 'The child touches', 26) + big(155, 104, 'their own forehead.', 26))
 
 # ---- covers of two activities
 save('flow.c2', table(430) + ''.join(el(150 + i * 100, 440, 50, 30, '#a59c88') + circ(150 + i * 100, 410, 36, '#fff') + path(f'M{135+i*100},400 l18,10 l-6,16 M{160+i*100},392 l10,16', 'none', 3, '#9a9aa2') for i in range(6) if i != 2) + el(350, 440, 50, 30, '#a59c88') + el(350, 430, 38, 16, '#6e6654') + ''.join(circ(x, 426, 9, '#a8713f') for x in (335, 352, 368)) + circ(350, 260, 36, '#fff') + path('M335,250 l18,10 l-6,16', 'none', 3, '#9a9aa2') + ar(350, 360, 350, 310) + bird(560, 376, .01) + big(400, 90, 'What is under the paper?', 32) + big(400, 540, 'a puzzle with food inside', 30))
+def brain(x, y, s, folds=True):  # from the side, the front at the left
+    b = tube('M62,52 Q84,84 92,118', 26, '#e9b5a8') + el(86, 48, 46, 32, '#dd9c90') + ''.join(path(f'M{52 + k * 16},{24 + k * 3} q8,18 -2,34', 'none', 3) for k in range(5))
+    b += path('M-118,16 C-132,-44 -74,-92 -8,-92 C66,-94 118,-52 112,-2 C106,40 50,52 2,50 C-50,60 -108,56 -118,16Z', '#f0bfb2')
+    if folds: b += ''.join(path(d, 'none', 5, '#b9766a') for d in ('M-96,-20 q22,-24 40,0 t40,-4 t38,2 t40,-6 t30,10', 'M-104,16 q24,-18 42,2 t44,0 t40,2 t42,-8', 'M-66,-62 q18,18 36,0 t38,0 t38,8', 'M-60,40 q20,-14 38,2 t44,-4', 'M-34,-88 q-4,18 8,26', 'M34,-88 q-8,16 6,30'))
+    return g(b, x, y, s)
+def birdbrain(x, y, s): return g(tube('M60,30 Q78,52 92,58', 20, '#e9b5a8') + el(66, 2, 30, 34, '#dd9c90') + ''.join(path(f'M{48 + k * 12},-22 q6,24 0,46', 'none', 3) for k in range(4)) + el(30, 34, 30, 20, '#e9b5a8') + path('M-96,22 C-104,2 -66,-54 -6,-54 C40,-54 62,-26 56,4 C50,34 -6,42 -46,36 C-70,40 -92,36 -96,22Z', '#f0bfb2'), x, y, s)
+save('card.g1.11', brain(290, 270, 1.9) + birdbrain(655, 395, .62) + big(290, 540, "a cow's brain", 36) + big(650, 540, "a crow's brain", 36) + big(400, 48, 'Is the bigger one cleverer?', 32))
 save('flow.e2', table(400) + kid(400, 180, 1.5, BLUE, SK2, ((-60, 150), (60, 150)), legs=False) + rect(-10, 400, 820, 210, WOOD, 0) + ''.join(cup(x, 520, 1.15) for x in (230, 400, 570)) + big(400, 60, 'Watch the face', 34) + ''.join(q(x, 498, 56, INK) for x in (230, 400, 570)) + big(400, 575, 'Where is the coin?', 30))
 
 # ---- steps
@@ -330,14 +340,19 @@ import math
 def shelf(x, y): return rect(x, y, 150, 14, '#a8713f', 2) + ''.join(rect(x + 14 + k * 26, y - 56, 20, 56, c, 2) for k, c in enumerate((RED, BLUE, GREEN, YEL)))
 save('setup.a2.2', rect(-10, 430, 820, 180, '#e4cfa6', 0) + rect(40, 330, 260, 110, BLUE, 16) + rect(60, 270, 220, 80, '#6fb0e0', 16) + rect(40, 420, 260, 40, '#2f7fb5', 8) + path('M350,440 L420,440 L410,370 L360,370Z', '#c4693a') + ''.join(el(385 + dx, 330 + dy, 32, 13, GREEN, r) for dx, dy, r in ((-26, 10, 40), (26, 10, -40), (0, -14, 90))) + rect(470, 190, 120, 250, '#a8713f', 4) + circ(572, 320, 7, YEL) + shelf(620, 270) + q(170, 250, 64) + q(385, 262, 64) + q(530, 170, 64) + q(695, 190, 64) + big(400, 60, 'What was near each one?', 32) + big(170, 500, 'sofa', 27) + big(385, 500, 'plant', 27) + big(530, 500, 'door', 27) + big(695, 330, 'shelf', 27))
 save('setup.a3.1', rect(-10, 440, 820, 170, '#e4cfa6', 0) + kid(130, 250, 1.1, BLUE, SK2, ((46, 92), (60, 96))) + big(210, 300, 'clap!', 32, RED) + path('M196,318 l16,-4 M196,338 l18,6', 'none', 5, RED) + kid(400, 250, 1.1, ORG, SK, ((-50, 130), (70, 110)), style='plait') + ar(460, 330, 570, 330) + el(650, 510, 24, 14, GREY) + tube('M670,508 L750,496', 8, GREY) + big(680, 560, 'the spoon', 27) + big(130, 560, 'trainer', 27) + big(400, 560, 'learner', 27) + big(400, 60, 'A bit closer to it: one clap', 32))
+MOODS = (('relaxed', 'relaxed'), ('playful', 'bow'), ('scared', 'scared'), ('angry', 'angry'))
+save('setup.a4.1', big(400, 46, 'Which sheet does each dog belong to?', 32) + rect(305, 72, 190, 150, WHITE, 6) + dog(392, 212, .62, 'bow', '#6b4a3a') + q(530, 165, 70) + ''.join(ar(400 + (x - 400) * .3, 236, 400 + (x - 400) * .86, 300) for x in (110, 303, 497, 690))
+    + ''.join(rect(x - 78, 322, 172, 200, WHITE, 6) + rect(x - 86, 314, 172, 200, WHITE, 6) + dog(x + (6 if m == 'angry' else 2), 470, .54, m) + big(x, 562, n, 29) for x, (n, m) in zip((110, 303, 497, 690), MOODS)), '#e2c99a')
 def caul(x, y, s=1): return g(''.join(el(a, b, 46, 16, '#7fae5a', r) for a, b, r in ((-80, 50, -40), (80, 50, 40), (-50, 74, -14), (50, 74, 14))) + ''.join(circ(a, b, 34, '#fdfaf0') for a, b in ((-62, 20), (62, 20), (-34, 44), (34, 44), (0, 50), (-46, -18), (46, -18), (0, -40), (-22, 4), (24, 6), (0, -14))), x, y, s)
 def face(k, x, y):
     b = circ(x, y, 56, '#fffdf5')
     return b + {'bee': bee(x, y + 6, .8), 'crow': bird(x - 2, y + 34, .48), 'dog': g(circ(0, 0, 31, '#b5804a') + el(30, 10, 22, 14, '#e0b98a') + dot(48, 4, 7) + dot(8, -7, 5) + el(-20, 2, 12, 24, '#7c5430', 14), x - 10, y, .9), 'kid': head(x, y + 4, .95, style='bun')}[k]
-b = big(400, 46, 'Which brain is which?', 32) + ''.join(face(k, 130 + i * 180, 130) for i, k in enumerate(('dog', 'kid', 'bee', 'crow'))) + q(400, 266, 64) + el(400, 440, 385, 84, STEEL) + el(400, 434, 355, 68, '#e6eaf0')
-b += el(85, 440, 5, 3.5, '#d9b27c') + el(205, 430, 20, 17, '#a8713f') + path('M188,430 q17,8 34,0', 'none', 3) + el(345, 424, 42, 30, '#f7d23e', -6) + el(388, 420, 8, 6, '#f7d23e') + caul(585, 400, 1.05)
-for x, t in ((95, 'sesame seed'), (225, 'walnut'), (350, 'lemon'), (585, 'cauliflower')): b += big(x, 560, t, 25)
-save('setup.a5.0', b)
+def lineup(ttl, order): return big(400, 46, ttl, 32) + ''.join(face(k, 130 + i * 180, 130) for i, k in enumerate(order)) + q(400, 266, 64)
+plate = el(400, 440, 385, 84, STEEL) + el(400, 434, 355, 68, '#e6eaf0')
+plate += el(85, 440, 5, 3.5, '#d9b27c') + el(205, 430, 20, 17, '#a8713f') + path('M188,430 q17,8 34,0', 'none', 3) + el(345, 424, 42, 30, '#f7d23e', -6) + el(388, 420, 8, 6, '#f7d23e') + caul(585, 400, 1.05)
+for x, t in ((95, 'sesame seed'), (225, 'walnut'), (350, 'lemon'), (585, 'cauliflower')): plate += big(x, 560, t, 25)
+save('setup.a5.0', lineup('Which brain is which?', ('dog', 'kid', 'bee', 'crow')) + plate)
+save('flow.a5', lineup('Does a bigger brain mean a cleverer one?', ('crow', 'kid', 'dog', 'bee')) + plate)
 b = big(400, 46, "Look inside a crow's small brain", 32) + el(130, 440, 62, 54, '#a8713f') + path('M70,440 q60,26 120,0 M130,388 q-16,50 0,104', 'none', 4) + big(130, 540, 'walnut', 28) + ar(190, 400, 280, 350) + circ(520, 320, 226, '#fffdf5')
 b += ''.join(star(520 + dx, 320 + dy, 9, '#8d6cc4') for dx in range(-190, 200, 48) for dy in range(-190, 200, 48) if dx * dx + dy * dy < 195 ** 2)
 save('setup.a5.1', b + big(520, 582, 'tiny neurons, close together', 28))
@@ -363,6 +378,8 @@ save('setup.e1.1', b)
 LV, UP = .6, .76
 def tape(x, y, w): return rect(x - w / 2 - 4, y - 6, w + 8, 12, ORG, 4)
 save('setup.e1.2', table(520) + glass(360, 520, 210, 380, LV) + tape(360, 520 - 380 * LV, 204) + tape(360, 520 - 380 * .78, 208) + g(rect(-34, -12, 68, 24, '#f08aa0', 10), 320, 520 - 380 * LV - 16) + el(400, 84, 34, 26, STONE, 12) + tube('M640,0 L470,60', 34, BLUE) + circ(446, 76, 26, SK) + ar(400, 124, 400, 200) + big(600, 230, 'stop here', 28) + big(600, 298, 'start here', 28) + big(130, 90, 'one at a time', 28) + big(130, 124, '1, 2, 3 ...', 30, RED))
+save('flow.e1', table(470) + glass(200, 500, 210, 380, .45) + tape(200, 500 - 171, 200) + worm(200, 500 - 171 - 14, 1.3) + tape(200, 500 - 171 - 78, 204) + stones([(372, 470), (428, 472), (400, 432)], 30) + stones([(527 + k * 25, 480) for k in range(4)] + [(540 + k * 25, 460) for k in range(3)] + [(552 + k * 25, 440) for k in range(2)], 13) + ''.join(foam(x, y, 13) for x, y in ((690, 480), (718, 480), (746, 480), (704, 456), (732, 456), (718, 433)))
+    + big(400, 545, 'big stones', 25) + big(565, 545, 'small stones', 25) + big(722, 545, 'thermocol', 25) + big(540, 130, 'What brings', 34) + big(540, 172, 'the worm up fastest?', 34) + q(560, 330, 110))
 axes('setup.e1.3', 'Number of pieces', ('big stones', 'small stones', 'thermocol'), 40)
 save('setup.e1.4', table(500) + glass(330, 500, 130, 380, .4, '', worm(330, 500 - 152 - 8, 1)) + rect(450, 300, 130, 200, '#c9a06a', 4) + bird(520, 300, 1, left=True) + stones([(640, 486), (690, 486), (740, 484), (665, 460)], 22) + stones([(610, 492), (600, 476)], 11) + big(560, 130, 'a rook', 30) + big(140, 360, 'worm,', 28) + big(140, 392, 'too low', 28) + ar(195, 355, 290, 345, INK, 4) + big(400, 560, 'What did the rooks do?', 30))
 three('setup.e1.5'); three('setup.e2.4'); three('setup.g2.3'); three('setup.a5.2', 'What do you think now?')
@@ -377,7 +394,7 @@ save('setup.g1.4', b)
 b = ''
 for i, t in enumerate(('Round 1', 'Round 2', 'Round 3')):
     x = 138 + i * 262; b += panel(x - 124, 70, 248, 500, ('#fbe3c8', '#d9ecf8', '#dff0d2')[i]) + big(x, 50, t, 30) + big(x, 540, ('face and body', 'only the face', 'only the body')[i], 27)
-b += kid(138, 220, 1.15, GREEN, SK, ((-62, -20), (62, -20)), mood='scared') + kid(400, 220, 1.15, GREEN, SK, ((-20, 120), (20, 120)), mood='scared').replace('', '') + kid(662, 220, 1.15, GREEN, SK, ((-62, -20), (62, -20)), back=True)
+b += kid(138, 220, 1.15, GREEN, SK, ((-62, -20), (62, -20)), mood='scared') + kid(400, 220, 1.15, GREEN, SK, behind=True, mood='scared') + kid(662, 220, 1.15, GREEN, SK, ((-62, -20), (62, -20)), back=True)
 save('setup.g2.1', b)
 save('setup.g2.2', table(430, '#e9cf9a') + panel(70, 60, 240, 270) + panel(490, 60, 240, 270) + head(190, 200, 2, SK, style='bun') + head(610, 200, 2, SK2, mood='angry') + dog(380, 560, 1.35, 'sit') + q(690, 520, 90) + big(190, 372, 'photo 1', 27) + big(610, 372, 'photo 2', 27))
 

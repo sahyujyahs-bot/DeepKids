@@ -238,8 +238,7 @@
  },
  "setup.a3.0": {
   "src": "media/img/sci.animals.animal-bodies.L4/setup.a3.0.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
  },
  "setup.a3.1": {
   "src": "media/img/sci.animals.animal-bodies.L4/setup.a3.1.webp",

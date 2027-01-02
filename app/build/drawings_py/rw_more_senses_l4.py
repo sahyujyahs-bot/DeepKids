@@ -31,7 +31,7 @@ def face(eyes, mouth='M-9,-213 Q0,-206 9,-213'):
     b = ''.join(dot(sx * 12, -229, 4.5) if eyes == 'open' else cv(f'M{sx*12-7},-229 Q{sx*12},-222 {sx*12+7},-229', INK, 3.5) for sx in (-1, 1))
     return b + cv(mouth, INK, 3.5)
 def front(x, y, s=1, eyes='open', leg='two', arms='folded', shirt='#3fa79a', skin=SKIN, long=True, tilt=0, trousers='#5d57a6'):
-    b = el(0, -222, 40, 44, HAIR) + (rect(-41, -222, 20, 52, HAIR, 8) + rect(21, -222, 20, 52, HAIR, 8) if long else '')
+    b = el(0, -222, 40, 44, HAIR) + rect(-41, -222, 20, 52, HAIR, 8) + rect(21, -222, 20, 52, HAIR, 8) if long else el(-32, -220, 7, 10, skin) + el(32, -220, 7, 10, skin)
     if leg == 'one': b += tube('M14,-108 L38,-66 L20,-34', 20, trousers) + el(14, -28, 13, 9, skin, 30) + tube('M-8,-108 L-4,-12', 20, trousers) + el(-6, -6, 19, 9, skin)
     else: b += tube('M-13,-108 L-14,-12', 20, trousers) + tube('M13,-108 L14,-12', 20, trousers) + el(-18, -6, 17, 9, skin) + el(18, -6, 17, 9, skin)
     b += path('M-34,-186 Q0,-198 34,-186 L30,-100 L-30,-100 Z', shirt)

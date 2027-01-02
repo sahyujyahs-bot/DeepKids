@@ -785,8 +785,9 @@ The doctor had read a great many books, but he had never looked at a living pape
 - **s1 (10 min) · grown-up needed**  
   *Parent does:* Cut the top off a 2 litre bottle and tape the sharp edge. Let your child fill in 4 cm of damp soil, then 2 cm of sand, and so on, until about 5 cm are left at the top. Each layer should be damp but not dripping. Dead leaves and a few vegetable peels go on top, but no lemon, onion or garlic.  
   *Parent says:* Farmers say that worms are good for the soil. What do they do down there all day? We'll build them a home that we can look into.  
-  *Know this first:* The stripes are there so that you can see if anything moves. If a bit of dark soil turns up in the light sand, somebody must have carried it there.  
+  *Know this first:* The stripes are there so that you can see if anything moves from one place to another, because each stripe has its own colour and a sharp edge.  
   *Child mode:* What do earthworms do all day under the ground? You're building a home for them which you can look into. A grown-up cuts the top off a big, clear bottle. Put in 4 cm of damp soil, then 2 cm of light sand, then soil again and sand again, like stripes, until 5 cm are left at the top. The soil should be damp, like a squeezed-out cloth. Put a few dead leaves and vegetable peels on top.
+  - Tried it? See why: If a bit of dark soil turns up later in the light sand, somebody must have carried it there.
 - **s2 (5 min) · grown-up needed**  
   *Parent does:* Find 3 to 5 earthworms in damp soil or on a wet path. With wet hands, lay them on top of the leaves. Cover the bottle loosely with a dark cloth, open at the top for air, and stand it in a cool, shady place.  
   *Parent says:* Earthworms breathe through their wet skin, so we must keep them damp. And they stay away from light, so they get a dark cloth.  
