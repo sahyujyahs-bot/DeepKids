@@ -2,153 +2,368 @@
  "expl.0": {
   "src": "media/img/sci.animals.body-plans.L5/expl.0.webp",
   "drawn": true,
-  "ar": 1.439,
+  "ar": 1.333
+ },
+ "expl.0.0": {
+  "src": "media/img/sci.animals.body-plans.L5/expl.0.0.webp",
+  "drawn": true,
+  "ar": 1.382,
   "crop": [
-   0.0312,
-   0.0333,
-   0.9225,
-   0.855
+   0.0262,
+   0.0233,
+   0.9588,
+   0.925
   ]
  },
  "expl.1": {
   "src": "media/img/sci.animals.body-plans.L5/expl.1.webp",
   "drawn": true,
-  "ar": 1.394,
+  "ar": 1.57,
   "crop": [
-   0.0825,
-   0.015,
-   0.8362,
-   0.9006
+   0.0475,
+   0.02,
+   0.9225,
+   0.7833
   ]
  },
  "expl.10": {
   "src": "media/img/sci.animals.body-plans.L5/expl.10.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true,
+  "ar": 1.152,
+  "crop": [
+   0.1062,
+   0.02,
+   0.8438,
+   0.9767
+  ]
+ },
+ "expl.10.0": {
+  "src": "media/img/sci.animals.body-plans.L5/expl.10.0.webp",
+  "drawn": true,
+  "ar": 1.32,
+  "crop": [
+   0.02,
+   0.02,
+   0.9375,
+   0.9467
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.animals.body-plans.L5/expl.11.webp",
   "drawn": true,
-  "ar": 1.554,
+  "ar": 1.333
+ },
+ "expl.11.0": {
+  "src": "media/img/sci.animals.body-plans.L5/expl.11.0.webp",
+  "drawn": true,
+  "ar": 1.807,
   "crop": [
-   0.0075,
-   0.0333,
-   0.9788,
-   0.84
+   0.0538,
+   0.1417,
+   0.9125,
+   0.6733
+  ]
+ },
+ "expl.11.1": {
+  "src": "media/img/sci.animals.body-plans.L5/expl.11.1.webp",
+  "drawn": true,
+  "ar": 2.042,
+  "crop": [
+   0.0,
+   0.1267,
+   0.98,
+   0.64
   ]
  },
  "expl.12": {
   "src": "media/img/sci.animals.body-plans.L5/expl.12.webp",
   "drawn": true,
-  "ar": 1.317,
-  "crop": [
-   0.0938,
-   0.0333,
-   0.7788,
-   0.7883
-  ]
+  "ar": 1.333
  },
  "expl.13": {
   "src": "media/img/sci.animals.body-plans.L5/expl.13.webp",
   "drawn": true,
-  "ar": 1.333
+  "ar": 1.244,
+  "crop": [
+   0.04,
+   0.02,
+   0.88,
+   0.9433
+  ]
  },
  "expl.14": {
   "src": "media/img/sci.animals.body-plans.L5/expl.14.webp",
   "drawn": true,
-  "ar": 1.333
+  "ar": 1.423,
+  "crop": [
+   0.0125,
+   0.0467,
+   0.9425,
+   0.8833
+  ]
+ },
+ "expl.14.0": {
+  "src": "media/img/sci.animals.body-plans.L5/expl.14.0.webp",
+  "drawn": true,
+  "ar": 1.377,
+  "crop": [
+   0.02,
+   0.02,
+   0.9225,
+   0.8933
+  ]
+ },
+ "expl.14.1": {
+  "src": "media/img/sci.animals.body-plans.L5/expl.14.1.webp",
+  "drawn": true,
+  "ar": 1.576,
+  "crop": [
+   0.0238,
+   0.02,
+   0.9575,
+   0.81
+  ]
  },
  "expl.15": {
   "src": "media/img/sci.animals.body-plans.L5/expl.15.webp",
   "drawn": true,
-  "ar": 0.895,
+  "ar": 1.333
+ },
+ "expl.15.0": {
+  "src": "media/img/sci.animals.body-plans.L5/expl.15.0.webp",
+  "drawn": true,
+  "ar": 1.3,
   "crop": [
-   0.1412,
-   0.035,
-   0.6475,
-   0.965
+   0.125,
+   0.1117,
+   0.8012,
+   0.8217
   ]
  },
  "expl.16": {
   "src": "media/img/sci.animals.body-plans.L5/expl.16.webp",
   "drawn": true,
-  "ar": 1.37,
+  "ar": 1.247,
   "crop": [
+   0.0725,
+   0.02,
+   0.8825,
+   0.9433
+  ]
+ },
+ "expl.16.0": {
+  "src": "media/img/sci.animals.body-plans.L5/expl.16.0.webp",
+  "drawn": true,
+  "ar": 1.196,
+  "crop": [
+   0.07,
+   0.02,
+   0.84,
+   0.9367
+  ]
+ },
+ "expl.17": {
+  "src": "media/img/sci.animals.body-plans.L5/expl.17.webp",
+  "drawn": true,
+  "ar": 1.549,
+  "crop": [
+   0.0412,
+   0.05,
+   0.9412,
+   0.81
+  ]
+ },
+ "expl.18": {
+  "src": "media/img/sci.animals.body-plans.L5/expl.18.webp",
+  "drawn": true,
+  "ar": 1.358,
+  "crop": [
+   0.0325,
+   0.08,
+   0.935,
+   0.9183
+  ]
+ },
+ "expl.19": {
+  "src": "media/img/sci.animals.body-plans.L5/expl.19.webp",
+  "drawn": true,
+  "ar": 1.156,
+  "crop": [
+   0.105,
    0.0,
-   0.0,
-   0.8425,
-   0.82
+   0.8438,
+   0.9733
+  ]
+ },
+ "expl.19.0": {
+  "src": "media/img/sci.animals.body-plans.L5/expl.19.0.webp",
+  "drawn": true,
+  "ar": 1.647,
+  "crop": [
+   0.0838,
+   0.1467,
+   0.9162,
+   0.7417
   ]
  },
  "expl.2": {
   "src": "media/img/sci.animals.body-plans.L5/expl.2.webp",
   "drawn": true,
-  "ar": 1.501
+  "ar": 1.51,
+  "crop": [
+   0.0088,
+   0.02,
+   0.9775,
+   0.8633
+  ]
+ },
+ "expl.2.0": {
+  "src": "media/img/sci.animals.body-plans.L5/expl.2.0.webp",
+  "drawn": true,
+  "ar": 1.387,
+  "crop": [
+   0.045,
+   0.02,
+   0.905,
+   0.87
+  ]
+ },
+ "expl.20": {
+  "src": "media/img/sci.animals.body-plans.L5/expl.20.webp",
+  "drawn": true,
+  "ar": 1.45,
+  "crop": [
+   0.0325,
+   0.0433,
+   0.935,
+   0.86
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.animals.body-plans.L5/expl.3.webp",
   "drawn": true,
-  "ar": 1.515,
+  "ar": 1.47,
   "crop": [
-   0.0512,
-   0.015,
-   0.9338,
-   0.925
+   0.0262,
+   0.055,
+   0.9738,
+   0.8833
+  ]
+ },
+ "expl.3.0": {
+  "src": "media/img/sci.animals.body-plans.L5/expl.3.0.webp",
+  "drawn": true,
+  "ar": 1.618,
+  "crop": [
+   0.005,
+   0.02,
+   0.995,
+   0.82
   ]
  },
  "expl.4": {
   "src": "media/img/sci.animals.body-plans.L5/expl.4.webp",
   "drawn": true,
-  "ar": 1.552,
+  "ar": 1.461,
   "crop": [
-   0.04,
-   0.0169,
-   0.96,
-   0.9287
+   0.045,
+   0.02,
+   0.935,
+   0.8533
   ]
  },
  "expl.5": {
   "src": "media/img/sci.animals.body-plans.L5/expl.5.webp",
   "drawn": true,
-  "ar": 1.333
+  "ar": 1.292,
+  "crop": [
+   0.0688,
+   0.0167,
+   0.93,
+   0.96
+  ]
+ },
+ "expl.5.0": {
+  "src": "media/img/sci.animals.body-plans.L5/expl.5.0.webp",
+  "drawn": true,
+  "ar": 1.607,
+  "crop": [
+   0.0325,
+   0.02,
+   0.9362,
+   0.7767
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.animals.body-plans.L5/expl.6.webp",
   "drawn": true,
-  "ar": 1.294,
+  "ar": 1.463,
   "crop": [
-   0.0275,
-   0.0333,
-   0.9238,
-   0.9517
+   0.04,
+   0.02,
+   0.9288,
+   0.8467
+  ]
+ },
+ "expl.6.0": {
+  "src": "media/img/sci.animals.body-plans.L5/expl.6.0.webp",
+  "drawn": true,
+  "ar": 1.418,
+  "crop": [
+   0.105,
+   0.135,
+   0.8138,
+   0.765
   ]
  },
  "expl.7": {
   "src": "media/img/sci.animals.body-plans.L5/expl.7.webp",
   "drawn": true,
-  "ar": 1.032,
+  "ar": 1.333
+ },
+ "expl.7.0": {
+  "src": "media/img/sci.animals.body-plans.L5/expl.7.0.webp",
+  "drawn": true,
+  "ar": 1.406,
   "crop": [
-   0.1625,
-   0.0333,
-   0.7312,
-   0.945
+   0.0562,
+   0.1267,
+   0.8825,
+   0.8367
   ]
  },
  "expl.8": {
   "src": "media/img/sci.animals.body-plans.L5/expl.8.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.556,
+  "drawn": true,
+  "ar": 1.463,
   "crop": [
-   0.0,
-   0.1036,
-   1.0,
-   0.856
+   0.0612,
+   0.1283,
+   0.9,
+   0.82
+  ]
+ },
+ "expl.8.0": {
+  "src": "media/img/sci.animals.body-plans.L5/expl.8.0.webp",
+  "drawn": true,
+  "ar": 1.521,
+  "crop": [
+   0.0575,
+   0.02,
+   0.8975,
+   0.7867
   ]
  },
  "expl.9": {
   "src": "media/img/sci.animals.body-plans.L5/expl.9.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.334
+  "drawn": true,
+  "ar": 1.281,
+  "crop": [
+   0.0438,
+   0.0533,
+   0.8838,
+   0.92
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.animals.body-plans.L5/flow.a1.webp",
@@ -185,8 +400,18 @@
   "drawn": true,
   "ar": 1.333
  },
+ "flow.e1": {
+  "src": "media/img/sci.animals.body-plans.L5/flow.e1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "flow.e2": {
   "src": "media/img/sci.animals.body-plans.L5/flow.e2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "flow.g1": {
+  "src": "media/img/sci.animals.body-plans.L5/flow.g1.webp",
   "drawn": true,
   "ar": 1.333
  },
@@ -195,25 +420,189 @@
   "drawn": true,
   "ar": 1.333
  },
+ "hook": {
+  "src": "media/img/sci.animals.body-plans.L5/hook.webp",
+  "drawn": true,
+  "ar": 1.534,
+  "crop": [
+   0.045,
+   0.1467,
+   0.8725,
+   0.7583
+  ]
+ },
  "intro": {
   "src": "media/img/sci.animals.body-plans.L5/intro.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.333
+  "drawn": true,
+  "ar": 1.576,
+  "crop": [
+   0.0238,
+   0.02,
+   0.9575,
+   0.81
+  ]
  },
  "roots.0": {
   "src": "media/img/sci.animals.body-plans.L5/roots.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a1.0": {
+  "src": "media/img/sci.animals.body-plans.L5/setup.a1.0.webp",
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.1112,
+   0.21,
+   0.8125,
+   0.7733
+  ]
+ },
+ "setup.a1.1": {
+  "src": "media/img/sci.animals.body-plans.L5/setup.a1.1.webp",
+  "drawn": true,
+  "ar": 1.749,
+  "crop": [
+   0.0,
+   0.1217,
+   0.8988,
+   0.685
+  ]
+ },
+ "setup.a1.2": {
+  "src": "media/img/sci.animals.body-plans.L5/setup.a1.2.webp",
+  "drawn": true,
+  "ar": 1.29,
+  "crop": [
+   0.1138,
+   0.1267,
+   0.8288,
+   0.8567
+  ]
+ },
+ "setup.a2.0": {
+  "src": "media/img/sci.animals.body-plans.L5/setup.a2.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a2.1": {
+  "src": "media/img/sci.animals.body-plans.L5/setup.a2.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a2.2": {
+  "src": "media/img/sci.animals.body-plans.L5/setup.a2.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a3.0": {
+  "src": "media/img/sci.animals.body-plans.L5/setup.a3.0.webp",
+  "drawn": true,
+  "ar": 1.558,
+  "crop": [
+   0.02,
+   0.1267,
+   0.96,
+   0.8217
+  ]
+ },
+ "setup.a3.1": {
+  "src": "media/img/sci.animals.body-plans.L5/setup.a3.1.webp",
+  "drawn": true,
+  "ar": 1.811,
+  "crop": [
+   0.0075,
+   0.16,
+   0.9325,
+   0.6867
+  ]
+ },
+ "setup.a3.2": {
+  "src": "media/img/sci.animals.body-plans.L5/setup.a3.2.webp",
+  "drawn": true,
+  "ar": 1.298,
+  "crop": [
+   0.2288,
+   0.3083,
+   0.55,
+   0.565
+  ]
+ },
+ "setup.a4.0": {
+  "src": "media/img/sci.animals.body-plans.L5/setup.a4.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a4.1": {
+  "src": "media/img/sci.animals.body-plans.L5/setup.a4.1.webp",
+  "drawn": true,
+  "ar": 1.324,
+  "crop": [
+   0.1038,
+   0.0433,
+   0.8175,
+   0.8233
+  ]
+ },
+ "setup.a4.2": {
+  "src": "media/img/sci.animals.body-plans.L5/setup.a4.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a5.0": {
+  "src": "media/img/sci.animals.body-plans.L5/setup.a5.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a5.1": {
+  "src": "media/img/sci.animals.body-plans.L5/setup.a5.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a5.2": {
+  "src": "media/img/sci.animals.body-plans.L5/setup.a5.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a6.0": {
+  "src": "media/img/sci.animals.body-plans.L5/setup.a6.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a6.1": {
+  "src": "media/img/sci.animals.body-plans.L5/setup.a6.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.c1.0": {
+  "src": "media/img/sci.animals.body-plans.L5/setup.c1.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.c1.1": {
+  "src": "media/img/sci.animals.body-plans.L5/setup.c1.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.c1.2": {
+  "src": "media/img/sci.animals.body-plans.L5/setup.c1.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.c1.3": {
+  "src": "media/img/sci.animals.body-plans.L5/setup.c1.3.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.e1.0": {
   "src": "media/img/sci.animals.body-plans.L5/setup.e1.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.1": {
   "src": "media/img/sci.animals.body-plans.L5/setup.e1.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.2": {
   "src": "media/img/sci.animals.body-plans.L5/setup.e1.2.webp",
@@ -222,28 +611,49 @@
  },
  "setup.e1.3": {
   "src": "media/img/sci.animals.body-plans.L5/setup.e1.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.501,
+  "drawn": true,
+  "ar": 0.98,
   "crop": [
-   0.0058,
-   0.1176,
-   0.9942,
-   0.8824
+   0.0462,
+   0.0433,
+   0.6587,
+   0.8967
   ]
+ },
+ "setup.e1.4": {
+  "src": "media/img/sci.animals.body-plans.L5/setup.e1.4.webp",
+  "drawn": true,
+  "ar": 1.46,
+  "crop": [
+   0.0538,
+   0.2033,
+   0.8725,
+   0.7967
+  ]
+ },
+ "setup.e1.5": {
+  "src": "media/img/sci.animals.body-plans.L5/setup.e1.5.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e2.0": {
   "src": "media/img/sci.animals.body-plans.L5/setup.e2.0.webp",
   "drawn": true,
-  "ar": 1.364,
+  "ar": 1.348,
   "crop": [
-   0.0575,
-   0.2533,
-   0.6975,
-   0.6817
+   0.0462,
+   0.0133,
+   0.935,
+   0.925
   ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.animals.body-plans.L5/setup.e2.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.e2.2": {
+  "src": "media/img/sci.animals.body-plans.L5/setup.e2.2.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.496,
   "crop": [
@@ -253,26 +663,93 @@
    0.8824
   ]
  },
- "setup.e2.2": {
-  "src": "media/img/sci.animals.body-plans.L5/setup.e2.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.438,
-  "crop": [
-   0.0,
-   0.1176,
-   0.952,
-   0.8824
-  ]
- },
  "setup.e2.3": {
   "src": "media/img/sci.animals.body-plans.L5/setup.e2.3.webp",
   "drawn": true,
-  "ar": 1.566,
+  "ar": 1.086,
   "crop": [
-   0.0575,
-   0.0333,
-   0.875,
-   0.745
+   0.225,
+   0.015,
+   0.7125,
+   0.875
+  ]
+ },
+ "setup.e2.4": {
+  "src": "media/img/sci.animals.body-plans.L5/setup.e2.4.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.e2.5": {
+  "src": "media/img/sci.animals.body-plans.L5/setup.e2.5.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.g1.0": {
+  "src": "media/img/sci.animals.body-plans.L5/setup.g1.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.g1.1": {
+  "src": "media/img/sci.animals.body-plans.L5/setup.g1.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.g1.2": {
+  "src": "media/img/sci.animals.body-plans.L5/setup.g1.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.g1.3": {
+  "src": "media/img/sci.animals.body-plans.L5/setup.g1.3.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.p1.0": {
+  "src": "media/img/sci.animals.body-plans.L5/setup.p1.0.webp",
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
+ },
+ "setup.p1.1": {
+  "src": "media/img/sci.animals.body-plans.L5/setup.p1.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.p1.2": {
+  "src": "media/img/sci.animals.body-plans.L5/setup.p1.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.p1.3": {
+  "src": "media/img/sci.animals.body-plans.L5/setup.p1.3.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.0": {
+  "src": "media/img/sci.animals.body-plans.L5/spot.0.webp",
+  "drawn": true,
+  "ar": 1.002,
+  "crop": [
+   0.1388,
+   0.0833,
+   0.6612,
+   0.88
+  ]
+ },
+ "spot.1": {
+  "src": "media/img/sci.animals.body-plans.L5/spot.1.webp",
+  "drawn": true,
+  "ar": 1.523,
+  "crop": [
+   0.0312,
+   0.1,
+   0.9288,
+   0.8133
   ]
  },
  "spot.2": {
@@ -297,8 +774,8 @@
  },
  "story.3": {
   "src": "media/img/sci.animals.body-plans.L5/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true,
+  "ar": 1.333
  },
  "story.4": {
   "src": "media/img/sci.animals.body-plans.L5/story.4.webp",
@@ -307,8 +784,8 @@
  },
  "story.5": {
   "src": "media/img/sci.animals.body-plans.L5/story.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true,
+  "ar": 1.333
  },
  "summary": {
   "src": "media/img/sci.animals.body-plans.L5/summary.webp",
@@ -317,41 +794,35 @@
  },
  "term.0": {
   "src": "media/img/sci.animals.body-plans.L5/term.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.494,
-  "crop": [
-   0.0825,
-   0.1816,
-   0.9175,
-   0.8184
-  ]
+  "drawn": true,
+  "ar": 1.333
  },
  "term.1": {
   "src": "media/img/sci.animals.body-plans.L5/term.1.webp",
   "drawn": true,
-  "ar": 1.38,
+  "ar": 1.506,
   "crop": [
-   0.0688,
-   0.0917,
-   0.8625,
-   0.8333
+   0.0575,
+   0.0567,
+   0.885,
+   0.7833
   ]
  },
  "term.10": {
   "src": "media/img/sci.animals.body-plans.L5/term.10.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true,
+  "ar": 1.258,
+  "crop": [
+   0.0213,
+   0.0117,
+   0.9138,
+   0.9683
+  ]
  },
  "term.11": {
   "src": "media/img/sci.animals.body-plans.L5/term.11.webp",
   "drawn": true,
-  "ar": 1.198,
-  "crop": [
-   0.025,
-   0.0467,
-   0.7925,
-   0.8817
-  ]
+  "ar": 1.333
  },
  "term.12": {
   "src": "media/img/sci.animals.body-plans.L5/term.12.webp",
@@ -360,8 +831,14 @@
  },
  "term.13": {
   "src": "media/img/sci.animals.body-plans.L5/term.13.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true,
+  "ar": 1.423,
+  "crop": [
+   0.0125,
+   0.0467,
+   0.9425,
+   0.8833
+  ]
  },
  "term.14": {
   "src": "media/img/sci.animals.body-plans.L5/term.14.webp",
@@ -385,8 +862,14 @@
  },
  "term.18": {
   "src": "media/img/sci.animals.body-plans.L5/term.18.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true,
+  "ar": 1.152,
+  "crop": [
+   0.1062,
+   0.02,
+   0.8438,
+   0.9767
+  ]
  },
  "term.2": {
   "src": "media/img/sci.animals.body-plans.L5/term.2.webp",
@@ -402,12 +885,12 @@
  "term.3": {
   "src": "media/img/sci.animals.body-plans.L5/term.3.webp",
   "drawn": true,
-  "ar": 1.141,
+  "ar": 1.387,
   "crop": [
-   0.1075,
-   0.0333,
-   0.8088,
-   0.945
+   0.045,
+   0.02,
+   0.905,
+   0.87
   ]
  },
  "term.4": {
@@ -461,7 +944,13 @@
  },
  "term.9": {
   "src": "media/img/sci.animals.body-plans.L5/term.9.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true,
+  "ar": 1.448,
+  "crop": [
+   0.0,
+   0.085,
+   0.9775,
+   0.9
+  ]
  }
 }

@@ -1,703 +1,868 @@
 # Branching keys: finding a living being's name with yes-or-no questions
 `sci.classification.keys-and-kingdoms.L4`
 
-**Summary.** A stranger hands you one small seed from a kitchen jar. How could you find the seed's name without asking anyone? In this lesson you build a branching key, a chain of yes-or-no questions that ends at a name. You test the key on a person who has never seen it, and find which questions fail. Then you follow keys outwards, to the big kingdoms of life, to healers in Kerala, to bird apps and DNA, and to where scientists cannot agree.
+**Summary.** Someone gives you one small seed from a kitchen jar. Could you find out which seed you are holding, without asking anybody and without already knowing? You can, if somebody has written a key for you: a chain of yes-or-no questions that ends at a name. In this lesson you build one for eight kitchen seeds and give it to a person who has never seen it, and you find out which of your questions work and which don't. Then we use keys on the biggest groups of life, and we look at other ways people find a name: by long practice, with a phone app and by reading DNA.
 
-**Intro.** *Think of any animal, and do not say who. A grown-up or a friend may ask you only questions that you can answer with yes or no. Count how many questions they need to find your animal.* Most people find the animal in fewer than twenty questions. Each answer throws out a large part of everything the animal could have been. Scientists use the same trick to find the name of a plant, an insect or a bacterium they have never met. They write the questions down in order, so that anyone can follow them. The written chain of questions is called a branching key. Today you will build one for eight kitchen seeds, and then try to break it.
+**Intro.** *Think of any animal, and don't tell your friend who you have chosen. Your friend may only ask questions that you can answer with yes or no, like "Does this animal have four legs?", and has to find the animal from your answers. Now imagine writing questions like these on paper, in order, for eight kinds of kitchen seeds. You give the paper and one seed to a person who doesn't know the seeds. They read every question carefully and answer it honestly, and still they may end up at the name of a different seed. What could go wrong, and why?* If you choose the questions well, you can find most animals in fewer than twenty questions, because every answer throws out a big part of all the animals it could have been. Scientists do the same when they meet a plant, an insect or a bird they don't know. They write the questions down in order, so that anybody can follow them, and this written chain of questions is called a branching key. You will build one for eight kitchen seeds and then try to make it fail.
+
+**The big question, asked again at the end.** A person follows your written yes-or-no questions carefully to find a seed's name. What could still take them to the wrong seed's name, and why?
+
+**The idea a true answer holds (only IAm sees this).** The question itself can be the problem. "Is the seed small?" gets a yes from one person and a no from another, so they go down different branches, and then the right name can't be reached any more. Questions that count, compare or ask about a clear shape get the same answer from everybody. A seed that was never put in the key also ends at some other seed's name. So at the end we compare the seed with a picture or a full description.
 
 ## Learning outcomes
 0. I can say what a branching key is: a chain of yes-or-no questions that ends at a name.
 1. I can build a branching key for eight things and count the questions it needs.
 2. I can tell a good key question from a poor one, and say why two people must give the same answer.
-3. I can explain why a key works only for the group it was built for.
+3. I can explain why a key works only for the group it was built for, and why every result needs a check.
 4. I can explain why a key finds a name but does not show who is related to whom.
-5. I can name the big kingdoms of life and ask a first question that separates them.
-6. I can describe three other ways people identify living beings: by long practice, by a computer and by DNA.
+5. I can name the three kingdoms we see around us, plants, animals and fungi, and ask a first question that separates them.
+6. I can describe three other ways people identify living beings: by long practice, with a computer program and by DNA.
 7. I can say why scientists do not agree on one meaning of the word species.
 
 ## Terms
-- **Identify**: To find out which known kind a living being belongs to, and so find the name of that kind. *e.g.* A farmer in Thanjavur finds a caterpillar on her paddy and works out which kind of caterpillar she is before deciding what to do.
-- **Feature**: One thing about a being that you can look at, count or measure, such as the number of petals. *e.g.* A leaf has a feature you can count: the number of small leaflets on one stalk.
-- **Branching key**: A chain of yes-or-no questions. Each answer leads to the next question or to a name. *e.g.* A key for four seeds asks if the seed is bigger than a peppercorn, and then one more question on each side.
-- **Dichotomous**: A word that means cut in two. A dichotomous key has two answers at every question. *e.g.* Yes or no, bigger or smaller, has teeth or smooth: each question in the key has two ways to go.
-- **Balanced key**: A key where each question splits a group into two parts of about the same size. *e.g.* With 8 seeds, a balanced key splits them 4 and 4, then 2 and 2, so every seed is named after 3 answers.
-- **Field guide**: A book that helps you name living beings you meet outdoors, with pictures and short descriptions. *e.g.* A bird watcher carries a field guide in her bag and checks a bird's size and colour against the pictures in the book.
-- **Specimen**: One real example of a living being, kept or pressed so that people can study it. *e.g.* A pressed leaf stuck on a sheet of paper is a specimen of that plant.
-- **Herbarium**: A library of pressed and dried plants, each stuck on a sheet with a name, a place and a date. *e.g.* A scientist in a herbarium opens a drawer and finds a leaf pressed more than a hundred years ago.
-- **Kingdom**: One of the largest groups into which scientists sort living beings, such as animals, plants and fungi. *e.g.* A mango tree belongs to the plant kingdom and a house crow belongs to the animal kingdom.
-- **Domain**: One of the three very largest groups of life that some scientists place above the kingdoms: bacteria, archaea and the beings whose cells have a nucleus. *e.g.* Mushrooms, mango trees and house crows all belong to the same domain, and bacteria in curd belong to another.
-- **Plant**: A living being who makes her own food from sunlight, air and water, and usually stays in one place. *e.g.* A peepal tree makes food in her leaves from sunlight.
-- **Animal**: A living being who gets food by eating other living beings and digests it inside the body. People are animals too. *e.g.* A cow eats grass, a crow eats scraps, and you eat your meals: all animals.
-- **Fungus**: A living being who grows as fine threads and soaks up food from what she grows on. The plural is fungi. *e.g.* Bread mould grows threads across old bread and soaks up food from the bread.
-- **Microbe**: A living being too small to see without a microscope. *e.g.* One spoon of curd holds millions of microbes.
-- **Bacteria**: Microbes that are a single cell. One of them is called a bacterium. *e.g.* Bacteria in warm milk turn the milk into curd overnight.
-- **Microscope**: A tool with lenses that makes tiny things look much bigger. *e.g.* Under a microscope, a drop of pond water shows many moving microbes.
-- **Scientific name**: A two-part name for one kind of living being, written the same way in every country. *e.g.* The scientific name of the mango tree is Mangifera indica.
-- **Genus**: A small group of close relatives. It is the first part of a scientific name. *e.g.* Mangifera is the genus of mango trees.
-- **Species**: One kind of living being. Scientists have several working meanings of the word and do not all agree. *e.g.* The house crow, Corvus splendens, is one species.
+- **Identify**: To find out which known kind a living being belongs to, and so find the name. *e.g.* A farmer in Thanjavur finds a caterpillar on her paddy and works out which kind this is before she decides what to do.
+- **Feature**: One thing about a living being that you can look at, count or measure, such as how many petals a flower has. *e.g.* How many small leaflets are on one leaf stalk? That's a feature, and you can count it.
+- **Branching key**: A chain of yes-or-no questions. Each answer takes you to the next question or to a name. *e.g.* A key for four seeds first asks if the seed is thicker than a peppercorn, and then asks one more question on each side.
+- **Dichotomous**: Cut in two. A dichotomous key has two possible answers at every question (say: dye-KOT-o-mus). *e.g.* Yes or no, bigger or smaller, with teeth or smooth: at each question there are two ways to go.
+- **Balanced key**: A key where each question splits a group into two parts of about the same size. *e.g.* With 8 seeds, a balanced key splits them into 4 and 4, then into 2 and 2, and then every seed is alone.
+- **Field guide**: A book that helps you find the names of living beings you meet outdoors, with pictures and short descriptions. *e.g.* Someone who watches birds carries a field guide in her bag and compares the bird's size and colours with the pictures.
+- **Specimen**: One real example of a living being, or a part of one, kept so that people can study it. *e.g.* A leaf that was pressed, dried and stuck on paper is a specimen of that plant.
+- **Herbarium**: A library of pressed and dried plants. Each one is on a sheet with the name, the place and the date. *e.g.* A scientist opens a drawer in a herbarium and finds a leaf that somebody pressed more than a hundred years ago.
+- **Kingdom**: One of the largest groups into which scientists sort living beings, such as animals, plants and fungi. *e.g.* A mango tree belongs to the plant kingdom, and a house crow belongs to the animal kingdom.
+- **Domain**: A group even larger than a kingdom. Many scientists sort all life into three: bacteria, archaea, and all beings whose cells have a nucleus (the part that holds the DNA). *e.g.* Mushrooms, mango trees and house crows are all in one domain, and the bacteria in curd are in another.
+- **Plant**: A living being who makes food from light, air and water, and usually stays in one place. *e.g.* A peepal tree makes her food in the leaves, using sunlight.
+- **Animal**: A living being who eats other living beings, or parts of them, and digests the food inside the body. Humans are animals too. *e.g.* A cow eats grass, a crow eats leftovers and you eat your meals, so all three of you are animals.
+- **Fungus**: A living being who lets out juices that break food down, and then soaks the food up. Most fungi grow as fine threads. More than one fungus: fungi. *e.g.* Bread mould grows threads through old bread and soaks up food from the bread.
+- **Microbe**: A living being too small to see without a microscope. *e.g.* One spoon of curd has many crores of microbes.
+- **Bacteria**: Microbes that are each just one single cell, without a nucleus. One of them is called a bacterium. *e.g.* Bacteria in warm milk turn the milk into curd overnight.
+- **Microscope**: A tool with lenses that makes tiny things look much bigger. *e.g.* Under a microscope you can see microbes moving in a drop of pond water.
+- **Scientific name**: A name with two parts for one kind of living being, written in the same way in every country. *e.g.* The scientific name of the mango tree is Mangifera indica.
+- **Genus**: A small group of close relatives. The genus is the first part of a scientific name. *e.g.* Mangifera is the genus of the mango tree and some of her closest relatives.
+- **Species**: One kind of living being. Scientists work with several meanings of this word and don't all agree. *e.g.* The house crow, Corvus splendens, is one species.
 - **Local name**: The name that people in one place use for a kind of living being. *e.g.* The mango tree is maa in Tamil, maavu in Kannada and aam in Hindi.
-- **Sense**: A way a living being picks up news about the world, such as touch, smell, sight or hearing. *e.g.* A seller feels a stem between finger and thumb to learn what it is.
-- **Gravity**: The pull that draws things towards the Earth. Science has working descriptions of gravity, and what gravity is at its deepest is still being studied. *e.g.* A seedling's root grows downwards because she senses which way gravity pulls.
-- **Physician**: A healer who knows medicine and how to treat illness. *e.g.* Itty Achudan was a physician of Malabar who knew the plants used in healing.
-- **Recognition**: Naming something at once from its whole look, sound, smell or feel, without checking features one by one. *e.g.* You know a friend walking ahead of you by the way she walks.
-- **Multi-access key**: A key where you can enter features in any order, so you are never stuck on one question. *e.g.* A computer key lets you type 'leaf with teeth' first, and crosses out every kind that does not fit.
-- **App**: A program on a phone or computer. *e.g.* A bird app on a phone suggests a name from a photo.
-- **Molecule**: An extremely small piece of a substance, far too small to see even with a school microscope. DNA is one very long molecule. *e.g.* A spoonful of sugar in tea holds more sugar molecules than there are grains of sand on a beach.
-- **DNA**: A very long molecule in every cell that carries instructions passed from parents to young. *e.g.* A feather from a crow holds cells with the crow's DNA.
-- **Cell**: The smallest living part of a body. Some beings are a single cell and some are made of billions. *e.g.* A drop of curd has bacteria, each of them one cell.
-- **Gene**: One stretch of DNA that holds one instruction. *e.g.* A gene in a mango tree holds an instruction for making one part of the cell's machinery.
-- **DNA barcode**: One short, agreed stretch of DNA that differs from kind to kind, read to find a name. *e.g.* A scientist reads the barcode of a fish fillet to check which kind of fish was sold.
-- **Laboratory**: A room with tools for careful tests and measuring. *e.g.* A hospital laboratory identifies the bacteria in a sample.
-- **Gram stain**: A colour test that makes some bacteria look purple and others pink, because of their outer walls. *e.g.* A laboratory stains bacteria and looks under a microscope to see if they turn purple or pink.
-- **Decision tree**: A branching chain of questions used to reach a decision. It has the same shape as a key. *e.g.* A phone repair guide asks if the screen lights up, then if the phone charges.
-- **Taxonomist**: A scientist who describes, names and sorts living beings. *e.g.* A taxonomist in a museum compares an unknown beetle with the beetles in the drawers.
-- **Ancestor**: A parent, a grandparent, and the parents before them, going back through many generations. *e.g.* All the crows alive today share ancestors who lived long ago.
-- **Family tree of life**: A drawing that shows which kinds share ancestors, worked out from evidence. *e.g.* In the family tree of life, a bat is closer kin to a mouse than to a butterfly.
-- **Lumper and splitter**: Nicknames for scientists who prefer a few broad species and those who prefer many narrow ones. *e.g.* A lumper counts two similar frogs as one species, and a splitter counts them as two.
+- **Sense**: A way in which a living being notices the world, such as touch, smell, sight or hearing. *e.g.* A woman who sells greens feels a stem between finger and thumb to find out which plant this is. She is using touch.
+- **Gravity**: The pull that draws things towards the Earth. What gravity really is, deep down, is still being studied. *e.g.* A young plant's root grows downwards, because the root can sense which way gravity pulls.
+- **Physician**: A healer who knows medicine and treats people who are ill. *e.g.* Itty Achudan was a physician of Malabar who knew the plants used for healing.
+- **Recognition**: Naming someone or something at once from the whole look, sound, smell or feel, without checking the features one by one. *e.g.* Your friend is walking far ahead of you, and you know at once who is there, just from the walk.
+- **Multi-access key**: A key where you can enter the features in any order, so you don't get stuck at a question you can't answer. *e.g.* You choose "leaf with teeth" first, and the computer takes out every plant that doesn't fit.
+- **App**: A program on a phone or a computer. *e.g.* A bird app on a phone suggests a name from a photo.
+- **Molecule**: An extremely small piece of a substance, far too small to see even with a school microscope. DNA is one very long molecule. *e.g.* In one spoon of sugar there are more sugar molecules than there are grains of sand on a beach.
+- **DNA**: A very long molecule inside cells that carries the instructions parents pass to their young. *e.g.* There are cells at the base of a crow's feather, and in them is the crow's DNA.
+- **Cell**: The smallest living part of a body. Some beings are just one cell, and your body has many lakh crore. *e.g.* Each bacterium in a drop of curd is one cell.
+- **Gene**: One stretch of DNA that holds one instruction. *e.g.* One gene in a mango tree can hold the instruction for making one small part that the cell needs.
+- **DNA barcode**: One short, agreed stretch of DNA that is different in different kinds, so scientists can read it to find a name. *e.g.* A scientist reads the barcode of a piece of fish to check which kind of fish was sold.
+- **Laboratory**: A room with tools for careful tests and measuring. *e.g.* A hospital laboratory finds out which bacteria are in a sample.
+- **Gram stain**: A test with two dyes. Some bacteria keep the purple dye, and the others become pink, because their outer walls are different. *e.g.* In a laboratory, somebody dyes the bacteria and looks through a microscope to see if they are purple or pink.
+- **Decision tree**: A branching chain of questions that ends at something to do. It has the same shape as a key. *e.g.* A phone repair guide first asks if the screen lights up, and then if the phone charges.
+- **Taxonomist**: A scientist who describes, names and sorts living beings. *e.g.* In a museum, a taxonomist compares an unknown beetle with the beetles in the drawers.
+- **Ancestor**: A parent, a grandparent, and all the parents before them, going back a very long time. *e.g.* All the crows alive today share ancestors who lived long ago.
+- **Family tree of life**: A drawing that shows which kinds share ancestors, worked out from evidence. *e.g.* In the family tree of life, a bat is a closer relative of a mouse than of a butterfly.
+- **Lumper and splitter**: Nicknames for two sorts of scientists. Lumpers like a few big species, and splitters like many small ones. *e.g.* Two frogs look nearly the same. A lumper counts one species and a splitter counts two.
 
 ## Explanations
 ### To identify a living being is to find the name people have already given to that kind · *defined*
 **Definition:** To identify means to find out which known kind a living being belongs to, and so to find the name of that kind.
 
-A green bird lands on the window grille. You want to know who the bird is. You are not making a new group. You are asking which of the kinds that people already know this bird belongs to. That job is called identifying. Sorting is a different job, where you decide what the groups should be. Identifying comes after sorting. Somebody has already described the rose-ringed parakeet and given the kind a name. Now you match the bird in front of you to that description. A name matters because it opens every book, every elder's memory and every website about that kind.
-- e.g. A doctor identifies which bacteria are making a child ill, so that the right medicine can be chosen.
-- e.g. A farmer in Thanjavur identifies a caterpillar on her paddy before deciding what to do.
-- e.g. A forest guard in Periyar identifies a footprint as a sloth bear's and not a wild pig's.
+Imagine a green bird with a red beak sitting on your window grille, and you want to know who this bird is. Somebody has met this kind of bird before you. They looked carefully, wrote down what these birds look like, and gave the kind a name. So your job is only to find out which of the kinds people already know fits the bird in front of you. This is called identifying.
+
+You look at one thing at a time. Green body, yes. Red curved beak, yes. A long thin tail, yes, and a pink and black ring around the neck (only the grown-up males have this ring). All of it fits the rose-ringed parakeet, so that is the name.
+
+But isn't this the same as sorting? Not quite. When you sort a heap of seeds into bowls, there are no groups yet and you decide what the groups will be. When you identify, the groups are already there, and you find out which one this seed or this bird belongs to.
+
+And why do we need the name at all? Because with the name you can look in a book, ask your grandmother or search on a phone, and find what other people have learned about this kind of bird.
+- e.g. A doctor identifies which bacteria are making a child ill, so that she can choose a medicine that works on them.
+- e.g. A farmer in Thanjavur finds a caterpillar on her paddy. Before she decides what to do, she identifies the caterpillar, because only some kinds eat paddy leaves.
+- e.g. A forest guard in Periyar sees a footprint and identifies it as a sloth bear's, not a wild pig's.
 ### A branching key is a chain of yes-or-no questions, and each answer chooses a branch · *defined*
-**Definition:** A branching key is a set of questions with two possible answers each. Every answer leads to the next question or to a name. Scientists also call it a dichotomous key. Dichotomous means cut in two.
+**Definition:** A branching key is a set of questions with two possible answers each. Every answer takes you to the next question or to a name.
 
-Put four kitchen seeds in a bowl: rajma, chana, mustard and jeera. Ask the first question. Is the seed bigger than a peppercorn? Rajma and chana go to the yes side. Mustard and jeera go to the no side. Now each side needs one more question. On the yes side, ask if the seed is shaped like a kidney. Yes is rajma, and no is chana. On the no side, ask if the seed is round like a ball. Yes is mustard, and no is jeera. Drawn on paper, the questions look like a branch that keeps dividing in two. A stranger can start at the top with one seed and follow the answers down to a name.
-- e.g. A key to the trees of a school ground may begin: Does one leaf stalk carry many small leaflets? Yes leads to neem, tamarind and gulmohar. No leads to mango, peepal and jackfruit.
-- e.g. A printed key in a field guide is often written as numbered pairs of lines. Each line ends with a name or with the number of the next pair.
+Say you have four kitchen seeds in front of you: rajma, chana, mustard and jeera. You know them. But your cousin, who has never cooked, doesn't. Can you write a few questions so that your cousin finds each name without you?
+
+Start with a question that sends some seeds one way and the rest the other way. "Is the seed thicker than a peppercorn?" Rajma and chana are thicker, so they go to the yes side. Mustard and jeera are thinner, so they go to the no side.
+
+Now we have two small groups, and each needs one more question. On the yes side, ask "Does the seed have a small pointed tip, like a beak?" A chana has one and a rajma doesn't. On the no side, ask "Is the seed round like a ball?" Mustard is round, and jeera is long and thin. Every seed is alone now, so we write the names.
+
+Look at the whole drawing. The questions divide into two, and then into two again, like the branches of a tree drawn upside down. That's why we call it a branching key. Your cousin starts at the top with one seed, answers, follows the arrow for that answer, and goes on until the arrow ends at a name. Scientists also say dichotomous key (say: dye-KOT-o-mus), and dichotomous means cut in two.
+- e.g. A key to the trees near a school may begin with "Does one leaf stalk carry many small leaflets?" Yes takes you towards neem, tamarind and gulmohar, and no takes you towards mango, peepal and jackfruit.
+- e.g. In a printed book there is often no space for a drawing, so a key is written as numbered pairs of lines. Each line ends with a name, or with the number of the next pair to read.
 ### A good key question gets the same answer from any two people · *defined*
-**Definition:** A good key question asks about a feature that anyone can check, and that different people will answer in the same way.
+**Definition:** A good key question asks about a feature that anyone can check, so different people answer it in the same way. A feature is one thing about a being that you can look at, count or measure.
 
-In the Stranger Test you may have written: Is the seed small? One person says yes for moong. Another says no. They go down different branches, and one of them reaches a wrong name. The seed did not change. The question was the problem, because small means different sizes to different people. Now compare the seed with something both people have. Is the seed smaller than a peppercorn? Both people can check, and both give the same answer. Good questions use a count, a comparison or a clear shape. Poor questions use words such as big, pretty, dark or rough, which depend on who is looking.
-- e.g. Poor: Does the leaf feel rough? Better: Does the leaf edge have teeth like a saw?
+Hold up one green moong and ask two people, "Is this seed small?" One says yes, because she is thinking of a rajma. The other says no, because he is thinking of a mustard seed. Who is wrong? Nobody. They only have different sizes in their heads when they hear the word small.
+
+In a key this is a real problem. The one who said yes follows the yes arrow and the one who said no follows the no arrow, so the same seed gets two different names. The seed didn't change, so it's the question we have to change.
+
+How? Give both people the same thing to compare with. "Is the seed smaller than a chana?" Now they can put the moong next to a chana and look, and both will say yes.
+
+So the questions that work are the ones you can check: you count something, you compare with a real thing, or you ask about a clear shape. Words like big, small, pretty, dark and rough depend on who is looking, so they make poor questions.
+
+Even a comparison can fail when the two things are nearly the same size. A moong and a peppercorn are so close that people may argue again. Then choose something else to compare with, or another feature.
+- e.g. Poor: Does the leaf feel rough? Better: Does the leaf edge have teeth, like a saw?
 - e.g. Poor: Is the bird big? Better: Is the bird bigger than a crow?
 - e.g. Poor: Is the flower a nice colour? Better: Does the flower have five petals?
-- e.g. Scientists who write keys give lengths in millimetres, and they count parts such as legs, petals and wing veins.
-- **Key writers at herbaria, which are libraries of pressed plants:** They choose features that can be counted or measured on a dried plant, such as the number of petals. A feature that needs a living plant, such as smell, is left out, because the pressed plant has lost the smell.
-- **Healers and gatherers who identify plants in the forest:** Many of them use smell, taste, the feel of a crushed leaf and the colour of the sap. These features are real and quick, and two skilled people do agree on them. They are hard to write down for a stranger, so printed keys rarely use them.
-### Each yes-or-no answer cuts the possibilities in half, so few questions can separate many things · *defined*
-**Definition:** If each question splits a group into two equal halves, the number of things a key can separate doubles with every extra question.
+- e.g. Scientists give lengths in millimetres, and they count parts such as legs, petals and the veins in a wing.
+- **Scientists who write keys for pressed plants:** They choose features that can be counted or measured on a dry plant, such as the number of petals. They leave out smell, because a plant that was dried long ago has mostly lost it.
+- **Healers and gatherers who identify plants in the forest:** Many of them use the smell, the taste, the feel of a crushed leaf and the colour of the sap, and two skilled people do agree about these. But it is hard to write down a smell for someone who has never smelled it, so printed keys rarely use them. (Tasting is only for people who have learned this for years. Some plants are poisonous, so never taste a plant you don't know.)
+### A key always has one question fewer than the things it names · *defined*
+**Definition:** A correct branching key for any number of things has one yes-or-no question fewer than the number of things.
 
-One question separates 2 things. Two questions in a row separate 4 things. Three separate 8, and four separate 16. Each extra question doubles the count. Keep doubling, and ten questions in a row can separate 1,024 things. Twenty questions can separate 1,048,576 things, which is more than ten lakh. That is why the guessing game of twenty questions so often ends with the right animal. There is a second number to notice. Count all the question boxes in your whole key for eight seeds. You will find seven. A branching key for any number of things always has one question fewer than the things.
-- e.g. 8 seeds: each seed is reached in 3 answers, and the whole key holds 7 questions.
-- e.g. 16 trees in a park: 4 answers each, and 15 questions in the whole key.
-- e.g. About 1,350 kinds of birds have been recorded in India. Eleven well-chosen answers in a row would be enough to separate that many, because eleven doublings make 2,048.
-### A key that splits each group near the middle is shorter than a key that picks off one thing per question · *defined*
-**Definition:** A balanced key divides each group into two parts of about the same size. A lopsided key separates one thing at each step.
+How many questions do you need for eight seeds? Many people guess eight, one for each seed. Let's count. At the start all the seeds are together, so there is just one group and no question yet.
 
-Doubling works only when each question splits a group near the middle. Suppose your first question is: Is the seed rajma? That question removes one seed and leaves seven. The next removes one more. The last seed in such a key needs seven answers, not three. Both keys are correct, and both hold seven questions in all. The balanced key is quicker to use. The lopsided key has one good use. When one kind is very common, asking about that kind first saves time on most days.
-- e.g. For 1,024 things, a balanced key needs 10 answers. A key that picks off one thing at a time may need 1,023.
-- e.g. A key to city birds may start with: Is the bird a house crow? In many Indian towns that one question settles a large share of sightings.
+Now ask one question. The group splits, and one group has become two. Ask a second question inside one of them, and you have three groups. A third question gives you four. Every question takes one group and makes two out of it, so every question adds exactly one group.
+
+You want to stop when each seed is alone, which means eight groups with one seed in each. You began with one group, so you had to add seven more, and that takes seven questions.
+
+Does it matter which questions you choose, or in which order? For this count, no. Whatever questions you use, a correct key for eight seeds has seven question boxes and eight names. This is also a good way to check your own key. If the count doesn't come out right, look for a box where two seeds are still together, or a question that sent all the seeds the same way.
+- e.g. A key for 4 seeds has 3 questions.
+- e.g. A key for the 16 trees of a park has 15 questions.
+- e.g. If you add one more kind to a finished key, you need one more question.
+### Each yes-or-no answer can cut the possibilities in half, so a few answers can separate very many things · *defined*
+**Definition:** If every question splits its group into two equal halves, then each extra answer doubles the number of things a key can separate.
+
+The whole key for eight seeds has seven questions. But does your cousin have to answer all seven to find one seed? No, only the ones on the way to that seed. If every question splits its group in half, the eight become 4, then 2, then 1, and that takes only three answers.
+
+Now go the other way and count up. One answer can separate 2 things, two answers in a row 4 things, three answers 8 and four answers 16. Each extra answer doubles the number.
+
+Keep on doubling and it grows very fast. Ten answers in a row can separate 1,024 things. Twenty can separate 1,048,576, which is more than ten lakh. That's why your friend can so often find your secret animal in twenty questions, if each question throws out about half of the animals.
+- e.g. 8 seeds: 3 answers for each seed, and 7 questions in the whole key.
+- e.g. 16 trees in a park: 4 answers for each tree, and 15 questions in the whole key.
+- e.g. About 1,350 kinds of birds have been seen in India. Eleven answers in a row can separate 2,048 things, so eleven very well-chosen questions would be enough to find any one of these birds.
+### A key that splits each group near the middle is quicker than one that takes out one thing at a time · *defined*
+**Definition:** A balanced key divides each group into two parts of about the same size. A one-at-a-time key takes out one thing with each question.
+
+What if your first question is "Is this seed a rajma?" If yes, you're done with one answer. But if no, seven seeds are still left. Then you ask "Is this seed a chana?" and six are left. You go on like this, and the last two seeds need seven answers each.
+
+Compare it with a key that splits the eight seeds into 4 and 4, then into 2 and 2, and then into single seeds. We call it a balanced key, and there every seed needs only three answers. Both keys are correct, and both have seven questions in all. The difference is how many of them you have to answer before you reach a name.
+
+So is the one-at-a-time key useless? Not always. Suppose you count birds in a town where most of the birds you see are house crows. If you ask "Is this a house crow?" first, you finish most birds with one answer, so here this key saves you time.
+- e.g. For 1,024 things, a balanced key needs 10 answers. A key that takes out one thing at a time may need 1,023.
+- e.g. A nurse may ask first about the most common illness this month, for the same reason.
 ### One wrong answer early in a key leads to a wrong name, so every result needs a check · *defined*
-**Definition:** In a branching key a mistake at one question cannot be corrected lower down, because the right name is on a branch that was left behind.
+**Definition:** If you take a wrong branch in a key, no later question can put it right, because the right name is on the branch you left behind.
 
-A key is fast because each answer throws away half the possibilities. That is also the weak point of a key. Suppose you answer the first question wrongly. The right name is now on the side you left, and no later question can bring it back. So people who use keys follow two habits. First, at the end, they read a full description or look at a picture of the named kind, and compare every part. Second, if something does not fit, they walk back up to the last question they were unsure about and try the other branch.
-- e.g. A good field guide prints a picture and a paragraph beside each name, so the user can check the key's answer.
-- e.g. Some keys reach the same name by two different branches, for kinds where one question is often answered both ways.
+Your cousin has a chana and the key for four seeds. The first question is "Is the seed thicker than a peppercorn?" Your cousin is in a hurry, doesn't look properly and answers no. What happens now?
+
+The next question on that side is "Is the seed round like a ball?" A chana is nearly round, so the answer is yes, and the key says mustard. The name chana is on the other branch, and there is no way back to it from here. All the answers after the first one were given carefully, and still the name is wrong.
+
+A key is quick because each answer throws out a big part of the names. But that also means one wrong answer throws out the right name. So people who use keys do two things. At the end, they compare the seed with a picture or a full description of that name. Mustard seeds are tiny and dark, about 2 millimetres across, and this seed is big and pale, so it can't be mustard.
+
+Then they go back up the key to the last question they weren't sure about, and try the other answer.
+- e.g. A good field guide (a book for naming the living beings you meet outdoors) prints a picture and a description beside each name, so that you can check.
+- e.g. Some keys reach the same name by two different branches. The writer does this on purpose when a question is often answered both ways.
 ### A key works only for the group it was built for · *defined*
-**Definition:** A key can only lead to the names that were put into the key. Anything else will be given one of those names wrongly.
+**Definition:** A key can only lead to the names that were put into it. Anyone else who goes through the key gets one of those names, and the name is wrong.
 
-In the Stranger Test you added a ninth seed to your bowl. The key still gave an answer. The ninth seed followed the questions and stopped at a branch end that already held another seed's name. A key cannot say: I do not know this one. So every printed key states its limits on the first page. A key to the snakes of Kerala must not be used in Assam. A key to adult beetles must not be used on a grub. Before trusting a key, ask which place, which group and which stage of life the key was written for.
-- e.g. A key to eight kitchen seeds will call a peanut by the name of some other seed.
-- e.g. A key to the common butterflies of Bengaluru leaves out hundreds of kinds who live in the Western Ghats nearby.
-- e.g. When a scientist's specimen fits no branch well, that is sometimes the first sign of a kind nobody has described.
+Take the key for rajma, chana, mustard and jeera, and give it a peanut. Is the peanut thicker than a peppercorn? Yes. Does a peanut have a small pointed tip at one end? Yes, look closely. So the key says chana.
+
+Why didn't the key say "I don't know this one"? Because nobody wrote that in. Every branch of the key ends at one of four names, so whatever you put in at the top has to come out as one of those four. And there is no warning. The peanut gets a wrong name just as easily as the chana gets a right one.
+
+That's why a good printed key tells you on the first page whom it is for. A key to the snakes of Kerala should not be used on a snake in Assam, because other kinds of snakes live there, and mistaking a venomous snake for a harmless one is dangerous. (Nobody should go near a snake to try a key, anyway.) A key to grown-up beetles will not work on a grub, which is what we call a young beetle, because a grub looks nothing like the parents.
+
+A key can also become old. Scientists describe kinds that are new to science every year, and a key printed before that doesn't have them. So before you trust a key, ask which place, which group and which stage of life it was written for, and when.
+- e.g. A key to the common butterflies of Bengaluru leaves out many kinds who live in the Western Ghats nearby.
+- e.g. Sometimes a scientist follows a key correctly, but the being doesn't fit the description of any name in it. That can be the first sign of a kind nobody has described yet.
 ### Living beings change with age, sex and season, so a key must say whom it describes · *defined*
-**Definition:** A feature is useful in a key only if it stays the same for every member of the kind that the key is meant to name.
+**Definition:** A feature is useful in a key only if all the members of a kind have it at the time when the key is used.
 
-A seed in a jar stays the same for months. A living, growing being does not. A young mango leaf is coppery red, and an old one is dark green. A male Asian koel is glossy black. A female koel is brown with pale spots. A caterpillar and the butterfly they become share almost no feature you can see. So a question about colour may send a parent and their young down different branches. Key writers handle this in two ways. They choose features that stay, such as how leaves are arranged on a stem. Or they say plainly whom the key is for: adult males, or plants in flower.
-- e.g. Many plant keys need a flower or a fruit, so a tree without flowers can be very hard to name with them.
-- e.g. A tadpole has a tail and no legs, and the frog they become has legs and no tail.
-- e.g. Some keys to birds have separate branches for the male and the female of the same kind.
+A dry seed in a jar looks the same for months. But what about beings who grow and change? If you ask about colour, a male Asian koel is shiny black and a female koel is brown with pale spots. Somebody using a question like "Is the bird black?" would put the two of them on different branches, though they are the same kind of bird.
+
+It happens with age too. Young mango leaves are coppery red, and the old ones on the same tree are dark green. A caterpillar and the butterfly this caterpillar becomes look so different that you could hardly find one question with the same answer for both. And with the season: many keys for plants ask about the flowers, so what do you do in a month when the tree has none?
+
+People who write keys have two ways out. They choose a feature that stays the same, such as how the leaves are placed along the stem. Or they say clearly whom the key is for, for example "adult males only" or "plants in flower".
+- e.g. A tadpole has a tail and no legs. The grown-up frog has four legs and no tail.
+- e.g. Some keys to birds have one branch for the male and another for the female of the same kind.
 ### A key finds a name. It does not show who is related to whom · *defined*
-**Definition:** The branches of a key are choices made by the key's writer for easy use. The branches of a family tree of life show which kinds share ancestors.
+**Definition:** The branches of a key are chosen by the person who writes it, to make finding a name easy. The branches of a family tree of life show which kinds share ancestors.
 
-Your seed key may split the bowl by colour, so green moong and black urad land on different sides. Yet these two plants are close relatives. Another person could split the same bowl by size first and still reach every name correctly. So there are many right keys for one group. A key is made by a person, and it is made for speed. A family tree of living beings is different. Scientists work it out from evidence of shared ancestors, and they cannot arrange it as they like. Reading relatedness from a key is a common mistake.
-- e.g. A key to animals who fly would place a bat, a crow and a butterfly together. Their nearest relatives are a mouse, a crocodile and a beetle.
-- e.g. Two field guides to the same forest often begin with different first questions.
-- **Carl Linnaeus of Sweden, in his Systema Naturae of 1735:** He grouped flowering plants by counting the parts inside their flowers. He said himself that this was an artificial system, made for finding names quickly, and that a natural system was still to be found.
-- **Biologists since Charles Darwin's On the Origin of Species of 1859:** They hold that the natural system is the family tree: groups should contain an ancestor and all of the descendants. A key may cut across that tree freely, as long as the key ends at the right names.
-### The biggest groups of life are called kingdoms, and a key to all life starts there · *defined*
+Suppose you write a key and your first question is "Is the seed green?" Green moong goes to one side and black urad goes to the other. Does that mean moong and urad have little to do with each other? No. They are close relatives. Their plants share ancestors who lived not so long ago (an ancestor is a parent, a grandparent, and all the parents before them).
+
+You chose colour because it was easy to see. Your friend could start with size and would also reach every name. So for the same seeds there can be many different keys, and all of them can be right.
+
+A family tree of life may look like a key on paper, because it also has branches. But nobody is free to choose those branches. They show which kinds had the same ancestors, and scientists work this out from evidence, such as how alike the bodies are on the inside and how alike the DNA is (DNA is the set of instructions inside living beings that parents pass on to their young). In that tree, moong and urad sit right next to each other, and rice is far away from both.
+
+So when two names are next to each other in a key, it only tells you that they gave the same answers. To know who is related, you need the family tree.
+- e.g. A key may put a bat, a crow and a butterfly on one branch because all three fly. But a bat is a much closer relative of a mouse, a crow of a crocodile, and a butterfly of a beetle.
+- e.g. Two books about the same forest often begin their keys with different questions, and both work.
+- **Carl Linnaeus of Sweden, in his Systema Naturae of 1735:** He grouped flowering plants by counting the parts inside their flowers. He said himself that this was an artificial system, made for finding names, and that the natural system still had to be found.
+- **Biologists since Charles Darwin's On the Origin of Species of 1859:** For them the natural system is the family tree, where a group is an ancestor together with all the descendants. A key can cut across that tree in any way, as long as it ends at the right names.
+### The biggest groups of life we meet are called kingdoms, and how a being gets food helps to tell them apart · *defined*
 **Definition:** A kingdom is one of the largest groups into which scientists sort living beings, such as animals, plants and fungi.
 
-Keys can start anywhere, so where would a key to all of life start? Scientists sort living beings into a few very large groups called kingdoms. Plants make their own food from sunlight, air and water. Animals eat other living beings and digest the food inside their bodies. Fungi, such as mushrooms and bread mould, grow as fine threads and soak up food from what they grow on. Most other living beings are microbes, which are beings too small to see without a microscope. Bacteria are microbes. So the first question in a key to all life might be: Does this being make their own food from light? School books usually count five or six kingdoms. The count has changed several times, and it is still being changed.
-- e.g. A mushroom stands still like a plant, but makes no food from light, so mushrooms are not in the plant kingdom.
-- e.g. A sea anemone looks like a flower, but catches and swallows prey, so sea anemones are animals.
-- e.g. One spoon of curd holds millions of bacteria, who belong to none of the three kingdoms we can see with bare eyes.
-- **Robert Whittaker, an American ecologist, in 1969:** He proposed five kingdoms, and he set fungi apart from plants because of how they feed. For many years most school books followed him.
-- **Carl Woese and George Fox, in 1977:** They compared molecules inside cells. They found that what people called bacteria were really two very different groups. Later, Woese proposed three even larger groups, called domains, above the kingdoms.
-### A key ends at a name, and a two-part scientific name is the same in every language · *defined*
-**Definition:** A scientific name has two parts. The first names a small group of close relatives, called a genus. The second marks one kind within that group, called a species.
+Could we make a key that starts with everybody alive, the mango tree, the crow, the mushroom and you? Then the first question has to separate very big groups. Scientists call these big groups kingdoms. The three we can see around us are plants, animals and fungi (mushrooms and bread mould are fungi, and one of them is called a fungus).
 
-Whichever kingdom a key starts in, the last branch holds a name. But whose name? The mango tree is maa in Tamil, maavu in Kannada, aam in Hindi and mango in English. The Tamil word keerai covers many different plants. So scientists agreed to give each kind one name in two parts, written the same way in every country. The mango tree is Mangifera indica. The neem tree is Azadirachta indica. The house crow is Corvus splendens. The scientific name is not truer than the local one. It is only shared more widely, so a botanist in Brazil and a botanist in Madurai know they mean the same tree.
-- e.g. Your own kind is Homo sapiens.
-- e.g. The second word indica in the names of mango and neem means 'of India'.
-- e.g. Local names often carry knowledge the scientific name lacks. The Tamil name thoothuvalai is known in many homes together with the plant's use for coughs.
-- **Carl Linnaeus, in Species Plantarum of 1753:** He used two-part names for every plant he listed. Before him, a plant's scholarly name could be a whole sentence of description. Botanists still count plant names from this book.
-- **Ethnobiologists such as Brent Berlin, who studied how Maya communities in Mexico name plants:** They found that communities everywhere name the living beings around them in ordered groups. These local groups often match the scientists' groups closely. They argue that local names are a science of their own, built by long observation.
+What would be a good first question? Not "Does this being stay in one place?", because a mango tree stays, but so does a mushroom, and so does a sea anemone, who is an animal. It works better to ask how they get their food.
+
+Plants make their own food, using light, air and water. So we begin with "Does this being make their own food using light?" Mango trees and grass say yes, and crows and mushrooms say no. Then we ask the ones who said no, "Do they take food in and digest it inside the body?" Animals do this: a crow does, and so do you. Fungi don't. They grow as very fine threads through bread, wood or soil, let out juices that break the food down right there, and soak it up.
+
+But not everybody alive is in these three. Most living beings are too small to see without a microscope, and we call them microbes. Bacteria are microbes, and each of them is just one cell, which is the smallest living part of a body (you have many lakh crore of them). One spoon of curd has many crores of bacteria, and they are not plants, animals or fungi.
+
+Does our first question always work? Mostly. Seaweeds and some microbes also make food from light, and scientists don't put them all with the plants. And a few plants, like the dodder (amarbel), take their food from other plants. So a real key to all life needs more questions after this one.
+- e.g. A mushroom stands still like a plant but makes no food from light, so a mushroom is a fungus.
+- e.g. A sea anemone looks like a flower but catches and swallows small animals, so a sea anemone is an animal.
+- e.g. Yeast is a fungus too, though each yeast is a single cell. Yeast makes bread dough puff up.
+### The number of kingdoms has changed several times, and scientists are still working on it · *defined*
+**Definition:** A domain is a group even larger than a kingdom. Many scientists sort life into three domains: bacteria, archaea, and all beings whose cells have a nucleus.
+
+How many kingdoms are there? You may see two, five or six in different books, and it isn't because somebody made a printing mistake. People counted again each time they learned something new.
+
+For a long time there were only two, plants and animals, and mushrooms were put with the plants because they don't walk about. Then microscopes showed a whole world of tiny beings who didn't fit in either. In 1969 the American scientist Robert Whittaker proposed five kingdoms: animals, plants, fungi, tiny beings whose cells have a nucleus (the part that holds the DNA), and bacteria, whose cells don't have one. School books used these five for many years.
+
+In 1977 Carl Woese and George Fox compared molecules inside the cells of many bacteria (a molecule is an extremely small piece of a substance, much too small to see). Some of them turned out to be as different from other bacteria as they are from us. Under a microscope nobody had noticed, because both are just tiny rods and balls. These others are now called archaea. So in 1990 Woese and his colleagues proposed three even bigger groups, above the kingdoms, and called them domains.
+
+You and the mushroom and the mango tree are all in the same domain, because all your cells have a nucleus. And the counting hasn't ended. Scientists still disagree about how many kingdoms there should be, mostly because of the microbes.
+- e.g. Archaea live in boiling hot springs and in very salty water, but also in the sea, in soil and in your own gut.
+- e.g. Many school books today use five or six kingdoms, so check which one your book follows.
+- **Robert Whittaker, an American ecologist, in 1969:** He proposed five kingdoms. He kept fungi apart from plants because of the way they feed.
+- **Carl Woese and George Fox, in 1977:** They compared molecules inside cells, and found that what people called bacteria were really two very different groups.
+### A scientific name has two parts and is the same in every language · *defined*
+**Definition:** A scientific name has two parts. The first names a small group of close relatives, called a genus. The second says which kind in that group, and the kind is called a species.
+
+A key ends at a name. But whose name? The same tree is maa in Tamil, maavu in Kannada, aam in Hindi and mango in English. And it can be confusing in another way too, because one word can be used for many plants, like keerai in Tamil, which is used for all kinds of leafy greens.
+
+So scientists agreed to give each kind one name with two parts, written in the same way in every country. The mango tree is Mangifera indica. Mangifera is the genus, a small group of close relatives (there are other trees in it, with fruits a bit like mangoes). The second word, indica, tells us which one of them we mean.
+
+Is this name more correct than aam or maa? No, it's only shared by more people. If a scientist in Brazil and a scientist in Madurai both write Mangifera indica, they know they are talking about the same tree, even if they can't speak to each other in any language.
+
+The local names often tell you something the scientific name doesn't. In many Tamil homes, the name thoothuvalai comes together with how the plant is used when somebody has a cough.
+- e.g. Your own kind is Homo sapiens. Homo is the genus, and there were other kinds of humans in it, such as the Neanderthals.
+- e.g. The neem tree is Azadirachta indica and the house crow is Corvus splendens.
+- e.g. The word indica means "of India". You find it in the names of both mango and neem.
+- **Carl Linnaeus, in Species Plantarum of 1753:** He used a name with two parts for every plant in his list. Before him, the scholarly name of a plant could be a whole sentence. Botanists, the scientists who study plants, still start counting plant names from this book.
+- **Scientists such as Brent Berlin, who studied how Maya communities in Mexico name plants:** They found that communities everywhere name the living beings around them in ordered groups, and that these groups often match the scientists' groups closely. For them, local naming is a science too, built by watching for a very long time.
 ### The Tolkappiyam sorted living beings by asking how many senses each one has · *defined*
-**Definition:** The Tolkappiyam is the oldest Tamil grammar that survives. Its section on customs of usage, called Marabiyal, groups living beings by their number of senses.
+**Definition:** The Tolkappiyam is the oldest Tamil grammar we still have. One part of it, called Marabiyal, groups living beings by their number of senses.
 
-People in India named and grouped living beings long before two-part names. More than a thousand years ago, the Tamil text Tolkappiyam asked one kind of question again and again. Does this being have the sense of touch only? Then they are with grass and trees. Touch and taste? Then they are with snails. Add smell, and they are with termites and ants. Add sight, and they are with crabs and some insects. Add hearing, and they are with four-legged animals. The text gives people one more, the mind, and says a few animals have it too. This is a branching scheme with clear steps, like a key. Its answers are questioned today, as the views below show.
-- e.g. The Chandogya Upanishad, in chapter 6, section 3, groups living beings by how they begin: from an egg, from a living parent, or from a sprout.
-- e.g. Scholars do not agree on the Tolkappiyam's date. Estimates run from a few centuries BCE to about the 10th century CE.
-- **Jain thinkers, in the Tattvartha Sutra of Umasvati, chapter 2:** This Jain text also orders living beings from one sense to five. It counts earth, water, fire and air as bodies of one-sensed beings, so the living world reaches further than in most other schemes.
-- **Plant scientists and animal behaviour scientists today:** They find that plants sense light, gravity, touch, water and many chemicals, so a tree has far more than one sense. They also find memory, learning and problem-solving in many non-human animals. So the old ladder with people alone at the top does not match the evidence.
-### Healers of Malabar could identify hundreds of plants, and their knowledge fills the Hortus Malabaricus · *defined*
-**Definition:** The Hortus Malabaricus is a set of twelve books on the plants of Kerala, printed in Amsterdam between 1678 and 1693.
+People in India were sorting living beings long before anybody used Latin names. A very old Tamil book, the Tolkappiyam, does it by asking about the senses, which are the ways a being notices the world, such as touch, taste and smell.
 
-Old texts hold one part of India's knowledge. The larger part lived in people. In the 1670s the Dutch governor of Malabar, Hendrik van Rheede, wanted a book of Malabar's plants. He could not identify them. Itty Achudan could. He was a physician of the Ezhava community, which was treated as a low caste at the time. He named the plants, described how to tell them apart and gave their uses. Three physicians named Ranga Bhat, Vinayaka Pandit and Appu Bhat, who were scholars of local medicine, vouched for his account. The books describe about 740 plants and print their Malayalam names. Linnaeus later relied on these books when he named the plants of tropical Asia.
-- e.g. The first volume prints Itty Achudan's own statement, in Malayalam, that the knowledge is his.
+It goes step by step. Beings with touch only: grass and trees. Touch and taste: snails. Add smell, and we are with termites and ants. Add sight, and we are with crabs and bees. Add hearing, and we come to four-legged animals. The sixth one is the mind. The book gives the mind to people, and says that some other animals have it too.
+
+Each step is almost like a question in a key. "Can this being smell? No? Then we stop here."
+
+Would scientists agree with the answers today? Not with all of them. Plants notice light, touch, water, many chemicals and which way is down, so a tree has far more than one sense. And many other animals remember, learn and solve problems. So the steps don't match what we have found out since then, but asking the same clear question about everybody, again and again, is exactly how a key works.
+- e.g. The Chandogya Upanishad (chapter 6, section 3) groups living beings in another way, by how their life begins: from an egg, from a living parent, or from a sprout.
+- e.g. Scholars don't agree how old the Tolkappiyam is. Their estimates go from a few centuries BCE to about the 10th century CE.
+- **Jain thinkers, in the Tattvartha Sutra of Umasvati, chapter 2:** This text also orders living beings from one sense to five. It counts earth, water, fire and air as bodies of beings with one sense, so for them many more things are alive.
+- **Scientists who study plants and animals today:** They find that plants sense light, gravity (the pull towards the Earth), touch, water and many chemicals. They also find memory, learning and problem-solving in many other animals. So an order with people alone at the top doesn't match the evidence.
+### Healers of Malabar identified hundreds of plants, and their knowledge fills the Hortus Malabaricus · *defined*
+**Definition:** The Hortus Malabaricus is a set of twelve books about the plants of Kerala, printed in Amsterdam between 1678 and 1693.
+
+About 350 years ago, the Dutch governor of Malabar, in today's Kerala, wanted to make a big book about the plants growing there. His name was Hendrik van Rheede. He had one problem: he couldn't tell most of these plants apart. So who could?
+
+Itty Achudan could. He was a physician (a healer who knows medicine) from the Ezhava community, and his family had treated people with plants for generations. He named the plants, explained how to recognise them and said what each one is used for. Three other scholars of medicine, Ranga Bhat, Vinayaka Pandit and Appu Bhat, also worked on it and confirmed that what was written was right.
+
+The twelve books show about 740 plants, with their Malayalam names. Later, when Linnaeus gave scientific names to the plants of tropical Asia, he used these books. He had never seen most of those plants growing.
+
+But whose name was remembered? For a long time, mostly van Rheede's and Linnaeus's. Ezhava people were treated as a low caste at that time, and that is one reason why Itty Achudan's work was passed over, though the first volume prints his own statement about it.
+- e.g. The first volume has Itty Achudan's statement in Malayalam, where he says how he gave the knowledge in the book.
 - e.g. The botanist K. S. Manilal of Kozhikode spent decades translating the twelve books from Latin into English and Malayalam.
-- **Many European histories of botany:** For a long time they listed van Rheede as the author and Linnaeus as the namer, and passed over the Malabar physicians in a line.
-- **K. S. Manilal and historians of science in Kerala:** They show from the books themselves that the identifying was done by Itty Achudan and the three physicians. They hold that he should be named as a chief source of the work.
-### People with long practice identify at a glance, without stepping through questions · *defined*
-**Definition:** Recognition is naming something from its whole look, sound, smell or feel at once, without checking features one by one.
+- **Many European histories of botany:** For a long time they named van Rheede as the author and Linnaeus as the one who gave the names, and mentioned the Malabar physicians in a single line, if at all.
+- **K. S. Manilal and historians of science in Kerala:** They show from the books themselves that Itty Achudan and the three scholars did the identifying. They say he should be named as a chief source of the work.
+### People with long practice identify at a glance, without going through questions · *defined*
+**Definition:** Recognition is naming someone or something at once from the whole look, sound, smell or feel, without checking the features one by one.
 
-Itty Achudan did not need a printed key, and neither does a keerai seller in a Chennai market. She tells arai keerai from siru keerai and mulai keerai in a moment, by the whole look and feel of the bunch. Bird watchers do the same with a bird flying far away. They know the size, the shape and the way of flying together, as you know a friend from behind. This skill grows from seeing the same kinds many hundreds of times. A key is slower. But a key can be handed to a beginner, and it shows the reasons for a name.
-- e.g. You can tell a crow's call from a koel's without listing any features of the sounds.
-- e.g. Salim Ali's The Book of Indian Birds was first printed in 1941. It gives each bird's size by comparing the bird with a sparrow, a myna or a crow.
-- **Field naturalists and bird watchers:** They say that real identifying is recognition, and that keys are a ladder for beginners to climb and then leave. An expert turns to a key only for an unfamiliar group.
-- **Museum taxonomists, who describe and name kinds:** They answer that recognition cannot be checked by another person. For closely similar kinds, only stated features, examined one at a time, can settle a disagreement.
-### A multi-access key lets you start with any feature, and a photo app compares pictures · *defined*
-**Definition:** A multi-access key is a key in which features can be entered in any order. Each feature entered removes the kinds that do not match.
+A key is only one way to find a name, and there are others. Think of a woman selling keerai in the market. She picks up a bunch and says "siru keerai", picks up the next and says "arai keerai", and she never stops to ask herself yes-or-no questions. How does she do it?
 
-A branching key has one fixed path. If you cannot answer the first question, you are stuck. A flower may be missing, or a bird may have flown. A multi-access key removes that problem. You enter whatever you can see, such as leaf shape, bark and place. A computer crosses out every kind that does not fit and shows who is left. Photo and sound apps work in another way. A computer program has been shown lakhs of pictures or recordings that people already named. The program learns the patterns and gives a likely name for a new picture. These apps are quick. But such a program cannot list its reasons, as a key can.
+She has held these leaves thousands of times. Now she knows them from the whole look and feel together, in the same way that you know your friend from behind, just from the walk. You don't count anything and you don't compare anything. This is called recognition. People who have watched birds for years do it with a bird who is far away, from the shape and the way of flying.
+
+Then why do we need keys? Because recognition takes years, and you can't hand it over to somebody else on a piece of paper. A key you can. A beginner can use it on the first day, and it shows the reason for every step, so another person can check whether the name is right.
+- e.g. You can tell a crow's call from a koel's call at once, and you would find it hard to explain how.
+- e.g. Salim Ali's The Book of Indian Birds, first printed in 1941, helps beginners by comparing the size of each bird with a bird they already recognise, such as a sparrow, a myna or a crow.
+- **People who watch birds and plants outdoors:** Many of them say that real identifying is recognition. A key helps you in the beginning, and later you need it only for a group you don't know.
+- **Taxonomists, the scientists who describe and name kinds:** They answer that nobody can check another person's feeling of "I just know". When two kinds look very alike, only features that are written down and examined one at a time can settle it.
+### A photo app compares your picture with many pictures that people have already named · *defined*
+**Definition:** An identification app is a computer program that has learned from many named pictures or sounds, and suggests a likely name for a new one.
+
+You take a photo of a bird, and the phone says "rose-ringed parakeet". Does the phone know birds? Not in the way the keerai seller knows greens, and it doesn't ask yes-or-no questions like a key either. So what is happening?
+
+People first gave the computer program lakhs of photos, and each photo already had the right name with it. The program looked for patterns of colour and shape that go with each name. Now you give it a new photo without a name, and it works out which of the named ones this photo is most like. It tells you that name, sometimes with a second and a third guess.
+
+It's very quick, and it helps a lot of people. But there are two things to be careful about. If you ask a key why, it can show you every question and answer that led to the name. The app gives you a name without reasons you can check. And it can only suggest names that were put into it. For crows and parakeets there are lots of photos. For most small insects there are very few, so there the app is often wrong.
+
+So do with the app what you do with a key: read the description of that name and see if everything fits. And never eat a mushroom or a plant because an app gave a name. Some poisonous ones look nearly the same as the ones people eat.
 - e.g. The Merlin app from the Cornell Lab of Ornithology suggests a bird's name from a photo or from a recording of the song.
-- e.g. On iNaturalist, a computer suggests a name and then other people confirm or correct the name.
-- e.g. Photo apps do worst on kinds with few named pictures, which includes many insects and plants of India.
-- **Makers of identification apps:** They point out that crores of people can now put a name to a bird or plant for the first time. They also say that every confirmed photo makes the program better.
-- **Taxonomists who train field workers:** They warn that an app gives a name with no reasons. A user who never learns the features cannot notice when the app is wrong, and cannot name anything the app has not been shown.
+- e.g. On iNaturalist a computer suggests a name, and then other people agree with it or correct it.
+- **People who make these apps:** Crores of people can now find the name of a bird or a plant for the first time, and every photo that somebody confirms can make the program better.
+- **Taxonomists who train field workers:** They warn that a person who never learns the features can't notice when the app is wrong.
 ### A DNA barcode identifies a living being from a short stretch of their DNA · *defined*
-**Definition:** DNA is the long molecule in every cell that carries instructions passed from parents to young. A DNA barcode is one short, agreed stretch of DNA that differs between kinds.
+**Definition:** DNA is a very long molecule inside cells that carries the instructions parents pass to their young. A DNA barcode is one short, agreed stretch of DNA that is different in different kinds.
 
-Photos fail when two kinds look alike, or when only a piece of a being is left. Then scientists can read the DNA. DNA is a long molecule inside every cell, written in four chemical letters. In 2003 Paul Hebert and his team in Canada proposed reading one short stretch, roughly 650 letters long, from the same gene in every animal. Members of one kind have nearly the same letters there. Different kinds usually differ. The letters are compared with a public library of named stretches. This works on a feather, a fish fillet or a caterpillar. It needs a laboratory, and the kind must already be in the library.
-- e.g. A caterpillar and a butterfly of the same kind give the same barcode, though they look nothing alike.
-- e.g. Food inspectors use barcodes to check if fish sold under one name is really another fish.
-- e.g. For plants and fungi, other stretches of DNA are used, because the animal stretch does not separate them well.
-- **Paul Hebert and supporters of barcoding:** They say barcodes let non-experts identify quickly, and reveal hidden kinds that look identical but have different DNA.
-- **Critics such as the insect taxonomist Quentin Wheeler:** They agree that a barcode is a good tool for identifying. They object when a new kind is declared from one short stretch alone, without studying the bodies and lives of the beings.
-### Bacteria are identified by what they do in yes-or-no tests · *defined*
-**Definition:** Bacteria are living beings of a single cell, too small to see without a microscope. Many kinds look alike, so they are told apart by chemical tests.
+What if you don't have a whole bird, only a feather? There's no beak and no tail to ask questions about, and a photo of it doesn't help much. Or you have two small insects who look exactly alike. But there is still something to read, and it's inside their cells.
 
-For the smallest living beings, laboratories use DNA and one more method. Bacteria are single cells, and under a microscope many kinds are just rods or balls. So laboratories ask what the bacteria do. In 1884 the Danish doctor Hans Christian Gram found a stain that some bacteria hold and others lose. After the test, each kind looks either purple or pink. That is a yes-or-no question about the cell's outer wall. More tests follow. Can these bacteria live without air? Can they break down milk sugar? Each answer chooses a branch, as in your seed key.
-- e.g. A hospital laboratory identifies the bacteria in a sample so the doctor can choose a medicine that works against that kind.
-- e.g. Bergey's Manual, first printed in 1923, has been a standard book for identifying bacteria by such tests.
-### Doctors, mechanics and computers also use branching keys · *defined*
-**Definition:** A decision tree is a branching chain of questions used to reach a decision. It has the same shape as a branching key.
+Nearly every cell of a living being has DNA in it. It is a very, very long and thin molecule, and along it there are four kinds of small parts, one after the other, millions and millions of them. Scientists call them letters and write them A, C, G and T. The order of these letters is the instructions that parents pass on to their young.
 
-The branching shape of a key is useful far outside biology. A nurse who meets a patient asks set questions in a set order. Is the person breathing? Is there bleeding? Each answer decides the next step. A phone repair guide asks if the screen lights up, then if the phone charges. Computer programmers call this shape a decision tree. They let a computer build one from thousands of examples, to sort emails or to spot a likely illness in a scan. The same strength and weakness travel with the shape. It is fast and open to checking. And it is wrong when one early answer is wrong.
-- e.g. A flow chart on a school wall for 'what to do in a fire drill' is a small key that ends in actions, not names.
-- e.g. Plant clinics for farmers use printed keys that start from the damage seen on a leaf and end at a likely cause.
+You don't have to read all of it to find a name. In 2003 Paul Hebert and his team in Canada proposed reading one short piece, about 650 letters, from the same place in the DNA of every animal. Members of one kind have nearly the same letters there, and different kinds usually don't. So this short piece can be used like the barcode on a soap packet, and that's how it got its name.
+
+The scientists read the letters in a laboratory and then look for the same letters in a big public list, where each barcode has a name. If they find a match, they have the name. But if nobody has ever put this kind in the list, there is no name to find, so this way has the same limit as a key and an app.
+- e.g. A caterpillar and a butterfly of the same kind have the same barcode, though they look nothing like each other.
+- e.g. Food inspectors read barcodes to check whether fish sold under one name is really another fish.
+- e.g. For plants and fungi, scientists read other pieces of DNA, because the piece used for animals doesn't separate them well.
+- **Paul Hebert and others who use barcodes:** They say that barcodes let people who aren't experts identify quickly, and that barcodes have shown hidden kinds who look the same but have different DNA.
+- **Critics such as the insect taxonomist Quentin Wheeler:** They agree that a barcode is a good way to find a name. But they don't want a new kind to be declared only from one short piece of DNA, without studying the bodies and the lives of these beings.
+### A multi-access key lets you start with any feature you can see · *defined*
+**Definition:** A multi-access key is a key where you can enter the features in any order. Each one takes out the kinds that don't fit.
+
+Say you're using a branching key for trees, and the first question is about the flowers. But the tree has no flowers this month. What do you do? In a branching key you're stuck, because every other question comes after that one.
+
+So people made another sort of key, mostly on computers. You tell it whatever you can see, in any order you like. The leaf edge has teeth? It takes out all the trees whose leaves are smooth. The bark is white? It takes out some more. You skip the flowers, and you go on until only one or two names are left.
+
+You could do this on paper too. Write the names down the side and the features along the top, put a tick or a cross in every box, and then cover up the rows that don't fit.
+- e.g. The same table works for seeds, birds or buttons. You can start with any column.
+- e.g. Some keys for plants on the internet let you choose from pictures of leaf shapes, and the list of names becomes shorter with each choice.
+### Bacteria are identified by yes-or-no tests of what they do · *defined*
+**Definition:** Bacteria are living beings of a single cell, too small to see without a microscope. Many kinds look alike, so laboratories tell them apart with tests.
+
+How would you write a key for bacteria? Even under a microscope you can't see legs or leaves or beaks. Many kinds are just tiny rods or tiny balls. So instead of asking what they look like, laboratories ask what happens when we do something to them.
+
+In 1884 the Danish doctor Hans Christian Gram wrote about a purple dye he had tried. Some bacteria keep the purple when you wash them, and others lose it. Today a second dye, a pink one, is added after the washing, so the ones who lost the purple become pink. The reason is in the wall around the cell: a thick wall holds the purple dye and a thin one doesn't. So "Purple after washing?" is a yes-or-no question about the wall.
+
+Then come more tests. Can these bacteria live without air? Can they use the sugar in milk? Each answer chooses a branch, and at the end there is a name, just like with your seeds.
+- e.g. A hospital laboratory finds out which bacteria are in a sample, so that the doctor can choose a medicine that works on them.
+- e.g. Bergey's Manual, first printed in 1923, has long been a standard book for identifying bacteria.
+### Nurses, repair shops and computers also use branching questions · *defined*
+**Definition:** A decision tree is a branching chain of questions that ends at something to do. It has the same shape as a branching key.
+
+Your phone doesn't start, and you take it to the repair shop. "Does the screen light up?" No. "Does it charge with another cable?" Yes. "Then the cable is broken." Do you notice what the person in the shop is doing? It's a key. Only, at the end there is something to do and not the name of a living being.
+
+Many people work like this. A nurse asks set questions in a set order, and each answer decides the next step. People who write computer programs call it a decision tree, and they can let a computer build one from thousands of examples, to sort emails for instance.
+
+And all of these have the same weak point as your seed key. If one early answer is wrong, everything after it is on the wrong branch. That's why a nurse or a mechanic will often check the first answers again.
+- e.g. A chart on a school wall for a fire drill is a small key that ends in actions.
+- e.g. Helpers for farmers use printed keys that start with the damage you can see on a leaf and end at the likely cause.
 ### Every key ends at a species, but scientists do not agree on what a species is · *debated*
-**Definition:** Species is the word for one kind of living being. It has several working definitions and no single one that fits all of life.
+**Definition:** Species is the word for one kind of living being. It has several meanings that scientists work with, and no single one fits all of life.
 
-Every key, in a forest or a hospital, ends at the name of a kind. Scientists call a kind a species, and the word sounds settled. It is not. One working meaning says that a species is a group whose members can have young together, and whose young can have young. This works for many animals. It fails for bacteria, who multiply by splitting, and for many plants who cross freely with their neighbours. Another meaning uses body features. Another uses DNA. These meanings sometimes draw the lines in different places. So scientists argue about how many species there are, and a key can change when they change their minds.
-- e.g. In 2016 a team that compared giraffe DNA proposed four species, not one. Conservation lists counted one species until 2025. Then the giraffe specialists of the IUCN, the main world conservation group, recognised four.
-- e.g. Scientists who prefer few, broad species are nicknamed lumpers. Those who prefer many, narrow ones are nicknamed splitters.
-- e.g. About twenty lakh species have been named so far, and estimates of how many exist differ widely.
-- **Ernst Mayr, a German-born biologist, in 1942:** A species is a group of beings who breed with one another in nature and not with other groups. This gives a test that does not depend on anyone's opinion of looks.
-- **Botanists and microbiologists:** Mayr's test cannot be used for beings who multiply without a partner, and it breaks down where plants cross easily. They rely on features, DNA and way of life taken together.
-- **Charles Darwin, in On the Origin of Species, 1859:** He wrote that he looked at the term species as one given for convenience to a set of individuals closely resembling each other. Kinds change slowly into new kinds, so sharp lines should not be expected.
+Every key ends at the name of one kind, and scientists call a kind a species. House crows are one species, and humans are one species. So surely everybody agrees what a species is? They don't.
+
+One meaning that many scientists use goes like this: two beings are the same species if they can have young together, and the young can grow up and have young too. For crows, peacocks and people this works well. But bacteria multiply by splitting into two, with no partner at all, so for them you can't even ask the question. And many plants have young with plants of a neighbouring species, quite often.
+
+So some scientists look at the bodies instead, and others compare the DNA. Most of the time they all draw the line in the same place. But not always, and then one scientist counts one species where another counts two or four.
+
+Why is it so difficult? Because living beings change slowly, over many generations, and one kind can become two. If you look while this is still going on, there's no clear line yet. So where a key has one name today, it may have two names later, and the animals or plants haven't changed. People have drawn the line in another place.
+- e.g. For a long time all giraffes were counted as one species. In 2016 a team compared their DNA and proposed four. In 2025 the giraffe specialists of the IUCN, the main world group for protecting species, accepted four too.
+- e.g. Scientists who like to make a few big species are nicknamed lumpers, and those who like to make many small ones are nicknamed splitters.
+- e.g. About twenty lakh species have names so far. How many there really are, nobody knows.
+- **Ernst Mayr, a German-born biologist, in 1942:** A species is a group of beings who breed with one another in nature and not with other groups. This test doesn't depend on what anybody thinks about their looks.
+- **Scientists who study plants and microbes:** Mayr's test can't be used for beings who multiply without a partner, and it doesn't work well where plants cross easily. So they look at features, DNA and way of life together.
+- **Charles Darwin, in On the Origin of Species, 1859:** He wrote that he looked at the word species as one given for convenience to a set of individuals closely resembling each other. If kinds change slowly into other kinds, we shouldn't expect sharp lines.
 ### Does knowing the name mean knowing the being? · *idea*
-Scientists argue about where one kind ends. There is a second question, about what a name gives you. The physicist Richard Feynman told a story about his father and a bird. His father said that you can learn the bird's name in every language of the world. At the end you will know nothing about the bird. You will only know what people in different places call the bird. So they watched what the bird was doing. A key ends at a name, and the name is useful. It lets you look up what others have learned. But is the name the end of the finding out, or only the start?
-- e.g. You can identify a house crow in one second. How long would it take to know how one crow recognises another?
-- e.g. Some children can name fifty dinosaurs and have never watched one ant for ten minutes.
-- **Richard Feynman, recalling his father in the book 'What Do You Care What Other People Think?', 1988:** Knowing the name of something and knowing something are different. Watching what a being does teaches more than learning what the being is called.
-- **Taxonomists, and the Confucian teaching called the rectification of names, in the Analects, book 13:** Without correct names, what is said does not match what is meant, and shared work fails. A name is the handle by which all other knowledge of a kind is stored and found, so naming correctly comes first.
-- **Robin Wall Kimmerer, a botanist of the Potawatomi nation, in Braiding Sweetgrass, 2013:** She writes that names are the way people build a relationship with the living world. She also notes that some people stop exploring who a being is once a scientific label is attached. Learning a plant's name begins a relationship. It does not complete one.
+Once you have the name of a bird, do you know the bird? The scientist Richard Feynman told a story about this from his childhood. His father told him that you can learn the name of a bird in all the languages of the world, and when you're finished you'll still know nothing about the bird. You'll only know what people in different places call the bird.
+
+So the two of them watched what the bird was doing. The bird kept pecking at the feathers, and they wondered why.
+
+But a name is useful too. With the name you can find out what other people have seen this bird eat, where the bird builds a nest, and whether only a few of them are left. Without it, you would have to find out everything by yourself.
+
+What do you think? When you have found the name, have you finished, or is this where you begin?
+- e.g. You can say "house crow" in one second. How long would it take to find out how one crow recognises another?
+- e.g. Somebody may be able to name fifty dinosaurs and may never have watched one ant for ten minutes.
+- **Richard Feynman, recalling his father in the book 'What Do You Care What Other People Think?', 1988:** Knowing the name of something is different from knowing something. You learn more by watching what a being does than by learning what the being is called.
+- **Taxonomists, and the teaching of Confucius on using correct names (Analects, book 13):** If the names aren't right, people don't mean the same thing when they talk, and they can't work together. Everything we know about a kind is stored under the name, so finding the right name comes first.
+- **Robin Wall Kimmerer, a botanist of the Potawatomi nation, in Braiding Sweetgrass, 2013:** She writes that names are how people build a relationship with the living world. She also notices that some people stop exploring who a being is as soon as they have the scientific label. For her, learning a plant's name is the start of a relationship.
 
 ## Mostly agreed
-- People in very different cultures, working apart, divide the living beings around them into nearly the same kinds. *How we know:* Ernst Mayr worked in the mountains of New Guinea from 1928. He later reported that the local people had 136 names for the birds that he, with museum methods, counted as 137 species. Studies by Brent Berlin among Maya communities in Mexico found a similar close match for plants. This suggests that kinds of birds and plants are not only a habit of one culture's language.
-- A key becomes out of date, because kinds new to science are described every year. *How we know:* Scientists describe thousands of new species each year. Many are found in museum drawers, where specimens fitted no branch of the old keys. In India, new frogs from the Western Ghats have been described in most recent years, by teams such as that of S. D. Biju.
-- The same plant can carry different local names a few villages apart, and one local name can cover several plants. *How we know:* The Hortus Malabaricus printed Malayalam, Konkani and Arabic names side by side. This helped readers match plants. Ask sellers of greens in Tamil Nadu or Karnataka. Many will say one name can mean different plants in different districts.
+- People in very different places, who never met, divide the birds and plants around them into nearly the same kinds. *How we know:* In 1928 the scientist Ernst Mayr went to the mountains of New Guinea. He later reported that the people living there had 136 names for the birds that he, comparing bodies as museum scientists do, counted as 137 species. Brent Berlin found something similar for plants with Maya communities in Mexico. So these kinds are not just a habit of one language.
+- A key gets old, because kinds that are new to science are described every year. *How we know:* Scientists describe thousands of new species each year. Many were already lying in museum drawers, and nobody had noticed that they didn't fit any name in the old keys. In India, teams such as that of S. D. Biju have described many new frogs from the Western Ghats.
+- The same plant can have different names in villages that are close together, and one local name can be used for several plants. *How we know:* The Hortus Malabaricus printed the names of each plant in several languages and scripts, so that readers could match them. You can check it yourself: ask two or three people who sell greens, and they may tell you that one name means different plants in different districts.
 
 ## How we found out
-**Itty Achudan, Ranga Bhat, Vinayaka Pandit, Appu Bhat, Richard Waller, Carl Linnaeus, Jean-Baptiste Lamarck, About 1678 to 1778.** For a long time, naming a plant from a book was work for a trained scholar. Herbals listed hundreds of plants with long descriptions, often in the order of the alphabet. To name a plant you had to read until something matched. It seemed natural that only people with years of study could do it. In Malabar, between 1678 and 1693, the physician Itty Achudan and three colleagues identified about 740 plants for the Hortus Malabaricus, from their own long knowledge. Their skill lived in people and was learned over many years. In 1689 the English naturalist Richard Waller showed the Royal Society tables that led a reader to a plant by pictures in steps. In 1735 Carl Linnaeus made plant names quick to find by counting flower parts. In 1778 the French naturalist Jean-Baptiste Lamarck printed a guide to the plants of France built from pairs of opposite statements. He wrote that the method would help any beginner reach a name step by step. The method spread to animals, to bacteria in the 1900s, and to computers.  
-*What people believed before:* People held that only a trained scholar could find the name of an unknown plant. It was believable because the books of the time were long lists of descriptions with no path through them. Step-by-step keys showed that a beginner can reach a name by answering one clear question at a time.
+**Itty Achudan, Ranga Bhat, Vinayaka Pandit, Appu Bhat, Richard Waller, Carl Linnaeus, Jean-Baptiste Lamarck, About 1678 to 1778.** Think of an old plant book with hundreds of plants and a long description of each, often just in the order of the alphabet. You have an unknown plant in your hand. How do you find it in there? You read and read until something fits, and for that you almost have to know the plant already. So naming plants was something for people who had studied for years. In Malabar, the physician Itty Achudan knew hundreds of plants from his own long practice, and with three other scholars he made that knowledge into the Hortus Malabaricus, printed between 1678 and 1693. But if you wanted to learn to do it as he did, you needed years with a teacher.
+
+Then some people tried to make a path that a beginner could follow. In 1689 Richard Waller in England showed tables with pictures that led a reader to a plant in steps. In 1735 Carl Linnaeus made names quicker to find by counting the parts of a flower. And in 1778 Jean-Baptiste Lamarck in France printed a guide to the plants of his country, built from pairs of opposite statements. You choose the one that fits, and it takes you to the next pair, until you reach a name. That is a branching key, like the one you build for your seeds. Later people made such keys for animals too, then for bacteria, and then for computers.  
+*What people believed before:* People believed that only a scholar with years of study could find the name of an unknown plant. It was easy to believe, because the books of that time were long lists of descriptions, with nothing to tell a beginner where to start.
 
 ## Challenging perspectives
-- **Printed keys will soon be useless, because phone apps and DNA readers will identify everything.** (Some technologists and supporters of DNA barcoding since about 2003; *debated*)  
-  For: Apps already name common birds and garden plants faster than a beginner can use a key. Portable DNA readers are getting cheaper every year.  
-  Against: Apps and barcodes can only match what experts have already named and put in a library. For most insects, fungi and microbes of the tropics, that library is nearly empty. People who can examine features and write keys are still needed to fill the library.
+- **Soon nobody will need printed keys, because phone apps and DNA readers will identify everyone.** (Some technologists and supporters of DNA barcoding since about 2003; *debated*)  
+  For: Apps already name common birds and garden plants faster than a beginner can use a key. DNA readers that fit in a bag are getting cheaper every year.  
+  Against: Apps and barcodes can only find names that experts have already put in. For most insects, fungi and microbes of hot, wet countries, there is almost nothing in the lists yet. Somebody still has to look closely, describe them and write the keys.
 - **Species are real divisions in nature, and scientists only discover them.** (Ernst Mayr and many zoologists; *debated*)  
-  For: Beings of two species living side by side usually do not breed together. People in unconnected cultures pick out nearly the same kinds.  
-  Against: Bacteria pass genes between distant kinds. Many plants and some animals cross freely. Along a long chain of neighbouring groups, each may breed with the next while the two ends cannot. In such cases any line is partly a human choice.
+  For: Beings of two species who live side by side usually don't have young together. And people who never met each other pick out nearly the same kinds.  
+  Against: Bacteria pass pieces of DNA to very different kinds. Many plants and some animals have young with a neighbouring species. Sometimes there is a long chain of neighbouring groups where each can have young with the next, but the two at the ends can't. Where do you draw the line then? It's partly people who choose.
 - **Living beings can be ranked on a ladder from lower to higher, with people at the top.** (Aristotle's followers, and the European idea of a Great Chain of Being, held widely until the 1800s; *rejected*)  
-  For: It fitted what people saw: bodies and behaviour seem to become more complex from sponge to fish to monkey.  
-  Against: Every living kind today has ancestors going back equally far, and each is suited to their own way of life. Bacteria outnumber and outlast every large animal. Biologists replaced the ladder with a branching tree in which no twig is higher than another.
+  For: It seemed to fit what people saw. From a sponge to a fish to a monkey, bodies seem to get more complicated.  
+  Against: All the kinds alive today have ancestors going back equally far, and each fits their own way of living. Bacteria were here long before any large animal, and there are far more of them. So biologists now draw a branching tree, where no twig is higher than another.
 
 ## Roots
-You have built a key that leads to the names of eight seeds. Now we ask what a name is, and what that tells us about ourselves and the world.
+You have built a key that leads to the names of eight seeds. Now we ask what a name really says, and what this has to do with you.
 
-**Deep truth.** In the Stranger Test, seven questions separated eight seeds. Then you added a ninth seed, and one branch end held two seeds. No seed in the bowl had changed. You needed a new question only because a new neighbour had arrived. So what a key says about one being always depends on who else is in the group.  
-*Habit it breaks:* We speak of 'the features of a seed' as if the list sat inside that seed alone. The key shows that we pick out a feature only when it marks a difference from somebody else. The label we give one being is written with the help of all the others.  
-*Evidence:* The key for eight seeds had exactly seven questions. Adding a ninth seed made one old branch end hold two seeds, and the key needed an eighth question about a feature nobody had mentioned before.
+**Deep truth.** In the Stranger Test, seven questions were enough for eight seeds. Then you put in a ninth seed, and two seeds ended at the same name. None of the old seeds had changed. You needed a new question only because somebody new had come. So what a key says about one seed always depends on who else is there.  
+*Habit it breaks:* We say "the features of this seed" as if they were a list inside the seed. But we only notice a feature when it makes a difference from somebody else. Whatever we call one seed, we needed the others to say it.  
+*Evidence:* The key for eight seeds had exactly seven questions. With the ninth seed, one name had two seeds, and you needed an eighth question, about something you hadn't mentioned before.
 
-- *who am i:* You are described every day by answers to questions: your class, your language, your height. Each answer says how you differ from someone else in the group. Change the group, and different things about you become worth saying. So part of who you are is found between you and the others.
-- *what is life:* A key splits living beings apart to name them. Yet every question in a key works only because the beings share so much. A seed can be compared with a seed, and a leaf with a leaf. The differences that keys use are small marks on a very large sameness.
-- *what is this world:* The world does not arrive with labels on it. Living beings vary in thousands of ways, and each maker of a key chooses a few. A person chooses what eyes can see, and a dog would choose smells. The world holds more than any one key can list.
+- *who am i:* People describe you with your class, your language or how tall you are. Each of these says how you are different from somebody else. In another group, other things about you would be worth saying. At home nobody mentions your language, and in another country it may be the first thing they ask about. So part of how you are described is between you and the others.
+- *what is life:* A key separates living beings to name them. But its questions only work because these beings are so alike. You can compare a seed with a seed and a leaf with a leaf. The differences a key uses are small, and what they share is very big.
+- *what is this world:* The world has no labels on it. Living beings are different in thousands of ways, and whoever makes a key chooses a few of them. We mostly choose what our eyes can see, and a dog would choose smells. There is always more in the world than one key can say.
 
-A key seems to cut the living world into separate boxes. Look closer, and each box is defined by its neighbours, since a feature counts only when someone else lacks it. Take away the others, and there is nothing to say about the one. That is a plain fact about describing, and it points somewhere. Consciousness is the ground from which every kind arises, and the many names are our ways of marking differences within one living whole. Many scientists stop before this last step, and their view is given below.
+A key seems to put every living being in a separate box. But look at what is written on the boxes. "Has a pointed tip" is worth writing only because somebody else doesn't have one. If all the others were gone, there would be nothing to write about the one who is left. That much is a plain fact about describing.
 
-- **Chandogya Upanishad, chapter 6, section 1, verse 4:** Uddalaka tells his son Shvetaketu that by knowing one lump of clay, everything made of clay is known. The pot and the plate differ in name, he says, and the name comes from speech. The reality is the clay. (The key gave eight names to eight seeds. All eight are seeds, built in the same way from the same kinds of parts. The lesson's science agrees that the names mark differences we chose. It does not by itself say that only one reality lies under them. That step is the sage's teaching.)
-- **Tao Te Ching, chapter 1:** The way that can be put in words is not the lasting way. The name that can be named is not the lasting name. Naming is called the mother of the ten thousand things. (In the lesson, things became separate 'kinds' on paper at the moment a question divided them. Laozi says something close: the many things appear with naming. Scientists would add that the beings were there, breeding and growing, before anyone named them.)
-- **Tirukkural, verse 972:** Thiruvalluvar says that all living beings are alike by birth. Differences in standing come from differences in what each one does. (This meets the lesson's finding that no branch of a key or a family tree is higher than another. The verse speaks about worth among people. The science speaks about kinds of life. Both refuse a ladder.)
-- Science (settled): All living beings examined so far use the same chemical letters in their DNA, and nearly the same code for reading them. This is strong evidence that every kind on Earth shares one ancestry.
-- Science (debated): Whether species are real units in nature, or lines that people draw across a continuous spread of living beings, is not agreed among biologists.
-- Other view, Plato, in the Phaedrus, section 265e, and many biologists today: Plato wrote that a good thinker divides things where the natural joints are, as a skilled carver does. Many biologists agree. They hold that kinds such as tiger and neem are real divisions made by nature, through breeding and ancestry. In their view names follow real joints, and the differences are as real as the sameness.
-- Practice, Unnaming (3 min): Hold one leaf, seed or fruit in your palm. For one minute, look without using the name. If the name comes, let it pass. Notice colours, edges, lines and weight. Now close your eyes and feel the same things for one more minute. Open your eyes. Say one thing you noticed that the name never told you.
-- Ask: When you added the ninth seed, what did you suddenly notice about the old seeds that you had not needed to notice before?
-- Ask: Is there anything about one seed that you could describe without comparing with anything else?
-- Ask: If names come from the namer's choices, what was there before the naming?
+Our own view goes one step further. We think that consciousness is what every kind arises from, and that the many names are our ways of marking differences within one living whole. The science in this lesson doesn't say this by itself, and many scientists would not take this last step. You'll find another view below.
+
+- **Chandogya Upanishad, chapter 6, section 1, verse 4:** Uddalaka tells his son Shvetaketu that when you know one lump of clay, you know everything made of clay. A pot and a plate have different shapes and different names, he says, but what is really there is clay. (The key gave eight names to eight seeds, and all eight are seeds, built in much the same way. The science of this lesson agrees that we chose the differences we named. It doesn't say by itself that there is only one reality under them. That is the sage's teaching.)
+- **Tao Te Ching, chapter 1:** The way that can be put into words is not the lasting way, and the name that can be named is not the lasting name. Naming is called the mother of the ten thousand things. (On your paper, the seeds became separate kinds at the moment a question divided them. Laozi says something close to this: the many things appear when we name them. Scientists would add that the living beings were there, growing and having young, before anybody named them.)
+- **Tirukkural, verse 972:** Thiruvalluvar says that all living beings are alike by birth, and that differences in standing come only from what each one does. (In a key or a family tree, no branch is higher than another. The verse talks about the worth of people and the science talks about kinds of life, so they are not the same thing. But neither of them has a ladder with somebody on top.)
+- Science (settled): All the living beings examined so far use the same four chemical letters in their DNA, and nearly the same code for reading them. This is strong evidence that all life on Earth shares ancestors.
+- Science (debated): Biologists don't agree whether species are really separate in nature, or whether people draw these lines across living beings who change little by little.
+- Other view, Plato, in the Phaedrus, section 265e, and many biologists today: Plato wrote that a good thinker divides things at their natural joints, the way a skilled carver does. Many biologists agree with him. They say that kinds such as tigers and neem trees are real divisions made by nature, through having young and through ancestors. In this view the names follow something real, and the differences are as real as the sameness.
+- Practice, Look without the name (3 min): Hold one leaf, seed or fruit in your palm. For one minute, just look, and don't use the name. If the name comes into your head, that's fine, go on looking. Notice the colours, the edges, the lines and the weight. Now close your eyes and feel what is in your palm for one more minute. Then open your eyes and say one thing you noticed that the name doesn't tell you.
+- Ask: When you put in the ninth seed, what did you suddenly notice about the old seeds that you hadn't needed before?
+- Ask: Can you say anything about one seed without comparing the seed with something else?
+- Ask: If people choose the names, what was there before anybody named them?
 
 ## Deep and big questions
-- *deep:* Your key told two seeds apart by one difference. Does that mean the two seeds differ in only one way, or did you stop looking once the key worked? (hint: Lay the two seeds side by side and list every difference you can find. Then ask why the key used only one.)
-- *deep:* If two people both write a correct key for the same eight seeds, and the keys ask different questions, which key is the true one? (hint: Think about what a key is for. Then ask if a tool can be true, or only useful.)
-- *deep:* A dog knows people apart by smell. If a dog could write a key to the people in your building, what would the first question be, and could you answer it? (hint: Think about which features you chose for your seeds, and why you did not choose smell.)
-- *deep:* A caterpillar becomes a butterfly, and every visible feature changes. What stayed the same, so that we say this is one being and one kind? (hint: Think about what a DNA barcode would show before and after, and then ask if that is the whole answer.)
-- *deep:* Before anyone named the kinds of living beings, were there kinds? (hint: Think about which beings can have young together, with nobody watching. Then think about the cases where that test fails.)
-- *big:* A forest is to be cut, and the law protects only named species. Should a being without a name be protected less? (hint: Ask who does the naming, how long it takes, and what the being needs in the meantime.)
-- *big:* An app names a bird in one second and cannot say why. A key takes ten minutes and shows every reason. Which one would you trust when the two disagree? (hint: Think about how you would find out which was right, and what you would need to know to do that.)
-- *big:* You have a name, and every part of you is also described by questions such as tall or short, girl or boy, this language or that. Do the answers add up to you? (hint: Notice what a key leaves out about a seed after the key has given the seed a name. Then ask what a form leaves out about a person.)
+- *deep:* You told two seeds apart by one difference. Do these two seeds differ in only that one way, or did you stop looking because your key worked? (hint: Put the two seeds side by side and write down every difference you can find. Then ask why the key used only one.)
+- *deep:* Two people write a correct key for the same eight seeds, and their questions are completely different. Is one of the keys the true one? (hint: Think about what a key is for. Can a tool like a spoon be true, or can it only be useful?)
+- *deep:* A dog knows people apart by their smell. If a dog could write a key to the people in your building, what would the first question be, and could you answer it? (hint: Think about which features you chose for your seeds. Why didn't you choose smell?)
+- *deep:* A caterpillar becomes a butterfly, and everything we can see changes. What stayed the same, so that we still say this is one being? (hint: Think about what the DNA would show before and after. Then ask if that is the whole answer.)
+- *deep:* Before anybody gave names to living beings, were there already different kinds? (hint: Think of two birds who can have young together when nobody is watching. Then think of the plants who cross with their neighbours.)
+- *big:* A forest is going to be cut, and the law protects only species that have a name. Should somebody without a name be protected less? (hint: Ask who gives the names, how long that takes, and what happens to the being until then.)
+- *big:* An app names a bird in one second and can't say why. A key takes ten minutes and shows every reason. If they give different names, which one would you trust? (hint: How would you find out which of them was right, and what would you need to know for that?)
+- *big:* People describe you with answers too: your height, your language, the class you are in. If somebody had all these answers, would they know you? (hint: What did your key leave out about a seed, even when it gave the right name? Then ask what a form leaves out about a person.)
 
 ## Story: The Key That Stopped Working at Six O'Clock
-*A made-up story set in a vegetable market in Coimbatore, Tamil Nadu. The people, the goat and the stall are imagined. The greens are real, and so are their features: mint has square stems, drumstick leaves are made of many small round leaflets, and methi leaves come in threes. Goats, like dogs, have a far keener sense of smell than people. What the goat experienced is not known.*
+*This story is made up, and so are the people, the goat and the stall in Coimbatore, Tamil Nadu. But the plants are as they are in real life: mint has square stems, a stalk of drumstick leaves has many small round leaflets, and methi leaflets come in threes. Goats and dogs can smell much better than people. What the goat in the story felt, nobody can know.*
 
-Ilakkiya was nine, and she had homework she was proud of. On one sheet of chart paper she had drawn a branching key to six kinds of greens. Every Thursday the grown-up who looked after her bought greens from Pushpa akka's stall in the market near Gandhipuram. This Thursday Ilakkiya brought the key along to test.
+Ilakkiya was nine, and she was proud of her homework. On a big sheet of chart paper she had drawn a branching key for six kinds of greens. Every Thursday the grown-up who looked after her bought greens at Pushpa akka's stall, in the market near Gandhipuram. This Thursday Ilakkiya took the key along to try it.
 
-Pushpa akka sat behind six green heaps. A boy called Imran, who was eleven, was helping her tie bunches. He was her neighbour's son, and he was learning the trade.
+Pushpa akka sat behind six green heaps. Her neighbour's son Imran, who was eleven, was tying bunches for her, because he wanted to learn the work.
 
-'I can name any of your greens without knowing them,' said Ilakkiya. 'I only have to answer questions. Give me one.'
+"I can name any of your greens, even if I've never seen them before," said Ilakkiya. "I only have to answer questions. Give me one."
 
-Imran handed her a bunch. She read from the top. 'Is each leaf made of many small leaflets on one stalk? Yes. Are the leaflets round and smaller than my fingernail? Yes.' Her finger reached the end of the branch. 'Drumstick leaves. Murungai keerai.'
+Imran gave her a bunch. She started at the top of her key. "Is each leaf made of separate leaflets on one stalk? Yes. Are there more than three leaflets? Yes, lots." Her finger came to the end of the branch. "Drumstick leaves. Murungai keerai."
 
-'Correct,' said Imran, surprised. He gave her another, and another. Methi, with leaflets in threes. Mint, with leaves in pairs and toothed edges. The key worked every time. Ilakkiya stood a little taller.
+"That's right," said Imran, surprised. He gave her another one, and then another. Methi, with three leaflets on each stalk. Mint, with the leaves in pairs and little teeth along the edges. The key worked every time, and Ilakkiya was very pleased with it.
 
-Then, at six o'clock, the lights of the whole market went out. A power cut. Under the tin roof the dusk was thick and grey. Somebody down the row laughed. Somebody lit a small battery lamp far away.
+At six o'clock the lights of the whole market went out. It was a power cut, and under the tin roof it was nearly dark. Somebody down the row laughed, and far away somebody lit a small battery lamp.
 
-A customer came to the stall in a hurry. 'One coriander, one mint, quickly.'
+A customer came to the stall in a hurry. "One coriander, one mint, quickly please."
 
-Ilakkiya held her chart close to her nose. She could not read her own questions. Worse, she could not see the leaf edges at all. Toothed or smooth? In this light every heap was the same dark green.
+Ilakkiya held her chart close to her nose, but she couldn't read her own questions. And even if she could, how would she answer them? She couldn't see if the leaf edges had teeth or not. All six heaps were the same dark grey.
 
-Pushpa akka did not look down. Her hand went to one heap, pinched a leaf and lifted the pinch to her nose. 'Coriander.' Her hand went to another heap. She rolled a stem between finger and thumb. 'Mint. The stem has four corners. Feel.'
+Pushpa akka didn't even look down. She put her hand on one heap, pinched a leaf and smelled her fingers. "Coriander." Then she reached for another heap and rolled a stem between her finger and thumb. "Mint. The stem has four corners. Here, feel."
 
-Ilakkiya felt. The stem was square, like a tiny pillar. She had drawn mint ten times and never known that.
+Ilakkiya felt the stem, and it really was square. She had drawn mint for her key and had looked at it for a long time, and she had never noticed that.
 
-'How do you tell one keerai from another in the dark?' Ilakkiya asked.
+"But how do you tell the other ones apart in the dark?" she asked.
 
-'Snap the stem,' said Pushpa akka. 'Listen. This one breaks with a crack. That one bends and is full of water.' She said it the way Ilakkiya would say that two and two are four.
+"Break the stem and listen," said Pushpa akka. "This one cracks. That one only bends, because it's so full of water." She said it as if everybody knew that.
 
-Imran was thinking. 'So akka also has a key,' he said slowly. 'Hers asks: does it smell sharp? Is the stem square? Does it crack? And yours asks about shapes.'
+Imran was thinking. "So akka has a key too," he said slowly. "Hers asks: does this smell sharp? Is the stem square? Does it crack? And yours asks what the leaves look like."
 
-'Mine needs light,' said Ilakkiya. 'Hers does not.' She did not like saying it, but it was true.
+"Mine needs light and hers doesn't," said Ilakkiya. She didn't like saying it, but it was true.
 
-Just then a brown goat, who belonged to the tea stall, pushed her head under the table. She moved her nose along the fallen leaves on the ground. She passed over the mint without stopping. She passed over the coriander. At the drumstick leaves she stopped and began to eat.
+Just then a brown goat, who lived at the tea stall, pushed her head under the table. She moved her nose along the leaves that had fallen on the ground. She went past the mint and past the coriander, and when she came to the drumstick leaves she stopped and began to eat.
 
-'She chose in one breath,' said Imran. 'No light, no fingers, no questions.'
+"She found them in one breath," said Imran. "And she didn't need any light or any questions."
 
-'She has questions,' said Pushpa akka. 'They are not ours. I do not know what a goat's nose tells her. More than mine tells me, that is certain.'
+"Maybe she has questions, and they are not like ours," said Pushpa akka. "I don't know what her nose tells her. But it tells her more than mine tells me, I'm sure of that."
 
-Ilakkiya looked at her chart, which was only a pale square in the dark. Six greens lay on the table. They had been the same six greens before the lights went out. Her key had described them by what eyes can catch. Pushpa akka's hands and nose caught other things about the same leaves. The goat's nose caught something else again. Each key was correct. Each one was built out of the senses of whoever made it.
+Ilakkiya looked at the six heaps. They were the same greens as before the lights went out. Her key said what eyes could see. Pushpa akka's fingers and nose had found other things in the same leaves, and the goat had found something that none of the three of them could smell. And nobody was wrong.
 
-'If the goat wrote a key,' she said, 'I could not answer a single question in it.'
+"If the goat wrote a key," she said, "I couldn't answer a single question in it."
 
-'And she could not answer yours,' said Imran.
+"And she couldn't answer yours," said Imran.
 
-The lights came back with a hum. The heaps turned from grey to six different greens. Ilakkiya took out her pencil. Under the question about toothed edges, she added a new line: 'Or roll the stem. Does it have four corners?'
+The lights came back with a hum, and the grey heaps were six different greens again. Ilakkiya took out her pencil. Under the question about the teeth on the leaves she wrote one more: "Or roll the stem. Does it have four corners?"
 
-Then she stopped, with the pencil in the air. How many more lines were there that she had no way to write?
+Then she stopped, with the pencil still in her hand. What else was there about these leaves that she didn't know how to ask?
 
-**For the parent:** The six greens stayed the same while three different keys named them, one by sight, one by touch and smell, and one by a goat's nose. A key describes a living being only through the senses of the one who made the key.
+**For the parent:** The six greens stayed the same, and they were told apart in three different ways: with the eyes, with fingers and nose, and by a goat's much better nose. So a key tells you only what the one who made it could notice.
 
-- Ask: Ilakkiya's key, Pushpa akka's key and the goat's choosing all told the greens apart. Were they finding the same differences, or different ones?
-- Ask: Which features of a plant might no human sense be able to catch at all?
-- Ask: If you could add one sense to your own key-making, which would you add, and what would your first question be?
+- Ask: Did Ilakkiya, Pushpa akka and the goat find the same differences between the greens, or different ones?
+- Ask: Could there be something about a plant that no human sense can notice?
+- Ask: If you could have one more sense for making keys, which one would you choose, and what would your first question be?
 
 ## Games
 ### g1 · Who Am I? A twenty-questions game with 20 living beings (25 min)
-- **rules:** Choose a keeper for the first round. The keeper draws one being card, reads the back in secret and puts it face down. Everyone else is a guesser. The guessers play as one team and take turns to ask.; A guesser asks one yes-or-no question about the being. The keeper answers yes or no, using only the clues on the back of the card and honest looking. If a question would be answered differently by two people, such as Is she big?, the keeper says vague. The guesser must ask it again as a comparison, and the vague question still counts as one question.; Make a mark on the score sheet for each question. A guess at the name also counts as one question.; The guessers have at most 10 questions. If a guesser names the being within 10, every guesser scores 11 minus the number of questions used. If they do not, the keeper scores 5.; Any guesser can call the kingdom at any time (animal, plant, fungus or microbe). The call costs one question. A correct call earns that guesser 1 extra point, and a wrong call earns nothing.; Put the used card at the bottom of the pile. Pass the keeper job to the next player.; Each player is the keeper twice. With 2 players that is 4 rounds. With 3 players, 6 rounds. With 4 players, 8 rounds.; At the end add up each player's points. The most points wins. A tie is a shared win. Twenty cards are enough for every round, and the cards are used once each.
-- **Printable cards: 20 being cards (front shows the being, back shows the clues):** House crow (back: Kingdom: animal. Black and grey bird, bigger than a myna, flies, eats scraps, lives in towns.); Banyan tree (back: Kingdom: plant. Makes her own food in her leaves from light. Stands in one place and has hanging roots.); Mango tree (back: Kingdom: plant. Young leaves are coppery red. Makes fruit with one big stone. Stands in one place.); Button mushroom (back: Kingdom: fungus. No leaves. Makes no food from light. Grows from fine threads in soil or compost.); Bread mould (back: Kingdom: fungus. Fuzzy patches on old bread. Grows fine threads and soaks up food from the bread.); Yeast in bread dough (back: Kingdom: fungus. A single cell, too small to see alone. Makes dough puff up.); Bacteria in curd (back: A microbe. A single cell, too small to see without a microscope. Turns warm milk into curd. Not a plant, animal or fungus.); Cow (back: Kingdom: animal. Four legs, chews grass, gives milk to her calf.); Honey bee (back: Kingdom: animal. Six legs, two pairs of wings. Collects nectar and pollen from flowers.); Earthworm (back: Kingdom: animal. Long soft body made of rings, no legs, lives in damp soil.); Sea anemone (back: Kingdom: animal. Looks like a flower, but sticks to a rock in the sea and catches small prey with stinging arms.); Lotus (back: Kingdom: plant. Round leaves float on water. Big flower with many petals. Makes her own food from light.); Rohu fish (back: Kingdom: animal. Lives in rivers and ponds. Has scales and gills.); Frog (back: Kingdom: animal. Starts life as a tadpole in water. The adult has four legs and moist skin.); Rose-ringed parakeet (back: Kingdom: animal. Green bird with a red curved beak. Often seen in towns.); Neem tree (back: Kingdom: plant. Many small leaflets on one stalk. Bitter leaves. Stands in one place.); Tulsi plant (back: Kingdom: plant. A small herb with a strong smell, often grown in a pot.); Peepal tree (back: Kingdom: plant. Heart-shaped leaves with a long tip that flutter in a breeze.); Spider (back: Kingdom: animal. Eight legs, spins silk. Not an insect.); Seaweed (a tricky card) (back: Tricky: scientists place the large seaweeds in several different groups, and brown seaweeds are not close kin of plants. They make their own food from light and live in the sea. Guessers may name seaweed or algae. On this card, any kingdom call earns the extra point.)
-- **Printable cards: 6 question helper cards:** Does this being stay in one place all her life?; Does this being have more than four legs?; Does this being make her own food from light?; Does this being live in water for most of her life?; Is this being bigger than a crow?; Can I see this being without a microscope?
+- **rules:** Choose a keeper for the first round. The keeper takes one card from the pile, reads the back secretly and puts the card face down in front of them. Everybody else is a guesser. The guessers work together and take turns to ask.; A guesser asks one yes-or-no question about the living being. The keeper answers yes or no, with the help of the back of the card. What if two people would answer the question differently, like "Is this being big?" Then the keeper says "vague", which means not clear. The guesser asks again with a comparison, for example "Bigger than a crow?" The vague question is counted too.; Make one mark on the score sheet for each question. If you guess a name, that's one question too.; The guessers have 10 questions. If one of them says the right name within 10, every guesser gets 11 minus the number of questions you used (after 4 questions, that's 11 − 4 = 7 points). If nobody finds the name, the keeper gets 5 points.; A guesser can call the kingdom at any time: animal, plant or fungus, or "microbe" for bacteria. This counts as one question. If the call is right, that guesser gets 1 extra point. If it's wrong, nobody gets a point for it.; Put the used card away. The next player is the keeper now.; Everybody is the keeper twice. So 2 players play 4 rounds, 3 players play 6 and 4 players play 8.; At the end, add up your points. The player with the most points wins, and if two have the same, both win.
+- **Printable cards: 20 cards (the front shows a living being, the back has the clues):** House crow (back: Kingdom: animal. A black and grey bird, bigger than a myna. Flies, eats leftovers, lives in towns.) [picture]; Banyan tree (back: Kingdom: plant. Makes food in the leaves, using light. Stays in one place. Roots hang down from the branches.) [picture]; Mango tree (back: Kingdom: plant. Young leaves are coppery red. The fruit has one big stone inside. Stays in one place.) [picture]; Button mushroom (back: Kingdom: fungus. No leaves, and makes no food from light. Grows from fine threads in soil or compost.) [picture]; Bread mould (back: Kingdom: fungus. Fuzzy patches on old bread. Grows fine threads and soaks up food from the bread.) [picture]; Yeast in bread dough (back: Kingdom: fungus. One single cell, too small to see alone. Makes dough puff up.) [picture]; Bacteria in curd (back: Call: microbe. One single cell, too small to see without a microscope. Turns warm milk into curd. Not a plant, an animal or a fungus.) [picture]; Cow (back: Kingdom: animal. Four legs. Chews grass and gives milk to her calf.) [picture]; Honey bee (back: Kingdom: animal. Six legs and two pairs of wings. Collects nectar and pollen from flowers.) [picture]; Earthworm (back: Kingdom: animal. A long soft body made of rings, no legs. Lives in damp soil.) [picture]; Sea anemone (back: Kingdom: animal. Looks like a flower, but sits on a rock in the sea and catches small animals with stinging arms.) [picture]; Lotus (back: Kingdom: plant. Round leaves on the water and a big flower with many petals. Makes food from light.) [picture]; Rohu fish (back: Kingdom: animal. Lives in rivers and ponds. Has scales, and gills for breathing in water.) [picture]; Frog (back: Kingdom: animal. Starts life as a tadpole in water. The grown-up has four legs and moist skin.) [picture]; Rose-ringed parakeet (back: Kingdom: animal. A green bird with a red curved beak. Often seen in towns.) [picture]; Neem tree (back: Kingdom: plant. Many small leaflets on one stalk, and the leaves taste bitter. Stays in one place.) [picture]; Tulsi plant (back: Kingdom: plant. A small plant with a strong smell, often grown in a pot.) [picture]; Peepal tree (back: Kingdom: plant. Heart-shaped leaves with a long tip, which flutter in the lightest wind.) [picture]; Spider (back: Kingdom: animal. Eight legs, makes silk. Not an insect, because insects have six legs.) [picture]; Seaweed (a tricky card) (back: A tricky one. Seaweeds live in the sea and make food from light, but scientists put them in several different groups, and brown seaweeds are not close relatives of plants. "Seaweed" or "algae" both count as the right name. Any kingdom call gets the extra point.) [picture]
+- **Printable cards: 6 question helper cards:** Does this being stay in one place for life?; Does this being have more than four legs?; Does this being make food from light?; Does this being live in water most of the time?; Is this being bigger than a crow?; Can I see this being without a microscope?
 - **g1s1 (6 min)**  
-  *Parent does:* Cut out the 20 being cards and the 6 helper cards. Glue the front and back of each being card together, or write the clues on the back of a paper slip. Shuffle the being cards face down. Draw a score sheet with a column for each player.  
-  *Parent says:* We cut out the cards, and shuffle them. Each card shows a living being on the front, and clues on the back. Only the keeper looks at the back.  
-  *Child mode:* Cut out the cards. Shuffle them. Draw a score sheet.
-  - Note: Cutting is for the grown-up if the child is under 8. For two players, the keeper reads the card and the other guesses. Keep the cards in an envelope.
+  *Parent does:* Cut out the 20 picture cards and the 6 helper cards. Glue the front and the back of each picture card together, or copy the clues on paper slips. Shuffle the picture cards and put them in a pile, face down. Draw a score sheet with one column for each player.  
+  *Parent says:* On the front there's a living being, and on the back there are clues. Only the keeper may look.  
+  *Child mode:* In this game you have to find a secret living being with as few questions as you can. Cut out the 20 picture cards and the 6 helper cards. Shuffle the picture cards and put them in a pile, face down. Lay the helper cards open on the table, because they give you ideas for questions. Draw a score sheet with one column for each player.
+  - Note: If the cutting takes too long, do half of it yourself. You can keep the cards in an envelope and play again.
 - **g1s2 (4 min)**  
-  *Parent does:* Play one practice round with the helper cards. The grown-up is the keeper and picks the house crow. Let your child ask. Show how a vague question works, and how to ask it again as a comparison.  
-  *Parent says:* Is the being big? That depends on who looks. What could we compare her with, so that we both give the same answer?  
-  *Child mode:* Play a practice round. Ask a question. If the keeper says vague, ask it as a comparison.
-  - Note: The practice round does not count. Keep questions about one clear feature at a time.
+  *Parent does:* Play one round for practice. You are the keeper and take the cow card. Your child asks, and you say yes, no or vague. If you say vague, help your child ask again with a comparison.  
+  *Parent says:* Big? I don't know what to answer. Compared with whom?  
+  *Know this first:* A vague question is one that two people would answer differently, like "Is this being big?" A comparison, like "bigger than a crow", is clear.  
+  *Child mode:* Play one round for practice that doesn't count. One player is the keeper and looks at a card. Ask yes-or-no questions, and use the helper cards if you like. If the keeper says "vague", ask the same thing again with a comparison, such as "bigger than a crow?"
+  - Note: Each question should be about one thing only. "Is this being green and small?" is two questions.
 - **g1s3 (15 min)**  
-  *Parent does:* Play the game. Each player is the keeper twice. Write each round's mark count and points. Add them up at the end and say which question was the best in the game and why.  
-  *Parent says:* Which question took the most beings out of the game at once? Which was vague?  
-  *Child mode:* Play the rounds. Add up the points. Say which question was best.
-  - Ask: Which question was the best one of the game, and why? (good: One that sent half the beings one way.; A question about a clear feature that nobody could argue about.)
-  - Note: The best questions split the beings near the middle, as a balanced key does. A game for one child alone is also possible: play both parts, and keep the cards face down.
+  *Parent does:* Play until everybody has been the keeper twice. Write the marks and the points for each round, and add up at the end.  
+  *Parent says:* Which question threw out the most living beings at once?  
+  *Child mode:* Now play for points. You have 10 questions in each round. If you find the name, every guesser gets 11 minus the number of questions you used. If you don't, the keeper gets 5. Everybody is the keeper twice. At the end, add up the points, and the highest total wins. Which question helped you the most?
+  - Ask: Which question was the best one in the game, and why? (good: One that threw out about half of the living beings.; One that nobody could argue about.)
+  - Note: Good first questions split the cards near the middle, like "Does this being make food from light?" or "Can this being move about?" Your child may find this out after a few rounds.
 
 ## Experiments
 ### e1 · The Stranger Test: can someone who never saw your key use it? (35 min)
-- **question:** You build a branching key for eight dry kitchen seeds. Can a person who has never seen the key being made follow it to the right name for every seed?
-- **predict:** Before you build the key, guess. How many questions will your key need for eight seeds, and how many of the eight seeds will a stranger name correctly? Say why you think so.
-- **fair test:** Every seed goes through the same key, with the same stranger, one seed at a time. The seeds come in a mixed-up order that the stranger does not know. The stranger answers every question alone and must not guess a name from knowing the seeds. You never hint, and you never say a seed is right or wrong until the stranger reaches a name. All eight seeds are used, because one seed can be right by luck.
-- **safety:** Seeds are small parts. Keep them away from children under five and do not put them in the mouth or nose. Pick up spilt seeds at once, and wash hands after.
-- **record:** Fill in the table for all eight seeds. Write the number of questions in your key, and the number of seeds the stranger named correctly. Then write one sentence each for what you think, what you saw and why.
-- **results table:** Seed (in the order tested) | Name the stranger reached | Same as the real seed? (yes or no) | The question where the stranger went a different way
+- **question:** You write a branching key for eight dry kitchen seeds. Can somebody who didn't see you write it use the key to find the right name for every seed?
+- **predict:** Before you start, guess two numbers. How many yes-or-no questions will your key need for eight seeds? And how many of the eight seeds will the other person name correctly? Say why you think so.
+- **fair test:** Every seed goes through the same key with the same person, one seed at a time, in a mixed order the person doesn't know. They use only the key, even if they know the seeds from the kitchen. You don't help, and you don't show by your face whether they are right. We test all eight seeds, because with one or two the person could be right just by luck.
+- **safety:** Seeds are small, and a small child can choke on them. Keep them away from children under five, and nobody puts them in the mouth, nose or ears. Pick up seeds that fall, and wash your hands afterwards.
+- **record:** Fill in one row for each seed. Under the table, write how many questions your key has and how many seeds got the right name. Then write what you think went wrong and why.
+- **results table:** Number on the bowl | The seed's real name | The name the person reached | The question where they went another way than you
 - **s1 (4 min)**  
-  *Parent does:* Put 8 different dry seeds on a plate. Show them to your child and ask them to line them up from the biggest to the smallest. Give each a name slip. Write down their guess and their reason for the table.  
-  *Parent says:* Here are eight seeds. We will write a chain of yes-or-no questions that ends at a name. How many questions do you think we will need for eight seeds? How many do you think a stranger will get right? Why?  
-  *Child mode:* Line up the seeds. Guess how many questions you will need. Say why.
-  - Ask: How many questions will we need, and why do you think so? (good: One for each seed, so 8.; Fewer, because one question can send some seeds one way.)
-  - Note: Do not correct the guess. Most people guess 8 or 16. Write the guess on the paper. If the home does not have these eight seeds, use any eight different dry whole things, such as dry beans, dry corn, sago, sesame or cloves.
+  *Parent does:* Put one or two of each of the 8 kinds on a plate. Name them together, and write each name on a slip. Ask for the two guesses and the reasons, and write them down.  
+  *Parent says:* Here are eight kinds of seeds. We'll write yes-or-no questions so that somebody else can find each name without us. How many questions do you think we need? And how many seeds will the other person get right?  
+  *Know this first:* A branching key is a chain of yes-or-no questions that ends at a name. You start at the top, answer, follow the arrow for your answer, and go on until you reach a name.  
+  *Child mode:* We want to find out if another person can use your key. Put the 8 kinds of seeds on a plate, learn their names, and lay them in a row from the longest to the shortest. Now write down two guesses: how many yes-or-no questions will you need for eight seeds, and how many seeds will the other person name correctly? Write why you think so.
+  - Ask: How many questions will we need, and why do you think so? (good: 8, one for each seed.; Fewer, because one question can send many seeds one way.)
+  - Note: Don't say whether the guess is right. Many people guess 8 or 16. If you don't have these eight seeds, take any eight kinds of dry whole things that look different, such as other beans, dry corn, sago or cloves.
 - **s2 (10 min)**  
-  *Parent does:* Draw the first question box at the top of a large sheet. For the first question, write exactly this on purpose: Is the seed small? Draw two arrows from it, labelled yes and no. Sort the seeds into two bowls by your answer. Then make a question for each bowl that splits it again, and carry on until every bowl holds one seed. Write the seed name on a slip at each end. Write every other question as you would say it to a friend.  
-  *Parent says:* Ask me your questions as we go. Each question must send some seeds to yes and some to no. Keep going inside each bowl until only one seed is left.  
-  *Child mode:* Write the first question: Is the seed small? Then split each bowl again, until one seed is left in each bowl.
-  - Ask: Does your question send some seeds one way and some the other way? (good: Yes, some go yes and some go no.; No, so I will try another question.)
-  - Note: The first question uses the word small on purpose, so that the test later shows what goes wrong. Let your child write every other question in their own words. If a question sends all seeds one way, it has not split the group, so write a different one. Children under 8 can say the questions while a grown-up writes. There are many correct keys for the same seeds.
+  *Parent does:* Help your child draw the first question box at the top of the big sheet, with exactly these words: Is the seed small? Sort the seeds into a yes bowl and a no bowl by your child's own answer. Then split each bowl with a new question, draw the box for it, and go on until every kind is alone. Put a name slip at each end.  
+  *Parent says:* Tell me your question before you write it. Does it send some seeds to yes and some to no? Then go on with the seeds that are still together.  
+  *Know this first:* A question box holds one question. Two arrows go out of it, one marked yes and one marked no. A name box is at the end of an arrow, when only one kind of seed is left there.  
+  *Child mode:* Draw a box at the top of the big sheet and write in it: Is the seed small? Draw two arrows from it, and mark them yes and no. Sort your seeds into a yes bowl and a no bowl. Now look only at the seeds in one bowl, think of a yes-or-no question that separates them again, and draw its box under that arrow. Go on like this on both sides until every kind of seed is alone, and put the name there.
+  - Ask: Does your question send some seeds one way and some the other way? (good: Yes, some go to yes and some go to no.; No, they all go the same way, so I need another question.)
+  - Note: The first question has to be "Is the seed small?", because we need it later. The other questions are your child's own, so don't improve them. If a question sends all the seeds one way, it doesn't separate anything, and your child needs another one. Many different keys are correct. If writing is tiring, your child can say the questions and you write.
 - **s3 (3 min)**  
-  *Parent does:* Count the question boxes on the whole key, and the name boxes at the ends. Write both numbers at the bottom of the paper. Now count how many answers it takes to reach the seed that is furthest down the key.  
-  *Parent says:* Count the boxes that hold a question. Then count the boxes that hold a name. What do you notice about the two numbers?  
-  *Child mode:* Count the question boxes. Count the name boxes. Write both.
-  - Note: The question boxes number 7 and the name boxes number 8, for any correct key for eight seeds, balanced or not. If your child counted something else, look for a name box that has two seeds or a question that is missing an arrow. Do not say the rule yet. Ask what they notice.
-  - Check: A correct key for eight seeds has 8 name boxes. How many question boxes does it have? → **7**
+  *Parent does:* Count the question boxes on the whole key together, and then the name boxes. Write both numbers at the bottom of the sheet.  
+  *Parent says:* Count the boxes that have a question in them. Then count the boxes that have a name. What do you notice about the two numbers? Was your guess close?  
+  *Child mode:* Count all the question boxes on your key and write the number down. Then count all the name boxes and write that down too. Compare the numbers with each other and with your guess. What do you notice?
+  - Tried it? See why: A correct key for eight kinds has 7 questions. At the start all the seeds are in one group. Each question takes one group and makes two out of it, so each question adds just one group. To get from 1 group to 8 groups you need 7 questions.
+  - Note: If your child's key is correct, there are 7 question boxes and 8 name boxes, whatever the questions are. If the count is different, look for a name box that still has two kinds of seeds in it, or a question that sent all the seeds one way. Let your child say what they notice before you open "Tried it? See why".
+  - Check: Somebody else writes a correct key for the same eight seeds, with other questions. How many question boxes does it have? → **7**
 - **s4 (8 min)**  
-  *Parent does:* Ask the stranger to look away. Mix up the seeds in the numbered bowls and take one seed at random, with your hand closed over the seed. Hand over the key and the closed hand. The stranger starts at the top and answers each question about the seed, one at a time. Write down the name at the end of the stranger's path and the question where they went a different way from you. Do this for all eight seeds. Now ask the grown-up and the stranger the question about small, one at a time. Each answers it for three middle-sized seeds, and you write the answers down.  
-  *Parent says:* Please use only the key. Ignore what you already know about the seeds. Answer each question about this seed, and tell me when you get to a name.  
-  *Child mode:* Give the stranger the key and one seed in your closed hand. Mark where they go a different way. Do it for all eight seeds.
-  - Ask: Where did the stranger go a different way from you, and what do you think caused it? (good: At the question about small.; At a question where two seeds are about the same.)
-  - Note: If your child is the only other person at home, ask a neighbour or a friend. You can also video-call a relative and hold each seed up to the camera. Suppose the stranger and the grown-up agree about every middle seed for the small question. Then ask a third person, or write that result down as it is. Even so, nobody can say that small has one size. Stay quiet and let the stranger work alone. If the stranger errs, say nothing.
+  *Parent does:* Put each kind in a numbered bowl in a mixed order, and write on a secret list which seed is in which bowl. Your child gives the stranger the key and one seed at a time. The stranger answers each question aloud and says the name they reach. Your child follows with a finger and notes any question where the stranger goes another way. After all eight, ask the stranger and then another person, one at a time, so that they can't hear each other: Is this seed small? Do it for three seeds from the middle of your row, and write the answers down.  
+  *Parent says:* Please use only the key, even if you know this seed from your kitchen. Read each question aloud, answer it, and tell me the name you reach.  
+  *Child mode:* Put each kind of seed in a bowl with a number, all mixed up, and keep a secret list of which seed is in which bowl. Give the stranger your key and one seed at a time. They start at the top, answer each question and tell you the name at the end. Write the name in your table. If they go another way than you would, write down at which question. Don't help and don't say right or wrong. When all eight are done, take three middle-sized seeds and ask the stranger and one more person, separately, "Is this seed small?" Write down what each of them says.
+  - Ask: At which questions did the stranger go another way than you? Why do you think that happened? (good: At the question about small.; At a question where two seeds are nearly the same.)
+  - Tried it? See why: Small is not the same size for everybody. One person is thinking of a rajma and the other of a mustard seed, so the same moong can get a yes and a no. Then the two of them are on different branches, and one of them can't reach the right name any more. Did some of your other questions work well? Look at what those questions ask about.
+  - Note: No neighbour or friend at home? Make a video call and hold each seed close to the camera, next to your finger, or ask somebody in the family who was in another room. If the stranger and the second person agree about all three seeds, ask a third person, or write down that they agreed. That's a result too. Please don't correct the stranger, even if it's hard to keep quiet.
 - **s5 (5 min)**  
-  *Parent does:* Look at the question where each wrong turn happened. Rewrite it as a comparison that two people would answer in the same way, such as: Is the seed bigger than a peppercorn? Put the peppercorn on the table as a measuring stone. Cross out the old question and write the new one beside it. Test only the changed question again on the stranger.  
-  *Parent says:* Why did the stranger go a different way? How can the question use something we can both see, a count, or a comparison?  
-  *Child mode:* Rewrite each question that went wrong. Compare the seed with something you both can see.
-  - Note: Good questions use a count, a clear shape or a comparison with a real thing on the table. Poor ones use words such as big, small, dark, pretty or rough. The rewritten question may still go wrong for a seed that is almost the same size as the measuring stone. Say so, and let your child pick a different stone.
-  - Think: Which seeds are easy to put in the right bowl, and which seeds are almost on the line?
+  *Parent does:* For each question where somebody went another way, help your child find a comparison that keeps the same seeds on the yes side. For the first question, take the shortest seed from the "not small" bowl, stick it beside the question and write: Is your seed shorter than this one? Try only the new questions again with the stranger.  
+  *Parent says:* What could we write so that both of you give the same answer? Is there something you can count, or a real thing you can hold next to the seed?  
+  *Child mode:* Look at each question where the stranger went another way, and change it so that two people will give the same answer. You can count something, ask about a clear shape, or compare with a real thing. For "Is the seed small?", take the shortest seed from your no bowl, stick it next to the question and write "Is your seed shorter than this one?" Cross out the old question and check that every seed still ends at the right name. Then try the new question with the stranger.
+  - Note: When two seeds are nearly the same length, people may still disagree. Then your child can choose another seed to compare with, or ask about something else, such as the shape.
+  - Think: For which seeds is the answer easy, and which seeds are almost on the line?
 - **s6 (5 min)**  
-  *Parent does:* Hand your child the ninth seed. Ask them to follow their own key with this new seed, and write down the name at the end where it stops. Compare the new seed with the seed whose name the key gave.  
-  *Parent says:* Here is a ninth seed. It is not in your key. Follow your key with it. What name does your key give it?  
-  *Child mode:* Follow your key with the ninth seed. Look at the name it gets.
-  - Ask: What does your key say about a seed that was not in the group? (good: It gives the new seed the name of another seed.; It cannot say it does not know.)
-  - Note: The key must give the ninth seed one of the eight names, because there is no branch for I do not know. This result is certain for any key. Ask your child what to add so that every seed, including the new one, has a name. The key then holds one more question, which makes 8 questions for 9 seeds.
+  *Parent does:* Take out the ninth seed. Your child follows their own key with this seed, answers every question honestly, and writes down the name at the end.  
+  *Parent says:* This kind is not in your key. Start at the top and answer the questions anyway. Where do you end?  
+  *Child mode:* Now take the ninth kind of seed, which is not in your key. Start at the top, answer each question for this seed, and write down the name where you end. Put the new seed next to the seed with that name and compare them. What would you have to add to your key so that the new seed gets a name too?
+  - Ask: What did your key do with a seed that isn't in it? (good: It gave the new seed another seed's name.; It didn't tell me that the seed is not in the key.)
+  - Tried it? See why: Every branch of your key ends at one of eight names, because you put only those eight in. So the ninth seed has to come out as one of them, and the key gives no warning. That's why people who use keys always compare the result with a picture or a description at the end.
+  - Note: This works the same way with every key. Your child may say "none of these fits", and that's a good moment to ask how the key could say so. To give the ninth seed a place, they split the last name box with one more question, so the key has 8 questions for 9 seeds.
 ### e2 · Balanced or lopsided: which key is quicker? (20 min)
-- **question:** Two correct keys can be built for the same eight seeds. Does one need fewer answers to reach a name?
-- **predict:** Before you count, guess. Will a key that asks about one seed at a time, such as Is the seed rajma? Is the seed chana?, need more answers or fewer answers than a balanced key? Say why you think so.
-- **fair test:** Both keys name the same eight seeds, and both are drawn on paper. The only thing that changes is how the questions split the seeds. You count the answers that each seed needs in each key, and you count each seed once.
-- **safety:** Seeds are small parts. Keep them away from children under five.
-- **record:** Fill in the table. Add up each column. Write which key is quicker for most seeds, and one case when the other key would be quicker.
-- **results table:** Seed | Answers needed in the balanced key | Answers needed in the one-at-a-time key
+- **question:** Two different keys can both be correct for the same eight seeds. Do you reach a name with fewer answers in one of them?
+- **predict:** Key A splits the seeds into halves every time. Key B asks about one seed at a time: "Is this a rajma? Is this a chana?" Before you draw them, guess: in which key do you need fewer answers, if you look up every seed once? Say why.
+- **fair test:** Both keys are for the same eight seeds, and we look up every seed once in each. Only one thing is different, and that is how the questions split the seeds.
+- **safety:** Seeds are small, and a small child can choke on them. Keep them away from children under five.
+- **record:** Fill in the table and add up both columns. Write which key needs fewer answers in all. Then write one situation where you would choose the other one.
+- **results table:** Seed | Answers needed in key A (halves) | Answers needed in key B (one at a time)
 - **e2s1 (4 min)**  
-  *Parent does:* Redraw the seed key so that every question splits a group into two equal halves if you can. Split 8 into 4 and 4, then 2 and 2, then 1 and 1. Count the answers that each seed needs to reach a name, counting every arrow you follow. Write each number in the table.  
-  *Parent says:* Look at your key. Start at the top and follow the arrows to rajma. How many answers did that take?  
-  *Child mode:* Draw a balanced key. Count the answers to reach each seed.
-  - Note: The ideal key has 3 answers for every seed. If a seed needs 2 or 4, the question did not split the group evenly. Help your child fix it, or count what the key gives. Both are fine. The totals to find are: ideal balanced key 24, so 8 seeds each 3.
+  *Parent does:* Help your child draw key A for the eight seeds. The first question sends 4 kinds one way and 4 the other way, the next ones split these into 2 and 2, and the last ones into single seeds. Then count the arrows from the top to each name and write the numbers in the table.  
+  *Parent says:* Can you find a question that sends four kinds to yes and four to no? Then start at the top and go down to rajma. How many answers did you need?  
+  *Know this first:* To count the answers for a seed, start at the top of the key and go down to the seed's name. Every arrow you follow is one answer.  
+  *Child mode:* We want to find out which key needs fewer answers. First draw key A. Choose a first question that sends 4 kinds of seeds to yes and 4 to no. Under it, split each four into 2 and 2, and then each pair into single seeds. Now go from the top down to each name, count the arrows you follow, and write that number in your table.
+  - Note: It can be hard to find a question that gives exactly 4 and 4. "Is the seed round?" and "Is the seed longer than this one?" are good ones to try. If the halves aren't exact, some seeds will need 2 answers and some 4. Write down whatever the key really gives.
 - **e2s2 (8 min)**  
-  *Parent does:* Draw a second key. Its first question asks about one seed only, such as Is the seed rajma? A yes ends at the name. A no goes down to the next question, Is the seed chana? Carry on down the page until two seeds are left, and then one last question separates them. Count the answers each seed needs in this key.  
-  *Parent says:* This key asks about one seed at a time. How many answers does the first seed need? And the last seed?  
-  *Child mode:* Draw a key that asks about one seed at a time. Count the answers each seed needs.
-  - Ask: Which seeds need the most answers in this key, and which the least? (good: The last two need 7, and the first needs 1.; It depends on the order of the questions.)
-  - Note: The seven questions end with two seeds that share a final question. The answers are 1, 2, 3, 4, 5, 6, 7 and 7. The total is 35. Let your child discover the pattern of the numbers.
+  *Parent does:* Draw key B on the second sheet. The first question is: Is this a rajma? The yes arrow ends at the name. The no arrow goes to the next question: Is this a chana? Go on down the page. When only two kinds are left, one last question separates them. Count the answers for each seed.  
+  *Parent says:* This key asks about one seed at a time. Go down to the first name and count. Then go to the last one.  
+  *Child mode:* Now draw key B on a new sheet. The first question is "Is this a rajma?" The yes arrow goes to the name rajma, and the no arrow goes to the next question, "Is this a chana?" Go on like this down the page. When only two kinds are left, one last question is enough for both. Count the answers for each seed, in the same way as before, and write them in the second column.
+  - Ask: Which seeds need the fewest answers in key B, and which need the most? (good: The first one needs the fewest and the last two need the most.; It depends on the order in which I asked.)
+  - Note: Key B has 7 questions. The seeds need 1, 2, 3, 4, 5, 6, 7 and 7 answers. The last question separates two seeds, so both of them need 7. Let your child find the pattern.
 - **e2s3 (8 min)**  
-  *Parent does:* Add up the answers in each column. Compare the totals. Then think of a kitchen where one seed, such as rice, is used far more than any other. Where would you put that seed in the one-at-a-time key?  
-  *Parent says:* Add the column of the balanced key and the column of the one-at-a-time key. Which total is smaller? When would the one-at-a-time key be quicker?  
-  *Child mode:* Add up each column. Which key is quicker for most seeds? When would the other key be quicker?
-  - Note: The balanced total is 24 and the one-at-a-time total is 35, so the balanced key is quicker on average. If one seed is used most of the time, asking about that seed first saves answers on most days. The two keys both have 7 questions in all.
-  - Check: Both keys name all eight seeds. What is true of the number of questions in each key? → **Both keys have 7 questions**
+  *Parent does:* Add up each column and compare the totals with the guess. Then talk about a kitchen where one seed, for example rice, is looked up much more often than all the others.  
+  *Parent says:* Which total is smaller? And now imagine that nearly every seed somebody brings you is rice. Which key would you give them, and where would rice be in it?  
+  *Child mode:* Add up all the numbers in each column. Which key needs fewer answers in all? Was your guess right? Now think of somebody who brings you a grain of rice almost every time and another seed only once in a while. Which key would you draw for them, and what would its first question be?
+  - Tried it? See why: In key A every question throws out half of the seeds that are left, so you are quickly down to one. In key B a "no" throws out only one seed, and the last ones have to wait a long time. But if nearly everybody brings rice, a key that asks "Is this rice?" first is quicker on most days, because most people need only one answer.
+  - Note: With exact halves the totals are 24 (8 seeds with 3 answers each) and 35. If your child's halves weren't exact, the first total may be 25 or 26, which is fine. For the last question, "Is this rice?" at the top of key B is a good answer.
+  - Check: Both keys name all eight seeds. What is true about the number of question boxes in them? → **Both keys have 7 question boxes**
 
 ## Activities
-### a1 · A key in the dark: touch and smell only (20 min)
-- **record:** Draw your key as boxes with arrows. Write the three questions. Write one thing the key could not tell apart, and one more sense you would add.
+### a1 · A key for the dark: only touch and smell (20 min)
+- **record:** Draw your key with boxes and arrows, and write the three questions in it. Then write one thing your key could not tell apart, and one sense you would like to have for making keys.
 - **a1s1 (5 min)**  
-  *Parent does:* Sit your child at a table with the four things in front of them. Ask them to close their eyes or cover them with a cloth. Hand each thing to them, one at a time. Ask them to say what they feel and smell, without naming the thing.  
-  *Parent says:* Close your eyes. I will put something in your hands. Tell me what it feels like and what it smells like. Do not name it yet.  
-  *Child mode:* Close your eyes. Feel and smell each thing. Say what you notice.
-  - Note: Keep to things that are safe to touch and smell. The child sits all the time. The lemon and onion may sting a little near the eyes, so tell your child to hold them away from their face. Wash hands afterwards.
+  *Parent does:* Your child sits at the table and closes their eyes, or covers them with the cloth. Put one thing after another in their hands. They say what they feel and smell, and you write down the words.  
+  *Parent says:* Close your eyes. I'll put something in your hands. Don't tell me the name. Tell me how it feels and how it smells.  
+  *Know this first:* We notice the world with our senses: seeing, hearing, smelling, tasting, touching and some more. Today you use only two of them, touch and smell.  
+  *Child mode:* We want to make a key that works in the dark. Sit down and close your eyes, or cover them with the cloth. Somebody gives you the four things one after the other. Feel each one, smell it, and say what you notice without saying the name. They write down your words.
+  - Note: Keep the lemon and the onion whole, so that no juice gets into the eyes. Your child stays seated while the eyes are closed. Wash hands afterwards, before anybody rubs their eyes.
 - **a1s2 (8 min)**  
-  *Parent does:* Open eyes. Ask your child to write a key with three yes-or-no questions that separates the four things using only touch and smell. Draw the boxes and write the four names at the ends.  
-  *Parent says:* Write three questions that someone with their eyes closed could answer. Which feature will your first question be about?  
-  *Child mode:* Write three questions that use only touch and smell. Draw the key.
-  - Note: Questions such as Is it cold and hard? or Does it smell sharp and sour? work. Note that Does it smell strong? may be answered differently by two people.
+  *Parent does:* Eyes open again. Your child writes three yes-or-no questions that separate the four things by touch and smell only, draws the boxes and arrows, and writes the four names at the ends.  
+  *Parent says:* Could somebody answer this question with closed eyes? Would everybody give the same answer?  
+  *Child mode:* Open your eyes and look at the words you said. Write three yes-or-no questions that somebody can answer only by touching and smelling. The first question sends some of the four things to yes and the others to no. Go on until each thing is alone, and write the names at the ends.
+  - Note: Your child may ask something like "Does this smell strong?" Two people can disagree about that, so ask what one could compare with. Let your child find the questions. If they are stuck, ask which of the four feels most different from the others.
 - **a1s3 (7 min)**  
-  *Parent does:* Cover your own eyes. Your child gives you one thing and the key. Follow the key to a name. Then ask your child what they would change. Ask: what could this key not tell apart if I brought a fifth thing?  
-  *Parent says:* Use only my key and your nose. Did it find the right name? What would a dog ask first?  
-  *Child mode:* Test the key on a grown-up with eyes closed. Ask: what could the key not tell apart?
-  - Ask: If a dog wrote a key to your four things, what might the first question be? (good: A question about a smell that I cannot notice.; It would ask about smell, not sight.)
-  - Note: A dog or a goat may use smells that people cannot notice. What those animals experience is not known, but their noses are far keener than ours.
-  - Think: Which things about a seed or leaf could no sense of yours catch?
+  *Parent does:* Now you close your eyes. Your child gives you one thing and reads the key to you. Answer each question and see where you end. Do it with all four things. Then talk about a fifth thing.  
+  *Parent says:* Read me the questions, and I'll answer with my hands and my nose. Did I reach the right name? Now, if you gave me a lime, what would your key say?  
+  *Child mode:* Ask a grown-up to close their eyes. Give them one thing, read your key to them, and see which name they reach. Do this with all four things. If they reach a wrong name, change that question. Now think of a fifth thing, for example a lime. What would your key call it?
+  - Ask: If a dog wrote a key for your four things, what could the first question be? (good: Something about a smell that I can't notice.; It would be about smells, not about how things look.)
+  - Note: A lime will probably come out as lemon, because nobody put it in the key. Dogs and goats can notice many smells that people can't. We don't know what that is like for them.
+  - Think: Is there something about a leaf that none of your senses can notice?
 ### a2 · Many names, one plant: collect local names (25 min)
-- **record:** Make a table with one row for each plant and one column for each person. Add a last column for the scientific name. Mark the names that two people share.
+- **record:** Make a table with one row for each plant and a column for each person, and one more column at the end for the scientific name. Mark the names that two people share.
 - **a2s1 (5 min)**  
-  *Parent does:* Put your three plants on the table and draw a table with 4 columns: the plant, name 1, name 2, name 3. Choose three people to ask. They can be at home, a neighbour, a shop seller or a relative on a phone call.  
-  *Parent says:* We will ask three people what they call each of these plants. They may use different languages. Write down each name the way you hear it.  
-  *Child mode:* Draw a table. Choose three people to ask. Write each name the way you hear it.
-  - Note: If nobody else is around, ask your grown-up for the names in every language they know. Spice packets often print names in two languages.
+  *Parent does:* Put the three plants on the table. Your child draws a table with five columns: plant, person 1, person 2, person 3, scientific name. Choose three people: at home, next door, in a shop or on the phone.  
+  *Parent says:* Who could we ask? It would be nice to have people who speak different languages.  
+  *Child mode:* We want to find out how many names one plant can have. Put your three plants on the table. Draw a table with five columns: plant, person 1, person 2, person 3, and scientific name. Write one plant in each row. Now choose three people to ask. It's best if they speak different languages or come from different places.
+  - Note: If you can't reach three people, one person can give the names in all the languages they know. Packets of spices often have the name in two or three languages too.
 - **a2s2 (12 min)**  
-  *Parent does:* Ask each person for the name of each plant, and write the names down. Do not tell them any name first. Ask if they know a use for the plant.  
-  *Parent says:* What do you call this plant? What do you use it for?  
-  *Child mode:* Ask each person for the name and the use of each plant. Write both down.
-  - Ask: Did two people say the same name? Did one name sound like two plants? (good: Yes, some names matched.; One name was used for more than one plant.)
-  - Note: Do not correct a name. A local name can differ between villages a few kilometres apart, and one name can cover several plants.
+  *Parent does:* Your child shows each plant to each person and asks for the name, without saying any name first. They write it down the way it sounds, and ask what the plant is used for.  
+  *Parent says:* Ask them: what do you call this? And what do you use it for?  
+  *Child mode:* Show each person the three plants and ask, "What do you call this?" Don't say a name first. Write down what you hear, just the way it sounds. Then ask what they use the plant for, and write that down too.
+  - Ask: Did two people say the same name? Did anybody use one name for more than one plant? (good: Yes, two of the names were the same.; One person said the name is also used for another plant.)
+  - Note: Please don't correct a name. The same plant can have different names in two villages a few kilometres apart, and one name can be used for several plants.
 - **a2s3 (8 min)**  
-  *Parent does:* Look up the scientific names: mango is Mangifera indica, coriander is Coriandrum sativum and neem is Azadirachta indica. Write them in the last column. Ask what is the same in every row, and what is different.  
-  *Parent says:* Scientists use one two-part name in every country. Which is more useful to a botanist in Brazil, and which is more useful to a neighbour? Why?  
-  *Child mode:* Add the scientific names. Say which name helps a stranger. Say which name helps at home.
-  - Note: A scientific name is useful because it is shared, and not because it is truer than a local name. The local names often hold knowledge, such as the plant's uses, that the scientific name does not.
-  - Think: What can a local name tell you that a scientific name cannot?
+  *Parent does:* Look up the scientific names together and write them in the last column. Mango is Mangifera indica, coriander is Coriandrum sativum and neem is Azadirachta indica.  
+  *Parent says:* A scientist in Brazil and a scientist here want to talk about this tree. Which name should they use? And which name would you use at the market?  
+  *Know this first:* A scientific name has two parts. Scientists in all countries have agreed to use the same one for each kind of plant.  
+  *Child mode:* Look up the scientific name of each plant with a grown-up, and write it in the last column. (Mango is Mangifera indica, coriander is Coriandrum sativum, and neem is Azadirachta indica.) Look at your whole table. Which name would help somebody in another country? Which name would help you at the market?
+  - Note: Neither name is more correct. The scientific one is shared by more people, and the local one may tell you more, for instance what the plant is used for. For other plants, look up the name in a book or on the India Biodiversity Portal.
+  - Think: What can a local name tell you that the scientific name can't?
 
 ## Projects
 ### p1 · Six leaves, one key and one herbarium sheet (75 min, 4 days)
-- **safety:** Take only one leaf from a plant, ask before you take from someone else's pot, and never pull up a plant. Wash hands after handling leaves.
-- **record:** On the herbarium sheet, stick each leaf with its name, where you found it, the date and who collected it. Write your key on the back or on another sheet.
-- **schedule:** day 1: Collect six different leaves, write where each came from, and press them between newspaper. (20 min); day 2: Open the newspaper, swap damp pages for dry ones and press again. (5 min); day 3: Look at the pressed leaves, write a key of five questions for them, and stick them on the sheet. (30 min); day 4: Test the key on a stranger, fix one question, and write the names on the herbarium sheet. (20 min)
+- **safety:** Take only one leaf from each plant, and ask first if the pot belongs to somebody else. Use only plants a grown-up knows, because the sap of some plants burns the skin. Don't taste any leaf you don't know. Wash your hands afterwards.
+- **record:** On the sheet, write beside each leaf its name, where you found it, the date, and who collected it. Write your key on the back or on another sheet.
+- **schedule:** day 1: Collect six different leaves, write down where each one comes from, and press them between newspaper. (20 min); day 2: Open the newspaper, change the damp pages for dry ones, and press again. (5 min); day 3: Look at the pressed leaves, write a key with five questions, and stick the leaves on a sheet. (30 min); day 4: Test the key on another person, change one question, and finish the sheet. (20 min)
 - **p1s1 (20 min)**  
-  *Parent does:* Collect six leaves that look different from the market bag, the kitchen or the balcony. Take one leaf from each plant. Lay each leaf flat between two sheets of newspaper. Write a number and the place it came from on a slip. Stack the pages under two heavy books.  
-  *Parent says:* Pick six leaves that look different from one another. Where did each one come from? Write it down. We press them flat so that they can last.  
-  *Child mode:* Collect six different leaves. Press each between newspaper and write where it came from.
-  - Note: Use whole leaves with the stalk. Leaves on a stalk with several leaflets, such as drumstick, can be pressed as one. After two days the leaves are flat but not fully dry, and that is fine for this project. Fully dry leaves take about a week.
+  *Parent does:* Collect six leaves that look different, from the market bag, the kitchen or the balcony, one from each plant. Lay each one flat between two sheets of newspaper with a slip that says its number and where it's from. Put the pile under two heavy books.  
+  *Parent says:* Which six leaves look really different from each other? Where does each one come from? Write it on the slip now, because tomorrow we won't remember.  
+  *Know this first:* A herbarium is a library of pressed and dried plants. Pressing squeezes the leaves flat, and the newspaper takes the water out of them, so they don't rot.  
+  *Child mode:* You're going to make a herbarium sheet and a key for it. Find six leaves that look different from each other, and take the stalk along with each. Lay each leaf flat between two sheets of newspaper. Put a slip of paper with it, with a number and the place where you found it. Pile them all up and put two heavy books on top. Now they stay there until tomorrow.
+  - Note: A drumstick or curry leaf has many leaflets on one stalk. Press the whole stalk as one leaf. After two days the leaves are flat but not completely dry, which is enough for this project. To dry completely they need about a week.
   - Wait: Leave the leaves pressed until tomorrow
 - **p1s2 (5 min)**  
-  *Parent does:* Open the newspaper pages. If a page is damp, swap it for a dry page. Press again.  
-  *Parent says:* Look at the leaves. What has changed in one day?  
-  *Child mode:* Check the pressed leaves. Swap damp pages. Press them again.
-  - Note: Colour may fade and edges may curl. Keep the changes in mind, because a feature in a key must still be there after the plant has dried. If you miss a day, do not worry. Leaves left pressed for an extra day only dry better.
+  *Parent does:* Open the newspaper. Feel each page, and change the damp ones for dry ones. Press again.  
+  *Parent says:* What has changed since yesterday? What is still the same?  
+  *Child mode:* Take off the books and open the newspaper. Feel the pages. If a page is damp, lay the leaf on a dry page. Look at each leaf: what has changed since yesterday, and what is still the same? Then close the newspaper and put the books back for one more day.
+  - Note: If you miss a day, it doesn't matter. The leaves only get drier. Ask your child to remember what changed, because that helps with the key tomorrow.
   - Wait: Leave the leaves pressed for one more day
 - **p1s3 (30 min)**  
-  *Parent does:* Lay the six leaves on the table. Choose features that stay after drying: the shape, the edge, the number of leaflets on one stalk, how the veins run. Write a key of five questions that ends at six names. Use comparisons and counts, and not words such as pretty or rough. Stick each leaf on the sheet with glue or paper tape. Write the name under it.  
-  *Parent says:* Which features stay the same after the leaf has dried? Write a question about each feature, so that a stranger can answer it by looking and counting.  
-  *Child mode:* Write a key with 5 questions for the six leaves. Stick the leaves on a sheet.
-  - Ask: Which feature of a leaf can change as it dries, and which stays? (good: Colour fades and the smell goes.; The shape and the number of leaflets stay.)
-  - Note: There are five questions for six things, always. If the leaf names are not known, give each a letter or a name of your own. The features that fade, such as colour and smell, are not good for pressed leaves, though a healer may use them with fresh ones.
+  *Parent does:* Lay the six leaves on the table. Your child chooses features that are still there after drying, and writes a key with five questions and six names. Then they stick the leaves on the sheet and write the names.  
+  *Parent says:* Somebody may look at this sheet next year. Which things will they still be able to see or count?  
+  *Child mode:* Lay your six leaves in front of you and write a key for them. For six leaves you need five yes-or-no questions. Ask only about things that somebody could still see or count on a dry leaf, for example the shape, the edge, or how many leaflets are on one stalk. Then stick the leaves on a sheet with glue or paper tape, and write the name under each one.
+  - Ask: What about a leaf can change when it dries, and what stays? (good: The colour fades and the smell gets weaker.; The shape stays, and so does the number of leaflets.)
+  - Note: If you don't know a plant's name, use a letter or a name of your own. Questions about colour or smell worked on the first day and may not work on a dry leaf. Leave it to your child to notice this, and use the question above if they don't.
 - **p1s4 (20 min)**  
-  *Parent does:* Give the key and one pressed leaf at a time to a person who did not watch you write it. Write down where the stranger goes a different way. Fix one question. Then complete the sheet: name, place, date and the name of the person who collected the leaf, which is you.  
-  *Parent says:* Please follow only my key. Tell me when you get to a name. Where did you have to guess?  
-  *Child mode:* Test the key on a stranger. Fix one question. Finish the sheet with names, places and dates.
-  - Note: Real herbarium sheets always carry the place, the date and the name of the collector. Your sheet is a small version. Keep it in a folder, because it is something you can show next year.
-  - Think: What would a pressed leaf not tell a future reader about the living plant?
+  *Parent does:* Give the key and one pressed leaf at a time to somebody who didn't see your child write it. Note where they go another way. Change one question. Then complete the sheet with the name, the place, the date and the collector, who is your child.  
+  *Parent says:* Please use only the key, and tell us the name you reach. Was there a question where you had to guess?  
+  *Child mode:* Give your key to somebody who didn't see you write it, and let them look at one leaf at a time. Cover the names on the sheet first. Write down the question where they go another way or have to guess, and change that question. Then finish your sheet. Write the name, the place and the date for each leaf, and who collected it. That's you.
+  - Note: Real herbarium sheets always have the place, the date and the name of the person who collected the plant. Without them, scientists later can't use the sheet for much. Keep the sheet in a folder, and it will last for years.
+  - Think: What can somebody who reads your sheet in a hundred years not find out about the living plant?
 
 ## Challenges
-### ch1 · A key with no words: a seed sorter that names the seeds (40 min)
-- **problem:** Make a way for a person to find out which of four kinds of dry seeds they are holding, using no written words at all.
-- **safety:** A grown-up cuts the holes in the cardboard. Seeds are small parts, so keep them away from children under five.
-- **your turn:** Design a sorter or key of your own for four kinds of seeds. What feature did you choose, and which feature do you think no machine could sense?
-- **constraints:** Use only things from home, such as cardboard, a cup, a plate, a spoon and paper.; The key must work on at least four kinds of seeds, with one unnamed seed at a time.; No written words. Pictures, shapes, holes, trays and your own actions are allowed.; A friend who did not watch you build it must name each seed correctly at least three times out of four.
-- **general:** A picture key on paper. Each question shows a picture of a seed. The user lays the seed on the picture and checks if the two match.; A set of cardboard sheets with holes of three sizes, stacked, so that each seed falls through the first hole big enough for the seed.; A tray with a slope, so that round seeds roll off the end and flat seeds stay.
-- **creative:** A touch key with seeds glued on cards in a row, where a user feels the seeds and slides to the card that matches.; A game of three cups. A seed that floats goes in one cup, and a seed that sinks goes in another, so water asks the question.; A key made of a long ribbon with knots for the answers, in which a user follows the knots.
+### ch1 · A key without words: build a seed sorter (40 min)
+- **problem:** Build something that tells a person which of four kinds of dry seeds they are holding, without one written word.
+- **safety:** A grown-up makes the holes in the cardboard, because scissors and pencil points can slip. Seeds are small, and a small child can choke on them, so keep them away from children under five.
+- **your turn:** Think of a sorter of your own for four kinds of seeds. Which feature does it use? And is there something about a seed that no machine from home could find out?
+- **constraints:** Use only things from home, such as cardboard, a cup, a plate, a spoon and paper.; Your key must work for at least four kinds of seeds, with one seed at a time.; No written words. Pictures, shapes, holes, trays, and shaking or tilting are allowed.; You win if a friend who didn't see you build it finds the right kind at least three times out of four.
+- **general:** A picture key on paper. Each question is a picture, and you lay the seed on the picture to see if the two match.; A sheet with a hole. Some seeds fall through when you shake it and others can't.; A slope. Some seeds roll down to the end and others stay where they are.
+- **creative:** A touch key: one seed of each kind is glued on a card, and you feel your seed and then the cards with closed eyes.; A bowl of water that asks the question: does the seed float or sink?; A long string with knots, where each knot tells the hand which way to go next.
 - **ch1s1 (8 min)**  
-  *Parent does:* Put the four kinds of seeds in four piles. Look for features that a machine could sense, such as size, roundness, or whether the seed rolls. Write nothing. Draw the differences you see.  
-  *Parent says:* What is different about these seeds that a hole, a slope or a tray could tell apart, with no words?  
-  *Child mode:* Look at four seeds. Find differences that a hole or a slope could sense.
-  - Note: Smaller seeds fall through smaller holes. Round seeds roll down a slope. Flat ones slide. Cut the cardboard yourself if the child is under 10.
+  *Parent does:* Put the four kinds in four piles. Your child plays with them: rolls them, shakes them, compares their sizes. They draw what they find, without words.  
+  *Parent says:* Try things out. Which ones roll? Which ones would fit through a small hole?  
+  *Child mode:* You want to build a key that works without any words. Put your four kinds of seeds in four piles and try things out. Which ones roll when you tilt the plate? Which ones are thin enough for a small hole? Which ones stay where they are? Draw each difference you find. You'll need it for your key.
+  - Note: Don't suggest a machine yet. Your child first has to notice what the seeds do.
 - **ch1s2 (20 min) · grown-up needed**  
-  *Parent does:* Build the sorter in layers. A grown-up cuts the holes. Top sheet: cut a hole a little wider than a chana but narrower than a rajma. Try each seed over the hole before you cut the hole. Tilt the sheet over a cup. The rajma slides off the low edge into the cup, and the other three fall through. Second sheet: cut a hole that rice and mustard fall through, but a chana cannot. Tilt it the same way, so the chana slides off. Last sheet: no hole, tilted a little. The round mustard rolls off, and the long rice grains stay. Draw a picture of each seed on the cup or tray where that seed ends.  
-  *Parent says:* Each hole asks a question: does this seed fit? The tray at the bottom says the name with a picture. Where will each seed end up?  
-  *Child mode:* Build a sorter with holes of different sizes and trays. Draw a picture of each seed at the tray where the seed belongs.
-  - Note: This is the same shape as a key: each level asks a yes-or-no question, and each cup is a name. If a hole will not separate two seeds, change the feature and not the seeds. Try a slope instead.
+  *Parent does:* Your child plans the sorter on paper and then builds it. You make the holes. Push a pencil through the cardboard, with a lump of dough or an eraser under it. At each end there is a picture of the seed.  
+  *Parent says:* What is your first question, and how does the cardboard ask it? Where does a seed go for yes, and where for no?  
+  *Child mode:* In a key, every question has two ways to go. So decide: what will your sorter ask first, and how will it ask without words? Maybe with a hole, a slope or a picture. Where do the yes seeds go, and where do the no seeds go? Go on until each kind ends in a different place, and draw a picture of that seed there. Try every seed yourself. A grown-up makes the holes.
+  - Tried it? See why: Here is one sorter that works for rajma, kabuli chana, mustard and rice. The first question is a hole as thick as a pencil in a tray. Put the seed on the tray and shake it gently over the hole. Mustard and rice fall through, and rajma and chana are too thick. The second question is a slope, a piece of cardboard with one side on a book. The round ones, mustard and chana, roll down, and the flat or long ones, rice and rajma, mostly stay. So a hole and a slope are enough to find all four.
+  - Note: If a hole doesn't separate two kinds, change the question, for example from a hole to a slope. If your child is stuck for a long time, open "Tried it? See why", where one sorter is explained.
 - **ch1s3 (12 min)**  
-  *Parent does:* Hand a friend or a grown-up one unnamed seed at a time. They drop it in at the top. Write down which tray each seed reached, and whether the tray was right. Then ask your child what to change.  
-  *Parent says:* Drop the seed in at the top and see which tray the seed lands in. Was it the right tray? What would you change?  
-  *Child mode:* Let a friend drop in each seed. Check which tray it lands in. Change one thing.
-  - Ask: Which seed was hardest to sort, and why? (good: Two seeds have almost the same size.; A seed is round and flat, so the seed both rolls and slides.)
+  *Parent does:* A friend or a grown-up takes one seed at a time, without being told the kind, and uses the sorter. Write down where each seed ends and whether that's right.  
+  *Parent says:* Don't explain anything. Just watch what they do. Where do they stop and think?  
+  *Child mode:* Give a friend one seed at a time and let them use your sorter. Don't say how it works. Count how many of the four seeds reach the right picture. If one goes wrong, change one thing and try again. Changing only one thing shows you what helped.
+  - Ask: Which seed was the hardest to sort, and why? (good: Two of them are nearly the same size.; One seed sometimes rolls and sometimes stays.)
+  - Note: Three right out of four is enough. A seed that sometimes rolls and sometimes stays is like a question that people answer in two ways, so your child has met the same problem as in the Stranger Test.
 
 ## Worksheets
 ### Building and using a key (core) (core, 15 questions)
-1. (sort) Sort each question by whether two different people would answer it in the same way.  
-   **Answer:** Does the leaf have exactly three leaflets? → Good key question; Is the flower a pretty colour? → Poor key question; Is the seed larger than a rice grain? → Good key question; Does the stem feel rough? → Poor key question; Is the bird smaller than a myna? → Good key question; Is the fruit tasty? → Poor key question. *Why:* A good question uses a count, a shape or a comparison with something both people can see. Words such as pretty, rough and tasty depend on who is looking.
-2. (mcq) A key for 8 spices asks first about one spice only. What is the main problem?  
-   Options: Most spices need many answers before they reach a name / The key will name the spices wrongly / The key will need more than 7 questions  
-   **Answer:** Most spices need many answers before they reach a name. *Why:* The key still has 7 questions and can still be correct. A first question that picks off one spice leaves seven to sort, so most spices need many answers.
+1. (sort) Would two different people answer these questions in the same way? Sort them.  
+   **Answer:** Does the leaf have exactly three leaflets? → Good key question; Is the flower a pretty colour? → Poor key question; Is the seed larger than a rice grain? → Good key question; Does the stem feel rough? → Poor key question; Is the bird smaller than a myna? → Good key question; Is the fruit tasty? → Poor key question. *Why:* You can check a count, a shape or a comparison with something both people can see. Whether something is pretty, rough or tasty depends on who is answering.
+2. (mcq) A key for 8 spices first asks about one spice only. What is the main problem?  
+   Options: Most spices need many answers before they reach a name / The key will give the spices wrong names / The key will need more than 7 questions  
+   **Answer:** Most spices need many answers before they reach a name. *Why:* The key still has 7 questions and every name can be right. But a no throws out only one spice, so the other seven are still waiting.
 3. (fill) A correct key has 15 questions. It separates ____ things.  
-   **Answer:** ['16']. *Why:* A key always has one question fewer than the things it separates. 15 + 1 = 16.
-4. (truefalse) A key will name any seed correctly, even a seed that was not one of the seeds the key was built for.  
-   **Answer:** False. *Why:* False. A key can only lead to the names that were put into it. A seed that was left out will be given the name of another seed.
-5. (match) Match each poor question to a better question that two people can answer in the same way.  
-   **Answer:** Is the seed big? → Is the seed bigger than a peppercorn?; Is the leaf rough? → Does the leaf edge have teeth like a saw?; Is the flower pretty? → Does the flower have five petals?; Is the tree tall? → Is the tree taller than a one-storey house?. *Why:* Each better question replaces a word about opinion with a count or a comparison with a real thing.
-6. (order) Put these steps of making and testing a key in the order you would do them.  
-   **Answer:** ['Look for a feature that splits the group near the middle', 'Write the question as a comparison or a count', 'Repeat inside each half until one thing is left in each', 'Give the key and one unnamed thing to a stranger', 'Rewrite the question where the stranger went a different way']. *Why:* You build the key first, then test it on someone who did not make it, and only then fix what went wrong.
-7. (write) A friend's key to six greens begins with the question Is it tasty? Say why this is a poor first question.  
-   **Answer:** Tasty depends on who is eating. Two people may answer differently, so they would go down different branches. A better first question counts or compares something that both people can see, such as whether each leaf grows in threes.. *Why:* A strong answer says that the answer changes with the person, and gives a replacement that anyone can check.
-8. (draw) Draw a three-question key for a spoon, a tumbler, a plate and a ladle. Write the names at the ends.  
-   **Answer:** A top question box with two arrows, one more question box on each side, and four name boxes at the ends. Each question can be answered by looking.. *Why:* Four things need 3 questions. Each question must split its group into two, so all four names are reached.
+   **Answer:** ['16']. *Why:* A key has one question fewer than the things it names, so here there are 15 + 1 = 16 things.
+4. (truefalse) A key can also give the right name to a seed that was never put into it.  
+   **Answer:** False. *Why:* False. A key can only lead to the names that are in it. Any other seed ends at the name of some other seed.
+5. (match) Match each poor question to a better one that two people answer in the same way.  
+   **Answer:** Is the seed big? → Is the seed bigger than a peppercorn?; Is the leaf rough? → Does the leaf edge have teeth like a saw?; Is the flower pretty? → Does the flower have five petals?; Is the tree tall? → Is the tree taller than a one-storey house?. *Why:* The better questions count something, or compare with a real thing. So nobody has to guess what big, pretty or tall means.
+6. (order) You make a key and test it. Put the steps in the right order.  
+   **Answer:** ['Look for a question that splits the group near the middle', 'Write it so that people can count or compare', 'Split each half again until every thing is alone', 'Give the key and one thing at a time to somebody else', 'Change the question where that person went another way']. *Why:* The key has to be finished before somebody else can test it, and only the test shows you which question to change.
+7. (write) A friend's key to six greens begins with "Is this tasty?" Why is this a poor first question?  
+   **Answer:** Whether something is tasty depends on who is eating. Two people may give different answers and go down different branches. It would be better to ask something both can check, for example whether the leaflets come in threes.. *Why:* Your answer is good if it says that different people would answer differently, and gives a question anybody can check.
+8. (draw) Draw a key with three questions for a spoon, a tumbler, a plate and a ladle.  
+   **Answer:** One question box at the top with two arrows, one more question box on each side, and the four names at the ends. Somebody who looks at the things can answer each question.. *Why:* Four things need 3 questions. Each question has to separate the things that are still together.
 9. (count) A key splits every group in half. Each thing needs 5 answers. How many things does it separate?  
-   **Answer:** 32. *Why:* Each answer doubles the number: 2, 4, 8, 16, 32. Five answers separate 32 things.
-10. (perspective) Two views on how to name a plant you meet every day.  
-   **Answer:** Answers vary. A strong answer says recognition is quick for plants you know well. A key helps with a new plant. Both views are true in different cases.. *Why:* Both views are true for different jobs. Recognition grows from meeting a plant many times. A key shows its reasons to a stranger.
-11. (mcq) A key to adult beetles is used on a grub. What is the most likely result?  
-   Options: The key says it is not a beetle / The key gives the right name / A wrong name, because the grub looks nothing like the adult  
-   **Answer:** A wrong name, because the grub looks nothing like the adult. *Why:* A key has no answer for a stage it was not built for. A grub is given the name of some adult, which is wrong.
-12. (truefalse) Green moong and black urad sit on different branches of a key. So they are distant relatives.  
-   **Answer:** False. *Why:* False. The key splits by colour, which a person chose for speed. Moong and urad are close relatives.
-13. (mcq) Which two beings belong to the same kingdom?  
+   **Answer:** 32. *Why:* Each answer doubles the number: 2, 4, 8, 16, 32. So five answers in a row can separate 32 things.
+10. (perspective) Two people talk about how to name a plant.  
+   **Answer:** There is more than one good answer. For a plant you know well, recognising is quick and works. For a new plant a key helps, and it shows you the reasons.. *Why:* Both are right, for different situations.
+11. (mcq) Somebody uses a key to grown-up beetles for a grub, a young beetle. What will most likely happen?  
+   Options: The key says this is not a beetle / The key gives the right name / The key gives a wrong name, because grubs look different  
+   **Answer:** The key gives a wrong name, because grubs look different. *Why:* The key was written for grown-ups only. It has no answer for a grub, so the grub ends at the name of some grown-up beetle.
+12. (truefalse) Green moong and black urad are on different branches of a key, so they are not close relatives.  
+   **Answer:** False. *Why:* False. The writer chose colour because it's easy to see. In the family tree, moong and urad are close relatives.
+13. (mcq) Which two belong to the same kingdom?  
    Options: A mushroom and a mango tree / Bread mould and a mushroom / A sea anemone and a lotus  
-   **Answer:** Bread mould and a mushroom. *Why:* Bread mould and a mushroom both soak up food through fine threads, so both are fungi. An anemone is an animal, and a mushroom is not a plant.
-14. (fill) A being who grows as fine threads and soaks up food from what she grows on belongs to the ____ kingdom.  
-   **Answer:** ['fungus', 'fungi']. *Why:* Fungi, such as mushrooms and bread mould, take in food through threads and do not make food from light.
-15. (odd) Which is the odd one out? A key to trees, a nurse's questions, a phone repair chart, or a recipe book's index.  
-   **Answer:** The index of a recipe book. The other three are chains of yes-or-no questions that lead to a name or a decision. An index lists words with page numbers.. *Why:* A branching key has questions with two answers that lead on to the next question. An index has no questions.
+   **Answer:** Bread mould and a mushroom. *Why:* Bread mould and mushrooms both break food down outside the body and soak it up through fine threads, so both are fungi. A sea anemone is an animal and a lotus is a plant.
+14. (fill) Somebody grows as fine threads and soaks up food from old bread. This is the ____ kingdom.  
+   **Answer:** ['fungus', 'fungi']. *Why:* Fungi, such as mushrooms and bread mould, take in food through their threads. They don't make food from light.
+15. (odd) Which is the odd one out? A key to trees, a nurse's questions, a phone repair chart, or a dictionary.  
+   **Answer:** The dictionary. The other three are chains of questions, where each answer takes you to the next question or to the end. A dictionary is a list in the order of the alphabet.. *Why:* In a key you answer a question and go on from there. In a dictionary there is nothing to answer.
 ### Beyond the seed key (stretch) (stretch, 15 questions)
-1. (mcq) A shop sells fish fillets with no head or skin. Which method can still check the kind of fish?  
-   Options: A DNA barcode read in a laboratory / A key that asks about body colour / A phone app that reads the fish's stripes  
-   **Answer:** A DNA barcode read in a laboratory. *Why:* A barcode needs only a small piece of the fish. The colour and stripes have gone with the skin.
+1. (mcq) A shop sells pieces of fish without head or skin. How can somebody still check the kind of fish?  
+   Options: Read the DNA barcode in a laboratory / Use a key that asks about the colour of the body / Use a phone app that looks at the stripes  
+   **Answer:** Read the DNA barcode in a laboratory. *Why:* The DNA is in the cells of every small piece. The colour and the stripes went away with the skin.
 2. (truefalse) All scientists agree on one meaning of the word species.  
-   **Answer:** False. *Why:* False. There are several working meanings. Breeding together, body features and DNA sometimes draw the lines in different places.
-3. (fill) A balanced key for 64 things needs ____ answers to reach any one thing.  
-   **Answer:** ['6']. *Why:* Each answer doubles the number: 2, 4, 8, 16, 32, 64. That is six doublings.
-4. (mcq) A key picks off one thing at a time. For 8 things, the most answers one thing may need is  
+   **Answer:** False. *Why:* False. "They can have young together", the features of the body and the DNA don't always give the same groups, so scientists still argue.
+3. (fill) A key splits 64 things in half every time. You need ____ answers to reach one thing.  
+   **Answer:** ['6']. *Why:* Each answer doubles the number: 2, 4, 8, 16, 32, 64. That's six answers.
+4. (mcq) A key takes out one thing at a time. With 8 things, how many answers can one thing need?  
    Options: 3 / 7 / 8  
-   **Answer:** 7. *Why:* The last two things in such a key both need 7 answers. The balanced key needs 3 for each thing.
-5. (sort) Sort each identifying job by the way that suits it best.  
-   **Answer:** A seller tells apart three kinds of keerai at once → Recognition at a glance; A beginner names a wildflower step by step → A written key; An inspector checks a pack of frozen fish → A DNA barcode; A bird watcher names a bird flying far away → Recognition at a glance; A scientist checks two insects that look the same → A DNA barcode; A school group names six trees on the school ground → A written key. *Why:* Recognition comes from many meetings. A key gives a beginner reasons. A barcode helps when bodies look alike or are missing.
-6. (match) Match each kingdom or group to what the beings in it do.  
-   **Answer:** Plants → make their own food from light; Animals → eat other living beings and digest the food inside the body; Fungi → soak up food through fine threads; Bacteria → single cells too small to see without a microscope. *Why:* These are the working differences used to start a key to all life. Some beings are hard to place.
-7. (order) Put these keys in order from the fewest to the most things they can separate.  
-   **Answer:** ['A key with 2 answers for each thing', 'A key with 4 answers for each thing', 'A key with 7 answers for each thing', 'A key with 10 answers for each thing']. *Why:* Each extra answer doubles the number: 4, 16, 128 and 1,024.
-8. (write) A key names every white flower wild jasmine. What should the student ask before trusting the key?  
-   **Answer:** Which place, which group of plants and which time of year was the key written for? Does it include a way to say that a flower does not fit?. *Why:* A key holds only the names its maker put in. A student should check its place, group and stage of life, and look at a picture to compare.
-9. (draw) Draw two keys for the same four seeds, one splitting by size first and one by shape first. Can both be right?  
-   **Answer:** Two small branching trees with the same four names in different positions. Both can be right, because a key is made for easy use and many keys can lead to the same names.. *Why:* Many correct keys can exist for the same group. A key shows an easy path to a name and not how the seeds are related.
-10. (perspective) Two ways to decide what a species is.  
-   **Answer:** Answers vary. A strong answer notes that the breeding test is hard to use when plants cross freely, and that Darwin's view expects blurry lines. It may also say each view helps for different beings.. *Why:* No view is marked right, because scientists still use several working meanings and argue about them.
-11. (mcq) Two people answer Is the seed dark? in different ways. What does this tell you?  
-   Options: One of the two people is wrong / The seed has changed colour / The question depends on who looks, so rewrite it as a comparison  
-   **Answer:** The question depends on who looks, so rewrite it as a comparison. *Why:* The seed did not change. The word dark means different things to different people.
-12. (count) A balanced key must separate 1,000 things. At least how many answers will some thing need?  
-   **Answer:** 10. *Why:* Nine answers separate 512 things. Ten answers separate 1,024 things, so ten are needed.
-13. (truefalse) A key puts bats and butterflies on one branch. So they share a nearer ancestor than a bat and a mouse.  
-   **Answer:** False. *Why:* False. A key puts them together because both fly. A bat is closer kin to a mouse.
-14. (mcq) Why do photo apps do worst on many tropical insects?  
-   Options: The insects move too fast to be photographed / Few named pictures of them exist for the program to learn from / Insects have no features to look at  
-   **Answer:** Few named pictures of them exist for the program to learn from. *Why:* A program learns from pictures that people have already named. Where those are few, it has little to compare with.
-15. (write) A branching shape is used outside biology. Name one example and say where its weakness would show.  
-   **Answer:** A nurse's questions, a phone repair guide or a computer decision tree. If one early answer is wrong, every later step follows the wrong branch.. *Why:* The fast, checkable shape has one weak point: one early mistake leads on to a wrong answer.
+   **Answer:** 7. *Why:* The first thing needs 1 answer, and the last two need 7 each, because all the other questions come before them.
+5. (sort) Which way of finding a name fits best? Sort the situations.  
+   **Answer:** A woman tells three kinds of keerai apart at once → Recognition at a glance; A beginner finds the name of a wild flower step by step → A written key; An inspector checks a pack of frozen fish → A DNA barcode; Somebody names a bird who is flying far away → Recognition at a glance; A scientist checks two insects who look the same → A DNA barcode; A group names six trees on the school ground for the first time → A written key. *Why:* You recognise what you have met many times. A key helps a beginner and gives reasons. DNA helps when the bodies look alike or when only a piece is there.
+6. (match) Who does what? Match.  
+   **Answer:** Plants → make their own food using light; Animals → take food in and digest it inside the body; Fungi → break food down outside and soak it up; Bacteria → are single cells, too small to see without a microscope. *Why:* The way they get food separates plants, animals and fungi. Bacteria are in none of these three kingdoms.
+7. (order) Each key splits its group in half every time. Which one separates the fewest things? Put them in order.  
+   **Answer:** ['A key with 2 answers for each thing', 'A key with 4 answers for each thing', 'A key with 7 answers for each thing', 'A key with 10 answers for each thing']. *Why:* Each extra answer doubles the number, so they separate 4, 16, 128 and 1,024 things.
+8. (write) A key gives every white flower the name wild jasmine. What should you ask before you trust it?  
+   **Answer:** Which place, which plants and which time of the year was the key written for? Does the flower really fit the description of wild jasmine?. *Why:* A key only has the names its writer put in, and gives no warning when a flower doesn't belong. So check whom it is for, and compare with a picture at the end.
+9. (draw) Draw two keys for the same four seeds. One asks about size first and one about shape. Can both be right?  
+   **Answer:** Two small keys with the same four names in different places. Both can be right, because both lead every seed to the right name.. *Why:* The writer of a key chooses the questions, so there can be many correct keys for the same seeds.
+10. (perspective) Two scientists say what a species is.  
+   **Answer:** There is more than one good answer. Mayr's test is difficult here, because the two groups do breed with each other. Darwin expected that the lines are not sharp. You can also say that each view helps with different beings.. *Why:* Scientists still use more than one meaning and argue about them, so nobody has the one right answer.
+11. (mcq) Two people answer "Is the seed dark?" in different ways. What does this tell you?  
+   Options: One of the two is wrong / The seed has changed colour / The question should be changed to a comparison  
+   **Answer:** The question should be changed to a comparison. *Why:* The seed is the same. Dark means different things to different people, so give them something to compare with, such as a peppercorn.
+12. (count) A key splits 1,000 things in half every time. How many answers will some things need?  
+   **Answer:** 10. *Why:* Nine answers can separate only 512 things. Ten can separate 1,024, so for 1,000 things you need ten.
+13. (truefalse) A key puts bats and butterflies on one branch. So a bat is closer kin to a butterfly than to a mouse.  
+   **Answer:** False. *Why:* False. The key puts them together because both can fly. In the family tree, a bat is a much closer relative of a mouse.
+14. (mcq) Why do photo apps often give a wrong name for small insects?  
+   Options: Insects move too fast for a photo / There are few named photos for the program to learn from / Insects have no features  
+   **Answer:** There are few named photos for the program to learn from. *Why:* The program learns from photos that already have a name. Where there are only a few, it can't learn much.
+15. (write) Name one place outside biology where people use branching questions. Where would one wrong answer do harm?  
+   **Answer:** For example a nurse's questions, a phone repair chart or a computer program. If an early answer is wrong, all the later questions are on the wrong branch, and the end is wrong too.. *Why:* It has the same shape as a key, so it also has the same weak point.
 ### Faulty keys and open questions (challenge) (challenge, 15 questions)
-1. (mcq) A key first asks Does the plant have flowers? A plant in winter has none. What is the problem?  
-   Options: The answer changes with the season / The plant must belong to another kingdom / The key is correct, so the plant is not in the key  
-   **Answer:** The answer changes with the season. *Why:* A feature that comes and goes is risky as a first question. The key writer should say which season the key is for, or use a feature that stays.
+1. (mcq) A key first asks "Does the plant have flowers?" Your plant has none this month. What is the problem?  
+   Options: The answer changes with the season / The plant must belong to another kingdom / The plant can't be in the key  
+   **Answer:** The answer changes with the season. *Why:* The same plant would get a yes in one month and a no in another. The writer should choose a feature that stays, or say that the key is only for plants in flower.
 2. (truefalse) Adding one more kind to a key for 8 kinds always adds exactly one question.  
-   **Answer:** True. *Why:* True. A key for any number of things holds one question fewer than the things. Eight kinds need 7 and nine need 8.
+   **Answer:** True. *Why:* True. A correct key has one question fewer than the kinds. Eight kinds need 7 questions and nine kinds need 8.
 3. (fill) A key to 30 plants holds ____ questions.  
-   **Answer:** ['29']. *Why:* 30 minus 1 equals 29.
-4. (mcq) A student says two seeds on neighbouring branches are close relatives. What could test this?  
+   **Answer:** ['29']. *Why:* One question fewer than the plants: 30 − 1 = 29.
+4. (mcq) Two seeds are next to each other in a key. Are they close relatives? How could you find out?  
    Options: Look at the key again / Compare their DNA or other evidence of shared ancestors / Ask which seed is bigger  
-   **Answer:** Compare their DNA or other evidence of shared ancestors. *Why:* The branches of a key are chosen for easy use. Relatedness has to come from evidence about ancestors.
-5. (write) A sponge stays on a sea rock and filters tiny living beings from the water for food. Which kingdom is she in?  
-   **Answer:** The animal kingdom. She takes in other living beings as food. Staying in one place is no test, because plants and fungi also stay in one place.. *Why:* Two kinds of mistake are common here: judging by staying still, or by living in water. How a being gets food is the feature that separates the kingdoms.
-6. (match) Match each key to a place or stage where it must not be used.  
-   **Answer:** A key to adult dragonflies → On a young dragonfly in a pond; A key to the flowers of a hill forest → On a plant before her first flowers; A key to the common birds of towns → In a deep forest; A key to the trees of Kerala → In the Thar desert. *Why:* Each key was written for one group, one place or one stage. Outside that, it will give a wrong name without warning.
-7. (mcq) One scientist calls two bird groups one species by DNA. Another calls them two by song. What explains this?  
-   Options: One of them has not looked carefully / Birds change species every year / They use different working meanings of species  
-   **Answer:** They use different working meanings of species. *Why:* Species has several working meanings, and DNA and song can draw lines in different places.
-8. (perspective) Will phone apps make printed keys useless?  
-   **Answer:** Answers vary. A strong answer points out that apps are quick for common kinds and weak for kinds with few pictures. It may suggest testing an app on an unusual plant.. *Why:* Scientists still argue about this. The answer may depend on the group of living beings and on how many are named.
-9. (write) In two sentences, explain why a correct key can still give a wrong family tree.  
-   **Answer:** A key is made by a person for speed, and the branches follow features chosen for easy use. A family tree follows shared ancestors, so the two can disagree.. *Why:* A key may place a bat with a butterfly because both fly, while the family tree places the bat next to a mouse.
-10. (draw) Draw a question box that rewrites Is the stem thin? so that a stranger gives the same answer as you.  
-   **Answer:** A box with a comparison such as Is the stem thinner than a pencil? and arrows labelled yes and no.. *Why:* A comparison with a real thing is the same for every person who checks.
-11. (count) A key picks off one kind at a time. With 20 kinds, how many answers might the last kind need?  
-   **Answer:** 19. *Why:* The last two kinds both need 19 answers, because each question removes only one kind.
-12. (mcq) Which first question separates a sea anemone from a flower?  
-   Options: Does this being stay in one place? / Does this being catch and eat small prey? / Does this being have a pretty colour?  
-   **Answer:** Does this being catch and eat small prey?. *Why:* Both stay in one place and some anemones are colourful. Only the anemone, an animal, catches prey.
-13. (truefalse) A DNA barcode can name a kind that nobody has ever described and put in a library.  
-   **Answer:** False. *Why:* False. A barcode can show that a being differs from the known kinds, but it can only name kinds that are already in the library.
-14. (write) Write one question about naming living beings that nobody can answer yet. Say how someone could start to look for the answer.  
-   **Answer:** For example: How many kinds of living beings are there on Earth? A person could start by counting the kinds in one square metre of soil and thinking how that adds up.. *Why:* A good answer asks something that is really open and suggests a first step.
-15. (mcq) Why do some keys say for adult males only?  
+   **Answer:** Compare their DNA or other evidence of shared ancestors. *Why:* The writer chose the branches to make finding easy. Who is related has to come from evidence about ancestors.
+5. (write) A sponge stays on one rock in the sea and filters tiny living beings out of the water to eat. Which kingdom?  
+   **Answer:** Animals. A sponge takes in other living beings and digests them inside the body. Staying in one place doesn't decide it, because plants and fungi do that too.. *Why:* It's easy to go wrong here if you look at who moves about. Ask how they get their food.
+6. (match) Match each key to a living being it does not work for.  
+   **Answer:** A key to grown-up dragonflies → A young dragonfly in a pond; A key to hill plants in flower → A hill plant before the first flowers; A key to the common birds of towns → A bird deep in the forest; A key to the trees of Kerala → A tree in the Thar desert. *Why:* Each key was written for one group, one place or one stage of life. For anybody else it gives a wrong name without a warning.
+7. (mcq) One scientist counts two groups of birds as one species, and another counts two. Why can this happen?  
+   Options: One of them has not looked carefully / Birds change species every year / They use different meanings of the word species  
+   **Answer:** They use different meanings of the word species. *Why:* One may be comparing DNA and the other the songs. These don't always put the line in the same place.
+8. (perspective) Will phone apps replace printed keys?  
+   **Answer:** There is more than one good answer. Apps are quick for common plants and weak where few photos exist. You could test an app on a plant whose name you already know.. *Why:* People are still arguing about this. It may also depend on which living beings you ask about.
+9. (write) A key can be correct and still not show who is related. Explain why, in two sentences.  
+   **Answer:** The writer of a key chooses features that are easy to see, so that you find the name quickly. A family tree shows who shares ancestors, and nobody can choose that.. *Why:* For example, a key may put a bat next to a butterfly because both fly, but a bat is a much closer relative of a mouse.
+10. (draw) Change "Is the stem thin?" so that somebody else gives the same answer as you. Draw the question box.  
+   **Answer:** A box with a comparison, such as "Is the stem thinner than a pencil?", and two arrows marked yes and no.. *Why:* Everybody can hold a pencil next to the stem and see.
+11. (count) A key takes out one kind at a time. With 20 kinds, how many answers does the last kind need?  
+   **Answer:** 19. *Why:* There are 19 questions in all, and the last two kinds are separated only by the last one. So both need 19 answers.
+12. (mcq) Which question separates a sea anemone from a flower?  
+   Options: Does this being stay in one place? / Does this being catch and eat small animals? / Does this being have a pretty colour?  
+   **Answer:** Does this being catch and eat small animals?. *Why:* Both stay in one place and both can be colourful. But only the sea anemone, who is an animal, catches small animals and eats them.
+13. (truefalse) A DNA barcode can give you the name of a kind nobody has ever described.  
+   **Answer:** False. *Why:* False. The barcode can show that somebody is different from all the kinds in the list. But there is no name to find until people give one.
+14. (write) Write one question about naming living beings that nobody can answer yet. How could somebody start on it?  
+   **Answer:** For example: how many kinds of living beings are there on Earth? Somebody could start by counting all the kinds in one square metre of soil.. *Why:* Your answer is good if the question is really open, and if you have an idea for a first step.
+15. (mcq) Why do some keys say "for adult males only"?  
    Options: Features change with age and sex / Males are easier to find / Females have no names  
-   **Answer:** Features change with age and sex. *Why:* Living beings change with age, sex and season. A key states the group whose features it uses.
+   **Answer:** Features change with age and sex. *Why:* The young and the females of the same kind can look quite different, so the writer says whom the key is for.
 
 ## Videos
-- **Dichotomous Keys: Identification Achievement Unlocked** (Amoeba Sisters, 6 min) id `wpKulkADzBk`: To watch a key work step by step, with each yes-or-no question leading to the next. *Check:* 
-- **What is DNA Barcoding? How it works? Importance and applications** (XploreBio, 4 min) id `HpRHhIbDFd8`: To see how a short stretch of DNA can name a living being by matching it with a library of named kinds. *Check:* 
-- **How herbarium specimens are prepared at the Cambridge University Herbarium** (Cambridge University Herbarium, 3 min) id `fpfmfTZV4G4`: To see pressed plants kept on sheets with their names, places and dates, as in a real herbarium. *Check:* 
+- **Dichotomous Keys: Identification Achievement Unlocked** (Amoeba Sisters, 6 min) id `wpKulkADzBk`: You can watch a key being used step by step, and see how each answer leads to the next question. *Check:* 
+- **What is DNA Barcoding? How it works? Importance and applications** (XploreBio, 4 min) id `HpRHhIbDFd8`: You can see how a short stretch of DNA is read and compared with a list of named kinds. *Check:* 
+- **How herbarium specimens are prepared at the Cambridge University Herbarium** (Cambridge University Herbarium, 3 min) id `fpfmfTZV4G4`: You can see how plants are pressed and put on sheets with their name, place and date. *Check:* 
 
 ## Quiz
 1. (mcq) Which one is a branching key?  
    Options: A list of animals in alphabetical order / A chain of yes-or-no questions that ends at a name / A picture book of birds  
-   **Answer:** A chain of yes-or-no questions that ends at a name. *Why:* A key is a set of questions with two answers that lead to the next question or a name. A list or a picture book has no chain of questions.
-2. (mcq) A key must separate 16 trees, splitting each group in half. How many answers lead to one tree?  
+   **Answer:** A chain of yes-or-no questions that ends at a name. *Why:* In a key, each answer takes you to the next question or to a name. In a list or a picture book you don't answer any questions.
+2. (mcq) A key for 16 trees splits each group in half. How many answers lead to one tree?  
    Options: 2 / 8 / 4  
-   **Answer:** 4. *Why:* 16 splits into 8, then 4, then 2, then 1. That is 4 answers. Choosing 8 counts the halves and not the answers.
-3. (mcq) A key for 10 fruits is finished and correct. How many questions does it hold?  
+   **Answer:** 4. *Why:* 16 becomes 8, then 4, then 2, then 1. That's four answers.
+3. (mcq) A key for 10 fruits is finished and correct. How many questions does it have?  
    Options: 9 / 5 / 10  
-   **Answer:** 9. *Why:* A key holds one question fewer than the things it names, so 10 fruits need 9 questions.
+   **Answer:** 9. *Why:* Each question makes one more group out of the one you started with. To get 10 groups you need 9 questions.
 4. (mcq) Which is the poorest key question?  
    Options: Does the leaf have more than three lobes? / Is the leaf a nice size? / Is the leaf longer than your hand?  
-   **Answer:** Is the leaf a nice size?. *Why:* Nice depends on who looks. The other two use a count and a comparison.
-5. (mcq) Which is the best rewrite of Is the bird big?  
+   **Answer:** Is the leaf a nice size?. *Why:* What is nice for you may not be nice for somebody else. In the other two questions you can count, or compare with your hand.
+5. (mcq) Which is the best way to change "Is the bird big?"  
    Options: Is the bird very big? / Is the bird bigger than I thought? / Is the bird bigger than a crow?  
-   **Answer:** Is the bird bigger than a crow?. *Why:* A comparison with a real bird gives the same answer for everyone. Very and thought depend on the person.
-6. (mcq) A key to the snakes of Kerala is used on a snake in Assam. What is the risk?  
-   Options: It may give a wrong name with no warning / It will stop and say unknown / The snake will change colour  
-   **Answer:** It may give a wrong name with no warning. *Why:* A key can only lead to names that are in it. It cannot say it does not know.
-7. (mcq) Two keys to the same birds start with different questions, and both name every bird right. What does this show?  
-   Options: One key must be wrong / Many keys can be correct, and branches do not show relatives / The birds changed between keys  
-   **Answer:** Many keys can be correct, and branches do not show relatives. *Why:* A key is made for easy use. Many different keys can lead to the same names.
-8. (mcq) A key puts a bat, a crow and a butterfly on one branch because they fly. What does this show about kinship?  
-   Options: Nothing about kinship, only about flying / They are close relatives / The bat is the oldest of the three  
-   **Answer:** Nothing about kinship, only about flying. *Why:* Flying was a feature the writer chose. A bat is closer kin to a mouse.
+   **Answer:** Is the bird bigger than a crow?. *Why:* Everybody can compare with a crow. "Very big" and "than I thought" still depend on the person.
+6. (mcq) Somebody uses a key to the snakes of Kerala for a snake in Assam. What is the risk?  
+   Options: It may give a wrong name without any warning / It will stop and say "unknown" / The snake will change colour  
+   **Answer:** It may give a wrong name without any warning. *Why:* A key can only lead to the names that are in it. It can't tell you that this snake is not one of them.
+7. (mcq) Two keys to the same birds start with different questions, and both give every bird the right name. What does this show?  
+   Options: One key must be wrong / There can be many correct keys for the same birds / The birds changed in between  
+   **Answer:** There can be many correct keys for the same birds. *Why:* The writer of a key chooses the questions. Different questions can lead to the same names.
+8. (mcq) A key puts a bat, a crow and a butterfly on one branch because they fly. Are they close relatives?  
+   Options: The key doesn't tell us that / Yes, because they are on one branch / Only the bat and the butterfly are  
+   **Answer:** The key doesn't tell us that. *Why:* The writer chose flying because it's easy to see. In the family tree, a bat is a much closer relative of a mouse than of a butterfly.
 9. (mcq) Which question tells a mushroom from a leafy plant?  
-   Options: Does this being stand still? / Does this being live on land? / Does this being make her own food from sunlight?  
-   **Answer:** Does this being make her own food from sunlight?. *Why:* A mushroom and a plant both stand still and live on land. Only plants make food from light.
-10. (mcq) An app names a bird from a photo, but cannot say why. What is its main weakness compared with a key?  
-   Options: It is always slower / It gives a name with no reasons the user can check / It can name beings nobody has described  
-   **Answer:** It gives a name with no reasons the user can check. *Why:* A key shows each reason. A program finds patterns in named pictures that even its makers cannot list.
-11. (mcq) Two fish look alike and only a piece of each is left. How could scientists tell if they are the same kind?  
-   Options: Compare a short stretch of their DNA, the barcode / Trust the name on the shop label / Look at the colour alone  
-   **Answer:** Compare a short stretch of their DNA, the barcode. *Why:* A barcode needs only a small piece of the being, and it can be compared with a library.
-12. (mcq) Bacteria multiply by splitting in two, with no partner. Why does the breeding test for a species fail for them?  
-   Options: Bacteria have no DNA / Bacteria all look the same / No two bacteria breed, so the test cannot be used  
-   **Answer:** No two bacteria breed, so the test cannot be used. *Why:* The breeding test asks if two beings have young together. Bacteria have no mating pairs. They have DNA and many different kinds.
-13. (mcq) Why can a printed key go out of date?  
-   Options: Old kinds disappear from keys / New kinds are found every year, so keys age / Keys are always wrong  
-   **Answer:** New kinds are found every year, so keys age. *Why:* Many kinds are still to be found, especially small ones, so keys need updating.
+   Options: Does this being stay in one place? / Does this being live on land? / Does this being make food using light?  
+   **Answer:** Does this being make food using light?. *Why:* Both stay in one place and both live on land. But only the leafy plant makes food using light.
+10. (mcq) An app gives you a bird's name from a photo. What can a key do that the app can't?  
+   Options: Give a name faster / Show you the reason for every step / Name birds nobody has described  
+   **Answer:** Show you the reason for every step. *Why:* In a key you can go back over each question and answer. The app compares patterns and gives you a name without reasons you can check.
+11. (mcq) Two fish looked alike, and only a small piece of each is left. How can scientists find out if they are the same kind?  
+   Options: Compare a short stretch of their DNA, the barcode / Trust the name on the shop's label / Look only at the colour  
+   **Answer:** Compare a short stretch of their DNA, the barcode. *Why:* There is DNA in the cells of even a small piece, and the barcode can be compared.
+12. (mcq) One test for a species asks if two beings can have young together. Why doesn't this work for bacteria?  
+   Options: Bacteria have no DNA / Bacteria all look the same / Bacteria multiply by splitting, without a partner  
+   **Answer:** Bacteria multiply by splitting, without a partner. *Why:* Each bacterium splits into two alone. So there are no two parents, and you can't ask if they have young together.
+13. (mcq) Why can a printed key get out of date?  
+   Options: Old kinds disappear from the page / Scientists describe new kinds every year / A key is always wrong  
+   **Answer:** Scientists describe new kinds every year. *Why:* The kinds that were described after the key was printed are not in it.
 
 ## Applications
-- Hospital laboratories name the bacteria in a sample with a chain of tests, such as the Gram stain. Then the doctor can pick a medicine for that kind. If a sample is sent to a laboratory, ask what yes-or-no tests were done.
-- Many village councils in India keep a People's Biodiversity Register, a record of the local plants and animals with their local names and uses. Ask at a panchayat office or a library whether yours has one. Look at how one name can cover more than one plant.
-- Plant clinics and crop advisers help farmers by asking where on the leaf the damage is and what it looks like. Each answer narrows the likely cause, as in a key. You can try this with a spotted leaf at home.
-- Food inspectors read short stretches of DNA to check that a fish sold under one name is really that kind of fish. Look at a fish seller's boards and ask if the name is the same in two languages.
-- Phone repair guides and flow charts at school for fire drills use the same shape of yes-or-no questions as a key. Find one and count how many questions it holds and how many endings it has.
+- When you are ill and a hospital takes a sample, the laboratory finds out which bacteria are in it with a chain of tests, such as the Gram stain. Then the doctor can choose a medicine that works on that kind.
+- Many villages in India keep a People's Biodiversity Register, a record of the plants and animals there with their local names and uses. You can ask at the panchayat office if your village or town has one.
+- People who help farmers ask where on the leaf the damage is and what it looks like, and each answer brings them closer to the cause. You can try this with a leaf that has spots.
+- Food inspectors read short stretches of DNA to check whether fish sold under one name is really that kind of fish.
+- A phone repair guide or the chart for a fire drill is made of yes-or-no questions too. Find one and count the questions and the endings. Is there one question fewer than the endings?
 
 ## Spotted around us
-- At a vegetable seller's stall, watch how she tells the greens apart in a moment. Notice what she touches, smells or snaps, and how that differs from what you would write in a key.
-- On the way to school, count three birds you see. For each, think of one yes-or-no question that you and a friend would answer the same way, such as Is the bird bigger than a crow?
-- On a packet of spices, seeds or a herbal product at a shop, look for the plant's name in more than one language. Notice if there is also a two-part scientific name.
-- At a clinic or a pharmacy, listen as the doctor or the pharmacist asks questions in a set order. Notice how each answer leads to the next question, as in a key.
-- In the monsoon, look for mould on bread or a damp wall, or a mushroom in a garden. Notice if she has leaves, and ask which kingdom she belongs to.
+- When you buy greens, watch how the person at the stall tells them apart. What do they touch, smell or snap? Would you have put that in a key?
+- Look at three birds on your way today. For each one, think of a yes-or-no question that you and a friend would answer in the same way, such as "Is this bird bigger than a crow?"
+- Look at a packet of spices or seeds in a shop. In how many languages is the plant's name on it? Is there also a scientific name with two parts?
+- When you are at a clinic or a medical shop, listen to the questions people are asked. Does one answer decide which question comes next?
+- In the rainy season, look for mould on old bread or a mushroom in the grass. Look only, and don't touch or smell, because some can make you ill. Are there leaves? Which kingdom is this?
 
 ## Open questions
-- **What is a species?** There are more than twenty working definitions. The test of breeding together fails for bacteria and for many plants. DNA and body features sometimes draw the lines in different places. No single definition fits all of life.
-- **How many kinds of living beings are there on Earth?** About twenty lakh have been named. Estimates of the real number run from a few million to far more if microbes are counted. Most small beings of soil, sea and forest have never been examined by anyone who could name them.
-- **Can a computer program that names a living being from a photo ever show its reasons, as a key does?** Today's programs find patterns in lakhs of pictures, and even their makers cannot fully say which patterns are used. Researchers are trying to make such programs explain themselves. It is not yet known how well this can work.
-- **Why do unconnected human cultures pick out nearly the same kinds of birds and plants?** One view is that the kinds are real breaks in nature that anyone will notice. Another is that human eyes and minds are built alike and so draw alike. The evidence so far cannot separate the two.
+- **What is a species?** There are more than twenty meanings that scientists work with. "They can have young together" doesn't work for bacteria and for many plants. And bodies and DNA sometimes say different things. So far nobody has found one meaning that fits all of life.
+- **How many kinds of living beings are there on Earth?** About twenty lakh have names. Estimates of the real number go from a few million to far more, if we count the microbes. Most of the tiny beings in soil, sea and forest have never been looked at by anybody who could say who they are.
+- **Can a computer program that names a living being from a photo ever show its reasons, as a key does?** These programs find patterns in lakhs of pictures, and even the people who build them can't fully say which patterns they use. Researchers are trying to make programs that explain themselves. We don't know yet how well this can work.
+- **Why do people who never met each other pick out nearly the same kinds of birds and plants?** Maybe the kinds are really there in nature, and anybody who looks will notice them. Or maybe all human eyes and minds work alike, and so we all draw the lines alike. What we know so far fits both.
 
 ## Questions to ask kids
-- Think of an animal and let someone find her in twenty questions or fewer. Which first question took out the most possibilities?
-- You have a bag of mixed pulses at home. What is one question about them that a stranger and you would answer in the same way?
-- The mango tree has many names in many languages. What is the benefit of one shared name, and what do you lose if only that name is used?
-- If you could add one sense to your key-making, such as a dog's sense of smell, what would your first question be?
+- Think of an animal and let somebody find out who, in twenty questions or fewer. Which question threw out the most animals at once?
+- You have a bag of mixed dal at home. What could you ask about one seed, so that you and somebody else give the same answer?
+- The mango tree has many names. When does it help to have one shared name? What would we lose if we used only that one?
+- If you could borrow one sense for making keys, for example a dog's sense of smell, what would your first question be?
 - Is a mushroom more like a plant or more like an animal? What would you look at to decide?
-- A friend says that knowing a bird's name means you know the bird. What would you ask her to try?
+- A friend says, "I know this bird, this is a myna." What could you ask, to find out how much your friend knows about mynas?
 
 ## Jokes
-- Why was the mushroom invited to every party? *Because he was a real fun-gi!*
-- A key walked into a forest and said, I am lost! What did the tree say? *Check your branches.*
-- Why could the lumper and the splitter not agree on lunch? *One wanted a single big thali. The other wanted every katori counted as a different dish.*
+- Why was the mushroom invited to every party? *Because he was such a fungi! (Say it aloud: fun guy.)*
+- A key got lost in the forest and asked a tree for help. What did the tree say? *"Have you tried my other branch?"*
+- Why could the lumper and the splitter never order lunch together? *The lumper said, "One thali." The splitter said, "No, eleven katoris."*
 - Why did the crow win at twenty questions? *Every answer was caw-rect.*
-- Why did the botanist's key go to bed early? *It was tired of branching out.*
-- What happens when a ninth guest arrives with only eight name tags? *The key hands over someone else's tag, and the peanut walks in as Rajma.*
-- Why did the bacterium miss the meeting of the kingdoms? *She was too small to see the invitation.*
-- My key to the school canteen has seven questions. What is the last one? *Is there any samosa left? The answer is always no.*
+- What did the peanut say when the key called him a chana? *"I came for a name, and I got somebody else's!"*
+- Why did nobody want to play twenty questions with the key? *It always got to ask first.*
+- Why did the bacteria miss the class photo? *They were there. Nobody had brought a microscope.*
+- My key for the school canteen has only one question. What is it? *"Are there any samosas left?" The answer is always no.*
 
 ## Connected maths
-- A key splits every group in half. Fill in how many things it can separate with 1, 2, 3, 4, 5 and 6 answers in a row. Then say the rule in your own words. **2, 4, 8, 16, 32, 64. Each extra answer doubles the number.**. One answer separates 2 things. Two answers separate 2 × 2 = 4. Three answers separate 4 × 2 = 8. Each answer doubles the number. (queues `math.patterns.number-patterns.L4`)
-- A key must name 40 plants. How many questions does it hold? Then work out the fewest answers the longest path can have if every group is split as evenly as possible. **39 questions. At least 6 answers for some plants.**. A key holds one question fewer than the things: 40 − 1 = 39. Five answers separate only 32 things, and six answers separate 64, so at least 6 are needed for 40. (queues `math.patterns.number-patterns.L4`)
-- In a balanced key for 8 seeds, each seed needs 3 answers. In a one-at-a-time key the seeds need 1, 2, 3, 4, 5, 6, 7 and 7 answers. Find the total and the average answers per seed for each key. **Balanced: total 24, average 3. One-at-a-time: total 35, average about 4.4.**. Balanced: 8 × 3 = 24, and 24 ÷ 8 = 3. One-at-a-time: 1 + 2 + 3 + 4 + 5 + 6 + 7 + 7 = 35, and 35 ÷ 8 is about 4.4. (queues `math.data.averages.L4`)
-- In one town, 6 out of every 10 bird sightings are house crows. Key A asks Is it a crow? first, so a crow needs 1 answer and every other bird needs 4. Key B is balanced, and every bird needs 3. Which key needs fewer answers on average? **Key A. Its average is 2.2 answers, and Key B needs 3.**. Key A: 0.6 × 1 + 0.4 × 4 = 0.6 + 1.6 = 2.2. Key B: every bird needs 3, so the average is 3. (queues `math.fractions.ratio-and-proportion.L4`)
+- A key splits every group in half. How many things can it separate with 1, 2, 3, 4, 5 and 6 answers in a row? Then say the rule in your own words. **2, 4, 8, 16, 32, 64. Each extra answer doubles the number.**. One answer separates 2 things. With a second answer, each of these two groups splits again, so 2 × 2 = 4. Then 4 × 2 = 8, and so on. You double the number each time. (queues `math.patterns.number-patterns.L4`)
+- A key names 40 plants. How many questions does it have? And if every group is split as evenly as possible, how many answers do some plants need at least? **39 questions. Some plants need 6 answers.**. One question fewer than the plants: 40 − 1 = 39. Five answers can separate only 32 plants, which is too few. Six can separate 64, so some of the 40 plants need 6. (queues `math.patterns.number-patterns.L4`)
+- In a balanced key for 8 seeds, each seed needs 3 answers. In a one-at-a-time key, the seeds need 1, 2, 3, 4, 5, 6, 7 and 7 answers. Work out the total for each key, and then the average (the total shared equally among the 8 seeds). **Balanced: total 24, average 3. One-at-a-time: total 35, average about 4.4.**. Balanced: 8 × 3 = 24, and 24 ÷ 8 = 3. One at a time: 1 + 2 + 3 + 4 + 5 + 6 + 7 + 7 = 35, and 35 ÷ 8 is about 4.4. (queues `math.data.averages.L4`)
+- In one town, 6 out of every 10 birds that people see are house crows. Key A asks "Is this a house crow?" first, so a crow needs 1 answer, and let's say every other bird needs 4. In key B every bird needs 3. Work out the answers for 10 birds with each key. Which key needs fewer? **Key A. It needs 22 answers for 10 birds (2.2 for each bird on average), and key B needs 30 (3 for each bird).**. Key A: 6 crows × 1 answer = 6, and 4 other birds × 4 answers = 16. Together that's 22, and 22 ÷ 10 = 2.2. Key B: 10 birds × 3 answers = 30, and 30 ÷ 10 = 3. (queues `math.fractions.ratio-and-proportion.L4`)
 
 ## Song
 Yes or No, Now We Know (sci.classification.L4): Topic-level song
@@ -713,12 +878,12 @@ Yes or No, Now We Know (sci.classification.L4): Topic-level song
 - [A field guide to the birds or trees of India](https://www.amazon.in/s?k=field+guide+birds+india) (book): To check names and look at the pictures, as a field naturalist does. The Book of Indian Birds by Salim Ali is one choice. Prices vary, so try a library or a second-hand shop first. Used in a2, g1. Look at the India Biodiversity Portal, an online site, or borrow from a library.
 
 ## Warm-up
-- What does a branching key end with? → A name.
-- A key has to name 3 things. How many questions does it hold? → 2. One question fewer than the things.
-- Name three of the kingdoms of life. → Plants, animals and fungi. Microbes such as bacteria are other groups.
-- Which is better in a key: Is the leaf rough? or Does the leaf edge have teeth? → Does the leaf edge have teeth? Two people can answer it in the same way.
-- Is a mushroom a plant? → No. A mushroom is a fungus. He does not make his own food from light.
-- What is a two-part name for one kind of living being, the same in every country? → A scientific name.
+- What is at the end of a branching key? → A name.
+- A key names 3 things. How many questions does it have? → 2, one question fewer than the things.
+- Name three kingdoms of life. → Plants, animals and fungi. Bacteria don't belong to any of these three.
+- Which question is better in a key: "Is the leaf rough?" or "Does the leaf edge have teeth?" → "Does the leaf edge have teeth?" Everybody can look and will give the same answer.
+- Is a mushroom a plant? → No, a mushroom is a fungus. Mushrooms don't make food from light.
+- What do we call a name with two parts that is the same in every country? → A scientific name.
 
 ## Plan
 - Start options: e1, story, big_questions, cards, g1, ch1
