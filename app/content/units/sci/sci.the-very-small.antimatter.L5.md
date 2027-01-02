@@ -562,8 +562,9 @@ Meenakshi held the steel plate beside the wall. In the plate, a left-turning sna
 - **g1s3 (5 min)**  
   *Parent does:* When all 11 pairs are down, count the points: 1 for each pair and 3 for each left-over card. Then look at the two left-over cards together.  
   *Parent says:* All the others found a twin and would be light by now. Only these two are still here. What could they be?  
-  *Know this first:* When the universe was young, nearly all the particles met their twins and turned into light. But for about every billion pairs, one particle had no twin. Everything around us is made of those, and nobody knows why there were any. In the game there are 2 for 11 pairs, only so that you can play. In the real universe it's far, far fewer.  
+  *Know this first:* In the game there are 2 for 11 pairs, only so that you can play. In the real universe it's far, far fewer.  
   *Child mode:* Count your points: 1 for each pair and 3 for each left-over card. Now look at the two cards that are left over. What do you think they stand for?
+  - Tried it? See why: When the universe was young, nearly all the particles met their twins and turned into light. But for about every billion pairs, one particle had no twin. Everything around us is made of those, and nobody knows why there were any.
   - Think: If every particle had a twin, what would there be today?
 
 ## Experiments

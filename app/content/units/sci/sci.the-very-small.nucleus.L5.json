@@ -1541,8 +1541,9 @@
      "do": "Draw a bar for each of the four results and find the highest. If you want to go on, work it all out again with a weaker push, where 10 pushes take away one hold, and compare.",
      "say": "Where is the highest bar? And what do you think would happen if the protons pushed less?",
      "kid": "Draw four bars, one for each cluster, as high as your hold for each piece. Which one is the highest? Now look at the other two sides. What should a very small cluster do to be held better, join another one or split? And a very big one?",
+     "after": "Real nuclei behave like this as well. Small ones are held better if they join, and very big ones if they split.",
      "adult": false,
-     "know": "Each bar says how well one piece is held in that cluster. High means held well. Real nuclei behave like this as well. Small ones are held better if they join, and very big ones if they split.",
+     "know": "Each bar says how well one piece is held in that cluster. High means held well.",
      "ask": [
       {
        "q": "Which cluster is held best, and what should the others do to get there?",
@@ -1980,8 +1981,9 @@
      "do": "Write down what you saw and why. Then think about how a neutron is different from a marble.",
      "say": "What's the same about the marble and the neutron, and what isn't?",
      "kid": "Write how many were caught when the marble was slow, and how many when it was fast. Why, do you think? Then write one way in which a real neutron is different from your marble.",
+     "after": "Slow neutrons stay near a nucleus for longer, and it has a better chance to catch them. But nothing in a nucleus is a dent, and a neutron doesn't roll.",
      "adult": false,
-     "know": "Real neutrons come out of a splitting nucleus at about 20,000 kilometres in a second. In a power station they have to bounce through water or graphite until they're down to about 2 kilometres in a second. Then they stay near a nucleus for longer, and it has a better chance to catch them. But nothing in a nucleus is a dent, and a neutron doesn't roll. So the marble shows only that slow ones are easier to catch, and not how it really happens.",
+     "know": "Real neutrons come out of a splitting nucleus at about 20,000 kilometres in a second. In a power station they have to bounce through water or graphite until they're down to about 2 kilometres in a second. So the marble shows only that slow ones are easier to catch, and not how it really happens.",
      "think": "If you wanted to slow down a neutron, would you let it bounce off something heavy or something light?"
     }
    ],
@@ -2109,8 +2111,9 @@
      "do": "Write one page about both views. What can each side show? What doesn't anybody know? Add two questions that are still open.",
      "say": "What would you have to know before you could decide?",
      "kid": "Write one page. What can the people who are for it really show? And the people who are against it? What doesn't anybody know yet? At the end, write two questions that are still open.",
+     "after": "One question that's still open is where the waste should go.",
      "adult": false,
-     "know": "One question that's still open is where the waste should go. Used fuel stays radioactive, which means it gives out rays that can harm living beings, and some of it does so for many thousands of years.",
+     "know": "Used fuel stays radioactive, which means it gives out rays that can harm living beings, and some of it does so for many thousands of years.",
      "think": "Who should decide something like this? And how should they listen to the people who live there?"
     }
    ],

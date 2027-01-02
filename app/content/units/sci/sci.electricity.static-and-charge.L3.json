@@ -831,6 +831,7 @@
      "do": "Play one pair for practice: the rubbed balloon and the paper bit.",
      "say": "The balloon is minus and the paper is neutral. What do they do?",
      "kid": "Practise with one pair. Put the card of the rubbed balloon (minus) beside the card of the paper bit (neutral). Do they attract, do they repel, or does nothing happen? Look at the answer cards if you aren't sure.",
+     "after": "A charged thing also pulls on a neutral thing. Plus and minus pull on each other, so the paper goes to the balloon.",
      "check": {
       "t": "mcq",
       "q": "A rubbed balloon with a minus charge comes close to a neutral paper bit. What happens?",
@@ -842,7 +843,7 @@
       "a": 2,
       "why": "It's true that the paper has no extra charge. But the balloon pushes the minus in the paper to the far side, so the near side is a little plus, and that side is pulled."
      },
-     "know": "A charged thing also pulls on a neutral thing. The balloon has extra minus. It pushes the minus charge in the paper a tiny bit away, to the far side, and so the near side of the paper is a little plus. Plus and minus pull on each other, so the paper goes to the balloon."
+     "know": "The balloon has extra minus. It pushes the minus charge in the paper a tiny bit away, to the far side, and so the near side of the paper is a little plus."
     },
     {
      "id": "s3",
@@ -1050,8 +1051,8 @@
      "do": "When the card with the car comes up, or after the game, look at the picture and talk about why a closed car is safe.",
      "say": "Many people think it's the rubber tyres. What do you think?",
      "kid": "A closed car is a safe place in a storm. Many people say it's because of the rubber tyres. But the lightning has just come through kilometres of air, so would a little rubber stop it? Look at the picture. What do you think keeps the people in the car safe?",
-     "parent": "The charge runs round the outside of the car, through the metal body, and then jumps to the ground. The people inside aren't in its way.",
-     "know": "Charge moves easily through metal, and a closed car has metal all round it."
+     "after": "Charge moves easily through metal, and a closed car has metal all round it.",
+     "parent": "The charge runs round the outside of the car, through the metal body, and then jumps to the ground. The people inside aren't in its way."
     }
    ],
    "setup": [
@@ -1547,6 +1548,7 @@
      "do": "1. Hold the wool around the strips at the top. 2. Pull it down over all of them, 5 or 6 times. 3. Let go and step back.",
      "say": "Before I let go, what do you think they'll do? Will they stick together or go apart?",
      "kid": "Hold the wool around the strips, close to the top, and pull it down over them 5 times. What do you think they'll do when you take the wool away? Guess first, then let go and step back.",
+     "after": "Two things with a minus charge push each other away.",
      "parent": "The strips spread out like a fan. If you bring the wool near, they lean towards it, because the wool has lost electrons and has a plus charge. On a damp day they don't spread so much, and then you can try it in a room with an AC.",
      "check": {
       "t": "mcq",
@@ -1559,7 +1561,7 @@
       "a": 2,
       "why": "All the strips were rubbed with the same wool, so all of them got the same kind of charge. It can't be air from the wool, because they stay apart for a long time after the wool has gone."
      },
-     "know": "When you rub plastic with wool, tiny particles called electrons go from the wool to the plastic. Every electron has a minus charge, so all the strips get extra minus. And two things with a minus charge push each other away."
+     "know": "When you rub plastic with wool, tiny particles called electrons go from the wool to the plastic. Every electron has a minus charge, so all the strips get extra minus."
     },
     {
      "id": "s3",
@@ -1567,8 +1569,8 @@
      "do": "Think of what hair does after it's been rubbed with a balloon, or try it once more, and compare it with the tassel.",
      "say": "Your hairs did this too. What's the same in both, and what's different?",
      "kid": "Rub a balloon or a plastic comb on your dry hair and look in a mirror. The hairs stand apart, like your strips. What's the same in both? And is the charge on your hairs the same kind as the charge on the strips?",
-     "parent": "In both, every hair or strip has the same charge as its neighbour, so they push each other apart. But the strips have a minus charge, and the hairs have a plus charge.",
-     "know": "When you rub a balloon on your hair, it's the hair that loses electrons. So every hair is left with too much plus. And two things with a plus charge push each other away as well."
+     "after": "When you rub a balloon on your hair, it's the hair that loses electrons. So every hair is left with too much plus. And two things with a plus charge push each other away as well.",
+     "parent": "In both, every hair or strip has the same charge as its neighbour, so they push each other apart. But the strips have a minus charge, and the hairs have a plus charge."
     }
    ],
    "context": "You make a tassel from a plastic bag, and see what its strips do to each other when all of them have the same charge.",
@@ -1975,7 +1977,8 @@
      "do": "When everyone is at one end, the grown-up calls 'Spark!' and everyone claps once, loudly, at the same moment.",
      "say": "There's so much charge now that the air can't keep it apart any more. Spark!",
      "kid": "All the plus is at the top now, and all the minus is at the bottom. They're pulling on each other through the air. When the grown-up calls 'Spark!', clap once, as loudly as you can. What does your clap stand for?",
-     "know": "Plus and minus pull on each other, but there's air between the top and the bottom of the cloud, and charge can't easily get through air. So it goes on collecting. When the pull is strong enough, the charge breaks through the air as a giant spark, and that's lightning. It heats the air so suddenly that the air bangs, and that's thunder.",
+     "after": "When the pull is strong enough, the charge breaks through the air as a giant spark, and that's lightning. It heats the air so suddenly that the air bangs, and that's thunder.",
+     "know": "Plus and minus pull on each other, but there's air between the top and the bottom of the cloud, and charge can't easily get through air. So it goes on collecting.",
      "parent": "The clap is the thunder. If you like, switch the light on and off once for the flash."
     }
    ],
@@ -2079,6 +2082,7 @@
      "do": "1. Do the test for the last time. 2. Draw one bar for each day, or lay the paper bits in rows. 3. Look for a pattern.",
      "say": "On which days did it lift the most? What was the air like then?",
      "kid": "Do the last test. Then draw one bar for each day, as high as the number of bits. Write 'dry' or 'sticky' under each bar. Do the high bars and the low bars have something to do with the air?",
+     "after": "On a damp day a very thin layer of water settles on everything, on the balloon too. But charge can move through this water, so it slips away from the balloon, to your hand and into the room.",
      "wait": "Day 5: the last test, and then the chart.",
      "check": {
       "t": "mcq",
@@ -2091,7 +2095,7 @@
       "a": 0,
       "why": "On a damp day there's a very thin layer of water on the balloon, and charge can move through it. The paper may get a tiny bit heavier too, but that's not enough to make such a big difference."
      },
-     "know": "Why could the air matter? On a damp day a very thin layer of water settles on everything, on the balloon too. You can't see it or feel it. But charge can move through this water, so it slips away from the balloon, to your hand and into the room."
+     "know": "Why could the air matter? You can't see it or feel it."
     }
    ],
    "context": "For five days you do the same balloon test and write down the weather, and then you look if the two have something to do with each other.",
@@ -2150,7 +2154,8 @@
      "do": "1. Mark a start and a finish with tape, 1 metre apart. 2. Lay the can on its side at the start. 3. Think of two ideas for making it go fast.",
      "say": "What makes the balloon pull best? Let's think of two ideas.",
      "kid": "Stick two lines of tape on the floor, 1 metre apart, and lay the can on its side at the first one. It has to get to the other line as fast as possible, and nobody and nothing may touch it. You have a balloon that you can rub. Think of two ideas.",
-     "know": "The can is neutral, which means it has as much plus charge as minus. But in a metal some of the electrons, which are the minus ones, can move about freely. The balloon has extra electrons from the rubbing. Two minus push each other away, so the balloon pushes the can's electrons to the far side of the can. The side near the balloon is left with plus, and plus and minus pull on each other."
+     "after": "Two minus push each other away, so the balloon pushes the can's electrons to the far side of the can. The side near the balloon is left with plus, and plus and minus pull on each other.",
+     "know": "The can is neutral, which means it has as much plus charge as minus. But in a metal some of the electrons, which are the minus ones, can move about freely. The balloon has extra electrons from the rubbing."
     },
     {
      "id": "s2",
@@ -2241,8 +2246,9 @@
      "do": "1. Rub the balloon on wool 10 times. 2. Bring it slowly towards the foil ball, without touching it. 3. Watch the strips. 4. Take the balloon away.",
      "say": "Watch the strips while I bring it closer. What do they do? And now, when I take it away?",
      "kid": "Rub the balloon 10 times on wool. Bring it slowly towards the foil ball, but don't touch it, and watch the two strips inside the jar. What do they do? What happens when you take the balloon away again?",
+     "after": "Two things with a minus charge push each other away.",
      "parent": "The strips move apart when the balloon is near, and come together again when it's gone. They move only a little, and only when the balloon is about 2 centimetres from the ball. On a damp day they may hardly move, so try it in a room with an AC.",
-     "know": "A balloon that you've rubbed on wool has extra electrons, which are tiny particles with a minus charge. Two things with a minus charge push each other away."
+     "know": "A balloon that you've rubbed on wool has extra electrons, which are tiny particles with a minus charge."
     },
     {
      "id": "s3",

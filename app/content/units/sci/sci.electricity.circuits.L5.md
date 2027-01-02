@@ -556,10 +556,11 @@ To put a bulb into the loop, take one join apart, and bring one end of the foil 
 - **s3 (9 min) · grown-up needed**  
   *Parent does:* Go back to the loop with two bulbs. While both are glowing, take one bulb out of its holder (or lift the foil off it). What does the other one do? Now close the gap: lay a strip of foil from one side of the empty holder to the other. Look at the bulb that is left. Is it as bright as before, or not?  
   *Parent says:* Take one bulb out. What does the other one do, and why?  
-  *Know this first:* In a series circuit there's only one path. A bulb is a piece of this path, because everything goes through the thin wire inside it. So if you take the bulb out, there's a gap. A strip of foil can close the gap, because foil is metal and lets electricity through. Do this only when there is another bulb in the loop. If the loop has only batteries and foil, it gets so hot that it can burn you.  
+  *Know this first:* In a series circuit there's only one path. A bulb is a piece of this path, because everything goes through the thin wire inside it. A strip of foil can close the gap, because foil is metal and lets electricity through. Do this only when there is another bulb in the loop. If the loop has only batteries and foil, it gets so hot that it can burn you.  
   *Child mode:* Go back to the loop with two bulbs. While both are glowing, take one bulb out of its holder (or lift the foil off it). What does the other one do? Now close the gap: lay a strip of foil from one side of the empty holder to the other. Look at the bulb that is left. Is it as bright as before, or not?
   - Ask: Why did the other bulb go out, though nobody touched it? (good: There's only one path, and now it has a gap.)
   - Ask: Why is it brighter when the foil is in the gap? (good: It doesn't have to share the push with another bulb any more.)
+  - Tried it? See why: If you take the bulb out, there's a gap.
   - Note: When one bulb is out, the other goes dark too. With foil in the gap it comes back, and it's brighter than before, because now it gets all 3 volts and doesn't have to share. A grown-up should check that one bulb is still in the loop before the foil goes in.
 - **s4 (6 min)**  
   *Parent does:* Look at your table and at your guesses. Write down what you thought before, what you saw and why you think it's like that. Then take the batteries out and put everything away.  
@@ -587,10 +588,11 @@ To put a bulb into the loop, take one join apart, and bring one end of the foil 
 - **a1s3 (5 min)**  
   *Parent does:* Look at the picture. On the left is a metro map, as it hangs in the train, and on the right is the real track seen from above. What is the same in both? What does the map leave out? Then say what your second drawing and the metro map have in common.  
   *Parent says:* On a metro map the line is straight. Do you think that the real track is straight too?  
-  *Know this first:* A drawing of a circuit with a battery, wires and a bulb is made in the same way. It's called a circuit diagram. Each part gets a small sign instead of a box, and each line is a wire. It shows what is joined to what, and it doesn't show how long or how bent the wires are.  
+  *Know this first:* A drawing of a circuit with a battery, wires and a bulb is made in the same way. It's called a circuit diagram. Each part gets a small sign instead of a box, and each line is a wire.  
   *Child mode:* Look at the picture. On the left is a metro map, as it hangs in the train, and on the right is the real track seen from above. What is the same in both? What does the map leave out? Then say what your second drawing and the metro map have in common.
   - Ask: What does a metro map keep? (good: The stations and their order, and where you can change to another line.)
   - Ask: What does it leave out? (good: The bends, and how far it really is from one station to the next.)
+  - Tried it? See why: A map like this shows what is joined to what, and it doesn't show how long or how bent the wires are.
   - Note: If you have a real metro map, a train chart or a list of bus stops at home or on your phone, look at that too.
 ### a2 · Follow six loops with your finger, and find out which bulbs light up (24 min)
 - **record:** Write 'lights up' or 'dark' under each diagram, and the reason in one line.
@@ -630,25 +632,28 @@ And two bulbs in one loop have to share the push, so each of them is dimmer than
 - **a3s1 (6 min)**  
   *Parent does:* Tie the two ends of the rope together, so that it makes a loop. Stand in a ring, and all of you hold the rope loosely in one hand. One of you is the battery and pulls the rope round and round with both hands, slowly and evenly. The others let it slide through their hand. Does it go at the same speed past everybody?  
   *Parent says:* You are the battery. Pull the rope round. The others let it slide.  
-  *Know this first:* A wire is made of metal, and it's full of tiny particles called electrons. When a battery, wires and a bulb are joined in a loop, the battery pushes the electrons, and they all move along together. This flow is called a current. In this game the rope stands for the electrons. It's a loop because in a circuit too there has to be a full loop.  
+  *Know this first:* A wire is made of metal, and it's full of tiny particles called electrons. This flow is called a current. In this game the rope stands for the electrons. It's a loop because in a circuit too there has to be a full loop.  
   *Child mode:* Tie the two ends of the rope together, so that it makes a loop. Stand in a ring, and all of you hold the rope loosely in one hand. One of you is the battery and pulls the rope round and round with both hands, slowly and evenly. The others let it slide through their hand. Does it go at the same speed past everybody?
   - Ask: When did the rope start moving for the person furthest away? (good: At the same moment as for the one who pulls.)
   - Ask: Is anybody first in the ring? (good: No, the rope comes from one neighbour and goes to the next one, for everybody.)
+  - Tried it? See why: When a battery, wires and a bulb are joined in a loop, the battery pushes the electrons, and they all move along together.
   - Note: If only two of you are at home, one pulls with both hands, and the other lets the rope slide through both hands.
 - **a3s2 (7 min)**  
   *Parent does:* One of you, but not the battery, now grips the rope a little while it goes on moving. This person is the bulb. The battery pulls just as hard as before. What does the bulb feel in the hand? And is the rope slower only behind the bulb, or everywhere? Then let a second person grip too.  
   *Parent says:* Now one of you grips the rope a little. What do you feel in your hand? What happens to the others?  
-  *Know this first:* The bulb has a very thin wire inside that holds the electrons back. They get through only with a lot of bumping, and that makes the wire so hot that it glows. Your hand holds the rope back in the same way, and it gets warm.  
+  *Know this first:* The bulb has a very thin wire inside that holds the electrons back.  
   *Child mode:* One of you, but not the battery, now grips the rope a little while it goes on moving. This person is the bulb. The battery pulls just as hard as before. What does the bulb feel in the hand? And is the rope slower only behind the bulb, or everywhere? Then let a second person grip too.
   - Ask: Where did the rope get slower? (good: Everywhere, because it's one piece.)
   - Ask: What happened when a second person gripped it? (good: It got slower still, everywhere. That's like a second bulb in the loop.)
+  - Tried it? See why: The electrons get through the thin wire only with a lot of bumping, and that makes the wire so hot that it glows. Your hand holds the rope back in the same way, and it gets warm.
 - **a3s3 (9 min)**  
   *Parent does:* Open the knot, so that the rope has two ends again, and hold it as before. Now the battery pulls. What happens? Then sit down together and say one thing that the rope showed you about a circuit, and one thing that is different in a real one.  
   *Parent says:* We open the knot. What happens when the battery goes on pulling?  
-  *Know this first:* The open knot stands for a gap, for example an open switch. In a real circuit everything stops at once when there's a gap. The electrons can't leave the metal, so they can't move on.  
+  *Know this first:* The open knot stands for a gap, for example an open switch.  
   *Child mode:* Open the knot, so that the rope has two ends again, and hold it as before. Now the battery pulls. What happens? Then sit down together and say one thing that the rope showed you about a circuit, and one thing that is different in a real one.
   - Ask: Can the rope still go round? (good: No. The end comes out of somebody's hand, and after that nothing comes round any more.)
   - Ask: What is different in a real circuit? (good: The rope runs out at the end, and in a wire the electrons stay in and simply stop.; The electrons aren't tied to each other, they push each other.; A hand gets warm, but it doesn't glow.)
+  - Tried it? See why: In a real circuit everything stops at once when there's a gap. The electrons can't leave the metal, so they can't move on.
   - Think: The rope is wrong about some things. Why do people still use it to explain circuits?
 
 ## Projects
@@ -673,9 +678,10 @@ Often the batteries lie side by side and face in opposite directions, but a smal
 - **p1s3 (15 min) · grown-up needed**  
   *Parent does:* Switch the torch off. Take out one of the two batteries, turn its bump to where the flat end was, and put it back. Switch the torch on, look for two or three seconds, and switch it off again. Write down what you saw. Then put the battery in the right way and try again. Do this only with the torch, and only for a few seconds.  
   *Parent says:* What do you think will happen if one of the two batteries faces the wrong way?  
-  *Know this first:* Two batteries that face the same way add their pushes, 1.5 + 1.5 = 3 volts. If one of them faces the wrong way, it pushes against the other. You shouldn't leave it like that, because a battery that is pushed backwards can get damaged and leak.  
+  *Know this first:* Two batteries that face the same way add their pushes, 1.5 + 1.5 = 3 volts. You shouldn't leave it like that, because a battery that is pushed backwards can get damaged and leak.  
   *Child mode:* Switch the torch off. Take out one of the two batteries, turn its bump to where the flat end was, and put it back. Switch the torch on, look for two or three seconds, and switch it off again. Write down what you saw. Then put the battery in the right way and try again. Do this only with the torch, and only for a few seconds.
   - Ask: Why does the torch stay dark, though there's a full loop? (good: The two batteries push against each other, and nothing moves.)
+  - Tried it? See why: If one of them faces the wrong way, it pushes against the other.
   - Note: The torch stays dark, because 1.5 − 1.5 = 0. Use a torch with exactly two ordinary batteries of the same age. With three or more, the others would push a current backwards through the wrong one.
 - **p1s4 (15 min)**  
   *Parent does:* Give your book to somebody else, but cover the names. Can they tell which page is the torch? Ask them what they can't find out from the diagrams. Write that down as 'left out'. At the end, put all the batteries back the right way.  

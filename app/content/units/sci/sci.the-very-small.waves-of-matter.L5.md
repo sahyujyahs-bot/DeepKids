@@ -551,9 +551,9 @@ Why did this electron land just here? People are still asking.
 - **s5 (5 min)**  
   *Parent does:* Fill in the table. Then write three sentences: what you thought, what you saw, and why you think it happened.  
   *Parent says:* The gap got narrower and the streak got wider. Did you expect that?  
-  *Know this first:* Why does a narrow gap make light go wide? Light is a wave. If you've ever seen waves come through a narrow opening in a wall, you know that they don't go straight on. They spread out behind it in rings. With a wide opening most of the wave goes straight ahead, and only the edges spread. With a narrow one nearly all of it spreads. The narrower the gap, the more it spreads, so the streak gets wider. Little balls wouldn't do this. They'd fly straight through the gap, and a narrower gap would make a narrower streak.  
   *Child mode:* Fill in the table. Then write three sentences: what you thought would happen, what you saw, and why you think it happened.
   - Ask: Have you tested electrons here? (good: No, only light.; Electrons have a wave too, and it follows the same rule, but this test doesn't show that.)
+  - Tried it? See why: Why does a narrow gap make light go wide? Light is a wave. If you've ever seen waves come through a narrow opening in a wall, you know that they don't go straight on. They spread out behind it in rings. With a wide opening most of the wave goes straight ahead, and only the edges spread. With a narrow one nearly all of it spreads. The narrower the gap, the more it spreads, so the streak gets wider. Little balls wouldn't do this. They'd fly straight through the gap, and a narrower gap would make a narrower streak.
   - Note: This was a test with light. The cards explain that electrons have a wave as well. Don't say that the test proves anything about electrons.
   - Think: Suppose you could send an electron through a gap as narrow as an atom. What do you think would happen to its direction?
 - **s6 (2 min)**  
@@ -588,8 +588,9 @@ Why did this electron land just here? People are still asking.
 - **a1s4 (4 min)**  
   *Parent does:* Talk about what is like real electrons here and what isn't. Write down one of each.  
   *Parent says:* What is the same as with real electrons? And what have we just made up?  
-  *Know this first:* With real electrons too, each makes one dot, nobody can tell where the next one goes, and many dots make stripes. But they have no die, no coin and no table. Their chances come from a wave. It goes through both slits, and behind them it's strong in some places and zero in others, and where it's zero no electron is found.  
+  *Know this first:* Their chances come from a wave. It goes through both slits, and behind them it's strong in some places and zero in others, and where it's zero no electron is found.  
   *Child mode:* Write down one thing that's the same as with real electrons, and one thing that's different.
+  - Tried it? See why: With real electrons too, each makes one dot, nobody can tell where the next one goes, and many dots make stripes. But they have no die, no coin and no table.
   - Note: What an electron does between the start and the dot, nobody knows for sure. Our dots don't tell us anything about that.
   - Think: Our table decided where the dots may go. If you didn't know the table and saw only the dots, could you find out what's in it?
 ### a2 · A short bump or a long wave: where is it, and how long is it? (20 min)
@@ -612,8 +613,9 @@ Why did this electron land just here? People are still asking.
 - **a2s3 (6 min)**  
   *Parent does:* Make a small table with two rows, 'bump' and 'long wave', and two columns, 'Can I say where it is?' and 'Can I say how long its wavelength is?'. Fill it in with yes or no, and then talk about it.  
   *Parent says:* Is there a wave for which you could say yes both times? Try to make one.  
-  *Know this first:* What has this to do with electrons, the very light pieces in every atom? Every electron has a wave, and the length of this wave goes together with how the electron moves: a shorter wave means a faster electron. So if its wave is a short bump, you can say where the electron is, but the wave has no clear length, and so the electron has no exact speed. If its wave is long and even, you can say how fast the electron is, but not where. This is called the uncertainty principle. It comes from what waves are, and a better instrument wouldn't change it.  
+  *Know this first:* What has this to do with electrons, the very light pieces in every atom? Every electron has a wave, and the length of this wave goes together with how the electron moves: a shorter wave means a faster electron. This is called the uncertainty principle. It comes from what waves are, and a better instrument wouldn't change it.  
   *Child mode:* Draw a table with two rows, bump and long wave, and two questions: Can I say where it is? Can I say how long its wavelength is? Write yes or no. Then try to make a wave with two yeses.
+  - Tried it? See why: If its wave is a short bump, you can say where the electron is, but the wave has no clear length, and so the electron has no exact speed. If its wave is long and even, you can say how fast the electron is, but not where.
   - Note: In the table, the bump gets yes and no, and the long wave gets no and yes. With two or three crests you get something in between, where both answers are 'roughly'.
   - Think: What about a wave with three crests? How well could you answer the two questions for it?
 ### a3 · The wavelength ladder: how short is a cricket ball's wave? (15 min)
@@ -634,8 +636,9 @@ Why did this electron land just here? People are still asking.
 - **a3s3 (5 min)**  
   *Parent does:* Now let 1 stand for 1 centimetre, and try to draw the waves. The electron's has 6 centimetres from crest to crest, so that's easy. Then try the dust speck's, with 0.06 centimetre. Write one sentence about why nobody has ever seen the wave of a cricket ball.  
   *Parent says:* Can you draw the dust speck's wave? How thick is your pencil line?  
-  *Know this first:* 0.06 centimetre is about as thick as a pencil line, so the crests run into each other. The marble's wave is ten times shorter than that, and the ball's is a hundred times shorter again. To see a wave spread and make stripes, you need gaps that aren't very much wider than the wave. For the wave of a real cricket ball there are no such gaps anywhere.  
+  *Know this first:* The marble's wave is ten times shorter than that, and the ball's is a hundred times shorter again.  
   *Child mode:* Let 1 be 1 centimetre. Draw the electron's wave with 6 centimetres from one crest to the next. Now try the dust speck's wave, with 0.06 centimetre. Can you do it? What about the marble and the ball? Write one sentence about why nobody has ever seen a cricket ball's wave.
+  - Tried it? See why: 0.06 centimetre is about as thick as a pencil line, so the crests run into each other. To see a wave spread and make stripes, you need gaps that aren't very much wider than the wave. For the wave of a real cricket ball there are no such gaps anywhere.
   - Note: There's a second reason why a cricket ball shows no stripes. Air and light hit it all the time and carry away a record of where it is, and then stripes can't form.
   - Think: What would the world look like if the real fixed number were as big as our 12?
 

@@ -558,8 +558,9 @@ She had understood it on a tree trunk in the snow, before anyone else did. And s
 - **s5 (2 min)**  
   *Parent does:* Compare the squares with unstable nuclei. Find one way in which they are alike and one way in which they aren't.  
   *Parent says:* You know a lot about the whole crowd. What do you know about one of them?  
-  *Know this first:* Real nuclei do the same as your crowd of squares. For each kind of unstable nucleus there's a fixed time in which half of them change, and it's called the half-life. One shake of your box stands for one half-life.  
+  *Know this first:* One shake of your box stands for one half-life.  
   *Child mode:* Think about your squares and about nuclei that change by themselves. Say one thing that is the same, and one thing that is different.
+  - Tried it? See why: Real nuclei do the same as your crowd of squares. For each kind of unstable nucleus there's a fixed time in which half of them change, and it's called the half-life.
   - Note: Alike: about half go each time, and nobody can say which one is next. Different: the squares change only when somebody shakes them, and nuclei need nobody. Also a square lands the way it does because of how it was thrown. With a nucleus most physicists think there's no such reason, while Einstein and David Bohm thought that something is hidden from us. Let your child say what they think.
   - Think: If you could see exactly how the box moves, you could say how each square will land. Do you think there's something like that for a nucleus, something we just can't see yet?
 ### e2 · Shake Harder, Start Smaller: does it still come out as half? (25 min)
@@ -656,8 +657,9 @@ She had understood it on a tree trunk in the snow, before anyone else did. And s
 - **a4s1 (5 min)**  
   *Parent does:* Draw a plan of your home with the street and the sky. Let your child guess where radiation might come from in nature and put a question mark there.  
   *Parent says:* What could be a little bit radioactive here?  
-  *Know this first:* Everything is made of atoms. A few kinds of atoms are unstable, which means that the middle of the atom, the nucleus, changes by itself one day and sends out a tiny fast piece or a ray. What comes out is called radiation. There are a few such atoms in nearly everything.  
+  *Know this first:* Everything is made of atoms. A few kinds of atoms are unstable, which means that the middle of the atom, the nucleus, changes by itself one day and sends out a tiny fast piece or a ray. What comes out is called radiation.  
   *Child mode:* Draw your home, as if the roof had been taken off. Put in the kitchen, the walls, the people, and the street and the sky outside. Where do you think radiation might come from? Put a small question mark at each place you'd guess.
+  - Tried it? See why: Atoms that send out radiation are in nearly everything.
   - Note: It's only a drawing, so nobody has to measure or touch anything.
 - **a4s2 (10 min)**  
   *Parent does:* Draw a small spark for each natural source: the soil and rocks, a stone counter, bricks, a banana or coconut water, the air, the sky, and the people. Write beside each one where its radiation comes from.  

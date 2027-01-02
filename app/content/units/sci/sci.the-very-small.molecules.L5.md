@@ -716,9 +716,10 @@ The bulbul swallowed one more seed and flew off.
 - **a4s3 (6 min)**  
   *Parent does:* Build the other three. Ammonia: 3 long straws with beads and 1 short one. Water: 2 long with beads and 2 short. Carbon dioxide: 2 long with beads and no short ones. Every time, spread all the straws as far as possible, the short ones too.  
   *Parent says:* The short straws push just like the long ones, so give them room too.  
-  *Know this first:* Where do the numbers come from? They come from counting electrons. In ammonia the nitrogen in the middle shares three pairs and keeps one for itself. In water the oxygen shares two and keeps two. In carbon dioxide the carbon keeps none. It shares two pairs with each oxygen, and those two pairs stay together, so that's one straw for each side.  
+  *Know this first:* Where do the numbers come from? They come from counting electrons. In ammonia the nitrogen in the middle shares three pairs and keeps one for itself. In water the oxygen shares two and keeps two.  
   *Child mode:* Now make ammonia with 3 long straws and 1 short one. Make water with 2 long straws and 2 short ones. For both, spread the four straws just as you did for methane, and put beads only on the long ones. For carbon dioxide you need only 2 long straws and no short ones. Where do two straws go when they want to be as far apart as they can?
   - Ask: Water has four straws, like methane. Why don't its beads make a pyramid? (good: Two of its straws are lone pairs, and there's no atom at the end of those.)
+  - Tried it? See why: In carbon dioxide the carbon keeps none. It shares two pairs with each oxygen, and those two pairs stay together, so that's one straw for each side.
   - Note: The angles won't be exact. In real water the two bonds are 104.5 degrees apart, a little less than the 109.5 of methane, because lone pairs push a bit harder than bonds.
 - **a4s4 (4 min)**  
   *Parent does:* Put the four models in a row. Look only at the clay and the beads, as if the short straws weren't there. Name each shape and draw it.  
@@ -735,9 +736,10 @@ The bulbul swallowed one more seed and flew off.
 - **p1s1 (12 min)**  
   *Parent does:* Wash your hands. Take a ball of plain cooked rice, as small as a pea. Rinse the mouth with water. Chew the rice for 30 seconds without swallowing, give it a number for how sweet it is, and spit it into a tissue. Rinse, wait 2 minutes, and then chew a new ball for 2 minutes and give it a number too.  
   *Parent says:* How sweet is it, from 0 to 5? Now let's chew the next one much longer.  
-  *Know this first:* Rice is mostly starch. Starch is a very long molecule made of many small sugar molecules joined in a chain, and as long as they're joined, it doesn't taste sweet. In your spit there's an enzyme called amylase. An enzyme is a protein with a pocket, and in this pocket the chain of starch gets cut into small pieces of sugar. Is there enough sugar after two minutes for you to taste it? That's what you're going to find out. There's no right number, because only you can taste what's in your mouth.  
+  *Know this first:* Rice is mostly starch. Starch is a very long molecule made of many small sugar molecules joined in a chain, and as long as they're joined, it doesn't taste sweet. Is there enough sugar after two minutes for you to taste it? That's what you're going to find out. There's no right number, because only you can taste what's in your mouth.  
   *Child mode:* Wash your hands and rinse your mouth with water. Sit down and chew a tiny ball of plain rice for 30 seconds. Don't swallow it. How sweet is it? Write down a number from 0, not sweet at all, to 5, as sweet as sugar. Spit it into a tissue, rinse your mouth and wait 2 minutes. Then take a new ball and chew it for 2 whole minutes. What's the number now?
   - Ask: Did the longer chewing change anything? (good: If it did, it got a little sweeter, because the enzyme had more time to cut the starch.)
+  - Tried it? See why: In your spit there's an enzyme called amylase. An enzyme is a protein with a pocket, and in this pocket the chain of starch gets cut into small pieces of sugar.
   - Note: Take rice without salt or masala. Leave this out if the child is unwell, or is allergic to the food. If nothing tastes sweet after 2 minutes, try 3. For some people it stays very faint, and that's a result too.
   - Wait: Wait 2 minutes between tries
 - **p1s2 (15 min)**  

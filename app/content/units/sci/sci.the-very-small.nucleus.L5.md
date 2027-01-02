@@ -567,9 +567,10 @@ Sumathi looked at Selvi, and then at the sea.
 - **e1s5 (6 min)**  
   *Parent does:* Draw a bar for each of the four results and find the highest. If you want to go on, work it all out again with a weaker push, where 10 pushes take away one hold, and compare.  
   *Parent says:* Where is the highest bar? And what do you think would happen if the protons pushed less?  
-  *Know this first:* Each bar says how well one piece is held in that cluster. High means held well. Real nuclei behave like this as well. Small ones are held better if they join, and very big ones if they split.  
+  *Know this first:* Each bar says how well one piece is held in that cluster. High means held well.  
   *Child mode:* Draw four bars, one for each cluster, as high as your hold for each piece. Which one is the highest? Now look at the other two sides. What should a very small cluster do to be held better, join another one or split? And a very big one?
   - Ask: Which cluster is held best, and what should the others do to get there? (good: The one with 19. Smaller ones would have to join, and bigger ones would have to split.)
+  - Tried it? See why: Real nuclei behave like this as well. Small ones are held better if they join, and very big ones if they split.
   - Note: The results should be about 1.6, 1.8, 1.6 and 1.1. If 10 pushes undo one hold, they're about 1.7, 2.0, 2.0 and 1.8. So with a weaker push bigger clusters are held well too, and the top is now somewhere between 19 and 37. In real nuclei the push is weaker still, and the top is near iron, with about 56 pieces. They're also round like a ball, where a piece has up to 12 neighbours.
 ### e2 · Line, ring, block or triangle: which shape holds six coins best? (20 min)
 - **question:** You can lay six coins in a line, in a ring, in a block of two rows, or in a triangle. In which shape do the most pairs touch?
@@ -686,8 +687,9 @@ Sumathi looked at Selvi, and then at the sea.
 - **a3s4 (4 min)**  
   *Parent does:* Write down what you saw and why. Then think about how a neutron is different from a marble.  
   *Parent says:* What's the same about the marble and the neutron, and what isn't?  
-  *Know this first:* Real neutrons come out of a splitting nucleus at about 20,000 kilometres in a second. In a power station they have to bounce through water or graphite until they're down to about 2 kilometres in a second. Then they stay near a nucleus for longer, and it has a better chance to catch them. But nothing in a nucleus is a dent, and a neutron doesn't roll. So the marble shows only that slow ones are easier to catch, and not how it really happens.  
+  *Know this first:* Real neutrons come out of a splitting nucleus at about 20,000 kilometres in a second. In a power station they have to bounce through water or graphite until they're down to about 2 kilometres in a second. So the marble shows only that slow ones are easier to catch, and not how it really happens.  
   *Child mode:* Write how many were caught when the marble was slow, and how many when it was fast. Why, do you think? Then write one way in which a real neutron is different from your marble.
+  - Tried it? See why: Slow neutrons stay near a nucleus for longer, and it has a better chance to catch them. But nothing in a nucleus is a dent, and a neutron doesn't roll.
   - Think: If you wanted to slow down a neutron, would you let it bounce off something heavy or something light?
 
 ## Projects
@@ -716,8 +718,9 @@ Sumathi looked at Selvi, and then at the sea.
 - **p1s4 (20 min)**  
   *Parent does:* Write one page about both views. What can each side show? What doesn't anybody know? Add two questions that are still open.  
   *Parent says:* What would you have to know before you could decide?  
-  *Know this first:* One question that's still open is where the waste should go. Used fuel stays radioactive, which means it gives out rays that can harm living beings, and some of it does so for many thousands of years.  
+  *Know this first:* Used fuel stays radioactive, which means it gives out rays that can harm living beings, and some of it does so for many thousands of years.  
   *Child mode:* Write one page. What can the people who are for it really show? And the people who are against it? What doesn't anybody know yet? At the end, write two questions that are still open.
+  - Tried it? See why: One question that's still open is where the waste should go.
   - Think: Who should decide something like this? And how should they listen to the people who live there?
 
 ## Challenges

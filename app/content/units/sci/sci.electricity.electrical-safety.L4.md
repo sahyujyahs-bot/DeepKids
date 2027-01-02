@@ -501,9 +501,10 @@ If strip B touches the plate or strip A, the current goes round with nothing to 
 - **s6 (8 min)**  
   *Parent does:* Try 3: the figure stands on the lid again. Mix very salty water and make a wet trail from the feet over the edge of the lid down to the plate. Do it three times.  
   *Parent says:* The plastic stopped the current. Can salty water make a way round it?  
-  *Know this first:* When salt dissolves in water, it breaks up into tiny charged bits that can move around, so salty water lets a current through, though not nearly as well as metal does. Your sweat is salty too, and there's some salt in tap water and in every puddle. We use a lot of salt here because our two batteries push so weakly. The mains pushes more than seventy times as hard, and for that, ordinary wet skin is enough.  
+  *Know this first:* Your sweat is salty too, and there's some salt in tap water and in every puddle. We use a lot of salt here because our two batteries push so weakly. The mains pushes more than seventy times as hard, and for that, ordinary wet skin is enough.  
   *Child mode:* Put one heaped teaspoon of salt into a few spoons of water and stir until it's very salty. Stand the figure back on the dry lid, close to the edge. Now put water on with the spoon, so that there's a wet trail as wide as a finger from under the feet, over the edge of the lid and down to the plate. The water has to touch the feet and the plate. Look at the light in a dark corner. Dry everything and do it twice more.
   - Ask: Is the light as bright as it was on the plate? (good: No, weaker, because salty water holds the current back more than steel.; I can't see any light, so not enough current gets through.)
+  - Tried it? See why: When salt dissolves in water, it breaks up into tiny charged bits that can move around, so salty water lets a current through, though not nearly as well as metal does.
   - Note: You should see a weak light, and it can be hard to see in a bright room. If there's none, make the trail shorter and wider, lay a strip of kitchen tissue soaked in the salty water along it, and press the joints again. If it's still dark, use the red LED for all three tries, since it needs a smaller push, and for only a few seconds each time. Don't use more batteries. And if nothing helps, write down 'dark', that's a result too.
 - **s7 (5 min)**  
   *Parent does:* Your child writes what they guessed, what they saw and why, and one thing that this test can't tell us.  
@@ -532,18 +533,20 @@ A dry string hardly conducts, but a wet one does. So with a wet string the child
 - **a1s2 (8 min)**  
   *Parent does:* Draw three more loops in the same way: a flying fox between two wires, a person touching a geyser that has become live, and a person on a metal ladder that touches a wire.  
   *Parent says:* For each one, where does the current go in, and where does it come out?  
-  *Know this first:* Power lines have more than one wire. Between two of them there's a push too, so if something joins the two, a current flows from one to the other and doesn't need the ground at all.
+  *Know this first:* Power lines have more than one wire.
 
 A geyser is the tank that heats water in a bathroom. Its outside is metal, and metal conducts. So when a live wire touches it from inside, the whole outside is live.  
   *Child mode:* Draw three more, each with its red loop. First, a flying fox, a big bat, who hangs from one wire and touches the next wire with a wing. Second, a person with wet feet who touches the metal outside of a geyser, and inside the geyser a live wire has come loose and is touching the metal. Third, a person standing on a metal ladder whose hand touches a power wire. Name every part. Three of your four loops go through the ground. Which one doesn't?
   - Ask: Which loop doesn't go through the ground? (good: The bat's, because the second wire is the way out.)
+  - Tried it? See why: Between two power wires there's a push too, so if something joins the two, a current flows from one to the other and doesn't need the ground at all.
   - Note: The bat's loop goes through two wires and not through the ground. In the other two, the feet or the ladder are joined to the ground.
 - **a1s3 (6 min)**  
   *Parent does:* On each drawing, your child marks in pencil where the loop could be opened, and who could do it safely.  
   *Parent says:* If we open the loop in just one place, the current stops everywhere. Where would you do it?  
-  *Know this first:* Opening a loop means making a gap in it, and a switch does just that. For things in your home a grown-up can use the switch or the main switch, which cuts the supply to the whole home. For the wires in the street only the people of the electricity board have a switch.  
+  *Know this first:* Opening a loop means making a gap in it, and a switch does just that.  
   *Child mode:* A loop stops working if it's open at just one place. On each of your four drawings, make a thick mark across the red line where somebody could open it safely. Who could do it: you, a grown-up at home, or only the electricity board? Write that next to the mark.
   - Ask: Which of the four could be opened quickest? (good: The geyser's, because a grown-up at home can switch it off.; The others need the electricity board.)
+  - Tried it? See why: For things in your home a grown-up can use the switch or the main switch, which cuts the supply to the whole home. For the wires in the street only the people of the electricity board have a switch.
   - Note: For the geyser it's the switch outside the bathroom or the main switch. For the kite, the bat and the ladder, only the electricity board can cut the supply. And the best way is that the loop never closes: no kites near wires, and no metal ladder under a power line.
   - Think: What could each person have done earlier, so that the loop would never have closed?
 ### a2 · Walk the ring: be the current (25 min)
@@ -551,9 +554,10 @@ A geyser is the tank that heats water in a bathroom. Its outside is metal, and m
 - **a2s1 (6 min)**  
   *Parent does:* Put four chairs in a ring with the tags Transformer, Wire out, Lamp and Wire back. Put a bowl with the 10 balls on Transformer. Your child walks round with one ball. Then pull one chair away.  
   *Parent says:* You're the current now. Off you go, round and round.  
-  *Know this first:* A current flows only when there's a complete loop. It leaves the transformer, the big box at the end of the street, goes along one wire to the lamp, through the lamp, and comes back along a second wire. We call them 'wire out' and 'wire back'. The balls stand for the charge that the current carries.  
+  *Know this first:* It leaves the transformer, the big box at the end of the street, goes along one wire to the lamp, through the lamp, and comes back along a second wire. We call them 'wire out' and 'wire back'. The balls stand for the charge that the current carries.  
   *Child mode:* Put four chairs in a ring and give them name tags, in this order: Transformer, Wire out, Lamp, Wire back. Put a bowl with all 10 paper balls on the chair called Transformer. Now take one ball and walk from chair to chair, touch each one, and put the ball back into the bowl at the end. That's one round. Do a few. Then a grown-up takes one chair away. You may step only from a chair to the next one, so what happens?
   - Ask: Why does it stop everywhere when only one chair is gone? (good: The loop is open, so there's no way back to the transformer.)
+  - Tried it? See why: A current flows only when there's a complete loop.
   - Note: It doesn't matter which chair you take away. That's the point: a gap anywhere stops the current everywhere.
 - **a2s2 (6 min)**  
   *Parent does:* Put the chair back. You are the fuse, standing just after the transformer. Your child comes with one ball, then two, then five. At five, call 'Melted!' and block the way.  
@@ -657,9 +661,10 @@ The 6 and the 16 are the most that these sockets are made for, and you'll find t
 - **ch1s1 (10 min)**  
   *Parent does:* Make a house out of a box. Draw a flood line on it at the height of a grown-up's knees.  
   *Parent says:* What does the water touch when it gets this high?  
-  *Know this first:* You get a shock when a current goes through your body, and it needs a complete loop for that, from the supply through you and back. Flood water has salts in it, so it conducts. When it gets into a socket, it touches the live metal inside, and then the water around it can be live as well. Anyone standing in it can become part of the loop, without touching the socket at all.  
+  *Know this first:* You get a shock when a current goes through your body, and it needs a complete loop for that, from the supply through you and back. Flood water has salts in it, so it conducts.  
   *Child mode:* Take a cardboard box for your house and draw a small grown-up next to it, so that you can see how big everything is. Draw a blue line on the walls as high as the grown-up's knees. That's how high the water comes. In many homes some sockets are only a hand's width above the floor. Draw one there. What happens to that socket, and to somebody standing in the water?
   - Ask: What can the water do when it gets into the socket? (good: It can carry the current to anyone who is standing in it.)
+  - Tried it? See why: When flood water gets into a socket, it touches the live metal inside, and then the water around it can be live as well. Anyone standing in it can become part of the loop, without touching the socket at all.
   - Note: This is only paper and cardboard. Nothing real is used anywhere.
 - **ch1s2 (15 min)**  
   *Parent does:* Move the sockets and switches, add a main switch, and decide what has to be switched off when.  

@@ -435,8 +435,9 @@ In a row means that the bulbs are one after the other in one loop. Side by side 
 - **s7 (5 min)**  
   *Parent does:* Draw both layouts and go along each path with a coloured pencil. Say what you guessed, what you saw and why you think it happened.  
   *Parent says:* What did you guess? What did you see? And why do you think it came out like that?  
-  *Know this first:* The two batteries push with 3 volts. (Volts tell you how hard a battery pushes.) In the row, this push has to get the electrons through two thin wires, so each bulb gets only half of it, 1.5 volts. Two thin wires also hold the electrons back more than one does, so fewer get through in a second. That's why both are dim. Side by side each electron goes through only one thin wire, and each bulb gets all 3 volts.  
+  *Know this first:* The two batteries push with 3 volts. That's why both are dim.  
   *Child mode:* Draw the row and the two bulbs side by side, and go along every path with a coloured pencil. Then tell somebody three things: what you guessed, what you saw, and why it came out like that. Use your drawing to show it.
+  - Tried it? See why: (Volts tell you how hard a battery pushes.) In the row, this push has to get the electrons through two thin wires, so each bulb gets only half of it, 1.5 volts. Two thin wires also hold the electrons back more than one does, so fewer get through in a second. Side by side each electron goes through only one thin wire, and each bulb gets all 3 volts.
   - Note: A good answer says that in the row there's one path and the bulbs share the push, and side by side each has its own path. You can also ask what the bright layout costs. The batteries have to send out twice as much, so they're empty in about half the time.
   - Think: If all the electrons come out of the first bulb again, what is it that the battery runs out of?
 ### e2 · Swap the Wires: does a bulb mind, and does an LED? (28 min)
@@ -482,8 +483,9 @@ Why don't we use the two AA batteries here? They also push with 3 volts, but the
 - **s6 (5 min)**  
   *Parent does:* Draw the bulb and the LED, and draw an arrow for each direction the current can go. Say what you guessed, what you saw, and why.  
   *Parent says:* Which one is like a road where you can go in both directions, and which one is like a one-way street?  
-  *Know this first:* The tiny piece inside an LED is made of two layers that are a little different. Electrons can cross from one layer to the other, and then they give off light. In the opposite direction they're stopped. A bulb has only a thin wire, and a wire is the same in both directions.  
+  *Know this first:* The tiny piece inside an LED is made of two layers that are a little different.  
   *Child mode:* Draw the bulb and the LED. Draw arrows to show in which directions the current can go through each. Then tell somebody what you guessed, what you saw, and why the two lights are different.
+  - Tried it? See why: Electrons can cross from one layer to the other, and then they give off light. In the opposite direction they're stopped. A bulb has only a thin wire, and a wire is the same in both directions.
   - Note: If your child asks about the arrows in books: they go from plus to minus, because Benjamin Franklin guessed it that way in 1747. The electrons in a wire go from minus to plus. Both ways of drawing give the same answer for the LED, as long as the long leg is on plus.
   - Think: Where could it be useful to have a part that lets the current through in one direction only?
 
@@ -501,16 +503,18 @@ Ten beans in a bag is just a number we've chosen. In a real wire there are far t
 - **s2 (5 min)**  
   *Parent does:* Stand in a ring. Pass one bag from the battery through all the bulbs and back. A bulb smiles and lifts both arms when the bag comes, because that's when it shines. After a few rounds one bulb sits down and keeps the hands closed.  
   *Parent says:* What does the next bulb do now? And the battery?  
-  *Know this first:* This ring is like bulbs in a row, one after the other. There's only one path, and everything has to go through every bulb. Another name for it is a series circuit. In real bulbs in a row fewer beans would go round each second, so all of them are dim. This game shows only the break.  
+  *Know this first:* This ring is like bulbs in a row, one after the other. Another name for it is a series circuit. In real bulbs in a row fewer beans would go round each second, so all of them are dim. This game shows only the break.  
   *Child mode:* Stand in a ring and pass one bag round, from the battery through every bulb and back to the battery. When you get the bag, lift your arms, because now you're shining. After three rounds one bulb breaks. That person sits down and doesn't take the bag any more. What happens to all the others?
   - Ask: What happened when one bulb sat down? (good: The bag couldn't go on.; Everybody stopped, and nobody was broken except one.)
+  - Tried it? See why: There's only one path, and everything has to go through every bulb.
   - Note: Nobody gets the bag any more, not even the bulbs in front of the break, because it can't come back to the battery. That's how one broken bulb makes a whole festival string dark. In a real wire it happens everywhere at the same moment, because the wire is full of electrons.
 - **s3 (6 min)**  
   *Parent does:* The battery stands in the middle with one bulb on the left and one on the right. Anyone else counts the bags that the battery hands out, and then you swap. The battery gives a bag to each at the same time, and each bulb gives it back. Do this for 20 seconds. Then one bulb sits down. Look at the other one.  
   *Parent says:* Battery, how is your work now? Is it more than with one bulb, or less?  
-  *Know this first:* Now each bulb has its own path from the battery and back. That's what side by side means, and it's also called a parallel circuit. We use two bags now, because each bulb gets as much current as if it were alone.  
+  *Know this first:* Now each bulb has its own path from the battery and back. That's what side by side means, and it's also called a parallel circuit.  
   *Child mode:* Now the battery stands in the middle, with one bulb on each side. Two people are enough as bulbs here. If there are more of you, the others count how many bags the battery hands out in 20 seconds, and then you swap. Battery, give one bag to the left and one to the right, both at once. Each bulb lifts their arms and gives the bag back. Go on like this for 20 seconds. Then one bulb sits down. What does the other bulb do?
   - Ask: What's different for the battery now? (good: It has to give out two bags each time.; It has twice as much to do, so it gets tired sooner.)
+  - Tried it? See why: We use two bags now, because each bulb gets as much current as if it were alone.
   - Note: The other bulb simply goes on. The battery hands out 20 beans each time, and with only one bulb it was 10. That's why real batteries are empty sooner when bulbs are side by side.
   - Check: One bulb sat down, and the other one went on shining. Why? → **Each bulb had its own path, and only one path was broken**
 ### a1 · Draw It Like an Engineer: circuit diagrams (20 min)
@@ -566,10 +570,11 @@ In a diagram it doesn't matter how long the wires are or how they lie on the tab
 - **s1 (5 min) · grown-up needed**  
   *Parent does:* A grown-up puts the tray on a table, with the water beside it, and pulls three single strands and one small bundle of about 6 strands out of the steel wool, each about 5 centimetres long. The rest of the steel wool goes back into its box and out of the way. Look at the strands from a distance and guess.  
   *Parent says:* I'll send the electricity through one thin strand, and later through a small bundle. What do you think each one will do?  
-  *Know this first:* Current is how many electrons go through a wire in a second. While they move they bump into the atoms of the metal, and that makes the wire warm. In a thin wire there's less room, so the same number of electrons has to go faster and bump harder, and it gets much hotter than a thick one.
+  *Know this first:* Current is how many electrons go through a wire in a second. While they move they bump into the atoms of the metal, and that makes the wire warm.
 
 A fuse is a thin piece of wire that people put into a circuit on purpose. All the current goes through it. Today you'll see what happens to a thin wire when the current is too large.  
   *Child mode:* A grown-up gets everything ready, and you stand two big steps away. In a moment the electricity from a battery will go through one strand of steel that's thinner than a hair. After that it'll go through a small bundle of six. What do you think each one will do? Say why.
+  - Tried it? See why: In a thin wire there's less room, so the same number of electrons has to go faster and bump harder, and it gets much hotter than a thick one.
   - Note: Read the safety note first. Tie back long hair and push up loose sleeves. Have the strands ready beside the battery, but not touching it.
 - **s2 (6 min) · grown-up needed**  
   *Parent does:* The grown-up stands the battery on the tray, holds one strand with the peg or pliers and lays it across both ends of the battery. Everyone counts aloud. Take it away after 3 seconds at most, even if nothing happened. Wait a minute. Then do the same with the bundle.  
@@ -593,9 +598,10 @@ A fuse is a thin piece of wire that people put into a circuit on purpose. All th
   *Parent says:* Where does the switch have to be, so that it can stop all three bulbs at once?  
   *Know this first:* Side by side means that every bulb has its own path from the battery and back, and each of these paths is called a branch. In a drawing a battery is a long and a short line, a bulb is a circle with a cross, and a switch is a gap with a lever.
 
-A switch stops only the current that goes through it. If it sits in one branch, it turns off one bulb. If it sits close to the battery, before the wire splits, all the current goes through it, so it turns off all of them.  
+A switch stops only the current that goes through it. If it sits in one branch, it turns off one bulb.  
   *Child mode:* Draw your plan. You need a battery, a switch and three bulbs, and each bulb gets its own path. Where do you put the switch so that it turns off all three bulbs? Go along each path with your finger and check.
   - Ask: Where does the switch go? (good: Next to the battery, before the wire splits.; In the part that all three paths share.)
+  - Tried it? See why: If it sits close to the battery, before the wire splits, all the current goes through it, so it turns off all of them.
   - Note: If your child puts the switch into one branch, let them go along the other two paths with a finger. They'll see that those don't pass the switch.
 - **s2 (18 min)**  
   *Parent does:* Tape three bulb holders in a line on the cardboard, about 8 centimetres apart. Join all the upper screws with clip wires, and all the lower screws with other clip wires. Join one battery wire to the switch and the switch to the first upper screw. Join the other battery wire to the first lower screw.  
@@ -612,8 +618,9 @@ A switch stops only the current that goes through it. If it sits in one branch, 
 - **s4 (15 min)**  
   *Parent does:* Take the wires off and join the same three bulbs in a row, with one wire from each holder to the next. Fill in the table for both strings. Decide which one you'd hang across a lane.  
   *Parent says:* Which one would you hang up, and why? What does it cost you?  
-  *Know this first:* In a row means one after the other on a single path. Then the three bulbs have to share the push of the batteries. Two AA batteries push with 3 volts, and 3 divided by 3 is 1, so each bulb gets only 1 volt. These bulbs are made for 2.5 volts.  
+  *Know this first:* In a row means one after the other on a single path.  
   *Child mode:* Now join the same three bulbs in a row: switch, first bulb, second bulb, third bulb, and back to the battery. How bright are they? What happens when you take one out? Fill in your table for both strings. Which one would you hang up for a festival, and why?
+  - Tried it? See why: In a row, the three bulbs have to share the push of the batteries. Two AA batteries push with 3 volts, and 3 divided by 3 is 1, so each bulb gets only 1 volt. These bulbs are made for 2.5 volts.
   - Note: The row is very dim, and it goes dark when one bulb is out. It needs fewer wires, though, and the batteries last longer. Many real strings are a mix, with small groups of bulbs in a row and the groups side by side.
   - Think: If you had 100 bulbs and not much wire, how would you join them?
 

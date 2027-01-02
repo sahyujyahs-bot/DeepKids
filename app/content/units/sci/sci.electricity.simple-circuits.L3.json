@@ -1630,9 +1630,10 @@
      "do": "Let your child explain both results with the cycle chain.",
      "say": "How is our loop like a cycle chain?",
      "kid": "Use the cycle chain to explain your two results. Why did the bulb light at once, even with the long wire? And why did one gap stop everything, wherever it was? Say what you think, what you saw, and why it's like that.",
+     "after": "The electrons are in the wire all the time, also when it's lying in a drawer. Think of a cycle chain: when you push the pedal, the links at the back wheel move at once, because all the links are there already and joined to each other.",
      "parent": "A good answer could be: a gap anywhere puts the bulb out, because the electrons move together all round the loop, like the links of a chain. And the bulb doesn't wait, because the electrons are in the long wire already and all start together. For the thinking question: the electrons come back to the battery, so they don't run out. What the battery runs out of is the energy in its chemicals. Energy is what it needs for pushing.",
      "think": "The electrons go round and come back to the battery. So what does a battery run out of when it's flat?",
-     "know": "A metal wire is full of tiny particles called electrons, far too small to see, and they can move along in the metal. They're in the wire all the time, also when it's lying in a drawer. The battery only pushes them. Think of a cycle chain: when you push the pedal, the links at the back wheel move at once, because all the links are there already and joined to each other."
+     "know": "A metal wire is full of tiny particles called electrons, far too small to see, and they can move along in the metal. The battery only pushes them."
     }
    ],
    "context": "You open a working circuit in different places, and then you put in a very long wire. You find out if the place of the gap matters, and if the bulb has to wait.",
@@ -1730,9 +1731,10 @@
      "do": "Join the red wire of one holder to the black wire of the other. Join the two wires that are left to the bulb.",
      "say": "Both batteries push the same way now. What will the bulb do?",
      "kid": "Guess first: will two batteries make it brighter, or dimmer? Then take the red wire of one holder and the black wire of the other holder and twist them together. Now there's one red and one black wire left over. Join those two to the bulb holder. What does the bulb do?",
+     "after": "If you join the plus of one battery to the minus of the other, both push in the same direction.",
      "adult": true,
      "parent": "The bulb is clearly brighter. Two batteries in a line that face the same way push with 1.5 and 1.5 volts, and that's 3 volts together. It's a little more than the 2.5 V that the bulb is made for, and it can take that. Check where the red and the black wire come from in your holders, because not all are the same.",
-     "know": "A battery has a plus end, the one with the bump, and a minus end, the flat one. It always pushes round the loop in the same direction, out at plus and in at minus. On most holders the red wire comes from plus and the black one from minus. If you join the plus of one battery to the minus of the other, both push in the same direction."
+     "know": "A battery has a plus end, the one with the bump, and a minus end, the flat one. It always pushes round the loop in the same direction, out at plus and in at minus. On most holders the red wire comes from plus and the black one from minus."
     },
     {
      "id": "s3",
@@ -2128,6 +2130,7 @@
      "do": "Put it together, switch it on and off, and let your child follow the loop from the outside.",
      "say": "What does the switch do to the loop?",
      "kid": "Put the torch together again, with the bumps of the batteries towards the light. Switch it on and off a few times, and follow the loop with your finger on the outside of the torch. What do you think the switch does to the loop?",
+     "after": "A switch has two pieces of metal inside. They can touch each other, or they can be apart with a little air in between, and electricity from a battery can't cross the air.",
      "check": {
       "t": "mcq",
       "q": "What happens inside a torch when you slide the switch off?",
@@ -2138,8 +2141,7 @@
       ],
       "a": 2,
       "why": "The switch moves two pieces of metal apart, and there's air between them. Electricity can't get over that gap, so the whole loop stops. The batteries keep what they have until you switch it on again."
-     },
-     "know": "A switch has two pieces of metal inside. They can touch each other, or they can be apart with a little air in between, and electricity from a battery can't cross the air."
+     }
     }
    ],
    "context": "You take a torch apart, find the loop that's hidden in it, and put it together again.",
@@ -2317,6 +2319,7 @@
      "do": "Look at the string together and talk about what was used up.",
      "say": "Did the bulb use up the string? What did the battery use up?",
      "kid": "Look at your string. Is there any less of it now? Then what got used up while you were playing? Think about who got tired.",
+     "after": "A battery needs energy for its pushing too, and it gets it from the chemicals inside.",
      "check": {
       "t": "mcq",
       "q": "In this game, what is the battery using up?",
@@ -2330,7 +2333,7 @@
      },
      "think": "No game is exactly like the real thing. What is different between real electrons and your string?",
      "parent": "There are so many electrons that nobody could count them, and they fill the whole wire, not just a thin line in it. Nobody pulls them with hands. And in a string each part pulls the next one, while the electrons are pushed by the battery everywhere in the wire. Any fair difference is a good answer.",
-     "know": "When you pull, run or carry something, your body needs energy for it, and you get that from your food. A battery needs energy for its pushing too, and it gets it from the chemicals inside."
+     "know": "When you pull, run or carry something, your body needs energy for it, and you get that from your food."
     }
    ],
    "context": "You act out a circuit with a loop of string. One person is the battery and another one is the bulb.",
@@ -2576,8 +2579,9 @@
      "do": "Look at a doorbell or a fridge door and talk about what closes the gap and what opens it.",
      "say": "What opens the gap again when we stop pressing?",
      "kid": "Find a press switch at home, like the doorbell, or the little button that the door of the fridge presses. What closes the gap, and what opens it again? Your step-on switch needs the same two things.",
+     "after": "In a doorbell, a button closes the gap while you press it, and a spring opens it again when you let go.",
      "context": "You build a switch that lights a bulb when somebody steps on it.",
-     "know": "A bulb lights only when the loop from the battery through the bulb and back has no gap. A switch is a gap that you can close. In a doorbell, a button closes the gap while you press it, and a spring opens it again when you let go. That's called a press switch."
+     "know": "A bulb lights only when the loop from the battery through the bulb and back has no gap. A switch is a gap that you can close. That's called a press switch."
     },
     {
      "id": "s2",

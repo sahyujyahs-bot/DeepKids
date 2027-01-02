@@ -584,9 +584,10 @@ Rahim put his two coins back in his pocket, one on each side, to keep them apart
 - **a2s3 (5 min)**  
   *Parent does:* Compare the marbles with what Arthur Compton saw in 1923. Read 'Know this first' aloud, then say together what is the same and what is different.  
   *Parent says:* What do the marbles show well, and what can't they show?  
-  *Know this first:* X-rays are light that we can't see, with very short waves, and light comes in packets. An electron is a tiny piece of an atom. When an X-ray packet hits an electron that is held only loosely, the electron flies off and the packet goes on in a new direction. It has given away some energy. Light can't get slower, as your marble does. With less energy its waves get longer.  
+  *Know this first:* X-rays are light that we can't see, with very short waves, and light comes in packets. An electron is a tiny piece of an atom. When an X-ray packet hits an electron that is held only loosely, the electron flies off and the packet goes on in a new direction. It has given away some energy.  
   *Child mode:* Look at the picture. In Compton's experiment an X-ray packet comes in where your first marble was. What is like your marbles, and what isn't? Say at least one thing for each.
   - Ask: What is the same, and what is different? (good: One hits one, both go off in new directions, and the energy is shared.; The marble gets slower. The X-ray stays as fast as before, but its waves get longer.)
+  - Tried it? See why: Light can't get slower, as your marble does. With less energy its waves get longer.
   - Note: In both cases one thing hits one other thing and shares its energy. That's why Compton's experiment made most physicists accept that light comes in packets.
   - Think: A big wave in the sea rolls over a small floating ball. Does that look like one marble hitting another?
 - **a2s4 (2 min)**  
@@ -641,9 +642,10 @@ Rahim put his two coins back in his pocket, one on each side, to keep them apart
 - **p1s4 (15 min)**  
   *Parent does:* Draw a grid of 6 by 6 squares, with 1 to 6 along the top for the red die and 1 to 6 down the side for the blue one. Each square is one way to land, so there are 36. Colour the 6 doubles. Then count without name tags: red 1 with blue 2 and red 2 with blue 1 are now the same, so the squares below the coloured line are not counted again. That leaves 21. Work out 6 ÷ 36 and 6 ÷ 21 and compare both with your own number.  
   *Parent says:* Which of the two counts fits our 180 tosses?  
-  *Know this first:* Why would anyone count without telling the dice apart? For dice it makes no sense. But light comes in tiny packets called photons, and two photons of the same kind have nothing that tells them apart. In 1924 Satyendra Nath Bose counted them in this way, and then he could work out the glow of hot things correctly.  
+  *Know this first:* Why would anyone count without telling the dice apart? But light comes in tiny packets called photons, and two photons of the same kind have nothing that tells them apart. In 1924 Satyendra Nath Bose counted them in this way, and then he could work out the glow of hot things correctly.  
   *Child mode:* Draw a grid of 6 by 6 squares. The top is for the red die and the side for the blue one, both from 1 to 6. Each square is one way to land. Colour the doubles and count: how many squares are there, and how many doubles? Now pretend that nobody can tell the dice apart. Then red 1 with blue 2 is the same as red 2 with blue 1, so cross out one of every such pair. How many squares are left? Divide the doubles by all the squares, for both counts. Which one fits your 180 tosses?
   - Ask: Which count fits your dice? (good: The one with 36 ways. 6 ÷ 36 is about 0.17.; The other one gives 6 ÷ 21, about 0.29, and that's far too many.)
+  - Tried it? See why: For dice it makes no sense.
   - Note: Without the 15 pairs that are counted twice, 36 minus 15 leaves 21. The dice follow the count with name tags, because each of them is a separate thing. They don't tell us anything about photons. For photons it was the measured glow of hot things that decided it.
   - Think: What would you have to measure to find out how photons are counted?
 

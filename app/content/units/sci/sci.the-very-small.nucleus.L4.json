@@ -1605,8 +1605,9 @@
      "do": "Compare the squares with unstable nuclei. Find one way in which they are alike and one way in which they aren't.",
      "say": "You know a lot about the whole crowd. What do you know about one of them?",
      "kid": "Think about your squares and about nuclei that change by themselves. Say one thing that is the same, and one thing that is different.",
+     "after": "Real nuclei do the same as your crowd of squares. For each kind of unstable nucleus there's a fixed time in which half of them change, and it's called the half-life.",
      "adult": false,
-     "know": "Real nuclei do the same as your crowd of squares. For each kind of unstable nucleus there's a fixed time in which half of them change, and it's called the half-life. One shake of your box stands for one half-life.",
+     "know": "One shake of your box stands for one half-life.",
      "parent": "Alike: about half go each time, and nobody can say which one is next. Different: the squares change only when somebody shakes them, and nuclei need nobody. Also a square lands the way it does because of how it was thrown. With a nucleus most physicists think there's no such reason, while Einstein and David Bohm thought that something is hidden from us. Let your child say what they think.",
      "think": "If you could see exactly how the box moves, you could say how each square will land. Do you think there's something like that for a nucleus, something we just can't see yet?"
     }
@@ -2030,8 +2031,9 @@
      "do": "Draw a plan of your home with the street and the sky. Let your child guess where radiation might come from in nature and put a question mark there.",
      "say": "What could be a little bit radioactive here?",
      "kid": "Draw your home, as if the roof had been taken off. Put in the kitchen, the walls, the people, and the street and the sky outside. Where do you think radiation might come from? Put a small question mark at each place you'd guess.",
+     "after": "Atoms that send out radiation are in nearly everything.",
      "adult": false,
-     "know": "Everything is made of atoms. A few kinds of atoms are unstable, which means that the middle of the atom, the nucleus, changes by itself one day and sends out a tiny fast piece or a ray. What comes out is called radiation. There are a few such atoms in nearly everything.",
+     "know": "Everything is made of atoms. A few kinds of atoms are unstable, which means that the middle of the atom, the nucleus, changes by itself one day and sends out a tiny fast piece or a ray. What comes out is called radiation.",
      "parent": "It's only a drawing, so nobody has to measure or touch anything."
     },
     {

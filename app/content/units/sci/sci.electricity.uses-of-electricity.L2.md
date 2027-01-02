@@ -498,9 +498,10 @@ Anju drew a little plug at the top of her first list, and a little battery at th
 - **s1 (4 min)**  
   *Parent does:* In the evening, put four plates on the table and turn off the lights in the room. Shine one torch at the table, and let your child think before you show anything.  
   *Parent says:* With this torch we can only see one plate. How could we get the light to all the others, without using the wall?  
-  *Know this first:* A torch has a battery inside, so it shines in a power cut. But it sends its light straight out to the front, and that's why you get one bright spot. To light the whole table, the light has to go in other directions too. It can do that when it bounces off something white or shiny, or when it goes through something that bends or spreads it.  
+  *Know this first:* A torch has a battery inside, so it shines in a power cut. But it sends its light straight out to the front, and that's why you get one bright spot. To light the whole table, the light has to go in other directions too.  
   *Child mode:* Put four plates on the table and ask a grown-up to turn off the lights. Shine the torch at the table. How many plates can you see well? Now look at the things you've got, a bottle of water, a steel plate, white paper and a thin cloth. What could you do with them to spread the light?
   - Ask: What could you try? (good: Shine it at the ceiling.; Take a steel plate as a mirror.; Put something over it.)
+  - Tried it? See why: Light goes in other directions when it bounces off something white or shiny, or when it goes through something that bends or spreads it.
 - **s2 (12 min)**  
   *Parent does:* Your child tries three ways, one after the other. Each time, count how many of the four plates you can see.  
   *Parent says:* Which one do you want to try first? How many plates can you see now?  

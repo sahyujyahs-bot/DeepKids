@@ -1731,8 +1731,9 @@
      "do": "Compare the marbles with what Arthur Compton saw in 1923. Read 'Know this first' aloud, then say together what is the same and what is different.",
      "say": "What do the marbles show well, and what can't they show?",
      "kid": "Look at the picture. In Compton's experiment an X-ray packet comes in where your first marble was. What is like your marbles, and what isn't? Say at least one thing for each.",
+     "after": "Light can't get slower, as your marble does. With less energy its waves get longer.",
      "adult": false,
-     "know": "X-rays are light that we can't see, with very short waves, and light comes in packets. An electron is a tiny piece of an atom. When an X-ray packet hits an electron that is held only loosely, the electron flies off and the packet goes on in a new direction. It has given away some energy. Light can't get slower, as your marble does. With less energy its waves get longer.",
+     "know": "X-rays are light that we can't see, with very short waves, and light comes in packets. An electron is a tiny piece of an atom. When an X-ray packet hits an electron that is held only loosely, the electron flies off and the packet goes on in a new direction. It has given away some energy.",
      "ask": [
       {
        "q": "What is the same, and what is different?",
@@ -2113,8 +2114,9 @@
      "do": "Draw a grid of 6 by 6 squares, with 1 to 6 along the top for the red die and 1 to 6 down the side for the blue one. Each square is one way to land, so there are 36. Colour the 6 doubles. Then count without name tags: red 1 with blue 2 and red 2 with blue 1 are now the same, so the squares below the coloured line are not counted again. That leaves 21. Work out 6 ÷ 36 and 6 ÷ 21 and compare both with your own number.",
      "say": "Which of the two counts fits our 180 tosses?",
      "kid": "Draw a grid of 6 by 6 squares. The top is for the red die and the side for the blue one, both from 1 to 6. Each square is one way to land. Colour the doubles and count: how many squares are there, and how many doubles? Now pretend that nobody can tell the dice apart. Then red 1 with blue 2 is the same as red 2 with blue 1, so cross out one of every such pair. How many squares are left? Divide the doubles by all the squares, for both counts. Which one fits your 180 tosses?",
+     "after": "For dice it makes no sense.",
      "adult": false,
-     "know": "Why would anyone count without telling the dice apart? For dice it makes no sense. But light comes in tiny packets called photons, and two photons of the same kind have nothing that tells them apart. In 1924 Satyendra Nath Bose counted them in this way, and then he could work out the glow of hot things correctly.",
+     "know": "Why would anyone count without telling the dice apart? But light comes in tiny packets called photons, and two photons of the same kind have nothing that tells them apart. In 1924 Satyendra Nath Bose counted them in this way, and then he could work out the glow of hot things correctly.",
      "ask": [
       {
        "q": "Which count fits your dice?",
