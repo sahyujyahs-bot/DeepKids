@@ -1,944 +1,1073 @@
 # The life cycle of a flowering plant: how fruit ripens, how plants time their lives, and how they end
 `sci.seeds-and-life-cycles.plant-life-cycle.L4`
 
-**Summary.** A hard green mango in a paper bag with a ripe banana turns soft and yellow days before a mango left alone, though they never touch. Why? In this lesson you will test this yourself, find out what turns a leaf yellow, and sort kitchen foods that are a plant's stored savings.
+**Summary.** A hard green mango can go soft, sweet and yellow on a kitchen shelf, days after leaving the tree. What is going on inside? In this lesson you find out how fruit ripen, and you test whether one fruit can change another without touching. You also see why leaves turn yellow, how plants know the season, how a fern has young without any seeds, and why some plants live for three months and others for thousands of years.
 
-**Intro.** *Take two hard green mangoes. Put one in a paper bag with a very ripe banana. Put the other in a paper bag alone. Wait four days and press both. The mango that sat with the banana is usually softer. The banana and the mango never touched. So how could one fruit change the other? And why does a fruit turn soft and sweet at all?* Ripening looks like something each fruit does alone, slowly, as time goes by. In this lesson you test whether that is true. You also find out why a leaf turns yellow, where a new money plant can grow roots, and how long different plants live. Some plants flower for a single season and some flower for hundreds of years. At the end you will see a plant's life as a whole, from the first leaf to the last.
+**Intro.** *In the mango season, many families in India keep hard, sour mangoes in a box of rice, or in a paper bag with a very ripe banana. They say the mangoes get soft and sweet sooner that way. But the banana only lies beside the mango, and nothing goes from one to the other that we can see. So can one fruit really change another? And why does a fruit turn soft and sweet at all?* You can begin with the test called Ripe in a Bag, because mangoes need a few days. While you wait, read about what happens inside a ripening fruit. After that come yellow leaves, plants that live for one season and plants that live for centuries, ferns, and trees that are copies of other trees. All of it is about one thing: what happens in a plant's life after the flowers, right up to the end.
 
-**The big question, asked again at the end.** A hard green mango kept in a bag with a ripe banana turns soft sooner, though the two never touch. How can one fruit change another? And why does a fruit turn soft and sweet at all?
+**The big question, asked again at the end.** Many families keep a hard green mango in a paper bag with a ripe banana, and say the mango gets soft sooner. Can one fruit really change another without touching? And why does a fruit turn soft and sweet at all?
 
-**The idea a true answer holds (only IAm sees this).** A ripe fruit gives off a gas called ethylene, which travels through the air. A raw fruit nearby senses the gas and starts to ripen, and the bag holds the gas close. Ripening happens when the seeds inside are ready to travel. The fruit turns soft, sweet, coloured and scented, and that signals to animals that the fruit is ready to eat. The animals carry the seeds away to new places.
+**The idea a true answer holds (only IAm sees this).** Yes. A ripe banana gives off a gas called ethylene, which we can't see. The gas reaches the raw mango through the air in the bag. The mango senses the gas and begins to ripen, so the starch inside turns to sugar and the flesh gets soft. All this happens when the seeds are ready. A soft, sweet fruit gets eaten by birds, bats, monkeys and people, and they carry the seeds to new places.
 
 ## Learning outcomes
-0. I can explain that ripe fruit gives off a gas called ethylene, which helps nearby raw fruit to ripen, and use this to plan and test ripening at home.
-1. I can say what changes inside a fruit as it ripens, and why a fruit gets soft, sweet, coloured and scented.
-2. I can explain what a leaf is doing when it turns yellow, and what ethylene and darkness do to leaves.
+0. I can explain that ripe fruit give off a gas called ethylene, which helps nearby raw fruit to ripen, and I can plan a test of this at home.
+1. I can say what changes inside a ripening fruit, and why a fruit gets soft, sweet and coloured.
+2. I can explain what is happening in a leaf that turns yellow, and what darkness and ethylene do to leaves.
 3. I can sort plants into annual, biennial and perennial, and into plants that flower in one season and plants that flower in many.
-4. I can explain how plants tell the season, using day length and cold, and why coriander and palak go to seed in summer.
-5. I can describe the life cycle of a fern, from spore to tiny heart-shaped plant to a new fern, and say how it differs from a flowering plant.
-6. I can explain why a plant grown from a cutting is a copy and a plant grown from a seed is a little different, and why that matters.
-7. I can say what a tree ring records, and describe the different ways scientists think about how long a plant can live.
+4. I can explain how plants tell the season from the length of the night and from cold, and why coriander and palak stop making good leaves in summer.
+5. I can describe the life cycle of a fern, from spore to tiny heart-shaped plant to new fern, and say how this is different from a flowering plant.
+6. I can explain why a plant grown from a cutting is a copy, why a plant grown from a seed is a little different, and why that matters.
+7. I can say what a tree ring records, and use rings to work out how old a tree is.
 
 ## Terms
-- **Ripening**: The set of changes that turns a hard, sour, green fruit into a soft, sweet, coloured and scented one. *e.g.* A raw mango is hard and sour. A ripe mango is soft, sweet and yellow.
-- **Ethylene**: A simple gas made by plants, with two carbon atoms and four hydrogen atoms. Ripe fruit give off a lot of it, and it tells nearby fruit to ripen. *e.g.* A ripe banana in a bag gives off ethylene, and a raw mango in the same bag ripens faster.
-- **Senescence**: The planned ageing of a leaf, a fruit or a whole plant. The plant takes the leaf apart in an orderly way and moves useful materials to other parts. *e.g.* A leaf turning yellow in autumn or in the dry season is in senescence.
-- **Biennial**: A plant that takes two years to finish their life cycle. In the first year they grow leaves and store food. In the second year they flower, make seeds and die. *e.g.* Carrot, beetroot and onion are biennials.
-- **Perennial**: A plant that lives for many years and flowers in many seasons. *e.g.* Mango, neem and coconut trees are perennials.
-- **Photoperiod**: The length of the day and night. Many plants use it to tell the season. *e.g.* In summer the days are long and the nights are short.
-- **Winter chill**: A spell of cold that some plants need before they will flower. Scientists call it vernalisation. *e.g.* Tulips and apples need a cold spell before they flower.
-- **Spore**: A tiny single cell, much smaller than a seed, that can grow into a new plant. Ferns, mosses and mushrooms make spores. *e.g.* The brown dust under a fern leaf is full of spores.
-- **Frond**: The leaf of a fern. *e.g.* A fern frond is cut into many small leaflets.
-- **Prothallus**: The tiny, flat, heart-shaped plant that grows from a fern spore. The tiny plant makes eggs and sperm. *e.g.* A prothallus is only a few millimetres wide and grows on damp soil.
-- **Storage root or stem**: A root or stem that swells up to store food for later, so that a plant can restart after a dry or cold season. *e.g.* Carrot, potato, ginger and onion are storage parts.
-- **Rhizome**: A thick stem that grows sideways under or along the ground. New shoots and roots come from it. *e.g.* Ginger and turmeric are rhizomes.
-- **Sucker**: A new shoot that grows from the base or roots of a plant. It becomes a new stem. *e.g.* A banana plant sends up suckers around their base.
-- **Graft**: Joining a twig from one plant onto the roots and trunk of another, so that the two grow as one plant. *e.g.* Most Alphonso mango trees are grafts, not grown from a stone.
-- **Clone**: A plant that is an exact copy of another, made without seeds. Cuttings, suckers and grafts make clones. *e.g.* A money plant cutting is a clone of the vine it was cut from.
-- **Tree ring**: A ring of wood that a tree adds in a growing season. In places with a dry or cold season, one ring is usually one year. *e.g.* Count the rings on a cut branch to count the years.
-- **Deciduous**: A tree that drops all their leaves in the dry or cold season, then grows new ones. *e.g.* A teak tree is deciduous. A mango tree is evergreen.
-- **Lifespan**: How long a living thing lives. *e.g.* A moong plant has a lifespan of about three months.
+- **Ripening**: All the changes that turn a hard, sour, green fruit into a soft, sweet fruit with colour and smell. *e.g.* A raw mango is hard and sour. After ripening, the same mango is soft, sweet and yellow.
+- **Ethylene**: A gas that plants make. Ripe fruit give off a lot of it, and when it reaches many kinds of raw fruit, they start to ripen. We can't see it. *e.g.* A ripe banana gives off ethylene, and so do a ripe apple and a ripe tomato.
+- **Senescence**: The last stage in the life of a leaf or a whole plant, when the cells take themselves apart in order and the useful materials move to other parts of the plant. Say it: seh-NEH-sens. *e.g.* The lower leaves of a moong plant turn yellow while the seeds are filling. Those leaves are in senescence.
+- **Biennial**: A plant that lives for two growing seasons. In the first, leaves grow and food is stored. In the second, the plant flowers, makes seeds and dies. Say it: by-EN-ee-al. *e.g.* Carrot, beetroot, cabbage and onion are biennials.
+- **Perennial**: A plant that lives for many years. Say it: per-EN-ee-al. *e.g.* Mango, neem and coconut trees are perennials.
+- **Photoperiod**: How many hours of light and how many hours of dark there are in one day and night. Many plants use it to tell the season. *e.g.* In Delhi a night lasts about 10 hours in June and almost 14 hours in December.
+- **Winter chill**: Some weeks of cold that certain plants need before they can flower. *e.g.* Apple trees in Himachal and Kashmir need a cold winter, or they flower badly in spring.
+- **Spore**: One single cell, far too small to see alone, that can grow into a new living being. Ferns, mosses and mushrooms make spores. *e.g.* The brown dust under a fern leaf is made of thousands and thousands of spores.
+- **Frond**: The leaf of a fern. Most fronds are divided into many small leaflets. *e.g.* A new frond comes up curled like a spring and then opens.
+- **Prothallus**: The tiny, flat, green plant that grows from a fern spore. Many are shaped like a heart. Eggs and sperm are made on them. Say it: pro-THAL-us. *e.g.* A prothallus is only a few millimetres wide, so most people walk past without noticing one.
+- **Storage root or stem**: A root or stem that has grown thick because food is packed inside, to be used later. *e.g.* A carrot is a storage root. A potato and a piece of ginger are storage stems.
+- **Rhizome**: A thick stem that grows sideways, in the soil or along the ground. New shoots and roots come out of it. Say it: RYE-zome. *e.g.* Ginger and haldi are rhizomes.
+- **Sucker**: A new shoot that comes up from the base or the roots of a plant and grows into a new stem. *e.g.* Small banana plants come up all around a big one. Those are suckers.
+- **Graft**: A twig cut from one plant and tied onto the cut stem of another plant who has roots, so that the two join and grow as one. *e.g.* Most Alphonso mango trees are grafted. They did not grow from a stone.
+- **Clone**: A living being with the same set of instructions as the one they came from. Cuttings, suckers and grafted twigs make clones. *e.g.* A money plant grown from a cutting is a clone of the vine who was cut.
+- **Tree ring**: A band of wood that a tree adds in one growing season, seen when the trunk is cut across. Where there is one good season a year, one ring is one year. *e.g.* A teak tree with 30 rings is about 30 years old.
+- **Deciduous**: A tree who drops all the leaves in the dry season or the cold season and grows new ones later. Say it: deh-SID-yoo-us. *e.g.* Teak is deciduous. Mango is evergreen, which means there are green leaves all year.
+- **Lifespan**: How long a living being lives. *e.g.* A moong plant has a lifespan of about three months.
 
 ## Explanations
-### What ripening is, and why fruit do it · *defined*
-**Definition:** Ripening is a set of changes that turns a hard, sour, green fruit into a soft, sweet, scented, coloured one. It happens when the seeds inside are ready to travel.
+### Why a fruit is sour first and sweet later · *defined*
+**Definition:** A fruit stays hard, green and sour while the seeds are growing. When the seeds are ready, the fruit ripens, and then animals want to eat the fruit and carry the seeds away.
 
-A raw mango is hard, green and sour. This helps the fruit, because animals leave the fruit alone until the seeds are ready. When the seeds are ready, the fruit changes. Enzymes, which are substances that speed up changes inside living things, cut the starch stored in the fruit into sugar, so the fruit tastes sweet. Other enzymes loosen the walls between the cells, so the fruit gets soft. The green chlorophyll is taken apart. Then the yellow and orange substances that were hidden under the green begin to show. In some fruit, such as a tomato, new red substances are made. The amount of acid falls, so the sour taste fades. Tiny scent molecules are made, and these are what you smell from across a room. Each change is a signal to a bird, a bat, a monkey or a person that the fruit is ready to eat. The animal carries the seeds away. So ripening is how a fruit gets itself eaten, and that is how the seeds get carried away to new places.
-- e.g. A green banana is starchy and hard. A yellow banana is sugary and soft.
-- e.g. A green tomato turns red as a red substance called lycopene is made.
-- e.g. A raw mango is sour. A ripe mango is sweet, and you can smell it from across the room.
-### Ethylene: the ripening gas · *defined*
-**Definition:** Ethylene is a gas that plants make. It is a hormone, which is a chemical signal. It travels through the air and tells fruit to ripen. Ripe fruit make a lot of it.
+Inside every mango is a stone, and inside the stone is a seed. The seed needs weeks on the tree to grow. If somebody ate the mango in the middle of those weeks, the seed would be lost, because a half-grown seed can't become a tree. But a young mango is hard and sour, and green like the leaves around, so most animals leave the mango alone. That gives the seed time.
 
-Ethylene is one of the simplest chemicals a plant makes, with just two carbon atoms and four hydrogen atoms. A raw fruit makes a tiny amount. When the fruit begins to ripen, the fruit makes much more, and the gas drifts out into the air. A raw fruit nearby can sense the gas with receptors, which are proteins that catch it. In 1993, a team that included Caren Chang found the first of these receptors in a small plant. Sensing the gas makes the raw fruit make ethylene too, so the ripening spreads like a chain reaction. Fruit that ripen like this after they are picked, such as banana, mango, papaya, tomato, guava, apple and sapota, are called climacteric. Fruit such as grapes, oranges, pineapple, strawberries and watermelon do not ripen more after picking. Ethylene also yellows leaves and makes flowers and leaves drop. In sealed plant chambers, such as those used in space research, the gas has to be removed, or it builds up and harms the plants.
-- e.g. A ripe banana in a closed bag speeds up a raw mango, a raw papaya or a hard green tomato in the same bag.
-- e.g. A bunch of spinach next to a ripe banana yellows sooner, because the gas also pushes leaves to age.
-- e.g. A grape picked green will stay sour. It will not ripen in a bag.
-### Ripening at home, and what not to do · *defined*
-**Definition:** You can ripen a hard fruit at home by keeping it warm and close to a ripe fruit in a loosely closed bag or box. Cold stops ripening, and a sealed space with no fresh air spoils the fruit.
+Then the seed is ready, and now it helps the tree if somebody does eat the fruit. A tree can't walk. If all the seeds dropped straight down, hundreds of seedlings would come up in the shade of one big tree and fight for the same light and water. So what does a tree need? Somebody with legs or wings.
 
-Ripening works best at ordinary room warmth, about 20 to 30 degrees Celsius. In a refrigerator, ripening stops, and fruit from warm places such as mango, banana and tomato can be damaged by the cold, with dark skin and patchy colour. So ripen first, then cool a ripe fruit if you want to slow it. A paper bag or a loose cardboard box holds the gas close to the fruit, and a ripe banana or apple supplies it. Open the bag every day to let fresh air in, because fruit breathe, and in a sealed space the oxygen falls and the fruit turn sour and spoil. Families in many parts of India have long ripened mangoes in a heap of straw, rice or paddy husk, which holds the gas and the warmth, and they did not need the word ethylene. Some traders use a grey stone called calcium carbide to ripen fruit fast. Food safety rules in India do not allow this, because it can leave harmful dirt on the fruit. Ethylene gas itself, used in small controlled amounts, is allowed.
-- e.g. A paper bag with a ripe banana and a green mango, opened each morning to let in air.
-- e.g. Mangoes in a box of rice or straw, as many families do in the mango season.
-- e.g. A green tomato on a kitchen shelf ripens in a few days, but in the fridge it stays green and pale.
-### Do plants send messages through the air? · *debated*
-Ethylene is one gas that plants send into the air, and many plants release other scent molecules when a caterpillar chews them. In 1983, two American scientists, Ian Baldwin and Jack Schultz, reported that poplar and sugar maple saplings with chewed leaves seemed to warn untouched saplings nearby. The untouched saplings made more bitter chemicals in their leaves. Later experiments on wild sagebrush by Rick Karban and others also found that plants near a damaged plant suffered less damage. Plants can sense and answer these gases. Scientists still argue about what to call it, and some of the early experiments were hard to repeat. The question is whether a damaged plant is warning others, or whether the neighbours are only overhearing a smell.
-- e.g. A raw fruit senses ethylene from a ripe fruit nearby and starts to ripen.
-- e.g. Cut grass gives out a fresh smell, which is a chemical alarm that other plants nearby can sense.
-- e.g. Sagebrush near a damaged sagebrush was chewed less by insects.
-- **Many plant ecologists:** Plants release chemicals when they are damaged, and neighbours sense them and prepare. This is a form of communication, with chemical signals doing the work that nerves do in an animal. The messages are real, and they change what the receiving plant does.
-- **Some other scientists:** The damaged plant releases chemicals as a by-product of the damage, and the neighbours happen to overhear. Calling it a warning puts a purpose where there may be none, and some experiments have been hard to repeat.
-### A leaf's last job: senescence · *defined*
-**Definition:** Senescence is the planned ageing of a leaf. The plant takes the leaf apart in order and moves the useful materials to the stem, the roots or the seeds.
+When the seeds are ready, the fruit gets soft, sweet and yellow, and the smell carries a long way. A bat, a monkey, a bird or a child comes, takes the mango somewhere else, eats the flesh and drops the stone. Small seeds, like those of guava, tomato and fig, are swallowed, and come out later in the droppings, often far from the parent tree. All these changes in the fruit together are called ripening.
+- e.g. Green tomatoes taste bitter, and hold a chemical that can upset the stomach. By the time the seeds are ready, most of that chemical is gone.
+- e.g. Bulbuls and koels eat ripe peepal figs and drop the seeds on walls and roofs, and that's how a peepal comes to grow out of a building.
+### What changes inside a ripening fruit · *defined*
+**Definition:** As a fruit ripens, starch turns into sugar, there is less acid, the walls between the cells get loose, the green goes away and smells are made.
 
-A leaf does not simply die. It is taken apart, like a shop being emptied before closing. First the green chlorophyll is broken down, and the nitrogen it contains is sent out through the leaf stalk. Yellow and orange substances were hidden in the leaf all along, and they show once the green goes. Proteins are cut up and moved, and sugars and minerals follow. At last the leaf stalk seals itself, and the empty leaf falls. Measurements show that in a crop such as wheat or rice, a large part of the nitrogen in the grains has moved there from older leaves. A leaf that is kept in the dark cannot make food, and it is taken apart much sooner than a leaf in the light. Ethylene speeds the process up. That is why a bunch of palak yellows faster in a closed dark cupboard next to ripe bananas.
-- e.g. A moong plant's lower leaves turn yellow while the pods fill. Their materials are moving into the seeds.
-- e.g. A covered patch of a leaf goes yellow while the uncovered part stays green.
-- e.g. Coriander kept in the fridge next to ripe fruit goes yellow sooner.
-### Why does an annual plant die after making seeds? · *idea*
-Moong, rice, wheat and sunflower plants die soon after their seeds ripen. This is not simply a plant wearing out. In the 1950s, plant scientists, including A. Carl Leopold in the United States, reported that if you keep removing the flowers and young pods from a soybean plant, the plant stays green and alive for much longer. So the developing seeds seem to speed the end of the plant. Scientists have two main ideas about why. Some think the seeds pull so much food and minerals out of the plant that nothing is left to keep the leaves going. Others think the seeds send a chemical signal that switches on the ageing of the whole plant. Probably both happen, and the balance differs from plant to plant.
-- e.g. A marigold that is deadheaded, with the old flowers pinched off, keeps flowering for longer than one left to make seeds.
-- e.g. A soybean plant with the pods removed stays green long after untouched plants have died.
-- e.g. A banana stem, after fruiting, dies back, while new shoots at the base carry on.
-- **Scientists who favour the food-drain idea:** The seeds take in a great deal of nitrogen and sugar. The plant pulls everything out of the leaves to fill the seeds, and the emptied leaves turn yellow and drop. Plants that cannot get more food from the soil run out first.
-- **Scientists who favour the signal idea:** Developing seeds make a chemical message that tells the leaves to start senescence, even if food is still available. Some plants die after seeding even when they are well fed, which fits a signal.
-### Annual, biennial and perennial: three ways to spend a life · *defined*
-**Definition:** An annual finishes their life cycle in one year or less. A biennial takes two years, with leaves and food storage in the first year and flowers in the second. A perennial lives for many years and flowers in many seasons.
+The leaves of the mango tree make sugar and send it into the young fruit. There the fruit joins the sugar up into starch. Starch is what rice and potatoes are full of, and starch doesn't taste sweet, because the sugar pieces are all stuck together in long chains. When the mango ripens, enzymes cut the chains. An enzyme is a tiny worker made of protein, inside a living cell, who makes one kind of change happen fast. Now the sugar pieces are loose, and your tongue can taste them.
 
-Moong, rice, palak, coriander and marigold are annuals. Carrot, beetroot, cabbage and onion are biennials. In the first year a biennial makes leaves and stores food in a swollen root or bulb. In the second year they use that stored food to send up a flower stalk, set seed and die. We usually eat them in their first year, before they flower. Mango, neem, coconut and banyan are perennials. The groups are not fixed. A tomato plant is a perennial in the tropics but is grown as an annual because the plant gets diseased with age. A chilli plant can live for several years if looked after. A castor plant grows as a small annual in a field but can become a small tree in a warm place. So length of life depends on the place and the care as well as on the kind of plant.
-- e.g. Annual: moong, rice, wheat, palak and marigold.
-- e.g. Biennial: carrot, beetroot, cabbage and onion, which flower in their second year.
-- e.g. Perennial: mango, neem, banyan, coconut, hibiscus and tulsi.
-### One big flowering or many small ones · *defined*
-**Definition:** Some plants flower only once in a lifetime and then die. Scientists call them monocarpic. Others flower in many seasons. Scientists call them polycarpic.
+Why is a ripe mango less sour? The sour taste comes from acids, and the mango uses up much of the acid while ripening. So there's more sugar and less acid at the same time.
 
-A moong plant flowers for a few weeks and dies, so moong is monocarpic. A mango tree flowers every year for decades, so mango is polycarpic. Some long-lived plants wait for years, flower once and then die. An agave, the century plant, grows a rosette of thick leaves for ten to thirty years, then sends up a tall flower stalk and dies. The Mizoram bamboo and the talipot palm do the same. Every living thing has only so much energy. A plant can spend energy on growing, which keeps the plant alive, or on seeds, which make new plants. A plant that flowers many times spreads the effort over the years. A plant that flowers once puts everything into one big flowering. Banana is a mix. Each banana stem flowers once and dies, but the clump sends up new stems through suckers and carries on. Other living things make the same choice. Pacific salmon swim upstream, spawn once and die.
-- e.g. Monocarpic: moong, rice, sunflower, agave, talipot palm and the Mizoram bamboo.
-- e.g. Polycarpic: mango, neem, coconut, banyan and peepal.
-- e.g. A banana stem flowers once, but the clump lives on through suckers.
-### Saving up for the second year · *defined*
-**Definition:** Many plants swell a root, stem or bulb to store food for a time when they cannot make it. The plant uses the stored food to restart after the dry or cold season. We eat many of these stores.
+And why soft? A fruit is made of cells, packed side by side with a kind of glue between their walls. Other enzymes loosen that glue, and the walls too. The cells can slide a little when you press with your thumb, and we call that soft.
 
-A carrot is a swollen root. Beetroot is another one. A potato is a swollen underground stem, an onion is a bulb made of thick leaf bases, and ginger and turmeric are rhizomes, which are thick underground stems that grow sideways. All of these are savings. The plant makes sugar in the leaves in the good season and packs it away as starch. When the dry or cold season ends, the plant spends the savings to grow shoots fast, before there are leaves to make new food. If you put the top of a carrot in a saucer of water, feathery leaves sprout from it, living on the food in the carrot. The leaves cannot make a new carrot, but they show what the carrot is for: storing food. We eat the savings of the plant. Seeds are another kind of savings, packed for the plant's young.
-- e.g. Put the cut top of a carrot in water and it grows green leaves using the stored food.
-- e.g. A forgotten potato in a dark cupboard grows long pale shoots from the eyes.
-- e.g. Ginger and turmeric pieces left in a damp place put out buds and roots.
-### How plants tell the season: day length · *defined*
-**Definition:** Many plants measure the length of the night to tell the season. Short-day plants flower when nights are long. Long-day plants flower when nights are short. Day-neutral plants ignore day length.
+The colour changes because the green substance, chlorophyll, is broken down. In a banana, yellow was there all along, hidden under the green. A mango makes more yellow and orange while ripening, and a tomato makes a new red substance called lycopene. New smells are made too, and that's how you can tell there is a ripe jackfruit in the house before you see one.
+- e.g. A green banana is used as a vegetable, because there is a lot of starch and hardly any sugar. After a week on the shelf, most of that starch is sugar.
+- e.g. Chew a piece of plain roti for a whole minute. An enzyme in your spit also cuts starch into sugar, and the roti begins to taste a little sweet.
+### Ethylene, the gas that makes fruit ripen · *defined*
+**Definition:** Ethylene is a gas that plants make. Ripe fruit give off a lot of it. When it reaches a raw mango or banana, they sense it and begin to ripen.
 
-Near the equator, the day length changes little through the year, but it changes enough for many plants to feel. In many parts of India, traditional kinds of rice are short-day plants. They flower when the nights become longer after the monsoon, no matter when they were sown. Many modern kinds of rice are bred to be less sensitive, so that farmers can grow them in several seasons. Chrysanthemums are short-day plants, and flower growers cover the plants with dark cloth or add lamps at night to make them flower in time for a festival. Palak, coriander and lettuce are long-day plants. When the days grow long and hot, they send up a flower stalk, and the leaves turn bitter. Gardeners call this bolting. Tomato, cucumber and many beans are day-neutral. They flower when they are big enough. A plant measures the night with a clock inside the leaves. The leaves then send a message up the stem to the buds.
-- e.g. Traditional rice flowers when the nights lengthen after the monsoon.
-- e.g. Coriander and palak bolt in the long, hot days of summer.
-- e.g. Flower growers cover chrysanthemums with dark cloth to bring on blooms for a festival.
-### Remembering winter: flowering after a cold spell · *defined*
-**Definition:** Some plants need a spell of cold before they will flower. The cold tells them that winter has passed. Scientists call this vernalisation. The plant remembers the cold for weeks.
+What is between the banana and the mango in the bag? Only air. And the banana is adding something to that air: a gas called ethylene. You can't see it, and there's so little that you can't smell it either. (The banana smell you notice comes from other substances.) Ethylene is one of the smallest things a plant makes, just two carbon atoms and four hydrogen atoms joined together (atoms are the tiny pieces that everything is made of). A thing that small floats off through the air very easily.
 
-In the 1910s, a German scientist, Gustav Gassner, showed that winter cereals, which are sown in autumn, flower only if the seed or seedling has been through cold. A seed that was kept warm made leaves but no flower stalk. If a plant flowered on the first warm day of autumn, the winter would kill the flowers. So the plant waits for a sign. What is remarkable is that the plant remembers the cold after it has gone. Scientists have studied this in a small plant used in labs, a relative of mustard. While the cold lasts, chemical marks switch off one of the plant's genes, and a gene is one of the plant's instructions. The marks stay after the cold has gone, and they are the plant's memory of winter. Caroline Dean, a British plant scientist, and her team have spent years finding how the plant's cells keep this memory. Apples, tulips and many hill flowers need winter chill. A mango tree in some places needs a cool, dry spell to flower.
-- e.g. Tulip bulbs sold in warm countries are kept in cold storage first, so that they will flower.
-- e.g. Apple trees in Kashmir and Himachal need a cold winter to flower well.
-- e.g. In some places, mango trees flower after a cool dry spell.
-### Ferns: a life cycle with two bodies · *defined*
-**Definition:** A fern grows from a spore, not a seed. The spore grows into a tiny, flat, heart-shaped plant, which makes eggs and sperm. The sperm swim to the egg through a film of water, and the fertilised egg grows into a new fern.
+But how does the mango know that the gas is there? The cells of the mango have receptors. A receptor is a protein with a place where one particular thing fits, and here that thing is ethylene. When ethylene sits in the receptor, a signal goes into the cell, and the cell starts making the enzymes that ripen the fruit. Dogs, people and other animals also have receptors, for example in the nose, where they catch smells.
 
-Turn over a fern leaf and look for rows of brown dots. These are clusters of spore cases. When they are ripe, they fling out spores like dust. A spore that lands on damp soil grows into a tiny green heart, only a few millimetres wide, called a prothallus. This is a separate small plant. The tiny plant makes eggs and sperm. When the soil is wet, the sperm swim to the eggs, so ferns need damp places. The egg grows into a baby fern, and the heart-shaped plant withers away. So a fern's life cycle has two different bodies, the big fern that makes spores and the tiny heart that makes eggs and sperm. Flowering plants have the same two stages, but the second one is hidden. A grain of pollen is the tiny male stage, and the seed-start inside the flower holds the tiny female stage. Mosses also use spores.
-- e.g. Brown dots on the underside of a fern frond are spore cases.
-- e.g. A fern in a damp corner of a wall puts up fronds from a creeping rhizome.
-- e.g. A moss capsule on a thin stalk releases spores.
-### Copies and variety: cuttings, grafts and seedless fruit · *defined*
-**Definition:** A plant grown from a cutting, a sucker or a graft is a clone, an exact copy of the parent. A plant grown from a seed gets instructions from two parents, so the new plant is a little different.
+Now something more happens. The mango who has sensed ethylene begins to make ethylene too. So there's more gas in the bag, which makes the mango ripen faster, and that makes more gas again. This is why one very ripe fruit in a basket can set off all the others. In the open, most of the gas drifts away. In a paper bag it stays close to the fruit.
 
-A farmer who wants every mango tree to bear the same sweet mangoes cannot plant stones, because each stone grows into a different tree. Instead the farmer grafts a twig from a good tree onto a young rooted plant. The twig grows into a branch that bears the same mangoes as the tree it came from. Most Alphonso trees are grafts. The bananas we eat are seedless. They cannot make seeds, so every banana plant comes from a sucker or from a lab-grown cutting. Copies are quick and sure, and they keep the fruit the same. But copies have no variety. If a disease can harm one plant of that kind, it can harm all of them. Seeds, in contrast, mix instructions from two parents, and in a field of seedlings there are always some that cope with a new disease or a new climate. Variety is a plant's insurance.
-- e.g. A money plant cutting rooted in water becomes a clone of the vine.
-- e.g. A grafted mango tree bears fruit in three to five years, which is sooner than a tree grown from a stone.
-- e.g. All the bananas of one kind in a plantation are clones from suckers.
-### How old can a plant be? · *debated*
-Some plants live a very long time. A bristlecone pine in California is reported to be about 4,800 years old. The Sri Maha Bodhi, a peepal tree in Anuradhapura in Sri Lanka, is said to have been planted in 288 BCE, which would make the tree more than 2,000 years old. A grove of quaking aspen trees in Utah called Pando is made of tens of thousands of trunks, all shoots of one root system, and the age of Pando is estimated at many thousands of years, though scientists disagree about how many. A clump of bamboo or banana can be older than any one stem in it. So the age of a plant depends on what you count: one trunk, or the whole living clone. Scientists also argue about whether trees age as animals do.
-- e.g. A bristlecone pine in the dry mountains of California is reported to be about 4,800 years old.
-- e.g. The Sri Maha Bodhi tree in Sri Lanka is said to have been planted in 288 BCE.
-- e.g. A banyan, such as the Great Banyan near Kolkata, spreads by roots hanging from the branches, and the original trunk can be replaced.
-- **Some tree scientists:** Many old trees show very little weakening with age. They keep growing and making seeds, and they die from accidents such as storms, fire, fungus or drought. On this view some trees show almost no ageing.
-- **Other tree scientists:** Big old trees do decline. They have more dead wood, rot in the centre, and carry a huge weight to feed, so they grow more slowly and are easier to kill. They simply decline very slowly.
-### Tree rings: a diary in wood · *defined*
-**Definition:** In places with a wet and a dry season, or a warm and a cold one, a tree grows fast in the good season and slowly in the poor one. This leaves a ring of wood for each year. Counting rings counts years, and the width of each ring records how good the year was.
+Ethylene is a plant hormone. A hormone is a chemical that a living body makes in tiny amounts to tell the cells what to do. You have hormones too, and some of them tell your bones when to grow. Ethylene does other jobs in plants: it makes old leaves turn yellow and makes petals and leaves drop.
 
-Cut across a branch and you see a pattern of pale and dark circles. The pale wood grows in the good season, when there is rain, and the dark band grows in the dry or cold time. One pale and dark pair is one year. A wide ring means a good year with plenty of rain. A narrow ring means a hard year. Because the weather pattern is shared by all trees in a region, a dry year shows up as a narrow ring in every tree. Scientists match the patterns in living trees and old beams to read the weather of the past. Indian scientists have used the rings of teak trees to work out the monsoon rains of past centuries. Not every tree makes clear rings. Trees in places with no seasons may not.
-- e.g. A log of teak or neem has clear rings from the dry and wet seasons.
-- e.g. A tree with 30 rings is about 30 years old.
-- e.g. A very narrow ring marks a drought year in the whole area.
+Scientists knew about the gas long before they knew how plants sense it. Caren Chang and other scientists in the United States found the first ethylene receptor in 1993, in a small plant related to mustard. In closed plant boxes on a space station, ethylene from the plants has nowhere to go, so it has to be cleaned out of the air or the plants get old too soon.
+- e.g. Fruit sellers ripen bananas in closed rooms with a tiny measured amount of ethylene, about one part of gas in ten thousand parts of air.
+- e.g. A hard avocado in a bag with a ripe apple gets soft sooner, because apples give off a lot of ethylene.
+### How to ripen a fruit at home, and which fruit can do it · *defined*
+**Definition:** Mango, banana, papaya and tomato go on ripening after they are picked, if they are warm, close to a ripe fruit and get some fresh air. Grapes, oranges and pineapples don't.
+
+Mangoes, bananas, papayas, tomatoes, chikoos, guavas and apples go on ripening after they leave the plant, because their own ethylene shoots up at ripening time. Scientists call them climacteric fruit (kly-mak-TEH-rik). Grapes, oranges, lemons, pineapples and strawberries are different. They have no such burst of ethylene, and no store of starch to turn into sugar. They only get sweeter while the plant is sending them sugar. So a grape picked sour stays sour, whatever you put beside it.
+
+Now say you have a hard green mango. Put the mango in a paper bag or a cardboard box with a very ripe banana, and keep it in a warm place, around 25 to 30 degrees Celsius. Why warm? The enzymes that ripen the fruit work slowly in the cold, and in the fridge they almost stop. Mangoes, bananas and tomatoes come from warm places, and cold can also hurt their cells, so the skin goes dark or the fruit never ripens well. So let them ripen first. A ripe mango can then go into the fridge, to slow things down for a few days.
+
+Open the bag for a minute every day. A picked fruit is still alive, and the cells breathe. They take in oxygen from the air, as your cells do. In a tightly sealed box the oxygen runs out, and then the fruit turn sour and rot. So we need to keep the gas in and still let some air in, and a folded paper bag does both, because paper has tiny holes.
+
+Families in India have ripened mangoes in straw, rice or paddy husk for a very long time. The heap is warm and keeps the gas near the fruit, and air gets in through the gaps between the grains. They found out that it works by trying, long before anybody had a name for the gas.
+
+Some sellers use a grey stone called calcium carbide. It makes another gas, acetylene, which also ripens fruit. But carbide often has small amounts of poisons in it, such as arsenic, and it can burn the person who handles it, so the food rules of India don't allow it. Traders may use ethylene gas in small measured amounts. At home, wash every mango well before you eat.
+- e.g. Green tomatoes ripen on a kitchen shelf in about a week. In the fridge they stay pale and get watery.
+- e.g. A green lemon kept on a shelf can turn yellow, but the juice stays just as sour.
+### Do plants warn each other through the air? · *debated*
+When a caterpillar chews a leaf, the plant gives off smells. You know one of them, the smell of freshly cut grass. In 1983, two scientists in the United States, Ian Baldwin and Jack Schultz, kept young poplar and maple trees in closed boxes. They tore the leaves of some of the trees. Other trees in the same box were not touched at all, but soon they had more of the bitter chemicals that put insects off.
+
+How did the untouched trees find out? Something must have reached them through the air. Many scientists didn't believe this at first, and some of the early tests gave different results when they were done again. Later Rick Karban and others worked with a wild bush called sagebrush. They cut some branches, and insects did less damage to the neighbours of the cut bushes. So plants do sense what comes from a hurt neighbour, and they change because of it.
+
+What scientists still argue about is what to call this. Is the hurt plant warning the others? Or is the smell only leaking out of the wound, and the others have become good at noticing it?
+- e.g. People who walk past a freshly cut lawn smell the same kind of chemicals that the grass next door can sense.
+- **Many scientists who study plants:** The plant gives off these smells when hurt, and the neighbours get ready. Something is sent, something is received, and the one who receives it changes. That is a message, even though no words or nerves are used.
+- **Some other scientists:** Smells come out of any torn leaf, whether somebody is there to notice or not. The neighbours pick up the smell and use it. If we call it a warning, we are saying that the hurt plant does it for the others, and nobody has shown that yet.
+### Why does a leaf turn yellow? · *defined*
+**Definition:** When a leaf gets old or stays in the dark, the cells take the leaf apart bit by bit and send the useful materials to the rest of the plant. The green goes, and the yellow that was under it shows.
+
+A leaf costs the plant a lot. To build one, the plant needs nitrogen, which is a material in every protein, and the roots have to find it in the soil. A green leaf earns this back by making food from light. But a leaf gets old, or new leaves grow above and put it in the shade, and then less and less food is made there. So before the leaf falls, the cells of the leaf take it apart, and the plant gets a lot of the nitrogen back.
+
+Most of that nitrogen is in the proteins that catch light and make sugar. They are cut into small pieces, and the pieces travel out through the leaf stalk into the stem. From there they go to new leaves, to the roots or to the seeds. The chlorophyll, the green substance, has to be broken down too, and then we see the yellow substances that were in the leaf all the time. When nearly everything useful has gone, a thin layer at the bottom of the stalk closes the place off, and the leaf drops. This whole last stage is called senescence.
+
+What does darkness do? A leaf in the dark can't make any food, so the cells start taking the leaf apart early. You can see it with a bunch of palak in a dark cupboard. Once a leaf is picked there's no plant to send anything to, but the cells start doing it anyway.
+
+And ethylene? We met it in ripe fruit. Leaves sense it too, and it makes them age faster. So palak or coriander kept in a closed box beside ripe bananas turns yellow sooner than palak kept away from them. A plant can also have yellow leaves because of too much water, too little food in the soil, or an illness. One old leaf at the bottom is usually just age. Many at once means the plant needs help.
+- e.g. In a field of wheat or rice, much of the nitrogen in the grain was in the leaves first. That's why the field turns from green to gold while the grain fills.
+- e.g. In the cold places of the Himalaya, whole forests of maple and birch turn yellow in October, and the trees keep the nitrogen for next spring's leaves.
+### Annual, biennial, perennial: how long plants live · *defined*
+**Definition:** An annual lives for one growing season. A biennial lives for two and flowers in the second. A perennial lives for many years.
+
+Moong, rice, wheat, sunflower and marigold sprout, grow, flower, make seeds and die, all within one year. They are called annuals. They live fast, and what stays alive at the end is the seed, which can wait through the dry or the cold months.
+
+Carrot, beetroot, cabbage and onion take two growing seasons. In the first one the plant only makes leaves, and stores food in a thick root, a bulb or a big head of leaves. After the cold months, the plant uses up that food to send up a tall stalk with flowers, makes seeds and dies. These are biennials. Have you ever seen a carrot flower? Most people haven't, because we pull up the carrot and eat the food store before the second season comes.
+
+Mango, neem, coconut, banyan and tulsi live for many years. They are perennials. Most of them flower again and again.
+
+Are these three groups fixed? Not really. A chilli plant can live for some years if somebody looks after the plant well, but farmers pull the plants out after one season, when the harvest gets smaller. Tomato is the same. And a castor plant may live for one season in a field and grow into a small tree at the edge of a village. So it depends on the kind of plant, and also on the place and on us.
+- e.g. Annual: moong, rice, wheat, sunflower, marigold.
+- e.g. Biennial: carrot, beetroot, cabbage, onion.
+- e.g. Perennial: mango, neem, banyan, coconut, hibiscus.
+### Why does a moong plant die after making seeds? · *idea*
+You might think the plant is simply worn out. So scientists tried something. In 1959, A. Carl Leopold and others in the United States grew soybean plants, and from some of them they kept picking off the flowers and the young pods. Those plants stayed green and alive for much longer than the plants who were left alone. So being old can't be the whole reason. The seeds have something to do with it.
+
+But what do the seeds do? Scientists have two ideas, and both may be true together, more of one in one kind of plant and more of the other in another kind.
+- e.g. A banana stem dies after making one bunch of fruit, while the young stems beside it go on growing.
+- e.g. Pacific salmon, a kind of fish, swim up a river, lay their eggs once and die soon after. Plants are not the only ones who live like this.
+- **Scientists who think the seeds take the food:** Growing seeds need a lot of nitrogen and sugar. The plant takes it out of the leaves, as we saw with yellow leaves, until the leaves can't work any more. A plant without working leaves dies.
+- **Scientists who think the seeds send a signal:** Some plants die after making seeds even when they have plenty of food and water. So the seeds may make a chemical that tells the leaves to start senescence.
+### Flowering once, or flowering many times · *defined*
+**Definition:** Some plants flower in only one season of their life and then die. Others flower in many seasons. Living long and flowering often are two different things.
+
+A moong plant flowers for a few weeks and dies, and a mango tree flowers in most years for a hundred years. So it looks as if short lives go with one flowering and long lives go with many. But look at the talipot palm of Kerala and Sri Lanka. This palm grows for 30 years or more without a single flower, often much longer. Then one giant bunch of flowers opens at the top, with millions of small flowers in it. The fruit ripen for about a year, and then the whole tree dies.
+
+The agave, a spiky plant you may see along railway lines, does the same after 10 to 30 years. So does the bamboo of Mizoram, where nearly all the plants in the hills flower in the same season about every 48 years, and then die together.
+
+Why would a plant wait for years and then put everything into one go? A plant only gets so much food from the sun, and can use it to grow and stay alive, or to make seeds. A mango tree uses some for each, year after year. A talipot palm saves up for decades and then spends it all on one enormous crop of seeds. There are so many seeds that the animals who eat them can't finish them all, and some are left to grow. Both ways work, and that's why we find both kinds of plants.
+
+Scientists call plants who flower in one season only monocarpic, and plants who flower in many seasons polycarpic. Mono means one and poly means many.
+- e.g. One season: moong, rice, sunflower, agave, talipot palm, the bamboo of Mizoram.
+- e.g. Many seasons: mango, neem, coconut, banyan, peepal.
+- e.g. A banana stem flowers once and dies. But new stems come up from the same base, so the banana plant as a whole flowers many times.
+### Carrots, potatoes and onions are food stores · *defined*
+**Definition:** Many plants pack food into a root, a stem or a bulb and use it later to grow again. We eat many of these stores.
+
+In the good season the leaves make more food than the plant needs that day, and the rest is packed away. Where? A carrot, a beetroot and a sweet potato are roots. A potato is a stem that grows under the soil, and the eyes are buds. Ginger and haldi are stems too, lying sideways. An onion is a short stem with thick, juicy leaves wrapped around.
+
+Then comes the dry or the cold season, and the leaves die. When it is warm or wet again, the plant has no leaves to make food, and still has to grow some. So the plant uses the store. That's what the potato in the cupboard is doing: the shoots are built from the food in the potato, and the potato gets soft and wrinkled while they grow. (We don't eat potatoes that are green or have long shoots, because they hold a poison that can make you ill.)
+
+If you stand the cut top of a carrot in a little water, new leaves come. They live on what is left in that piece. But no new carrot grows below, because the long root was cut off.
+- e.g. Cut an onion from top to bottom and you can see the thick leaves, one inside the other, and sometimes a small green shoot in the middle.
+### How plants know the season from the night · *defined*
+**Definition:** Many plants measure how long the night is. Some flower when nights are long, some when nights are short, and some don't mind.
+
+Rain and heat change from day to day, so they are not good clues. But the length of the night changes in the same way every year. In Delhi a night lasts about 10 hours in June and almost 14 hours in December. In Kerala the change is less than one hour, and even there many plants can tell. So a plant who can measure the night knows what season it is.
+
+How do we know it's the night they measure, and not the day? Scientists took plants who flower when nights are long, and switched on a lamp for a few minutes in the middle of a long night. Those plants didn't flower. The day was just as short as before, and only the dark had been cut into two. The measuring is done in the leaves, which have a clock inside their cells, as your body also has. When the night is the right length, the leaves make a protein that travels up the stem to the tip, and there flower buds start to grow.
+
+Many of the old kinds of rice in India flower when nights get longer after the monsoon, even if one field was planted some weeks later than the next. Chrysanthemums also wait for long nights. Scientists call these short-day plants, which is an odd name, because it's the long night that counts.
+
+Coriander and palak do the opposite. They are long-day plants, and flower when the nights are short. So when the long hot days come, a tall stalk shoots up, the leaves get small and bitter, and all the food goes into flowers and seeds. Gardeners call this bolting. The plant isn't ill. It's simply time to make seeds.
+
+Tomato, cucumber and many beans don't go by the night at all. They flower when they are big enough. Scientists have also bred kinds of rice that don't wait for long nights, and farmers can grow those in more than one season.
+- e.g. Growers put dark cloth over chrysanthemums in the evening, to make the night longer, so the flowers open in time for a festival.
+- e.g. Street lamps can confuse trees. Some trees beside a lamp keep their leaves for longer in autumn.
+### Plants who need a winter before they flower · *defined*
+**Definition:** Some plants flower only after some weeks of cold. The cold tells them that the winter is over.
+
+Think of a place with snow, like Kashmir. A plant who opened flowers on a warm day in October would lose them all in December. So some plants there wait for weeks of cold first, and only when the cold has come and gone do they make flowers. In 1918 a German scientist, Gustav Gassner, showed this with winter cereals, like the wheat and rye that are sown in autumn. Plants who were kept warm made leaves and no flowers. Plants who had some weeks of cold flowered.
+
+This is how a cabbage, a beetroot or an orange carrot knows when the second season has come. Scientists call it vernalisation. Most wheat grown in India doesn't need it, and the red carrots of our north Indian winters need only a little cold.
+
+Apple trees also need a cold winter, but in a slightly different way. They make their flower buds in summer, and the buds stay shut and asleep. Only after many hundred hours of cold can they open. This is why apples grow in Himachal and Kashmir and not in Chennai. Tulips need cold too, so in a warm place the bulbs are kept in a cold store for some weeks before planting.
+
+The plant flowers weeks after the cold has gone, so something must have stayed in the plant from the winter. What can it be, without a brain? Caroline Dean and her team in Britain worked on this with a small relative of mustard. There's a gene that holds the flowers back. (A gene is one instruction in a cell.) During the cold, cells put chemical marks on that gene and it is switched off, and it stays off when spring comes. So the memory is in the marks.
+- e.g. Gardeners in Delhi buy tulip bulbs that have already been kept cold, and the tulips flower there in February.
+### How ferns have young without seeds · *defined*
+**Definition:** A fern makes spores. A spore grows into a tiny heart-shaped plant, and eggs and sperm are made there. When a sperm joins an egg, a new fern grows.
+
+Turn a fern leaf over. On many of them you find neat rows of brown dots. Each dot is a bunch of tiny cases, and each case is full of spores. A spore is a single cell, so small that the wind can carry it for kilometres. A seed has a baby plant and food packed inside. A spore has neither. When the cases dry, they snap open and throw the spores out.
+
+If a spore lands on damp soil, does a fern come up? No, and this surprised scientists too. What grows is a flat green plant shaped like a heart, only a few millimetres wide, called a prothallus. It has no stem and no real roots. On the underside, two kinds of cells are made: eggs, which stay where they are, and sperm, which are much smaller and can swim. After rain there is a thin film of water on the soil, and the sperm swim through it to an egg. This is why most ferns live in damp places.
+
+When a sperm joins an egg, they become one cell, and that cell grows into a baby fern. For a short time the baby fern lives on the little heart. Then the heart dries up, the fern gets big, and one day there are brown dots under the leaves again.
+
+So how is this different from a mango or a moong plant? They have flowers, and in the flowers seeds are made, with the baby plant already inside. A fern has no flowers and no seeds, and lives in two bodies, one after the other: first the tiny heart, then the big fern.
+- e.g. Ferns grow on old wet walls and on the trunks of trees in the monsoon, because spores landed in the cracks.
+- e.g. Mosses also make spores. Look for thin brown stalks with a tiny capsule on top.
+### Is the fern's tiny second body hidden in flowers too? · *defined*
+**Definition:** Flowering plants also have a tiny stage that makes sperm and eggs. In them it is hidden inside the pollen and inside the flower.
+
+Plants with flowers didn't lose the second body that ferns have. It only got very, very small. When pollen lands on a flower and starts to grow, one grain is a whole tiny male plant made of two or three cells, and there are sperm inside. And in the middle of the flower, inside each part that can become a seed, sits a tiny female plant, mostly of only seven cells. One of them is the egg.
+
+So what has changed since the ferns? The tiny plants no longer live alone on wet soil. The male one is carried by wind or by a bee, inside a tough coat, and the female one is fed by the big plant. In most flowers the sperm don't have to swim through rain water any more, because a tube grows from the pollen and takes them to the egg. This is one reason why plants with flowers can live in dry places where most ferns can't.
+- e.g. If you rub a lily or a hibiscus flower, the yellow dust on your finger is thousands of tiny male plants.
+### Copies from cuttings, and new mixtures from seeds · *defined*
+**Definition:** A cutting, a sucker or a grafted twig grows into a clone, with the same instructions as the parent. A seed mixes the instructions of two parents, so the new plant is a little different.
+
+If you plant the stone of a very good mango, the new tree will most likely not give you the same mangoes. In every cell of a living being there are instructions called genes, and they help to decide how sweet the fruit is and how big the tree gets. A seed is made when pollen meets an egg. Half of the instructions come from the pollen and half from the egg, so an Alphonso seed is a new mixture, and the new tree may have small, sour or stringy mangoes. They might even be better ones. You only find out after five years or more.
+
+Then how does a farmer get a whole field of Alphonso trees? By grafting. The farmer cuts a twig from a good tree and ties it onto the cut stem of a young mango plant who already has roots. The two grow together. Everything that grows out of the twig has the instructions of the good tree, so the mangoes are the same. And because the twig comes from a grown-up tree, there can be fruit in 3 to 5 years.
+
+A money plant cutting in a glass of water is a copy of the same kind, and so is a banana sucker. We call such a copy a clone. (Now and then there is a small change in one cell, so a clone is not always perfectly the same.)
+
+Is a copy better, or a mixture? That depends. Copies are quick, and you know what you'll get. But if all the plants in a field are copies, a disease that can kill one of them can kill them all. Plants from seeds are all a bit different, and when a new disease or a very dry year comes, some of them may live through it. So farmers need the copies, and they also need somebody to keep many different kinds growing.
+- e.g. Some mangoes of the west coast, such as Olour from Kerala, have several baby plants in one stone. Most of these are copies of the mother tree, so there a stone does give the same mangoes.
+- e.g. Two children of the same parents don't look the same, for the same reason as two mango seedlings: each got a different mixture.
+### When all the bananas are copies · *defined*
+**Definition:** The bananas we eat have no seeds and are grown as clones, so one new disease can kill nearly all of them.
+
+The bananas we eat have no seeds that can grow, so farmers take suckers, or grow plants in a lab from tiny pieces of a good plant. Either way they are clones. A hundred years ago, the banana in most shops of Europe and America was a kind called Gros Michel. Then a fungus in the soil, which causes Panama disease, spread from farm to farm. By the 1960s the big farms had given up on Gros Michel, and planted another kind, Cavendish, which that fungus couldn't harm.
+
+Most bananas in the world's shops today are Cavendish, and in India we know them as Robusta or Grand Naine (G-9). And now there's a new form of the fungus that can kill Cavendish. In India scientists found it in Bihar and Uttar Pradesh in the 2010s. It lives in the soil for many years, and people carry it to new fields on muddy shoes and tools.
+
+India is lucky, because farmers here still grow many other kinds: Nendran, Poovan, Rasthali, red bananas, tiny elaichi bananas. In the forests of the north-east and the Western Ghats there are wild bananas, full of hard black seeds. Some of these plants may have instructions that help against the disease, and scientists are looking for them.
+- e.g. In a market in Kerala or Tamil Nadu you can often count five or more kinds of banana. In many other countries a shop has one.
+### What tree rings tell us · *defined*
+**Definition:** In places with one good growing season a year, a tree adds one ring of wood a year. Counting the rings gives the age, and a narrow ring means a hard year.
+
+The circles you see in a cut trunk were made by the tree while growing. A trunk gets thicker just under the bark, where a thin layer of cells keeps making new wood on the outside of the old wood. So the oldest wood is in the middle and the newest is beside the bark. In the good season, when there is water, the tree grows fast, and that wood is paler. When it gets dry or cold, growing slows down, and the wood is darker and closer together. Then it stops till the next good season. One pale band and one dark band together are one ring, and one ring is one year.
+
+So if you count 30 rings in a teak trunk, the tree was about 30 years old. Count the dark lines from the middle to the bark.
+
+Are all the rings equally wide? No. In a year with good rain the tree grows a lot, and the ring is wide. In a drought the tree can hardly grow, and the ring is narrow. All the trees in that area had the same bad year, so all of them have a narrow ring for it. Scientists in India measured the rings of old teak trees in Kerala, going back to the year 1481, and the narrow rings helped them to work out in which years the monsoon failed, long before anybody kept rain records there.
+
+Does it work for every tree? No. Where it is warm and wet all year, many trees grow without a stop and make no clear rings. Insects eating all the leaves, or big trees taking the light, can make a ring narrow too, so scientists always compare many trees.
+- e.g. Scientists can drill out a thin stick of wood, like a long pencil, from a living tree. They count the rings on it, and the tree goes on living.
+- e.g. You can often see rings on a wooden chopping board or the end of a cricket stump, as thin darker lines.
+### How old can a plant get? · *debated*
+In the dry mountains of California there is a bristlecone pine whose rings show about 4,800 years. That tree was already growing when people built the cities of Harappa and Mohenjo-daro. In Anuradhapura in Sri Lanka stands a peepal, the Sri Maha Bodhi. Old writings say that the tree was planted in 288 BCE, as a branch brought from India, and that would be about 2,300 years ago.
+
+But what are we counting? In Utah in the United States there's a place with more than 40,000 aspen trunks that are all one plant, joined at the roots. People call this plant Pando. One trunk lives for about a hundred years, and then others come up. The roots are far older, many thousands of years, though scientists don't agree on how many. The Great Banyan near Kolkata is like this too. The first trunk was taken out in 1925, and the tree lives on through thousands of roots that came down from the branches and turned into trunks.
+
+So some plants can keep replacing their parts. Whether a tree gets weak with age, as we do, is something tree scientists still argue about.
+- e.g. A clump of bamboo or banana can be much older than any stem you see in it.
+- **Some scientists who study trees:** Very old trees still grow and still make good seeds. They mostly die from a storm, a fire, a fungus or a drought, and not from old age. So perhaps some trees hardly get old at all.
+- **Other scientists who study trees:** Big old trees do get weaker. The middle rots, there is more dead wood, and water has further to climb. It happens so slowly that in one human lifetime we can't notice it.
 
 ## Mostly agreed
-- Ripe fruit give off ethylene, a gas that speeds the ripening of fruit nearby. *How we know:* Fruit sealed in a bag with a ripe banana ripen sooner than fruit sealed alone. Scientists can measure the gas, and they have found the receptors that sense it.
-- A fruit ripens through changes inside it: starch becomes sugar, the walls between the cells loosen, the green fades, the fruit gets less sour and scents are made. *How we know:* These changes have been measured in many fruits, and the enzymes that cause them have been identified.
-- A leaf turning yellow is being taken apart in order, with useful materials moved to other parts of the plant. *How we know:* Scientists have tracked nitrogen out of ageing leaves and into seeds and stems, and have found genes that switch the process on.
-- Many plants measure the length of the night, or a spell of cold, to decide when to flower. *How we know:* Experiments in which a brief light is flashed in a long night, or a plant is chilled, change when the plant flowers.
-- Ferns reproduce with spores, and the spore grows into a tiny separate plant that makes eggs and sperm. *How we know:* You can see this under a hand lens on damp soil a few weeks after sowing spores. Scientists described the whole cycle in the 1800s.
-- Plants grown from cuttings or grafts are copies, and plants grown from seed vary. *How we know:* The trees in a row of grafted mango trees all bear the same fruit, but trees grown from stones each bear different fruit.
+- Ripe fruit give off ethylene, and this gas makes many raw fruit nearby ripen sooner. *How we know:* Scientists measure the gas with instruments. Raw bananas in clean air with a little ethylene added ripen days before bananas in clean air alone, at the same warmth.
+- Starch becomes sugar in a ripening banana or mango. *How we know:* Put a drop of iodine on the cut fruit. Iodine turns black where there is starch. A green banana goes black and a ripe one hardly changes.
+- A plant moves useful materials out of a leaf before the leaf falls. *How we know:* Scientists gave plants a form of nitrogen that they could follow. They found it in the old leaves first and in the seeds later.
+- Many plants go by the length of the night, and some by weeks of cold. *How we know:* A few minutes of light in the middle of a long night stops some plants from flowering. And winter wheat kept warm makes only leaves.
+- Ferns have spores and no seeds. *How we know:* Scientists in the 1800s grew spores on damp soil, and saw the heart-shaped plant, the swimming sperm and the baby fern under a microscope. You can grow them at home too.
+- Plants from cuttings and grafts are copies, and plants from seeds are mixtures. *How we know:* Trees grafted from one good tree all bear the same fruit, and tests of their DNA show the same instructions. Seedlings of one tree have different fruit and different DNA.
 
 ## How we found out
-**F. E. Denny, an American plant scientist, and Richard Gane, an English plant scientist, The 1920s and 1934.** For years, citrus growers in the United States noticed that lemons turned yellow sooner in sheds heated with kerosene stoves. Everyone thought that the warmth of the stove did the work. In the 1920s, an American plant scientist, F. E. Denny, tested this. Other scientists had already found that a gas in the shed air, not the warmth, seemed to do the work. Denny reported that the active gas in the stove fumes was ethylene, and that even a tiny amount turned green lemons yellow. So the warmth was not the cause. A gas in the smoke was. In 1934, an English plant scientist, Richard Gane, showed that ripening fruit make ethylene themselves. A fruit does not need a stove at all. A ripe fruit makes the gas, and the gas ripens the fruit nearby.  
-*What people believed before:* Growers believed that the heat of the stoves coloured the lemons. Tests that kept the temperature the same and changed only the gas showed that the gas alone made the difference.
+**Sievers and True, F. E. Denny and Sarah Doubt in the United States, Dimitry Neljubow in Russia, Richard Gane in Britain, and farming families whose names nobody wrote down, 1901 to 1934.** Around 1900, lemons in California were often picked green, and green lemons were hard to sell. So growers put them in sheds with kerosene stoves, and after some days the lemons were yellow. What in the stove was doing it? The growers said it was the warmth, and that seemed right, because fruit ripen faster in warm weather.
+
+In 1912, two government scientists, Sievers and True, tested it. They found that the warmth wasn't what did it. A stove that burns kerosene badly gives off fumes, and something in the fumes turned the lemons yellow. Around 1924 F. E. Denny found out which gas it was. It was ethylene, and a very tiny amount was enough.
+
+Others had met this gas before. In 1901 Dimitry Neljubow in Russia had found that ethylene from leaking gas lamps made pea seedlings grow crooked. In 1917 Sarah Doubt in the United States showed that it makes plants drop their leaves. But does a fruit make it without any stove? In 1934 Richard Gane in Britain collected the gas given off by many kilograms of ripe apples, and there it was. The apples were making ethylene themselves.
+
+And all this time, families in India and in many other countries had been ripening mangoes and other fruit in straw, rice and closed rooms. Nobody wrote down their names, but they had found out what works.  
+*What people believed before:* The growers thought that the warmth of the stoves turned the lemons yellow.
 
 ## Challenging perspectives
-- **Fruit ripen only because of the sun's heat.** (Many people, and many gardeners.; *rejected*)  
-  For: Fruit on a tree ripen in warm weather, and ripening is slow in cold. Heat does speed up the process.  
-  Against: A banana picked green ripens in a dark cupboard. A mango in a bag with a ripe banana ripens faster than one in the sun alone. In the 1920s, growers who heated lemons with kerosene stoves thought the heat coloured the lemons. The fumes of the stove were the cause, not the heat.
-- **Every kind of fruit goes on ripening after it is picked.** (Many shoppers and some sellers.; *rejected*)  
-  For: Mangoes, bananas, papayas and tomatoes do ripen after picking, so it seems true of fruit in general.  
-  Against: Grapes, oranges, pineapples, strawberries and watermelons are picked ripe and do not get sweeter later. A green grape put in a bag with a banana stays sour.
-- **An annual plant dies after seeding simply from being worn out.** (Many gardeners.; *debated*)  
-  For: A moong plant looks tired at the end, with yellow leaves and dry stems. The plant has used up a lot of food.  
-  Against: In soybean, taking off the flowers and young pods keeps the plant green and alive for much longer. So the plant does not simply wear out. The seeds seem to help bring on the end of the plant.
-- **Ferns have seeds so tiny that nobody can see them, and people who carry fern seed become invisible.** (Many people in Europe for hundreds of years. Shakespeare has a character joke about it in a play.; *rejected*)  
-  For: Ferns never show flowers or fruit, yet new ferns keep appearing, so people guessed there were hidden seeds.  
-  Against: In the 1800s, scientists with microscopes saw that the brown dust under a fern leaf is spores, not seeds, and that spores grow into a tiny heart-shaped plant. The fern has no flowers or seeds at all.
-- **A plant can pass on to their seeds what they learned in their own lifetime, so cold-treated wheat gives seeds that no longer need cold.** (Trofim Lysenko, a Soviet agronomist with political power in the 1930s and 1940s.; *rejected*)  
-  For: Cold treatment of winter wheat really does change when the plant flowers, and some plants do pass on small chemical marks to the next generation.  
-  Against: Careful experiments showed that the seeds of cold-treated plants still need the cold. The strong claim was false, and it did great harm. Lysenko's power was used against geneticists. Nikolai Vavilov, who built a great seed collection, died in prison in 1943.
+- **Fruit ripen only because the sun warms them.** (Many people, and many gardeners.; *rejected*)  
+  For: Mangoes ripen in the hottest months, and fruit ripen very slowly in the cold. Warmth does make ripening faster.  
+  Against: Bananas picked green ripen in a dark cupboard, with no sun at all. And when scientists kept two boxes of lemons equally warm and let a little ethylene into one of them, only those lemons turned yellow fast.
+- **Every kind of fruit gets sweeter after picking.** (Many shoppers, and some sellers.; *rejected*)  
+  For: Mangoes, bananas, papayas and chikoos do, and we see that at home all the time.  
+  Against: Grapes, oranges, pineapples and strawberries have no starch left to turn into sugar. The sugar has to come from the plant, and that stops when they are picked. They can get softer, but not sweeter.
+- **A moong plant dies after making seeds simply because the plant is worn out.** (Many gardeners.; *debated*)  
+  For: The plant does look tired at the end, with yellow leaves and a dry stem, and a lot of food has gone into the seeds.  
+  Against: If flowers and young pods are picked off a soybean plant, the plant stays green for much longer. So the end doesn't come from age alone. The seeds have a part in it, and how they do it is still being studied.
+- **Ferns have seeds that nobody can see, and a person who carries them becomes invisible.** (Many people in Europe, for hundreds of years. Shakespeare put a joke about it into a play.; *rejected*)  
+  For: New ferns kept coming up, and nobody ever saw a flower or a seed. People thought every plant must have seeds, so they decided that fern seeds must be invisible.  
+  Against: Under a microscope you can see that the brown dust is spores. They grow into a tiny green heart, and the fern grows from there. There are no seeds at all.
+- **If you keep wheat seeds cold once, all their offspring will flower without a winter.** (Trofim Lysenko, who was in charge of farm science in the Soviet Union from the 1930s on.; *rejected*)  
+  For: Cold does change when winter wheat flowers. And today we know that plants sometimes do pass on small chemical marks to their seeds.  
+  Against: Other scientists tested it, and the next wheat plants still needed the cold. But Lysenko had powerful friends, and scientists who disagreed lost their work or were put in prison. Nikolai Vavilov, who had collected seeds from all over the world, died in prison in 1943.
 
 ## Roots
-In the ripening bag test, a ripe banana made a hard green mango ripen sooner without touching the mango. Here we ask what that gas passing through the air tells us about ourselves and the world.
+A ripe banana can change a raw mango without touching. What does that tell us about living beings, and about us?
 
-**Deep truth.** In the ripening bag test, a ripe banana and a raw mango never touched, yet the mango ripened sooner. A gas called ethylene passed between them through the air. So a ripe fruit sends out a signal, and a raw fruit nearby senses the signal and starts to ripen.  
-*Habit it breaks:* We think of a fruit as a finished thing that sits alone and changes only with time. But a fruit senses the air, makes a gas, and responds to the gas from the fruit nearby. Ripening is something fruit do together.  
-*Evidence:* In the ripening bag test, a mango sharing a bag with a ripe banana softened and yellowed days before a mango in a bag alone. A mango in the open was slowest. If your own result differed, write down what happened.
+**Deep truth.** A ripe banana gives off a gas, and a raw mango beside it senses the gas and begins to ripen. So what happens to a mango depends partly on who is lying beside them.  
+*Habit it breaks:* We think of a fruit as a thing that lies in a bowl and changes only because days go by. But a fruit is alive. The cells breathe, they sense what is in the air, and they give something off themselves. And the fruit in a bowl are changing each other all the time.  
+*Evidence:* In your own test, compare the mango in the bag with the banana and the mango in the other bag. Scientists have measured the gas, and found the receptors that sense it. If your mangoes all ripened at the same time, write that down too, and think about what else was different.
 
-- *who am i:* A yawn can spread across a room, and a smell of rain can change your mood, without anyone touching you. You change people near you through the air, and they change you.
-- *what is life:* A ripe fruit is alive and active. The fruit senses gas in the air, makes a gas, and changes the fruit nearby. Plants signal to each other with gases, a little as people speak with voices.
-- *what is this world:* In a bag of fruit, an orchard or a forest, gases carry signals from plant to plant through the air. No living thing is completely on their own.
+- *who am i:* When one person in a room yawns, others often yawn too. When somebody you love is scared, you feel it in your own body. You change the people near you without touching them, and they change you.
+- *what is life:* A picked mango looks still, but the cells inside are breathing, sensing and changing. Living beings take something in from around them and give something back.
+- *what is this world:* The air between us looks empty. But it carries gases, smells and sounds from one being to another: from fruit to fruit, from leaf to leaf, and from a jasmine flower to you.
 
-One gas, made by one ripe fruit, spreads through a whole bunch of fruit, and the whole bunch ripens together. Each fruit is separate, yet the bunch acts like one body. The gas is a tiny molecule of just six atoms, and it links the fruit. So two things are true at once: the fruit are separate, and they ripen together.
+In a bunch of bananas, one ripens first and gives off gas, the others sense it, and then they give off gas too. Soon the whole bunch is ripe. Each banana is a fruit of its own, and still none of them ripens alone. Both are true at the same time, and it's the same with you and your family.
 
-- **Thich Nhat Hanh, on interbeing, in The Heart of Understanding:** If you are a poet, you will see clearly that there is a cloud floating in this sheet of paper. Without a cloud there is no rain, without rain the trees cannot grow, and without trees we cannot make paper. (A mango that ripens in a bag with a banana has been changed by that banana. So what a fruit becomes depends partly on the fruit around them, and not only on the fruit themself.)
-- **Purananuru 192, a Tamil poem by Kaniyan Pungundranar from the Sangam age:** “யாதும் ஊரே; யாவரும் கேளிர்” Every town is our town. Everyone is our kin. (Fruit in one bag act like kin. What one fruit does for itself spreads to all the rest.)
-- **Tao Te Ching 16:** “夫物芸芸，各復歸其根。 / 歸根曰靜，是謂復命。” All things grow and flower, and each returns to its root. Returning to the root is stillness. (A plant flowers, makes seeds, yellows and falls. What was in the leaves goes into the seeds and back to the soil. The ending carries on into the next beginning.)
-- Science (settled): Ripe fruit give off ethylene, a gas that speeds the ripening of fruit nearby. Plants have receptors that catch the gas.
-- Science (debated): Whether plants send each other warnings through scent molecules, and whether the neighbours are listening on purpose, is still argued about.
-- Other view, Many plant scientists: The banana does not speak to the mango. A gas is released as part of the banana's own ripening, and the mango reacts to the chemical, as iron reacts to damp. Calling this a message or a conversation is a way of talking that adds an idea the chemistry does not need.
-- Practice, Smell the message (3 min): Hold a ripe banana in one hand and a raw mango in the other. Close your eyes. Breathe in slowly through your nose. Notice the sweet smell of the banana. The ripening gas itself has almost no smell. The sweet smell only tells you that the banana is ripe and is giving off the gas. Breathe in slowly three times. Now imagine the two fruit sharing a bag. What do you think the gas from the banana would do to the raw mango?
-- Ask: When a banana and a mango share a bag, are they ripening separately or together?
-- Ask: A raw mango senses the gas from a ripe banana and starts to ripen. Is the mango listening, or just reacting?
-- Ask: What else in your day travels between you and others without a touch?
+- **Thich Nhat Hanh, on interbeing, in The Heart of Understanding:** If you are a poet, you will see clearly that there is a cloud floating in this sheet of paper. Without a cloud there is no rain, without rain the trees cannot grow, and without trees we cannot make paper. (Thich Nhat Hanh says that even a sheet of paper needs the cloud and the rain. The ripe mango in your hand needed the rain too, and the tree, the sun, and also the banana in the bag.)
+- **Purananuru 192, a Tamil poem by Kaniyan Pungundranar from the Sangam age:** “யாதும் ஊரே; யாவரும் கேளிர்” Every town is our town. Everyone is our kin. (The poet says that everyone is our kin, which means family. The fruit in one bag don't have to be the same kind: a banana can ripen a mango.)
+- **Tao Te Ching 16:** “夫物芸芸，各復歸其根。 / 歸根曰靜，是謂復命。” All things grow and flower, and each returns to its root. Returning to the root is stillness. (A moong plant flowers, makes seeds and turns yellow. What was in the leaves is now in the seeds, and the dry stem goes back to the soil around the roots.)
+- Science (settled): Ripe fruit give off ethylene, and plants have receptors that sense it.
+- Science (debated): When a hurt plant gives off smells and the neighbours change, is it a warning? Scientists still argue about that.
+- Other view, Many plant scientists: We shouldn't say that the banana is telling the mango anything. The banana gives off ethylene because of what goes on in its own cells, and it would do the same in an empty bag. The mango has cells that react to the gas. If we call this talking, we may believe that the banana wants something, and nobody has shown that.
+- Practice, Who has changed you today? (3 min): Hold a ripe banana near your nose, close your eyes, and breathe in slowly three times. What you smell has left the banana and is now inside you. (The ripening gas is there too, but you can't smell it.) Now think back over your day. Who made you laugh, or made you quiet, without touching you?
+- Ask: When a banana and a mango share a bag, does the mango ripen alone?
+- Ask: The mango senses the gas and changes. Would you call that listening?
+- Ask: What goes from you to other people without a touch?
 
 ## Deep and big questions
-- *deep:* A ripe banana changes a raw mango without touching it. What else in the world changes something without touching it? (hint: Think about smell, sound, light and warmth.)
-- *deep:* A moong plant dies as the seeds ripen. Is dying part of the plan, or a failure? (hint: What happens to the leaves' materials when a leaf yellows?)
-- *deep:* Every banana stem lives about a year, yet a banana clump can go on for decades. Which one is the plant: the stem or the clump? (hint: Where does the new stem come from? What would you say if the clump is 50 years old?)
-- *deep:* A fern has a big body at one time of life and a tiny body at another. Which one is the real fern? (hint: Think of a caterpillar and a butterfly. Is one of them the real animal?)
-- *big:* Bristlecone pines grow very slowly in poor soil and live for thousands of years. How do you think growing slowly helps them live so long? (hint: Think about wood that is dense, and about rot and insects.)
-- *big:* Almost every banana we eat is a copy of one kind. What would we lose if that kind caught a disease, and what could we do? (hint: Why do seeds give variety? Why can seedless bananas not use it?)
-- *big:* A tree's rings record how good each year was for the tree. What can the rings tell us that no book can? (hint: A tree that is 300 years old has a ring for each of 300 years of rain. Did anyone write all those years down?)
-- *deep:* A bamboo clump flowers after about 48 years. A bamboo has no brain, and she senses and decides with chemical signals and ion flow. Can we still say that the bamboo is waiting? (hint: What would you need to see in a bamboo to say that they are counting?)
+- *deep:* A ripe banana changes a raw mango without touching. What else can change something, or somebody, without touching them? (hint: Think about smells, sounds, light and warmth.)
+- *deep:* A moong plant dies when the seeds are ripe. Is that sad, or is it how the plant's life is complete? Could it be both? (hint: What happens to the materials in the old leaves?)
+- *deep:* One banana stem lives for about a year. The clump can live for 50 years. Which one would you call the plant? (hint: Where does each new stem come from?)
+- *deep:* A fern is first a tiny heart and later a big plant with fronds. Which of the two is the real fern? (hint: Think of a caterpillar and a butterfly. Is one of them the real one?)
+- *big:* Bristlecone pines grow very slowly, in cold, dry, stony places, and live for thousands of years. Trees in rich wet soil grow fast and mostly die much younger. Why might a hard place give a longer life? (hint: Slow wood is dense and hard. Who would like to eat soft wood? How close together do trees stand in a dry place, and what does that mean for a fire?)
+- *big:* Nearly every banana in the world's shops is a copy of one kind. Would you keep growing it, or change something? What would you lose with each choice? (hint: Ask somebody at home how many kinds of banana they remember from when they were small.)
+- *big:* A 300-year-old tree has a ring for every year. What could you find out from the tree that nobody wrote down? (hint: Think about rain, fires and insects.)
+- *deep:* The bamboo of Mizoram flowers about every 48 years, all together. Bamboos have no brain. Would you still say that they are counting, or waiting? (hint: What would you have to see before you'd say yes?)
 
 ## Story: Four Days to Sunday
-*Anjana, her family and the mango cart are made up. The science is real. A ripe banana gives off ethylene, which speeds the ripening of raw mangoes nearby. Fruit also need fresh air, and a sealed box can spoil them. Ripening mangoes in rice or straw is a real traditional method. Calcium carbide is not allowed for ripening fruit in India. The times in the story are typical, but real ripening depends on the fruit and the weather.*
+*Anjana, her family and the mango cart are made up, and the science is real. A ripe banana gives off ethylene, and raw mangoes close by ripen sooner. Fruit also need fresh air and can spoil in a sealed box. Many families really do ripen mangoes in rice or straw. Calcium carbide is not allowed for ripening fruit in India. How many days it takes depends on the mangoes and the weather.*
 
-Anjana's uncle sold mangoes from a handcart near the temple in Thrissur. In the mango season, the cart was heaped high with small, sweet moovandan mangoes. But this year the mangoes ripened late. On Wednesday morning, every mango on the cart was still as hard and green as a stone.
+Anjana's uncle Vinod sold mangoes from a handcart near the temple in Thrissur. In the mango season the cart was always piled up with small, sweet moovandan mangoes. But this year the mangoes were late. It was Wednesday morning, and every single one on the cart was green, and as hard as a cricket ball.
 
-That morning, a woman in a bright cotton sari stopped at the cart. 'My daughter's wedding is on Sunday,' she said. 'I need forty ripe mangoes for the pulissery. Can you have them ready by Saturday night?' Anjana's uncle, Vinod, looked at his green heap. He did not want to lose the order. 'Saturday night,' he said. 'Yes.' After the woman had gone, he rubbed his forehead. Nobody could ripen forty mangoes in three days.
+A woman in a red sari stopped at the cart. 'My daughter's wedding is on Sunday,' she said. 'I need forty ripe mangoes for the pulissery. Can I have them by Saturday evening?' Uncle Vinod looked at his green heap. He didn't want to lose the order. 'Saturday evening,' he said. 'Yes.' When she had gone, he rubbed his forehead. How was he going to get forty mangoes ripe in less than four days?
 
-A woman from the next stall had been listening. 'Easy,' she said. She held out a paper packet of small grey stones. 'Put these in the box with the mangoes. By morning, they will be yellow.' Anjana knew the grey stones. They were called carbide. Her teacher, Rekha Madam, had told the class that carbide is not allowed for ripening fruit, because it can leave harmful dirt on the skin. 'No,' said Anjana. 'Not on our cart.' Uncle Vinod looked at her, and then at the packet. 'No,' he said, a little slowly. 'Not on my cart.'
+The woman from the next stall had heard everything. 'That's easy,' she said, and held out a packet of small grey stones. 'Put these in the box with the mangoes. They'll be yellow by tomorrow.' Anjana knew what they were. Her teacher, Rekha Madam, had told the class about carbide. It isn't allowed for ripening fruit, because it can have poison in it. 'No,' said Anjana. 'Not on our cart.' Uncle Vinod looked at her, then at the packet. 'No,' he said, a little slowly. 'Not on my cart.'
 
-Anjana's grandmother, Ammamma, was sitting on a stool beside the cart, sorting mangoes. 'In my village,' she said, 'we buried raw mangoes in a basket of rice and put a cloth over the top. In four or five days, they came out yellow.' 'Why does the rice help?' asked Anjana. Ammamma laughed. 'The rice never told me.'
+Anjana's grandmother, whom everybody called Ammamma, was sitting on a stool beside the cart and sorting mangoes. 'In my village we put raw mangoes in a basket of rice,' she said, 'with a cloth on top. After four or five days they were yellow.' 'Why does the rice help?' asked Anjana. Ammamma laughed. 'I never asked. It worked, and we ate the mangoes.'
 
-But Anjana had an idea, and it came from school. Last week, Rekha Madam had put a hard green mango in a paper bag with a very ripe banana. She had put another in a bag alone. After four days, the mango with the banana was soft and yellow, and the other was still firm. 'The two never touched,' Madam had said. 'A ripe fruit gives out a gas that you cannot see. It is called ethylene. Raw fruit nearby can sense it, and they start to ripen too. The bag keeps the gas close.'
+Then Anjana remembered something from school. The week before, Rekha Madam had put a hard green mango in a paper bag with a very ripe banana, and another mango in a bag alone. After four days the mango with the banana was soft and yellow, and the other one was still firm. 'They never touched,' Madam had said. 'A ripe fruit gives off a gas that you can't see, called ethylene. When it reaches a raw fruit, that one starts to ripen too. The bag keeps the gas close to them.'
 
-'Bananas,' said Anjana. 'We need very ripe bananas.' By evening, Uncle Vinod had bought two dozen spotty bananas from the market, at half the usual price, because they were so ripe. They packed the forty mangoes into a big cardboard carton and tucked a banana in among them. Then Uncle Vinod sealed the whole carton with brown tape, all the way around, to keep the gas in. 'Tight as a drum,' he said proudly.
+'Bananas,' said Anjana. 'We need very ripe bananas.' By evening Uncle Vinod had bought two dozen with brown spots, and because they were so ripe he paid only half the price. They packed the forty mangoes into a big cardboard box and pushed bananas in between. Then Uncle Vinod closed the box with brown tape, all the way round, over every gap. 'Now no gas can get out,' he said, and he looked very pleased.
 
-On Thursday evening, they peeped through a corner. Nothing had changed. The mangoes were still hard. On Friday morning, Anjana opened the carton, and a sour smell rolled out, like old curd. A few of the bananas had turned black and soft. Some of the mangoes had a dull yellow patch, and the rest were still green. 'It has gone wrong,' said Uncle Vinod. 'Maybe we should have used the stones.' Anjana did not answer. She was thinking.
+On Thursday evening they opened one corner and looked in. Nothing had changed. On Friday morning Anjana pulled the box open, and a sour smell came out, like old curd. Some of the bananas were black and wet. A few mangoes had a dull yellow patch, and the rest were as green as before. 'It's gone wrong,' said Uncle Vinod. 'Maybe we should have taken the stones.' Anjana didn't answer. She was trying to remember what else Madam had done.
 
-She remembered the bags at school. Every morning, Rekha Madam had opened them for a minute and flapped them. 'Why?' someone had asked. 'Because fruit breathe,' said Madam. 'They need fresh air. Shut in a small space for too long, they use up the air, and they spoil instead of ripening.'
+Every morning, Rekha Madam had opened the paper bags for a minute and waved some air into them. 'Why are you doing that?' somebody had asked. 'The fruit are still alive,' Madam had said, 'and they breathe, like you. If I shut them in for too long, the oxygen is used up, and they go bad and don't ripen.'
 
-'Uncle,' said Anjana, 'we sealed them too tightly. They have no air.' 'But you said the bag keeps the gas in,' said her uncle. 'It does,' said Anjana. 'We need to keep the gas in and let the air in. Both.' Uncle Vinod scratched his head. 'How can you do both?'
+'Uncle, we closed the box too tightly,' said Anjana. 'They have no air.' 'But you told me to keep the gas in!' said her uncle. 'Yes,' said Anjana. 'We have to keep the gas in and let air in too.' Uncle Vinod scratched his head. 'And how do we do that?'
 
-Anjana thought of Ammamma's basket of rice. Rice is full of tiny gaps. Gas can stay among the grains, and air can seep in through them. 'We do not need to close it like a drum,' she said. 'We need to close it like a basket with a cloth.'
+Anjana thought of Ammamma's basket. Between grains of rice there are lots of tiny gaps. Most of the gas stays near the mangoes, but some air can still get in. And on top there had been a cloth, not a lid. 'We shouldn't close it like a parcel,' she said. 'We should cover it like Ammamma's basket.'
 
-They peeled off the tape. They threw out the black bananas and put in fresh ripe ones. They set the mangoes in a single layer, with a banana close to every few. They laid a thick cloth loosely over the top. And every morning and every evening, they lifted the cloth for a minute and fanned fresh air in.
+So they pulled off all the tape. They threw out the black bananas and put in fresh ripe ones. They laid the mangoes side by side, with a banana close to every few of them, and put a thick cloth loosely over the top. Then they moved the box to the warmest corner of the kitchen, and every few hours somebody lifted the cloth for a minute and fanned in some air.
 
-On Friday night, the first mangoes began to smell sweet. On Saturday morning, a third of them were yellow. By Saturday afternoon, Anjana pressed one with her thumb, and it gave softly. 'Warm and soft,' she said. They sorted them. Thirty-six mangoes were ready, soft, yellow and fragrant. Four were still hard.
+On Friday night Anjana lifted the cloth and smelled something sweet. On Saturday morning about a third of the mangoes were yellow, and by the afternoon there were many more. She pressed one with her thumb, and it was soft. They sorted them on the table. Thirty-six were ready and four were still hard.
 
-The woman came on Saturday evening. She pressed a mango herself, and smelled it, and smiled. 'Thirty-six will do,' she said. 'The rest I can use for pickle.' She counted out the money. Uncle Vinod's hand shook a little as he took it.
+The woman came in the evening. She pressed a mango, smelled it, and smiled. 'Thirty-six is enough,' she said. 'I'll put the other four in a pickle.' She counted out the money, and Uncle Vinod's hand shook a little when he took it.
 
-Later, the woman from the next stall came by. She looked at the carton, at the cloth and at the heap of black bananas. 'How did you do it without stones?' she asked. 'Bananas,' said Anjana. 'And fresh air.' 'Bananas?' said the woman, and shook her head. 'Next time, bring your own bananas,' said Uncle Vinod, and for the first time that week, he laughed.
+Later the woman from the next stall came over. She looked at the box, the cloth and the heap of black bananas. 'How did you do it without the stones?' she asked. 'With bananas,' said Anjana, 'and fresh air.' 'Bananas?' said the woman, and shook her head. 'Next time you can try it too,' said Uncle Vinod, 'but bring your own bananas!' And for the first time that week he laughed.
 
-That night, Anjana sat with Ammamma on the doorstep. 'So the rice was doing the work all along,' she said. 'Rice, straw and bananas,' said Ammamma. 'People knew how before they knew why.' 'And now we know why,' said Anjana. 'One fruit tells the others. Without touching.' Ammamma looked at the carton in the dark. 'Then the question is not only how a fruit ripens,' she said. 'It is how a fruit speaks.'
+That night Anjana sat with Ammamma on the doorstep, with the last few yellow mangoes in a basket between them. 'So in your basket, the mangoes that were ripe first helped the others,' said Anjana. 'And the rice kept the gas near them and let the air in.' 'All these years,' said Ammamma, 'and I thought it was only the warmth.' She picked up a mango and smelled it. 'How does a mango know that the gas is there?' she asked. 'They have no nose.' Anjana didn't know. She decided to ask Madam on Monday.
 
-**For the parent:** A ripe fruit sends out a gas that tells raw fruit nearby to ripen. The gas works best when kept close, but ripening fruit also need fresh air.
+**For the parent:** For the parent: a ripe fruit gives off ethylene, and raw fruit nearby sense it and ripen. The gas has to stay close to them, and they also need fresh air, because a picked fruit is alive and breathes. A taped box does only the first. A cloth, a folded paper bag or a basket of rice does both.
 
-- Ask: Why did the mangoes in the tightly taped carton not ripen well?
-- Ask: How does a ripe banana change a raw mango that it never touches?
-- Ask: Ammamma's rice basket worked for generations. What do you think the rice did for the mangoes?
-- Ask: Anjana taught her uncle something he did not know. Where did she learn it, and how could she check that it was true?
-- Ask: Why do you think a trader might use grey stones instead, even when the stones are not allowed?
+- Ask: Why did the mangoes in the taped box not ripen well?
+- Ask: The bananas never touched most of the mangoes. How did they change them?
+- Ask: What do you think the rice did in Ammamma's basket?
+- Ask: Uncle Vinod thought for a moment about the grey stones. Why might somebody use them, and why did Anjana say no?
+- Ask: Ammamma asked how a mango can know that the gas is there, without a nose. What would you tell her?
 
 ## Games
-### g1 · One Season or Many? Guess how a plant spends a life (25 min)
-- **rules:** Cut out the 20 cards. Each player cuts out one set of the seven tokens. Shuffle the cards and put them face down.; In each round, the reader turns over the top card and reads the front aloud. The reader keeps the back hidden.; Every player secretly picks one season token, ONE SEASON or MANY SEASONS, and one time token, and puts both face down.; ONE SEASON means that the plant flowers in just one season of the plant's life, then dies. MANY SEASONS means that the plant flowers in many seasons.; The time tokens are how long the plant lives: a year or less, two years, a few years, decades, or centuries or more. A few years means about 3 to 10 years. Decades means 10 to 99 years.; Everyone turns their tokens over together. The reader reads the back. A right season token wins 1 point. A right time token wins 1 point. Both right wins 1 more point, so a card is worth up to 3 points.; The job of reader passes to the next player after each round. After all 20 cards, the player with the most points wins. Ties share the win.; Playing alone: pick your tokens for each card before you read the back. Try to score 40 or more out of 60.; No printer? Write each plant name and clue on a slip of paper. A parent can read the back from the app. Write the seven token words on small pieces of paper. With 2 to 4 players the reader changes each round, so everyone can play.
-- **Printable cards: 20 plant cards. A plant with a clue is on the front, and the answer is on the back:** Moong. A small bean plant, grown in pots and fields. Clue: the pods turn black when ripe. (back: ONE SEASON. Flowers at about 5 weeks and dies when the pods ripen. TIME: a year or less, about 3 months.); Carrot. We eat the orange root. Clue: market carrots are picked before they flower. (back: ONE SEASON, but in the second year. In the first year the plant makes leaves and a fat root. In the second year the plant makes flowers and seeds. TIME: two years.); Rice. A grass grown in wet fields. Clue: the crop is harvested after the grain turns golden. (back: ONE SEASON. About 4 to 6 months from seed to grain. TIME: a year or less.); Marigold. A garland flower sold by the kilo. Clue: gardeners pinch off the old flowers. (back: ONE SEASON. A marigold flowers for many weeks, then makes seeds and dies. Pinching old flowers keeps the plant flowering longer. TIME: a year or less.); Sunflower. A tall plant with a huge flower head. Clue: the head is full of seeds when it dries. (back: ONE SEASON. About 3 to 4 months from seed to seed. TIME: a year or less.); Wheat. A grass grown for chapati flour. Clue: the crop is sown in the cool season and harvested in summer. (back: ONE SEASON. About 4 to 5 months from sowing to grain. TIME: a year or less.); Onion. We eat the bulb. Clue: farmers collect onion seeds from bulbs left to grow another year. (back: ONE SEASON, in the second year. An onion is a biennial. TIME: two years.); A banana stem. The thick green trunk is really leaf bases. Clue: after the bunch is cut, the stem is cut down. (back: ONE SEASON for each stem. A stem flowers once, makes one bunch and dies. New stems grow from suckers. TIME: about a year for each stem.); Papaya. A fast-growing fruit plant. Clue: papaya gives fruit in less than a year, but old plants fruit poorly. (back: MANY SEASONS. A papaya plant fruits for about 3 to 4 years, then is replaced. TIME: a few years.); Tulsi. A holy basil kept in many courtyards. Clue: the plant is a woody little bush that keeps flowering. (back: MANY SEASONS. A tulsi bush flowers again and again, and with care lives a few years. TIME: a few years.); Sugarcane. A tall grass grown for juice and jaggery. Clue: after cutting, the stumps sprout again. (back: MANY SEASONS. Cane regrows from the stumps for a few harvests, but farmers replant every few years. TIME: a few years.); Coconut palm. A tall tree on the coast. Clue: the nuts hang in bunches, all year round. (back: MANY SEASONS. A palm starts to bear nuts at about 5 to 10 years and can live for 60 years or more. TIME: decades.); Mango tree. The king of fruits. Clue: a tree grown from a graft fruits in 3 to 5 years. (back: MANY SEASONS. A mango tree can live for more than a hundred years, and some are said to be much older. TIME: centuries or more.); Neem. A bitter-leafed tree beside many roads. Clue: neem flowers every spring and drops seeds in the monsoon. (back: MANY SEASONS. A neem tree can live for well over a hundred years. TIME: centuries or more.); Banyan. A huge tree with roots hanging from the branches. Clue: the Great Banyan near Kolkata is said to be about 250 years old. (back: MANY SEASONS. A banyan fruits year after year and can live for centuries. TIME: centuries or more.); Peepal. A tree often planted near temples. Clue: the Sri Maha Bodhi in Sri Lanka is said to have been planted in 288 BCE. (back: MANY SEASONS. A peepal can live for centuries, and the Sri Maha Bodhi is said to be more than 2,000 years old. TIME: centuries or more.); Bamboo of Mizoram. A giant grass. Clue: the whole forest flowers in the same year, then dies. (back: ONE SEASON. This bamboo waits about 48 years, flowers all together and dies. TIME: decades.); Agave. A spiky rosette of thick leaves, also called the century plant. Clue: an agave sends up a flower stalk taller than a house. (back: ONE SEASON. An agave grows for about 10 to 30 years, flowers once and dies, leaving suckers. TIME: decades.); Talipot palm. A giant palm with the biggest flower cluster of any plant. Clue: the palm makes the flower cluster only once. (back: ONE SEASON. A talipot palm waits more than 30 years, flowers once and dies. TIME: decades.); Bristlecone pine. A twisted pine of dry mountains in California. Clue: the pine grows very slowly, with dense wood. (back: MANY SEASONS. Some bristlecone pines are reported to be about 4,800 years old. TIME: centuries or more.)
-- **Printable tokens: 7 answer tokens for each player, to cut out: ONE SEASON, MANY SEASONS, A YEAR OR LESS, TWO YEARS, A FEW YEARS, DECADES, CENTURIES OR MORE:** ONE SEASON; MANY SEASONS; A YEAR OR LESS; TWO YEARS; A FEW YEARS; DECADES; CENTURIES OR MORE
+### g1 · One Season or Many? Guess how a plant lives (25 min)
+- **rules:** You win by guessing best how 20 different plants live. Cut out the cards, shuffle them, and put them in a pile with the clue side up. Each player cuts out a set of 7 tokens.; In each round one player is the reader. The reader reads the clue side of the top card aloud, without looking at the back.; Everybody, also the reader, now chooses two tokens in secret and puts them face down: one for the season and one for the time.; ONE SEASON means the plant flowers in only one season of life and then dies. MANY SEASONS means there are flowers in season after season.; The time tokens say how long the plant lives. A few years means about 3 to 9. Decades means 10 to 99 years. Centuries or more means 100 years or more.; Turn your tokens over together. Then the reader reads the back. You get 1 point for the right season, 1 point for the right time, and 1 extra point if both are right. So one card gives at most 3 points.; The next player is the reader for the next card. After 20 cards, the player with the most points wins. If two have the same, they share the win.; Alone? Choose your two tokens before you turn each card over, and try to get 40 points out of 60.; No printer? Write the seven token words on bits of paper. A grown-up reads the clues from the app, and the back only after everybody has chosen.
+- **Printable cards: 20 plant cards. The plant and a clue are on the front, the answer is on the back:** Moong. A small bean plant that can grow in a pot. Clue: when the pods are ripe they turn black. (back: ONE SEASON. Flowers after about 5 weeks and dies when the pods are ripe. TIME: a year or less. It is about 3 months.); Carrot. We eat the orange root. Clue: farmers pull carrots out before anybody sees a flower. (back: ONE SEASON, the second one. First come leaves and a thick root, and after the winter the flowers and seeds. TIME: two years.); Rice. A grass that grows in wet fields. Clue: when the grain is golden, the leaves are golden too. (back: ONE SEASON. About 4 to 6 months from seed to grain. TIME: a year or less.); Marigold. The flower in many garlands. Clue: gardeners pinch off the old flowers to get more. (back: ONE SEASON. Flowers for many weeks, then makes seeds and dies. TIME: a year or less.); Sunflower. Taller than you, with one huge head. Clue: the head gets heavy with seeds and bends down. (back: ONE SEASON. About 3 to 4 months from seed to seed. TIME: a year or less.); Wheat. The grass that gives us atta. Clue: sown around November, cut around April. (back: ONE SEASON. About 4 to 5 months from seed to grain. TIME: a year or less.); Onion. We eat the bulb. Clue: for onion seeds, a farmer has to plant a full-grown bulb again. (back: ONE SEASON, the second one. The bulb is the food store for the flowers. TIME: two years.); One banana stem. It looks like a trunk, but it is made of rolled leaf bases. Clue: after the bunch is cut, the farmer cuts the stem down too. (back: ONE SEASON for each stem. A stem makes one bunch and dies, and new stems come up beside it. TIME: a year or less, or a little more. Give the point for a year or less.); Papaya. A fast plant with one soft trunk. Clue: there can be fruit within a year, but after some years only a few small ones. (back: MANY SEASONS. Farmers keep a papaya plant for about 3 to 4 years. TIME: a few years.); Tulsi. A small bush in many courtyards. Clue: the stem gets woody, and there are flowers again and again. (back: MANY SEASONS. With care, a tulsi plant lives for some years. TIME: a few years.); Sugarcane. A tall grass full of sweet juice. Clue: after the cane is cut, the stump sends up new shoots. (back: MANY SEASONS can come from one planting. Farmers take a few harvests and then plant again. TIME: a few years.); Coconut palm. A tall tree of the coast. Clue: there are flowers and nuts of every age on the tree at the same time. (back: MANY SEASONS. Nuts come after about 5 to 10 years, and the palm lives for 60 years or more. TIME: decades.); Mango tree. Clue: your great-grandparents may have eaten from the same tree. (back: MANY SEASONS. A mango tree can live for more than a hundred years. TIME: centuries or more.); Neem. Bitter leaves, beside many roads. Clue: small white flowers every spring, and yellow fruit in the rains. (back: MANY SEASONS. Neem trees can live for well over a hundred years. TIME: centuries or more.); Banyan. Roots hang from the branches and turn into new trunks. Clue: the Great Banyan near Kolkata is about 250 years old. (back: MANY SEASONS. Figs every year, for centuries. TIME: centuries or more.); Peepal. Heart-shaped leaves with a long tip. Clue: the Sri Maha Bodhi in Sri Lanka is said to have been planted in 288 BCE. (back: MANY SEASONS. That tree would be about 2,300 years old. TIME: centuries or more.); The bamboo of Mizoram. A giant grass. Clue: in some years the whole forest is in flower, and the next year the stems are dead. (back: ONE SEASON. All flower together after about 48 years and then die. TIME: decades.); Agave. Thick, spiky leaves in a circle. Clue: the flower stalk can be taller than a house. (back: ONE SEASON. Grows for about 10 to 30 years, flowers and dies. Suckers often stay behind. TIME: decades.); Talipot palm. A palm with leaves as wide as a room. Clue: few people have ever seen one in flower. (back: ONE SEASON. Grows for 30 years or more, flowers and dies. TIME: decades.); Bristlecone pine. A twisted tree of the dry mountains of California. Clue: the trunk gets thicker by less than a grain of rice each year. (back: MANY SEASONS. One of them has about 4,800 rings. TIME: centuries or more.)
+- **Printable tokens: 7 tokens for each player, to cut out. Two are for the season: ONE SEASON, MANY SEASONS. Five are for the time: A YEAR OR LESS, TWO YEARS, A FEW YEARS, DECADES, CENTURIES OR MORE:** ONE SEASON; MANY SEASONS; A YEAR OR LESS; TWO YEARS; A FEW YEARS; DECADES; CENTURIES OR MORE
 - **Printable score sheet: A score sheet with a row for each player:** Player | Points after cards 1 to 10 | Points after cards 11 to 20 | Total
 - **s1 (3 min)**  
-  *Parent does:* 1. Cut out the cards and the tokens. 2. Give each player a set of seven tokens. 3. Shuffle the cards and put them face down.  
-  *Parent says:* Plants live their lives in different ways. Some flower once and die. Some flower year after year. We will guess for twenty plants.  
-  *Child mode:* Cut out the cards and tokens. Mix the cards. Take your seven tokens.
+  *Parent does:* 1. Cut out the cards and the tokens. 2. Give each player a set of seven tokens. 3. Shuffle the cards and put them in a pile, clue side up.  
+  *Parent says:* Some plants flower once and die. Others flower year after year. Let's see if we can guess which is which.  
+  *Know this first:* A season here means the time in a plant's life when there are flowers. A decade is 10 years. A century is 100 years.  
+  *Child mode:* Cut out the 20 plant cards and mix them. Put them in a pile with the clue side up, and don't read the backs. Each player takes 7 tokens: 2 for the season and 5 for the time.
 - **s2 (4 min)**  
-  *Parent does:* Play one practice round with the moong card. The reader reads the front. Each player picks two tokens. Then the reader reads the back.  
-  *Parent says:* A moong plant makes pods and the pods turn black. Does the plant flower in one season or many? How long does the plant live? Why do you think so?  
-  *Child mode:* Read the moong card. Pick two tokens. Say why.
-  - Ask: What clue on the card helped you decide? (good: The pods turn black, so the plant is finished.; It makes seeds, then dies.; It is a small bean plant.)
-  - Note: Do not correct the guess. Let your child say the reason first, then read the back. Note how many points your child scored.
+  *Parent does:* Find the moong card and play one round with it. Read the clue, let everybody choose two tokens, and then read the back.  
+  *Parent says:* Here's moong. Will there be flowers in one season or in many? And how long does a moong plant live?  
+  *Child mode:* Play one round with the moong card. Read the clue. Then choose one season token and one time token, put them face down, and say why you chose them. Now read the back.
+  - Ask: What in the clue helped you? (good: The pods turn black, so the plant is finished.; It's a small plant, so maybe a short life.; I have seen one die.)
+  - Note: Let your child give a reason before anybody reads the back. A wrong guess with a good reason is worth more here than a lucky one.
 - **s3 (9 min)**  
-  *Parent does:* Play cards 2 to 10. After each round, add the points to the score sheet. Say one new thing you learned from the back of each card.  
-  *Parent says:* Pick your tokens. Turn them over together. What did you guess? What was the answer? What surprised you?  
-  *Child mode:* Play the next nine cards. Pick your tokens. Check the back.
-  - Check: A plant grows for 48 years, flowers in one season and then dies. Which tokens fit? → **ONE SEASON and DECADES**
+  *Parent does:* Play nine more cards by the rules. After each card, write the points on the score sheet.  
+  *Parent says:* Choose, turn over, and check. Did anything surprise you?  
+  *Child mode:* Play the next nine cards. Choose two tokens each time, turn them over together, and then read the back. 1 point for the right season, 1 for the right time, and 1 more if both are right.
+  - Check: A plant grows for 48 years, flowers in one season and then dies. Which two tokens fit? → **ONE SEASON and DECADES**
 - **s4 (5 min)**  
-  *Parent does:* Play cards 11 to 20. Add up the scores.  
-  *Parent says:* Keep going. Which kinds of plants live longest? Which kinds flower only once?  
-  *Child mode:* Play the last ten cards. Add up your points.
+  *Parent does:* Play the last ten cards and add up the points.  
+  *Parent says:* Ten more. Can a plant live long and still flower only once?  
+  *Child mode:* Play the last ten cards in the same way. Then add up all your points. Who has the most?
 - **s5 (4 min)**  
-  *Parent does:* Lay out all the cards in order of how long the plant lives. Ask which plants flower only once, and what they have in common.  
-  *Parent says:* Look at the plants that flower only once. Some are short-lived and some wait for decades.  
-  *Child mode:* Sort the cards by how long each plant lives. Which plants flower only once?
-  - Ask: What do the plants that flower once have in common? (good: They put everything into one big flowering.; They die after making seeds.; Some are small and quick, and some wait a long time.)
-  - Note: There is no single right answer about the banana. A banana stem flowers once and the banana clump flowers many times, so a banana can be described either way.
-  - Think: A banana stem flowers once, but the banana clump goes on. So is a banana a plant that flowers once, or many times?
+  *Parent does:* Lay out all 20 cards in a row, from the shortest life to the longest. Then turn the cards of plants that flower in one season only a little sideways.  
+  *Parent says:* Look at the row. Where are the ones who flower only once? Are they all at one end?  
+  *Child mode:* Put all 20 cards in a row, from the shortest life to the longest. Now push up the cards of the plants that flower in one season only. Are they all at the short end?
+  - Ask: What is the same for all the plants who flower only once? (good: They die after making seeds.; They use up everything for the seeds.; Some live for months and some for decades.)
+  - Note: Most are at the short end, but the bamboo, the agave and the talipot palm are in the middle with decades. So a long life doesn't always mean many flowerings. For the banana there is no single right place, because one stem flowers once and the clump goes on.
+  - Think: One banana stem flowers once and dies, but new stems come up beside it. Where would you put the banana if the card was for the whole clump?
 ### g2 · Ripen After Picking? Sort the fruit (15 min)
-- **rules:** Cut out the 20 cards and the two mats. Put the cards in a pile with the fruit names facing up.; Take turns to take the top card and say which mat it goes on, and why. You win 1 point for the right mat.; Other players can say I disagree and give a different mat and a reason. Then turn the card over and read the answer.; A right answer with a good reason wins 1 more point. Changing your mind for a good reason also wins a point.; The game ends when all 20 cards are on mats. The player with the most points wins. Ties share the win.; Playing alone: sort all 20 cards first, then check each one. Try to get 16 or more right.; A fruit that has been left too long goes soft and spoils. That is not the same as ripening. There is no mat for spoiling.; No printer? Write the 20 fruit names on slips of paper and let a parent read the back from the app. This works with 1 to 4 players.
-- **Printable cards: 20 fruit cards. A fruit name is on the front, and the answer is on the back:** Banana (back: KEEPS RIPENING. A banana picked green turns yellow and sweet in a few days.) [picture]; Mango (back: KEEPS RIPENING. A raw mango picked hard ripens after picking, and faster with a ripe fruit nearby.) [picture]; Papaya (back: KEEPS RIPENING. A papaya that is turning yellow at one end ripens fully on the shelf.) [picture]; Tomato (back: KEEPS RIPENING. A tomato picked pale ripens to red on a warm shelf.) [picture]; Guava (back: KEEPS RIPENING. A hard green guava softens and gets sweeter after picking.) [picture]; Apple (back: KEEPS RIPENING. An apple gives off a lot of ethylene and ripens fruit around it.) [picture]; Sapota (chikoo) (back: KEEPS RIPENING. A hard sapota must be left to soften before it is sweet.) [picture]; Jackfruit (back: KEEPS RIPENING. A jackfruit cut early softens and sweetens as it sits.) [picture]; Avocado (back: KEEPS RIPENING. An avocado stays hard on the tree and ripens only after it is picked.) [picture]; Pear (back: KEEPS RIPENING. A pear picked hard ripens on the shelf.) [picture]; Grapes (back: DOES NOT. Grapes are picked ripe. A sour grape stays sour.) [picture]; Orange (back: DOES NOT. Oranges are picked ripe and do not get sweeter off the tree.) [picture]; Sweet lime (mosambi) (back: DOES NOT. A mosambi is picked when it is ready and will not sweeten later.) [picture]; Lemon (back: DOES NOT. A picked lemon can turn yellow, but it does not get less sour.) [picture]; Pineapple (back: DOES NOT. A pineapple is picked ripe. Its sugar does not rise after picking.) [picture]; Strawberry (back: DOES NOT. Strawberries are picked fully red and do not get sweeter later.) [picture]; Watermelon (back: DOES NOT. A watermelon is picked ripe and does not ripen more on a shelf.) [picture]; Cucumber (back: DOES NOT. A cucumber does not ripen on the shelf. It only ages.) [picture]; Pomegranate (back: DOES NOT. A pomegranate is picked ripe and does not ripen more later.) [picture]; Lychee (back: DOES NOT. Lychees are picked ripe and do not get sweeter after picking.) [picture]
-- **Printable board: Two sorting mats:** KEEPS RIPENING after it is picked; DOES NOT ripen more after it is picked
+- **rules:** You win by putting the most fruit on the right mat, with a good reason. Lay the two mats on the table and put the 20 cards in a pile, with the names facing up and the answers hidden.; KEEPS RIPENING means the fruit gets soft and sweeter on a shelf at home. DOES NOT means that it gets no sweeter after picking.; Take turns. Take the top card, choose a mat, and say why. Any reason counts, for example that you have seen it happen at home.; The others can say 'I disagree' and give their own reason. You may still change your mind. Then turn the card over.; The right mat gives you 1 point. If you were right and had given a reason, you get 1 point more. Somebody who disagreed and was right also gets 1 point.; After 20 cards, the player with the most points wins. If two have the same, they share the win.; Going soft because it is rotting is not ripening. There is no mat for rotten fruit.; Alone? Sort all 20 first, then turn them over. Try to get 16 right.; No printer? Write the 20 names on slips of paper, and a grown-up reads the answers from the app.
+- **Printable cards: 20 fruit cards. A fruit name is on the front, and the answer is on the back:** Banana (back: KEEPS RIPENING. A banana picked green turns yellow and sweet in some days.) [picture]; Mango (back: KEEPS RIPENING. A hard raw mango ripens after picking, and sooner with a ripe fruit beside it.) [picture]; Papaya (back: KEEPS RIPENING. A papaya with one yellow streak ripens fully on the shelf.) [picture]; Tomato (back: KEEPS RIPENING. A pale tomato turns red on a warm shelf.) [picture]; Guava (back: KEEPS RIPENING. A hard green guava gets soft and smells sweet after some days.) [picture]; Apple (back: KEEPS RIPENING. Apples go on ripening slowly, and give off a lot of ethylene.) [picture]; Sapota (chikoo) (back: KEEPS RIPENING. A chikoo straight from the tree is hard and sticky. After some days on the shelf it is soft and sweet.) [picture]; Jackfruit (back: KEEPS RIPENING. A jackfruit cut from the tree when full-grown gets soft and sweet in some days.) [picture]; Avocado (back: KEEPS RIPENING. An avocado stays hard on the tree and only gets soft after picking.) [picture]; Pear (back: KEEPS RIPENING. A pear is picked hard and gets soft on the shelf.) [picture]; Grapes (back: DOES NOT. A sour grape stays sour.) [picture]; Orange (back: DOES NOT. An orange gets its sugar from the tree, so no more comes after picking.) [picture]; Sweet lime (mosambi) (back: DOES NOT. A mosambi doesn't get sweeter after picking.) [picture]; Lemon (back: DOES NOT. A green lemon can turn yellow on the shelf, but the juice stays as sour as before.) [picture]; Pineapple (back: DOES NOT. A pineapple can turn more yellow and softer, but not sweeter.) [picture]; Strawberry (back: DOES NOT. A white strawberry may turn red, but it gets no sweeter.) [picture]; Watermelon (back: DOES NOT. A watermelon that isn't sweet when you cut it was picked too early, and waiting doesn't help.) [picture]; Cucumber (back: DOES NOT. We eat cucumbers unripe. On the shelf they only get old and soft.) [picture]; Pomegranate (back: DOES NOT. A pomegranate doesn't get sweeter after picking.) [picture]; Lychee (back: DOES NOT. A lychee doesn't get sweeter after picking, and the red skin turns brown.) [picture]
+- **Printable board: Two sorting mats:** KEEPS RIPENING after picking: gets soft and sweeter on the shelf; DOES NOT ripen after picking: gets no sweeter on the shelf
 - **Printable score sheet: A score sheet for points:** Player | Right mat | Good reason | Total
 - **s1 (3 min)**  
-  *Parent does:* Lay out the two mats and the cards. Look through all the fruit names together.  
-  *Parent says:* Some fruit, picked green, will ripen on your shelf. Others will not. Today you decide which are which.  
-  *Child mode:* Lay out the mats. Read the fruit names.
+  *Parent does:* Lay out the two mats and the pile of cards, names up. Look through the names together.  
+  *Parent says:* Some fruit from the market are still hard. If we wait, which ones will get better?  
+  *Know this first:* Ripening means that a fruit gets soft and sweet, and often changes colour. Some fruit can still do this after they are picked, and others can't.  
+  *Child mode:* Put the two mats on the table. One says KEEPS RIPENING and the other says DOES NOT. Put the 20 fruit cards in a pile, names up. Is there any fruit you have never eaten?
 - **s2 (3 min)**  
-  *Parent does:* Play a practice round with banana and grapes. Put each on a mat and give a reason.  
-  *Parent says:* A green banana will turn yellow on the shelf. What about a sour green grape? Which mat does each go on?  
-  *Child mode:* Put banana and grapes on mats. Say why.
-  - Ask: Why might a grape not ripen more after it is picked? (good: It is picked ripe already.; It does not make the ripening gas.; A grape only ripens on the vine.)
-  - Note: Fruit that keep ripening after picking are called climacteric. They make a burst of ethylene as they ripen. Others, such as grapes, are non-climacteric and ripen only on the plant.
+  *Parent does:* Play a practice round with two cards, banana and grapes. Put each on a mat, say why, and then turn the card over.  
+  *Parent says:* You've seen green bananas at home. What happened to them? And what about sour grapes?  
+  *Child mode:* Take the cards for banana and grapes. Which mat does each one go on? Say why. Then turn the cards over and check.
+  - Ask: Have you ever seen a sour grape get sweet at home? (good: No, they just get wrinkled.; I never waited long enough.; Maybe, I'm not sure.)
+  - Tried it? See why: A banana has a big store of starch, and turns it into sugar when ripening. A grape has no such store. The sugar has to come from the vine, and that stops when the grape is picked.
+  - Note: Experience is a fine reason here. Your child may not know about starch and ethylene yet, and can find the reason in the next steps.
 - **s3 (6 min)**  
-  *Parent does:* Play the game by the rules. After each card, say the answer and one thing the fruit might have in common with the ones on the same mat.  
-  *Parent says:* Take a card. Choose a mat. Say why. Does anyone disagree? Now let's check the back.  
-  *Child mode:* Take a card. Choose a mat. Say why. Check the back.
-  - Check: A shopper picks a sour green pineapple, hoping it will sweeten on the shelf. What will probably happen? → **It will stay about as sour, because pineapples do not sweeten after picking**
+  *Parent does:* Play all the other cards by the rules.  
+  *Parent says:* Your turn. Which mat, and why?  
+  *Child mode:* Play with the rest of the cards. Take the top card, choose a mat and say why. The others can disagree and give their own reason. Then turn the card over. You get 1 point for the right mat and 1 more if you gave a reason.
+  - Check: A pineapple is still sour when you bring it home. What happens if you leave it on the shelf for a week? → **It may get softer, but stays about as sour**
 - **s4 (3 min)**  
-  *Parent does:* Look at the fruit on each mat. Ask what the fruit on the KEEPS RIPENING mat have in common.  
-  *Parent says:* Look at the fruit on the KEEPS RIPENING mat. Which one would you put in a bag with a hard mango?  
-  *Child mode:* Point to the fruit on the KEEPS RIPENING mat.
-  - Note: Many of the fruit that keep ripening are soft and sweet, with a strong smell. Those fruit also give off a lot of ethylene, so they make good helpers in a ripening bag.
-  - Think: If you wanted to ripen a hard avocado, which fruit would you put in the bag with it?
+  *Parent does:* Look at the ten fruit on the KEEPS RIPENING mat. Ask which one your child would put in a bag with a hard mango.  
+  *Parent says:* Look at this mat. You have a hard mango and want it soft by the weekend. Who could help?  
+  *Child mode:* Look at the KEEPS RIPENING mat. You have a hard mango at home. Which ripe fruit from this mat would you put in the bag with the mango?
+  - Tried it? See why: All the fruit on this mat make a big burst of ethylene while they ripen, and that gas reaches the raw mango. Grapes make only very little, so they wouldn't help much.
+  - Note: Any ripe fruit from that mat will do. Apples, bananas, papayas and chikoos give off a lot of ethylene when they are ripe.
+  - Think: Would a bunch of ripe grapes in the bag help the mango? Why, or why not?
 
 ## Experiments
 ### e1 · Ripe in a Bag: does a ripe banana ripen a raw mango? (45 min, 6 days)
-- **question:** Does a ripe banana make a hard green mango ripen sooner, even if the two never touch?
-- **predict:** Before you start, guess. After four days, which mango will be softest: the one in a bag with a ripe banana, the one in a bag alone, or the one left in the open? Why do you think so?
-- **fair test:** The three mangoes are the same kind, the same size and equally hard. They sit in the same warm room, out of the sun. Both bags are the same kind of paper bag, folded shut the same way. Compare A with B to see what the banana does. Compare B with C to see what the bag does. You check at the same time every day, and press with the same thumb.
-- **safety:** A grown-up cuts and checks the mangoes at the end. Wash the mangoes before eating. Mango sap near the stalk can sting the skin and lips, so wash your hands. Do not give mango to anyone who is allergic to it. Do not eat any fruit that smells sour or fizzy, or looks rotten. Keep the banana and mangoes out of reach of pets.
-- **record:** Fill in the table each day. Use the softness scale: 1 is hard as a stone, 2 is firm, 3 gives a little, 4 is soft, 5 is very soft. Take a photo of the three mangoes on the last day. Draw a bar chart of the softness on day 4, or say which was softest. Also write the first day each fruit showed yellow and the first day it reached 3 (gives a little). The day it first changes is a better measure than the final softness.
-- **results table:** Day | A: mango with a ripe banana in a bag (colour and softness 1 to 5) | B: mango alone in a bag | C: mango in the open | The banana: still ripe?
-- **schedule:** day 1: Guess. Put mango A with the banana in a bag, mango B in a bag alone and mango C on a plate. Fold the bags shut. (15 min); day 2: Open the bags for a minute. Press each mango and write the colour and softness. (3 min); day 3: Check again. (3 min); day 4: Check again. (3 min); day 5: Check again. (3 min); day 6: Check for the last time. A grown-up cuts the mangoes. Say what you think, what you saw and why. (18 min)
+- **question:** Does a hard green mango ripen sooner beside a ripe banana, even if the two don't touch?
+- **predict:** Mango A will be in a paper bag with a ripe banana, mango B in a paper bag alone, and mango C on a plate. Which one do you think will get soft first? Or will there be no difference? Say why.
+- **fair test:** The three mangoes are the same kind, the same size and equally hard, and they are in the same warm room, out of the sun. The two bags are the same and folded in the same way. A and B are different only because of the banana. B and C are different only because of the bag. Press them at the same time every day, always with your thumb.
+- **safety:** Mango sap near the stalk can sting your skin and lips, so wash the mangoes first, and wash your hands after touching them. A grown-up does the cutting at the end. Nobody who is allergic to mango should touch or eat them. Don't eat any fruit that smells sour or looks rotten.
+- **record:** Every day, write the colour and the softness of each mango. Softness: 1 is hard as a stone, 2 is firm, 3 gives a little when you press, 4 is soft, 5 is very soft. Also write the first day on which each mango reached 3. At the end, draw a bar chart with one bar for each mango.
+- **results table:** Day | A, in a bag with a ripe banana: colour, and softness from 1 to 5 | B, in a bag alone: colour and softness | C, on a plate: colour and softness | Smell, or anything else you notice
+- **schedule:** day 1: Make your guess. Put mango A in a bag with the banana, mango B in a bag alone, and mango C on a plate. (15 min); day 2: Open the bags for a minute. Press each mango and write down colour and softness. (3 min); day 3: Check again. (3 min); day 4: Check again. (3 min); day 5: Check again. (3 min); day 6: Check for the last time. A grown-up cuts the mangoes open. Draw your chart and say what you found out. (18 min)
 - **s1 (5 min)**  
-  *Parent does:* Show your child the mangoes, the banana and the bags. Ask for a guess and a reason. Write the guess in the table.  
-  *Parent says:* We will put a hard green mango with a ripe banana in a bag. Another mango goes in a bag alone. A third sits in the open. Which will be softest after four days? Why do you think so?  
-  *Child mode:* Look at the three mangoes and the ripe banana. Make a guess.
-  - Ask: Do you think the mango with the banana will ripen first? Why, or why not? (good: The banana is ripe and gives it something.; The banana is sweet and warms the mango.; The bag keeps the smell in.)
-  - Note: Do not correct the guess. Any guess with a reason is a good start. Write the guess at the top of the table. Choose the hardest green mangoes you can find. Mangoes that are already turning yellow will not show a clear difference. Who: one child does everything and a parent presses a second time to check. With 2 to 4 children, each child owns one fruit (A, B or C), presses it and says the number out loud, and a different child writes it down. Swap jobs each day. If you have more children than fruit, each pair can run its own A, B and C with cheap green bananas.
+  *Parent does:* 1. Wash the mangoes and dry them. 2. Show your child the three mangoes, the ripe banana and the two bags. 3. Ask for a guess and a reason, and write it down.  
+  *Parent says:* One mango goes into a bag with this ripe banana, one goes into a bag alone, and one stays on a plate. Which one will be soft first? Or will they all be the same?  
+  *Know this first:* Ripening means that a fruit gets soft and sweet, and often changes colour. Here you can find out how ripe a mango is by pressing it gently and by looking at the colour.  
+  *Child mode:* We want to find out if a ripe banana can make a raw mango ripen. Press the three green mangoes with your thumb. Are they all equally hard? One will go into a bag with the banana, one into a bag alone, and one on a plate. Which one do you think will get soft first, and why?
+  - Ask: Why do you think so? (good: Maybe the banana does something.; The bag keeps them warm.; I think they'll all be the same.)
+  - Note: Any guess with a reason is a good start, so don't tell your child yet who is right. Choose the hardest green mangoes you can find. If they are already turning yellow, you won't see much difference. One child can do all of this. With 2 to 4 children, each one looks after one mango, and another child writes the numbers down.
 - **s2 (10 min)**  
-  *Parent does:* 1. Put mango A and the ripe banana into bag A. 2. Put mango B alone into bag B. 3. Put mango C on a plate. 4. Fold the top of each bag over twice. 5. Label all three. 6. Put all three side by side on a shelf, out of the sun.  
-  *Parent says:* The banana and mango A share a bag. They do not touch the other mangoes. Fold the bags loosely, not tightly. Put all three in the same warm place.  
-  *Child mode:* Put mango A and the banana in bag A. Mango B goes in bag B. Mango C goes on a plate.
-  - Note: Use paper bags, not plastic. Plastic holds in water and can make fruit rot. Keep all three together in a warm place, about 25 to 30 degrees Celsius if you can. If the room is cool (below about 20 degrees in winter), ripening is slow, so put the fruit on a warm shelf and wait longer. In damp monsoon weather paper bags go soft and fruit can grow white fuzz. Use dry bags, swap a wet bag for a fresh one, and write down that you did.
-  - Check: Why is mango B in a bag alone? → **To show if the bag alone makes a difference**
+  *Parent does:* 1. Write A and B on the bags and C on a piece of paper. 2. Put one mango and the ripe banana into bag A, side by side. 3. Put one mango alone into bag B. 4. Put the last mango on the plate. 5. Fold the top of each bag over twice. 6. Put all three next to each other in a warm place, out of the sun.  
+  *Parent says:* The two bags are the same and we fold them in the same way. Only one thing is different between A and B. What is it?  
+  *Child mode:* Put one mango and the ripe banana into bag A, side by side. Put another mango alone into bag B. Put the third mango on the plate, and mark that one C. Fold the top of each bag over twice. Now put all three next to each other in a warm place, but not in the sun.
+  - Note: Use paper and not plastic. Plastic keeps the water in, and the fruit can rot. Between 25 and 30 degrees Celsius is best. If your room is below 20 degrees, everything takes longer, so give it more days. In the monsoon, change a bag that has become damp.
+  - Check: Why do we put mango B in a bag with no banana? → **To see what the bag does without a banana**
 - **s3 (12 min)**  
-  *Parent does:* Each day: 1. Open each bag for a minute. 2. Press each mango gently with your thumb. 3. Look at the colour. 4. Smell it. 5. Write down the colour and the softness. 6. Fold the bags shut again.  
-  *Parent says:* Check the mangoes at the same time each day. Press gently with your thumb. How soft is each one? Has the colour changed? Does it smell sweet yet?  
-  *Child mode:* Open the bags. Press each mango gently. Write down what you find.
-  - Note: On the first day or two, you will probably see little change. By day 3 or 4 mango A is often a little softer and yellower. The gap may be one or two days. If all three look the same, write that down. It can mean the mangoes were already ripening, or the room was cool. If all three still look the same on day 6, do not give up: carry on checking until day 8. A hard, sour raw mango can need a week or more to soften, and that is why green bananas or a mango with a yellow tinge at the stalk work better. A flat result is still a result: write it down and say what you would change.
-  - Wait: Check each day for four days, about 3 minutes
+  *Parent does:* Every day at the same time: 1. Open both bags for one minute. 2. Press each mango gently with your thumb. 3. Look at the colour and smell each one. 4. Write everything in the table. 5. Fold the bags again.  
+  *Parent says:* Press gently, just once. Which number is it today, from 1 to 5? Is there any new colour?  
+  *Child mode:* Every day, open both bags for one minute. Press each mango once, gently, with your thumb. Give a number from 1 to 5: 1 is hard as a stone, 2 is firm, 3 gives a little, 4 is soft and 5 is very soft. Write down the number and the colour, and then fold the bags again.
+  - Tried it? See why: Why do we open the bags? The mangoes are still alive and breathe, so they need some fresh air. In a tightly closed bag they would go bad.
+  - Note: On the first day or two you may see no change at all. The difference can be one or two days, so the exact numbers matter. If all three still look the same on day 6, go on until day 8 or longer. Very sour, hard mangoes can take more than a week. If nothing is different in the end, that is your result, and you can think about what to change.
+  - Wait: Once a day from day 2 to day 5, about 3 minutes each time
 - **s4 (10 min) · grown-up needed**  
-  *Parent does:* 1. On day 6, check all three mangoes for the last time. 2. Line them up. 3. Take a photo of them. 4. A grown-up cuts each one open and compares the flesh. 5. Draw a bar chart of the softness on day 4, or say which was softest.  
-  *Parent says:* Look at the three mangoes side by side. Which is softest? Which is yellowest? Which is still hard? Is that what you guessed?  
-  *Child mode:* Line up the mangoes. Which is softest? A grown-up cuts them open.
-  - Ask: The banana never touched the mango. How could it change the mango? (good: Something goes from the banana to the mango.; A smell or a gas.; The bag keeps the banana's air close to the mango.)
-  - Note: Let your child say how the banana could change the mango before you explain. If the mango with the banana ripened first, the gas is called ethylene. The banana makes it, and the mango can sense it. The bag keeps the gas from drifting away.
+  *Parent does:* 1. On day 6, press all three mangoes one last time and write the numbers. 2. Put them in a row, A, B, C, and take a photo. 3. A grown-up cuts each one open. 4. Draw a bar chart with one bar for each mango.  
+  *Parent says:* Put them in a row. Is there a difference? Let's look inside too.  
+  *Child mode:* Put the three mangoes in a row, A, B and C, and press each one for the last time. Write down the numbers. A grown-up cuts them open. What is different inside? Then draw a bar chart with three bars, one for each mango. The softer the mango, the higher the bar.
+  - Ask: The banana and mango A were side by side and nothing was poured or rubbed on. If they are different from B, how could that happen? (good: Something in the air.; The smell of the banana.; The banana made it warm.)
+  - Tried it? See why: If mango A was first, this is why. A ripe banana gives off a gas called ethylene. We can't see it or smell it. The mango senses the gas and starts to ripen, and the bag keeps the gas close. Mango B also made a little of this gas, and the bag kept it in, so B may have been a bit faster than C.
+  - Note: Let your child explain first, and only then open the part called 'See why'. Ripe ones can be eaten if they smell good. Hard ones are good for a pickle.
 - **s5 (8 min)**  
-  *Parent does:* Ask your child to say or write three sentences. First, what I think. Second, what I saw. Third, why I think it happened.  
-  *Parent says:* What do you think a ripe banana does to a raw mango? What did you see? Why do you think it happened?  
-  *Child mode:* Say three things: what you think, what you saw, and why you think it happened.
-  - Note: A good answer sounds like this. What I think: a ripe banana makes a mango ripen sooner. What I saw: on day 4 the mango with the banana was soft and yellow. The one in the bag alone was firm, and the one in the open was hardest. Why: the banana gave off a gas, which the bag kept close. The gas tells raw fruit to ripen. The gas is called ethylene. Your results may differ. If the gaps were small, say that, and say what you would change.
-  - Think: If a ripe fruit can change a raw fruit through the air, what do you think a ripe fruit does to the fruit hanging on the same tree?
+  *Parent does:* Ask your child to say or write three sentences: what I thought before, what I saw, and why I think it happened.  
+  *Parent says:* What did you think before? What did you see? And why do you think it happened?  
+  *Child mode:* Say three things, or write them down. I thought that… I saw that… I think it happened because… If your guess was wrong, that's fine. You know something now that you didn't know before.
+  - Note: If the three were nearly the same, say that, and ask your child what to change next time: harder mangoes, a riper banana, a warmer place, more days. Three mangoes are also very few. A scientist would test many, because one mango can always be different from the others.
+  - Think: Many mangoes hang on one tree. If one of them gets ripe first, what could happen to the mangoes close by?
 ### e2 · What Makes a Leaf Turn Yellow? Darkness, or a ripe banana? (36 min, 6 days)
-- **question:** Do leaves turn yellow faster in the dark? Does a ripe banana nearby make them turn yellow faster still?
-- **predict:** Before you start, guess. By day 6, which leaves will be yellowest: the ones in the light, the ones in the dark, or the ones in the dark with a ripe banana? Why do you think so?
-- **fair test:** All three bunches have the same kind of leaves, the same number of leaves, the same size glass and the same water. Both boxes are the same kind of box with a loose lid. Compare the dark box with the light shelf to see the effect of darkness. Compare the two dark boxes to see the effect of the banana.
-- **safety:** Do not eat the leaves from this test. Throw away any leaves that smell bad. Wash your hands afterwards. Keep the lids on, because a ripe banana in a box can attract fruit flies. Do not tape the boxes airtight.
-- **record:** Fill in the table with the colour of each bunch on each day, using the colour scale. Take a photo of one leaf from each bunch on the last day, side by side.
-- **results table:** Day | A: in the light (colour 1 to 5) | B: dark box with a ripe banana | C: dark box with no banana | Notes: smell, softness
-- **schedule:** day 1: Guess. Make three bunches. Put bunch A on a bright shelf, bunch B with the banana in a dark box and bunch C in a dark box alone. (14 min); day 3: Take a quick look at all three and write the colours. (3 min); day 4: Look again. (3 min); day 5: Look again. (3 min); day 6: Look at the leaves for the last time. Say what you think, what you saw and why. (13 min)
+- **question:** Do picked leaves turn yellow sooner in the dark? And sooner still with a ripe banana beside them?
+- **predict:** Bunch A stands in the light. Bunch B is in a dark box with a ripe banana. Bunch C is in a dark box alone. Which leaves will be the yellowest on day 6, and which the greenest? Why?
+- **fair test:** Each bunch has five leaves of the same age, and they stand in the same kind of glass with the same amount of water, in the same room. The two boxes are the same. A and C are different only because of the light. B and C are different only because of the banana.
+- **safety:** Don't eat leaves that have been in the test. Throw slimy leaves away and wash your hands. Keep the lids on, because fruit flies like ripe bananas. Don't tape the boxes shut.
+- **record:** On each day, hold your colour scale beside a leaf and write the number: 1 is fresh green and 5 is yellow. At the end, put one leaf from each bunch in a row and draw them or take a photo.
+- **results table:** Day | A, in the light: colour from 1 to 5 | B, dark box with a banana: colour | C, dark box alone: colour | Limp, slimy, smelly? Write it here
+- **schedule:** day 1: Make your guess. Put bunch A in a bright place, bunch B in a dark box with the banana, and bunch C in a dark box alone. (14 min); day 3: Look at all three for a moment and write the colours. (3 min); day 4: Look again. (3 min); day 5: Look again. (3 min); day 6: Look for the last time. Compare one leaf from each bunch and say what you found out. (13 min)
 - **s1 (4 min)**  
-  *Parent does:* Show your child the leaves, the boxes and the banana. Ask for a guess and a reason. Write the guess in the table.  
-  *Parent says:* We have three bunches of leaves. One stays in the light. One goes in a dark box. One goes in a dark box with a ripe banana. Which will turn yellow first? Why do you think so?  
-  *Child mode:* There are three bunches of leaves. Which will turn yellow first? Why?
-  - Ask: Why might leaves turn yellow in the dark? (good: They cannot make food in the dark.; The leaf gives up when it is useless.; The dark makes them sad.)
-  - Note: Do not correct the guess. Any guess with a reason is a good start.
+  *Parent does:* 1. Help your child choose 15 leaves that look alike. 2. Put five in each of three glasses with 2 centimetres of water. 3. Mark the glasses A, B and C. 4. Ask for a guess and a reason.  
+  *Parent says:* One glass stays in the light. One goes into a dark box, and one goes into a dark box with a ripe banana. What will happen to the leaves?  
+  *Know this first:* Picked leaves are still alive for some days, if they have water. A scale is a row of steps with numbers. Yours goes from 1, fresh green, to 5, yellow, and with it everybody gives the same colour the same number.  
+  *Child mode:* We want to find out what makes leaves turn yellow. Choose 15 green leaves that look alike. Put 2 centimetres of water into each of three glasses, and five leaves into each glass. Mark them A, B and C. A will stay in the light. B goes into a dark box with a ripe banana, and C into a dark box alone. Which leaves will turn yellow first, do you think?
+  - Ask: What could a leaf be missing in the dark? (good: Light, to make food.; Nothing, leaves don't mind.; Warmth.)
+  - Note: Any guess with a reason is fine. Make the colour scale together now: five squares, from fresh green (1) to yellow (5).
 - **s2 (10 min)**  
-  *Parent does:* 1. Make three bunches of five leaves. 2. Stand each bunch in a glass with 2 centimetres of water. 3. Put bunch A on a bright shelf. 4. Put bunch B in a box with a ripe banana beside it. 5. Put bunch C in a second box alone. 6. Put on the lids.  
-  *Parent says:* Each box has a lid, but not a tight one. The banana sits beside the leaves, and does not touch them. Check that everything is the same, except for the banana and the light.  
-  *Child mode:* Make three bunches. Put one in the light. Put one in a box with a banana. Put one in a box alone.
-  - Note: Keep all three bunches in the same warm room. Keep the water at the same level. Use fresh leaves with no yellow patches. Who: one child does all three. With 2 to 4 children, each child looks after one bunch (and a fourth child can score all three). For a fair score, the child who did not set up a bunch gives its colour number. Look at the leaves at the same time each day, in the same light, with the colour scale held next to the leaf.
-  - Check: Why does box C have leaves but no banana? → **So we can tell the effect of the dark from the effect of the banana**
+  *Parent does:* 1. Stand glass A in a bright place, out of the hot sun. 2. Put glass B and the banana into one box. 3. Put glass C into the other box. 4. Put the lids on, but don't tape them. 5. Keep all three in the same room.  
+  *Parent says:* What is the same for all three? What is different?  
+  *Child mode:* Stand glass A in a bright place, but not in the hot sun. Put glass B into a box with the ripe banana beside it. Put glass C into the other box, alone. Put the lids on, but don't tape them, because the leaves need a little air. Keep all three in the same room.
+  - Note: The room should be equally warm for all three. If the water goes down, fill it up to the same height. With 2 to 4 children, each one looks after one glass, and somebody else gives the colour number, so that nobody helps their own bunch to win.
+  - Check: Why does box C have leaves and no banana? → **To see what the dark does without a banana**
 - **s3 (9 min)**  
-  *Parent does:* Each day for days 3, 4 and 5: 1. Open each box for less than a minute. 2. Match each bunch to the colour scale. 3. Smell the leaves. 4. Write down the numbers. 5. Close the boxes.  
-  *Parent says:* Quickly now. What colour is each bunch? Match each one to your scale. Which is the yellowest?  
-  *Child mode:* Take a quick look. Match each bunch to the colour scale. Write the numbers.
-  - Note: Palak and coriander often start to yellow after about three to five days in the dark, but this depends on the warmth. Cut leaves in water may also go limp or slimy before they turn yellow, especially in hot, humid weather. Score a slimy leaf as 5 and write 'slimy' in the notes. If all three still look the same on day 6, keep looking until day 8. If they still look the same, write that down: it is a real result.
-  - Wait: Check on days 3, 4 and 5, about 3 minutes each
+  *Parent does:* On days 3, 4 and 5: 1. Open each box for less than a minute. 2. Hold the colour scale beside a leaf and write the number. 3. Write down if the leaves are limp, slimy or smelly. 4. Close the boxes again.  
+  *Parent says:* Be quick, so that it stays dark in there. Which square is the closest?  
+  *Child mode:* On days 3, 4 and 5, open each box for less than a minute. Hold your colour scale beside the leaves. Which square looks most like them? Write the number, 1 for fresh green up to 5 for yellow. Look at glass A too. Then close the boxes.
+  - Note: Palak and coriander often begin to change after three to five days in the dark, and sooner in hot weather. Leaves can also get slimy, mostly when it's hot and damp. Slimy is not the same as yellow, so write it in the last column and give the colour its own number. If nothing has changed by day 6, go on until day 8.
+  - Wait: On days 3, 4 and 5, about 3 minutes each time
 - **s4 (8 min)**  
-  *Parent does:* On day 6, take a leaf from each bunch and lay them side by side. Match each to the colour scale. Take a photo of the three leaves side by side. Write the three colour numbers in a row.  
-  *Parent says:* Look at the three leaves. Which is greenest? Which is yellowest?  
-  *Child mode:* Lay one leaf from each bunch side by side. Which is yellowest?
-  - Ask: What do you think happened to the green in the yellow leaves? (good: It was taken apart.; The leaf stopped making green.; The plant took the useful parts back.)
-  - Note: The green is chlorophyll. When a leaf starts to age, the plant takes the chlorophyll apart and moves out the nitrogen. The yellow was in the leaf all along and shows once the green goes. A leaf cut from the plant cannot send the nitrogen anywhere, but the ageing still starts.
+  *Parent does:* 1. On day 6, take one leaf from each glass and put them in a row, A, B, C. 2. Give each a number with the colour scale. 3. Draw them, or take a photo.  
+  *Parent says:* Put them side by side on white paper. Can you see a difference?  
+  *Child mode:* Take one leaf from each glass and put them in a row on white paper, A, B and C. Use your colour scale for the last time. Which one is the yellowest and which one is the greenest? Draw them with your crayons, or take a photo.
+  - Ask: Where do you think the green went? (good: It faded, like a shirt.; The leaf used it up.; It went into the water.)
+  - Tried it? See why: In the dark a leaf can't make food, and the cells start to take the leaf apart. The green substance, chlorophyll, is broken down, and then you see the yellow that was there all the time. A ripe banana gives off a gas called ethylene, and in many leaves it makes this happen sooner.
+  - Note: Ask for your child's own explanation first. Then open 'See why' together.
 - **s5 (5 min)**  
-  *Parent does:* Ask your child to say or write three sentences. First, what I think. Second, what I saw. Third, why I think it happened.  
-  *Parent says:* What do you think makes a leaf turn yellow? What did you see? Why do you think it happened?  
-  *Child mode:* Say three things: what you think, what you saw, and why you think it happened.
-  - Note: A good answer sounds like this. What I think: darkness and a ripe banana both make leaves turn yellow sooner. What I saw: the leaves in the light stayed green. The dark leaves went pale. The dark leaves with the banana went yellow first. Why: in the dark a leaf cannot make food, so the plant takes the leaf apart. Ethylene from the banana speeds that up. If your result is different, say so.
-  - Think: Why might it be wise to store palak and coriander away from ripe bananas?
+  *Parent does:* Ask your child to say or write three sentences: what I thought before, what I saw, and why I think it happened.  
+  *Parent says:* What did you think before, what did you see, and why do you think it happened?  
+  *Child mode:* Say three things, or write them down. I thought that… I saw that… I think it happened because… Was it the dark, the banana, or both?
+  - Note: To know about the dark, compare A with C. To know about the banana, compare B with C. If B and C look the same, say so. Perhaps the banana wasn't ripe enough, or the box let all the gas out.
+  - Think: Where in your kitchen would you keep palak and coriander, and where would you keep bananas?
 ### e3 · Node or No Node? Where does a money plant grow new roots? (44 min, 15 days)
-- **question:** Where on a money plant stem do new roots grow? Does a leaf help the roots grow?
-- **predict:** Before you start, guess. Which cuttings will grow roots: the ones with a node and a leaf, the ones with a node and no leaf, or the ones with no node? Why do you think so?
-- **fair test:** All nine cuttings come from the same vine and are about the same length (cuttings A and B are about 8 centimetres; C is as long as the gap between two nodes allows, at least 4 centimetres, and you write its length down). All three jars have the same water, in the same bright place, out of hot sun. The only difference between the jars is whether the cuttings have a node and a leaf.
-- **safety:** A grown-up does the cutting with scissors. Money plant sap can irritate skin and is harmful if eaten, so wash your hands after touching the cut stems. Keep the jars away from pets and small children.
-- **record:** Fill in the table on each day. Draw or photograph one cutting from each jar on day 15 and mark where the roots are. Write the length in millimetres of the longest root on each cutting.
-- **results table:** Day | Jar A: node and leaf (roots, length in mm) | Jar B: node, no leaf | Jar C: no node | Notes: colour, smell
-- **schedule:** day 1: Guess. A grown-up cuts nine pieces. Set up three jars. (22 min); day 5: Look for roots and write what you see. (3 min); day 8: Look again. (3 min); day 11: Look again. (3 min); day 15: Measure the roots. Draw the jars. Say what you think, what you saw and why. (13 min)
+- **question:** Which part of a money plant stem can grow roots? And does a leaf help?
+- **predict:** You'll have pieces with a node and a leaf, pieces with a node and no leaf, and pieces with no node at all. Which ones will grow roots, and why?
+- **fair test:** All nine pieces come from the same vine, and the jars have the same water and stand in the same bright place. A and B are different only because of the leaf. C has no node. The C pieces may be a bit shorter, because there isn't always much stem between two nodes, so write down how long they are.
+- **safety:** A grown-up cuts the vine. The sap of a money plant can make skin itch, and the plant is poisonous to eat, for people and for cats and dogs. So wash your hands afterwards, and keep the jars away from small children and pets. Change the water every three days, because mosquitoes lay eggs in standing water.
+- **record:** On each day, write the length of the longest root in each jar in millimetres. Write 0 if there is no root. On the last day, draw one piece from each jar and show where the roots come out.
+- **results table:** Day | Jar A, node and leaf: roots, longest in millimetres | Jar B, node and no leaf | Jar C, no node | Soft, brown, smelly? Write it here
+- **schedule:** day 1: Make your guess. A grown-up cuts nine pieces, and you put them into three jars. (22 min); day 5: Look for roots and write down what you see. (3 min); day 8: Look again. (3 min); day 11: Look again. (3 min); day 15: Measure the roots, draw one piece from each jar, and say what you found out. (13 min)
 - **s1 (4 min)**  
-  *Parent does:* Show your child the vine. Point to a node, a small bump on the stem where a leaf joins, and to the small brown root stubs there. Ask for a guess and a reason. Write it in the table.  
-  *Parent says:* A node is a bump on the stem where a leaf joins. We will cut the vine into pieces and put them in water. Which will grow roots? Why do you think so?  
-  *Child mode:* Find a node on the vine and point to it.
-  - Ask: Where on the stem do you think the roots will come from? (good: From the node, where the leaf joins.; From the cut end.; From anywhere on the stem.)
-  - Note: Do not correct the guess. Note that a money plant already has small aerial roots at the nodes. That is a clue your child might notice.
+  *Parent does:* 1. Put the vine on the table. 2. Help your child find a node, the small bump where a leaf joins the stem. 3. Explain the three kinds of pieces and ask for a guess.  
+  *Parent says:* Run your finger along the stem. Can you feel the bumps? We'll cut pieces with a bump and pieces without one.  
+  *Know this first:* A cutting is a piece of a plant that is cut off to grow into a new plant. A node is the place on a stem where a leaf joins.  
+  *Child mode:* We want to find out which pieces of a money plant can grow roots. Run your finger along the stem. Can you feel a bump where each leaf joins? That bump is called a node. We'll cut three pieces with a node and a leaf, three with a node and no leaf, and three from the smooth part with no node. Which ones will grow roots in water?
+  - Ask: Where on the stem do you think roots could come from? (good: From the cut end.; From the bumps.; From anywhere under water.)
+  - Note: Any guess with a reason is fine. Some nodes have small brown stubs. Your child may notice them, so ask what they could be, and don't explain yet.
 - **s2 (12 min) · grown-up needed**  
-  *Parent does:* 1. A grown-up cuts nine pieces from the vine. 2. Cut three pieces that each have a node and one leaf. 3. Cut three that have a node, and take the leaf off at the stalk. 4. Cut three plain pieces between two nodes, with no node and no leaf. 5. Keep pieces A and B about 8 centimetres long, with the node near the bottom. Cut piece C from the stretch between two nodes, as long as the gap allows (at least 4 centimetres), and write down its length.  
-  *Parent says:* Each piece is about the same length. Some have a node and a leaf. Some have a node and no leaf. Some have no node at all. The piece with no node is the one to watch.  
-  *Child mode:* A grown-up cuts nine pieces. Make three of each kind. Keep them in groups.
-  - Note: Cut cleanly with sharp scissors. Money plant stems are often short between nodes, so a plain piece may be shorter than the others. That is fine, as long as you write its length down and keep it under the water. Look for the stretch of stem with no bump and no leaf stalk.
+  *Parent does:* 1. Cut three pieces of about 8 centimetres with one node and one leaf each. These are A. 2. Cut three more with one node, and take off the leaf at its stalk. These are B. 3. Cut three from the smooth stem between two nodes, at least 4 centimetres long. These are C. 4. In A and B the node should be near the bottom end.  
+  *Parent says:* These three have a node and a leaf. Can you check that the smooth ones have no bump at all?  
+  *Child mode:* A grown-up cuts nine pieces. Put them into three groups. A: a node and a leaf. B: a node, and the leaf taken off. C: a smooth piece with no node and no leaf. Check every piece in group C with your finger. Is there really no bump? Write down how long the pieces are.
+  - Note: Use sharp, clean scissors. Look for the longest gaps between nodes for group C. If they are short, that's all right, just write it down.
 - **s3 (6 min)**  
-  *Parent does:* 1. Put three cuttings into each jar. 2. Jar A holds the cuttings with a node and a leaf. Jar B holds the cuttings with a node and no leaf. Jar C holds the cuttings with no node. 3. Check that the node is under the water in A and B. 4. Label the jars. 5. Put them in a bright place out of hot sun.  
-  *Parent says:* Each jar holds one kind of cutting. The nodes in jars A and B go under the water. Put the jars in a bright place, but out of hot sun.  
-  *Child mode:* Put three cuttings in each jar. Nodes go under the water. Label the jars.
-  - Note: Change the water every three days, or top it up if it falls. Keep the water clean. A slimy jar should be washed and refilled. Who: one child sets up all three jars. With 2 to 4 children, each child owns a jar and measures its roots, and a different child writes the numbers down. Or each child can set up a full set of nine cuttings for a bigger sample.
-  - Check: Why do we use three cuttings of each kind and not just one? → **One cutting might fail by chance, and three give a fairer answer**
+  *Parent does:* 1. Put 5 centimetres of water into each jar and mark the jars A, B and C. 2. Put the three pieces of each group into their jar. 3. In A and B, check that the node is under the water and the leaf is above it. 4. Put the jars in a bright place, out of the hot sun.  
+  *Parent says:* Is the bump under the water? Good. And the leaf stays above.  
+  *Child mode:* Put 5 centimetres of water into each jar, and mark them A, B and C. Put the three pieces of each group into their jar. In jars A and B the node has to be under the water, and in A the leaves have to stay above it. Stand the jars in a bright place, but not in the hot sun.
+  - Note: Change the water every three days. That keeps it clean, and mosquitoes can't breed in it. With 2 to 4 children, each one looks after one jar, and another child measures.
+  - Check: Why do we use three pieces of each kind, and not just one? → **One piece could rot or grow by chance, and three tell us more**
 - **s4 (9 min)**  
-  *Parent does:* On days 5, 8 and 11: 1. Look at each cutting. 2. Look for white root tips, using the magnifying glass. 3. Measure any roots with a ruler. 4. Write what you find. 5. Top up the water.  
-  *Parent says:* Look closely at each node. Do you see any white tips? How long are they? Write down what you find.  
-  *Child mode:* Look at the cuttings. Find any roots. Measure them. Write them down.
-  - Note: Roots often appear at the nodes in about one to two weeks, and more slowly in cool winter weather, when it may take three weeks. Cuttings with a leaf are often a little quicker. The cuttings with no node usually grow nothing and may go soft at the cut. If nothing has rooted by day 11, give it up to ten more days and keep topping up the water.
-  - Wait: Check on days 5, 8 and 11, about 3 minutes each
+  *Parent does:* On days 5, 8 and 11: 1. Look at every piece through the glass or take it out carefully. 2. Look for small white tips. 3. Measure the longest root in each jar. 4. Write down the numbers.  
+  *Parent says:* Look all the way along, at the bump and at the cut end. Is there anything new?  
+  *Child mode:* On days 5, 8 and 11, look closely at every piece, all along the stem under the water. Do you see any small white tips? If you do, where do they come out? Measure the longest one in each jar and write the number in millimetres. If there are none, write 0.
+  - Note: Roots may take one to two weeks, and up to three weeks when it's cold. If there is nothing by day 15, give it ten more days. If a piece goes soft and brown, take it out and write it down.
+  - Wait: On days 5, 8 and 11, about 3 minutes each time
 - **s5 (8 min)**  
-  *Parent does:* On day 15, take out the cuttings from each jar. Measure the longest root on each. Write down the numbers. Draw one cutting from each jar and mark where the roots came from, or take a photo and point to the roots.  
-  *Parent says:* Look at the cuttings. Which jar has the longest roots? Which has none?  
-  *Child mode:* Measure the roots on each cutting. Draw one from each jar, or photograph it.
-  - Ask: Where did the roots grow? (good: At the nodes.; Not from the plain stem.; More roots came from the cutting with a leaf.)
-  - Note: Roots grow from the nodes, where the plant keeps cells that can become roots. A leaf makes food and a growth hormone called auxin, which flows to the cut end and helps roots start. So the cuttings with a leaf usually grow more roots, sooner.
+  *Parent does:* 1. On day 15, take the pieces out and put them on a plate in three groups. 2. Measure the longest root in each group. 3. Draw one piece from each group and show where the roots come out.  
+  *Parent says:* Put them in three rows. Where do the roots come out, if there are any?  
+  *Child mode:* Put the pieces on a plate in three groups, A, B and C. Measure the longest root in each group. Then draw one piece from each, with the node, the leaf and any roots in the right place. What do you notice?
+  - Ask: Does the place where the roots come out tell you anything? (good: They only come from the bump.; They didn't come from the cut end.; I thought they'd come from everywhere.)
+  - Tried it? See why: Roots come from the nodes, because there are cells there that can still turn into roots. In a smooth piece there are hardly any, so those pieces usually grow nothing and go soft. A leaf often helps, because it makes food, and also a plant hormone called auxin that goes down the stem and helps roots to start.
+  - Note: Ask your child to explain before you open 'See why'. The pieces that have roots can go into soil now.
 - **s6 (5 min)**  
-  *Parent does:* Ask your child to say or write three sentences. First, what I think. Second, what I saw. Third, why I think it happened.  
-  *Parent says:* What do you think about where roots grow? What did you see? Why do you think it happened?  
-  *Child mode:* Say three things: what you think, what you saw, and why you think it happened.
-  - Note: A good answer sounds like this. What I think: roots grow from nodes, and a leaf helps. What I saw: the cuttings with a node and a leaf grew the longest roots, the ones with a node and no leaf grew a few short roots, and the plain pieces grew none. Why: the node holds the cells that can turn into roots, and the leaf supplies food and a growth message. Each rooted cutting is a clone of the vine. The three cuttings in a jar are three separate new plants. Each one is an exact copy of the vine they came from. If the leafless cuttings rooted as well as the leaf ones, say so. That is a real finding and the explanation about the leaf may be only part of the story.
-  - Think: All three cuttings in jar A came from the same vine. Are they the same plant, or three plants?
+  *Parent does:* Ask your child to say or write three sentences: what I thought before, what I saw, and why I think it happened.  
+  *Parent says:* What did you think before, what did you see, and why do you think it happened?  
+  *Child mode:* Say three things, or write them down. I thought that… I saw that… I think it happened because… What would you tell a friend who wants to grow a money plant from a piece?
+  - Note: Perhaps jar B did as well as jar A. Then the leaf didn't matter much in your test, and that's a real result. A node can use the food stored in the stem for some time.
+  - Think: The three pieces in jar A all came from one vine. Are they one plant now, or three?
 ### e4 · Shelf, Window or Fridge? Where does a green tomato ripen? (37 min, 12 days)
-- **question:** Does a hard green tomato ripen best on a warm shelf, in a bright window or in the fridge? What happens to the fridge tomato when it comes out?
-- **predict:** Before you start, guess. After six days, which tomato will be reddest, and which will be greenest? Why do you think so? What will happen to the fridge tomato if you take it out?
-- **fair test:** All three tomatoes are the same kind, the same size and equally green. Each one sits in a paper bag, folded shut the same way. Only the place is different. You check at the same time each day.
-- **safety:** Do not eat a tomato that smells sour or looks rotten. Wash your hands after touching the tomatoes. Write 'science, do not eat' on the fridge bag, so nobody cooks it by mistake.
-- **record:** Fill in the table each time you check. Write the temperature of each place if you can. Take a photo of the three tomatoes on day 6 and again on day 12.
-- **results table:** Day | Warm shelf: colour 1 to 5 (1 is green, 5 is red) | Window: colour 1 to 5 | Fridge: colour 1 to 5 | Notes: softness, smell, marks
-- **schedule:** day 1: Guess. Put one tomato in a bag on a warm shelf, one in a bag on a bright windowsill and one in a bag in the fridge. (12 min); day 3: Check the colour and softness. (3 min); day 5: Check again. (3 min); day 6: Take the fridge tomato out and put it on the warm shelf. Compare. (6 min); day 9: Check again. (3 min); day 12: Check for the last time. Say what you think, what you saw and why. (10 min)
+- **question:** Where does a hard green tomato ripen soonest: on a warm shelf, in a sunny window or in the fridge? And what happens when the one from the fridge comes out?
+- **predict:** After six days, which tomato will be the reddest, and which the greenest? And when you take the cold one out of the fridge, will it still ripen? Say why you think so.
+- **fair test:** The three tomatoes are the same kind, the same size and equally green, and each one is in the same kind of paper bag. Only the place is different. Check all three at the same time of day.
+- **safety:** Write 'Science, don't eat' on the bag in the fridge, so nobody cooks the tomato. Don't taste raw green tomatoes. They can upset your stomach. Don't eat any that are rotten or smell bad. A grown-up does the cutting.
+- **record:** On each day, write a colour number for each tomato: 1 is green, 3 is orange and 5 is red. If you have a thermometer, write how warm each place is. On the last day, draw a line for each tomato that shows how the colour changed.
+- **results table:** Day | Shelf: colour from 1 to 5 | Window: colour from 1 to 5 | Fridge: colour from 1 to 5 | Soft, wrinkled, spots? Write it here
+- **schedule:** day 1: Make your guess. Put one tomato on a warm shelf, one in a bright window and one in the fridge, each in a paper bag. (12 min); day 3: Check colour and softness. (3 min); day 5: Check again. (3 min); day 6: Take the tomato out of the fridge and put it on the warm shelf. Compare all three. (6 min); day 9: Check again. (3 min); day 12: Check for the last time. A grown-up cuts the tomatoes open. Say what you found out. (10 min)
 - **s1 (4 min)**  
-  *Parent does:* Show your child the tomatoes and the three places. Ask for a guess and a reason. Write it in the table.  
-  *Parent says:* We will put three green tomatoes in three places. One goes on a warm shelf. One goes on a window. One goes in the fridge. Which will be red first? Why do you think so?  
-  *Child mode:* Look at the three tomatoes and the three places. Make a guess.
-  - Ask: Why do you think the fridge tomato will ripen slowly, or not at all? (good: It is too cold for it to change.; Cold stops things from working.; A fridge is dark.)
-  - Note: Do not correct the guess. Many children think the window will be best because of the sun. Write down their reason. Who: one child does everything. With 2 to 4 children, each child owns one place and one bag. All the children guess first, then each one checks and scores their own bag. The writer rotates.
+  *Parent does:* 1. Show your child the three tomatoes and the three places. 2. Put each tomato into a paper bag, fold the bag, and write Shelf, Window or Fridge on it. 3. Ask for a guess and a reason.  
+  *Parent says:* One on the shelf, one in the window, one in the fridge. Which one will be red first?  
+  *Know this first:* A colour scale gives each colour a number. Here 1 is green, 2 is pale yellow, 3 is orange, 4 is light red and 5 is red.  
+  *Child mode:* We want to find out where green tomatoes ripen best. Put each tomato into a separate paper bag and fold the top. Write Shelf on one bag, Window on the next, and Fridge on the last one. Which tomato do you think will be red first, and which will be the last? Why?
+  - Ask: What is different about the three places? (good: The fridge is cold.; The window is bright.; It's warm on the shelf.)
+  - Note: Many children say the window, because of the sun. That's a good reason, so write it down and let the tomatoes answer. With 2 to 4 children, each one looks after one place.
 - **s2 (8 min)**  
-  *Parent does:* 1. Put each tomato in its own paper bag. 2. Fold each bag shut. 3. Put one on the warm shelf, one in the bright window and one in the fridge. 4. Label the bags. 5. Write the temperature of each place, if you can.  
-  *Parent says:* Each tomato gets a bag. The bags are all the same. Only the place is different. Put one on the shelf, one in the window and one in the fridge.  
-  *Child mode:* Put each tomato in a bag. Put one on the shelf, one in the window and one in the fridge.
-  - Note: The window should be bright but not in hot sun for hours, which can bake the tomato. The fridge should be a normal one, not the freezer.
-  - Check: Why does each tomato sit in a paper bag of the same kind? → **So only the place is different**
+  *Parent does:* 1. Put the bags in their three places. 2. Write how warm each place is, or write warm, cool or cold. 3. Write 'Science, don't eat' on the bag in the fridge.  
+  *Parent says:* The bags are all the same. So what is different?  
+  *Child mode:* Put the first bag on a warm shelf, the second in a bright window, and the third in the fridge, not in the freezer. If you have a thermometer, write how warm each place is. Write 'Science, don't eat' on the fridge bag.
+  - Note: The window should be bright, but not so hot that the tomato cooks. In a paper bag it gets the warmth of the window and not much light.
+  - Check: Why is every tomato in the same kind of paper bag? → **So that only the place is different**
 - **s3 (6 min)**  
-  *Parent does:* On days 3 and 5 (and again on day 9): 1. Open each bag for a minute. 2. Match each tomato to the colour scale. 3. Press it gently. 4. Write down the colour and the softness. 5. Fold the bags shut.  
-  *Parent says:* Open each bag. What colour is each tomato? Is it soft? Write it down.  
-  *Child mode:* Check each tomato. Write its colour. Press it gently.
-  - Note: In a warm room (25 to 30 degrees) a mature green tomato typically starts to turn pink in about four to eight days. It is slower in a cool room. The window tomato may be a little quicker or slower, depending on the warmth. The fridge tomato usually stays green and firm. Do not promise a red tomato by day 6. If nothing has changed on any tomato, wait: the later checks will show it.
-  - Wait: Check on days 3 and 5, about 3 minutes each
+  *Parent does:* On days 3 and 5: 1. Open each bag for a minute. 2. Give each tomato a colour number. 3. Press it gently. 4. Write everything down. 5. Fold the bags and put them back.  
+  *Parent says:* Which number is it today? Has anything changed since last time?  
+  *Child mode:* On days 3 and 5, open each bag for a minute. Give each tomato a number: 1 for green, 2 for pale yellow, 3 for orange, 4 for light red, 5 for red. Press gently. Is it hard or a little soft? Write it down, fold the bags and put them back in the same places.
+  - Note: At 25 to 30 degrees a full-grown green tomato often begins to change after four to eight days, so maybe there's nothing to see on day 3. Be patient, and don't change the places.
+  - Wait: On days 3 and 5, and again on day 9, about 3 minutes each time
 - **s4 (6 min)**  
-  *Parent does:* On day 6: 1. Take the fridge tomato out of the fridge. 2. Put it on the warm shelf, in its bag. 3. Compare all three tomatoes. 4. Take a photo of them.  
-  *Parent says:* The fridge tomato has been cold for six days. Let's warm it up.  
-  *Child mode:* Take the fridge tomato out. Put it on the warm shelf. Compare all three.
-  - Ask: What do you think will happen to the fridge tomato now? (good: It will start to ripen slowly.; It will ripen as well as the others.; It might go soft and pale without turning red.)
-  - Note: A tomato that has been cold for days often ripens slowly and patchy after warming, and may stay pale or go mealy. Cold can damage fruit from warm places. That is why ripening fruit is best kept out of the fridge.
+  *Parent does:* On day 6: 1. Give all three a colour number. 2. Take the tomato out of the fridge and put the bag on the warm shelf. 3. Put all three in a row for a moment and take a photo.  
+  *Parent says:* Six days in the cold. What will happen now?  
+  *Child mode:* Six days are over. Give all three tomatoes a colour number. Now take the tomato out of the fridge and put the bag on the warm shelf. What do you think will happen to this one in the next six days?
+  - Ask: Will it catch up with the others? (good: Yes, because it's warm now.; No, the cold has hurt it.; It will, but slowly.)
+  - Note: Ask for a new guess, and write it down. On day 9, check all three again.
 - **s5 (5 min) · grown-up needed**  
-  *Parent does:* On day 12, check all three tomatoes for the last time. Match each to the colour scale. Write down your results. Cut the tomatoes open and look at the flesh.  
-  *Parent says:* Look at all three tomatoes. Which is reddest? Which is softest? How does the fridge tomato look inside?  
-  *Child mode:* Check all three tomatoes. Which is reddest? Cut one open.
-  - Note: Let a grown-up cut the tomatoes. Look at the colour and the feel of the flesh. A tomato damaged by cold can look watery or mealy inside.
+  *Parent does:* 1. On day 12, give each tomato a colour number. 2. Put them in a row. 3. A grown-up cuts them open. 4. Compare the colour and the flesh inside.  
+  *Parent says:* Is the one from the fridge different from the others inside?  
+  *Child mode:* Put all three tomatoes in a row and give them their last colour number. Then a grown-up cuts them open. Look inside. Is the flesh the same in all three? Draw your three lines, one for each tomato.
+  - Tried it? See why: The enzymes that ripen a tomato work slowly in the cold, so almost nothing happens in the fridge. And because tomatoes come from warm places, a long time in the cold can hurt their cells. Then they ripen slowly afterwards, or only in patches. Sun isn't needed at all. What counts is how warm it is.
+  - Note: A tomato that was cold for long can be pale, watery or grainy inside. If yours looks fine, write that down. Some kinds don't mind a few days of cold.
 - **s6 (5 min)**  
-  *Parent does:* Ask your child to say or write three sentences. First, what I think. Second, what I saw. Third, why I think it happened.  
-  *Parent says:* What do you think about where tomatoes ripen best? What did you see? Why do you think it happened?  
-  *Child mode:* Say three things: what you think, what you saw, and why you think it happened.
-  - Note: A good answer sounds like this. What I think: fruit ripen best in a warm place and not in the fridge. What I saw: the shelf tomato turned pink first, the window tomato was a little behind or ahead, and the fridge tomato stayed green. After warming, it ripened slowly or in patches. Your days and colours will differ. Why: ripening is chemistry, and chemistry runs slowly in the cold. A long spell in the cold can also damage a fruit from a warm place. A ripe fruit can go in the fridge to slow it down.
-  - Think: If you want to keep a ripe mango for another day, where would you put it?
+  *Parent does:* Ask your child to say or write three sentences: what I thought before, what I saw, and why I think it happened.  
+  *Parent says:* What did you think before, what did you see, and why do you think it happened?  
+  *Child mode:* Say three things, or write them down. I thought that… I saw that… I think it happened because… What does a tomato need more, warmth or sunlight?
+  - Note: If the window tomato was faster than the one on the shelf, check your temperatures. The window may simply have been warmer.
+  - Think: You have a mango who is just ripe, and you want to eat it in three days. Where would you keep it, and why?
 
 ## Activities
-### a1 · The Sleeping Pantry: which kitchen foods are a plant's savings? (33 min, 10 days)
-- **safety:** A grown-up cuts the tops and pushes in the toothpicks, which are sharp. Do not eat potatoes that have turned green or sprouted, because they can make you ill. Do not eat any of the foods from this activity after they have sat in water for days. If a food smells bad or grows fuzzy mould, throw it away, wash the saucer and write 'rotted' in the table. Wash your hands afterwards.
-- **record:** A table with six foods. For each one, write your guess, the day a shoot or root first showed, and the longest shoot on day 10. Take a photo of the three that grew the most.
-- **schedule:** day 1: Guess. A grown-up cuts the tops. Set out all six foods. (14 min); day 4: Look at the foods and measure any shoots. (3 min); day 7: Look again. (3 min); day 10: Measure the shoots. Draw them. Say what you think, what you saw and why. (13 min)
+### a1 · The Sleeping Pantry: which kitchen foods can start growing again? (33 min, 10 days)
+- **safety:** A grown-up cuts the carrot and the beetroot and pushes in the toothpicks, because they are sharp. Don't eat any of these foods after the activity. Potatoes that are green or have shoots hold a poison that makes you ill. Change the water every two days, so that it doesn't smell and no mosquitoes breed in it. If something gets mould, throw it away and wash your hands.
+- **record:** Make a table with six rows, one for each food. Write your guess, the first day you saw something grow, and the length of the longest shoot on day 10.
+- **schedule:** day 1: Make your guesses. A grown-up cuts the carrot and the beetroot. Put all six foods in water or on a damp cloth. (14 min); day 4: Look at each one, and measure anything new. (3 min); day 7: Look again. (3 min); day 10: Measure for the last time, draw what has grown, and say what you found out. (13 min)
 - **s1 (4 min)**  
-  *Parent does:* Show your child the six foods. Ask which parts of the plant they are and which ones will sprout. Write the guesses in the table.  
-  *Parent says:* Each of these foods is a store of food. A plant saved it for later. Which ones do you think will grow green shoots? Why do you think so?  
-  *Child mode:* Look at the six foods from the kitchen. Make a guess for each one.
-  - Ask: Which part of a plant do you think a carrot is, a root, a stem or a leaf? (good: A root.; A stem.; I am not sure.)
-  - Note: Do not correct the guess. A carrot and a beetroot are swollen roots. An onion is a bulb, made of thick leaf bases on a tiny stem. A potato is a swollen underground stem. A sweet potato is a swollen root, and ginger is a rhizome, a thick underground stem. Who: one child sets out all six. With 2 to 4 children, each child takes two or three foods and guesses for them, then they compare. The cost is small: all six foods are a few rupees at a kirana.
+  *Parent does:* 1. Put the six foods on the table. 2. Ask which part of a plant each one could be. 3. Ask which ones will grow, and write the guesses in the table.  
+  *Parent says:* Do any of these still look alive to you? Which ones could grow, if we give them only water?  
+  *Know this first:* A shoot is a new green part that grows up, with leaves. Roots are thin and mostly white, and grow down.  
+  *Child mode:* Look at the six foods: carrot, beetroot, onion, potato, sweet potato and ginger. Each one was part of a plant. We'll give them water and no soil at all. Which ones do you think will start to grow? Write yes or no for each one.
+  - Ask: Which part of the plant is each one, do you think? (good: The carrot is a root.; I think ginger is a root too.; The onion has layers like leaves.)
+  - Note: Don't correct the guesses. With 2 to 4 children, share out the foods.
 - **s2 (10 min) · grown-up needed**  
-  *Parent does:* 1. A grown-up cuts a 3 centimetre top from the carrot and the beetroot. 2. Stand each cut side down in a saucer with 1 centimetre of water. 3. Push toothpicks into the sides of the onion, the potato and the sweet potato. Rest each on the rim of a jar of water, with the bottom just in the water. 4. Lay the ginger on a damp cloth on a saucer. 5. Label them and put them on a bright shelf.  
-  *Parent says:* Each food sits in or on water. We are giving each of them water and warmth, and nothing else. No soil and no fertiliser.  
-  *Child mode:* A grown-up cuts the tops. Put each food on water. Label them all.
-  - Note: Change the water every two days, or top it up. Some potatoes, onions and ginger from shops are treated to stop them from sprouting, and a fresh potato may be asleep for weeks. That is why we choose a potato with eyes. Ginger is slow and may need two to four weeks, so do not be surprised if it does nothing in ten days. Carrot and beetroot tops that were cut off at the shop may sprout only weakly. If a food does not sprout, that is a result too. Write it down, and try another one if you wish.
-  - Check: These foods have no soil and no fertiliser. Where will a shoot get its food? → **From the food stored inside the carrot, onion or potato**
+  *Parent does:* 1. A grown-up cuts the tops of the carrot and the beetroot. 2. Stand them in a saucer, cut side down, in 1 centimetre of water. 3. A grown-up pushes three toothpicks into the sides of the onion, the potato and the sweet potato. 4. Rest each one on a jar, so that only the bottom is in the water. 5. Put the ginger on a damp cloth on a saucer. 6. Put everything in a bright place.  
+  *Parent says:* The toothpicks are legs, so the onion can sit on the jar. Only the bottom gets wet.  
+  *Child mode:* A grown-up cuts the tops of the carrot and the beetroot. Stand them in a saucer with the cut side down, in 1 centimetre of water. A grown-up pushes toothpicks into the sides of the onion, the potato and the sweet potato, so that they sit on top of a jar with only the bottom in the water. Lay the ginger on a damp cloth. Now put all six in a bright place.
+  - Note: Ginger is slow and can take two to four weeks. Some onions, potatoes and ginger from shops are treated so that they don't sprout. That's why a potato with buds already showing is best.
+  - Check: These foods have no soil, and water has no food in it. If a shoot grows, what is it built from? → **From food that was packed inside the carrot, onion or potato**
 - **s3 (6 min)**  
-  *Parent does:* On days 4 and 7: 1. Look at each food. 2. Measure any roots or shoots. 3. Write down what you find. 4. Top up the water.  
-  *Parent says:* Has anything changed? Look for white roots and green shoots. Measure them. Which one is growing fastest?  
-  *Child mode:* Look at each food. Measure any shoots. Write down what you find.
-  - Note: Onion usually grows roots in two or three days, and a green shoot soon after. Carrot and beetroot tops make leaves in a week. Sweet potato makes leafy shoots in one to two weeks.
-  - Wait: Check on days 4 and 7, about 3 minutes each
+  *Parent does:* On days 4 and 7: 1. Look at each food. 2. Measure new roots or shoots. 3. Write it down. 4. Change the water.  
+  *Parent says:* Is anything different since last time? Look above and below.  
+  *Child mode:* On days 4 and 7, look at each food from all sides. Is there anything new at the top or at the bottom? If there is, measure it and write it in your table. Then give them fresh water, and make the cloth wet again.
+  - Note: Some may do nothing at all. Write a 0 for those, because that's a result too.
+  - Wait: On days 4 and 7, about 3 minutes each time
 - **s4 (8 min)**  
-  *Parent does:* On day 10: 1. Measure the longest shoot on each food. 2. Line up the three that grew the most and take a photo. 3. Sort the foods into those that grew shoots and those that did not.  
-  *Parent says:* Which foods grew shoots? How long are they? Are the shoots green? How do they get their food?  
-  *Child mode:* Measure the longest shoot on each food. Line up the three that grew the most.
-  - Ask: The carrot top grew leaves. Will the carrot top grow a new carrot? (good: No, the top will just grow leaves.; It has no new root to store food.; The leaves live on the old carrot.)
-  - Note: The leaves are using the food stored in the carrot top. They cannot make a new carrot, because a carrot is a store, not a seed. The foods that did not sprout may have been treated, or been too old. Write that down.
+  *Parent does:* 1. On day 10, measure the longest shoot on each food. 2. Put the six in a row, from the longest shoot to none. 3. Press each one gently and feel if it has become softer. 4. Draw the row.  
+  *Parent says:* Which one grew the most? And feel the potato. Is it still as hard as before?  
+  *Child mode:* Measure the longest shoot on each food. Put all six in a row, from the longest shoot to none at all. Press the ones that grew. Are they still as hard as on the first day? Draw your row.
+  - Ask: Will the piece of carrot grow into a whole carrot again? (good: Yes, if we wait long enough.; No, only leaves are coming.; I'm not sure. We could plant one and see.)
+  - Tried it? See why: The shoots grew without soil, because there was food inside. Carrot, beetroot and sweet potato are thick roots, potato and ginger are thick stems, and an onion is made of thick leaves. The plant had packed the food away to start again after a dry or cold season. When the food is used up, the piece gets soft and wrinkled.
+  - Note: The carrot top won't make a new carrot. It only has the leaf end of the root, and the long part was cut off. But in soil the leaves may go on and even flower.
 - **s5 (5 min)**  
-  *Parent does:* Ask your child to say or write three sentences. First, what I think. Second, what I saw. Third, why I think it happened.  
-  *Parent says:* What do you think these foods are for? What did you see? Why do you think it happened?  
-  *Child mode:* Say three things: what you think, what you saw, and why you think it happened.
-  - Note: A good answer sounds like this. What I think: a carrot, an onion and a potato are food stores for the plant. What I saw: the shoots grew with just water, using the stored food. Why: in the good season the plant made more food than the plant needed, and saved it so it could restart in the next season. A carrot plant, left alone, spends the savings in the second year to flower and make seeds.
-  - Think: We eat these stores. What would a carrot plant do if we did not?
+  *Parent does:* Ask your child to say or write three sentences: what I thought before, what I saw, and why I think it happened.  
+  *Parent says:* What did you think before, what did you see, and why do you think it happened?  
+  *Child mode:* Say three things, or write them down. I thought that… I saw that… I think it happened because… Were any of your six guesses wrong?
+  - Note: If one food did nothing, talk about why: too old, treated in the shop, or just slow like ginger. You can leave it for two more weeks and see.
+  - Think: When we eat a carrot, we eat food that the plant had saved. What would the carrot plant have done with it?
 ### a2 · Spore Print: the dust under a fern leaf (22 min, 2 days)
-- **safety:** Ask the owner before you cut a frond. Do not blow on the spores or breathe them in. Wash your hands afterwards.
-- **record:** Draw the underside of the frond with its rows of dots, and the print the frond left on the paper, or photograph them. Write what the dust looks like.
+- **safety:** Ask the owner before you cut a fern leaf, and take only one. Don't blow on the dust or breathe it in, because it can make you cough. Wash your hands afterwards.
+- **record:** Draw the underside of the leaf with the rows of dots. Then draw the print on the paper, or keep the paper.
 - **schedule:** day 1: Guess. Find a frond with brown dots. Lay it dots-down on white paper under a bowl. (11 min); day 2: Lift the frond. Look at the print and the dots. (11 min)
 - **s1 (5 min)**  
-  *Parent does:* Show your child a fern. Ask what the plant does instead of making flowers and seeds. Write down the guess.  
-  *Parent says:* A fern never makes flowers or seeds. Yet new ferns appear. We will look for how.  
-  *Child mode:* Look at the fern. Do you see any flowers or seeds?
-  - Ask: How do you think a fern makes new ferns? (good: Maybe with seeds too small to see.; From pieces of the plant.; From dust under the leaves.)
-  - Note: Do not correct the guess. For hundreds of years, people believed that ferns had invisible seeds. Your child may guess something close to this.
+  *Parent does:* 1. Find a fern with your child. 2. Look for flowers, fruit or seeds. 3. Turn some leaves over and look for brown dots in rows.  
+  *Parent says:* This plant has never had a flower. So where do young ferns come from?  
+  *Know this first:* The leaf of a fern is called a frond. Most fronds are divided into many small leaflets.  
+  *Child mode:* Look at a fern from all sides. Can you find a flower, a fruit or a seed? Now turn some of the leaves over. Do you see small brown dots in rows? What do you think they are?
+  - Ask: How could a fern have young without flowers? (good: From seeds that are too small to see.; A piece breaks off and grows.; Something comes out of the dots.)
+  - Note: For hundreds of years people thought that ferns must have invisible seeds, so a strange guess is in good company. Brown dots in neat rows belong to the fern. White or sticky bumps in no order are usually insects.
 - **s2 (6 min) · grown-up needed**  
-  *Parent does:* 1. Find a frond with brown dots on the back. 2. A grown-up cuts it off with scissors. 3. Lay it dots-down on white paper. 4. Cover it with a bowl. 5. Leave it overnight, away from drafts.  
-  *Parent says:* These brown dots are spore cases. When they are ripe, they let go of a fine dust. We will catch the dust on paper.  
-  *Child mode:* A grown-up cuts a frond with dots on the back. Lay it dots-down on white paper. Cover it with a bowl.
-  - Note: The dots must be dark brown or black to be ripe. Pale green dots are not ripe yet. Not every fern has dots on every frond. Some, such as many ferns in pots, make dots only when they are mature. If you find no dots, try another fern.
+  *Parent does:* 1. A grown-up cuts off one leaf with dark brown dots. 2. Lay it on white paper, dots down. 3. Put a bowl over it. 4. Leave it overnight where nobody moves it.  
+  *Parent says:* Dots down, and the bowl on top so that no wind gets in. Tomorrow we'll see if anything has come out.  
+  *Child mode:* A grown-up cuts off one leaf with dark brown dots. Lay it on white paper with the dots facing down. Cover it with a bowl, so that no wind can get in. Leave it there until tomorrow, and don't move it.
+  - Note: The dots should be dark brown. Pale green ones are not ripe, and pale, torn, empty ones have already opened. A dry room helps.
 - **s3 (6 min)**  
-  *Parent does:* The next day: 1. Lift the bowl and the frond carefully. 2. Look at the dust on the paper. 3. Look at it with a magnifying glass. 4. Ask your child what the dust looks like.  
-  *Parent says:* The paper has a pattern. What do you see? What colour is the dust? Does it look like seeds? Look closely.  
-  *Child mode:* Lift the frond. Look at the dust on the paper. Say what it looks like.
-  - Note: The dust is a very fine powder, orange-brown or dark brown, in the shape of the frond. It is made of millions of spores. Each is much smaller than a seed. Do not blow on it, and wash your hands. If the paper stays clean after a day, the dots were not ripe. Leave the frond one more day, or try a darker-dotted frond. A pale or tiny print is normal. A print is not guaranteed, so also draw the dots you saw. Who: one frond serves 1 to 4 children, who take turns lifting it and each draw the print. If you find two fronds, two children can each make a print and compare.
-  - Check: The dust on the paper is a fern's spores. How are spores different from seeds? → **A spore is a single tiny cell, with no store of food**
+  *Parent does:* 1. Take the bowl away. 2. Lift the leaf straight up. 3. Look at the paper, also with the magnifying glass. 4. If the paper is clean, put the leaf back for one more day.  
+  *Parent says:* Lift it straight up, slowly. Is there anything on the paper?  
+  *Child mode:* Take the bowl away and lift the leaf straight up, slowly. Is there anything on the paper? What shape does it have, and which colour? Look at it through the magnifying glass, but don't blow on it.
+  - Tried it? See why: Each brown dot is a bunch of tiny cases. When they dry, they snap open and throw out the spores, and under the bowl the spores fall straight down. So they lie in the same pattern as the dots. There can be many thousands of spores on your paper.
+  - Note: You may find a fine brown powder in lines. If there's nothing, the dots were too young or too old, and another leaf may work. With several children, let each one draw it.
+  - Check: The dust is made of spores. How is a spore different from a seed? → **A spore is one single cell, with no baby plant inside**
   - Wait: Leave overnight
 - **s4 (5 min)**  
-  *Parent does:* If you like, sprinkle a little of the dust onto damp soil in a clear tub. Close the lid. Put it in a bright place, not in direct sun. Look every week.  
-  *Parent says:* A spore that lands on damp soil may grow into a tiny green heart. It may take a month or more. Let's try. Look every week.  
-  *Child mode:* Sprinkle some spores on damp soil. Close the lid. Look each week.
-  - Note: This step is optional, and it is not certain to work. If it works, you will see a green film on the soil in three to six weeks. Under a magnifying glass, you may find tiny heart-shaped plants. In these, the sperm swim to the egg through a film of water, which is why ferns need damp places.
-  - Think: A fern spore lands on damp soil and grows into a tiny heart-shaped plant. Why do ferns live in damp places?
-  - Wait: Look every week for 4 to 8 weeks
-### a3 · Read a Tree's Diary: ring widths and dry years (25 min)
-- **safety:** Handle a real log with care because it can give splinters. A grown-up at a carpenter's or tree-cutting site does any cutting. Do not saw it yourself.
-- **record:** Draw the rings of tree A on paper using 5 millimetres of paper for each millimetre of ring, so the widest 6 millimetre ring is a 30 millimetre bar. Mark the narrow rings. Write the two driest years. Write the year the log's last ring was formed.
+  *Parent does:* 1. Put 2 centimetres of damp soil into a clear box. 2. Tap a little of the dust over it. 3. Close the lid. 4. Put it in a bright place without direct sun. 5. Look once a week.  
+  *Parent says:* This needs a lot of patience, and it may not work. Shall we try?  
+  *Child mode:* If you want to go on, put 2 centimetres of damp soil into a clear box and tap a little of the dust over it. Close the lid and put the box in a bright place, but not in the sun. Look once a week, for 4 to 8 weeks. What comes up first?
+  - Tried it? See why: If it works, you don't see a fern at first. You see tiny flat green hearts, only a few millimetres wide. Eggs and sperm are made on them, and the sperm swim through water to the eggs. Only after that do baby ferns come up. So damp soil is needed from start to end.
+  - Note: It doesn't always work, because mould often comes first. It helps if a grown-up pours boiling water over the soil and lets it cool before the spores go on. If you see a green film after some weeks, look with the magnifying glass.
+  - Think: What would happen to the spores if the soil dried out?
+  - Wait: Look once a week for 4 to 8 weeks
+### a3 · Read a Tree's Rings: find the dry years (25 min)
+- **safety:** A real log can have splinters, so touch it carefully. Don't saw anything yourself.
+- **record:** Draw tree A as a strip of paper, with 5 millimetres of paper for every millimetre of ring. Mark the narrow rings. Write down the two driest years, and the year of the log's last ring.
 - **s1 (5 min)**  
-  *Parent does:* If you have a real log or branch, show it. Count the rings and ask what each ring might mean. Otherwise, show a photo of a cut tree stump and ask the same.  
-  *Parent says:* This is a slice of a tree. Do you see the rings? What do you think each ring means? Why do some rings look wider than others?  
-  *Child mode:* Look at the rings. What does each ring mean? Why are some wider?
-  - Ask: Why might one ring be wider than the next? (good: The tree grew more that year.; There was more rain.; It was a good year.)
-  - Note: Do not correct the guess. In a place with a wet season and a dry season, a tree grows more in the wet season and less in the dry season. One pale and dark pair is usually one year. A wide ring marks a year with good rain.
+  *Parent does:* 1. Look at a log, a chopping board or the picture. 2. Show your child the middle and the bark. 3. Ask why some rings are wide and some narrow.  
+  *Parent says:* This is the middle of the tree and this is the bark. Count the rings with your finger. Are they all the same?  
+  *Know this first:* A tree gets thicker every year by adding new wood just under the bark. Where there is one good season a year, the tree adds one ring a year.  
+  *Child mode:* Look at the rings in a piece of wood, or in the picture. Put your finger on the middle. That's the oldest wood. Now move to the bark and count the dark lines. Are all the rings equally wide? Why could some be wider than others?
+  - Ask: Why might one ring be wider than the next one? (good: The tree ate more that year.; There was more rain.; It was a longer year.)
+  - Note: Any idea is fine here. Your child can check it in the next steps.
 - **s2 (8 min)**  
-  *Parent does:* 1. These are made-up ring widths for practice. Tree A has these ring widths in millimetres, for 2012 to 2023. They are 4, 5, 3, 6, 1, 4, 5, 5, 2, 6, 4 and 5. 2. Draw them side by side as bars on a strip of paper, with 5 millimetres of paper for each millimetre of ring. 3. Label each bar with its year. 4. Circle the two narrowest.  
-  *Parent says:* Each number is the width of one ring. Draw a bar of that width for each year. Label them. Which two years are the narrowest?  
-  *Child mode:* Draw tree A's rings from the numbers. Circle the two narrowest rings.
-  - Note: The widths for tree A, from 2012 to 2023, are 4, 5, 3, 6, 1, 4, 5, 5, 2, 6, 4 and 5. The two narrowest are 2016 with 1 millimetre and 2020 with 2 millimetres. These were the driest years.
+  *Parent does:* 1. Take a strip of paper 28 centimetres long. 2. Draw tree A's twelve rings side by side as boxes, from 2012 to 2023. 3. Use 5 millimetres of paper for 1 millimetre of ring. So a ring of 4 millimetres gets 20 millimetres of paper. 4. Write the year in each box. 5. Mark the two narrowest.  
+  *Parent says:* The first ring is 4 millimetres wide, and we draw everything 5 times as big. How long is the first box?  
+  *Child mode:* Here are the ring widths of tree A in millimetres, from 2012 to 2023: 4, 5, 3, 6, 1, 4, 5, 5, 2, 6, 4, 5. Draw them as boxes side by side on a long strip of paper, five times as big as they are, so that you can see them well. A ring of 4 millimetres gets a box 20 millimetres long. Write the year in each box. Which two boxes are the narrowest?
+  - Tried it? See why: A narrow ring means the tree had a hard year and could hardly grow. Most often that was a year with little rain. So tree A probably had two dry years, in the years of the two narrowest boxes.
+  - Note: These numbers are made up for practice. All twelve boxes together are 250 millimetres long, so 28 centimetres of paper is enough. The two narrowest are 2016 (1 millimetre) and 2020 (2 millimetres).
 - **s3 (7 min)**  
-  *Parent does:* 1. Tree B was planted in 2016. Its ring widths for 2016 to 2023 are 1, 3, 4, 4, 1, 5, 3, 4. 2. Write tree B's numbers under the matching years on tree A's strip. 3. Compare the two trees. 4. Which years are narrow in both?  
-  *Parent says:* Tree B is a different tree in the same place. Does it have narrow rings in the same years as tree A? What does that tell you about those years?  
-  *Child mode:* Write tree B's numbers under the matching years on tree A's strip.
-  - Note: Tree B's ring for 2016 is 1 and for 2020 is 1. They match tree A's two narrow years. This agreement is how scientists tell that the weather was the cause.
-  - Check: Two trees in the same region both have a narrow ring in the same year. What is the best explanation? → **The weather that year was poor for all trees, such as a drought**
+  *Parent does:* 1. Tree B began to grow in 2016, in the same place. Its rings from 2016 to 2023 are 1, 3, 4, 4, 1, 5, 3, 4. 2. Write these numbers under the right years on the strip of tree A. 3. Compare.  
+  *Parent says:* Is a year that was bad for tree A also bad for tree B?  
+  *Child mode:* Tree B grew in the same place and began in 2016. The ring widths from 2016 to 2023 are 1, 3, 4, 4, 1, 5, 3, 4. Write each number under the right year on your strip. Which years are narrow in both trees? What could be the reason?
+  - Note: Let your child find 2016 on the strip first, and start writing there. Tree B's narrow rings are 2016 and 2020, the same as tree A's.
+  - Check: Two trees in the same place have a narrow ring in the same year. What is the best explanation? → **It was a hard year for all the trees there, perhaps with very little rain**
 - **s4 (5 min)**  
-  *Parent does:* 1. A log has these ring widths, from its oldest ring to its newest: 1, 4, 5, 5, 2, 6. 2. Draw these on a separate paper strip at the same scale. Slide this strip alongside tree A until the pattern matches. 3. Find the year of the log's newest ring.  
-  *Parent says:* This log has six rings. The pattern is narrow, medium, wide, wide, narrow, very wide. Can you find where this pattern fits tree A? What year does the last ring belong to?  
-  *Child mode:* Slide the log's strip along tree A. Find where the pattern fits.
-  - Note: The pattern 1, 4, 5, 5, 2, 6 matches tree A in the years 2016, 2017, 2018, 2019, 2020 and 2021. So the log's last ring was 2021, and the log was cut in 2021 or soon after. Scientists match old beams in the same way, which is called cross-dating. Who: one child can do everything. With 2 to 4 children, one draws tree A, one draws tree B, one draws the log strip and slides it, and one checks the match. These ring numbers are made up for practice. Real trees in India, especially in the tropics, often show less clear rings.
-  - Think: If the log's rings fitted tree A's rings from 2016 to 2021, in what year was the log most likely cut?
+  *Parent does:* 1. The log has six rings. From the middle to the bark they are 1, 4, 5, 5, 2, 6. 2. Draw them on a second strip, again 5 times as big. 3. Slide the strip along tree A until all six boxes fit. 4. Read the year above the last box.  
+  *Parent says:* Slide it slowly. One box fitting is not enough. All six have to fit.  
+  *Child mode:* Nobody knows when this old log was cut. The log has six rings, and from the middle to the bark they are 1, 4, 5, 5, 2 and 6 millimetres wide. Draw them on another strip, again five times as big. Now slide this strip along tree A until all six boxes fit exactly. Which year is above the last box?
+  - Tried it? See why: The last ring, next to the bark, is the last one the tree made while alive. So its year tells you when the tree was cut.
+  - Note: The log fits the years 2016 to 2021. So the last ring is from 2021, and the tree was cut in that year or soon after. Scientists date old beams in temples and houses in this way.
+  - Think: Two boxes of the same size would fit in many places. Why is it safer to match six?
 ### a4 · The Lifespan Tape: plants on a very long strip of paper (25 min)
-- **safety:** Do not leave the strip across a doorway or stairs where someone may trip. Chalk marks wash off with water.
-- **record:** Write a table with the plants, their lifespans in years and their length on the tape in millimetres. Photograph or draw the strip.
+- **safety:** Don't leave the strip where somebody may slip on it. If you draw on the floor, use chalk and wipe it off later.
+- **record:** Make a table with three columns: the plant, how many years, and how long the line is.
 - **s1 (3 min)**  
-  *Parent does:* Show your child the list of plants. Ask which will be the longest on the strip and which the shortest. Write the guesses.  
-  *Parent says:* We will make a strip where one millimetre is one year. We will mark how long each plant lives.  
-  *Child mode:* Look at the list of plants. Point to the one you think will be longest on the strip.
-  - Ask: How long do you think the moong plant's strip will be? (good: A tiny dot.; A few centimetres.; As long as my finger.)
-  - Note: Do not correct the guess. Most children guess far too long for a moong plant. The answer, about 3 months, is a quarter of one millimetre.
+  *Parent does:* 1. Read the list of plants to your child. 2. Explain the scale: 1 millimetre is 1 year. 3. Show 1 millimetre on a ruler. 4. Ask for a guess.  
+  *Parent says:* One of these tiny gaps on the ruler is a whole year. How long is your line, then?  
+  *Know this first:* A scale lets us draw something big in a small space. We decide what one small step stands for. Here 1 millimetre stands for 1 year, because then the oldest tree still fits into a room.  
+  *Child mode:* Look at a ruler. The smallest gap is 1 millimetre. On our strip, 1 millimetre stands for 1 whole year. So a child of 9 gets a line of 9 millimetres. The plants are moong, papaya, coconut palm, mango tree, the Great Banyan, a very old peepal and a bristlecone pine. Which line will be the longest, and how long do you think it will be? Show with your arms.
+  - Ask: How long do you think the moong line will be? (good: As long as my finger.; A tiny bit.; Like a pencil.)
+  - Note: Write the guesses down, and compare them at the end.
 - **s2 (12 min)**  
-  *Parent does:* 1. Tape sheets into a strip about 5 metres long. 2. Mark a 'start' line. 3. Measure and mark each plant: moong 0.25 millimetres, which is a dot. Papaya 4 millimetres. Coconut palm 70 millimetres. Mango tree 100 millimetres. Great Banyan 250 millimetres. Peepal 2,300 millimetres. Bristlecone pine 4,800 millimetres. 4. Write the plant's name at each mark.  
-  *Parent says:* One millimetre is one year. A moong plant lives about three months. That is a quarter of a millimetre, less than the tip of a pencil. A bristlecone pine is 4,800 millimetres. How many metres is that?  
-  *Child mode:* Make a strip. One millimetre is one year. Mark each plant at the right length.
-  - Note: 4,800 millimetres is 480 centimetres, which is 4 metres and 80 centimetres. The peepal's 2,300 millimetres is 2 metres 30 centimetres. The numbers for the trees are reported and rounded. A coconut palm is given a lifespan of about 70 years, and the Great Banyan is said to be about 250 years old. A moong plant, at about 3 months, is a quarter of a millimetre, which is a speck of a dot. Who: one child can do it alone, but it is faster with 2 to 4: one measures with the tailor's tape, one marks, one writes the names, one checks the numbers. A metre stick or tailor's tape saves a lot of time. For a quick version, use chalk on the floor and skip the taping. All the tree ages here are reported or about, not exact.
-  - Check: On the tape, a mango tree that lives 100 years is 100 millimetres long. How many centimetres is that? → **10 centimetres**
+  *Parent does:* 1. Tape paper together to a strip about 5 metres long, or draw a line on the floor with chalk. 2. Mark the start. 3. From the start, measure and mark: moong a dot, papaya 4 millimetres, coconut palm 70 millimetres, mango tree 100 millimetres, Great Banyan 250 millimetres, the peepal Sri Maha Bodhi 2,300 millimetres, bristlecone pine 4,800 millimetres. 4. Write the name at each mark.  
+  *Parent says:* Always measure from the start. The mango lives for about 100 years, so where do we put the mark?  
+  *Child mode:* Make a strip about 5 metres long, or draw a line on the floor with chalk. Mark the start with a 0. Now measure each life from the 0. Moong, 3 months: only a dot. Papaya, 4 years: 4 millimetres. Coconut palm, 70 years. Mango tree, 100 years. Great Banyan, 250 years. The peepal Sri Maha Bodhi, 2,300 years. Bristlecone pine, 4,800 years. Write each name at its mark.
+  - Note: 2,300 millimetres are 2 metres and 30 centimetres, and 4,800 millimetres are 4 metres and 80 centimetres. Papaya, palm and mango are usual ages, and some live longer. The peepal's age comes from old writings, and the pine's from counting rings. With 2 to 4 children, one measures, one marks and one writes the names.
+  - Check: The mango line is 100 millimetres long. How many centimetres is that? → **10 centimetres**
 - **s3 (6 min)**  
-  *Parent does:* Walk along the strip together. Stop at each plant. Ask what surprised your child.  
-  *Parent says:* Walk along the strip. Which plant is so short that you can hardly see it? Which plant is the longest? A moong plant lives a quarter of a year. How many moong lifetimes would fit in one year?  
-  *Child mode:* Walk along the strip with your grown-up. Stop at each plant.
-  - Ask: Which plants are tiny on the strip, and which is very long? What does that show about how long plants live? (good: The moong is a tiny dot.; The bristlecone pine is so long.; Most plants are very short compared with the pine.)
+  *Parent does:* 1. Put a finger on the 0 and walk to the pine. 2. Stop at each name. 3. Mark your child's age and your own.  
+  *Parent says:* Where are you on this strip? And where is Nani?  
+  *Child mode:* Start at the 0 and walk along the strip to the last name. Stop at each plant. Then mark your own age, and the age of the oldest person you know. Who is close to you on the strip, and who is very far away?
+  - Ask: What surprised you? (good: I'm older than the moong and the papaya.; The pine is so far away.; The mango is so near the start.)
+  - Note: 3 months is a quarter of a year, so the moong line is a quarter of a millimetre. Four moong plants, one after the other, would fill one single millimetre.
 - **s4 (4 min)**  
-  *Parent does:* Ask your child to say or write three sentences. First, what I think. Second, what I saw. Third, why I think it happened.  
-  *Parent says:* What do you think about how long plants live? What did you see on the strip? Why do some plants live so much longer than others?  
-  *Child mode:* Say three things: what you think, what you saw, and why you think it happened.
-  - Note: A good answer sounds like this. What I think: plants live for very different lengths of time. What I saw: moong is a dot, a mango is 10 centimetres, and the pine is nearly 5 metres. Why: some plants put their effort into growing fast and making seeds quickly. Others put theirs into growing slowly and surviving for centuries.
-  - Think: On the strip, a moong plant is a dot and the pine is almost five metres long. What does that tell you about how different plants spend their lives?
+  *Parent does:* Ask your child to say or write three sentences: what I thought before, what I saw, and why I think it happened.  
+  *Parent says:* What did you think before, what did you see, and why do you think some plants live so much longer?  
+  *Child mode:* Say three things, or write them down. I thought that… I saw that… I think some plants live longer because…
+  - Tried it? See why: A moong plant uses nearly all the stored food for seeds and is finished in three months. A bristlecone pine puts a lot into hard, dense wood that insects and fungi can hardly eat, and grows very slowly. Both ways work, because there are still moong plants and pines today.
+  - Note: There's no single right answer to the last one.
+  - Think: Is it better to live long and grow slowly, or to live for a short time and make many seeds fast? What would a moong plant say, and what would a pine say?
 
 ## Projects
-### p1 · Pinch or Let Go: do marigolds flower longer if you pinch the old flowers? (75 min, 56 days)
-- **safety:** A grown-up makes the holes in the bottom of each pot or bucket, with a nail or a drill, because these are sharp. Wash your hands after touching soil and marigold plants. Marigold sap can irritate some people's skin, and children who react to chrysanthemum-family plants should wear gloves. Do not let water stand in saucers, because mosquitoes breed in it. Keep the pots away from the edge of a balcony.
-- **record:** A table with six rows, one for each plant, and a column for each week. Write the number of open flowers on each plant at each visit. At the end, add up the flowers for the Pinch group and for the Let Go group, and draw a line graph with a line for each group.
-- **schedule:** day 1: Guess. Plant six seedlings in six pots. Label three Pinch and three Let Go. (20 min); day 8: Count the open flowers on every plant. Pinch the old ones on the Pinch plants. (5 min); day 15: Count and pinch. (5 min); day 22: Count and pinch. (5 min); day 29: Count and pinch. (5 min); day 36: Count and pinch. (5 min); day 43: Count and pinch. (5 min); day 50: Count and pinch. (5 min); day 56: Count for the last time. Compare the groups. Draw the graph. Say what you think, what you saw and why. (20 min)
+### p1 · Pinch or Let Go: do marigolds flower longer if you pinch off the old flowers? (75 min, 56 days)
+- **safety:** A grown-up makes the holes in the pots, because nails and drills are sharp. Marigold sap can make some people's skin itch, so wash your hands, or wear gloves. Empty the saucers after watering, because mosquitoes lay eggs in standing water. Keep the pots away from the edge of a balcony.
+- **record:** Make a table with six rows, one for each plant, and one column for each week. Write the number of open flowers. At the end, add up the three Pinch plants and the three Let Go plants for each week, and draw two lines.
+- **schedule:** day 1: Make your guess. Plant six seedlings in six pots and mark them. (20 min); day 8: Count the open flowers on each plant. Then pinch the old ones off the three Pinch plants. (5 min); day 15: Count and pinch. (5 min); day 22: Count and pinch. (5 min); day 29: Count and pinch. (5 min); day 36: Count and pinch. (5 min); day 43: Count and pinch. (5 min); day 50: Count and pinch. (5 min); day 56: Count for the last time. Add up, draw the two lines, and say what you found out. (20 min)
 - **s1 (5 min)**  
-  *Parent does:* Show your child the seedlings. Explain that three plants will have their old flowers pinched off and three will not. Ask for a guess and a reason. Write it down.  
-  *Parent says:* Marigolds flower for a long time. We will pinch the old flowers off three plants. The other three keep their flowers to make seeds. After eight weeks, which group will have more flowers? Why do you think so?  
-  *Child mode:* Look at the six seedlings. Three will be pinched and three left alone.
-  - Ask: Why might pinching off old flowers make a plant flower longer? (good: The plant tries again to make seeds.; The plant has more energy for new flowers.; The plant does not waste food on seeds.)
-  - Note: Do not correct the guess. Any guess with a reason is a good start. Gardeners call pinching off old flowers deadheading. The best months to start are October to January. In peak summer heat or a heavy monsoon, seedlings struggle. Nurseries often sell marigolds already in bud, which gives flowers sooner.
+  *Parent does:* 1. Show your child the six seedlings. 2. Explain that three will have their old flowers pinched off and three will be left alone. 3. Ask for a guess and a reason.  
+  *Parent says:* Three plants lose their old flowers every week, and three keep them. Who will have more flowers in the end?  
+  *Know this first:* An open marigold is fresh and bright. An old one is brown and dry, and seeds are growing inside it.  
+  *Child mode:* Gardeners often pinch the old, dry flowers off a marigold. Does that change anything? You'll have six plants. From three of them you pinch off every old flower, and the other three are left alone. After eight weeks, which three will have more fresh flowers? Or will it be the same? Say why.
+  - Ask: Why might it make a difference? (good: The plant gets hurt, so fewer.; The old ones take up space.; I don't think it matters.)
+  - Note: Start between October and January if you can, because young marigolds have a hard time in great heat and heavy rain. Plants that already have buds are quicker.
 - **s2 (15 min)**  
-  *Parent does:* 1. Fill six pots with soil. 2. Plant one seedling in each pot, at the same depth as the seedling was before. 3. Water well. 4. Label three pots Pinch (P1, P2, P3) and three Let Go (L1, L2, L3). 5. Put all six pots side by side in the sun.  
-  *Parent says:* Plant all six the same way. Same soil, same sun, same water. Only the pinching will be different. Put the labels on the pots, not on the plants.  
-  *Child mode:* Plant six seedlings the same way. Label three Pinch and three Let Go. Put them in the sun.
-  - Note: Pick seedlings of the same size and health. Water every day or two, so the soil is damp but not soggy. Keep the pots where they get at least five hours of direct sun. Marigolds like heat.
-  - Check: Why do all six plants get the same soil, the same sun and the same water? → **So only the pinching is different**
+  *Parent does:* 1. Fill the six pots with the same soil. 2. Plant one seedling in each, with the soil as high on the stem as before. 3. Water them. 4. Mark three pots P1, P2, P3 for Pinch, and three L1, L2, L3 for Let Go. 5. Put all six next to each other in the sun.  
+  *Parent says:* The same soil, the same sun and the same water for all six.  
+  *Child mode:* Fill six pots with the same soil and plant one seedling in each. Water them. Write P1, P2 and P3 on three pots. P is for Pinch. Write L1, L2 and L3 on the other three. L is for Let Go. Put all six next to each other, where there is sun for at least five hours a day.
+  - Note: Water when the top of the soil feels dry. The soil should be damp and not soaked. Mix the groups on the shelf, P, L, P, L, so that one group doesn't get all the best sun.
+  - Check: Why do all six plants get the same soil, the same sun and the same water? → **So that only the pinching is different**
 - **s3 (35 min)**  
-  *Parent does:* Every week for seven weeks: 1. Count the open flowers on each plant. 2. Write the number. 3. On the Pinch plants, pinch off every faded or dry flower. 4. Leave the Let Go plants alone. 5. Water the plants.  
-  *Parent says:* Count the open flowers on each plant. Write down the numbers. Pinch off the faded flowers on the Pinch plants only. Leave the other three alone.  
-  *Child mode:* Count the open flowers on each plant. Pinch the old flowers on the Pinch plants only.
-  - Note: Count only the open, fresh flowers, not the buds or the dry ones. Expect no flowers in the first week or two, because the seedlings are small. If a plant dies, say so in your notes and carry on with the rest. Pinching means taking off the whole flower head just above the first leaf. Wash your hands afterwards. Who: one child can look after all six pots. With 2 to 4 children, one child looks after the Pinch pots and another the Let Go pots, and they swap and count each other's plants, so the counts are fair. Three plants in a group is a small sample: if there is no clear difference, say so.
-  - Wait: Every week for 7 weeks, about 5 minutes
+  *Parent does:* Once a week: 1. Count the open flowers on each plant and write the number. 2. On P1, P2 and P3, pinch off every old, dry flower with the small green part below it. 3. Don't pinch L1, L2 and L3. 4. Water all six.  
+  *Parent says:* First count, then pinch. And only the P plants.  
+  *Child mode:* Once a week, count the fresh, open flowers on each plant and write down the numbers. Don't count buds or dry flowers. Then pinch off all the old, dry flowers on P1, P2 and P3, together with the green part right below the petals. Leave L1, L2 and L3 as they are. Give all six water.
+  - Note: In the first week or two there may be no flowers. The green part must go too, because the seeds are in there. If a plant dies, write that down and go on with the others.
+  - Wait: Once a week for 7 weeks, about 5 minutes each time
 - **s4 (12 min)**  
-  *Parent does:* 1. At week eight, count the open flowers on each plant for the last time. 2. Add up the flowers for each group, week by week. 3. Draw a line graph with a line for each group, or write the totals side by side. 4. Collect the dry seed heads from the Let Go plants and open one.  
-  *Parent says:* Add up the flowers for each group. Which group had more? Look at the dry seed heads. What is inside?  
-  *Child mode:* Add up the flowers. Draw the graph. Open a dry seed head.
-  - Ask: What do you notice about the two groups? (good: The Pinch group has more flowers.; The Let Go plants have dry seed heads.; They look about the same.)
-  - Note: In most cases the Pinch plants flower for longer, and make more flowers, while the Let Go plants slow down once the seed heads are full. If your results are different, or the difference is small, say so. Three plants are a small sample, and plants differ. Dry seed heads from marigolds are packed with long thin black and tan seeds, and you can save them.
+  *Parent does:* 1. In week eight, count for the last time. 2. For each week, add up the three P plants and the three L plants. 3. Draw two lines, one for P and one for L. 4. Open a dry flower from an L plant and look inside.  
+  *Parent says:* Let's see what the two lines do. Do they go the same way?  
+  *Child mode:* Count for the last time. For each week, add up the flowers on the three P plants, and then on the three L plants. Draw two lines on squared paper, one for P and one for L. What do they look like? Then open a dry flower from one of the L plants. What's inside?
+  - Ask: What do you see in the two lines? (good: One goes up and the other goes down.; They are almost the same.; They were the same at first.)
+  - Tried it? See why: In the dry flower there are long thin seeds, black with a pale end. A plant needs a lot of food to make seeds, and growing seeds can also slow down new flowers. If the old flowers are pinched off, no seeds grow, and the plant can go on making flowers. That's why many gardeners do it.
+  - Note: Three plants in each group are not many, and one strong or weak plant can change everything. So if the lines are close together, say: we can't tell. Keep the seeds in a paper bag and plant them next season.
 - **s5 (8 min)**  
-  *Parent does:* Ask your child to say or write three sentences. First, what I think. Second, what I saw. Third, why I think it happened.  
-  *Parent says:* What do you think about pinching and flowers? What did you see? Why do you think it happened?  
-  *Child mode:* Say three things: what you think, what you saw, and why you think it happened.
-  - Note: A good answer sounds like this. What I think: pinching off old flowers makes marigolds flower for longer. What I saw: the Pinch plants had more flowers than the Let Go plants in the last weeks. Why: a flower that has made seeds tells the plant that the job is nearly done, and the plant spends food on the seeds. When we pinch, the plant tries again with new flowers. A plant that is allowed to make seeds slows down.
-  - Think: If a plant that is allowed to make seeds slows down, what does that tell you about why some plants die after seeding?
+  *Parent does:* Ask your child to say or write three sentences: what I thought before, what I saw, and why I think it happened.  
+  *Parent says:* What did you think before, what did you see, and why do you think it happened?  
+  *Child mode:* Say three things, or write them down. I thought that… I saw that… I think it happened because… Would you tell a gardener to pinch or to let go?
+  - Note: If your plants gave a different answer from what you expected, ask what else could have mattered: sun, water, insects, or one weak plant.
+  - Think: A plant with no old flowers makes no seeds. Is that good for the plant, or only for us?
 
 ## Challenges
-### c1 · Ripe on Time: have a mango ready for a family dinner (40 min)
-- **problem:** Your family is having a dinner in four days. You need one hard green mango to be soft and ripe on that day, no sooner and no later. Design the best way to ripen it, using only things from the kitchen.
-- **safety:** A grown-up cuts and checks the mangoes at the end. Wash the mangoes before eating. Do not give mango to anyone who is allergic to it. Mango sap can sting the skin. Do not eat any fruit that smells sour or looks rotten. Do not use carbide to ripen fruit. It is dangerous, and it is not allowed.
-- **your turn:** Now invent your own plan. Plan it, build it and press the mango each day. Did your mango get ripe on dinner day? What would you change?
-- **constraints:** Use one hard green mango for each design. All the mangoes must be the same kind and size.; Use only ripe bananas or other ripe fruit, paper bags or boxes, cloth, newspaper, uncooked rice and a plate. No heater, stove, carbide or sealed plastic bag.; Every design must be opened for fresh air at least once a day.; On the dinner day, press each mango. The one closest to a soft, ripe mango, but not too mushy, is the winner.
-- **general:** A paper bag with one ripe banana, opened once a day.; A cardboard box with a loose cloth lid and a ripe banana, opened once a day.; A basket of rice with the mango buried halfway and a cloth over the top.
-- **creative:** Two ripe bananas in a bag with the mango, to make the gas stronger.; A layer of newspaper around the mango inside a box, so the warmth and gas stay close.; A ripe apple instead of a banana, since an apple also gives off a lot of ethylene.
+### c1 · Ripe on Time: a mango ready for the family dinner (40 min)
+- **problem:** There's a family dinner in four days, and you want to give everybody a piece of a sweet, soft mango. But all your mangoes are hard and green. Plan the best way to have one ready on that day, not too early and not too late. You can only use things from the kitchen.
+- **safety:** A grown-up cuts the mangoes. Wash them before you eat them, because the sap can sting. Nobody who is allergic to mango should eat them. Don't eat fruit that smells sour or looks rotten. Never use carbide to ripen fruit. It can have poison in it, and it is not allowed.
+- **your turn:** Now make your own plan. What can you change so that there is more gas, more warmth, and still some fresh air?
+- **constraints:** One hard green mango for each plan. All the mangoes are the same kind and size.; You may use ripe bananas or other ripe fruit, paper bags, boxes, cloth, newspaper, uncooked rice and a plate.; You may not use an oven, a stove, a heater, carbide, or a plastic bag that is closed tightly.; Let fresh air into every plan at least once a day.; On day 4, press all the mangoes. The best plan is the one whose mango is soft and sweet, and not mushy.
+- **general:** A paper bag with one ripe banana, opened once a day.; A cardboard box with a ripe banana and a cloth on top.; A basket of rice with the mango pushed in halfway, and a cloth on top.
+- **creative:** Two ripe bananas in one bag, so that there is more gas.; A mango wrapped in newspaper beside a ripe apple, in the warmest corner of the kitchen.; Three mangoes together in one bag without any banana. Can they help each other?
 - **s1 (8 min)**  
-  *Parent does:* Read the problem together. Look at the usual designs and the creative ones. Ask your child to plan two or three ways, by laying out kitchen things or by telling you.  
-  *Parent says:* You have four days to ripen one mango. Think about what makes fruit ripen, and what you must avoid. Show me some ideas first.  
-  *Child mode:* Show two or three ways to ripen the mango in four days.
-  - Ask: What do you know about how fruit ripen? (good: A ripe fruit makes a gas.; Warmth helps.; The fruit also needs fresh air.)
-  - Note: Who: one child builds two or three designs and compares them. With 2 to 4 children, each child invents one design and owns one mango, and the whole group presses all the mangoes each day. Honest warning: a very hard, sour raw mango can need a week to soften, so four days may not be enough. A mango with a yellow tinge is more likely to be ripe in four days. If none is ready, that is a result. Say what you would change.
+  *Parent does:* 1. Read the problem and the rules together. 2. Ask your child for two or three different plans. 3. Put the things for each plan on the table.  
+  *Parent says:* What does a mango need to ripen? And what should we never do to them?  
+  *Child mode:* You need one soft, sweet mango in four days. What makes a mango ripen faster? Think about the gas, the warmth and the air. Make two or three different plans and put the things for each one on the table. What is different in each plan?
+  - Ask: What do you know already about ripening? (good: Ripe fruit give off a gas.; Warm is better than cold.; They need some air.)
+  - Note: With 2 to 4 children, each one makes a plan and looks after one mango. Very hard, sour mangoes can need a week, so choose some with a little yellow near the stalk. If none of them is ready in time, that's a result too.
 - **s2 (16 min)**  
-  *Parent does:* 1. Build your designs. 2. Put a mango in each. 3. Label each. 4. Every day, open each design for a minute and press the mango. 5. Write down the softness from 1 to 5.  
-  *Parent says:* Build your plan. Put the mango in. Each day open it up for fresh air. Press the mango. How soft is it?  
-  *Child mode:* Build your design. Open it every day. Press the mango.
-  - Note: Keep all the designs in the same warm room. Do not use plastic bags, which hold in water and can make fruit rot. Expect the open mango to be the slowest.
-  - Check: Why must every design be opened for fresh air once a day? → **Fruit breathe, and in a sealed space they spoil instead of ripening**
-  - Wait: Check each day for four days
+  *Parent does:* 1. Put one mango into each plan and give each plan a name. 2. Put them in the same room. 3. Every day, let fresh air in for a minute and press each mango. 4. Write a number from 1 to 5.  
+  *Parent says:* Only a gentle press, once a day. If we press too much, we make them soft ourselves.  
+  *Child mode:* Put one mango into each plan and give each plan a name. Every day, open them for a minute to let air in, press each mango gently, and write a number: 1 is hard as a stone, 3 gives a little, 5 is very soft. Is one of them too fast or too slow? You may change that plan, but write down what you changed.
+  - Note: If one is nearly ripe on day 2 or 3, ask how to slow the mango down. A cool place or the fridge works once the mango is ripe.
+  - Check: Why does every plan need fresh air once a day? → **The mangoes breathe, and without fresh air they go bad**
+  - Wait: Once a day for four days
 - **s3 (16 min) · grown-up needed**  
-  *Parent does:* On the dinner day: 1. Press each mango. 2. Rate the softness from 1 to 5. 3. Find the one closest to 4. 4. Cut the best mango open. 5. Write down what each design did.  
-  *Parent says:* Dinner day! Press each mango. Which is soft but not mushy? Which design worked best? Why?  
-  *Child mode:* Press each mango. Which is softest but not mushy? Which design won?
-  - Note: A rating of 4 is soft, with a good smell and yellow colour. A rating of 5 is very soft and starting to spoil. If none of the mangoes is ripe, say so, and say what you would change. Cut open only the best mangoes and eat them if they smell sweet. If your child has only two days, a good answer is to add a second ripe banana and use the warmest spot. The bag must still be opened once a day for fresh air.
-  - Think: If you had only two days instead of four, what would you change to make the mango ripen faster?
+  *Parent does:* 1. Press and smell each mango. 2. Give each one a last number. 3. A grown-up cuts the best one. 4. Talk about why that plan worked.  
+  *Parent says:* It's dinner day! Which mango would you give to your guests?  
+  *Child mode:* Press and smell all the mangoes and give each one a last number. 4 is just right: soft, but not mushy. Which plan was the best? A grown-up cuts that mango, and then everybody can taste. What would you change next time?
+  - Tried it? See why: Plans that keep the gas close, stay warm and get a little fresh air usually win. If you have less time, take more ripe fruit and the warmest corner. But you can't make a mango ripen in one night.
+  - Note: If two plans are equally good, ask which one was cheaper or easier. That is also part of a good plan.
+  - Think: What would you change if there were only two days left?
 ### c2 · Keep the Greens Green: store coriander for a week (40 min)
-- **problem:** A bunch of coriander goes yellow and slimy in the fridge within days. Design the best way to keep four bunches fresh and green for seven days.
-- **safety:** Do not eat coriander that has turned slimy or smells bad. Wash your hands afterwards. Wash coriander well before you eat any.
-- **your turn:** Now invent your own way to store coriander. Plan it, set it up and rate it on day 7. Which design kept the coriander greenest? Why do you think it worked?
-- **constraints:** Use bunches of coriander of the same kind, size and freshness.; Use only things from the kitchen: boxes, jars, bags, cloth, paper towels, water.; No freezer, and no store-bought chemicals.; On day 7, rate each bunch from 1 for fresh green to 5 for yellow or slimy, and count the yellow or slimy leaves out of 10 leaves taken at random.
-- **general:** Stand the stems in a jar of water and cover the leaves loosely with a bag.; Wrap the bunch in a damp paper towel and put it in a box with a loose lid.; Keep the bunch away from ripe fruit such as bananas and mangoes.
-- **creative:** Wrap the bunch in a dry cloth, and put it in a jar of water, in the fridge.; Trim the stems fresh every two days, and take away any yellow leaves.; Put the bunch in the fridge in a box with a small hole, so the gas can leave.
+- **problem:** A bunch of coriander often turns yellow or slimy after a few days. You have four bunches and seven days. Find the best way to keep coriander green and fresh.
+- **safety:** Don't eat leaves that are slimy or smell bad. Wash your hands after touching them, and wash good coriander well before you eat it. Leaves that were beside a rotting banana go into the bin.
+- **your turn:** Now think of your own way. What dries the leaves out, what makes them slimy, and what makes them yellow? Can you stop all three?
+- **constraints:** Four bunches of the same size, equally fresh, each stored in another way.; You may use boxes, jars, bags, cloth, paper, water and the fridge.; You may not use the freezer, or anything to spray on the leaves.; Put a ripe banana beside one of the bunches, to see what that does.; On day 7, take 10 leaves from each bunch without choosing, and count how many are still green and fresh. The bunch with the most wins.
+- **general:** The stems in a jar with a little water, and a bag loosely over the leaves.; The bunch wrapped in a damp cloth, in a box with a loose lid.; The bunch far away from all ripe fruit.
+- **creative:** The stems in water, in the fridge, with fresh water every two days.; A dry cloth around the leaves and a damp one around the stems.; A box with a few small holes, so that gas can get out.
 - **s1 (8 min)**  
-  *Parent does:* Read the problem together. Look at the usual designs and the creative ones. Ask your child to plan two or three ways, by laying out the things or by telling you.  
-  *Parent says:* Coriander goes yellow in days. What helps a leaf stay fresh? Show me some ideas first.  
-  *Child mode:* Show two or three ways to keep coriander green for a week.
-  - Ask: What makes leaves turn yellow? (good: Being in the dark.; Ripe fruit nearby.; Drying out.)
-  - Note: Who: one child sets up four designs. With 2 to 4 children, each child invents one design and keeps a bunch, and all rate all bunches on day 7. Coriander costs a few rupees a bunch. Choose bunches that look as alike as you can.
+  *Parent does:* 1. Read the problem and the rules together. 2. Divide the coriander into four equal bunches and take out yellow leaves. 3. Plan four ways to store them.  
+  *Parent says:* What is bad for a picked leaf? Let's make four plans.  
+  *Child mode:* Divide the coriander into four equal bunches and take out every yellow leaf. Now think: what makes picked leaves dry, slimy or yellow? Make four different plans to store them. In one of them, put a ripe banana beside the coriander.
+  - Ask: What makes picked leaves go bad? (good: They dry out.; Ripe fruit beside them.; They get too wet and slimy.)
+  - Note: With 2 to 4 children, each one makes a plan. Coriander costs only a few rupees a bunch, so this is a cheap one to do again.
 - **s2 (16 min)**  
-  *Parent does:* 1. Divide the coriander into four bunches. 2. Set up four ways of storing it. 3. Label each. 4. Put each in its place. 5. Write down the date and the plan for each.  
-  *Parent says:* There are four bunches and four plans. Keep everything else the same for all four. Only the way of storing is different. Label everything.  
-  *Child mode:* Set up four ways to store coriander. Label each one. Write down your plans.
-  - Note: Use the freshest bunches you can find. Wash the stems, but do not wash the leaves, because water on leaves makes them slimy. Keep the bunches that need the fridge in the same part of the fridge.
-  - Check: In one test, a bunch of coriander sits in a closed box next to a ripe banana. What do you expect? → **The leaves will probably yellow sooner**
-  - Wait: Leave for 7 days, checking on day 3
+  *Parent does:* 1. Set up the four plans. 2. Give each a number and write down what is special about it. 3. Put them in their places. 4. Look at them on day 3.  
+  *Parent says:* Write down exactly what you did, so that we can do the best one again.  
+  *Child mode:* Set up your four plans and number them 1 to 4. Write down for each one: where is it, is it damp or dry, and is there a banana? Put them in their places. On day 3, have a quick look and write what you see.
+  - Note: Don't wash the leaves before you store them, because wet leaves get slimy.
+  - Check: In one plan, the coriander is in a closed box with a ripe banana. What do you expect? → **The leaves turn yellow sooner**
+  - Wait: Leave for 7 days, and look once on day 3
 - **s3 (16 min)**  
-  *Parent does:* On day 7: 1. Take out each bunch. 2. Rate it from 1 to 5, and count the yellow or slimy leaves out of 10 leaves. 3. Look for yellow, slimy or dried leaves. 4. Find the best design. 5. Write why it worked.  
-  *Parent says:* A week has gone by. Which bunch is greenest? Which is slimiest? Which design won? Why do you think it worked?  
-  *Child mode:* Rate each bunch from 1 to 5. Which design won? Why?
-  - Note: Designs that work best tend to be cool, damp at the stems, loosely covered so leaves can breathe, and far from ripe fruit. A sealed bag often makes leaves slimy. Your results may differ. Write down what you see.
-  - Think: Why might a shop keep its greens far from its fruit?
+  *Parent does:* 1. Take 10 leaves from each bunch with your eyes closed. 2. Count how many are green and fresh. 3. Write the four numbers. 4. Talk about why the best plan worked.  
+  *Parent says:* Eyes closed, so that we don't pick only the good ones!  
+  *Child mode:* Close your eyes and take 10 leaves from each bunch. Now count the ones that are still green and fresh, and write the number, for example 7 out of 10. Which plan is the best? Which is the worst? Why do you think so?
+  - Tried it? See why: Cold slows down everything in a leaf, also the ageing. A damp cloth or water for the stems keeps the leaves from drying out. But drops of water on the leaves help rot to grow, and that is the slime. And without ripe fruit nearby, there's less ethylene.
+  - Note: Cool, a little damp at the stems, loosely covered and far from fruit usually works best. Yours may turn out differently, because bunches from the market are not all equally fresh.
+  - Think: Why do shops keep their green leaves far away from the bananas?
 
 ## Worksheets
-### Ripening and Ages (core) (core, 16 questions)
-1. (mcq) A hard green papaya is put in a paper bag with a very ripe banana. The papaya ripens sooner than a papaya left alone. What does the banana give off that helps the papaya ripen?  
+### Ripening, leaves and lives (core) (core, 16 questions)
+1. (mcq) A hard green papaya is in a paper bag with a very ripe banana. What does the banana give off that helps the papaya to ripen?  
    Options: Oxygen / Ethylene, a gas / Sugar / Heat  
-   **Answer:** Ethylene, a gas. *Why:* A ripe banana gives off ethylene, a gas that raw fruit nearby can sense. It tells them to start ripening. Picking 'heat' is a common guess, but a banana gives off almost no heat. Picking 'sugar' mixes up what is inside the banana with what leaves it.
-2. (truefalse) A sour green grape put in a bag with a ripe banana will slowly turn sweet.  
-   **Answer:** False. *Why:* False. Grapes are picked ripe, and they do not get sweeter after picking. Fruit such as bananas, mangoes and tomatoes keep ripening after picking, but grapes, oranges and pineapples do not.
-3. (mcq) Why does a mango taste sweeter when it is ripe than when it is raw?  
+   **Answer:** Ethylene, a gas. *Why:* A ripe banana gives off a gas called ethylene. The papaya senses it and starts to ripen. A banana gives off hardly any heat, and the sugar stays inside the banana.
+2. (truefalse) A sour green grape in a bag with a ripe banana will slowly get sweet.  
+   **Answer:** False. *Why:* No. A grape has no store of starch to turn into sugar. The sugar comes from the vine, and that stops when the grape is picked.
+3. (mcq) Why is a ripe mango sweeter than a raw one?  
    Options: The mango takes in sugar from the air / Enzymes cut the stored starch into sugar / The skin makes the inside sweeter / Water inside the mango turns into sugar  
-   **Answer:** Enzymes cut the stored starch into sugar. *Why:* A raw mango stores starch. When it ripens, enzymes cut the starch into sugar, and the amount of acid falls, so the fruit tastes sweeter. Picking 'from the air' is not right, because the fruit makes the change from its own stores.
-4. (fill) As a fruit ripens, enzymes cut the stored ____ into sugar.  
-   **Answer:** ['starch']. *Why:* Raw fruit, such as a green banana, are full of starch. Ripening turns the starch into sugar, which is why a yellow banana is sweet and a green one is not.
-5. (write) Explain in two or three sentences why it helps a plant when their fruit turn soft, sweet and scented just when the seeds are ready.  
-   **Answer:** A soft, sweet, scented fruit attracts animals such as birds, bats, monkeys and people. They eat the fruit and carry the seeds away, and drop them far from the parent plant. A hard sour green fruit stays untouched until the seeds are ready, so the plant keeps them safe.. *Why:* A strong answer links the changes to the seeds. Ripeness is a signal that says the seeds are ready to be carried.
-6. (mcq) Ripening mangoes are packed tightly in a sealed plastic box for several days. When the box is opened, it smells sour and many mangoes are spoiled. What is the best explanation?  
-   Options: The mangoes were too sweet / Sealing fruit always makes them ripen faster / Ripening fruit breathe, and in a sealed space the air runs low, so they spoil / The box got too much light  
-   **Answer:** Ripening fruit breathe, and in a sealed space the air runs low, so they spoil. *Why:* Fruit breathe oxygen even while they ripen. In a sealed box the oxygen falls, and the fruit spoil instead of ripening. Picking 'sealing always speeds ripening' mixes up holding in the gas with shutting out the air.
-7. (truefalse) Putting a hard green tomato in the fridge is a good way to make it ripen faster.  
-   **Answer:** False. *Why:* False. Ripening is chemistry, and it runs slowly in the cold. A fruit from a warm place can also be damaged by a long spell in the cold. Ripen the fruit on a warm shelf, and cool it afterwards if it is ripe.
-8. (sort) Sort these fruit. Do they keep ripening after they are picked, or not?  
-   **Answer:** banana → Keeps ripening; mango → Keeps ripening; tomato → Keeps ripening; grapes → Does not keep ripening; orange → Does not keep ripening; pineapple → Does not keep ripening. *Why:* Banana, mango and tomato make a burst of ethylene as they ripen, and they go on ripening after picking. Grapes, oranges and pineapples are picked ripe and do not get sweeter later.
-9. (mcq) A leaf on a plant turns yellow at the end of the growing season. What is the plant doing?  
-   Options: Taking the leaf apart and moving useful materials into the stem, roots or seeds / Painting the leaf yellow / Giving up on the leaf because the leaf is dirty / Making the leaf grow bigger  
-   **Answer:** Taking the leaf apart and moving useful materials into the stem, roots or seeds. *Why:* A leaf is taken apart in order. The plant breaks down the green chlorophyll and moves the nitrogen and other useful materials out. The yellow substances were in the leaf all along and show once the green goes. Picking 'giving up' misses that the plant is saving all that can be saved.
-10. (match) Match each plant to the way they live.  
-   **Answer:** Moong → flowers in one season and dies in under a year; Carrot → stores food in year one and flowers in year two; Mango tree → flowers in many seasons for many years; Agave → waits for years, flowers once and dies. *Why:* A moong plant is an annual. A carrot is a biennial. A mango is a perennial that flowers many times. An agave waits many years and flowers once.
-11. (order) Put these in order for a carrot plant, from first to last.  
-   **Answer:** order shown. *Why:* In the first year, the carrot makes leaves and stores food in the root. In the second year, the plant spends that food to flower and make seeds. Then the plant dies.
-12. (mcq) Coriander and palak often send up flower stalks and turn bitter in summer. What is the best explanation?  
-   Options: Summer rain makes them bitter / They are tired of being picked / Long, hot days tell these plants that it is time to flower and make seed / Their roots dry out  
-   **Answer:** Long, hot days tell these plants that it is time to flower and make seed. *Why:* Palak and coriander are long-day plants. When days grow long and warm, they send up a flower stalk, which gardeners call bolting. Picking 'tired of being picked' puts the cause in the wrong place. The day length is the sign.
-13. (perspective) Three neighbours disagree about how to keep a bunch of palak fresh. Each gives advice.  
-   **Answer:** A strong answer picks the second person's plan. Ripe bananas give off ethylene, which makes leaves yellow sooner, so keeping the palak away from fruit helps. A damp cloth keeps the leaves from drying out. The third person is right that the fridge slows ageing, but a sealed plastic bag can make leaves slimy. The first person is right that the palak is more likely to be used if it is in sight, but the bananas shorten its life. A strong answer gives each plan its due.. *Why:* Ethylene from ripe fruit pushes leaves to age. Cool, damp and airy storage keeps leaves fresh longest.
-14. (draw) Draw the life cycle of a fern as a circle with four pictures: a big fern with spore dots, a spore, a tiny heart-shaped plant and a baby fern. Join them with arrows.  
-   **Answer:** A circle of four pictures joined by arrows. A big fern with brown dots under its fronds leads to a spore. The spore leads to a tiny heart-shaped plant on damp soil. The heart-shaped plant leads to a baby fern, which grows into the big fern.. *Why:* A fern has two bodies. The big fern makes spores, and the tiny heart-shaped plant makes eggs and sperm.
-15. (odd) Which is the odd one out? Carrot, beetroot, onion, mango.  
+   **Answer:** Enzymes cut the stored starch into sugar. *Why:* A raw mango is full of starch, which doesn't taste sweet. While the mango ripens, enzymes cut the starch into sugar. Nothing comes in from outside. There is also less acid, so the sour taste is weaker.
+4. (fill) As a banana ripens, enzymes cut the stored ____ into sugar.  
+   **Answer:** ['starch']. *Why:* Starch is a long chain of sugar pieces. A green banana has a lot of starch and hardly any sugar, and in a yellow one most of the starch has become sugar.
+5. (write) Why is it good for a mango tree that the fruit get soft and sweet just when the seeds are ready, and not before? Write two or three sentences.  
+   **Answer:** While the seeds are still growing, the fruit is hard and sour, so animals leave it alone. When the seeds are ready, the fruit gets soft and sweet, and animals eat it. They carry the seeds to new places, away from the parent tree.. *Why:* A good answer says two things: the seeds are safe until they are ready, and then somebody carries them away.
+6. (mcq) Mangoes were packed into a plastic box, and the lid was shut tightly for several days. When the box was opened, it smelled sour and many mangoes were spoiled. Why?  
+   Options: The mangoes were too sweet / There was too much ethylene, and ethylene rots fruit / The mangoes breathe, and the oxygen in the box ran out / The box got too much light  
+   **Answer:** The mangoes breathe, and the oxygen in the box ran out. *Why:* A picked mango is still alive and uses oxygen from the air. In a tightly closed box the oxygen runs out, and the fruit goes bad. That's why we open the bag or the box for a minute every day.
+7. (truefalse) Putting a hard green tomato in the fridge is a good way to ripen it fast.  
+   **Answer:** False. *Why:* No. The enzymes that ripen a fruit work very slowly in the cold, and long cold can hurt a tomato's cells. Let tomatoes ripen on a shelf first.
+8. (sort) Will these fruit ripen after they are picked? Sort them.  
+   **Answer:** banana → Ripen after picking; mango → Ripen after picking; tomato → Ripen after picking; grapes → Don't ripen after picking; orange → Don't ripen after picking; pineapple → Don't ripen after picking. *Why:* Banana, mango and tomato make a burst of ethylene and go on ripening. Grapes, oranges and pineapples get sweeter only while they are on the plant.
+9. (mcq) An old leaf at the bottom of a plant turns yellow. What is happening?  
+   Options: The cells take the leaf apart, and useful materials go to the rest of the plant / The leaf is full of a new yellow juice / The leaf has had too much food / The leaf is turning into a flower  
+   **Answer:** The cells take the leaf apart, and useful materials go to the rest of the plant. *Why:* The cells break down the proteins and the green chlorophyll, and a lot of the nitrogen goes back into the plant. The yellow was in the leaf before, and we see it when the green is gone.
+10. (match) Match each plant to the way the plant lives.  
+   **Answer:** Moong → flowers in one season and dies in less than a year; Carrot → stores food first and flowers in the second season; Mango tree → flowers in many seasons, for many years; Agave → grows for 10 years or more, flowers once and dies. *Why:* Moong is an annual, carrot is a biennial, and mango is a perennial who flowers many times. An agave lives for many years too, but flowers only once.
+11. (order) Put the life of a carrot plant in order, from first to last.  
+   **Answer:** A seed sprouts and the plant grows leaves. The root gets thick with stored food. In the second season, a tall flower stalk grows from the stored food. The flowers make seeds, and the plant dies.. *Why:* The food is stored first and used later. We mostly pull up carrots after the second step.
+12. (mcq) In summer, coriander grows a tall stalk with flowers, and the leaves get small and bitter. Why?  
+   Options: Summer rain makes the leaves bitter / The plant is ill / The nights are short, and for coriander that is the sign to flower / The roots have dried out  
+   **Answer:** The nights are short, and for coriander that is the sign to flower. *Why:* Coriander is a plant who flowers when nights are short. Then the food goes into flowers and seeds, and not into juicy leaves. Gardeners call it bolting, and it's not an illness.
+13. (perspective) Three neighbours tell you how to keep a bunch of palak fresh.  
+   **Answer:** The second plan is the best. It is cool, the cloth stops the leaves from drying, and there is no ethylene from ripe fruit. The third neighbour is right about the fridge, but a tightly closed bag gets wet inside and the leaves can turn slimy. The first neighbour is right that we use what we see, but the bananas make the palak turn yellow sooner.. *Why:* Leaves stay green longest when they are cool, a little damp, in some air, and far from ripe fruit.
+14. (draw) Draw the life of a fern in the four empty circles: a big fern with dots under the leaf, a spore, the tiny heart-shaped plant, a baby fern. Follow the arrows.  
+   **Answer:** Big fern with brown dots, then a spore, then a tiny green heart, then a baby fern, and back to the big fern.. *Why:* A fern has two bodies, one after the other. Spores come from the big fern, and eggs and sperm are made on the tiny heart.
+15. (odd) Which one doesn't belong with the others: carrot, beetroot, onion, mango?  
    Options: Carrot / Beetroot / Onion / Mango  
-   **Answer:** 3. *Why:* Carrot, beetroot and onion are biennials. They store food in the first year and flower in the second. A mango is a perennial tree that flowers in many seasons.
-16. (write) A farmer says, 'If I plant mango stones, I get a different tree each time. If I graft a twig from my best tree, I get a copy.' Explain why this happens.  
-   **Answer:** A mango stone is a seed, and a seed gets instructions from two parents, so each seedling is a little different. A grafted twig is a piece of the best tree, so the new branch has exactly the same instructions and bears the same fruit.. *Why:* A strong answer says that seeds mix instructions from two parents, and that a cutting or graft is a copy of one parent.
-### Plants Over Time (stretch) (stretch, 16 questions)
-1. (mcq) A banana stem flowers once, makes one bunch and dies. Yet a banana clump can go on for decades. How?  
-   Options: The old stem grows back / Seeds fall from the bunch / New stems keep growing from suckers at the base / The roots die and grow again  
-   **Answer:** New stems keep growing from suckers at the base. *Why:* Each banana stem lives about a year, but the clump sends up suckers, which become new stems. So the clump goes on while each stem has just one season. Picking 'seeds' is a common guess, but the bananas we eat are seedless.
-2. (mcq) Tulip bulbs sold in a warm country are kept in a cold store before they are planted. Why?  
-   Options: Cold makes the bulbs sweeter / Cold kills germs / Tulips need a spell of cold before they will flower / Cold keeps the bulbs from growing roots  
-   **Answer:** Tulips need a spell of cold before they will flower. *Why:* Tulips need a winter chill, which tells the plant that winter has passed. A warm-country grower gives the chill in a cold store. Picking 'kills germs' sounds sensible but does not explain the flowering.
-3. (fill) A tree that has 40 rings in a seasonal climate is about ____ years old.  
-   **Answer:** ['40', 'forty']. *Why:* In a place with a wet and a dry season, a tree usually adds one ring a year. So 40 rings means about 40 years. It is a good guess but not perfect, because some years can leave a missing or double ring.
-4. (truefalse) In a year with very little rain, a tree in a seasonal climate usually makes a wider ring than in a wet year.  
-   **Answer:** False. *Why:* False. A tree grows more in a good year with plenty of water, so the ring is wider. A drought year leaves a narrow ring. Scientists use the widths to read the weather of the past.
-5. (write) Explain why pinching off the old flowers of a marigold can keep the plant flowering for longer.  
-   **Answer:** A marigold that is left to make seeds spends food on the seeds, and slows down once the seeds are filling. When the old flowers are pinched off, there are no seeds to fill, so the plant keeps making new flowers to try again.. *Why:* A strong answer says that the seeds take the plant's food and signal the plant to slow down.
-6. (truefalse) A fern spore contains a baby plant and a store of food, just like a seed.  
-   **Answer:** False. *Why:* False. A spore is a single tiny cell. The spore has no baby plant and no food store. The spore must land on damp ground and grow into a tiny heart-shaped plant, which then makes eggs and sperm.
-7. (match) Match each stage of a fern's life to its job.  
-   **Answer:** Frond with brown dots → makes and releases spores; Spore → lands on damp soil and grows into a tiny plant; Heart-shaped prothallus → makes eggs and sperm; Baby fern → grows into a big fern that makes spores. *Why:* A fern's life cycle goes round with two bodies. The big fern makes the spores. The tiny heart makes the eggs and sperm.
-8. (mcq) Why do ferns usually live in damp, shady places?  
-   Options: Ferns dislike light / The sperm must swim through a film of water to reach the egg / Ferns eat water / Ferns make flowers in the dark  
-   **Answer:** The sperm must swim through a film of water to reach the egg. *Why:* Fern sperm swim to the egg through a thin film of water, so ferns need damp places to reproduce. Picking 'dislike light' is a common idea. Many ferns do grow in sun if they have enough water.
-9. (sort) Sort these new plants. Are they a clone of one parent, or grown from seed?  
-   **Answer:** a money plant cutting rooted in water → Clone of one parent; a grafted Alphonso mango tree → Clone of one parent; a banana sucker → Clone of one parent; a marigold grown from a seed → Grown from seed; a mango tree grown from a stone → Grown from seed; a wheat plant grown from a grain → Grown from seed. *Why:* Cuttings, grafts and suckers are pieces of one plant, so they are exact copies. Seeds mix instructions from two parents, so seedlings are all a little different.
-10. (mcq) Most bananas we eat are clones of just a few kinds. Why could one disease be a danger to all of them?  
-   Options: Bananas cannot grow roots / All the plants are exact copies, so they share the same weakness / Bananas have no leaves / Diseases like sweet fruit  
-   **Answer:** All the plants are exact copies, so they share the same weakness. *Why:* If every plant has the same instructions, a disease that can harm one can harm all. Seeds give variety, and in a field of seedlings some may resist the disease. Picking 'diseases like sweet fruit' misses the role of variety.
-11. (mcq) Flower growers in some places cover chrysanthemums with dark cloth in the evening, for part of the year. Why?  
-   Options: The cloth keeps off rain / The cloth stops insects / Chrysanthemums sleep in the evening / Chrysanthemums flower when nights are long, so the cloth tricks them into thinking the night is long  
-   **Answer:** Chrysanthemums flower when nights are long, so the cloth tricks them into thinking the night is long. *Why:* Chrysanthemums are short-day plants. They flower when nights are long. Covering them in the evening makes the night longer and the day shorter, which tells the plant to flower. Growers use this to time their blooms for a festival.
-12. (perspective) Tree scientists disagree about whether old trees age the way animals do. Three of them give their views.  
-   **Answer:** There is no single right answer. A strong answer uses facts such as that some trees keep making seeds into great age, and that big old trees can rot inside. It also says how to test the view, such as measuring the growth and seed output of trees of different ages. A strong answer gives each view its due.. *Why:* The question is still debated. Different kinds of tree behave in different ways, and it is hard to follow a tree for centuries.
-13. (fill) A traditional rice variety flowers when the nights grow longer after the monsoon. It is called a ____-day plant.  
-   **Answer:** ['short', 'Short']. *Why:* Short-day plants flower when the nights are long, which means the days are short. Many traditional rice varieties are like this. Many modern rice varieties are less sensitive.
-14. (write) A farmer wants every mango tree on the farm to bear the same sweet mangoes, and wants fruit as early as possible. What should the farmer plant, and why? Say one risk of this choice.  
-   **Answer:** The farmer should buy grafted saplings of the best variety, not stones. A graft is a copy of a good tree and fruits in about three to five years, which is sooner than a tree grown from a stone. The risk is that all the trees are copies, so one disease could harm every tree.. *Why:* A strong answer chooses grafts, gives the reason (a copy, and early fruit), and names the risk of having no variety.
-15. (draw) Draw a tree trunk cut across, showing about 10 rings. Make one ring very narrow and one very wide. Label the narrow ring with a likely cause, and the wide ring with a likely cause.  
-   **Answer:** A circle with about ten rings of different widths. The narrow ring is labelled drought or dry year. The wide ring is labelled good rain year.. *Why:* A ring's width records how good the year was for the tree. Narrow means a hard year, and wide means a good year.
-16. (mcq) A leaf still on a plant has a patch covered with black paper for a week. What will you most likely see when you take the paper off?  
-   Options: The whole leaf is green / The covered patch has turned yellow while the rest of the leaf is green / The covered patch is darker green / The whole leaf is yellow  
-   **Answer:** The covered patch has turned yellow while the rest of the leaf is green. *Why:* The covered patch could not make food, so the plant began taking that part of the leaf apart. The rest of the leaf, which had light, stayed green. Picking 'darker green' mixes up the effect of light with the effect of dark.
-### Plant Puzzles (challenge) (challenge, 16 questions)
-1. (fill) Growers thought that the heat from kerosene stoves coloured their lemons. To test this, scientists kept the ____ the same in every chamber and changed only the gas.  
-   **Answer:** ['temperature', 'heat', 'warmth']. *Why:* A fair test changes one thing. Keeping the temperature the same and changing only the gas showed that the gas, not the heat, made the lemons turn yellow.
-2. (mcq) In a sealed plant chamber on a space station, ethylene made by the plants builds up. What is the likely result, and what do the crew do?  
-   Options: The plants grow faster, so the crew add more gas / The plants age and drop leaves sooner, so the crew remove the gas / Nothing happens / The plants make flowers at once  
-   **Answer:** The plants age and drop leaves sooner, so the crew remove the gas. *Why:* Ethylene pushes leaves and fruit to age, so too much of it is harmful. In sealed chambers, the gas has to be removed. Picking 'grow faster' mixes up a ripening signal with a growth signal.
-3. (write) Many families in India have ripened mangoes in a basket of rice or straw for generations. Explain why this might work, using what you know about the ripening gas and warmth.  
-   **Answer:** A heap of rice or straw holds the ethylene that the mangoes give off, so it stays close and builds up. The heap is also warm, and ripening is faster in warmth. Air can still seep in through the gaps. So the mangoes ripen together, kept warm and surrounded by their own gas.. *Why:* A strong answer links the heap to holding the gas, warmth and fresh air.
-4. (mcq) Why might a plant gain from taking leaves apart before dropping them?  
-   Options: It makes the leaves bigger / It saves the nitrogen and minerals for the seeds or for next season / It makes the leaf more colourful for visitors / It stops the roots from growing  
-   **Answer:** It saves the nitrogen and minerals for the seeds or for next season. *Why:* Nitrogen and minerals are valuable, because the plant has had to gather them from the soil. Moving them out of the leaves before they fall lets the plant use them again. Picking 'colourful for visitors' is a guess, but yellow leaves are not meant to attract anyone.
-5. (mcq) In an experiment, a soybean plant that keeps the pods dies sooner than a plant whose flowers and pods are removed. Which idea does this best support?  
-   Options: Pods keep a plant alive / Soybeans never die / Pods make plants taller / The developing seeds help to end the life of the plant  
-   **Answer:** The developing seeds help to end the life of the plant. *Why:* When the seeds are removed, the plant stays green for much longer. So the seeds seem to take part in ending the plant, either by drawing off the plant's food or by a chemical signal. Picking 'pods keep a plant alive' reads the result backwards.
-6. (perspective) Almost all the bananas in the world's shops are clones of a few kinds. Three people give their views.  
-   **Answer:** A strong answer uses the idea that clones are copies and so share the same weaknesses, and seeds give variety. The farmer is right that clones are reliable and convenient. The disease scientist and the seed bank scientist are right that variety is a kind of insurance. A strong answer may suggest keeping many kinds, as the seed bank scientist says.. *Why:* Clones are convenient, but a field of identical plants can be wiped out by one disease. Keeping variety is a kind of insurance.
-7. (fill) A log has six rings that match a living tree's rings from 1985 to 1990. The newest ring on the log was formed in the year ____.  
-   **Answer:** ['1990']. *Why:* The oldest ring of the log matches 1985 and the newest matches 1990. So the log was cut in 1990 or soon after. Scientists match patterns like this to date old beams.
-8. (truefalse) A banana stem that has made its bunch of bananas goes on living for many more years.  
-   **Answer:** False. *Why:* False. A banana stem flowers once, makes a single bunch and then dies. The clump goes on because new stems grow from suckers at the base.
-9. (odd) Which one is the odd one out? Potato, ginger, onion, bhindi.  
+   **Answer:** 3. *Why:* Carrot, beetroot and onion store food in the first season and flower in the second. They are biennials. A mango tree is a perennial and flowers in many seasons. (If you chose another one and have a good reason, that's fine too.)
+16. (write) A farmer says: 'When I plant mango stones, every tree is different. When I graft twigs from my best tree, all the trees are like that one.' Why is that so?  
+   **Answer:** A seed gets half of the instructions from the pollen and half from the egg, so every seedling is a new mixture. A twig is a piece of the best tree and has the same instructions, so the fruit are the same.. *Why:* A good answer says that a seed is a mixture of two parents, and a graft is a copy of one.
+### Ferns, rings and copies (stretch) (stretch, 16 questions)
+1. (mcq) One banana stem makes one bunch and dies, but a clump of bananas can live for decades. How?  
+   Options: The old stem grows back / Seeds fall from the bunch / New stems keep coming up from the base / The roots die and grow again  
+   **Answer:** New stems keep coming up from the base. *Why:* Suckers come up from the base and grow into new stems. Seeds can't be the answer, because the bananas we eat have no seeds that can grow.
+2. (mcq) Tulip bulbs for a warm city are kept in a cold store before planting. Why?  
+   Options: Cold makes the bulbs sweet / Cold kills germs / Tulips need some weeks of cold before they can flower / So that the bulbs don't grow any roots  
+   **Answer:** Tulips need some weeks of cold before they can flower. *Why:* In places with a winter, tulips get their cold in the ground. In a warm city there isn't enough of it, so people give it to them in a cold store.
+3. (fill) A tree from a place with one good season a year has 40 rings. The tree is about ____ years old.  
+   **Answer:** ['40', 'forty']. *Why:* One ring is one year there, so 40 rings are about 40 years. It's 'about' because a very bad year may leave no ring that we can see.
+4. (truefalse) In a year with very little rain, a tree makes a wider ring than in a wet year.  
+   **Answer:** False. *Why:* No, a narrower one. With little water the tree can't grow much, so only a thin band of wood is added.
+5. (write) A gardener pinches the old flowers off a marigold, and new flowers keep coming for longer. Why does this help?  
+   **Answer:** If the old flowers stay, they make seeds, and the plant's food goes into the seeds. If they are pinched off, there are no seeds to feed, and the plant uses the food for new flowers.. *Why:* A good answer says where the food goes, into seeds or into new flowers. Seeds may also send a signal that makes the plant stop flowering.
+6. (truefalse) Inside a fern spore there is a baby plant with a store of food, just as in a seed.  
+   **Answer:** False. *Why:* No. A spore is one single cell. There is no baby plant inside, and almost no food.
+7. (match) Match each part of a fern's life with what happens there.  
+   **Answer:** Leaf with brown dots → spores are made; Spore → lands on damp soil and starts to grow; Tiny heart-shaped plant → eggs and sperm are made; Baby fern → grows up and gets brown dots under the leaves. *Why:* The big fern makes spores, and the tiny heart makes eggs and sperm. When a sperm joins an egg, the next fern begins.
+8. (mcq) Why do most ferns live in damp places?  
+   Options: Ferns can't stand any light / The sperm have to swim through water to reach the egg / Ferns don't have any roots / Fern spores can only float in water  
+   **Answer:** The sperm have to swim through water to reach the egg. *Why:* On the tiny heart-shaped plant, sperm swim to the egg through a thin film of water. If the place is dry, they can't get there. The big fern does have roots, and the spores travel through the air.
+9. (sort) Which of these are copies of one parent, and which grew from a seed?  
+   **Answer:** a money plant from a cutting in water → Copy of one parent; a grafted Alphonso mango tree → Copy of one parent; a banana plant from a sucker → Copy of one parent; a marigold plant from a seed → Grew from a seed; a plant from an Alphonso stone → Grew from a seed; a wheat plant from a grain → Grew from a seed. *Why:* A cutting, a graft and a sucker are pieces of one plant, so the instructions are the same. A mango stone and a grain of wheat hold seeds.
+10. (mcq) Most bananas in the world's shops are clones of one kind. Why is a new disease so dangerous for them?  
+   Options: Bananas have no roots / They all have the same instructions, so what kills one can kill all / Bananas have no leaves / Diseases like sweet things  
+   **Answer:** They all have the same instructions, so what kills one can kill all. *Why:* If one plant can't fight the disease, none of its copies can. In a field of plants from seeds, all a little different, some might live.
+11. (mcq) Flower growers cover chrysanthemums with dark cloth in the evening. Why?  
+   Options: To keep the rain off / To keep insects away / Because flowers need to sleep / Chrysanthemums flower when nights are long, and the cloth makes the night longer  
+   **Answer:** Chrysanthemums flower when nights are long, and the cloth makes the night longer. *Why:* The plants measure how long it is dark. Under the cloth the night starts earlier, and the plants begin to make flower buds. So the growers can have flowers ready for a festival.
+12. (perspective) Do trees get old and weak, as people do? Three scientists say what they think.  
+   **Answer:** Any of the three can be right, if you give a reason. Scientists could measure how much old and young trees of one kind grow in a year, and how many good seeds they make.. *Why:* Scientists still argue about this. Nobody lives long enough to watch one old tree from start to end, so they compare trees of different ages.
+13. (fill) An old kind of rice flowers when the nights get longer after the monsoon. Scientists call it a ____-day plant.  
+   **Answer:** ['short', 'Short']. *Why:* When nights are long, days are short, so the name is short-day plant. The plant really measures the night.
+14. (write) A farmer wants the same sweet mangoes on every tree, and wants them soon. Should the farmer plant stones or grafted plants? Give the reason, and one danger.  
+   **Answer:** Grafted plants. Each one is a copy of a good tree, so the mangoes will be the same, and there can be fruit after 3 to 5 years. The danger is that all the trees have the same weakness, so one disease could harm them all.. *Why:* A good answer has the choice, the reason (same fruit, and sooner) and the danger (no differences between the trees).
+15. (draw) This is the outline of a tree trunk, cut across. Draw about 8 rings inside. Make one of them very narrow and one very wide. Write beside each what kind of year it was.  
+   **Answer:** Rings from the middle to the bark. The narrow ring: a dry year, or another hard year. The wide ring: a year with plenty of rain.. *Why:* In a good year the tree adds a lot of wood, and in a hard year only a little.
+16. (mcq) A leaf is still on the plant. You cover one patch of the leaf with black paper for a week. What will you most likely see under the paper?  
+   Options: The whole leaf has turned darker green / The patch is paler or yellow, and the rest of the leaf is green / The patch has grown bigger / Nothing, because leaves don't notice light  
+   **Answer:** The patch is paler or yellow, and the rest of the leaf is green. *Why:* Under the paper the cells get no light and can't make food, so they begin to break down their green. The rest of the leaf still has light and stays green.
+### Plant puzzles (challenge) (challenge, 16 questions)
+1. (fill) Growers believed that warmth made their lemons yellow. To test this, a scientist keeps the ____ the same in two rooms, and lets ethylene into only one of them.  
+   **Answer:** ['temperature', 'heat', 'warmth']. *Why:* In a fair test only one thing is different. If both rooms are equally warm and only the lemons with the gas turn yellow, it was the gas.
+2. (mcq) On a space station, plants grow in a closed box, and ethylene collects in the air. What will happen, and what should the crew do?  
+   Options: The plants grow faster, so add more / The leaves get old and drop too soon, so clean the gas out of the air / Nothing, because ethylene only works on fruit / The plants turn into fruit  
+   **Answer:** The leaves get old and drop too soon, so clean the gas out of the air. *Why:* Ethylene makes leaves age as well as fruit ripen. Outside, the wind carries it away. In a closed box it has to be taken out.
+3. (write) Many families ripen mangoes in a basket of rice. Explain how this can work. Use what you know about the gas, warmth and air.  
+   **Answer:** The mangoes give off ethylene, and the rice keeps most of it near them. The basket stays warm, and fruit ripen faster when they are warm. There are gaps between the grains, so some fresh air still gets in and the mangoes don't go bad.. *Why:* A good answer has three parts: the gas stays close, it is warm, and there is still some air.
+4. (mcq) A leaf will fall off soon. Why does it help the plant to take the leaf apart first?  
+   Options: It makes the leaf bigger / The plant gets back nitrogen and other materials and can use them again / It makes the leaf pretty / It stops the roots from growing  
+   **Answer:** The plant gets back nitrogen and other materials and can use them again. *Why:* The roots had to find that nitrogen in the soil, little by little. If the leaf fell while still green, all of it would be lost.
+5. (mcq) Scientists picked the flowers and young pods off some soybean plants. These plants stayed green for much longer than the others. What does this tell us?  
+   Options: Pods keep a plant alive / Soybeans never die / Pods make plants taller / Growing seeds have a part in ending the plant's life  
+   **Answer:** Growing seeds have a part in ending the plant's life. *Why:* The only difference was the pods, so the seeds must have something to do with it. They may take the food, or send a signal, or both.
+6. (perspective) Most bananas in shops are clones of one kind. Three people say what they think.  
+   **Answer:** All three have good reasons. Clones make the farmer's work easier. But all have the same weakness, as happened with the kind called Gros Michel. If many kinds are kept growing, there's something to turn to.. *Why:* Copies and differences are both useful, and the question is how to have both.
+7. (fill) An old log has six rings. They match the rings that a living tree made from 1985 to 1990. The log's newest ring was made in the year ____.  
+   **Answer:** ['1990']. *Why:* The first ring matches 1985, and the sixth matches 1990. So the tree was cut in 1990 or soon after.
+8. (truefalse) A banana stem that has made a bunch goes on living and makes another bunch next year.  
+   **Answer:** False. *Why:* No. One stem makes one bunch and then dies. The next bunch comes from a new stem that grew beside the old one.
+9. (odd) Which one doesn't belong with the others: potato, ginger, onion, bhindi?  
    Options: Potato / Ginger / Onion / Bhindi  
-   **Answer:** 3. *Why:* Potato, ginger and onion are storage parts of plants: a swollen stem, a rhizome and a bulb. A bhindi is a fruit, with seeds inside, that grows from a flower.
-10. (match) Match each plant to the sign that tells them when to flower.  
-   **Answer:** Traditional rice → nights getting longer after the monsoon; Apple tree → a spell of winter cold; Coriander → long, hot days; Tomato → reaching a big enough size, whatever the day length. *Why:* Plants use different signs. Traditional rice measures the night, apple trees remember the winter, coriander responds to long days, and tomatoes are day-neutral and flower when they are big enough.
-11. (mcq) A mango tree lives a long time and grows slowly. A moong plant lives a short time and grows quickly. What do many scientists think is the reason?  
-   Options: Each plant spends energy in a different way: on growing and surviving for many years, or on making seeds quickly / Moong has more water / Mango trees do not use sunlight / Slow growth always means a short life  
-   **Answer:** Each plant spends energy in a different way: on growing and surviving for many years, or on making seeds quickly. *Why:* A plant has only so much energy. A moong plant puts it into growing fast and making seeds quickly. A mango tree puts it into thick wood, deep roots and surviving for many years of fruiting. Neither is better. They are different ways to spend a life.
-12. (draw) Draw a timeline for a moong plant, a papaya plant and a mango tree. Use one centimetre for each year and mark how long each lives. Write what you notice about the moong plant.  
-   **Answer:** A line with marks at 0.25 centimetres for a moong plant, about 4 centimetres for a papaya plant and about 100 centimetres for a mango tree. The moong plant is a tiny speck.. *Why:* A scale shows how small the moong plant's lifespan is next to a tree's. At one centimetre for a year, 3 months is a quarter of a centimetre.
-13. (write) A neighbour keeps her coriander in a closed box in the fruit bowl next to ripe bananas and complains that the leaves go yellow in two days. Give her advice, and give two reasons from what you know.  
-   **Answer:** Move the coriander away from the bananas, because ripe bananas give off ethylene, which pushes leaves to age. Keep the stems in a little water, or wrap the leaves in a damp cloth, so the leaves do not dry out. Keep them cool, and let air reach the leaves, because a sealed box can make leaves slimy.. *Why:* A strong answer names the ripe bananas and ethylene as a cause of yellowing, and gives a plan for cool, damp and airy storage.
-14. (mcq) Pando is a grove of more than 40,000 quaking aspen trunks in Utah that all grow from one root system. Why is it hard to say how old Pando is?  
-   Options: The trunks are young, but the root system could be much older, and nobody can count its age directly / Aspen trees have no rings / Pando is too big to measure / Aspen leaves have no age  
-   **Answer:** The trunks are young, but the root system could be much older, and nobody can count its age directly. *Why:* Each trunk lives only a few decades, but the shared root system goes on and can produce new trunks. Counting rings gives the age of one trunk, not of the whole clone. Scientists have only estimates, and they disagree.
-15. (truefalse) A fern needs a film of water for its sperm to swim to its egg.  
-   **Answer:** True. *Why:* True. The sperm of a fern swim through a thin film of water to the egg, which is why ferns live in damp places.
-16. (truefalse) A plant that waits for many years and then flowers once and dies has put almost all it has into that one flowering.  
-   **Answer:** True. *Why:* True. A plant like a talipot palm or an agave stores up energy for years, and spends it on a huge flowering. After that, nothing is left, and the plant dies.
+   **Answer:** 3. *Why:* Potato, ginger and onion are parts where a plant stores food: two stems and a bulb. A bhindi is a fruit with seeds inside. (If you have another good reason for another one, that's fine too.)
+10. (match) How does each plant know that it's time to flower? Match them.  
+   **Answer:** An old kind of rice → nights get longer after the monsoon; Apple tree → a cold winter has gone by; Coriander → nights get short in summer; Tomato → the plant is big enough, whatever the night is like. *Why:* Plants use different signs: long nights, short nights, weeks of cold, or only their own size.
+11. (mcq) A moong plant lives for 3 months and a mango tree for 100 years. What is the best explanation?  
+   Options: They use their food differently: moong quickly for seeds, mango for wood, roots and many years of fruit / Moong gets more water / Mango trees don't need sunlight / Slow plants always die young  
+   **Answer:** They use their food differently: moong quickly for seeds, mango for wood, roots and many years of fruit. *Why:* A plant has only so much food to use. Moong puts nearly all of it into one lot of seeds, fast. A mango tree builds strong wood and deep roots first, and then makes fruit for many years. Both ways work.
+12. (draw) On this line, 1 millimetre stands for 1 year. Mark how long each plant lives: moong 3 months, papaya 4 years, mango tree 100 years. Measure from the 0 with a ruler. What do you notice?  
+   **Answer:** The mango line is 100 millimetres, which is 10 centimetres. The papaya line is 4 millimetres. Moong is a quarter of a millimetre, so it is only a dot at the 0.. *Why:* 3 months is a quarter of a year, so moong gets a quarter of a millimetre, which is thinner than a pencil line.
+13. (write) A neighbour keeps coriander in a closed box beside ripe bananas. After two days the leaves are yellow. What would you tell your neighbour? Give two reasons.  
+   **Answer:** Keep the coriander away from the bananas, because ripe bananas give off ethylene and that makes leaves turn yellow sooner. Keep it cool, with the stems in a little water or the bunch in a damp cloth, and let some air in, so that the leaves don't dry out or get slimy.. *Why:* A good answer names the ethylene from the bananas, and one thing that keeps leaves fresh: cool, damp, or some air.
+14. (mcq) In Utah in the United States there is a plant called Pando: more than 40,000 aspen trunks that all grow from the same roots. Why can't we just count rings to find out how old Pando is?  
+   Options: The rings show the age of one trunk, and the roots are much older than any trunk now standing / Aspen trees have no rings / Pando is too tall / The trunks are all the same size  
+   **Answer:** The rings show the age of one trunk, and the roots are much older than any trunk now standing. *Why:* A trunk lives for about a hundred years and others come up from the same roots. So no trunk is as old as the plant. Scientists can only estimate, and they don't agree.
+15. (truefalse) A fern's sperm need water to get to the egg.  
+   **Answer:** True. *Why:* Yes. They swim through a thin film of water on the tiny heart-shaped plant. That's why most ferns live in damp places.
+16. (truefalse) A talipot palm lives for 30 years or more, flowers in one season, and dies.  
+   **Answer:** True. *Why:* Yes. The palm saves food for decades and then uses it all for one enormous crop of flowers and seeds.
 
 ## Videos
-- **Fruit ripening in a bag: a time-lapse with a ripe banana** (TheArtofDoingStuff, 3 min) id `sVJppx0KA6k`: To watch hard fruit soften and change colour over several days, and to see how a ripe fruit changes its neighbours. *Check:* Found by YouTube search: Bananas Ripening-Time Lapse, TheArtofDoingStuff Title checked automatically; a parent may still preview it.
-- **Fern Life Cycles** (Next Generation Science, 4 min) id `4QfSj9l_pT4`: To see a fern's spores, the tiny heart-shaped plant and the new fern, filmed under a microscope or in time-lapse. *Check:* Id confirmed with YouTube (title and channel match). A parent should preview it first.
-- **Dendrochronology and Climate** (ChangingClimates, 4 min) id `oRYsAn5QLYo`: To see a cut tree trunk, count its rings and learn how scientists read wet and dry years from their widths. *Check:* Id confirmed with YouTube (title and channel match). A parent should preview it first.
+- **Fruit ripening in a bag: a time-lapse with a ripe banana** (TheArtofDoingStuff, 3 min) id `sVJppx0KA6k`: Hard bananas get ripe in front of you, several days in a few minutes. *Check:* Found by YouTube search: Bananas Ripening-Time Lapse, TheArtofDoingStuff Title checked automatically; a parent may still preview it.
+- **Fern Life Cycles** (Next Generation Science, 4 min) id `4QfSj9l_pT4`: You see the spores, the tiny heart-shaped plant and the new fern. *Check:* Id confirmed with YouTube (title and channel match). A parent should preview it first.
+- **Dendrochronology and Climate** (ChangingClimates, 4 min) id `oRYsAn5QLYo`: A scientist shows the rings of a tree and how they tell wet years from dry ones. *Check:* Id confirmed with YouTube (title and channel match). A parent should preview it first.
 
 ## Quiz
-1. (mcq) Which of these best explains why a ripe banana in a bag makes a raw mango ripen sooner?  
-   Options: The banana's sugar flows into the mango / The banana gives off a gas that the mango can sense / The banana warms the mango / The banana's skin sticks to the mango  
-   **Answer:** The banana gives off a gas that the mango can sense. *Why:* The banana makes ethylene, which drifts through the air in the bag. Raw fruit have receptors that sense it, and they start to ripen too. Picking 'sugar flows' is a natural guess, but the banana and mango never touch.
-2. (mcq) As a mango ripens and tastes sweeter, what happens to the starch stored in the fruit?  
-   Options: It turns into water / It stays the same / It turns into seeds / Enzymes cut it into sugar  
-   **Answer:** Enzymes cut it into sugar. *Why:* Ripening turns stored starch into sugar. Picking 'stays the same' would leave the fruit hard and bland. Picking 'seeds' mixes up the food in a fruit with the new plants inside.
-3. (mcq) Which of these is the best way to ripen a hard green mango at home?  
-   Options: A sealed plastic bag in the fridge / A closed tin with a lid taped shut / A bowl of cold water / A paper bag with a ripe banana, opened each day for fresh air  
-   **Answer:** A paper bag with a ripe banana, opened each day for fresh air. *Why:* Ripening needs warmth, a little ethylene and fresh air. A paper bag keeps the gas close and lets air in when opened. The fridge slows ripening, and a sealed tin runs short of air.
-4. (mcq) A carrot plant stores food in the root in the first year. What does the plant do with the food in the second year?  
-   Options: Makes a second, bigger carrot / Gives it away to the soil / Uses it to grow a flower stalk and make seeds / Stores it for a third year  
-   **Answer:** Uses it to grow a flower stalk and make seeds. *Why:* A carrot is a biennial. The plant saves up food in year one, and spends it in year two on flowers and seeds. Then the plant dies. We usually eat the carrot before the plant flowers.
-5. (mcq) How does a fern make new ferns?  
-   Options: With flowers and seeds, like a rose / By dropping whole fronds / With tiny spores that grow into a heart-shaped plant / With roots only  
-   **Answer:** With tiny spores that grow into a heart-shaped plant. *Why:* A fern makes dust-like spores under the fronds. A spore grows on damp soil into a tiny heart-shaped plant, which makes eggs and sperm. The fertilised egg grows into a fern. Picking 'flowers and seeds' is the old mistaken idea about ferns.
-6. (mcq) A farmer takes a money plant cutting and roots it in water. How is the new plant related to the old plant?  
-   Options: It is a different kind of plant / It is the old plant's child, a little different / It is half the old plant and half a new plant / It is an exact copy, a clone of the old plant  
-   **Answer:** It is an exact copy, a clone of the old plant. *Why:* A cutting is a piece of the parent, so it has exactly the same instructions. A plant from a seed gets instructions from two parents, so the new plant is a little different. Picking 'a little different' describes a seedling.
-7. (mcq) Which of these plants is most likely to need a spell of winter cold before it flowers?  
-   Options: Tomato / Moong / Sunflower / Apple  
-   **Answer:** Apple. *Why:* Apple trees come from cool places and need winter chill to flower well. Tomato, moong and sunflower flower without a cold spell. Picking 'tomato' mixes up fruit that grow in warmth with plants that need cold.
-8. (mcq) A tree has a very narrow ring among wide ones. What is the best explanation?  
-   Options: The tree was cut that year / That year was hard for the tree, such as a year of little rain / A bird ate the ring / The tree was planted that year  
-   **Answer:** That year was hard for the tree, such as a year of little rain. *Why:* A tree grows less in a hard year, so the ring is narrow. A wide ring marks a good year. Picking 'planted that year' would put the narrow ring at the centre, in the first year, not among wide ones.
-9. (mcq) A palak leaf is kept in a dark cupboard for a week. What do you expect?  
-   Options: The leaf grows bigger / The leaf goes yellow, because the plant cannot make food from it and begins to take it apart / The leaf turns darker green / The leaf stays exactly the same  
-   **Answer:** The leaf goes yellow, because the plant cannot make food from it and begins to take it apart. *Why:* Without light, a leaf cannot make food. The leaf starts to age, the chlorophyll is broken down, and the leaf turns yellow. Picking 'darker green' is the opposite of what happens.
-10. (mcq) Which of these plants flowers just once after waiting for many years, and then dies?  
+1. (mcq) Why does a raw mango in a bag with a ripe banana ripen sooner?  
+   Options: Sugar flows from the banana into the mango / The banana gives off a gas, and the mango senses it / The banana warms up the mango / The peel of the banana sticks to the mango  
+   **Answer:** The banana gives off a gas, and the mango senses it. *Why:* The gas is ethylene. It goes through the air to the mango, whose cells sense it and begin to ripen the fruit. Sugar can't jump through the air, and a banana is no warmer than the room.
+2. (mcq) A raw mango is full of starch. What happens to the starch when the mango ripens?  
+   Options: It turns into water / Nothing / It turns into seeds / Enzymes cut it into sugar  
+   **Answer:** Enzymes cut it into sugar. *Why:* Starch is made of sugar pieces in long chains. Enzymes cut the chains, and then the mango tastes sweet.
+3. (mcq) You want to ripen a hard green mango at home. What is the best way?  
+   Options: In a tightly closed plastic bag in the fridge / In a steel tin with the lid taped shut / In a bowl of cold water / In a folded paper bag with a ripe banana, in a warm place, opened every day  
+   **Answer:** In a folded paper bag with a ripe banana, in a warm place, opened every day. *Why:* The mango needs three things: a warm place, ethylene from a ripe fruit, and some fresh air. In the fridge it's too cold, and in a taped tin the oxygen runs out.
+4. (mcq) A carrot plant stores food in the root in the first season. What is the food used for in the second season?  
+   Options: A second, bigger carrot / Nothing, it stays there / A flower stalk and seeds / New leaves for a third season  
+   **Answer:** A flower stalk and seeds. *Why:* A carrot is a biennial. The food goes into a tall flower stalk and then into seeds, and after that the plant dies.
+5. (mcq) How do ferns have young?  
+   Options: With flowers and seeds, like a rose / Whole leaves drop off and grow / With spores, which grow into tiny heart-shaped plants where eggs and sperm are made / Only from their roots  
+   **Answer:** With spores, which grow into tiny heart-shaped plants where eggs and sperm are made. *Why:* A spore grows into a tiny green heart. When a sperm swims to an egg there, a new fern begins. Ferns never have flowers or seeds.
+6. (mcq) You put a piece of money plant in water, and roots grow. How is the new plant related to the old one?  
+   Options: It is another kind of plant / It is a mixture of two parents / Half of it is new / It is a clone, with the same instructions  
+   **Answer:** It is a clone, with the same instructions. *Why:* A cutting is a piece of the old plant, so the instructions in the cells are the same. Only a seed mixes the instructions of two parents.
+7. (mcq) Which of these needs a cold winter before there can be good flowers?  
+   Options: Tomato / Moong / Sunflower / Apple tree  
+   **Answer:** Apple tree. *Why:* The flower buds of an apple tree stay shut until they have had many hundred hours of cold. Tomato, moong and sunflower flower without any cold.
+8. (mcq) One ring in a tree trunk is much narrower than the rings on both sides. What does that most likely mean?  
+   Options: The tree was cut in that year / It was a hard year for the tree, maybe with little rain / Insects ate that ring / The tree was planted in that year  
+   **Answer:** It was a hard year for the tree, maybe with little rain. *Why:* In a hard year the tree adds only a little wood. The year of planting is in the middle of the trunk, and the year of cutting is next to the bark.
+9. (mcq) A bunch of palak is kept in a dark cupboard for a week. What happens to the leaves, and why?  
+   Options: They grow bigger, because it is quiet / They turn yellow, because they can't make food and the cells break down the green / They turn darker green, because it is dark / Nothing, because they have been picked  
+   **Answer:** They turn yellow, because they can't make food and the cells break down the green. *Why:* Without light a leaf can't make food, and the cells start to take the leaf apart. The green goes, and we see the yellow.
+10. (mcq) Which of these plants lives for decades, flowers in one season only, and then dies?  
    Options: Mango tree / Talipot palm / Banyan tree / Neem tree  
-   **Answer:** Talipot palm. *Why:* A talipot palm waits for more than 30 years, flowers once and dies. Mango, banyan and neem flower in many seasons. Picking 'banyan' mixes up a plant that lives long with a plant that flowers once.
-11. (mcq) The chart shows how soft three mangoes were after four days. How many softness points more did the mango in the bag with a ripe banana score than the mango left in the open?  
+   **Answer:** Talipot palm. *Why:* A talipot palm grows for 30 years or more and then flowers once. Mango, banyan and neem also live long, but they flower in many seasons.
+11. (mcq) The chart shows three mangoes after four days. How many points softer is the mango who was with a ripe banana than the mango in the open?  
    Options: 1 point more / 4 points more / 2 points more / 3 points more  
-   **Answer:** 2 points more. *Why:* The mango with the banana scored 4 and the mango in the open scored 2. 4 take away 2 is 2. Picking 4 means reading only the first bar, not the difference.
-12. (mcq) Why do mango farmers graft a twig of their best tree onto young plants, instead of planting stones?  
-   Options: Stones cannot grow / Grafts give more variety / A twig has more seeds / The twig grows into a branch that bears the same fruit as the best tree  
-   **Answer:** The twig grows into a branch that bears the same fruit as the best tree. *Why:* A graft is a piece of the best tree, so it gives the same fruit. Stones are seeds, and each seedling is a little different. Picking 'more variety' is the opposite, because a graft is a copy.
+   **Answer:** 2 points more. *Why:* The mango with the banana has 4 and the mango in the open has 2, and 4 minus 2 is 2.
+12. (mcq) Why do mango farmers graft twigs from their best tree, and not just plant the stones?  
+   Options: Mango stones can't grow / Grafted trees are all different from each other / A twig has more seeds in it / The twig has the same instructions as the best tree, so the mangoes are the same  
+   **Answer:** The twig has the same instructions as the best tree, so the mangoes are the same. *Why:* A stone holds a seed, and a seed is mostly a new mixture of two parents. A twig is a piece of the good tree itself.
 
 ## Applications
-- Fruit traders ripen mangoes, bananas and papayas in warm rooms with small, controlled amounts of ethylene, so that the fruit is ripe on the day it is sold.
-- Cold stores slow the ripening of apples and other fruit for months, and remove ethylene from the air to keep the fruit from ripening too soon.
-- Bananas are picked green and shipped across the country, then ripened near the market, so that they arrive firm and undamaged.
-- Flower growers and florists cover chrysanthemums with dark cloth, or add lamps at night, to make the flowers open for a festival.
-- Gardeners pinch off old flowers from marigolds and zinnias, so that the plants keep flowering for longer.
-- Plant breeders choose rice and wheat varieties for their day-length sensitivity and cold needs, so that the crop flowers at the right time in each region.
-- Farmers graft mango and guava trees to get the same fruit as their best tree, sooner than from a stone.
-- Tissue culture labs grow banana plants from tiny pieces of tissue, to supply clean, disease-free plants to farmers.
-- Scientists read the rings of teak and other trees to work out the monsoon rains of past centuries.
-- Archaeologists and furniture historians date old wooden beams by matching their ring patterns to trees of known age.
-- Kitchens that store leafy greens away from ripe fruit, and put a ripe banana next to a hard avocado, use ethylene without knowing its name.
-- Plant breeders are trying to develop perennial rice and wheat that regrow every year without replanting.
+- Traders keep bananas and mangoes in closed rooms with a small, measured amount of ethylene, so that all of them are ripe on the day they are sold.
+- Apples can be kept for months in cold stores. The air in there has little oxygen, and the ethylene is taken out, so the apples ripen very slowly.
+- Bananas are picked while they are green and hard, travel for days in a truck, and are ripened close to the market. Ripe bananas would be squashed on the way.
+- Flower growers use dark cloth and lamps to change the length of the night, so that chrysanthemums open just in time for a festival.
+- Gardeners pinch the old flowers off marigolds, so that no seeds are made and new flowers keep coming.
+- Rice farmers choose a kind that suits their season: one that waits for long nights, or one that flowers after a fixed number of days.
+- Nurseries graft mango, rose and guava plants, so that buyers know which fruit or flower they'll get.
+- Labs grow thousands of young banana plants from tiny pieces of a healthy plant, so that farmers start without diseases in the soil around the roots.
+- Scientists read the rings of old teak trees to find out about monsoons from before there were rain records.
+- Old wooden beams in temples and houses can be dated by matching their rings with the rings of trees whose age is known.
+- Shops keep palak and coriander away from ripe bananas and apples, so the leaves stay green for longer.
+- Forest guards in Mizoram prepare for the years when the bamboo flowers, because rats eat the seeds, their numbers shoot up, and then they eat the farmers' grain.
 
 ## Spotted around us
-- A hand of bananas with one very ripe banana and the others still green.
-- Raw mangoes heaped in straw or rice at a fruit seller's stall.
-- A bunch of coriander yellowing in the fridge, next to ripe fruit.
-- Coriander or palak in a summer garden, with a tall flower stalk and thin leaves.
-- A banana clump with a tall stem bearing a bunch, and small new stems around the base.
-- A fern growing in a damp corner of a wall, with brown dots under the fronds.
-- A cut tree trunk or a log of firewood with clear rings.
-- A carrot, onion or potato forgotten in a cupboard, sending out green or pale shoots.
+- A bunch of bananas at a fruit shop where some are still green and some have brown spots.
+- Raw mangoes packed in straw or newspaper in a seller's basket.
+- Palak or coriander at home that is turning yellow. What was kept beside it?
+- A coriander plant with a tall stalk, thin leaves and small white flowers.
+- A big banana plant with small ones coming up around the base.
+- A fern on a damp wall or a tree trunk. Turn a leaf over and look for brown dots.
+- A cut trunk or a piece of firewood with rings you can count.
+- An onion, a potato or a piece of ginger at home that has started to grow a shoot.
 
 ## Open questions
-- **What switches on the burst of ethylene when a fruit begins to ripen?** Scientists know many of the genes and signals involved. Exactly what tips a fruit from waiting to ripening, and how the signals are timed, is still being worked out.
-- **Do damaged plants warn their neighbours on purpose, or do the neighbours only overhear?** Many experiments show that plants respond to the scent of damaged neighbours. Whether the signal evolved as a warning, or the neighbours evolved to listen in, is still argued about.
-- **How can a plant remember a winter for weeks, and how can a bamboo count decades?** Scientists have found the chemical marks on genes that keep the memory of a winter for weeks. Nobody has found a clock that could count a bamboo's 48 years.
-- **Do trees grow old as animals do?** Some trees show very little decline for centuries, and others decline slowly. It is hard to follow one tree for thousands of years, so the question is still open.
-- **Can we breed perennial grains, like perennial rice and wheat, that give as much grain as the annual crops?** Perennial grains would save ploughing and sowing each year. Plant breeders are trying, but so far the harvests are smaller than those of annual crops.
-- **Why does an annual plant die after setting seed, when they could go on living?** Two main ideas, a food drain and a chemical signal from the seeds, both have support. Scientists do not agree on which matters most, and it may differ from plant to plant.
+- **What starts the big burst of ethylene when a fruit begins to ripen?** Scientists know many of the genes that take part. But what tells a mango that today is the day to begin is not fully known.
+- **When a chewed plant gives off a smell and the neighbours get ready, is the plant warning them?** Tests show that the neighbours change. Whether the smell is there for them, or they have only learned to notice it, is hard to test, and scientists disagree.
+- **How does a bamboo know that 48 years have gone by?** The memory of one winter has been found, as marks on a gene. For a count of 48 years nobody has found anything yet.
+- **Do trees get old the way animals do?** A scientist lives for about 80 years and some trees live for thousands. Nobody can watch one tree from start to end.
+- **Can rice and wheat be grown that live for many years, so that farmers don't have to sow again?** In China, farmers already grow a kind of rice that gives several years of harvests. For wheat, plants that live for years still give less grain than ordinary wheat, and scientists are working on it.
+- **Why does a plant die after making seeds?** Seeds take food out of the leaves, and they may also send a signal. Which matters more seems to differ from plant to plant.
 
 ## Questions to ask kids
-- Which fruit in our house will be ripe tomorrow, and how can we tell?
-- Why do we put a hard avocado next to a ripe banana?
-- What happens to the greens at the bottom of the fridge, and why?
-- Which of the vegetables on our plate today is a root, which is a stem and which is a leaf?
-- Which plant in our building lives the longest, and how could we find out its age?
-- Why does coriander in the garden go to seed in summer?
-- If a fern has no seeds, how does it make new ferns?
-- Is a banana clump one plant or many plants?
-- What do you think a tree's rings would say about the year you were born?
-- If a plant could talk through the air, what would a ripe mango say to the mangoes nearby?
+- Which fruit in our house will be ripe tomorrow? How can you tell?
+- If you wanted a hard avocado or chikoo to ripen soon, what would you do?
+- What happens to the palak at the back of the fridge, and why?
+- Which vegetables on your plate today are roots, which are stems and which are leaves?
+- Which is the oldest plant near our home? How could we find out the age without cutting the tree?
+- Why does coriander stop making good leaves in summer?
+- A fern has no seeds. Where do new ferns come from?
+- Is a clump of bananas one plant or many plants?
+- What would a tree's ring say about the year you were born? Was it a good year for rain?
+- Would you rather grow a mango tree from a stone or from a graft? Why?
 
 ## Jokes
-- Why did the mango sit next to the banana? *They wanted to catch the ripening bug.*
-- Why did the green mango blush? *They overheard a ripe banana telling secrets.*
-- What did the carrot say in its second year? *I am putting up a stalk. I have saved up for this.*
-- Why do ferns never tell anyone their secrets? *They keep them in tiny dots under their leaves.*
-- What do you call a tree that stays calm for 4,000 years? *A very patient pine.*
-- Why was the coriander in a hurry in summer? *They had bolted before the others.*
-- What did the banana stem say to its sucker? *You carry on. I have done my one bunch.*
-- Why did the marigold keep flowering? *Somebody kept pinching the old ideas.*
-- Why did the log tell the best stories? *A log has a ring for every year.*
+- Why did the mango move away from the banana? *One more day together and they'd both have gone soft.*
+- What did the grape say to the ripe banana? *Your gas doesn't work on me.*
+- What did the carrot say in the second season? *I've saved up for a year, and now I'm spending it all on flowers.*
+- Why did the detective turn the fern leaf over? *To look for spots.*
+- How do you ask a tree's age? *You don't. You wait for the ring.*
+- Why was the coriander the first one out of the garden race? *The coriander bolted.*
+- What did the big banana stem say to the sucker? *One bunch and I'm done. It's your turn.*
+- Why did the marigold never finish the job? *Somebody kept pinching the flowers.*
+- Why is a graft never lonely? *There's always somebody to grow with.*
 
 ## Connected maths
-- A mango in a bag with a ripe banana is ripe after 3 days. A mango in the open takes 6 days. How many days sooner is the first mango? How many times as fast is it? **3 days sooner. It ripens 2 times as fast.**. 6 take away 3 is 3 days sooner. 6 divided by 3 is 2. So the mango with the banana ripened in half the time, which is twice as fast. (queues `math.fractions.ratio-and-proportion.L4`)
-- A teak log has 36 rings, and its outermost ring formed in 2019. In which year did the tree sprout? **1984.**. If the 36th ring is from 2019, the first ring is 35 years earlier. 2019 take away 35 is 1984. A check: from 1984 to 2019, counting both years, is 36 years. (queues `math.time.calendar.L4`)
-- On the lifespan tape, one millimetre stands for one year. A moong plant lives about 3 months. How many moong lifetimes fit into one millimetre? How long is the tape for the Sri Maha Bodhi tree, which is about 2,300 years old, in metres? **4 moong lifetimes fit in a millimetre. The tape for the tree is 2.3 metres long.**. 3 months is a quarter of a year, so 4 moong lifetimes make 1 year, which is 1 millimetre. 2,300 millimetres is 2 metres and 300 millimetres, which is 2.3 metres. (queues `math.measurement-basics.standard-units.L4`)
-- In the Pinch or Let Go project, the Pinch plants had 3, 8, 14, 20, 22 and 25 flowers at the six weekly counts, added over all three plants. The Let Go plants had 3, 6, 9, 8, 5 and 3. Which group had more flowers in total, and by how many? **The Pinch group had 92 flowers and the Let Go group 34. The Pinch group had 58 more.**. 3 + 8 + 14 + 20 + 22 + 25 is 92. 3 + 6 + 9 + 8 + 5 + 3 is 34. 92 take away 34 is 58. The numbers are made up, but real pinched marigolds often flower for longer. (queues `math.data.line-graphs.L4`)
-- Mizoram bamboo flowered around 2006. The bamboo flowers about every 48 years. About what year will the bamboo flower next? How old will a child who is 10 in 2026 be then? **About 2054. The child will be 38.**. 2006 + 48 = 2054. A child who is 10 in 2026 was born in 2016. 2054 take away 2016 is 38. So the child will be about 38. (queues `math.addition-subtraction.mental-strategies.L4`)
-- A farm has 5 kinds of banana in equal numbers. A disease harms only one kind. What fraction of the plants is harmed? What fraction would be harmed if the farm had only one kind? **One fifth. If the farm had only one kind, all of the plants would be harmed, which is 5 out of 5.**. With 5 kinds in equal numbers, each kind is 1 out of 5 of the plants. The disease harms 1 of the 5 kinds, so 1 fifth of the plants. With one kind, the disease can harm every plant, which is 5 out of 5, or the whole farm. (queues `math.fractions.fractions-of-a-whole.L4`)
-- Suppose, as a made-up rule, that one ripe banana can ripen about 4 raw mangoes in a loosely closed box. How many ripe bananas would you need for 40 mangoes? **10 ripe bananas.**. Each banana covers 4 mangoes. 40 divided by 4 is 10. So 10 ripe bananas would be needed, if the made-up rule held. (queues `math.division.division-facts.L4`)
-- Marigold seedlings cost 5 rupees each. A pot costs 25 rupees. How much do 6 seedlings and 6 pots cost together? **180 rupees.**. 6 seedlings at 5 rupees is 30 rupees. 6 pots at 25 rupees is 150 rupees. 30 + 150 is 180 rupees. (queues `math.money.money-in-life.L4`)
+- One mango was ripe after 3 days. Another was ripe after 6 days. How many days sooner was the first one ripe? How many times as fast is that? **3 days sooner, and 2 times as fast.**. 6 - 3 = 3 days. And 6 ÷ 3 = 2, so the first mango needed half the time, which means it was twice as fast. (queues `math.fractions.ratio-and-proportion.L4`)
+- A teak log has 36 rings. The last ring, next to the bark, was made in 2019. In which year was the first ring made? **1984.**. The 36th ring is from 2019, so the first ring is 35 years earlier, and 2019 - 35 = 1984. To check, count from 1984 to 2019 with both years: that's 36 years. (queues `math.time.calendar.L4`)
+- On a strip of paper, 1 millimetre stands for 1 year. A moong plant lives for about 3 months. How many moong lives fit into 1 millimetre? And how long is the line for a tree who is 2,300 years old, in metres? **4 moong lives. The line for the tree is 2.3 metres long.**. 3 months is a quarter of a year, so 4 moong lives make 1 year, which is 1 millimetre. The tree needs 2,300 millimetres. 1,000 millimetres are 1 metre, so that's 2.3 metres. (queues `math.measurement-basics.standard-units.L4`)
+- Two families count the marigolds on their balcony once a week for six weeks. Family A counts 3, 8, 14, 20, 22 and 25. Family B counts 3, 6, 9, 8, 5 and 3. Which family counted more flowers altogether, and how many more? **Family A, with 92. Family B has 34. That's 58 more.**. 3 + 8 + 14 + 20 + 22 + 25 = 92. 3 + 6 + 9 + 8 + 5 + 3 = 34. And 92 - 34 = 58. The numbers are made up. (queues `math.data.line-graphs.L4`)
+- The bamboo of Mizoram flowered around the year 2006. It flowers about every 48 years. Around which year will it flower next? How old will a child be then who was born in 2016? **Around 2054. The child will be about 38.**. 2006 + 48 = 2054. And 2054 - 2016 = 38. (queues `math.addition-subtraction.mental-strategies.L4`)
+- A farm grows 5 kinds of banana, the same number of each. A disease kills only one of the kinds. What part of the plants is lost? What part would be lost if the farm had only that one kind? **One fifth of the plants. With only one kind, all of them.**. 5 kinds with the same number of plants make 5 equal parts, and one part is lost, which is 1/5. With only one kind, all 5 fifths are lost. (queues `math.fractions.fractions-of-a-whole.L4`)
+- Let's say one ripe banana is enough for 4 raw mangoes. How many ripe bananas do you need for 40 mangoes? **10 bananas.**. 40 ÷ 4 = 10. The rule 'one for four' is made up for this sum. (queues `math.division.division-facts.L4`)
+- A marigold seedling costs 5 rupees and a pot costs 25 rupees. What do 6 seedlings and 6 pots cost together? **180 rupees.**. 6 × 5 = 30 rupees for the seedlings, 6 × 25 = 150 rupees for the pots, and 30 + 150 = 180. (queues `math.money.money-in-life.L4`)
 
 ## Song
 Seed to Seed Again (sci.seeds-and-life-cycles.L4): Topic-level song
 
 ## Links
-- [SeasonWatch](https://www.seasonwatch.in) · interactive: An Indian citizen-science project where children record, week by week, when trees near them have new leaves, flowers and fruits. A good way to watch a tree through a year.
-- [Royal Botanic Gardens, Kew](https://www.kew.org) · interactive: A famous plant science garden in London, with clear pages on plants, fruit, ferns and tree rings.
-- [Science Buddies](https://www.sciencebuddies.org) · interactive: Step-by-step ideas for plant experiments, including fruit ripening and cuttings, for older children.
-- Jawaharlal Nehru Tropical Botanic Garden and Research Institute · place · Thiruvananthapuram: A research garden in Kerala with a huge collection of tropical plants, including ferns, palms and bamboos. Look for plants at different stages of life.
-- Birbal Sahni Institute of Palaeosciences · place · Lucknow: A research institute where scientists study fossil plants and tree rings. It has a museum, and it is worth asking before visiting.
-- A fruit market near you · place · Anywhere: Ask the sellers how they ripen mangoes and bananas, and watch which fruit sit together. Compare what they say with what you found.
+- [SeasonWatch](https://www.seasonwatch.in) · interactive: Children all over India watch one tree each and write down every week if there are new leaves, flowers or fruit. You can join.
+- [Royal Botanic Gardens, Kew](https://www.kew.org) · interactive: The website of a big plant garden in London, with pages about ferns, fruit and very old trees.
+- [Science Buddies](https://www.sciencebuddies.org) · interactive: Plant experiments for children, with every step explained.
+- Jawaharlal Nehru Tropical Botanic Garden and Research Institute · place · Thiruvananthapuram: A research garden in Kerala with many ferns, palms and bamboos. Look for plants who are young and plants who are very old.
+- Birbal Sahni Institute of Palaeosciences · place · Lucknow: Scientists here study very old plants and tree rings. There is a museum. Ask before you go.
+- A fruit market near you · place · Anywhere: Ask the sellers how they ripen mangoes and bananas. Which fruit do they keep together, and which apart?
 
 ## Things to buy
-- [Brown paper bags, a pack of about 20](https://www.amazon.in/s?k=brown+paper+bags) (material): For the ripening bag test and the shelf, window and fridge test. Folded newspaper works just as well and is free, so you may not need to buy these. Used in e1, e4. 
-- [Six young marigold seedlings from a local nursery](https://www.amazon.in/s?k=marigold+seeds) (material): For the Pinch or Let Go project. Nurseries sell them for a few rupees each, so ask for six of the same size. Used in p1. 
-- [Magnifying glass for children](https://www.amazon.in/s?k=magnifying+glass+for+kids) (tool): For looking at fern spores, money plant roots and the dots under a fern frond. Used in a2, e3. 
-- [30 centimetre ruler](https://www.amazon.in/s?k=30+cm+ruler) (tool): For measuring roots, making the lifespan tape and checking sizes. Used in e3, a1, a4. 
-- [What a Plant Knows, by Daniel Chamovitz](https://www.amazon.in/s?k=What+a+Plant+Knows+Daniel+Chamovitz) (book): For the parent: a clear, short book about how plants sense light, smell, touch and time, and what that means. Used in p1. Read the chapter on how plants smell before the ripening bag test, and the chapter on how plants remember before the Pinch or Let Go project.
-- [A thermometer (for water or room, 0 to 110 °C)](https://www.amazon.in/s?k=lab+thermometer+110+c) (tool): Used in Shelf, Window or Fridge? Where does a green tomato ripen?. About ₹30 to ₹150. A kitchen or fever thermometer works for some tests. Used in e4. Get it before Shelf, Window or Fridge? Where does a green tomato ripen?.
-- [A measuring tape of 3 metres](https://www.amazon.in/s?k=measuring+tape+3+metre) (tool): Used in The Lifespan Tape: plants on a very long strip of paper. About ₹30 to ₹100. A string marked every 10 centimetres against a ruler works. Used in a4. Get it before The Lifespan Tape: plants on a very long strip of paper.
-- [Chart paper or card (a few sheets)](https://www.amazon.in/s?k=chart+paper+sheets) (material): Used in What Makes a Leaf Turn Yellow? Darkness, or a ripe banana?, Ripe on Time: have a mango ready for a family dinner. About ₹10 to ₹25 a sheet. Cut open an old cardboard box. Used in e2, c1. Get it before What Makes a Leaf Turn Yellow? Darkness, or a ripe banana?.
-- [Printed pages for the game cards and the worksheets]() (material): The game pieces and the worksheets are meant to be printed. A copy shop charges about ₹1 to ₹2 a page. Plain paper is fine. Used in g1, g2, ws-core, ws-stretch, ws-challenge. Print the game and the core worksheet before the first session.
+- [Brown paper bags, a pack of about 20](https://www.amazon.in/s?k=brown+paper+bags) (material): For Ripe in a Bag, and for Shelf, Window or Fridge. You can also fold bags from newspaper, and that costs nothing. Used in e1, e4. 
+- [Six young marigold seedlings from a local nursery](https://www.amazon.in/s?k=marigold+seeds) (material): For Pinch or Let Go. A nursery sells them for a few rupees each. Ask for six of the same size. Used in p1. 
+- [Magnifying glass for children](https://www.amazon.in/s?k=magnifying+glass+for+kids) (tool): For looking at spores, at money plant roots and at the dots under a fern leaf. Used in a2, e3. 
+- [30 centimetre ruler](https://www.amazon.in/s?k=30+cm+ruler) (tool): For measuring roots and shoots, and for the Lifespan Tape. Used in e3, a1, a4. 
+- [What a Plant Knows, by Daniel Chamovitz](https://www.amazon.in/s?k=What+a+Plant+Knows+Daniel+Chamovitz) (book): For the parent: a short, clear book about how plants sense light, smell, touch and time. Used in p1. Read the chapter about smell before Ripe in a Bag. The chapter about memory goes well with the card about winter.
+- [A thermometer (for water or room, 0 to 110 °C)](https://www.amazon.in/s?k=lab+thermometer+110+c) (tool): For Shelf, Window or Fridge, to see how warm each place is. It costs about ₹30 to ₹150, and you can also do without. Used in e4. Get it before Shelf, Window or Fridge.
+- [A measuring tape of 3 metres](https://www.amazon.in/s?k=measuring+tape+3+metre) (tool): For the Lifespan Tape, which is almost 5 metres long. It costs about ₹30 to ₹100. A string with a knot every 10 centimetres works too. Used in a4. Get it before the Lifespan Tape.
+- [Chart paper or card (a few sheets)](https://www.amazon.in/s?k=chart+paper+sheets) (material): For the colour scale in the leaf test, and for labels. It costs about ₹10 to ₹25 a sheet, or cut up an old box. Used in e2, c1. Get it before the leaf test, What Makes a Leaf Turn Yellow?
+- [Printed pages for the game cards and the worksheets]() (material): The game cards and the worksheets are easier on paper. A copy shop takes about ₹1 to ₹2 a page. Used in g1, g2, ws-core, ws-stretch, ws-challenge. Print the game and the core worksheet before the first session.
 
 ## Warm-up
-- What gas do ripe fruit give off that helps nearby fruit ripen? → Ethylene.
-- Does a grape ripen after it is picked? → No. Grapes are picked ripe.
-- Why does a fruit taste sweeter when it ripens? → Enzymes cut its starch into sugar.
-- What is a biennial plant? → A plant that takes two years: leaves and stored food in the first year, flowers in the second.
-- Where on a money plant stem do new roots grow? → At the nodes.
-- How does a fern make new ferns? → With spores that grow into a tiny heart-shaped plant.
-- What does a wide tree ring mean? → A good year with plenty of rain.
-- Why do coriander and palak go to seed in summer? → Long, hot days tell them to flower.
-- Why are plants grown from cuttings alike? → They are clones, copies of one parent.
+- What gas do ripe bananas give off? → Ethylene.
+- Will a sour grape get sweeter after picking? → No. Grapes get their sugar from the plant.
+- Where does the sugar in a ripe banana come from? → From starch in the banana. Enzymes cut the starch into sugar.
+- What does a carrot plant do in the second season? → Uses the stored food to make flowers and seeds, and then dies.
+- Why can we see yellow in an old leaf? → The green has gone, and the yellow was there all the time.
+- What grows from a fern spore? → A tiny plant shaped like a heart.
+- What does a wide tree ring tell you? → The tree had a good year, most likely with good rain.
+- Why does coriander send up a flower stalk in summer? → The nights are short then, and that's the plant's sign to flower.
+- What is a clone? → A living being with the same instructions as the parent.
 
 ## Plan
 - Start options: intro, e1, story, g1, a1, big_questions, cards
